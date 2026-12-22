@@ -1,0 +1,63 @@
+{
+ "slug": "al-najat--yemenia-626-2009-bahia-bakari-13-hours-in-the-se",
+ "channel": "al-najat",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T18:34:08.074Z",
+   "at": "2026-12-22T18:35:15.132Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 66
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T18:35:15.132Z",
+   "at": "2026-12-22T18:35:16.361Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-22T18:35:16.362Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-22T18:35:16.362Z"
+}

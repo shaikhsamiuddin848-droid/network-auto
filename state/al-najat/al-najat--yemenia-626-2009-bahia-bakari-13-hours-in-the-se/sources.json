@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Yemenia Flight 626",
+  "url": "https://en.wikipedia.org/wiki/Yemenia_Flight_626",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "ar",
+  "title": "الخطوط الجوية اليمنية الرحلة 626",
+  "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D8%B7%D9%88%D8%B7_%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9_%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A%D8%A9_%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A9_626",
+  "file": "wiki-ar-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Yemenia",
+  "url": "https://en.wikipedia.org/wiki/Yemenia",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "404 - Page non trouvée - BEA",
+  "url": "http://www.bea.aero/anglaise/actualite/iy626/pressrelease20090630.html",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "France charges Yemenia Airways over deadly 2009 crash",
+  "url": "https://www.bbc.com/news/world-europe-25943093",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "7O-ADJ.pdf",
+  "url": "https://bea.aero/fileadmin/uploads/tx_elydbrapports/7O-ADJ.pdf",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "RAPPORT D'ETAPE A310-324 YEMENIA du 25 Juin 2011",
+  "url": "https://bea.aero/fileadmin/uploads/tx_elydbrapports/7O-ADJ-etape.pdf",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Yemen jet crashes in Indian Ocean",
+  "url": "https://news.bbc.co.uk/2/hi/africa/8125664.stm",
+  "file": "web-8.md"
+ }
+]
