@@ -7,53 +7,47 @@
   "file": "news-1.md"
  },
  {
-  "id": "S2",
+  "id": "S9",
   "kind": "wikipedia",
   "lang": "en",
-  "title": "Dhurandhar",
-  "url": "https://en.wikipedia.org/wiki/Dhurandhar",
-  "file": "wiki-en-2.txt"
+  "title": "Box office",
+  "url": "https://en.wikipedia.org/wiki/Box_office",
+  "file": "wiki-en-9.txt"
  },
  {
-  "id": "S3",
-  "kind": "web",
-  "title": "Pakistan bans all cultural exchanges with India",
-  "url": "https://www.dawn.com/news/1498886",
-  "file": "web-3.md"
+  "id": "S10",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Hollywood accounting",
+  "url": "https://en.wikipedia.org/wiki/Hollywood_accounting",
+  "file": "wiki-en-10.txt"
  },
  {
-  "id": "S4",
+  "id": "S11",
   "kind": "web",
-  "title": "Dhurandhar: New Bollywood film divides opinions in India and Pakistan",
-  "url": "https://www.bbc.com/news/articles/c0q5pygel84o",
-  "file": "web-4.md"
+  "title": "Just a moment...",
+  "url": "https://www.rogerebert.com/roger-ebert/how-your-ticket-price-is-divided",
+  "file": "web-11.md"
  },
  {
-  "id": "S5",
+  "id": "S12",
   "kind": "web",
-  "title": "Cinematic Propaganda and the Ethics of Style: Analysing \"Dhurandhar\" and the Rise of Fascist Aesthetics in Indian Cinema",
-  "url": "https://frontline.thehindu.com/columns/dhurandhar-propaganda-fascist-aesthetics-indian-cinema/article70403607.ece",
-  "file": "web-5.md"
+  "title": "How is a cinema's box office income distributed?",
+  "url": "https://stephenfollows.com/how-a-cinemas-box-office-income-is-distributed/",
+  "file": "web-12.md"
  },
  {
-  "id": "S6",
+  "id": "S13",
   "kind": "web",
-  "title": "The mood, the styling, the silence — Ranveer Singh's first look from 'Dhurandhar' sets the tone for the big...",
-  "url": "https://www.firstpost.com/entertainment/the-mood-the-styling-the-silence-ranveer-singhs-first-look-from-dhurandhar-sets-the-tone-for-the-biggest-film-of-the-year-13903564.html",
-  "file": "web-6.md"
+  "title": "Just a moment...",
+  "url": "https://findthismovie.com/how-is-box-office-revenue-split-between-studios-and-theaters/",
+  "file": "web-13.md"
  },
  {
-  "id": "S7",
+  "id": "S14",
   "kind": "web",
-  "title": "Dhurandhar: Massive public demand pushes early release of ‘Ishq Jalakar – Karvaan’",
-  "url": "https://www.bollywoodhungama.com/news/features/dhurandhar-massive-public-demand-pushes-early-release-ishq-jalakar-karvaan/",
-  "file": "web-7.md"
- },
- {
-  "id": "S8",
-  "kind": "web",
-  "title": "SCOOP: Ranveer Singh-starrer Dhurandhar to release on December 5; to CLASH with Prabhas’ horror comedy The Raja Saab",
-  "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-ranveer-singh-starrer-dhurandhar-release-december-5-clash-prabhas-horror-comedy-raja-saab/",
-  "file": "web-8.md"
+  "title": "10-K - 02/23/2026 - AMC Entertainment Holdings, Inc.",
+  "url": "https://investor.amctheatres.com/sec-filings/all-sec-filings/content/0001411579-26-000016/0001411579-26-000016.pdf",
+  "file": "web-14.md"
  }
 ]

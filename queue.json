@@ -577,6 +577,13 @@
    "topic": "Beelitz-Heilstätten",
    "status": "active",
    "added": "2026-12-22"
+  },
+  {
+   "slug": "longevity-lab--the-hallmarks-of-ageing",
+   "channel": "longevity-lab",
+   "topic": "The hallmarks of ageing",
+   "status": "active",
+   "added": "2026-12-22"
   }
  ]
 }
