@@ -288,6 +288,13 @@
    "topic": "The Trans-Siberian Railway",
    "status": "active",
    "added": "2026-12-22"
+  },
+  {
+   "slug": "islami-tareekh--arabia-before-islam",
+   "channel": "islami-tareekh",
+   "topic": "Arabia before Islam",
+   "status": "active",
+   "added": "2026-12-22"
   }
  ]
 }
