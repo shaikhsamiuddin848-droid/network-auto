@@ -50,24 +50,32 @@
    "seconds": 117
   },
   "photos": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T23:22:43.983Z",
+   "at": "2026-12-22T23:45:35.375Z",
+   "result": {
+    "photos": 140,
+    "searched": 53
+   },
+   "seconds": 1370
   },
   "renders": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "started": "2026-12-22T22:24:22.124Z",
-   "at": "2026-12-22T23:17:57.149Z",
+   "started": "2026-12-22T23:45:35.376Z",
+   "at": "2026-12-22T23:45:49.350Z",
    "result": {
     "ai": 26,
-    "real": 0,
-    "sheets": 2,
+    "real": 140,
+    "sheets": 9,
     "skipped": null
    },
-   "seconds": 3215
+   "seconds": 13
   },
   "plan": {
    "status": "waiting",
-   "at": "2026-12-22T23:17:57.137Z"
+   "at": "2026-12-22T23:45:49.351Z"
   },
   "draft": {
    "status": "todo"
@@ -112,5 +120,5 @@
    "note": "approved by Claude with the user's permission (night of 2026-12-23)"
   }
  ],
- "updated": "2026-12-22T23:17:57.149Z"
+ "updated": "2026-12-22T23:45:49.351Z"
 }

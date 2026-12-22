@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:44:04.175Z",
+ "updated": "2026-12-22T23:46:01.804Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -412,8 +412,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "done",
     "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
@@ -421,13 +421,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-22T23:45:49.351Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
    "error": null,
    "title": "تیری یاد: نوے دن میں بنی پاکستان کی پہلی فلم",
-   "updated": "2026-12-22T23:17:57.149Z",
+   "updated": "2026-12-22T23:45:49.351Z",
    "preview": null,
    "final": null
   },

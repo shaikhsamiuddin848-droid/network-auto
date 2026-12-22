@@ -1,5 +1,5 @@
 You are the picture editor for the faceless YouTube channel LOLLYWOOD TAREEKH (Urdu, engine E1 Doc-VO). Video: "تیری یاد: نوے دن میں بنی پاکستان کی پہلی فلم".
-I am attaching 2 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
 FORMAT "CINEMA HOARDING": hand-painted billboard art style; reels as chapter cards
 SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Urdu): card (فلم), timeline (سنہری دور).
 
@@ -54,6 +54,146 @@ a23 | AI STILL | two-hoardings | two giant blank cinema hoardings side by side o
 a24 | AI STILL | second-reel | a line of film cans on a shelf, the first one dusty and dented, the next ones shining, warm light | scene 14
 a25 | AI STILL | old-cinema-today | an abandoned old cinema hall with peeling paint and a torn white screen, ray of sunlight | scene 15
 a26 | AI STILL | last-frame | a single frame of blank film held up against a warm projector light, dark background | scene 15
+c001 | real | Equestrian painting of Lehna Singh Majithia riding past a walled city, possibly  | Equestrian painting of Lehna Singh Majithia riding past a walled city, possibly Lahore, beside a flowing river, by the a | ca.1830–40 | scene 2
+c002 | real | Ravi River, Lahore LRMEXPORT 320141691736613 20200528 053105171.jpg | Dawn at Ravi River in Lahore, Pakistan. The Ravi is a river crossing northwestern India and eastern Pakistan. Facts 1. I | 2020-02-02 | scene 2
+c003 | real | Dalsukh M.Pancholi.jpg | Dalsukh M.Pancholi IMPPA President time 1954 -55 | 2024-02-09 | scene 4
+c004 | real | Rental Assistance Corporation - fmr Warner Brothers film exchange - Buffalo, New | The Rental Assistance Corporation building, 470 Franklin Street, Buffalo, New York, September 2020. A work of architect  | 2020-09-24 | scene 5
+c005 | real | Harmonium MET 134286.jpg | French; Harmonium; Aerophone-Free Reed-harmonium | after 1886 | scene 8
+c006 | real | Qateel Shifai (27479739229).jpg | One of the pillars in Urdu Poetry Karim Block Graveyard - Allama Iqbal Town Lahore | 2017-12-24 | scene 8
+c007 | real | EMI studio mixer (1940s), Abbey Road Studios.jpg | EMI studio mixer (1940s) This is one of the world's oldest surviving recording mixers. It was built for Abbey Road Studi | 2009-11-25 | scene 8
+c008 | real | Lakshmi Building, Lakshmi Chowk, Lahore.JPG | This is a photo of a monument in Pakistan identified as the | 2014-09-21 | scene 9
+c009 | real | Lamb for Eid animal sacrifice in Lahore Pakistan.jpg | Lahore Punjab Pakistan 2014 | 2014-10-04 | scene 9
+c010 | real | UI 198Fo30141702140046 Nasjonal Samling. Møte i Colosseum 1944-09-05 (NTBs krigs | Rally meeting for the Norwegian fascist party Nasjonal Samling (National Union) in Colosseum cinema in Oslo 1941-09-05 ( | 2017-02-14 | scene 10
+c011 | real | Grand Uppsala interior balcony.jpg | The interior of Grand in Uppsala seen from the balcony 1936 | 1936-03-06 | scene 10
+c012 | real | Double Octuple Newspaper Press.jpg | From Webster's New Illustrated Dictionary based on the Unabridged Dictionary of Noah Webster, Revised and edited by Edwa | 2009-08-28 | scene 12
+c013 | real | Eleanor Roosevelt UDHR.jpg | Eleanor Roosevelt holding poster of the Universal Declaration of Human Rights (in English), Lake Success, New York. Nove | 2008-02-28 | scene 12
+c014 | real | IMAX cinema in Lahore.jpg | 1. CineStar is the first IMAX and one of the top 3D movie theatres in Pakistan. 2. It is based in Township, Lahore, Punj | 2019-07-23 | scene 15
+c015 | real | Red Flower Bagh-e-Jinnah Lahore pakistan.jpg | love in red | 2016-07-28 | scene 15
+c016 | real | Walled city lahore and its colors.jpg | A rickshaw parked along the road waiting for pessengers in a busy road of historical walled city ( lahore) surrounded by | 2017-03-10 | scene 2
+c017 | real | The Vina Player.jpg | The Vina Player by Amrita Sher-Gil. 1938. Lahore Museum | 1938date Q | scene 2
+c018 | real | Boating on River Ravi.jpg | Boating, Jet Ski and water sports | 2011-11-14 | scene 2
+c019 | real | PartitionCollage2.jpg | Clockwise from top left: Muslim refugees in Delhi, Sept 1947; Victims of Direct Action Day; Mountbatten visits Punjabi r | 1947 | scene 3
+c020 | real | 1864 Punjab Exhibition of Arts and Industry (interior of the building) at Lahore | 1864 Punjab Exhibition of Arts and Industry (interior of the building) at Lahore, Punjab, illustration from the Illustra | 14 May 186 | scene 5
+c021 | real | (Portrait of Claude Thornhill, Sandy Siegelstien, Willie Wechsler, and Micky Fol | Gottlieb, William P., 1917-, photographer. [Portrait of Claude Thornhill, Sandy Siegelstien, Willie Wechsler, and Micky  | 1947 | scene 5
+c022 | real | Mitchell STD (c1930s).jpg | Mitchell 35mm motion picture camera with Glendale badge no.75, model STD, claimed association with Japanese director Yas | 2023-10-08 | scene 7
+c023 | real | A radio drama studio during Finland's Continuation War, 1944.jpg | Studio 3 of the Broadcasting House on Fabianinkatu street in Helsinki. A radio drama studio during the war. In the cente | circa 1944 | scene 8
+c024 | real | Lakshmi Building, Lakshmi Chowk.JPG | This is a photo of a monument in Pakistan identified as the | 2014-09-21 | scene 9
+c025 | real | UI 198Fo30141702140045 Nasjonal Samling. Møte i Colosseum 1944-09-05 (NTBs krigs | Rally meeting for the Norwegian fascist party Nasjonal Samling (National Union) in Colosseum cinema in Oslo 1941-09-05 ( | 2017-02-14 | scene 10
+c026 | real | Photo Director Luigi Comencini examining a frame on the editing machine 1960 - T | Director Luigi Comencini examining a frame on the editing machine. | 1960date Q | scene 11
+c027 | real | Aerial view of the RAF flying boat base at Korangi Creek, near Karachi, India, J | Aerial view of the RAF flying boat base at Korangi Creek, near Karachi, India, July 1945. Aerial view of the flying boat | 1945date Q | scene 12
+c028 | real | CMH Mosque.JPG | CMH Mosque or DIV Headquarters Mosque or simply DIV Masjid is a beautiful Jamia mosque in Jhelum Cantt, Pakistan. This m | 2012-08-17 | scene 13
+c029 | real | Interior of IMAX cinema in Lahore 2.jpg | 1. CineStar is the first IMAX and one of the top 3D movie theatres in Pakistan. 2. It is based in Township, Lahore, Punj | 2019-04-26 | scene 15
+c030 | real | Bagh-e-Jinnah Lahore Pakistan.jpg | Nature-beauty in itself | 2016-07-28 | scene 15
+c031 | real | The Vina Player (cropped).jpg | The Vina Player by Amrita Sher-Gil. 1938. Lahore Museum | 1938date Q | scene 2
+c032 | real | Ravi river lahore.JPG | A view of Ravi river Lahore | scene 2
+c033 | real | Partition of India Collage.jpg | Clockwise from top left: Muslims refugees load onto trains in New Delhi, Sept 1947; Nehru, Mountbatten, and Jinnah durin | 1947 | scene 3
+c034 | real | A collection of postcards of Amritsar and Lahore. Europe, circa 1910. Comprising | A collection of postcards of Amritsar and Lahore. Europe, circa 1910. Comprising five of the Golden Temple, Amritsar; th | circa 1910 | scene 5
+c035 | real | INTERIOR HALLWAY VIEW, FACING SOUTH - Walt Disney Studios, Process Laboratory, C |  | scene 5
+c036 | real | Vintage Olympus OM-10 35mm SLR Film Camera, Made In Japan, Introduced In 1979, W | Vintage Olympus OM-10 35mm SLR Film Camera, Made In Japan, Introduced In 1979, With Electronic Control, Automatic Exposu | 2014-03-31 | scene 7
+c037 | real | Harmonium MET 134287.jpg | French; Harmonium; Aerophone-Free Reed-harmonium | after 1886 | scene 8
+c038 | real | Record Label His Master's Voice, UK, Jazz me Blues.jpg | Label der britischen Marke "His Master's Voice", zeitgenössische Lizenzpressung einer amerikanischen Originalaufnahme au | 2016-04-23 | scene 8
+c039 | real | Recording the show "Pienoisparlamentti", 1945.jpg | The first session of the radio program Pienoisparlamentti. In the studio are Minister Urho Kekkonen, Professor Alvar Wil | Taken on 7 | scene 8
+c040 | real | Minar on Eid.jpg |  | 2012-04-02 | scene 9
+c041 | real | UI 198Fo30141702140048 Nasjonal Samling. Møte i Colosseum 1944-09-05 (NTBs krigs | Rally meeting for the Norwegian fascist party Nasjonal Samling (National Union) in Colosseum cinema in Oslo 1941-09-05 ( | 2017-02-14 | scene 10
+c042 | real | Photo A female technician works at the editing machine. a vertical motion sound  | A female technician works at the editing machine: a vertical motion sound projection device used for editing the sound o | 1930date Q | scene 11
+c043 | real | Colonial Students in Great Britain- Students at the London School of Economics,  | Colonial Students in Great Britain- Students at the London School of Economics, London, England, UK, 1946 Miss M Haji, f | 1946date Q | scene 12
+c044 | real | Interior of IMAX cinema in Lahore 1.jpg | 1. CineStar is the first IMAX and one of the top 3D movie theatres in Pakistan. 2. It is based in Township, Lahore, Punj | 2019-04-28 | scene 15
+c045 | real | Bagh e Jinnah Lahore 3.jpg | This is a photo of a monument in Pakistan identified as the | 2015-05-30 | scene 15
+c046 | real | Maharaja Sher Singh & Courtiers in Naulakha Pavilion, Lahore Fort with river Rav | 'Darbar Maharaja Sher Singh' by Keher Singh [commonly spelt as 'Kehar Singh'], 1842–46. Kept in the collection of the Fa | ca.1842–46 | scene 2
+c047 | real | Millions fled across the border to the other country.jpg | A movie running in a continuous loop shows a freight train packed with desperate people on a run between India and Pakis | 1947-08-15 | scene 3
+c048 | real | INTERIOR HALLWAY VIEW, FACING EAST - Walt Disney Studios, Process Laboratory, Co |  | scene 5
+c049 | real | Vintage Yashica 35mm SLR Film Camera, Model FX-2, Made In Japan (16873299796).jp | Vintage Yashica 35mm SLR Film Camera, Model FX-2, Made In Japan | 2015-03-22 | scene 7
+c050 | real | Andy Garcia interview at Elvis Mitchell lounge at 2026 Cannes Film Festival 03.j | Andy Garcia being interviewed at Elvis Mitchell lounge at 2026 Cannes Film Festival. | 2026-05-18 | scene 7
+c051 | real | Harmonium MET 44.59 a,bslide.jpg | French; Harmonium; Aerophone-Free Reed-harmonium | after 1886 | scene 8
+c052 | real | Baradari of kamran mirza- Ravi.jpg | This is a photo of a monument in Pakistan identified as the | 2006-03-10 | scene 2
+c053 | real | Record Label His Master's Voice, Denmark, Jazz me Blues, re-recorded.jpg | Label der dänischen Marke "His Master's Voice" aus den 1950er Jahren, Überspielung von einer Originalplatte aus den früh | 2016-04-23 | scene 8
+c054 | real | Lamb for Eid @ Walled City @ Lahore (15286200350).jpg | Lamb for Eid @ Walled City @ Lahore | 2014-10-04 | scene 9
+c055 | real | UI 198Fo30141702140047 Nasjonal Samling. Møte i Colosseum 1944-09-05 (NTBs krigs | Rally meeting for the Norwegian fascist party Nasjonal Samling (National Union) in Colosseum cinema in Oslo 1941-09-05 ( | 2017-02-14 | scene 10
+c056 | real | Moviola Steenbeck, flatbed editing machine.png | Moviola Steenbeck, flatbed editing machine | Mar 20, 20 | scene 11
+c057 | real | Interior of IMAX cinema in Lahore.jpg | 1. CineStar is the first IMAX and one of the top 3D movie theatres in Pakistan. 2. It is based in Township, Lahore, Punj | 2019-07-21 | scene 15
+c058 | real | Caryota Mitis tree in Bagh-e-Jinnah, Lahore.jpg | Tree in Bagh-e-Jinnah, Lahore | 2014-10-17 | scene 15
+c059 | real | A street inside slum of Lahore Pakistan.jpg | sebastian smith 18A st marys grove london | 12 March 2 | scene 2
+c060 | real | Young Man with Apples.jpg | Young man with Apples by Amrita Sher-Gil, a portrait of her friend Boris Taslitzky exhibited in 1934 at the Salon des Tu | 1932date Q | scene 2
+c061 | real | Lahore Fort Old Building.JPG | This is a photo of a monument in Pakistan identified as the | 2014-01-03 | scene 5
+c062 | real | OFFICE SPACE INTERIOR VIEW, FACING NORTHWEST - Walt Disney Studios, Process Labo |  | scene 5
+c063 | real | Vintage Zeiss Ikon Contaflex Super 35mm Leaf Shuttered SLR Film Camera, Made In  | Vintage Zeiss Ikon Contraflex Super 35mm Leaf Shuttered SLR Film Camera, Made In Germany, Circa 1959 | 2015-09-08 | scene 7
+c064 | real | Ron Howard interview at Elvis Mitchell lounge at 2026 Cannes Film Festival 01.jp | Ron Howard being interviewed at Elvis Mitchell lounge at 2026 Cannes Film Festival. | 2026-05-18 | scene 7
+c065 | real | Harmonium MET 134306.jpg | French; Harmonium; Aerophone-Free Reed-harmonium | after 1886 | scene 8
+c066 | real | Camel for Eid @ Walled City @ Lahore (15472559502).jpg | Camel for Eid @ Walled City @ Lahore | 2014-10-04 | scene 9
+c067 | real | Moviola Steenbeck, flatbed editing machine close-up.jpg | Moviola Steenbeck, flatbed editing machine | Mar 21, 20 | scene 11
+c068 | real | Interior of IMAX cinema in Lahore 3.jpg | 1. CineStar is the first IMAX and one of the top 3D movie theatres in Pakistan. 2. It is based in Township, Lahore, Punj | 2019-07-22 | scene 15
+c069 | real | Bagh e Jinnah Lahore 1.jpg | This is a photo of a monument in Pakistan identified as the | 2015-05-30 | scene 15
+c070 | real | INTERIOR STAIRWELL AND RAIL DETAIL, FACING SOUTHEAST - Walt Disney Studios, Proc |  | scene 5
+c071 | real | Vintage Voigtlander Vitomatic IIb 35mm Rangefinder Film Camera, Voigtlander Colo | Vintage Voigtlander Vitomatic IIb 35mm Rangefinder Film Camera, Voigtlander Color-Skopar 1:2.8/50mm Lens, Circa 1960s | 2015-07-31 | scene 7
+c072 | real | Andy Garcia interview at Elvis Mitchell lounge at 2026 Cannes Film Festival 02.j | Andy Garcia being interviewed at Elvis Mitchell lounge at 2026 Cannes Film Festival. | 2026-05-18 | scene 7
+c073 | real | His Master's Voice (red trans) ubt 24.jpeg | unusual gramophone records / red vinyl / single / His Master's Voice | 2005-06-11 | scene 8
+c074 | real | Goats for Eid @ Walled City @ Lahore (15286264438).jpg | Goats for Eid @ Walled City @ Lahore | 2014-10-04 | scene 9
+c075 | real | Moviola - 35mm Film Editing Machine - Kolkata 2012-10-09 1577.JPG | 35 mm cine editing machine. | 2012-10-09 | scene 11
+c076 | real | Neelam Cinema Chowk 3.jpg | Neelam Cinema Chowk | 2021-11-27 | scene 15
+c077 | real | Bagh e Jinnah Lahore 2.jpg | This is a photo of a monument in Pakistan identified as the | 2015-05-30 | scene 15
+c078 | real | Ravi Lahore LRM.jpg | Ravi River , Lahore , Punjab , Pakistan | 2017-03-08 | scene 2
+c079 | real | OVER-ALL EXTERIOR SITE VIEW, FACING SOUTHWEST - Walt Disney Studios, Process Lab |  | scene 5
+c080 | real | Vintage Mamiya-Sekor Auto XTL 35mm SLR Camera, Made In Japan, Circa 1971 (135449 | Vintage Mamiya/Sekor Auto XTL 35mm SLR Camera, Made In Japan, Circa 1971 | 2014-03-31 | scene 7
+c081 | real | Ron Howard interview at Elvis Mitchell lounge at 2026 Cannes Film Festival 02.jp | Ron Howard being interviewed at Elvis Mitchell lounge at 2026 Cannes Film Festival. | 2026-05-18 | scene 7
+c082 | real | His Master´s Voice (2186461778).jpg | "La voz de su amo" emitiendo el sonido de "El agua del avellano." (¿ein?) | 2008-01-06 | scene 8
+c083 | real | Camel for Eid @ Walled City @ Lahore (15472900665).jpg | Camel for Eid @ Walled City @ Lahore | 2014-10-04 | scene 9
+c084 | real | Moviola - 35mm Film Editing Machine - Kolkata 2012-10-09 1575.JPG | 35 mm cine editing machine. | 2012-10-09 | scene 11
+c085 | real | Neelam Cinema Chowk 4.jpg | Neelam Cinema Chowk | 2021-11-27 | scene 15
+c086 | real | A May morning in Bagh e Jinnah, Lahore.jpg | A May morning in Bagh e Jinnah, Lahore | 2017-05-29 | scene 15
+c087 | real | Map of Lahore district of Punjab Province, British India, published in 'The Panj | Map of Lahore district of Punjab Province, British India, published in 'The Panjab, North-West Frontier Province and Kas | 1916 | scene 2
+c088 | real | PRODUCTION ROOM -2 INTERIOR VIEW, FACING WEST - Walt Disney Studios, Process Lab |  | scene 5
+c089 | real | Vintage Canon T50 35mm SLR Film Camera, Made In Japan, Official 35mm Camera Of T | Vintage Canon T50 35mm SLR Film Camera, Made In Japan, Official 35mm Camera Of The 1984 Olympic Games | 2015-01-29 | scene 7
+c090 | real | Andy Garcia interview at Elvis Mitchell lounge at 2026 Cannes Film Festival 04.j | Andy Garcia being interviewed at Elvis Mitchell lounge at 2026 Cannes Film Festival. | 2026-05-18 | scene 7
+c091 | real | Camel for Eid @ Walled City @ Lahore (15286337857).jpg | Camel for Eid @ Walled City @ Lahore | 2014-10-04 | scene 9
+c092 | real | Moviola - 35mm Film Editing Machine - Kolkata 2012-10-09 1580.JPG | 35 mm cine editing machine. | 2012-10-09 | scene 11
+c093 | real | Neelam Cinema Chowk 1.jpg | Neelam Cinema Chowk | 2021-11-27 | scene 15
+c094 | real | Diospyros - Bagh-e-Jinnah.jpg | Tree in Bagh-e-Jinnah, Lahore | 2014-10-17 | scene 15
+c095 | real | View from minaret at Tomb of Jahangir. Cyan color of River Ravi is visible on ea | This is a photo of a monument in Pakistan identified as the | 2018-09-14 | scene 2
+c096 | real | PRODUCTION ROOM -1 INTERIOR VIEW, FACING NORTHEAST - Walt Disney Studios, Proces |  | scene 5
+c097 | real | Vintage Walz Envoy 35, A 35mm Rangefinder Camera By The Japanese Company Walz, C | Vintage Walz Envoy 35, A 35mm Rangefinder Camera By The Japanese Company Walz, Circa Late 1950s | 2014-03-30 | scene 7
+c098 | real | Andy Garcia interview at Elvis Mitchell lounge at 2026 Cannes Film Festival 01.j | Andy Garcia being interviewed at Elvis Mitchell lounge at 2026 Cannes Film Festival. | 2026-05-18 | scene 7
+c099 | real | Cow for Eid sacrifice @ Walled City @ Lahore (15285863389).jpg | Cow for Eid sacrifice @ Walled City @ Lahore | 2014-10-04 | scene 9
+c100 | real | Moviola - 16mm Cine Editing Machine - Kolkata 2012-09-27 1291.JPG | Cinematographic artifact that used in Kolkata. | 2012-09-27 | scene 11
+c101 | real | Neelam Cinema Chowk 5.jpg | Neelam Cinema Chowk | 2021-11-27 | scene 15
+c102 | real | Bignoniaceae Bagh-e-Jinnah.jpg | Tree in Bagh-e-Jinnah, Lahore | 2014-10-17 | scene 15
+c103 | real | Baradari of Kamran Mirzai amidst the clouds.jpg | This is a photo of a monument in Pakistan identified as the | 2006-02-15 | scene 2
+c104 | real | Opening of the 1864 Punjab Exhibition of Arts and Industry at Lahore, Punjab, il | Opening of the 1864 Punjab Exhibition of Arts and Industry at Lahore, Punjab, illustration from the Illustrated London N | 14 May 186 | scene 5
+c105 | real | OVER-ALL AERIAL SITE VIEW, FACING NORTHEAST - Walt Disney Studios, Process Labor |  | scene 5
+c106 | real | Vintage Canon T50 35mm SLR Film Camera, Made In Japan, Official 35mm Camera Of T | Vintage Canon T50 35mm SLR Film Camera, Made In Japan, Official 35mm Camera Of The 1984 Olympic Games | 2015-01-29 | scene 7
+c107 | real | 1960 Ray Culley in front of 35mm Mitchell camera 1.png | Ray Culley, film director, on set 1960 | 2025-10-28 | scene 7
+c108 | real | Moviola - 35mm Film Editing Machine - Kolkata 2012-10-09 1579.JPG | 35 mm cine editing machine. | 2012-10-09 | scene 11
+c109 | real | Neelam Cinema Chowk 2.jpg | Neelam Cinema Chowk | 2021-11-27 | scene 15
+c110 | real | Terminalia arjuna - Bagh-e-Jinnah.jpg | Tree in Bagh-e-Jinnah, Lahore | 2014-10-17 | scene 15
+c111 | real | PRODUCTION ROOM -1 INTERIOR VIEW, FACING SOUTHWEST - Walt Disney Studios, Proces |  | scene 5
+c112 | real | Vintage Kodak Signet 35 Rangefinder 35mm Film Camera, Circa 1950s (20754453074). | Vintage Kodak Signet 35 Rangefinder 35mm Film Camera, Circa 1950s | 2015-09-12 | scene 7
+c113 | real | Moviola - 35mm Cine Editing Machine - Kolkata 2012-09-27 1239.JPG | Cinematographic artifact that used in Kolkata. | 2012-09-27 | scene 11
+c114 | real | Butea monosperma Bagh-e-Jinnah.jpg | Flame-of-the-forest tree in full foliage, photographed in mid-October at Bagh-e-Jinnah, Lahore, Pakistan | 2014-10-17 | scene 15
+c115 | real | PRODUCTION ROOM -4 INTERIOR VIEW, FACING NORTHEAST - Walt Disney Studios, Proces |  | scene 5
+c116 | real | Vintage Fujica ST-701 35mm SLR Film Camera, Circa 1971 (13523328244).jpg | Vintage Fujica ST-701 35mm SLR Film Camera, Circa 1971 | 2014-03-30 | scene 7
+c117 | real | Moviola - 35mm Cine Editing Machine - Kolkata 2012-09-27 1246.JPG | Cinematographic artifact that used in Kolkata. | 2012-09-27 | scene 11
+c118 | real | Alstonia scholaris - Bagh-e-Jinnah.jpg | Tress in Bagh-e-Jinnah, Lahore | 2014-10-17 | scene 15
+c119 | real | INTERIOR DOOR AND VAULT ROOM DETAIL, FACING SOUTHEAST - Walt Disney Studios, Pro |  | scene 5
+c120 | real | Vintage Olympus OM-2n 35mm SLR Film Camera, Made In Japan (13472273944).jpg | Vintage Olympus OM-2n 35mm SLR Film Camera, Made In Japan | 2014-03-28 | scene 7
+c121 | real | Film party in the bush, in a bushfire, ca. 1925 (original envelope marked "Mr Ma | Film party in the bush, in a bushfire, from Sam Hood - miscellaneous photographs, ca. 1900-1930, by Sam Hood, State Libr | circa 1925 | scene 7
+c122 | real | Moviola - 35mm Cine Editing Machine - Kolkata 2012-09-27 1243.JPG | Cinematographic artifact that used in Kolkata. | 2012-09-27 | scene 11
+c123 | real | Cactus in bloom Bagh-e-Jinnah.jpg | a plant at Bagh-e-Jinnah.Lahore. | scene 15
+c124 | real | PRODUCTION ROOM -4 INTERIOR VIEW, FACING SOUTHWEST - Walt Disney Studios, Proces |  | scene 5
+c125 | real | Vintage Vredeborch Felicetta 35mm Film Viewfinder Camera, Made In Germany, Circa | Vintage Vredeborch Felicetta 35mm Film Viewfinder Camera, Made In Germany, Circa 1965 | 2014-03-27 | scene 7
+c126 | real | Moviola - 16mm Cine Editing Machine - Kolkata 2012-09-27 1289.JPG | Cinematographic artifact that used in Kolkata. | 2012-09-27 | scene 11
+c127 | real | JINNAH BAGH LAHORE PAKISTAN.jpg | SUNDAY MORNING IN CITY PARK WITH GREAT DELIGHT | 2017-01-15 | scene 15
+c128 | real | PRODUCTION ROOM -3 INTERIOR VIEW, FACING NORTHEAST - Walt Disney Studios, Proces |  | scene 5
+c129 | real | Vintage Yashica TL-E 35mm SLR Film Film Camera With Mamiya Sekor 35mm f2.8 Lens, | Auction Item 147 - To be auctioned by Cledis Estes Auctions II in Medina, Ohio. | 2017-07-19 | scene 7
+c130 | real | Moviola - 35mm Cine Editing Machine - Kolkata 2012-09-27 1240.JPG | Cinematographic artifact that used in Kolkata. | 2012-09-27 | scene 11
+c131 | real | Quaid e Azam Library , Lahore, Pakistan.jpg | Quaid e Azam Library in Bagh e Jinnah , Lahore. The beautiful stately white building against orange roses | 2017-05-29 | scene 15
+c132 | real | PRODUCTION ROOM -4 (EMPTY) INTERIOR VIEW, FACING NORTHEAST - Walt Disney Studios |  | scene 5
+c133 | real | Vintage Hanimex 35mm SLR Film Camera, Model 35-SL, Made In Japan (13541527895).j | Vintage Hanimex 35mm SLR Film Camera, Model 35-SL, Made In Japan | 2014-03-30 | scene 7
+c134 | real | Moviola - 35mm Cine Editing Machine - Kolkata 2012-09-27 1244.JPG | Cinematographic artifact that used in Kolkata. | 2012-09-27 | scene 11
+c135 | real | Sterculiaceae - Bagh-e-Jinnah.jpg | Tree in Bagh-e-Jinnah garden park in Lahore, Pakistan | 2014-10-17 | scene 15
+c136 | real | OVER-ALL AERIAL SITE VIEW, FACING NORTHWEST - Walt Disney Studios, Process Labor |  | scene 5
+c137 | real | Vintage Sears KSX 35mm SLR Film Camera, Made In Japan (A Rebadged Ricoh) (135816 | Vintage Sears KSX 35mm SLR Film Camera, Made In Japan (A Rebadged Ricoh) | 2014-04-01 | scene 7
+c138 | real | Moviola - 35mm Cine Editing Machine - Kolkata 2012-09-27 1242.JPG | Cinematographic artifact that used in Kolkata. | 2012-09-27 | scene 11
+c139 | real | Ceiba - Bagh-e-Jinnah.jpg | Tree in Bagh-e-Jinnah garden park in Lahore, Pakistan | 2014-10-17 | scene 15
+c140 | real | Vintage Exakta 35mm SLR Film Camera, Model EDX 3, Made In Japan (15958319152).jp | Vintage Exakta 35mm SLR Film Camera, Model EDX 3, Made In Japan | 2014-12-05 | scene 7
 
 ========== NARRATION (start time in seconds | sentence) ==========
 SCENE 01 (length 33.5s)
