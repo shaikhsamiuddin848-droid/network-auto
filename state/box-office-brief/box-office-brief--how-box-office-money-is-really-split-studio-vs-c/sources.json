@@ -1,12 +1,5 @@
 [
  {
-  "id": "S1",
-  "kind": "news",
-  "title": "GTA VI Biggest Entertainment Launch: $3.79B Explained - shattered.io (22 Dec 2026)",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUm1JRk1LUDlCdmJLZWx5LWFkb3dDbmhEMTJqRmVNb2tzMklaYWViZkZwZHN4Mmw1aFgyTmRLNWszRGVYYUhIWWo5TTlHNk9GY2ZzOUxlem9ZbHhYZmY5eGYzSU1naHF0bzV6dXh0ZlNyS3J1OFprOGkxTXpzVl8tbUdNS2NldHFLODdTaGtMMGxQMzBXeU5DX2Q0NTA?oc=5",
-  "file": "news-1.md"
- },
- {
   "id": "S9",
   "kind": "wikipedia",
   "lang": "en",
@@ -42,5 +35,12 @@
   "title": "EX-99.1",
   "url": "https://ir.cinemark.com/sec-filings/all-sec-filings/content/0001193125-26-056010/cnk-ex99_1.htm",
   "file": "web-15.md"
+ },
+ {
+  "id": "S16",
+  "kind": "web",
+  "title": "Directed%20by%20Hollywood%20Edited%20by%20China.pdf",
+  "url": "https://www.uscc.gov/sites/default/files/Research/Directed%20by%20Hollywood%20Edited%20by%20China.pdf",
+  "file": "web-16.md"
  }
 ]
