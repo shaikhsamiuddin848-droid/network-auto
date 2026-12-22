@@ -1,0 +1,48 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Olmecs",
+  "url": "https://en.wikipedia.org/wiki/Olmecs",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "es",
+  "title": "Cultura olmeca",
+  "url": "https://es.wikipedia.org/wiki/Cultura_olmeca",
+  "file": "wiki-es-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Olmec religion",
+  "url": "https://en.wikipedia.org/wiki/Olmec_religion",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Olmec colossal heads",
+  "url": "https://en.wikipedia.org/wiki/Olmec_colossal_heads",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Summer Institute in Materials Science and Material Culture",
+  "url": "http://web.mit.edu/org/m/materialculture/www/rubberprocessing.html",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "West Valley City, UT",
+  "url": "http://www.wvc-ut.gov/index.aspx?NID=1256",
+  "file": "web-6.md"
+ }
+]
