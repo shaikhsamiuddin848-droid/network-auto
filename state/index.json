@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:26:48.338Z",
+ "updated": "2026-12-22T21:28:17.597Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -83,8 +83,8 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "todo",
-    "renders": "running",
-    "plan": "todo",
+    "renders": "todo",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
@@ -97,7 +97,7 @@
    "who": "auto",
    "error": null,
    "title": "300 रुपये का टिकट: ग्रॉस, नेट और शेयर का पूरा हिसाब",
-   "updated": "2026-12-22T19:52:27.253Z",
+   "updated": "2026-12-22T21:26:56.558Z",
    "preview": null,
    "final": null
   },
@@ -1135,8 +1135,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -1147,13 +1147,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T18:39:53.248Z",
-   "stage": "factcheck",
+   "since": "2026-12-22T21:28:02.377Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T18:39:53.248Z",
+   "title": "Titanic: How the Water Moved, Minute by Minute",
+   "updated": "2026-12-22T21:28:02.377Z",
    "preview": null,
    "final": null
   },

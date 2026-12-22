@@ -1,0 +1,188 @@
+You are the picture editor for the faceless YouTube channel BOX OFFICE DESI (Hindi, engine E8 Fast-News). Video: "300 रुपये का टिकट: ग्रॉस, नेट और शेयर का पूरा हिसाब".
+I am attaching 1 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "HOUSEFULL BOARD": cinema ticket-window board; day-wise collection; HIT/FLOP stamp
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Hindi): bars (कलेक्शन), stamp (HIT / FLOP), counter (दिन).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 30% of the running time must be REAL material (cNNN). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 4–6 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Hindi):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: neolith, realizer, gocart, suavestandpipe.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Hindi that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+a01 | AI STILL | ticket-window-board | an old cinema ticket window with a blank glowing collection board above it, empty foyer, deep red and amber evening ligh | scene 1
+a02 | AI STILL | two-stacks-of-cash | two unequal stacks of rupee-coloured banknotes on a red velvet counter, plain background, warm spotlight | scene 1
+a03 | AI STILL | single-ticket-counter | one blank paper cinema ticket lying on a worn brass ticket counter, macro view, warm amber light | scene 2
+a04 | AI STILL | ticket-roll-river | a long roll of blank cinema tickets unspooling across an empty foyer floor, low angle, golden light | scene 2
+a05 | AI STILL | ticket-torn-corner | a blank cinema ticket with one small corner torn away and lying beside it, dark red table, hard side light | scene 3
+a06 | AI STILL | tax-slice-coins | a tall pile of coins with a thin slice separated from it, dark background, single amber lamp | scene 3
+a07 | AI STILL | old-single-screen-hall | an ageing single-screen cinema facade in an unnamed small Indian town with a blank marquee, empty street, dusk light | scene 4
+a08 | AI STILL | coins-split-two-bowls | coins divided between two brass bowls on a cinema ticket counter, top view, warm lamp light | scene 5
+a09 | AI STILL | projector-beam-empty-hall | a projector beam crossing an empty cinema auditorium with red seats, dust in the air, cinematic light | scene 5
+a10 | AI STILL | four-shrinking-stacks | four stacks of coins in a row, each one shorter than the last, red velvet surface, amber spotlight | scene 6
+a11 | AI STILL | closed-booking-window | a closed ticket window with its shutter half down in a modern multiplex lobby, empty hall, cool night light | scene 7
+a12 | AI STILL | contract-on-counter | a blank contract sheet and a pen on a ticket counter beside a roll of blank tickets, night, desk lamp | scene 8
+a13 | AI STILL | rubber-stamp-desk | a large wooden rubber stamp and a red ink pad on a blank ledger, close view, moody warm light | scene 9
+a14 | AI STILL | empty-seats-rows | endless rows of empty red cinema seats seen from above, one seat lit by a spotlight, dark hall | scene 10
+a15 | AI STILL | blank-marquee-night | a cinema marquee with blank glowing panels at night after rain, empty road, red and gold reflections | scene 11
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 43.1s)
+  0.58  सत्रह दिसंबर दो हज़ार छब्बीस को अवेंजर्स डूम्सडे भारत में रिलीज़ हुई
+  5.94  और पहले ही दिन के दो आंकड़े सामने आए। एक सौ पचपन करोड़ पचहत्तर लाख
+  11.22  और एक सौ इकतीस करोड़ पचास लाख । फ़िल्म वही, दिन वही, टिकट भी वही
+  16.59  और ट्रैकिंग वेबसाइट सैक्निल के हिसाब से
+  19.43  दोनों आंकड़े सही हैं। पहला ग्रॉस है, दूसरा नेट।
+  23.51  बीच के चौबीस करोड़ पच्चीस लाख रुपये कहाँ गए?
+  26.91  और एक तीसरा नंबर भी है, जो पोस्टर पर शायद ही दिखता है। शेयर
+  31.94  हिट और फ्लॉप की बहस अक्सर इन्हीं तीन नंबरों को आपस में मिला देने से शुरू होती है,
+  37.45  तो टिकट खिड़की पर चलते हैं और तीन सौ रुपये के एक टिकट का पीछा करते हैं।
+SCENE 02 (chapter card: ग्रॉस) (length 40.1s)
+  0.43  बोर्ड पर पहला नंबर है ग्रॉस।
+  3.14  दर्शक ने टिकट के लिए जितना पैसा दिया,
+  5.78  टैक्स समेत वह ग्रॉस है।
+  7.91  आपने तीन सौ रुपये का टिकट लिया तो ग्रॉस में पूरे तीन सौ जुड़ गए।
+  12.34  हर शो, हर स्क्रीन और हर दिन के टिकट जोड़ दीजिए तो भारत का ग्रॉस बन जाता है।
+  18.07  विदेश का ग्रॉस मिला दें तो वर्ल्डवाइड आंकड़ा। लेकिन इसमें क्या नहीं आता?
+  23.22  बुकिंग ऐप की कन्वीनियंस फीस को ट्रेड के आंकड़े आमतौर पर बाहर रखते हैं
+  28.48  और पॉपकॉर्न की बिक्री, बॉक्स ऑफिस है ही नहीं।
+  32.02  ग्रॉस सबसे बड़ा दिखने वाला नंबर है,
+  34.75  इसलिए सैकल के मुताबिक प्रोड्यूसर पोस्टर पर इसी को पसंद करते हैं।
+SCENE 03 (chapter card: नेट) (length 46.5s)
+  0.42  अब दूसरा नंबर नेट
+  2.72  नेट यानी ग्रॉस में से टैक्स घटाने के बाद बचा पैसा
+  7.31  सौ रुपये से ऊपर के सिनेमा टिकट पर अठारह प्रतिशत जीएसटी लगता है
+  12.73  यह टैक्स तीन सौ रुपये के अंदर ही शामिल है
+  15.94  इसलिए हिसाब ऐसे बैठता है करीब छियालीस रुपये सरकार के
+  20.65  और करीब दो सौ चौवन रुपये नेट
+  23.18  यही वजह है कि डूम्सडे के पहले दिन का ग्रॉस
+  26.33  चार सौ पचासी करोड़ पचहत्तर लाख था
+  29.13  और नेट एक सौ इकतीस करोड़ पचास लाख
+  32.24  यह फर्क न थिएटर का किराया है न किसी का मुनाफा
+  36.32  यह टैक्स है भारत का फिल्म ट्रेड रैंकिंग नेट से ही बनाता है
+  41.04  क्योंकि सिनेमाघर और डिस्ट्रीब्यूटर के बीच बंटवारा इसी रकम का होता है
+SCENE 04 (length 47.9s)
+  0.42  टैक्स की दर हमेशा एक जैसी नहीं रही।
+  3.10  जुलाई दो हजार सत्रह से पहले हर राज्य अपना मनोरंजन टैक्स लगाता था।
+  8.60  सैकनेल्क के आंकड़ों में दो हजार चौदह की फिल्म पीके का करीब तीस प्रतिशत ग्रॉस टैक्स में गया,
+  14.96  जबकि दो हजार तेईस की जवान का करीब सोलह प्रतिशत।
+  18.82  यानी पुरानी और नई फिल्म का नेट बराबर हो
+  21.86  तो पुरानी फिल्म को ज़्यादा टिकट का पैसा जुटाना पड़ा था।
+  25.60  बाईस सितंबर दो हजार पच्चीस से सौ रुपये तक के टिकट पर
+  29.98  जीएसटी बारह से घटकर पाँच प्रतिशत हो गया,
+  33.30  लेकिन उससे महंगे टिकट पर अठारह प्रतिशत ही रहा।
+  37.06  और तमिलनाडु और केरल जैसे राज्यों में जीएसटी के ऊपर स्थानीय टैक्स भी आया,
+  42.81  इसलिए नेट निकालने का एक ही फॉर्मूला हर शहर पर ठीक नहीं बैठता।
+SCENE 05 (chapter card: शेयर) (length 42.9s)
+  0.43  अब तीसरा नंबर,
+  1.86  जिसे सबसे ज़्यादा गलत समझा जाता है।
+  4.89  शेयर वह पैसा नहीं है जो थिएटर अपने पास रखता है।
+  8.91  शेयर नेट का वह हिस्सा है जो सिनेमाघर अपना हिस्सा काटकर डिस्ट्रीब्यूटर को लौटाता है।
+  15.12  हमारे टिकट में नेट करीब दो सौ चौवन रुपये था।
+  18.71  सैकनेल्क की मिसाल में पहले हफ्ते का शेयर साढ़े बावन प्रतिशत है,
+  23.67  तो करीब एक सौ तैंतीस रुपये डिस्ट्रीब्यूटर को
+  26.80  और करीब एक सौ इक्कीस रुपये सिनेमाघर को।
+  29.82  यानी तीन सौ के टिकट में से आधे से भी कम पैसा फिल्म की तरफ लौटा।
+  34.62  और अभी प्रोड्यूसर की बारी आई भी नहीं है। उसे कितना मिलेगा,
+  39.01  यह डिस्ट्रीब्यूटर के साथ हुए सौदे पर टिका है।
+SCENE 06 (length 43.6s)
+  0.36  शेयर हर हफ्ते बदलता है।
+  2.66  दो हज़ार नौ में हिंदी फिल्मों के प्रोड्यूसर और मल्टीप्लेक्स के बीच करीब दो महीने टकराव चला
+  8.99  और नई फिल्में मल्टीप्लेक्स में नहीं लगी।
+  11.83  समझौते में डिस्ट्रीब्यूटर का हिस्सा तय हुआ।
+  14.98  पहले हफ्ते नेट का फिप्टास प्रतिशत,
+  17.60  दूसरे में साढ़े बालीस, तीसरे में साढ़े सैंतीस
+  21.39  और चौथे हफ्ते से तीस प्रतिशत। वजह सीधी है।
+  25.15  शुरुआत में भीड़ सबसे ज़्यादा होती है तो डिस्ट्रीब्यूटर बड़ा हिस्सा लेता है।
+  30.11  भीड़ घटती है
+  31.40  तो स्क्रीन चलाए रखने के बदले सिनेमाघर का हिस्सा बढ़ता है। ये दरें कानून नहीं हैं,
+  37.04  मोल भाव से तय होती हैं
+  38.75  और कई सिंगल स्क्रीन तो प्रतिशत की जगह तय किराए पर चलते रहे हैं।
+SCENE 07 (chapter card: रामायण का झगड़ा) (length 45.8s)
+  0.51  यही मोलभाव अक्टूबर दो हज़ार छब्बीस में खबर बन गया।
+  5.13  बीस अक्टूबर को रामायण
+  7.05  पार्ट वन की एडवांस बुकिंग देश भर में खुलनी थी,
+  10.98  लेकिन उस सुबह तक गिने चुने सिनेमाघरों ने ही टिकट बेचना शुरू किया।
+  15.64  सैकनल के मुताबिक, डिस्ट्रीब्यूटर पहले हफ्ते साठ,
+  19.08  दूसरे में पचास और तीसरे में चालीस प्रतिशत मांग रहे थे।
+  23.30  बड़ी हिंदी फिल्मों की आम शर्तें साढ़े बावन,
+  26.38  साढ़े पैंतालीस और साढ़े सैंतीस प्रतिशत बताई गईं।
+  29.93  पिंकविला के एक लेख में दूसरे प्रस्तावों का भी जिक्र था,
+  33.58  जैसे पहले ग्यारह दिन पनसापन प्रतिशत। बाद में बुकिंग खुल गई
+  38.42  और फिल्म पांच नवंबर को रिलीज़ हुई।
+  40.91  आखिरी शर्तें क्या रहीं, यह किसी पक्ष ने सार्वजनिक नहीं किया।
+SCENE 08 (length 47.4s)
+  0.41  कुछ प्रतिशत पर इतनी लड़ाई क्यों?
+  2.98  सैक नेल्क ने यही हिसाब धुरंधर दा
+  6.00  रिवेन्स के हिंदी वर्जन पर लगाकर देखा।
+  8.98  बोर्ड पर हफ्ते के नेट आंकड़े देखिए:
+  11.54  पहला हफ्ता प्रीव्यू समेत पाँच सौ नब्बे करोड़,
+  15.32  दूसरा दो सौ बहत्तर करोड़,
+  17.61  तीसरा करीब एक सौ पंद्रह करोड़ और उसके बाद करीब एक सौ चार करोड़।
+  23.10  आम शर्तों पर डिस्ट्रिब्यूटर का शेयर करीब पाँच सौ छः करोड़ बैठता है,
+  27.65  रामायण वाली माँग पर वही शेयर करीब पाँच सौ सेसठ करोड़ हो जाता,
+  32.17  फर्क करीब साठ करोड़ तिहत्तर लाख। ध्यान रहे,
+  36.15  यह एक अनुमान है,
+  37.85  असली भुगतान का आंकड़ा नहीं,
+  40.09  क्योंकि हर सिनेमाघर की शर्तें अलग होती हैं।
+  43.36  लेकिन इससे समझ आता है कि दाम कितना बड़ा था।
+SCENE 09 (chapter card: हिट या फ्लॉप) (length 45.8s)
+  0.34  तो हिट या फ्लॉप की मुहर किस नंबर पर लगती है,
+  3.77  सिर्फ बड़े कलेक्शन पर नहीं?
+  5.94  सवाल यह है कि जिन लोगों ने पैसा लगाया,
+  8.89  उनका पैसा लौटा या नहीं।
+  10.85  सैकनेल के रिकॉर्ड में आदिपुरुष का भारत नेट दो सौ अट्ठासी करोड़ था,
+  15.46  लेकिन बजट पाँच सौ करोड़,
+  17.46  इसलिए मुहर लगी फ्लॉप की। बॉर्डर टू का नेट थ्रीस ट्वेंटी नाइन करोड़ था
+  22.67  और बजट एक सौ पचहत्तर करोड़,
+  24.98  तो मुहर सुपर हिट की।
+  26.83  मलयालम फिल्म बेथलेहम कुडुम्बा यूनिट ने एक सौ पैंसठ करोड़ नेट कमाया। इन दोनों से कम
+  33.21  पर बजट था सिर्फ पच्चीस करोड़ और वह ऑल टाइम ब्लॉकबस्टर कहलाई।
+  38.02  और थिएटर के बाहर ओटीटी, टीवी और म्यूजिक के सौदे अलग होते हैं,
+  42.97  जो बॉक्स ऑफिस में दिखते ही नहीं।
+SCENE 10 (length 46.6s)
+  0.41  आपके लिए इसका मतलब क्या है?
+  2.42  अगली बार कोई आंकड़ा दिखे तो चार सवाल पूछिए:
+  6.26  ये ग्रॉस है या नेट,
+  8.13  सिर्फ भारत का है या वर्ल्ड वाइड,
+  10.57  इसमें प्रीव्यू जुड़े हैं या नहीं,
+  12.66  और आंकड़ा दे कौन रहा है,
+  14.57  प्रोड्यूसर या ट्रैकर?
+  16.23  डूम्सडे की ही मिसाल लीजिए। सैकनिल्क ने उसके चार दिन का भारत ग्रॉस
+  21.13  चार सौ छब्बीस करोड़ पच्चीस लाख बताया और थ्री डी चार्ज हटाकर
+  25.67  एक ही वीकेंड,
+  26.96  फिर दो आंकड़े। याद रखिए,
+  29.74  भारत में बॉक्स ऑफिस के ऑडिट किए हुए आंकड़े छापने वाली
+  33.68  कोई एक सरकारी संस्था नहीं है;
+  36.08  ये ट्रेड के अनुमान हैं। और अगर जानना हो
+  39.38  कि कितने लोग फिल्म देखने गए,
+  41.52  तो पैसा नहीं,
+  42.78  फुटफॉल देखिए,
+  44.15  यानी बिके हुए टिकट।
+SCENE 11 (chapter card: आगे क्या) (length 29.9s)
+  0.42  तो अगली बार जब किसी बड़ी फिल्म के पहले दिन का नंबर आए,
+  4.00  चाहे वह शाहरुख खान की King हो या कोई और,
+  6.98  तो पहले देखिए कि वह ग्रॉस है या नेट।
+  9.84  और यह भी कि बड़ी फिल्मों का शेयर आगे भी हर हफ्ते की पुरानी सीढ़ी से तय होता है
+  15.27  या नई शर्तों से। ग्रॉस बताता है दर्शक ने कितना दिया,
+  19.82  नेट बताता है बंटने को कितना बचा
+  22.55  और शेयर बताता है फिल्म की तरफ कितना लौटा। बॉक्स ऑफिस देसी
+  27.17  हर नंबर के पीछे का हिसाब।

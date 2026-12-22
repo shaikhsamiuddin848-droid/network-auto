@@ -1,0 +1,17 @@
+# Script + fact check: deep-hull--titanic-the-flooding-sequence (Claude, 2026-12-22)
+
+- S2 (Wikipedia, Sinking of the Titanic; the full 60,000-character research copy was read, because the packet cuts it at 00:15): 23:39 sighting, 23:40 impact, 02:20 sinking; 22 knots / 25 mph; seven ice warnings; bell three times and "Iceberg, right ahead!"; up to 30 s for the tiller; six seconds of contact; "a thousand marbles"; Hesketh and Barrett hit by the jet in Boiler Room 6.
+- S2: Wilding "somewhere about 12 square feet", not a continuous rip; ultrasound: six openings, 12–13 sq ft, longest ~39 ft, ~10 ft above the bottom; 7 long tons a second, fifteen times the pumping rate; pumps 1,700 long tons an hour; 13,500 long tons within 45 minutes; at least 35,000 in total; displacement 48,300 → over 83,000 long tons ("nearly twice"). "Tons" in the narration are long tons.
+- S2: sixteen compartments, fifteen bulkheads, not sealed at the top, ice cube tray comparison, designed for any two flooded, certain combinations of three or four; damage to six compartments (forepeak, three holds, BR 6, small part of BR 5). S8 says "even if four compartments flooded", which agrees with the "first four" case. Andrews told the captain that five were flooded: the script keeps both numbers (five by his count, six touched).
+- S2: 5° list to starboard and 2° down within minutes; BR 6 14 ft deep; mail sacks floating; 4.5° after the first hour, about 5° after the second, about 10° from 01:30 on, rapid after 02:15; list corrected, then port.
+- S2: 00:05 boats uncovered (25 min), ~00:20 loading (40 min), boat 7 at 00:45 with about 28 of 65 (65 min), BR 5 bunker door ~00:45 with Barrett's "wave of green foam", BR 4 at ~01:20 (100 min), messages at 01:35 and 01:45, last successful launch 02:05 (145 min), 02:15 (155 min). The "minutes after impact" counter is calculated from 23:40.
+- S2: Astor's remark; football with the ice; the band in the first-class lounge (the hymn is disputed and left out); eight rockets; Californian's operator off at 23:30; Carpathia 58 miles, "well over three hours"; Mount Temple (48 miles) was nearer but stopped by pack ice, so Carpathia is "the nearest ship that has answered and can get through".
+- S2: engineers: both accounts given (stayed below / eight seen on deck); none of the 35 survived. Jansson's account paraphrased. Thayer's railway-bridge comparison paraphrased.
+- S1: 882 ft 9 in, 2,207 aboard, lifeboat places 1,178, float-operated doors. S2: 1907 interview with Captain Smith (paraphrased).
+- S3: break between the second and third funnels at or just below the surface; fourteen survivors testified; found September 1, 1985, 12,500 ft, pieces ~2,000 ft apart; slow-flooding bow, stern imploded.
+- S8 (BBC 2025): simulation (paper-sized punctures, six compartments), concave boilers, open steam valve, Benson's remark paraphrased. "Someone was still feeding the generators" follows S8's reading that steam was still flowing.
+- Survivors: 712 (S2) and 706 (S4, S5): both given. Deaths "around fifteen hundred" (S1, S2). S4: Millvina Dean, two months old, lifeboat 10, died at 97, last survivor. S6: first reports said everyone had been saved.
+- Left out: officer-suicide rumor, Captain Smith's last moments and Murdoch's "full astern" order (all disputed), the coal bunker fire (no effect on the flooding is stated), the rivet-quality debate.
+- Images: no real people in AI pictures, no deaths re-enacted.
+
+Result: 2402 words (~17 min), 16 scenes, 7 chapters, 32 AI stills. Title: "Titanic: How the Water Moved, Minute by Minute"
