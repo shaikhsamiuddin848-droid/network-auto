@@ -1,0 +1,47 @@
+{
+ "slug": "hayatta-kalanlar--kahramanmaras-2023-the-first-night",
+ "channel": "hayatta-kalanlar",
+ "stages": {
+  "research": {
+   "status": "todo"
+  },
+  "script": {
+   "status": "todo"
+  },
+  "factcheck": {
+   "status": "todo"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-22T19:07:44.077Z"
+}
