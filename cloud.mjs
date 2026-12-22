@@ -109,7 +109,7 @@ const loadPacket = async () => { const m = await import("./packet.mjs"); buildPa
 
 // ---------------------------------------------------------------- dashboard actions (state/inbox.json, written by the Worker)
 const appliedFile = path.join(AUTO, "cloud/applied.json");
-export async function addTopic(a) { const { addVideo } = await import("./studio.mjs"); return addVideo(a).slug; }
+export async function addTopic(a) { const { addVideo } = await import("./studio.mjs"); const v = addVideo(a); saveState(loadState(v.slug)); return v.slug; } // auto.json = the video exists for job()
 export async function applyInbox(onlySlug) {
   const { applyAnswer } = await loadPacket();
   const { approve } = await import("./studio.mjs");
