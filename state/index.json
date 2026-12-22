@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:44:06.868Z",
+ "updated": "2026-12-22T18:44:03.302Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1583,6 +1583,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-22T18:43:31.389Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "alaat-amlaqa--neom-s-the-line",
+   "channel": "alaat-amlaqa",
+   "topic": "NEOM's The Line",
+   "status": "active",
+   "added": "2026-12-22",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "todo",
+    "script": "todo",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": null,
+   "stage": "research",
+   "stageStatus": "todo",
+   "who": "auto",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-22T18:44:03.075Z",
    "preview": null,
    "final": null
   }
