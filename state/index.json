@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:37:46.502Z",
+ "updated": "2026-12-22T18:38:10.709Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1187,6 +1187,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-22T18:37:42.523Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "rail-giants--the-trans-siberian-railway",
+   "channel": "rail-giants",
+   "topic": "The Trans-Siberian Railway",
+   "status": "active",
+   "added": "2026-12-22",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "todo",
+    "script": "todo",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": null,
+   "stage": "research",
+   "stageStatus": "todo",
+   "who": "auto",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-22T18:38:10.496Z",
    "preview": null,
    "final": null
   }

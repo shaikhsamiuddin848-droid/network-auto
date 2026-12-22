@@ -281,6 +281,13 @@
    "topic": "Roopkund: the skeleton lake",
    "status": "active",
    "added": "2026-12-22"
+  },
+  {
+   "slug": "rail-giants--the-trans-siberian-railway",
+   "channel": "rail-giants",
+   "topic": "The Trans-Siberian Railway",
+   "status": "active",
+   "added": "2026-12-22"
   }
  ]
 }
