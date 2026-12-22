@@ -210,9 +210,9 @@ function pullNow(slug) {
 }
 
 // send a cloud video's project + state back up and let pipeline.yml carry on (after a step done on the PC)
-export const pushBack = (slug, msg) => turn(() => pushBackNow(slug, msg));
+// the upload (minutes on a home line) does not hold the lock, only the git work does
+export const pushBack = (slug, msg) => { packProject(slug); turn(() => pushBackNow(slug, msg)); };
 function pushBackNow(slug, msg) {
-  packProject(slug);
   exportState();
   git("add", "-A", "state", "queue.json", "cloud/applied.json");
   if (git("status", "--porcelain").trim()) { git("commit", "-q", "-m", `${msg} ${new Date().toISOString().slice(0, 16)}`); pushRetry(); }

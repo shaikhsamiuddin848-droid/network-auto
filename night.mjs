@@ -23,8 +23,11 @@ if (cmd === "add") {
   if (!l.some((x) => x.slug === a)) { l.push({ slug: a, note: b || "", at: new Date().toISOString() }); writeJson(LIST, l); }
   console.log("✓ on the night list:", a);
 } else if (cmd === "run") {
-  if (existsSync(BEAT) && Date.now() - +readFileSync(BEAT, "utf8") < 3 * 60e3) { console.log("already running"); process.exit(0); }
-  const beat = () => writeFileSync(BEAT, String(Date.now())); beat(); setInterval(beat, 30e3).unref();
+  // one runner: the file holds its pid (a long upload blocks this process, so a time stamp alone would look dead)
+  const pid = existsSync(BEAT) ? Number(readFileSync(BEAT, "utf8").split(" ")[1]) : 0;
+  let alive = false; try { alive = !!pid && process.kill(pid, 0); } catch {}
+  if (alive) { console.log("already running"); process.exit(0); }
+  const beat = () => writeFileSync(BEAT, Date.now() + " " + process.pid); beat(); setInterval(beat, 30e3).unref();
   const end = Date.now() + Number(a || 10) * 3600e3, tries = {}, state = {}; // state: voiced | rendering | done | failed
   const node = (args) => new Promise((res) => { let out = ""; const p = spawn(process.execPath, args, { cwd: ROOT }); p.stdout.on("data", (d) => (out += d)); p.stderr.on("data", (d) => (out += d)); p.on("exit", (code) => res({ code, out })); });
   const stage = (st, id) => st.stages[id]?.status;

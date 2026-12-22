@@ -12,7 +12,7 @@ const font = process.platform === "win32" ? "fontfile='C\\:/Windows/Fonts/arialb
 function kaggleReady() {
   const env = existsSync(path.join(ROOT, ".env")) ? readFileSync(path.join(ROOT, ".env"), "utf8") : "";
   const user = process.env.KAGGLE_USERNAME || /^KAGGLE_USERNAME=\S+/m.test(env);
-  const key = process.env.KAGGLE_KEY || process.env.KAGGLE_API_TOKEN || /^KAGGLE_(KEY|API_TOKEN)=\S+/m.test(env) || existsSync(path.join(process.env.HOME || process.env.USERPROFILE || "", ".kaggle/kaggle.json")) || existsSync(path.join(process.env.HOME || process.env.USERPROFILE || "", ".kaggle/access_token"));
+  const key = process.env.KAGGLE_KEY || process.env.KAGGLE_API_TOKEN || /^KAGGLE_(KEY|API_TOKEN)=\S+/m.test(env) || existsSync(path.join(process.env.HOME || process.env.USERPROFILE || "", ".kaggle/kaggle.json")) || existsSync(path.join(process.env.HOME || process.env.USERPROFILE || "", ".kaggle/access_token")) || existsSync(path.join(process.env.HOME || process.env.USERPROFILE || "", ".kaggle/credentials.json"));
   return !!(user && key);
 }
 
@@ -30,7 +30,15 @@ export default async function renders(slug) {
     writeFileSync(pf, todo.map((r) => `${r.name} | ${r.prompt.replace(/\s*\|\s*/g, ", ").replace(/,?\s*no text\.?$/i, "")}${SUFFIX}`).join("\n") + "\n");
     const ks = `${chOf(slug)}/${slug}`;
     log(`→ ${todo.length} renders on Kaggle (free GPU, ~100 s each + queue)`);
-    log(run("node", ["scripts/kaggle.mjs", "images", ks, path.relative(ROOT, pf)]).slice(-800));
+    // Kaggle runs 2 GPU jobs at a time per account: when both are busy, wait for a free one (up to 9 h)
+    for (let w = 0; ; w++) {
+      let out = "", err = null;
+      try { out = run("node", ["scripts/kaggle.mjs", "images", ks, path.relative(ROOT, pf)]); } catch (e) { err = e; out = e.message; }
+      if (/maximum batch gpu session|session count/i.test(out)) { if (w >= 108) throw new Error("Kaggle GPUs stayed busy for 9 h"); if (w % 6 === 0) log("· both Kaggle GPUs are busy, waiting"); await sleep(300000); continue; }
+      if (err) throw err;
+      if (/push error|quota/i.test(out)) throw new Error("Kaggle: " + out.trim().slice(-300));
+      log(out.slice(-800)); break;
+    }
     const t0 = Date.now();
     for (;;) {
       await sleep(120000);
