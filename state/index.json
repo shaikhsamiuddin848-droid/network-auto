@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:39:07.266Z",
+ "updated": "2026-12-22T18:39:31.634Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1286,6 +1286,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-22T18:39:03.455Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "ordinary-ancients--a-day-as-a-roman-legionary",
+   "channel": "ordinary-ancients",
+   "topic": "A day as a Roman legionary",
+   "status": "active",
+   "added": "2026-12-22",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "todo",
+    "script": "todo",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": null,
+   "stage": "research",
+   "stageStatus": "todo",
+   "who": "auto",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-22T18:39:31.411Z",
    "preview": null,
    "final": null
   }
