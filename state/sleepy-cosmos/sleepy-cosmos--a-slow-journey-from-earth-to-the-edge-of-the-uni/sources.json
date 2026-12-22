@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Universe",
+  "url": "https://en.wikipedia.org/wiki/Universe",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Multiverse (Marvel Cinematic Universe)",
+  "url": "https://en.wikipedia.org/wiki/Multiverse_(Marvel_Cinematic_Universe)",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Timeline of the far future",
+  "url": "https://en.wikipedia.org/wiki/Timeline_of_the_far_future",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "WMAP Overview - NASA Science",
+  "url": "http://map.gsfc.nasa.gov/universe/uni_matter.html",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Faster Than Light",
+  "url": "http://math.ucr.edu/home/baez/physics/Relativity/SpeedOfLight/FTL.html#13",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "The Origin Story of Earth-616 As Told by Its Creator, Writer David Thorpe",
+  "url": "https://www.marvel.com/articles/comics/the-origin-story-of-earth-616-as-told-by-its-creator-writer-david-thorpe",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "'Spider-Man: Far From Home': \"Earth-616\" Reveal Raises Some Huge Questions",
+  "url": "https://www.inverse.com/article/55633-spider-man-far-from-home-earth-616-earth-833-multiverse-explained",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Earth-616 vs. Earth-838 vs. Earth-199999: Doctor Strange and the Marvel multiverse, explained",
+  "url": "https://www.inverse.com/entertainment/marvel-earth-616-earth-838-doctor-strange-2",
+  "file": "web-8.md"
+ }
+]
