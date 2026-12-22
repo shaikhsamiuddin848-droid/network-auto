@@ -17,19 +17,24 @@
    "status": "done",
    "error": null,
    "started": "2026-12-22T18:22:58.179Z",
-   "at": "2026-12-22T18:29:44.345Z",
+   "at": "2026-12-22T20:22:08.004Z",
    "result": {
     "byClaude": true,
     "draftError": "OmniRoute HTTP 400: {\"error\":{\"message\":\"llm7/deepseek-r1-0528: model — [400]: Model 'deepseek-r1-0528' is currently unavailable. (HTTP 400); llm7/qwen2.5-coder-32b-instruct: model — [400]: Model 'qwen2.5-coder-32b-instruct' is currently unavailable. (HTTP 400); llm7/gpt-4o-mini-2024-07-18: model — "
    },
-   "seconds": 406
+   "seconds": 406,
+   "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-22T18:32:42.142Z"
+   "status": "done",
+   "at": "2026-12-22T20:22:08.005Z",
+   "note": "Claude: 2111 words, 14 scenes",
+   "request": null,
+   "error": null
   },
   "approve_script": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T20:22:08.007Z"
   },
   "voice": {
    "status": "todo"
@@ -59,6 +64,27 @@
    "status": "todo"
   }
  },
- "log": [],
- "updated": "2026-12-22T18:32:42.142Z"
+ "log": [
+  {
+   "at": "2026-12-22T20:21:34.784Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-22T20:21:34.786Z",
+   "stage": "factcheck",
+   "note": "Claude: 2105 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-22T20:22:08.004Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-22T20:22:08.005Z",
+   "stage": "factcheck",
+   "note": "Claude: 2111 words, 14 scenes"
+  }
+ ],
+ "updated": "2026-12-22T20:22:08.007Z"
 }
