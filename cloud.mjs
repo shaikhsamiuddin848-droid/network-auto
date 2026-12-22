@@ -57,7 +57,15 @@ function git(...a) {
 function pushRetry() {
   for (let i = 1; ; i++) {
     try { git("push", "-q", "origin", "main"); return; }
-    catch (e) { if (i >= 4) throw e; git("pull", "--rebase", "--autostash", "origin", "main"); }
+    catch (e) {
+      if (i >= 6) throw e;
+      // many writers (cloud jobs, PC, Claude gates): on a clash our own commit wins, then state/index.json is rebuilt
+      // from the per-video state files (exportState keeps the newest auto.json of every video), so nobody's progress is lost
+      try { git("pull", "--rebase", "--autostash", "-X", "theirs", "origin", "main"); }
+      catch { try { git("rebase", "--abort"); } catch {} git("fetch", "-q", "origin", "main"); git("reset", "--soft", "origin/main"); git("checkout", "origin/main", "--", "state"); }
+      exportState(); git("add", "-A", "state", "queue.json", "cloud/applied.json");
+      if (git("status", "--porcelain").trim()) git("commit", "-q", "-m", "state reindex " + new Date().toISOString().slice(0, 16));
+    }
   }
 }
 
