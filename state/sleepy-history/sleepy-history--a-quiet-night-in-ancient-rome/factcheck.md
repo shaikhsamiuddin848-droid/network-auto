@@ -1,0 +1,10 @@
+# Script + fact check: sleepy-history--a-quiet-night-in-ancient-rome (Claude, 2026-12-22)
+
+- The automatic research was off topic and unsuitable for sleep (slavery, Nero, the sack of Rome), so all of it was dropped, together with the free draft. New raw sources S9–S30 were collected and read.
+- S13 timekeeping: names of the parts of the night, 45- and 75-minute hours, first sundial made for Rome 164 BC, water clocks. S10 insula: 800,000–1,000,000 people, 70 Roman feet (20.7 m = 68 ft), 42,000–46,000 insulae vs. ~1,790 domus, cheapest rooms on top. S9 domus: atrium, compluvium/impluvium, cistern, tablinum, small bedrooms, mosaic marking the bed's place, kitchen without chimney.
+- S15/S16 baths: 952 baths (354 AD), tepidarium of the Forum Baths (red walls, three bronze benches, mosaic), blue domes with gold stars, libraries; no fixed order of rooms proven. S22 hypocaust. S17 aqueducts: eleven, 780–800 km, ~47 km above ground, public fountains first. S25 Aqua Virgo: 19 BC, Agrippa, 20.5 km, 4 m drop, legend of the girl. S26 Tiber: 252 miles, two springs 33 ft apart, beech forest, Albula.
+- S18 Lares; S19 clothing (Augustus' four tunics, palla 11 ft); S11 triclinium (10-degree slope); S12 food and drink; S28 glass (Strabo: a cup for a copper coin); S20 garden plants, pollen; S21 lamps; S23 wax tablets; S30 beds; S14 vigiles (rope buckets, "little bucket fellows"); S29 Ekirch's two sleeps, called a theory that not all scholars accept; S24 Ovid's cave of Sleep and the dreams (paraphrased).
+- Imagined moments (guests leaving, rain, the watchmen passing) are introduced with "imagine" or "we can suppose"; no invented names or quotes.
+- Left out on purpose (sleep format): fires, collapse of buildings, Vesuvius, crime, Death as the brother of Sleep, the sad story behind the visit to Somnus. Enslaved people are mentioned honestly but quietly (kitchen, bath furnace, crossroads festival).
+
+Result: 12040 words (~105 min), 35 scenes, 8 chapters, 40 AI stills. Title: "A Quiet Night in Ancient Rome | Calm History for Sleep"
