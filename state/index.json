@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:09:48.587Z",
+ "updated": "2026-12-22T19:09:46.371Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2342,6 +2342,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-22T19:09:33.874Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "sejarah-kelam--the-voc-the-first-megacorporation",
+   "channel": "sejarah-kelam",
+   "topic": "The VOC: the first megacorporation",
+   "status": "active",
+   "added": "2026-12-22",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "todo",
+    "script": "todo",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": null,
+   "stage": "research",
+   "stageStatus": "todo",
+   "who": "auto",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-22T19:09:46.108Z",
    "preview": null,
    "final": null
   }
