@@ -1,0 +1,59 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Korean Wave",
+  "url": "https://en.wikipedia.org/wiki/Korean_Wave",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "web",
+  "title": "Anglo-Korean Society Dinner",
+  "url": "https://www.gov.uk/government/speeches/anglo-korean-society-dinner",
+  "file": "web-2.md"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "Remarks by President Obama and President Park of South Korea in a Joint Press Conference",
+  "url": "https://obamawhitehouse.archives.gov/the-press-office/2013/05/07/remarks-president-obama-and-president-park-south-korea-joint-press-confe",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Video Recording for the Republic of Korea's Independence Day",
+  "url": "https://2009-2017.state.gov/secretary/remarks/2013/08/213081.htm",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Gangnam Style hits one billion views on YouTube",
+  "url": "https://www.bbc.com/news/technology-20812870",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Waxing the Korean Wave",
+  "url": "https://ari.nus.edu.sg/wp-content/uploads/2011/06/201106-WSP-158.pdf",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Middle East: Korean pop 'brings hope for peace'",
+  "url": "https://www.bbc.com/news/blogs-news-from-elsewhere-23606319",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Transcript 18466 | PM Transcripts",
+  "url": "https://pmtranscripts.pmc.gov.au/release/transcript-18466",
+  "file": "web-8.md"
+ }
+]
