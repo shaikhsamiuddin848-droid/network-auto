@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:35:28.429Z",
+ "updated": "2026-12-22T23:35:50.204Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1103,8 +1103,8 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "done",
-    "voice": "running",
+    "approve_script": "waiting",
+    "voice": "todo",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -1114,13 +1114,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T23:35:21.168Z",
-   "stage": "voice",
-   "stageStatus": "running",
-   "who": "auto",
+   "since": "2026-12-22T23:35:44.911Z",
+   "stage": "approve_script",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "चिनाब पुल: एफिल टावर से ऊँचा रेल पुल कैसे बना?",
-   "updated": "2026-12-22T23:35:21.168Z",
+   "updated": "2026-12-22T23:35:44.911Z",
    "preview": null,
    "final": null
   },
