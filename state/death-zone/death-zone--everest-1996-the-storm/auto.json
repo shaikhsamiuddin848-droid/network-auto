@@ -14,10 +14,10 @@
    "seconds": 435
   },
   "script": {
-   "status": "running",
-   "error": null,
+   "status": "failed",
+   "error": "Expected ',' or ']' after array element in JSON at position 4678 (line 39 column 6)",
    "started": "2026-12-22T15:08:55.346Z",
-   "at": "2026-12-22T15:08:55.348Z"
+   "at": "2026-12-22T15:09:29.584Z"
   },
   "factcheck": {
    "status": "todo"
@@ -54,5 +54,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T15:08:55.348Z"
+ "updated": "2026-12-22T15:09:29.584Z"
 }

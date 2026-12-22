@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Slavery in ancient Rome",
+  "url": "https://en.wikipedia.org/wiki/Slavery_in_ancient_Rome",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Nero",
+  "url": "https://en.wikipedia.org/wiki/Nero",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Sack of Rome (410)",
+  "url": "https://en.wikipedia.org/wiki/Sack_of_Rome_(410)",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Plutarch • Roman Questions, 90‑113",
+  "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Roman_Questions*/E.html#100",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Grave Relief of a Silversmith (Getty Museum)",
+  "url": "https://www.getty.edu/art/collection/object/104034",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Aulus Gellius,",
+  "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2007.01.0072:book=6:chapter=4&highlight=cap",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Snowden Lectures: Keith Bradley, The Bitter Chain of Slavery - The Center for Hellenic Studies",
+  "url": "https://chs.harvard.edu/curated-article/snowden-lectures-keith-bradley-the-bitter-chain-of-slavery/",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "BBC - History - Ancient History in depth: Resisting Slavery in Ancient Rome",
+  "url": "https://www.bbc.co.uk/history/ancient/romans/slavery_01.shtml",
+  "file": "web-8.md"
+ }
+]

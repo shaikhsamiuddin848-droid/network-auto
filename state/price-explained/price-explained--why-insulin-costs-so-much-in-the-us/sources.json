@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Insulin",
+  "url": "https://en.wikipedia.org/wiki/Insulin",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Insulin potentiation therapy",
+  "url": "https://en.wikipedia.org/wiki/Insulin_potentiation_therapy",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Type 1 diabetes",
+  "url": "https://en.wikipedia.org/wiki/Type_1_diabetes",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "PDBe-KB Protein Pages",
+  "url": "https://www.ebi.ac.uk/pdbe/pdbe-kb/proteins/P01308",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "The cell biology of systemic insulin function",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6028526",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "404 - Siden finnes ikke",
+  "url": "http://www.cam-cancer.org/CAM-Summaries/Dietary-approaches/Insulin-potentiation-therapy/(merge)",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Type 1 diabetes: MedlinePlus Medical Encyclopedia",
+  "url": "https://www.nlm.nih.gov/medlineplus/ency/article/000305.htm",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Diabetes Mellitus, Type 1 MeSH Descriptor Data 2027",
+  "url": "https://meshb.nlm.nih.gov/record/ui?ui=D003922",
+  "file": "web-8.md"
+ }
+]

@@ -3,13 +3,21 @@
  "channel": "price-explained",
  "stages": {
   "research": {
-   "status": "running",
+   "status": "done",
    "error": null,
    "started": "2026-12-22T15:06:34.215Z",
-   "at": "2026-12-22T15:06:34.220Z"
+   "at": "2026-12-22T15:11:46.288Z",
+   "result": {
+    "sources": 8,
+    "facts": true
+   },
+   "seconds": 312
   },
   "script": {
-   "status": "todo"
+   "status": "running",
+   "error": null,
+   "started": "2026-12-22T15:11:46.310Z",
+   "at": "2026-12-22T15:11:46.313Z"
   },
   "factcheck": {
    "status": "todo"
@@ -46,5 +54,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T15:06:34.220Z"
+ "updated": "2026-12-22T15:11:46.313Z"
 }

@@ -3,7 +3,10 @@
  "channel": "box-office-brief",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "running",
+   "error": null,
+   "started": "2026-12-22T15:09:30.243Z",
+   "at": "2026-12-22T15:09:30.249Z"
   },
   "script": {
    "status": "todo"
@@ -43,5 +46,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T14:57:21.418Z"
+ "updated": "2026-12-22T15:09:30.249Z"
 }

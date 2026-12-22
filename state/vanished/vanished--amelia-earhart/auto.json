@@ -3,13 +3,21 @@
  "channel": "vanished",
  "stages": {
   "research": {
-   "status": "running",
+   "status": "done",
    "error": null,
    "started": "2026-12-22T15:02:46.559Z",
-   "at": "2026-12-22T15:02:46.564Z"
+   "at": "2026-12-22T15:10:39.591Z",
+   "result": {
+    "sources": 8,
+    "facts": true
+   },
+   "seconds": 473
   },
   "script": {
-   "status": "todo"
+   "status": "running",
+   "error": null,
+   "started": "2026-12-22T15:10:43.638Z",
+   "at": "2026-12-22T15:10:43.640Z"
   },
   "factcheck": {
    "status": "todo"
@@ -46,5 +54,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T15:02:46.564Z"
+ "updated": "2026-12-22T15:10:43.640Z"
 }
