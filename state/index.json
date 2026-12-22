@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:24:35.405Z",
+ "updated": "2026-12-22T19:25:43.088Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -508,8 +508,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -520,13 +520,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T19:12:33.844Z",
-   "stage": "factcheck",
+   "since": "2026-12-22T19:25:36.849Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T19:12:33.844Z",
+   "title": "सिल्क्यारा सुरंग: 41 मज़दूर, 17 दिन और एक पाइप",
+   "updated": "2026-12-22T19:25:36.849Z",
    "preview": null,
    "final": null
   },

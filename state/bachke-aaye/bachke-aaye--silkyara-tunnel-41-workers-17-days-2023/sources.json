@@ -8,14 +8,6 @@
   "file": "wiki-en-1.txt"
  },
  {
-  "id": "S2",
-  "kind": "wikipedia",
-  "lang": "en",
-  "title": "National Highways and Infrastructure Development Corporation Limited",
-  "url": "https://en.wikipedia.org/wiki/National_Highways_and_Infrastructure_Development_Corporation_Limited",
-  "file": "wiki-en-2.txt"
- },
- {
   "id": "S3",
   "kind": "wikipedia",
   "lang": "en",
@@ -57,5 +49,40 @@
   "title": "Uttarakhand tunnel rescue live: 41 trapped workers rescued after 17 days",
   "url": "https://www.bbc.com/news/live/world-asia-india-67551565",
   "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "All Workers Safely Rescued From Uttarakhand Tunnel",
+  "url": "https://m.thewire.in/article/rights/uttarakhand-tunnel-rescue-workers/amp",
+  "file": "web-9.md"
+ },
+ {
+  "id": "S11",
+  "kind": "web",
+  "title": "‘We were hungry, but we never lost hope’: Survivors recount 17-day ordeal trapped in India tunnel",
+  "url": "https://sg.news.yahoo.com/were-hungry-never-lost-hope-062322275.html",
+  "file": "web-11.md"
+ },
+ {
+  "id": "S12",
+  "kind": "web",
+  "title": "After 17 days trapped in tunnel, India workers say hope kept them alive",
+  "url": "https://www.citizen.co.za/news/news-world/after-17-days-trapped-in-tunnel-india-workers-say-hope-kept-them-alive",
+  "file": "web-12.md"
+ },
+ {
+  "id": "S13",
+  "kind": "web",
+  "title": "17 days trapped in a tunnel",
+  "url": "https://www.deccanherald.com/amp/story/specials%2F17-days-trapped-in-a-tunnel-2822852",
+  "file": "web-13.md"
+ },
+ {
+  "id": "S14",
+  "kind": "web",
+  "title": "Indian rescuers free trapped workers after 17 days stuck in a collapsed tunnel",
+  "url": "https://www.pbs.org/newshour/world/indian-rescuers-free-trapped-workers-after-17-days-stuck-in-a-collapsed-tunnel",
+  "file": "web-14.md"
  }
 ]
