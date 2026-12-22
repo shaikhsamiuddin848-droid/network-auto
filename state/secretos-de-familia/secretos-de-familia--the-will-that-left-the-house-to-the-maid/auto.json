@@ -3,13 +3,29 @@
  "channel": "secretos-de-familia",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T18:47:43.529Z",
+   "at": "2026-12-22T18:47:45.470Z",
+   "result": {
+    "sources": 0,
+    "fiction": true
+   },
+   "seconds": 0
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T18:47:45.471Z",
+   "at": "2026-12-22T18:47:47.034Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T18:47:47.035Z"
   },
   "approve_script": {
    "status": "todo"
@@ -43,5 +59,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T18:47:04.866Z"
+ "updated": "2026-12-22T18:47:47.035Z"
 }
