@@ -1,5 +1,6 @@
 // PC fallback for ▶ Start while the GitHub repo does not exist yet (or to start many at once):
-//   node projects/network-auto/start-day.mjs <day 1-3> [parallel=3]
+//   node projects/network-auto/start-day.mjs <day 1-3> [parallel=3]      (PC)
+//   node projects/network-auto/start-day.mjs <day 1-3> --cloud [gapSeconds=20]   (same as ▶ Start in HQ: GitHub runs research)
 // Takes that day's channels from LAUNCH-PLAN.md, queues each channel's first topic and runs the automatic stages up to the
 // first gate (research + free-AI draft → waits for Claude's fact check). Logs: projects/<channel>/<slug>/work/start.log.
 // Afterwards `cloud.mjs export` (HQ + claude-gates-24x7 see them) and, once the repo exists, `cloud.mjs push <slug>`.
@@ -8,7 +9,7 @@ import { spawn, spawnSync } from "node:child_process";
 import path from "node:path";
 import { addVideo } from "./studio.mjs";
 import { loadState, saveState, loadQueue, saveQueue } from "./lib.mjs";
-const ROOT = path.resolve(import.meta.dirname, "../.."), day = Number(process.argv[2] || 1), PAR = Number(process.argv[3] || 3);
+const ROOT = path.resolve(import.meta.dirname, "../.."), day = Number(process.argv[2] || 1), CLOUD = process.argv[3] === "--cloud", PAR = Number(process.argv[CLOUD ? 4 : 3] || (CLOUD ? 20 : 3));
 const byName = {};
 for (const id of readdirSync(path.join(ROOT, "channels"))) {
   const f = path.join(ROOT, "channels", id, "profile.json");
@@ -19,6 +20,18 @@ for (const line of readFileSync(path.join(import.meta.dirname, "LAUNCH-PLAN.md")
   const m = line.match(/^\| (\d*) \|[^|]*\| \*\*(.+?)\*\*/); if (!m) continue;
   if (m[1]) d = Number(m[1]);
   if (d === day && byName[m[2]]) ids.push(byName[m[2]]);
+}
+if (CLOUD) {
+  const { slugFor } = await import("./lib.mjs");
+  for (const id of ids) {
+    const topic = (readFileSync(path.join(ROOT, "channels", id, "topics.md"), "utf8").match(/^\s*1\.\s+(.+)$/m) || [])[1]?.replace(/\*\*/g, "").trim();
+    const q = loadQueue(), have = q.videos.find((x) => x.slug === slugFor(id, topic));
+    if (have && have.status !== "queued") { console.log(`= ${have.slug} (already started)`); continue; }
+    const r = spawnSync(process.execPath, [path.join(import.meta.dirname, "cloud.mjs"), "start", id, topic], { cwd: ROOT, encoding: "utf8" });
+    console.log(((r.stdout || "") + (r.stderr || "")).split("\n").filter((l) => /✓|✗/.test(l)).join(" ") || `? ${id}`);
+    await new Promise((res) => setTimeout(res, PAR * 1000));
+  }
+  console.log("day", day, "started in the cloud"); process.exit(0);
 }
 const jobs = [];
 for (const id of ids) {

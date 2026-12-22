@@ -62,3 +62,7 @@ music) → finish (description in the channel's language, credits, 3 themed thum
 - Until the GitHub repo exists, start a day's channels on the PC: `node projects/network-auto/start-day.mjs <day> [parallel]`
   (queues topic 1 of each channel, runs research + free draft, exports `state/index.json` so HQ and `claude-gates-24x7` see the
   fact-check gates). Gate locks: `projects/network-hq/gate-locks/<channel>-<slug>.lock` (CLAUDE-TASK.md).
+- Cloud start (fixed 2026-12-22): `cloud.mjs job` creates the state of a new video itself; `pushRetry` survives many writers
+  (own commit wins, then `state/index.json` is rebuilt from the per-video state files). Start a whole day in the cloud:
+  `node projects/network-auto/start-day.mjs <day> --cloud 20`. Videos made on the PC go to the cloud with `push-local.mjs`.
+- 2026-12-22: day 1 (29, PC → cloud) + day 2 (28, cloud) started = 58 videos. Day 3 is due 2026-12-24.
