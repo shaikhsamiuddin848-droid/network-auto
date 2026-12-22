@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Jakarta",
+  "url": "https://en.wikipedia.org/wiki/Jakarta",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "id",
+  "title": "Daerah Khusus Ibukota Jakarta",
+  "url": "https://id.wikipedia.org/wiki/Daerah_Khusus_Ibukota_Jakarta",
+  "file": "wiki-id-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "The Jakarta Method",
+  "url": "https://en.wikipedia.org/wiki/The_Jakarta_Method",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Persija Jakarta",
+  "url": "https://en.wikipedia.org/wiki/Persija_Jakarta",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "URL Source: https://www.nodc.noaa.gov/archive/arc0216/0253808/1.1/data/0-data/Region-5-WMO-Normals-9120/Indonesia/CSV/StasiunMeteorologiKema",
+  "url": "https://www.nodc.noaa.gov/archive/arc0216/0253808/1.1/data/0-data/Region-5-WMO-Normals-9120/Indonesia/CSV/StasiunMeteorologiKemayoran_96745.csv",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "BBC NEWS | World | Asia-Pacific",
+  "url": "https://news.bbc.co.uk/1/hi/world/asia-pacific/6936276.stm",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Indonesia's road to universal health coverage: a political journey",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5400042",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Jakarta: A city of cities",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7442427",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "The expansion of medical education in the Dutch East Indies and the formation of the Indonesian medical profession",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11458337",
+  "file": "web-9.md"
+ }
+]
