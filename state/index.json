@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:40:33.362Z",
+ "updated": "2026-12-22T18:40:38.601Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1232,9 +1232,9 @@
    "youtube": null,
    "uploadedAt": null,
    "stages": {
-    "research": "todo",
-    "script": "todo",
-    "factcheck": "todo",
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
     "approve_script": "todo",
     "voice": "todo",
     "photos": "todo",
@@ -1246,13 +1246,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "research",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-22T18:40:28.012Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
    "error": null,
    "title": null,
-   "updated": "2026-12-22T18:38:35.391Z",
+   "updated": "2026-12-22T18:40:28.012Z",
    "preview": null,
    "final": null
   },

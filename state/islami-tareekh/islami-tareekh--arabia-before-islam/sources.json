@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Pre-Islamic Arabia",
+  "url": "https://en.wikipedia.org/wiki/Pre-Islamic_Arabia",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "ur",
+  "title": "عرب قبل از اسلام",
+  "url": "https://ur.wikipedia.org/wiki/%D8%B9%D8%B1%D8%A8_%D9%82%D8%A8%D9%84_%D8%A7%D8%B2_%D8%A7%D8%B3%D9%84%D8%A7%D9%85",
+  "file": "wiki-ur-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Monotheism in pre-Islamic Arabia",
+  "url": "https://en.wikipedia.org/wiki/Monotheism_in_pre-Islamic_Arabia",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Religion in pre-Islamic Arabia",
+  "url": "https://en.wikipedia.org/wiki/Religion_in_pre-Islamic_Arabia",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "grant-syriac-EN.pdf",
+  "url": "http://www.aub.edu.lb/communications/media/Documents/May_2011/grant-syriac-EN.pdf",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "MANICHEISM V. MISSIONARY ACTIVITY AND TECHNIQUE",
+  "url": "http://www.iranicaonline.org/articles/manicheism-iv-missionary-activity-and-technique-",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Internet History Sourcebooks: Medieval Sourcebook",
+  "url": "https://sourcebooks.fordham.edu/source/640hangedpoems.asp#The%20Poem%20of%20Zuhair",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Internet History Sourcebooks Project: Ancient History",
+  "url": "https://sourcebooks.fordham.edu/ancient/arabia1.asp",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Sinai_Allah_e-print.pdf",
+  "url": "https://ora.ox.ac.uk/objects/uuid:977914cb-d783-4949-aed4-f0b6c2eaa562/files/m34f1a166246ec073a79d42ea09d9cc1a",
+  "file": "web-9.md"
+ }
+]
