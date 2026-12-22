@@ -570,6 +570,13 @@
    "topic": "Bhola cyclone (1970)",
    "status": "active",
    "added": "2026-12-22"
+  },
+  {
+   "slug": "verlassene-orte--beelitz-heilstatten",
+   "channel": "verlassene-orte",
+   "topic": "Beelitz-Heilstätten",
+   "status": "active",
+   "added": "2026-12-22"
   }
  ]
 }
