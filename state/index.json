@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:17:38.441Z",
+ "updated": "2026-12-22T22:18:49.072Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -380,7 +380,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "todo",
-    "renders": "todo",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -394,7 +394,7 @@
    "who": "auto",
    "error": null,
    "title": "Who Really Gets Your Movie Ticket Money",
-   "updated": "2026-12-22T19:57:05.904Z",
+   "updated": "2026-12-22T22:17:43.476Z",
    "preview": null,
    "final": null
   },
@@ -1300,8 +1300,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -1312,13 +1312,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T18:41:26.365Z",
-   "stage": "factcheck",
+   "since": "2026-12-22T22:18:42.617Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T18:41:26.365Z",
+   "title": "A Day as a Roman Legionary, From Dawn to Night Watch",
+   "updated": "2026-12-22T22:18:42.617Z",
    "preview": null,
    "final": null
   },
