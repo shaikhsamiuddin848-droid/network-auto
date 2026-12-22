@@ -1,0 +1,59 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "MovieTickets.com",
+  "url": "https://en.wikipedia.org/wiki/MovieTickets.com",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "web",
+  "title": "URL Source: https://www.sec.gov/Archives/edgar/data/722077/000104746911005643/a2204302z10-k.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/722077/000104746911005643/a2204302z10-k.htm",
+  "file": "web-2.md"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "Movie Tickets  Movie Times",
+  "url": "http://www.movietickets.com/press.asp?year=2004&pr_id=42",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Fandango Heads Off An End Run",
+  "url": "http://www.internetnews.com/bus-news/article.php/1438501",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Fandango, AMC Theatres Announce Newly Expanded Partnership",
+  "url": "http://www.fandango.com/movieblog/fandangoamctheatresannouncenewlyexpandedpartnership-698047.html?pn=2",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Fandango Buys Its Online Rival MovieTickets.com",
+  "url": "https://www.cordcuttersnews.com/fandango-buys-online-rival-movietickets-com/",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "MovieTickets.com Suing AMC After Setting Up Fandango Deal",
+  "url": "https://www.cinemablend.com/new/MovieTickets-com-Suing-AMC-Setting-Up-Fandango-Deal-29316.html",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Fandango and Moviefone dial up new partnership - Los Angeles Times",
+  "url": "https://www.latimes.com/entertainment/envelope/cotown/la-et-ct-fandango-20120523,0,812900.story",
+  "file": "web-8.md"
+ }
+]
