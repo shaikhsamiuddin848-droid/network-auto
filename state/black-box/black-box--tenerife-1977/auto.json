@@ -68,16 +68,16 @@
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-22T21:14:44.611Z",
-   "note": "Claude: 172 shots · 16.7 min · real 38% · AI 42% · graphics 20% (real ≥ 25% required)",
+   "at": "2026-12-22T23:52:12.367Z",
+   "note": "Claude: 172 shots · 16.7 min · real 36% · AI 42% · graphics 22% (real ≥ 25% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-22T21:32:27.092Z",
-   "at": "2026-12-22T22:28:38.811Z",
+   "at": "2026-12-22T23:52:12.370Z",
    "result": {
     "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-black-box--tenerife-1977/draft-preview.mp4",
     "realPct": 38,
@@ -85,11 +85,13 @@
     "warnings": 0,
     "summary": "172 shots · 16.7 min · real 38% · AI 42% · graphics 20% (real ≥ 25% required)"
    },
-   "seconds": 3370
+   "seconds": 3370,
+   "note": "Claude fixed faults seen in the first draft"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-22T22:28:38.813Z"
+   "status": "todo",
+   "at": "2026-12-22T23:52:12.371Z",
+   "note": null
   },
   "delivery": {
    "status": "todo"
@@ -121,7 +123,27 @@
    "at": "2026-12-22T21:14:44.611Z",
    "stage": "plan",
    "note": "Claude: 172 shots · 16.7 min · real 38% · AI 42% · graphics 20% (real ≥ 25% required)"
+  },
+  {
+   "at": "2026-12-22T23:51:59.367Z",
+   "stage": "plan",
+   "note": "Claude: 172 shots · 16.7 min · real 36% · AI 42% · graphics 22% (real ≥ 25% required)"
+  },
+  {
+   "at": "2026-12-22T23:51:59.370Z",
+   "stage": "draft",
+   "note": "Claude fixed faults seen in the first draft"
+  },
+  {
+   "at": "2026-12-22T23:52:12.367Z",
+   "stage": "plan",
+   "note": "Claude: 172 shots · 16.7 min · real 36% · AI 42% · graphics 22% (real ≥ 25% required)"
+  },
+  {
+   "at": "2026-12-22T23:52:12.370Z",
+   "stage": "draft",
+   "note": "Claude fixed faults seen in the first draft"
   }
  ],
- "updated": "2026-12-22T22:28:38.813Z"
+ "updated": "2026-12-22T23:52:12.371Z"
 }
