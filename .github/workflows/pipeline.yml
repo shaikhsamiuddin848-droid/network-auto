@@ -19,12 +19,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - name: Install tools (a hanging mirror is stopped after 3 min and tried again)
+      - name: Install tools (a hanging mirror is stopped after a minute and tried again)
         timeout-minutes: 14
         run: |
-          for i in 1 2 3 4; do
-            if sudo timeout -k 10 180 bash -c 'apt-get -o DPkg::Lock::Timeout=60 update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg fonts-dejavu fonts-noto-core > /dev/null'; then exit 0; fi
-            echo "install try $i failed or hung"; sudo dpkg --configure -a || true; sleep 5
+          for t in 60 75 90 120 240; do
+            if sudo timeout -k 5 $t bash -c 'apt-get -o DPkg::Lock::Timeout=60 -o Acquire::http::Timeout=15 update -qq && DEBIAN_FRONTEND=noninteractive apt-get -o Acquire::http::Timeout=15 install -y -qq ffmpeg fonts-dejavu fonts-noto-core > /dev/null'; then exit 0; fi
+            echo "install try (${t}s) failed or hung"; sudo dpkg --configure -a || true; sleep 5
           done
           exit 1
       - name: Kaggle CLI (AI renders; used only when the KAGGLE_* secrets exist)
