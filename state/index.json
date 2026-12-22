@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:56:13.502Z",
+ "updated": "2026-12-22T23:56:19.920Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1564,8 +1564,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -1576,13 +1576,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T18:46:14.156Z",
-   "stage": "factcheck",
+   "since": "2026-12-22T23:56:14.082Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T18:46:14.156Z",
+   "title": "Pamukkale'nin Tepesindeki Cehennem Kapısı",
+   "updated": "2026-12-22T23:56:14.082Z",
    "preview": null,
    "final": null
   },
