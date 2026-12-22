@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Bohemian Rhapsody",
+  "url": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Bohemian Rhapsody (film)",
+  "url": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody_(film)",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Bohemian Rhapsody (soundtrack)",
+  "url": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody_(soundtrack)",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "'Imagine' top song ever",
+  "url": "https://www.theguardian.com/uk/2001/jan/07/johnarlidge.theobserver",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Bohemian Rhapsody named favourite song",
+  "url": "https://www.theguardian.com/uk/2002/may/08/3",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Queen and Adam Lambert review – an unlikely union, but it works",
+  "url": "https://www.theguardian.com/music/2015/jan/14/queen-adam-lambert-live-review-arena-newcastle",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "The strangest rock classic ever?",
+  "url": "http://www.bbc.com/culture/story/20150824-the-strangest-rock-classic-ever",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Queen herald the age of the music video",
+  "url": "https://www.theguardian.com/music/2011/jun/12/queen-herald-the-age",
+  "file": "web-8.md"
+ }
+]
