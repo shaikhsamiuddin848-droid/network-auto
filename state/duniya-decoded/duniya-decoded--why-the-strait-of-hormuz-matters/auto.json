@@ -14,13 +14,19 @@
    "seconds": 422
   },
   "script": {
-   "status": "failed",
-   "error": "Expected ',' or ']' after array element in JSON at position 2507 (line 15 column 6)",
-   "started": "2026-12-22T15:08:51.457Z",
-   "at": "2026-12-22T15:09:29.315Z"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T18:22:58.179Z",
+   "at": "2026-12-22T18:28:30.766Z",
+   "result": {
+    "words": 2075,
+    "draft": true
+   },
+   "seconds": 333
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T18:28:30.771Z"
   },
   "approve_script": {
    "status": "todo"
@@ -54,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T15:09:29.315Z"
+ "updated": "2026-12-22T18:28:30.771Z"
 }

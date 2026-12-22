@@ -14,13 +14,19 @@
    "seconds": 252
   },
   "script": {
-   "status": "failed",
-   "error": "outline has 1 scenes",
-   "started": "2026-12-22T15:01:37.398Z",
-   "at": "2026-12-22T15:01:40.295Z"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T18:22:58.179Z",
+   "at": "2026-12-22T18:29:28.745Z",
+   "result": {
+    "byClaude": true,
+    "draftError": "OmniRoute HTTP 400: {\"error\":{\"message\":\"llm7/deepseek-r1-0528: model — [400]: Model 'deepseek-r1-0528' is currently unavailable. (HTTP 400); llm7/gpt-4o-mini-2024-07-18: model — [400]: Model 'gpt-4o-mini-2024-07-18' is currently unavailable. (HTTP 400); llm7/gpt-4.1-nano-2025-04-14: model — [400]: "
+   },
+   "seconds": 391
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T18:29:28.750Z"
   },
   "approve_script": {
    "status": "todo"
@@ -54,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T15:01:40.295Z"
+ "updated": "2026-12-22T18:29:28.750Z"
 }

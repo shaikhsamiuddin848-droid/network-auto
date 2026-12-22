@@ -14,13 +14,19 @@
    "seconds": 276
   },
   "script": {
-   "status": "failed",
-   "error": "Expected ',' or ']' after array element in JSON at position 2703 (line 27 column 6)",
-   "started": "2026-12-22T15:02:01.238Z",
-   "at": "2026-12-22T15:02:45.614Z"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T18:22:58.179Z",
+   "at": "2026-12-22T18:29:44.345Z",
+   "result": {
+    "byClaude": true,
+    "draftError": "OmniRoute HTTP 400: {\"error\":{\"message\":\"llm7/deepseek-r1-0528: model — [400]: Model 'deepseek-r1-0528' is currently unavailable. (HTTP 400); llm7/qwen2.5-coder-32b-instruct: model — [400]: Model 'qwen2.5-coder-32b-instruct' is currently unavailable. (HTTP 400); llm7/gpt-4o-mini-2024-07-18: model — "
+   },
+   "seconds": 406
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T18:29:44.362Z"
   },
   "approve_script": {
    "status": "todo"
@@ -54,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T15:02:45.614Z"
+ "updated": "2026-12-22T18:29:44.362Z"
 }

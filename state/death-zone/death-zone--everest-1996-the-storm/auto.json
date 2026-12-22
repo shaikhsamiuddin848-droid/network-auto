@@ -14,13 +14,19 @@
    "seconds": 435
   },
   "script": {
-   "status": "failed",
-   "error": "Expected ',' or ']' after array element in JSON at position 4678 (line 39 column 6)",
-   "started": "2026-12-22T15:08:55.346Z",
-   "at": "2026-12-22T15:09:29.584Z"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T18:22:58.179Z",
+   "at": "2026-12-22T18:29:25.349Z",
+   "result": {
+    "byClaude": true,
+    "draftError": "OmniRoute HTTP 502: {\"error\":{\"message\":\"llm7/deepseek-r1-0528: model — [400]: Model 'deepseek-r1-0528' is currently unavailable. (HTTP 400); mistral/mistral-large-4: auth — [403]: upstream error (HTTP 403)\",\"type\":\"server_error\",\"code\":\"bad_gateway\"},\"diagnostics\":{\"poolSize\":50,\"attempted\":2,\"excl"
+   },
+   "seconds": 387
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T18:29:25.366Z"
   },
   "approve_script": {
    "status": "todo"
@@ -54,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T15:09:29.584Z"
+ "updated": "2026-12-22T18:29:25.366Z"
 }
