@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Mont-Saint-Michel",
+  "url": "https://en.wikipedia.org/wiki/Mont-Saint-Michel",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "fr",
+  "title": "Le Mont-Saint-Michel",
+  "url": "https://fr.wikipedia.org/wiki/Le_Mont-Saint-Michel",
+  "file": "wiki-fr-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Mont-Saint-Michel Bay",
+  "url": "https://en.wikipedia.org/wiki/Mont-Saint-Michel_Bay",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Tombelaine",
+  "url": "https://en.wikipedia.org/wiki/Tombelaine",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "The Massive and Controversial Attempt to Preserve One of the World’s Most Iconic Islands",
+  "url": "https://www.smithsonianmag.com/travel/massive-controversial-attempt-preserve-one-worlds-most-iconic-islands-180951441/",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Mont Saint Michel",
+  "url": "http://maps.secondlife.com/secondlife/Mont%20Saint%20Michel/61/151/95",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Le Mont-Saint-Michel — Wikimanche",
+  "url": "http://www.wikimanche.fr/Le_Mont-Saint-Michel",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "0208N.pdf",
+  "url": "http://ficheinfoterre.brgm.fr/Notices/0208N.pdf",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Cartes.gouv.fr : notre territoire commun",
+  "url": "https://www.geoportail.gouv.fr/carte?c=-1.511441,48.636044&z=0.000316906&l0=GEOGRAPHICALGRIDSYSTEMS.MAPS::GEOPORTAIL:OGC:WMTS(1)&permalink=yes",
+  "file": "web-9.md"
+ }
+]
