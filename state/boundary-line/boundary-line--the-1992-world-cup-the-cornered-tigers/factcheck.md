@@ -1,0 +1,12 @@
+# Script + fact check: boundary-line--the-1992-world-cup-the-cornered-tigers (Claude, 2026-12-22)
+
+- The packet had NO source for the "cornered tigers" talk; added and read: The Cricket Monthly (Osman Samiuddin, 2014), Wikipedia "1992 World Cup final", Dawn 1156546; match results from ESPNcricinfo (search listing). The speech is presented as disputed: Aaqib (life-changing), unnamed senior player (usual talk, qawwali playing), Miandad (not in his book), Zahid Fazal (no such meeting).
+- S1 (Wikipedia): Adelaide 74 all out, England 24/1, one point; one win in first five; one point ahead of Australia; firsts; 9 teams; semi-final 262, 123 off 15 overs, 60 off 37, one over left; first win in four semi-finals; final played on a Wednesday.
+- ESPNcricinfo: lost to West Indies by 10 wkts (23 Feb, Melbourne), to India by 43 runs (4 Mar, Sydney), to South Africa by 20 runs revised target (8 Mar, Brisbane); beat Australia by 48 (11 Mar, Perth), Sri Lanka by 4 wkts, New Zealand by 7 wkts. Adelaide was 1 Mar: 24 days before the final.
+- Cricket Monthly: Waqar's two stress fractures and Imran's "What will we do now?" (via Aaqib); Miandad's late call and arrival nine days before; Imran missed two of the first three games; Akram 6 wickets and 20 wides; no two XIs the same; Sohail 76; eight for 56; Akram's newspaper story; taxi note; 40 m / 80 m boundaries; Ramiz's circle; Inzamam asked to be left out; Gooch catch by Aaqib; Akram asking for the ball; Miandad's embrace.
+- Final (Wikipedia scorecard): 24/2, 139 stand, Imran 72, Miandad 58, Inzamam 42, Akram 33 off 18, 249/6, 124 off last 15 overs; England 69/4, stand 72 (S1 says 71; scorecard 69 to 141 = 72), 141/6 at 34.5 and 34.6 overs, Fairbrother 62, 227 all out, 22 runs, 87,182 people. Urdu Wikipedia's "6/227" is wrong (all out).
+- Rain semi-final: sources differ on 21 or 22 off one ball; BBC's Frindall gives 21, the screen showed 22 (India.com); both said. Rain delay 10 or 17 minutes: "a few minutes". D-L target: 5 to win.
+- "Next three must be won": Cricket Monthly / India.com ("last four games" there counts the semi-final); eight group games, five played = three left.
+- Changed from the draft: Zimbabwe score, "two losses to England", "four wins before the semi-final", prize money given to the hospital at the ceremony (no source) all removed.
+
+Result: 2100 words (~14 min), 17 scenes, 6 chapters, 31 AI stills. Title: "1992 ورلڈ کپ: پانچ میچ، ایک جیت، پھر پاکستان چیمپئن"
