@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "President John F. Kennedy Assassination Records Collection Act of 1992",
+  "url": "https://en.wikipedia.org/wiki/President_John_F._Kennedy_Assassination_Records_Collection_Act_of_1992",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "United States UFO files",
+  "url": "https://en.wikipedia.org/wiki/United_States_UFO_files",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "John F. Kennedy International Airport",
+  "url": "https://en.wikipedia.org/wiki/John_F._Kennedy_International_Airport",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "arrb-final-report.pdf",
+  "url": "https://www.archives.gov/research/jfk/review-board/report/arrb-final-report.pdf",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "National Archives Begins Online Release of JFK Assassination Records",
+  "url": "https://www.archives.gov/press/press-releases/2017/nr17-68",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Government releases classified JFK assassination documents – as it happened",
+  "url": "https://www.theguardian.com/us-news/live/2017/oct/26/jfk-files-released-assassination-documents-conspiracy-theories",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "National Archives Releases JFK Assassination Records",
+  "url": "https://www.archives.gov/press/press-releases/nr18-05",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Never Before Released JFK Assassination Records Opened to the Public",
+  "url": "https://www.archives.gov/press/press-releases/nr18-07",
+  "file": "web-8.md"
+ }
+]
