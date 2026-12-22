@@ -23,9 +23,13 @@ for (const line of readFileSync(path.join(import.meta.dirname, "LAUNCH-PLAN.md")
 }
 if (CLOUD) {
   const { slugFor } = await import("./lib.mjs");
+  // videos already started elsewhere (HQ button, other Claude sessions) are in the cloud index, not always in the local queue
+  const repo = JSON.parse(readFileSync(path.join(import.meta.dirname, "cloud/config.json"), "utf8")).repo;
+  const remote = new Set(((await (await fetch(`https://raw.githubusercontent.com/${repo}/main/state/index.json?x=${Date.now()}`)).json()).videos || []).map((v) => v.slug));
   for (const id of ids) {
     const topic = (readFileSync(path.join(ROOT, "channels", id, "topics.md"), "utf8").match(/^\s*1\.\s+(.+)$/m) || [])[1]?.replace(/\*\*/g, "").trim();
     const q = loadQueue(), have = q.videos.find((x) => x.slug === slugFor(id, topic));
+    if (remote.has(slugFor(id, topic)) || remote.has(have?.slug)) { console.log(`= ${slugFor(id, topic)} (already in the cloud)`); continue; }
     if (have && have.status !== "queued") { console.log(`= ${have.slug} (already started)`); continue; }
     const r = spawnSync(process.execPath, [path.join(import.meta.dirname, "cloud.mjs"), "start", id, topic], { cwd: ROOT, encoding: "utf8" });
     console.log(((r.stdout || "") + (r.stderr || "")).split("\n").filter((l) => /✓|✗/.test(l)).join(" ") || `? ${id}`);
