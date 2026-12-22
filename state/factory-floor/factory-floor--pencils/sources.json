@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Pencil",
+  "url": "https://en.wikipedia.org/wiki/Pencil",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Hindustan Pencils",
+  "url": "https://en.wikipedia.org/wiki/Hindustan_Pencils",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Colored pencil",
+  "url": "https://en.wikipedia.org/wiki/Colored_pencil",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Pencil swallowing: MedlinePlus Medical Encyclopedia",
+  "url": "https://www.medlineplus.gov/ency/article/002817.htm",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Mongolized",
+  "url": "http://timberlines.blogspot.com/2005/08/mongolized.html",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "The EPCON Plastic Pencil",
+  "url": "http://adlittlechronicles.blogspot.com/2008/07/epcon-plastic-pencil.html",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Graphite Grading Scale Explained | Pencils.com",
+  "url": "https://pencils.com/hb-graphite-grading-scale/",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Pastels: Everything You Need to Know Before Buying Soft, Hard, Oil or Pastel Pencils — Art is Fun",
+  "url": "https://www.art-is-fun.com/pastels",
+  "file": "web-8.md"
+ }
+]
