@@ -74,10 +74,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T21:32:27.092Z",
+   "at": "2026-12-22T22:28:38.811Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-black-box--tenerife-1977/draft-preview.mp4",
+    "realPct": 38,
+    "aiPct": 42,
+    "warnings": 0,
+    "summary": "172 shots · 16.7 min · real 38% · AI 42% · graphics 20% (real ≥ 25% required)"
+   },
+   "seconds": 3370
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T22:28:38.813Z"
   },
   "delivery": {
    "status": "todo"
@@ -111,5 +123,5 @@
    "note": "Claude: 172 shots · 16.7 min · real 38% · AI 42% · graphics 20% (real ≥ 25% required)"
   }
  ],
- "updated": "2026-12-22T21:14:44.612Z"
+ "updated": "2026-12-22T22:28:38.813Z"
 }
