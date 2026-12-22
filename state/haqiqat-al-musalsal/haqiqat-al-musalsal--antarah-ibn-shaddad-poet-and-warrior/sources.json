@@ -1,0 +1,47 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Antarah ibn Shaddad",
+  "url": "https://en.wikipedia.org/wiki/Antarah_ibn_Shaddad",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "ar",
+  "title": "عنترة بن شداد",
+  "url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D8%AA%D8%B1%D8%A9_%D8%A8%D9%86_%D8%B4%D8%AF%D8%A7%D8%AF",
+  "file": "wiki-ar-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Banu Abs",
+  "url": "https://en.wikipedia.org/wiki/Banu_Abs",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Internet History Sourcebooks: Medieval Sourcebook",
+  "url": "https://www.fordham.edu/halsall/source/640hangedpoems.html",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Antar of Antarah Ben Shedad El Absi English translation by Terrick Hamilton, from The International Library of Masterpieces, Literature, Art",
+  "url": "http://elfinspell.com/Masterpieces1Antar.html",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "VIAF",
+  "url": "https://viaf.org/viaf/264624082",
+  "file": "web-6.md"
+ }
+]
