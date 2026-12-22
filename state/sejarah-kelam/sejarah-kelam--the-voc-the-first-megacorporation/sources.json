@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Dutch East India Company",
+  "url": "https://en.wikipedia.org/wiki/Dutch_East_India_Company",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "id",
+  "title": "Perusahaan Hindia Timur Belanda",
+  "url": "https://id.wikipedia.org/wiki/Perusahaan_Hindia_Timur_Belanda",
+  "file": "wiki-id-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "VOC",
+  "url": "https://en.wikipedia.org/wiki/VOC",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Volatile organic compound",
+  "url": "https://en.wikipedia.org/wiki/Volatile_organic_compound",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "The Dutch East Indies Company - The First 100 Years",
+  "url": "https://www.gresham.ac.uk/lectures-and-events/the-dutch-east-indies-company-the-first-100-years",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "No Accounting Skills? No Moral Reckoning",
+  "url": "http://opinionator.blogs.nytimes.com/2014/04/27/no-accounting-skills-no-moral-reckoning/",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "VOC – United Dutch East India Company",
+  "url": "http://museum.wa.gov.au/explore/dirk-hartog/voc-united-dutch-east-india-company",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "A History of Modern Indonesia",
+  "url": "https://www.academia.edu/42846019",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Volatile Organic Compounds Enhance Allergic Airway Inflammation in an Experimental Mouse Model",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3389035",
+  "file": "web-9.md"
+ }
+]
