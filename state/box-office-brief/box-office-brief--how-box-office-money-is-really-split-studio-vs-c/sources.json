@@ -42,5 +42,19 @@
   "title": "Directed%20by%20Hollywood%20Edited%20by%20China.pdf",
   "url": "https://www.uscc.gov/sites/default/files/Research/Directed%20by%20Hollywood%20Edited%20by%20China.pdf",
   "file": "web-16.md"
+ },
+ {
+  "id": "S20",
+  "kind": "web",
+  "title": "Cinemark Holdings 2025 annual report to shareholders (Form ARS)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1385280/000119312526138063/cnk_2026_ars.pdf",
+  "file": "web-20.md"
+ },
+ {
+  "id": "S21",
+  "kind": "web",
+  "title": "AMC 10-K 2025, extracted lines (film exhibition costs)",
+  "url": "https://investor.amctheatres.com/sec-filings/all-sec-filings/content/0001411579-26-000016/0001411579-26-000016.pdf",
+  "file": "web-21.md"
  }
 ]
