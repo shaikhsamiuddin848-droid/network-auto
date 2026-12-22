@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:12:35.812Z",
+ "updated": "2026-12-22T23:21:46.033Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -413,8 +413,8 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "todo",
-    "renders": "running",
-    "plan": "todo",
+    "renders": "todo",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
@@ -427,7 +427,7 @@
    "who": "auto",
    "error": null,
    "title": "تیری یاد: نوے دن میں بنی پاکستان کی پہلی فلم",
-   "updated": "2026-12-22T22:24:22.126Z",
+   "updated": "2026-12-22T23:17:57.149Z",
    "preview": null,
    "final": null
   },
@@ -446,7 +446,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "todo",
-    "renders": "todo",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -460,7 +460,7 @@
    "who": "auto",
    "error": null,
    "title": "Riesending: 274 Stunden verletzt in 1000 Metern Tiefe",
-   "updated": "2026-12-22T20:00:49.931Z",
+   "updated": "2026-12-22T22:59:30.956Z",
    "preview": null,
    "final": null
   },

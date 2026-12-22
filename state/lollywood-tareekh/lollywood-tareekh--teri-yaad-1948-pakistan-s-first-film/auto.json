@@ -53,13 +53,21 @@
    "status": "todo"
   },
   "renders": {
-   "status": "running",
+   "status": "todo",
    "error": null,
    "started": "2026-12-22T22:24:22.124Z",
-   "at": "2026-12-22T22:24:22.126Z"
+   "at": "2026-12-22T23:17:57.149Z",
+   "result": {
+    "ai": 26,
+    "real": 0,
+    "sheets": 2,
+    "skipped": null
+   },
+   "seconds": 3215
   },
   "plan": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T23:17:57.137Z"
   },
   "draft": {
    "status": "todo"
@@ -104,5 +112,5 @@
    "note": "approved by Claude with the user's permission (night of 2026-12-23)"
   }
  ],
- "updated": "2026-12-22T22:24:22.126Z"
+ "updated": "2026-12-22T23:17:57.149Z"
 }
