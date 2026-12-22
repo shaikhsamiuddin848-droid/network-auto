@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:10:09.554Z",
+ "updated": "2026-12-22T19:10:16.369Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -91,13 +91,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T15:14:34.394Z",
+   "since": "2026-12-22T19:10:06.811Z",
    "stage": "approve_script",
    "stageStatus": "waiting",
    "who": "user",
    "error": null,
    "title": "300 रुपये का टिकट: ग्रॉस, नेट और शेयर का पूरा हिसाब",
-   "updated": "2026-12-22T18:22:55.317Z",
+   "updated": "2026-12-22T19:10:06.811Z",
    "preview": null,
    "final": null
   },
@@ -2375,6 +2375,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-22T19:09:46.108Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "sleepy-earth--rain-in-the-amazon",
+   "channel": "sleepy-earth",
+   "topic": "Rain in the Amazon",
+   "status": "active",
+   "added": "2026-12-22",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "todo",
+    "script": "todo",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": null,
+   "stage": "research",
+   "stageStatus": "todo",
+   "who": "auto",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-22T19:10:06.611Z",
    "preview": null,
    "final": null
   }

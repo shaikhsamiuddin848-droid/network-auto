@@ -15,4 +15,4 @@
 - Left out: the yearly total of ₹13,381 cr and "90% of films failed" (S2 trade estimates, not needed for the topic); the draft's language "share 53%" and its 2027 predictions (invented or wrong arithmetic).
 - Language check: written by Claude; the channel rule asks for a native Hindi speaker to check the first 3 scripts before the channel goes public.
 
-Result: 1178 words (~7 min), 11 scenes, 6 chapters, 15 AI stills. Title: "300 रुपये का टिकट: ग्रॉस, नेट और शेयर का पूरा हिसाब"
+Result: 1173 words (~7 min), 11 scenes, 6 chapters, 15 AI stills. Title: "300 रुपये का टिकट: ग्रॉस, नेट और शेयर का पूरा हिसाब"

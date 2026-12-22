@@ -535,6 +535,13 @@
    "topic": "The VOC: the first megacorporation",
    "status": "active",
    "added": "2026-12-22"
+  },
+  {
+   "slug": "sleepy-earth--rain-in-the-amazon",
+   "channel": "sleepy-earth",
+   "topic": "Rain in the Amazon",
+   "status": "active",
+   "added": "2026-12-22"
   }
  ]
 }
