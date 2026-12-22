@@ -1,0 +1,13 @@
+# Script + fact check: terra-estranha--lencois-maranhenses (Claude, 2026-12-22)
+
+- S9 (UNESCO): 156,562 ha, ~90,000 ha of dunes, largest fixed and mobile dune field in South America, beach 600 m to 2 km wide, unidirectional wind, barchans 50 cm–1 m near the shore and up to 30 m inland, chains up to 75 km long, more than 20 km inland, migration 4–25 m a year, lakes reappear in new places, algae/cyanobacteria on the beds, lagoons fed only by rain, more than 4,000 residents, recognition of communities at an early stage, tourism pressure.
+- S1/S2: created 2 June 1981 (155,000 ha in the decree; 156,584 ha in S2), three municipalities, park seat ~260 km from São Luís, deserts under 250 mm, sand brought by the Parnaíba and Preguiças rivers, dunes to 40 m, lagoons up to 100 m by 3 m, 27.5–32 °C, up to 1 m of depth lost a month, traíra dormant in wet mud, 133 plants / 112 birds, four endangered species, pininga turtle endemic.
+- S6 (scientific paper): 235 field days in 47 trips, Sept 2004–April 2006, searches until 23:00, 42 reptile species (24 snakes, 12 lizards, 2 worm lizards, 3 turtles, 1 alligator), ~81% only in restinga, restinga ~20% of the protected area, most lagoons under 1 m deep, rare lagoons 16–20 years old according to locals, up to 41% of the park under lagoons, ~70% of the rain January–May, two oases (1,100 and 850 ha), dunes burying vegetation and spilling lagoons into each other, slower when wet.
+- Sources disagree and the script says so: annual rain 1,200 mm (S1), 1,600 mm (S2), 1,600–2,400 mm (S6); dune height 30 m (S9) or 40 m (S1); why the water stays: impermeable rock (S1) or rising water table (S6, S9). Coast length 70 km (S1, S6), 72 km (S2), 80 km (S9): "mais de setenta".
+- S7 (g1): title granted 26 July 2024 in New Delhi; the three biomes. S2: ICMBio visitor numbers 280,878 (2021) and about 408,000 (2023). S1's "60,000 visitors a year" is outdated and left out.
+- S3: Casa de Areia (2005), Fernanda Montenegro and Fernanda Torres, filmed entirely in the park. S1/S2: Vormir in two Avengers films.
+- The "nota de perigo" is the channel's own device, worded as our own rating, not as a sourced fact. "Prédio de dez andares" is only a comparison for 30 m.
+- Left out: S4 (TV race, only a passing mention) and S5 (National Geographic page returned only its menu); the R$10 fee (may be outdated); S1's "carried inland up to 50 km" because S2 says 5–25 km and S9 "over 20 km".
+- Channel rule: a native Brazilian Portuguese speaker still has to check the first three scripts and subtitles before the channel goes public.
+
+Result: 1885 words (~13 min), 14 scenes, 6 chapters, 25 AI stills. Title: "Lençóis Maranhenses: o deserto que se enche de água"
