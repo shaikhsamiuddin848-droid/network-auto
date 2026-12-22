@@ -39,10 +39,15 @@
    "error": null
   },
   "voice": {
-   "status": "running",
+   "status": "done",
    "error": null,
    "started": "2026-12-22T19:59:21.131Z",
-   "at": "2026-12-22T19:59:21.133Z"
+   "at": "2026-12-22T20:00:49.931Z",
+   "result": {
+    "credits": 16365,
+    "minutes": 15
+   },
+   "seconds": 89
   },
   "photos": {
    "status": "todo"
@@ -96,5 +101,5 @@
    "note": "approved by Claude with the user's permission (night of 2026-12-23)"
   }
  ],
- "updated": "2026-12-22T19:59:21.133Z"
+ "updated": "2026-12-22T20:00:49.931Z"
 }
