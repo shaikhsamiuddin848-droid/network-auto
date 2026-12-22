@@ -1,5 +1,5 @@
 You are the picture editor for the faceless YouTube channel BOX OFFICE DESI (Hindi, engine E8 Fast-News). Video: "300 रुपये का टिकट: ग्रॉस, नेट और शेयर का पूरा हिसाब".
-I am attaching 1 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+I am attaching 8 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
 FORMAT "HOUSEFULL BOARD": cinema ticket-window board; day-wise collection; HIT/FLOP stamp
 SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Hindi): bars (कलेक्शन), stamp (HIT / FLOP), counter (दिन).
 
@@ -43,6 +43,146 @@ a12 | AI STILL | contract-on-counter | a blank contract sheet and a pen on a tic
 a13 | AI STILL | rubber-stamp-desk | a large wooden rubber stamp and a red ink pad on a blank ledger, close view, moody warm light | scene 9
 a14 | AI STILL | empty-seats-rows | endless rows of empty red cinema seats seen from above, one seat lit by a spotlight, dark hall | scene 10
 a15 | AI STILL | blank-marquee-night | a cinema marquee with blank glowing panels at night after rain, empty road, red and gold reflections | scene 11
+c001 | real | Ticket counter for balcony at Alankar Cinema, Pune.jpg | Alankar Cinema was a single screen cinema hall in Pune which has closed its doors. | 2023-03-31 | scene 2
+c002 | real | North Block, Raisina Hill, New Delhi 01.jpg | North Block, office of the Finance and Home Ministry, Govt. of India, Raisina Hill, New Delhi | 2019-01-10 | scene 4
+c003 | real | Regal Cinema 3.jpg | Regal cinema theatre at Colaba Junction in Mumbai, India. | 10 October | scene 4
+c004 | real | Alka Talkies - an iconic single screen cinema in Pune.jpg | Alka Talkies is a single screen cinema in Pune located on Lal Bahadur Shastri Road. Alka chowk near the cinema is a prom | 2023-06-12 | scene 4
+c005 | real | HyderabadCentralMall.jpg |  | scene 5
+c006 | real | Inox Multiplex Srinagar.jpg | Audi 1 of Inox Multiplex Srinagar | 2022-08-13 | scene 5
+c007 | real | Chicago (ILL), downtown, Oriental Theatre, 1926, Billy Elliot " IRRESISTIBLE " ( | &lt;a href="http://en.wikipedia.org/wiki/Ford_Center_for_the_Performing_Arts_Oriental_Theatre" rel="nofollow"&gt;en.wiki | 2010-06-09 | scene 5
+c008 | real | The Hammersmith Apollo Britain's Got Talent ITV Studios.jpg | Located in the west London inner-city suburb of Hammersmith. This is one of the UK’s largest and best-preserved super ci | 2024-06-02 | scene 6
+c009 | real | The Eros Cinema, Churchgate, Mumbai.jpg | Art-deco styled Eros Cinema in Churchgate, Mumbai | 2024-10-19 | scene 7
+c010 | real | Liberty Cinema at Marine Lines, Mumbai.jpg | Liberty Cinema at Marine Lines, Mumbai | 6 January  | scene 9
+c011 | real | Mumbai Skyline at Night.jpg | Skyline of Mumbai from across Back Bay. | 2011-03-29 | scene 11
+c012 | real | G7 Multiplex (Gaiety Galaxy).jpg | G7 Multiplex (Gaiety Galaxy) one of popular cinema in West Bandra, Mumbai. | 2019-03-21 | scene 11
+c013 | real | Elite Cinema Hall in Kolkata 02.jpg | Elite Cinema Hall in Kolkata | 2021-07-24 | scene 11
+c014 | real | Ticket counter for dress circle at Alankar Cinema, Pune.jpg | Alankar Cinema was a single screen cinema hall in Pune which has closed its doors. | 2023-03-31 | scene 2
+c015 | real | Movie tickets of Surya Cinema, North Lakhimpur, Assam.jpg | An old movie tickets (circa 2000) of Surya Cinema, North Lakhimpur, Assam | 2019-09-11 | scene 2
+c016 | real | Both sides of ₹2,000 Indian rupee bank note.jpg | Both sides of ₹2,000 Indian rupee bank note | Unknown da | scene 3
+c017 | real | GST India.png | Goods and services tax outline image | 2017-06-29 | scene 3
+c018 | real | North Block, Raisina Hill, New Delhi 02.jpg | North Block, office of the Finance and Home Ministry, Govt. of India, Raisina Hill, New Delhi | 2019-01-10 | scene 4
+c019 | real | Regal Cinema, Mumbai (25389).jpg | Regal Cinema, Mumbai | 17 May 202 | scene 4
+c020 | real | PVR Lulu in Lucknow.jpg | PVR Lulu in Lucknow | 2023-03-01 | scene 5
+c021 | real | Eros Cinema Theatre Mumbai (© Nrupen Madhvani).jpg | Art deco heritage cinema theatre in south Mumbai | 2006-01-17 | scene 7
+c022 | real | Prasada Imax, Hyderabad.jpg | Prasada Imax, Hyderabad | 2022-10-28 | scene 8
+c023 | real | Liberty Cinema, Marine Lines, Mumbai.jpg | Liberty Cinema, Marine Lines, Mumbai | 6 January  | scene 9
+c024 | real | Sri Krishnan Thoothu 1940 Film.jpg | A poster for "Sri Krishnan Thoothu", 1940 South Indian Tamil Film | 1940 | scene 9
+c025 | real | Mumbai, India, Bombay, Mumbai city skyline at night.jpg | Mumbai city offers a cosmopolitan and diverse lifestyle. Mumbai, India. | 2007-10-13 | scene 11
+c026 | real | Elite Cinema Hall in Kolkata 03.jpg | Elite Cinema Hall in Kolkata | 2021-07-24 | scene 11
+c027 | real | Metro Cinema ticket counters, Mumbai.jpg | The guard on the right was coming towards me to tell me I couldn't take photos. | 2008-03-20 | scene 2
+c028 | real | Raj Mandir Cinema, Jaipur 02.jpg | Raj Mandir Cinema, Jaipur | 2011-08-15 | scene 2
+c029 | real | 2018 (₹1) Indian 1 Rupee Note, Jamshedpur, Jharkhand ( Ank Kumar, Infosys Limite | 2018 (₹1) Indian 1 Rupee Note in Jamshedpur, Jharkhand. The Indian 1-rupee note (₹1) (₹1 = 100 paise) is the smallest In | 2023-05-18 | scene 3
+c030 | real | Workspace India.jpg | People working in a co-working space | 2023-08-04 | scene 3
+c031 | real | Hundred rupee note India.jpg | indian currency 💵 | 5 July 202 | scene 3
+c032 | real | North Block, Raisina Hill, New Delhi 07.jpg | North Block, office of the Finance and Home Ministry, Govt. of India, Raisina Hill, New Delhi | 2019-01-10 | scene 4
+c033 | real | Regal Cinema, Mumbai (48416).jpg | Regal Cinema, Mumbai | 17 May 202 | scene 4
+c034 | real | Eros Cinema and Cambatta Building, Mumbai.jpg | Eros Cinema and Cambatta Building, Mumbai | 17 Februar | scene 7
+c035 | real | Lv prasad statue .jpg | Indian film director and producer lv prasad bust statue in Prasad imax, hyderabad, India | 8 June 201 | scene 8
+c036 | real | Closeup of Liberty Cinema, Marine Lines, Mumbai.jpg | Closeup of Liberty Cinema, Marine Lines, Mumbai | 6 January  | scene 9
+c037 | real | Dronagiri night skyline.jpg | Skyline of Dronagiri at night in Navi Mumbai | 2025-12-23 | scene 11
+c038 | real | New Empire Cinema Hall MB01.jpg | New Empire Cinema Hall, Kolkata, India | 2025-07-05 | scene 11
+c039 | real | Star City Multiplex Himatnagar.jpg | Star City Multiplex movie theatre in Himatnagar, Gujarat, India. | 2017-03-06 | scene 1
+c040 | real | Raj Mandir Cinema, Jaipur 01.jpg | Raj Mandir Cinema, Jaipur | 2011-08-15 | scene 2
+c041 | real | 2018 (₹1) Indian 1 Rupee Note, Jamshedpur, Jharkhand ( Ank Kumar, Infosys Limite | 2018 (₹1) Indian 1 Rupee Note in Jamshedpur, Jharkhand. The Indian 1-rupee note (₹1) (₹1 = 100 paise) is the smallest In | 2023-05-18 | scene 3
+c042 | real | GST Bhavan, Hyderabad.jpg | GST Bhavan, Hyderabad | 2022-10-23 | scene 3
+c043 | real | North Block, Raisina Hill, New Delhi 05.jpg | North Block, office of the Finance and Home Ministry, Govt. of India, Raisina Hill, New Delhi | 2019-01-10 | scene 4
+c044 | real | Regal Cinema, Mumbai (70592).jpg | Regal Cinema, Mumbai | 17 May 202 | scene 4
+c045 | real | EROS Cinema, Mumbai.JPG | EROS theatre, Mumbai | 2012-01-28 | scene 7
+c046 | real | Full view of Liberty Cinema, Marine Lines, Mumbai.jpg | Full view of Liberty Cinema, Marine Lines, Mumbai | 6 January  | scene 9
+c047 | real | New Empire Cinema Hall MB05.jpg | New Empire Cinema Hall, Kolkata, India | 2025-11-09 | scene 11
+c048 | real | Rajesh Soni, Superintendent of Customs, Central GST and Central Excise, CBIC.jpg | Rajesh Soni, Superintendent of Customs, Central GST and Central Excise, CBIC | 2021-09-22 | scene 3
+c049 | real | North Block, Raisina Hill, New Delhi 03.jpg | North Block, office of the Finance and Home Ministry, Govt. of India, Raisina Hill, New Delhi | 2019-01-10 | scene 4
+c050 | real | Regal Cinema, Mumbai (56933).jpg | Regal Cinema, Mumbai | 17 May 202 | scene 4
+c051 | real | Eros Cinema Mumbai.jpg | TAKEN DURING WIKIPEDIA TAKES MUMBAI 1 PHOTOWALK | scene 7
+c052 | real | Prasads IMAX gaming section.jpg | The Gaming Section of Prasads IMAX | 2012-04-23 | scene 8
+c053 | real | Liberty Cinema.jpg | One of Arc Deco buildings of Mumbai | 2017-02-08 | scene 9
+c054 | real | New Empire Cinema Hall MB10.jpg | New Empire Cinema Hall, Kolkata, India | 2025-11-09 | scene 11
+c055 | real | Metro Cinema, Mumbai.JPG | Metro BIG Cinema (earlier Metro Adlabs (2006–2008), previously Metro Cinema (1938–2006)) is an Art Deco Heritage grade I | 2011-01-28 | scene 1
+c056 | real | 1000 rupee of India - T.jpg | 1000 rupee of India - T | 2024-05-05 | scene 3
+c057 | real | Rajesh Soni, Superintendent of Customs, Central GST and Central Excise CBIC CBEC | Rajesh Soni, Superintendent of Customs, Central GST and Central Excise CBIC CBEC Central Excise, Central GST, CGST, GST  | 2022-12-12 | scene 3
+c058 | real | North Block, Raisina Hill, New Delhi 06.jpg | North Block, office of the Finance and Home Ministry, Govt. of India, Raisina Hill, New Delhi | 2019-01-10 | scene 4
+c059 | real | Regal Cinema, Mumbai.jpg | Regal Cinema, Mumbai | 17 May 202 | scene 4
+c060 | real | PVR at Silver Arc Mall.jpg | This is the second PVR cinema in ludhiana city in Punjab | 2012-06-27 | scene 5
+c061 | real | Closeup of Eros Cinema facade.jpg | Eros Cinema (cinema in Mumbai, India) | 17 Februar | scene 7
+c062 | real | Mumbai Night City (18219784390).jpg | Took this Shot in the South of Mumbai, from the vantage point of the 34th floor | 2015-05-28 | scene 11
+c063 | real | New Empire Cinema Hall MB14.jpg | New Empire Cinema Hall, Kolkata, India | 2025-11-09 | scene 11
+c064 | real | Roasted Peanuts.jpg | one of common business in India. this roasted peanuts sold in front of every cinema hall. but now the multiplexes taking | 2016-06-30 | scene 1
+c065 | real | Raj Mandir Theatre, Jaipur.jpg | Raj Mandir Theatre in Jaipur, India. | 2019-03-18 | scene 2
+c066 | real | 50 Rupee of India - T.jpg | 50 Rupee of India - T | 2024-05-05 | scene 3
+c067 | real | North Block, Raisina Hill, New Delhi 04.jpg | North Block, office of the Finance and Home Ministry, Govt. of India, Raisina Hill, New Delhi | 2019-01-10 | scene 4
+c068 | real | Regal Cinema Mumbai.jpg | Regal Cinema, Shyama Prasad Mukherjee Chowk, Mumbai | 2020-03-03 | scene 4
+c069 | real | Detail of Eros Cinema facade.jpg | Eros Cinema (cinema in Mumbai, India) | 17 Februar | scene 7
+c070 | real | Coastal Road (Mumbai), by night.jpg | Coastal Road (Mumbai), by night | 2024-11-08 | scene 11
+c071 | real | New Empire Cinema Hall MB07.jpg | New Empire Cinema Hall, Kolkata, India | 2025-11-09 | scene 11
+c072 | real | Route to Pacific Mathura 05.JPG | Pacific Mall is situated in UPSIDC site-B, opposite Mathura Refinery. It boasts branded items like electronics goods, cr | 2007-08-25 | scene 1
+c073 | real | 20 Rupee of India - T.jpg | 20 Rupee of India - T | 2024-05-05 | scene 3
+c074 | real | Regal cinema Hall in Mumbai 01.jpg | Regal cinema Hall in Mumbai, Maharashtra | 2018-06-10 | scene 4
+c075 | real | Closeup of Eros Cinema entrance.jpg | Eros Cinema (cinema in Mumbai, India) | 17 Februar | scene 7
+c076 | real | Navi Mumbai Vashi.jpg | Vashi, Navi Mumbai skyline | 2019-03-25 | scene 11
+c077 | real | New Empire Cinema Hall MB15.jpg | New Empire Cinema Hall, Kolkata, India | 2025-11-09 | scene 11
+c078 | real | Jaipur Raj Mandir Cinema 15-07-2022 (img1).jpg | Raj Mandir Cinema | 2022-07-15 | scene 2
+c079 | real | 100 Rupee of India - S.jpg | 100 Rupee of India - S | 2024-05-05 | scene 3
+c080 | real | GST 2.0 India.png | New GST 2.0 India Reforms | 2025-09-22 | scene 3
+c081 | real | Regal cinema Hall in Mumbai 03.jpg | Regal cinema Hall in Mumbai, Maharashtra | 2018-06-10 | scene 4
+c082 | real | Detail of Eros Cinema lift.jpg | Eros Cinema (cinema in Mumbai, India) | 17 Februar | scene 7
+c083 | real | Mumbai Skyline Marine Drive Night.jpg | A view of the Mumbai skyline and Back Bay at night from Marine Drive. The tallest buildings in Mumbai, The Imperial towe | 2015-01-04 | scene 11
+c084 | real | New Empire Cinema Hall MB11.jpg | New Empire Cinema Hall, Kolkata, India | 2025-11-09 | scene 11
+c085 | real | Jaipur Raj Mandir Cinema 15-07-2022 (img2).jpg | Raj Mandir Cinema | 2022-07-15 | scene 2
+c086 | real | 100 Rupee of India - T.jpg | 100 Rupee of India - T | 2024-05-05 | scene 3
+c087 | real | Calcutta High Court.jpg | Formally established in 1862, the w:Calcutta High Court was then known as High Court of Judicature at w:Fort William. Th | 2007-11-19 | scene 3
+c088 | real | Regal cinema Hall in Mumbai 02.jpg | Regal cinema Hall in Mumbai, Maharashtra | 2018-06-10 | scene 4
+c089 | real | Stairs in Eros Cinema.jpg | Eros Cinema (cinema in Mumbai, India) | 17 Februar | scene 7
+c090 | real | A night in Mumbai.jpg | One of the most recent developed Seaface in Mumbai, in Bandra | 2019-05-13 | scene 11
+c091 | real | New Empire Cinema Hall MB09.jpg | New Empire Cinema Hall, Kolkata, India | 2025-11-09 | scene 11
+c092 | real | Raj Mandir Cinema (5336565581).jpg | At Jaipur in India's Rajasthan state. | 2010-12-25 | scene 2
+c093 | real | 1000 rupee of India - S.jpg | 1000 rupee of India - S | 2024-05-05 | scene 3
+c094 | real | Indian Mercantile Mansion with Regal Cinema on the far left.jpg | Indian Mercantile Mansion with Regal Cinema on the far left as seen from the road in front of Sir Cowasji Jehangir Publi | 17 May 202 | scene 4
+c095 | real | Eros Cinema facade closeup.jpg | Eros Cinema facade closeup | 17 Februar | scene 7
+c096 | real | Silhouette of Powai skyline Mumbai.JPG | Wonderful silhouette of building at dusk. | 2013-10-18 | scene 11
+c097 | real | New Empire Cinema Hall MB02.jpg | New Empire Cinema Hall, Kolkata, India | 2025-07-05 | scene 11
+c098 | real | 50 Rupee of India - S.jpg | 50 Rupee of India - S | 2024-05-05 | scene 3
+c099 | real | Regal cinema, Mumbai.JPG | Regal cinema, Mumbai | 2012-01-28 | scene 4
+c100 | real | Detail of Eros Cinema lift door.jpg | Eros Cinema (cinema in Mumbai, India) | 17 Februar | scene 7
+c101 | real | New Empire Cinema Hall MB12.jpg | New Empire Cinema Hall, Kolkata, India | 2025-11-09 | scene 11
+c102 | real | 20 Rupee of India - S.jpg | 20 Rupee of India - S | 2024-05-05 | scene 3
+c103 | real | Regal cinema mumbai.JPG |  | 2012-01-28 | scene 4
+c104 | real | Renovated premises of Eros Cinema.jpg | Eros Cinema (cinema in Mumbai, India) | 17 Februar | scene 7
+c105 | real | Mumbai Festive Night.jpg | Ganesh Lights Tumblr: www.tumblr.com/blog/icreatewallpapers Twitter: @vidur_malhotra Facebook: www.facebook.com/vidurm1  | 2016-09-15 | scene 11
+c106 | real | New Empire Cinema Hall MB03.jpg | New Empire Cinema Hall, Kolkata, India | 2025-07-05 | scene 11
+c107 | real | Raj Mandir Movie Theater.jpg | Biggest Movie Theater in India | 2005-03-07 | scene 2
+c108 | real | Regal Cinema Mumbai 2.jpg | Regal Cinema one of Art Deco buildings of MumbaiArc | 2011-12-09 | scene 4
+c109 | real | Side view of Eros Cinema.jpg | Eros Cinema (cinema in Mumbai, India) | 17 Februar | scene 7
+c110 | real | New Empire Cinema Hall MB04.jpg | New Empire Cinema Hall, Kolkata, India | 2025-11-09 | scene 11
+c111 | real | India DSC01466 (16721269742).jpg | DSC01466 | 2015-02-23 | scene 2
+c112 | real | Regal Cinema, Colaba, Mumbai.jpg | TAKEN DURING WIKIPEDIA TAKES MUMBAI 1 PHOTOWALK | scene 4
+c113 | real | Eros Cinema new look after renovation.jpg | Eros Cinema (cinema in Mumbai, India) | 17 Februar | scene 7
+c114 | real | New Empire Cinema Hall MB06.jpg | New Empire Cinema Hall, Kolkata, India | 2025-11-09 | scene 11
+c115 | real | India DSC01465 (16102398513).jpg | DSC01465 | 2015-02-23 | scene 2
+c116 | real | Indian currency….jpg | Indian 500 rupees currency | 2023-06-06 | scene 3
+c117 | real | Regal Cinema theatre, Mumbai.jpg | Regal Cinema theatre, Mumbai | 2025-08-11 | scene 4
+c118 | real | Detail of roof at entrance of Eros Cinema.jpg | Eros Cinema (cinema in Mumbai, India) | 17 Februar | scene 7
+c119 | real | Mumbai Central (9169640).jpeg | 500px provided description: One evening here in Mumbai, just before it started pouring [#night ,#buildings ,#cityscape , | 13 October | scene 11
+c120 | real | New Empire Cinema Hall MB17.jpg | New Empire Cinema Hall, Kolkata, India | 2025-11-09 | scene 11
+c121 | real | One rupee note.jpg | One rupee note | 2025-10-08 | scene 3
+c122 | real | Mumbai, cinema regal, esterno 00.jpg | Buildings and street views in Mumbai | 2019-11-01 | scene 4
+c123 | real | Lift door and stairs of Eros Cinema.jpg | Eros Cinema (cinema in Mumbai, India) | 17 Februar | scene 7
+c124 | real | New Empire Cinema Hall MB16.jpg | New Empire Cinema Hall, Kolkata, India | 2025-11-09 | scene 11
+c125 | real | Indian Rupee - ഇന്ത്യൻ രൂപ 14.JPG | Indian Rupee - ഇന്ത്യൻ രൂപ | 2012-05-29 | scene 3
+c126 | real | Mumbai, cinema regal, esterno 01.jpg | Buildings and street views in Mumbai | 2019-11-01 | scene 4
+c127 | real | Art Deco type at Eros Cinema.jpg | Eros Cinema (cinema in Mumbai, India) | 17 Februar | scene 7
+c128 | real | Skyline (68484139).jpeg | 500px provided description: Skyline At Powai,Mumbai [#Skyline ,#Mumbai ,#At Night] | 14 Februar | scene 11
+c129 | real | Elite Cinema Hall in Kolkata.jpg | Elite Cinema Hall in Kolkata | 2016-09-21 | scene 11
+c130 | real | Indian Rupee - ഇന്ത്യൻ രൂപ 15.JPG | Indian Rupee - ഇന്ത്യൻ രൂപ | 2012-05-29 | scene 3
+c131 | real | Mumbai, cinema regal, interno 02.jpg | Buildings and street views in Mumbai | 2019-11-01 | scene 4
+c132 | real | Stairs inside Eros Cinema.jpg | Stairs inside Eros Cinema | 17 Februar | scene 7
+c133 | real | Hiranandani Gardens skyline.JPG | Hiranandani Gardens skyline in the night. Picture take from Lake Homes rooftop | 2015-09-12 | scene 11
+c134 | real | New Empire Cinema Hall MB08.jpg | New Empire Cinema Hall, Kolkata, India | 2025-11-09 | scene 11
+c135 | real | 5-500 Indian Rupees.jpg | 5-500 Indian Rupees | 2025-05-11 | scene 3
+c136 | real | Mumbai, cinema regal, interno 01.jpg | Buildings and street views in Mumbai | 2019-11-01 | scene 4
+c137 | real | Interior of Eros Cinema on first floor.jpg | Interior of Eros Cinema on first floor | 17 Februar | scene 7
+c138 | real | New Empire Cinema Hall MB13.jpg | New Empire Cinema Hall, Kolkata, India | 2025-11-09 | scene 11
+c139 | real | Front page of a 5 Rupee Note.jpg | Front page of a 5 Rupee Note | 2021-10-07 | scene 3
+c140 | real | Front view of Regal Cinema, Colaba, Mumbai.jpg | Front view of Regal Cinema, Colaba, Mumbai. This Art Deco building is part of Victorian Gothic and Art Deco Ensembles of | 2023-06-23 | scene 4
 
 ========== NARRATION (start time in seconds | sentence) ==========
 SCENE 01 (length 43.1s)

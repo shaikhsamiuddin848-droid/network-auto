@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:37:08.962Z",
+ "updated": "2026-12-22T21:47:55.531Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -82,8 +82,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "done",
     "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
@@ -91,13 +91,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-22T21:47:44.156Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
    "error": null,
    "title": "300 रुपये का टिकट: ग्रॉस, नेट और शेयर का पूरा हिसाब",
-   "updated": "2026-12-22T21:26:56.558Z",
+   "updated": "2026-12-22T21:47:44.156Z",
    "preview": null,
    "final": null
   },
