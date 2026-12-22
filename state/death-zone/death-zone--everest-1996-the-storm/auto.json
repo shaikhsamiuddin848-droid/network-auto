@@ -17,19 +17,24 @@
    "status": "done",
    "error": null,
    "started": "2026-12-22T18:22:58.179Z",
-   "at": "2026-12-22T18:29:25.349Z",
+   "at": "2026-12-22T20:15:23.654Z",
    "result": {
     "byClaude": true,
     "draftError": "OmniRoute HTTP 502: {\"error\":{\"message\":\"llm7/deepseek-r1-0528: model — [400]: Model 'deepseek-r1-0528' is currently unavailable. (HTTP 400); mistral/mistral-large-4: auth — [403]: upstream error (HTTP 403)\",\"type\":\"server_error\",\"code\":\"bad_gateway\"},\"diagnostics\":{\"poolSize\":50,\"attempted\":2,\"excl"
    },
-   "seconds": 387
+   "seconds": 387,
+   "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-22T18:29:25.366Z"
+   "status": "done",
+   "at": "2026-12-22T20:15:23.656Z",
+   "note": "Claude: 2584 words, 19 scenes",
+   "request": null,
+   "error": null
   },
   "approve_script": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T20:15:23.657Z"
   },
   "voice": {
    "status": "todo"
@@ -59,6 +64,17 @@
    "status": "todo"
   }
  },
- "log": [],
- "updated": "2026-12-22T18:29:25.366Z"
+ "log": [
+  {
+   "at": "2026-12-22T20:15:23.654Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-22T20:15:23.656Z",
+   "stage": "factcheck",
+   "note": "Claude: 2584 words, 19 scenes"
+  }
+ ],
+ "updated": "2026-12-22T20:15:23.657Z"
 }
