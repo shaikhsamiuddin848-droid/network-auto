@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Alif Laila",
+  "url": "https://en.wikipedia.org/wiki/Alif_Laila",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "ur",
+  "title": "الف لیلی ٹی وی (انڈین)",
+  "url": "https://ur.wikipedia.org/wiki/%D8%A7%D9%84%D9%81_%D9%84%DB%8C%D9%84%DB%8C_%D9%B9%DB%8C_%D9%88%DB%8C_(%D8%A7%D9%86%DA%88%DB%8C%D9%86)",
+  "file": "wiki-ur-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Dangal (TV channel)",
+  "url": "https://en.wikipedia.org/wiki/Dangal_(TV_channel)",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "One Thousand and One Nights",
+  "url": "https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Sagar Pictures | Leading Media House",
+  "url": "http://www.sagarpictures.com/",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "ALF LAYLA WA LAYLA",
+  "url": "http://www.iranicaonline.org/articles/alf-layla-wa-layla",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "The Arabian Nights: a thousand and one illustrations",
+  "url": "https://www.theguardian.com/books/2011/mar/12/arabian-nights-illustration",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "1,001 flights of fancy",
+  "url": "https://www.theguardian.com/books/2008/dec/27/arabian-nights-malcolm-c-lyons",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "New Arabian Nights translation to strip away earlier versions’ racism and sexism",
+  "url": "https://www.theguardian.com/books/2021/dec/15/new-arabian-nights-translation-to-strip-away-earlier-versions-racism-and-sexism",
+  "file": "web-9.md"
+ }
+]
