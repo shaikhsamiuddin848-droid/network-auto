@@ -1,0 +1,54 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Belchite",
+  "url": "https://en.wikipedia.org/wiki/Belchite",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "es",
+  "title": "Belchite",
+  "url": "https://es.wikipedia.org/wiki/Belchite",
+  "file": "wiki-es-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Battle of Belchite (1937)",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Belchite_(1937)",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "VIAF",
+  "url": "https://viaf.org/viaf/167398603",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "GeoHack - Belchite",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=Belchite&params=41_18_23_N_0_45_15_W_region:ES_type:city",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "GeoHack - Battle of Belchite (1937)",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=Battle_of_Belchite_(1937)&params=41.3000_N_0.7500_W_source:wikidata",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Search results | JSTOR",
+  "url": "https://www.jstor.org/action/doBasicSearch?Query=%22Battle+of+Belchite%22+1937&acc=on&wc=on",
+  "file": "web-7.md"
+ }
+]
