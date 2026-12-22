@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:49:40.274Z",
+ "updated": "2026-12-22T19:50:12.297Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -124,13 +124,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T18:28:50.120Z",
+   "since": "2026-12-22T18:31:19.333Z",
    "stage": "factcheck",
    "stageStatus": "waiting",
    "who": "claude",
    "error": null,
    "title": null,
-   "updated": "2026-12-22T18:28:50.120Z",
+   "updated": "2026-12-22T18:31:19.333Z",
    "preview": null,
    "final": null
   },
@@ -256,13 +256,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T18:28:30.771Z",
+   "since": "2026-12-22T18:32:15.585Z",
    "stage": "factcheck",
    "stageStatus": "waiting",
    "who": "claude",
    "error": null,
    "title": null,
-   "updated": "2026-12-22T18:28:30.771Z",
+   "updated": "2026-12-22T18:32:15.585Z",
    "preview": null,
    "final": null
   },
@@ -278,8 +278,8 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
-    "voice": "todo",
+    "approve_script": "done",
+    "voice": "running",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -289,13 +289,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T18:32:05.913Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2026-12-22T19:49:49.441Z",
+   "stage": "voice",
+   "stageStatus": "running",
+   "who": "auto",
    "error": null,
    "title": "Amelia Earhart's Last Known Position",
-   "updated": "2026-12-22T18:32:05.913Z",
+   "updated": "2026-12-22T19:49:49.441Z",
    "preview": null,
    "final": null
   },
@@ -805,8 +805,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -817,13 +817,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T15:50:55.382Z",
-   "stage": "factcheck",
+   "since": "2026-12-22T19:49:47.364Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T18:22:55.382Z",
+   "title": "کائنات کتنی بڑی ہے؟ اور کیا اس کا کوئی کنارہ ہے؟",
+   "updated": "2026-12-22T19:49:47.364Z",
    "preview": null,
    "final": null
   },
