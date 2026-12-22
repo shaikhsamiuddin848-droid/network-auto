@@ -421,6 +421,13 @@
    "topic": "The woolly mammoth",
    "status": "active",
    "added": "2026-12-22"
+  },
+  {
+   "slug": "lost-treasure--the-san-jose-galleon",
+   "channel": "lost-treasure",
+   "topic": "The San José galleon",
+   "status": "active",
+   "added": "2026-12-22"
   }
  ]
 }
