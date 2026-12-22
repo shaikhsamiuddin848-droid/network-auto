@@ -1,0 +1,10 @@
+# Script + fact check: ueberleben--the-riesending-cave-rescue-2014 (Claude, 2026-12-22)
+
+- S2 (de.wikipedia): entry 7 June noon, accident 8 June about 01:30 at ~1000 m, skull/brain trauma + broken cheekbone, helmet only slightly damaged, 6 km / 12 h climb out, transport from 13 June, out 19 June 11:44, 728 helpers, 202 in the cave (89 I, 42 A, 27 D, 24 CH, 20 HR), up to 60 at once, 90% of equipment, 10 + 10 kg bags, construction foam, counterweights, manual winch, closure with permit, six years / one tonne of material, Sabine Zimmerebner 2015.
+- S10 (Tiroler Tageszeitung, APA/dpa): day-by-day chronology 7–19 June incl. bivouacs 5, 4, 3 (~700 m), 2 (~500 m), 1, "Lange Gerade" ~900 m, 274 hours; first doctor had to give up on 9 June.
+- S14 / S11 (Salzburg24): Krammer (48 h with the patient, seven doctors, 150 m in a day, "Stalldrang", tent without floor), 100 kg stretcher, 180 m free-hanging, cave link, "kein Regelbuch, keinen Masterplan", the request to fly over the Stöhrhaus, KIT technician.
+- S13 (NZZ): neurosurgeon's statement, five bivouacs, Swiss paramedic, two-day shifts, 12–48 h recovery. S5 (Welt): 960,000 €, Westhauser's share, steel grate. S9 (FAZ): minister's reason for closing. S8 (Berchtesgadener Anzeiger): tours, fear of rockfall and rain, 1148 m, 19.2 km, Salzburg water. S1: 11 rescuers on the first evening, 10 h climb (conflict shown on air), return to caving by 2016.
+- Conflicts: PBS says the colleague needed "three days" to raise the alarm (contradicted by every other source, not used). Depth of the entrance shaft 180–200 m: "fast zweihundert" / "rund hundertachtzig". First doctor arrived afternoon/evening of 11 June: only the date is used. Cave length given as "more than nineteen kilometres" (19.2–23.8 km depending on year).
+- The three "Was würdest du tun?" pauses list options as our own weighing, not as thoughts or quotes of the people involved. Draft text was not reused. The "Baustelle" traffic comparison is ours.
+
+Result: 2030 words (~14 min), 19 scenes, 8 chapters, 40 AI stills. Title: "Riesending: 274 Stunden verletzt in 1000 Metern Tiefe"
