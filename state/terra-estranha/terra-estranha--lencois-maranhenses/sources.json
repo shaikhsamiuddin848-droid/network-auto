@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Lençóis Maranhenses National Park",
+  "url": "https://en.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "pt",
+  "title": "Parque Nacional dos Lençóis Maranhenses",
+  "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_dos_Len%C3%A7%C3%B3is_Maranhenses",
+  "file": "wiki-pt-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "The House of Sand",
+  "url": "https://en.wikipedia.org/wiki/The_House_of_Sand",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Celebrity Race Across the World series 2",
+  "url": "https://en.wikipedia.org/wiki/Celebrity_Race_Across_the_World_series_2",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "A Sea of Dunes",
+  "url": "https://www.nationalgeographic.com/magazine/2010/07/brazil-dunes/",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Reptiles from Lençóis Maranhenses National Park, Maranhão, northeastern Brazil",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3520146",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Lençóis Maranhenses são oficialmente Patrimônio Natural da Humanidade pela Unesco",
+  "url": "https://g1.globo.com/ma/maranhao/noticia/2024/07/26/lencois-maranhenses-e-oficialmente-patrimonio-natural-da-humanidade-pela-unesco.ghtml",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "GeoHack - Lençóis Maranhenses National Park",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=Len%C3%A7%C3%B3is_Maranhenses_National_Park&params=02_32_S_43_07_W_type:landmark_scale:100000_region:BR",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Len&ccedil;&oacute;is Maranhenses National Park",
+  "url": "https://whc.unesco.org/en/list/1611",
+  "file": "web-9.md"
+ }
+]
