@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Burj Khalifa",
+  "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Jeddah Tower",
+  "url": "https://en.wikipedia.org/wiki/Jeddah_Tower",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "At the Top (Burj Khalifa)",
+  "url": "https://en.wikipedia.org/wiki/At_the_Top_(Burj_Khalifa)",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "World's tallest building opens in Dubai",
+  "url": "http://news.bbc.co.uk/2/hi/business/8439618.stm",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Vanity height: how much space in skyscrapers is unoccupiable?",
+  "url": "https://www.theguardian.com/cities/2017/feb/03/skyscrapers-vanity-height-graphics-numbers",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "BBC One - Supersized Earth, A Place to Live, Burj Khalifa Window Cleaning",
+  "url": "http://www.bbc.co.uk/programmes/p0115wg9",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "World's tallest building, Burj Khalifa, reopens observation deck",
+  "url": "https://www.theguardian.com/world/2010/apr/05/burj-khalifa-reopens-observation",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Dubai Burj Khalifa: Ramadan fast 'lasts longer high up'",
+  "url": "https://www.bbc.com/news/world-middle-east-14437334",
+  "file": "web-8.md"
+ }
+]
