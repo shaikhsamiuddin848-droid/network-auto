@@ -1,0 +1,46 @@
+[
+ {
+  "id": "S1",
+  "kind": "news",
+  "title": "Avengers Doomsday Box Office: ₹131.50 Crore on Day 1 - jeevanutsahnews.in (18 Dec 2026)",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbmxidnREOTFsVnJlTTJ3dW1BQ0p0b29kSDF2TUhCZUxaSko2UWRMQU1PbldIcDN3YkhiZzQ2X0wtX0wzclJScXpyUGNCck9aSVlZZnZfbGJCQVc1bHVLejlFOWc5NDVyVGtTSmo1eTE1NkxkTjN0U3dndXpWcDJxdHhTWllDb1Y3cmc?oc=5",
+  "file": "news-1.md"
+ },
+ {
+  "id": "S2",
+  "kind": "news",
+  "title": "Dhurandhar 2 and Ramayana Dominate Indian Box Office as 2026 Emerges as Record-Breaking Year - Bold News (22 Dec 2026)",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRjU5dWFqYlVvamcweElMMy1kY2xjd1NUZnlJSV9sS1ZvVlZOdjlGV01xbV9WU01mNmtNbUlRbHZBT2tRcXF2UlVXNkQ2dFFFUXRRLWhXWHNpTTV6R1p5YTFUMlRWWFZaNGNhR0VlMDJvUEQwN09SVFFxNmswVXgyQXFzSExKTTFYcnpSeFNNdEFkMGg0SzVZYXg4SW9LTmxHZVdpeWVsRXVlMmlmb2lRQkpLV05yS2QyWjdXZw?oc=5",
+  "file": "news-2.md"
+ },
+ {
+  "id": "S3",
+  "kind": "news",
+  "title": "Avengers: Doomsday Every Box Office Record and Milestone - Sacnilk (21 Dec 2026)",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONUxLSVNoRTVSMVBrcXA5WXBleUxkbkFQa0pycmhMSnM2azNfMXhibVBXaUdRdVRxOUUxTWNkUUdmR2owSGRxMmtTYkdBRjYtVEQ1X0JCd3dFNklXREpUUU00bmhZck9EVXl3VGt6UEpZdU9TRVRGNmlfdzZOOFp3OWRROW5FR1RRZzBlSjNkNA?oc=5",
+  "file": "news-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Godzilla vs. Kong",
+  "url": "https://en.wikipedia.org/wiki/Godzilla_vs._Kong",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "wikipedia",
+  "lang": "hi",
+  "title": "गॉडज़िला वर्सेज कौंग",
+  "url": "https://hi.wikipedia.org/wiki/%E0%A4%97%E0%A5%89%E0%A4%A1%E0%A4%9C%E0%A4%BC%E0%A4%BF%E0%A4%B2%E0%A4%BE_%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%B8%E0%A5%87%E0%A4%9C_%E0%A4%95%E0%A5%8C%E0%A4%82%E0%A4%97",
+  "file": "wiki-hi-5.txt"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Godzilla x Kong: Supernova Movie | Official Movie Site | Warner Bros. Pictures",
+  "url": "https://www.godzillavskong.com/",
+  "file": "web-6.md"
+ }
+]

@@ -1,0 +1,64 @@
+{
+ "slug": "box-office-desi--gross-vs-net-vs-share-indian-box-office-terms",
+ "channel": "box-office-desi",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T14:57:25.198Z",
+   "at": "2026-12-22T15:01:47.382Z",
+   "result": {
+    "sources": 6,
+    "facts": true
+   },
+   "seconds": 262
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:01:47.401Z",
+   "at": "2026-12-22T15:06:28.929Z",
+   "result": {
+    "words": 1204,
+    "draft": true
+   },
+   "seconds": 282
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-22T15:06:28.939Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-22T15:06:28.939Z"
+}

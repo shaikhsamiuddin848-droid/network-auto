@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Apollo 13 (film)",
+  "url": "https://en.wikipedia.org/wiki/Apollo_13_(film)",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Apollo 13",
+  "url": "https://en.wikipedia.org/wiki/Apollo_13",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Tom Hanks",
+  "url": "https://en.wikipedia.org/wiki/Tom_Hanks",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Apollo 13 - NASA",
+  "url": "https://www.nasa.gov/mission/apollo-13/",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Apollo 13: Mission Details - NASA",
+  "url": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Apollo by the Numbers",
+  "url": "https://history.nasa.gov/SP-4029/Apollo_13h_Timeline.htm",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles - NASA Technical Reports Server (NTRS)",
+  "url": "https://ntrs.nasa.gov/search.jsp?R=19970009949",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "The Apollo Lunar Surface Journal and Apollo Flight Journal - NASA",
+  "url": "https://www.hq.nasa.gov/alsj/a13/AS13_TEC.txt",
+  "file": "web-8.md"
+ }
+]

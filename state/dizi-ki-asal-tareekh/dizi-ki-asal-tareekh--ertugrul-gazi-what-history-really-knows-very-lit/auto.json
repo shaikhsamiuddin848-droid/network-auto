@@ -1,0 +1,58 @@
+{
+ "slug": "dizi-ki-asal-tareekh--ertugrul-gazi-what-history-really-knows-very-lit",
+ "channel": "dizi-ki-asal-tareekh",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T14:57:25.196Z",
+   "at": "2026-12-22T15:02:01.220Z",
+   "result": {
+    "sources": 9,
+    "facts": true
+   },
+   "seconds": 276
+  },
+  "script": {
+   "status": "failed",
+   "error": "Expected ',' or ']' after array element in JSON at position 2703 (line 27 column 6)",
+   "started": "2026-12-22T15:02:01.238Z",
+   "at": "2026-12-22T15:02:45.614Z"
+  },
+  "factcheck": {
+   "status": "todo"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-22T15:02:45.614Z"
+}

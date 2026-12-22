@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Amelia Earhart",
+  "url": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Speculation on the disappearance of Amelia Earhart and Fred Noonan",
+  "url": "https://en.wikipedia.org/wiki/Speculation_on_the_disappearance_of_Amelia_Earhart_and_Fred_Noonan",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Amelia Rose Earhart",
+  "url": "https://en.wikipedia.org/wiki/Amelia_Rose_Earhart",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Purdue University",
+  "url": "http://www.lib.purdue.edu/spcol/aearhart/",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Records Relating to Amelia Earhart",
+  "url": "https://www.archives.gov/news/topics/earhart",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Earhart, Amelia, 1897-1937",
+  "url": "https://catalog.archives.gov/id/10583103",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Outstanding Alumnae",
+  "url": "https://libraries.psu.edu/about/collections/ogontz-school-1850-1950/outstanding-alumnae",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Earhart expedition update: Underwater survey of Taraia Object begins",
+  "url": "https://www.purdue.edu/newsroom/2026/Q4/earhart-expedition-update-underwater-survey-of-taraia-object-begins/",
+  "file": "web-8.md"
+ }
+]

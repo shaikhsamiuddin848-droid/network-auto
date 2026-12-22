@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "1996 Mount Everest disaster",
+  "url": "https://en.wikipedia.org/wiki/1996_Mount_Everest_disaster",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Doug Hansen (Everest)",
+  "url": "https://en.wikipedia.org/wiki/Doug_Hansen_(Everest)",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Timeline of the 1996 Mount Everest disaster",
+  "url": "https://en.wikipedia.org/wiki/Timeline_of_the_1996_Mount_Everest_disaster",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Explorers’ Last Words and Technology: From Robert Falcon Scott to Rob Hall",
+  "url": "https://www.nationalgeographic.com/adventure/article/explorers-last-words-and-technology-from-robert-falcon-scott-to-rob-hall",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Wind Chill",
+  "url": "https://www.noaa.gov/jetstream/synoptic/wind-chill",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "NOVA Online | Everest | High Exposure, Epilogue",
+  "url": "https://www.pbs.org/wgbh/nova/everest/exposure/epilogue.html",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Storm Over Everest | FRONTLINE",
+  "url": "https://www.pbs.org/wgbh/pages/frontline/everest/",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Roundtable - The Ethics Of Climbing | Storm Over Everest | FRONTLINE",
+  "url": "https://www.pbs.org/wgbh/pages/frontline/everest/etc/roundtable.html",
+  "file": "web-8.md"
+ }
+]

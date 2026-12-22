@@ -1,0 +1,58 @@
+{
+ "slug": "duniya-decoded--why-the-strait-of-hormuz-matters",
+ "channel": "duniya-decoded",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:01:44.931Z",
+   "at": "2026-12-22T15:08:46.610Z",
+   "result": {
+    "sources": 9,
+    "facts": true
+   },
+   "seconds": 422
+  },
+  "script": {
+   "status": "running",
+   "error": null,
+   "started": "2026-12-22T15:08:51.457Z",
+   "at": "2026-12-22T15:08:51.459Z"
+  },
+  "factcheck": {
+   "status": "todo"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-22T15:08:51.459Z"
+}

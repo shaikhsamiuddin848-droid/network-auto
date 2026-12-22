@@ -1,0 +1,47 @@
+{
+ "slug": "ajaib-al-ard--socotra-the-alien-island",
+ "channel": "ajaib-al-ard",
+ "stages": {
+  "research": {
+   "status": "todo"
+  },
+  "script": {
+   "status": "todo"
+  },
+  "factcheck": {
+   "status": "todo"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-22T14:57:21.462Z"
+}

@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Ertuğrul",
+  "url": "https://en.wikipedia.org/wiki/Ertu%C4%9Frul",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "ur",
+  "title": "ارطغرل",
+  "url": "https://ur.wikipedia.org/wiki/%D8%A7%D8%B1%D8%B7%D8%BA%D8%B1%D9%84",
+  "file": "wiki-ur-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Ertuğrul Gazi Mosque",
+  "url": "https://en.wikipedia.org/wiki/Ertu%C4%9Frul_Gazi_Mosque",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Diriliş: Ertuğrul",
+  "url": "https://en.wikipedia.org/wiki/Dirili%C5%9F:_Ertu%C4%9Frul",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "What is Dirilis Ertugrul and why does Imran Khan want Pakistanis to watch it?",
+  "url": "https://images.dawn.com/news/1183827",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Ertugrul Cavalry Regiment of the Mansure Army",
+  "url": "https://www.worldhistory.org/image/12591/ertugrul-cavalry-regiment-of-the-mansure-army/",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Pakistan: Locals erect statue of Ertugrul Gazi",
+  "url": "https://www.aa.com.tr/en/asia-pacific/pakistan-locals-erect-statue-of-ertugrul-gazi/1890270",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Historical figure’s bust removed after resemblance to an actor",
+  "url": "https://www.hurriyetdailynews.com/historical-figures-bust-removed-after-resemblance-to-an-actor-155468",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Ertugrul's statue bearing resemblance to Engin Altan removed in Turkey",
+  "url": "https://www.thenews.com.pk/latest/670710-ertugruls-statue-bearing-resemblance-to-engin-altan-removed-in-turkey",
+  "file": "web-9.md"
+ }
+]
