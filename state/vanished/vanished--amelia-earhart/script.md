@@ -29,7 +29,7 @@ Format: written + fact-checked by Claude from the raw sources (Network Auto), se
 ## Scene 5: A flat sliver of land
 **VISUAL:** real: Lae airfield New Guinea · Howland Island · Howland Island map · Lockheed Electra cockpit Earhart | AI: jungle-airstrip-morning, electra-over-ocean, cloud-shadows-sea
 
-**VO:** Their target was Howland Island, two thousand five hundred fifty-six miles away, or about four thousand one hundred kilometers. It is roughly a mile and a quarter long, a third of a mile wide, and only about ten feet above the sea. From the air, it can be mistaken for the shadow of a cloud. On July 2, at ten in the morning, the heavily loaded Electra took off from Lae with around eleven hundred gallons of gasoline. The flight was expected to take about twenty hours, through the night and across the International Date Line, so they would arrive on the morning of the same date they had left. In the afternoon Earhart reported that she was flying at ten thousand feet, but would come down because of thick clouds. A few hours later she was at seven thousand. Then darkness fell, and the plane flew on toward the ship that was waiting.
+**VO:** Their target was Howland Island, two thousand five hundred fifty-six miles away, or about four thousand one hundred kilometers. It is roughly a mile and a quarter long, a third of a mile wide, and only about ten feet above the sea. From an airplane, that is almost nothing. On July 2, at ten in the morning, the heavily loaded Electra took off from Lae with around eleven hundred gallons of gasoline. The flight was expected to take about twenty hours, through the night and across the International Date Line, so they would arrive on the morning of the same date they had left. In the afternoon Earhart reported that she was flying at ten thousand feet, but would come down because of thick clouds. A few hours later she was at seven thousand. Then darkness fell, and the plane flew on toward the ship that was waiting.
 
 ## Scene 6: Sweating blood
 **VISUAL:** real: USCGC Itasca · Coast Guard radio room 1930s · Howland Island beach | AI: black-smoke-ship, loop-antenna, night-flight-stars
@@ -51,7 +51,7 @@ Format: written + fact-checked by Claude from the raw sources (Network Auto), se
 ## Scene 9: Looking for a plane in the dark
 **VISUAL:** real: Howland Island aerial · deep sea sonar towfish · Earhart Light Howland Island | AI: sonar-tow, seafloor-rocks-shape
 
-**VO:** So why not just go down and look? People have. In the early 2000s, a team swept about twelve hundred square miles of seafloor north and west of Howland with deep-sea sonar. Its two searches cost four and a half million dollars, and found no wreckage. Then, in 2024, a company called Deep Sea Vision reported a sonar image from about a hundred miles away from Howland. It showed a shape with what looked like wings and a tail. For a few months, it seemed the mystery might be over. Later that year the team went back for a closer look. It was a pile of rocks. That is the weakness of the strongest theory. It fits the fuel, the radio calls, and the empty ocean. But in almost ninety years, nobody has brought up a single piece of the airplane to prove it.
+**VO:** So why not just go down and look? People have. In the early 2000s, a team swept about twelve hundred square miles of seafloor north and west of Howland with deep-sea sonar. Its two searches cost four and a half million dollars, and found no wreckage. Then, in 2024, a company called Deep Sea Vision reported a sonar image from about a hundred miles away from Howland. It showed a shape that looked a lot like an airplane. For a few months, it seemed the mystery might be over. Later that year the team went back for a closer look. It was a pile of rocks. That is the weakness of the strongest theory. It fits the fuel, the radio calls, and the empty ocean. But in almost ninety years, nobody has brought up a single piece of the airplane to prove it.
 
 # THE CASTAWAYS
 
@@ -97,7 +97,7 @@ Format: written + fact-checked by Claude from the raw sources (Network Auto), se
 ## Scene 17: The light on Howland
 **VISUAL:** real: Howland Island · Earhart Light Howland Island · Pacific Ocean horizon | AI: beacon-on-island, ocean-horizon-last
 
-**VO:** What we have is still what the radio room had that morning: a strong voice, a line on a chart, and an ocean on every side. On Howland Island, a small beacon was named after her. It was meant to help a traveler find the island by day. It no longer works, and hardly anyone goes there. The runway that was waiting for her was never the end of her journey. It is only the place where we lost track of it.
+**VO:** What we have is still what the radio room had that morning: a strong voice, a line on a chart, and an ocean on every side. On Howland Island, a small beacon was named after her. It was meant to help a traveler find the island by day. It no longer works. The runway that was waiting for her was never the end of her journey. It is only the place where we lost track of it.
 
 ## Sources
 - Amelia Earhart — Wikipedia, 2026: https://en.wikipedia.org/wiki/Amelia_Earhart
