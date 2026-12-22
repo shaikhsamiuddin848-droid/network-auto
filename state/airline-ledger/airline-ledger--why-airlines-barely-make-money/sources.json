@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Floyd Mayweather Jr.",
+  "url": "https://en.wikipedia.org/wiki/Floyd_Mayweather_Jr.",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Advance-fee scam",
+  "url": "https://en.wikipedia.org/wiki/Advance-fee_scam",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Yousef Beidas",
+  "url": "https://en.wikipedia.org/wiki/Yousef_Beidas",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Floyd Mayweather 'ends career' undefeated after one-sided victory over Andre Berto",
+  "url": "https://www.theguardian.com/sport/2015/sep/13/floyd-mayweather-finishes-up-unbeaten-after-one-sided-victory-over-andre-berto",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Al Haymon Quietly Shakes Up Boxing",
+  "url": "https://www.nytimes.com/2011/12/18/sports/behind-the-scenes-haymon-is-shaking-up-the-fight-game.html",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Mayweather Tries to Win Fourth Title",
+  "url": "https://www.nytimes.com/2006/04/08/sports/othersports/08boxing.html",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "One U.S. Boxer Left Standing For the Finals",
+  "url": "https://www.nytimes.com/1996/08/03/sports/one-us-boxer-left-standing-for-the-finals.html",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "BOXING; De La Hoya Knocks Out Carr in 11th",
+  "url": "https://www.nytimes.com/1999/05/23/sports/boxing-de-la-hoya-knocks-out-carr-in-11th.html",
+  "file": "web-8.md"
+ }
+]
