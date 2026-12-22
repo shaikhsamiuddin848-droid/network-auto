@@ -69,7 +69,8 @@ export default async function research(slug) {
   const NOT = /\((\d{4} )?(film|TV series|miniseries|novel|album|song|band|video game|soundtrack|play|musical|EP)\)|disambiguation/i;
   if (!titles.length) {
     const q = String(t.topic).split(/[:—–]| - |\?/)[0].trim() || t.topic;
-    try { titles = wikiApi({ action: "query", list: "search", srsearch: q, srlimit: 8 }).query.search.map((s) => s.title).filter((x) => screen || !NOT.test(x)).slice(0, S.e.research === "news" ? 1 : 3); } catch { titles = []; }
+    try { titles = wikiApi({ action: "query", list: "search", srsearch: q, srlimit: 8 }).query.search.map((s) => s.title).filter((x) => screen || !NOT.test(x)).slice(0, S.e.research === "news" ? 1 : 3); } catch (e) { log("✗ Wikipedia search failed:", e.message.slice(0, 160)); titles = []; }
+    if (!titles.length) log(`· Wikipedia search "${q}": nothing found`);
   }
   for (const title of titles) {
     const pg = keepWiki(title, "en");

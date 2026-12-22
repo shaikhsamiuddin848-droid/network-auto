@@ -114,7 +114,16 @@ export function curl(url, { tries = 4, binary = false, ua = UA, timeout = 90 } =
   }
   const e = new Error(`curl ${last || "failed"} ${url.slice(0, 140)}`); e.code = last; throw e;
 }
-export const wikiApi = (params, wiki = "en") => JSON.parse(curl(`https://${wiki}.wikipedia.org/w/api.php?format=json&` + new URLSearchParams(params)));
+// Wikipedia can answer 200 with an error or without "query" when many cloud runs ask at once: wait and ask again instead of "no sources"
+export function wikiApi(params, wiki = "en", { get = curl, wait = pause } = {}) {
+  let why = "";
+  for (let i = 1; i <= 5; i++) {
+    const body = get(`https://${wiki}.wikipedia.org/w/api.php?format=json&` + new URLSearchParams(params));
+    try { const j = JSON.parse(body); if (j.query && !j.error) return j; why = j.error?.code || "empty answer"; } catch { why = "not JSON: " + body.slice(0, 80); }
+    if (i < 5) wait(5000 * i);
+  }
+  throw new Error(`Wikipedia ${wiki}: ${why}`);
+}
 // portfolio language → Wikipedia edition / Google News edition
 export const LANGS = {
   EN: { wiki: "en", news: ["en-US", "US", "US:en"], name: "English" }, UR: { wiki: "ur", news: ["en-PK", "PK", "PK:en"], name: "Urdu", rtl: true },
