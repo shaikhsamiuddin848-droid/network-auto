@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Kahramanmaraş",
+  "url": "https://en.wikipedia.org/wiki/Kahramanmara%C5%9F",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "tr",
+  "title": "Kahramanmaraş",
+  "url": "https://tr.wikipedia.org/wiki/Kahramanmara%C5%9F",
+  "file": "wiki-tr-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "2023 Turkey–Syria earthquakes",
+  "url": "https://en.wikipedia.org/wiki/2023_Turkey%E2%80%93Syria_earthquakes",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Kahramanmaraş Province",
+  "url": "https://en.wikipedia.org/wiki/Kahramanmara%C5%9F_Province",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Kahramanmaraş Valiliği Resmi Web Sayfası",
+  "url": "http://www.kahramanmaras.gov.tr/",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Kahramanmaraş Sütçü İmam Üniversitesi",
+  "url": "http://www.ksu.edu.tr/",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "M 7.8 - Pazarcik earthquake, Kahramanmaras earthquake sequence",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000jllz/executive",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Footage from drone over Kahramanmaraş shows scale of earthquake damage – video",
+  "url": "https://www.theguardian.com/world/video/2023/feb/08/footage-from-drone-over-kahramanmaras-shows-scale-of-earthquake-damage-video",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "URL Source: https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-6-WMO-Normals-9120/Turkiye/CSV/Kahramanmaras_17255.csv",
+  "url": "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-6-WMO-Normals-9120/Turkiye/CSV/Kahramanmaras_17255.csv",
+  "file": "web-9.md"
+ }
+]
