@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Ijen",
+  "url": "https://en.wikipedia.org/wiki/Ijen",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "id",
+  "title": "Danau Kawah Ijen",
+  "url": "https://id.wikipedia.org/wiki/Danau_Kawah_Ijen",
+  "file": "wiki-id-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Blue lava",
+  "url": "https://en.wikipedia.org/wiki/Blue_lava",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Eternal flame",
+  "url": "https://en.wikipedia.org/wiki/Eternal_flame",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "National Geographic",
+  "url": "http://news.nationalgeographic.com/news/2014/01/140130-kawah-ijen-blue-flame-volcanoes-sulfur-indonesia-pictures/",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Sulphur mining in an active volcano",
+  "url": "https://www.bbc.com/news/world-asia-pacific-12301421",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Kawah Ijen: Between potential & threat - Mon, December 19, 2011 - The Jakarta Post",
+  "url": "http://www.thejakartapost.com/news/2011/12/19/kawah-ijen-between-potential-threat.html",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "VIAF",
+  "url": "https://viaf.org/viaf/1350148574258524430008",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "The Dark Secret of Indonesia’s Blue-Fire Volcano",
+  "url": "http://leaveyourdailyhell.com/2014/02/21/how-to-visit-indonesia-blue-fire-volcano-kawah-ijen/",
+  "file": "web-9.md"
+ }
+]
