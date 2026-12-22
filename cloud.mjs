@@ -75,6 +75,11 @@ export function engine() {
 // ---------------------------------------------------------------- state/ = small files the online dashboard reads
 const STATE = path.join(AUTO, "state");
 const sdir = (slug) => path.join(STATE, chOf(slug), slug);
+function fillRow(row, st, dir, rel) {
+  const cur = STAGES.find((x) => st.stages[x.id]?.status !== "done");
+  Object.assign(row, { stages: Object.fromEntries(STAGES.map((x) => [x.id, st.stages[x.id]?.status || "todo"])), since: cur ? st.stages[cur.id]?.at || st.stages[cur.id]?.started || null : null, stage: cur?.id || "done", stageStatus: cur ? st.stages[cur.id]?.status : "done", who: cur?.who || null, error: cur ? st.stages[cur.id]?.error?.slice(0, 300) || null : null,
+    title: readJson(path.join(dir, "publish.json"), {}).title || null, updated: st.updated || null, preview: rel?.draftPreview || null, final: rel?.final || null });
+}
 export function exportState() {
   mkdirSync(STATE, { recursive: true });
   const q = loadQueue(), index = [];
@@ -82,7 +87,12 @@ export function exportState() {
   for (const t of q.videos) {
     const row = { slug: t.slug, channel: t.channel, topic: t.topic, status: t.status, added: t.added, youtube: t.youtube || null, uploadedAt: t.uploadedAt || null };
     index.push(row);
-    if (!existsSync(path.join(dirOf(t.slug), "auto.json"))) continue;
+    // state/ is newer, or the only copy here (a cloud run holds just its own video; the PC may hold an old one): keep it, never overwrite it
+    const old = sdir(t.slug), so = readJson(path.join(old, "auto.json"), null), mineF = path.join(dirOf(t.slug), "auto.json");
+    if (!existsSync(mineF) || (so && String(so.updated || "") > String(readJson(mineF, {}).updated || ""))) {
+      if (so) fillRow(row, so, old, readJson(path.join(old, "release.json"), null));
+      continue;
+    }
     const d = dirOf(t.slug), S = sdir(t.slug), OUT = OUTof(t.slug); mkdirSync(S, { recursive: true });
     const cp = (src, dst = path.basename(src)) => { if (existsSync(src)) copyFileSync(src, path.join(S, dst)); };
     cp(path.join(d, "auto.json")); cp(path.join(d, "script.md")); cp(path.join(d, "factcheck.md")); cp(path.join(d, "publish.json")); cp(path.join(d, "research/sources.json"), "sources.json");
@@ -91,9 +101,7 @@ export function exportState() {
     for (const f of existsSync(OUT) ? readdirSync(OUT).filter((f) => f.startsWith(t.slug + ".") && /\.(jpg|txt|srt)$/.test(f)) : []) cp(path.join(OUT, f), f.slice(t.slug.length + 1));
     const rel = readJson(path.join(d, "work/release.json"), null); if (rel) writeJson(path.join(S, "release.json"), rel);
     const st = readJson(path.join(d, "auto.json"), { stages: {} });
-    const cur = STAGES.find((x) => st.stages[x.id]?.status !== "done");
-    Object.assign(row, { stages: Object.fromEntries(STAGES.map((x) => [x.id, st.stages[x.id]?.status || "todo"])), since: cur ? st.stages[cur.id]?.at || st.stages[cur.id]?.started || null : null, stage: cur?.id || "done", stageStatus: cur ? st.stages[cur.id]?.status : "done", who: cur?.who || null, error: cur ? st.stages[cur.id]?.error?.slice(0, 300) || null : null,
-      title: readJson(path.join(d, "publish.json"), {}).title || null, updated: st.updated || null, preview: rel?.draftPreview || null, final: rel?.final || null });
+    fillRow(row, st, d, rel);
     for (const gate of ["factcheck", "plan"]) {
       const pf = path.join(S, `packet-${gate}.txt`);
       if (st.stages[gate]?.status !== "waiting") { rmSync(pf, { force: true }); continue; }
@@ -290,6 +298,30 @@ function uploadOutputs(slug) {
   const files = readdirSync(OUT).filter((f) => f.startsWith(slug + ".") && !f.endsWith(".mp4"));
   if (files.length) { const rel = release(slug); for (const f of files) uploadAsset(rel, path.join(OUT, f)); }
 }
+// Save this video's state from the cloud. Many runs, dashboard clicks and the PC push to this one repo at the same time and the
+// rebase then conflicts on state/ files: start again from the remote, put back this video's queue entry + applied ids, re-export.
+// (mine/applied are read BEFORE the push: after a failed rebase the files hold conflict markers and are not valid JSON.)
+function pushState(slug) {
+  const mine = loadQueue().videos.find((x) => x.slug === slug), applied = readJson(appliedFile, []);
+  for (let i = 1; ; i++) {
+    exportState();
+    git("add", "-A", "state", "queue.json", "cloud/applied.json");
+    if (!git("status", "--porcelain", "state", "queue.json", "cloud/applied.json").trim()) return;
+    git("commit", "-q", "-m", `cloud: ${slug} ${new Date().toISOString().slice(0, 16)}`);
+    try {
+      if (process.env.GITHUB_ACTIONS) git("push", "-q", "origin", "main"); else pushRetry();
+      console.log("state pushed"); return;
+    } catch (e) {
+      if (i >= 12 || !process.env.GITHUB_ACTIONS) throw e; // only on the throwaway cloud checkout: never reset the PC's working copy
+      console.log("· another run pushed first, merging with the remote state and trying again");
+      spawnSync(process.execPath, ["-e", `setTimeout(()=>{},${Math.round(500 + Math.random() * 2500 * i)})`]);
+      git("fetch", "-q", "origin", "main"); git("reset", "-q", "--hard", "origin/main");
+      const q = loadQueue(), at = q.videos.findIndex((x) => x.slug === slug);
+      if (mine) { if (at >= 0) q.videos[at] = mine; else q.videos.push(mine); saveQueue(q); }
+      writeJson(appliedFile, [...new Set([...readJson(appliedFile, []), ...applied])]);
+    }
+  }
+}
 export async function job(slug) {
   await loadPacket();
   let failure = null;
@@ -305,9 +337,7 @@ export async function job(slug) {
     } else console.log(`${slug}: status ${t.status}, nothing to run`);
   } catch (e) { failure = e; }
   try { if (existsSync(dirOf(slug))) { packProject(slug); uploadOutputs(slug); } } catch (e) { console.log("✗ could not upload the project: " + e.message); failure ||= e; }
-  exportState();
-  git("add", "-A", "state", "queue.json", "cloud/applied.json");
-  if (git("status", "--porcelain").trim()) { git("commit", "-q", "-m", `cloud: ${slug} ${new Date().toISOString().slice(0, 16)}`); pushRetry(); console.log("state pushed"); }
+  pushState(slug);
   if (failure) throw failure;
 }
 
