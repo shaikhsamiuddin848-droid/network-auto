@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Derinkuyu",
+  "url": "https://en.wikipedia.org/wiki/Derinkuyu",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Derinkuyu underground city",
+  "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Kaymakli underground city",
+  "url": "https://en.wikipedia.org/wiki/Kaymakli_underground_city",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Turkey's underground city of 20,000 people",
+  "url": "https://www.bbc.com/travel/article/20220810-derinkuyu-turkeys-underground-city-of-20000-people",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Derinkuyu Belediyesi Resmi Web Sitesi",
+  "url": "http://www.derinkuyu.bel.tr/",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Maps, Weather, and Airports for Derinkuyu, Turkey",
+  "url": "http://www.fallingrain.com/world/TU/50/Derinkuyu.html",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "GeoHack - Derinkuyu",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=Derinkuyu&params=38_22_25_N_34_44_05_E_region:TR_type:city",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "VIAF",
+  "url": "https://viaf.org/viaf/234400898",
+  "file": "web-8.md"
+ }
+]
