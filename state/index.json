@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:26:54.354Z",
+ "updated": "2026-12-22T19:29:17.423Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -541,8 +541,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -553,13 +553,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T19:12:01.801Z",
-   "stage": "factcheck",
+   "since": "2026-12-22T19:28:02.986Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T19:12:01.802Z",
+   "title": "سقطرى: خمس عجائب في جزيرة لا تشبه الأرض",
+   "updated": "2026-12-22T19:28:02.986Z",
    "preview": null,
    "final": null
   },
@@ -574,8 +574,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -586,13 +586,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T19:12:03.007Z",
-   "stage": "factcheck",
+   "since": "2026-12-22T19:29:11.324Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T19:12:03.007Z",
+   "title": "Bagger 288: Fünf Tests für einen 13.000-Tonnen-Riesen",
+   "updated": "2026-12-22T19:29:11.324Z",
    "preview": null,
    "final": null
   },

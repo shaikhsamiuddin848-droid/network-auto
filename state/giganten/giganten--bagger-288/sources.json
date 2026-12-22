@@ -32,13 +32,6 @@
   "file": "wiki-en-4.txt"
  },
  {
-  "id": "S5",
-  "kind": "web",
-  "title": "GeoHack - Bagger 288",
-  "url": "https://geohack.toolforge.org/geohack.php?pagename=Bagger_288&params=51.065_N_6.5078_E_",
-  "file": "web-5.md"
- },
- {
   "id": "S6",
   "kind": "web",
   "title": "How the Bagger 288 Excavator Moved Between Two German Mines",
@@ -53,17 +46,35 @@
   "file": "web-7.md"
  },
  {
-  "id": "S8",
-  "kind": "web",
-  "title": "GeoHack - Bagger 293",
-  "url": "https://geohack.toolforge.org/geohack.php?pagename=Bagger_293&params=50_53_23_N_6_30_51_E_type:landmark_source:kolossus-frwiki",
-  "file": "web-8.md"
+  "id": "S10",
+  "kind": "wikipedia",
+  "lang": "de",
+  "title": "Tagebau Hambach",
+  "url": "https://de.wikipedia.org/wiki/Tagebau_Hambach",
+  "file": "wiki-de-10.txt"
  },
  {
-  "id": "S9",
-  "kind": "web",
-  "title": "The Bagger 288 – the largest land vehicle",
-  "url": "https://miningzimbabwe.com/the-bagger-288-the-largest-land-vehicle/",
-  "file": "web-9.md"
+  "id": "S11",
+  "kind": "wikipedia",
+  "lang": "de",
+  "title": "Tagebau Garzweiler",
+  "url": "https://de.wikipedia.org/wiki/Tagebau_Garzweiler",
+  "file": "wiki-de-11.txt"
+ },
+ {
+  "id": "S12",
+  "kind": "wikipedia",
+  "lang": "de",
+  "title": "Schaufelradbagger",
+  "url": "https://de.wikipedia.org/wiki/Schaufelradbagger",
+  "file": "wiki-de-12.txt"
+ },
+ {
+  "id": "S13",
+  "kind": "wikipedia",
+  "lang": "de",
+  "title": "Bagger 293",
+  "url": "https://de.wikipedia.org/wiki/Bagger_293",
+  "file": "wiki-de-13.txt"
  }
 ]

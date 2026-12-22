@@ -46,24 +46,42 @@
   "file": "web-6.md"
  },
  {
-  "id": "S7",
+  "id": "S10",
   "kind": "web",
-  "title": "GeoHack - Socotra Governorate",
-  "url": "https://geohack.toolforge.org/geohack.php?pagename=Socotra_Governorate&params=12_09_20_N_53_02_30_E_",
-  "file": "web-7.md"
+  "title": "Socotra Archipelago",
+  "url": "https://whc.unesco.org/en/list/1263",
+  "file": "web-10.md"
  },
  {
-  "id": "S8",
-  "kind": "web",
-  "title": "USDA Plants Database Plant Profile General",
-  "url": "https://plants.sc.egov.usda.gov/plant-profile/DRCI3",
-  "file": "web-8.md"
+  "id": "S11",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Hoq Cave",
+  "url": "https://en.wikipedia.org/wiki/Hoq_Cave",
+  "file": "wiki-en-11.txt"
  },
  {
-  "id": "S9",
-  "kind": "web",
-  "title": "Natural Dragon's Blood Resin - Socotran & Sumatran for Magick & Protection",
-  "url": "http://www.alchemy-works.com/incense_dragons_blood.html",
-  "file": "web-9.md"
+  "id": "S12",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Dendrosicyos",
+  "url": "https://en.wikipedia.org/wiki/Dendrosicyos",
+  "file": "wiki-en-12.txt"
+ },
+ {
+  "id": "S13",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Soqotri language",
+  "url": "https://en.wikipedia.org/wiki/Soqotri_language",
+  "file": "wiki-en-13.txt"
+ },
+ {
+  "id": "S14",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Adenium obesum",
+  "url": "https://en.wikipedia.org/wiki/Adenium_obesum",
+  "file": "wiki-en-14.txt"
  }
 ]
