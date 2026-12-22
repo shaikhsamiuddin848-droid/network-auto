@@ -4,7 +4,12 @@ import { writeFileSync, readFileSync, existsSync } from "node:fs";
 import path from "node:path";
 import { dirOf, topicOf, ask, logTo, llmAvailable, words, spec, rulesOf, LANGS } from "../lib.mjs";
 const jsonOf = (t) => { const m = t.match(/\{[\s\S]*\}/); if (!m) throw new Error("no JSON in answer"); return JSON.parse(m[0]); };
+// A broken free-AI answer never blocks the video: Claude writes the script from the sources at the fact-check gate.
 export default async function script(slug) {
+  try { return await draftScript(slug); }
+  catch (e) { logTo(slug, "script")(`free-AI draft failed (${String(e.message || e).slice(0, 200)}): Claude writes the script from the sources`); return { byClaude: true, draftError: String(e.message || e).slice(0, 300) }; }
+}
+async function draftScript(slug) {
   const t = topicOf(slug), dir = dirOf(slug), log = logTo(slug, "script"), S = spec(slug), lang = LANGS[S.lang]?.name || "English";
   if (!llmAvailable()) { log("no free LLM here: Claude writes the script from the sources"); return { byClaude: true }; }
   const RULES = rulesOf(S.ch).slice(0, 9000);

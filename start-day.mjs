@@ -26,7 +26,7 @@ for (const id of ids) {
   if (!topic) { console.log(`✗ ${id}: no topic 1`); continue; }
   const v = addVideo({ channel: id, topic }); const st = loadState(v.slug); saveState(st);
   const q = loadQueue(), qv = q.videos.find((x) => x.slug === v.slug); if (qv.status === "queued") { qv.status = "active"; qv.started = new Date().toISOString(); saveQueue(q); }
-  if (st.stages?.research?.status === "done") { console.log(`= ${v.slug} (research already done)`); continue; }
+  if (st.stages?.script?.status === "done") { console.log(`= ${v.slug} (already at the Claude gate)`); continue; }
   jobs.push(v.slug);
 }
 console.log(`day ${day}: ${ids.length} channels, ${jobs.length} to run, ${PAR} at a time`);
