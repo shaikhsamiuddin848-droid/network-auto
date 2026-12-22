@@ -1,0 +1,52 @@
+[
+ {
+  "id": "S1",
+  "kind": "news",
+  "title": "Richard Miller Has Seven Problems With Geroscience - Lifespan Research Institute (18 Dec 2026)",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pNGlDV1h3SkxuQ0FlLUV5Z3NjUzRleWVXdE01aC1VQ3Q1ZFNocEV1OFBsM1FrMVd0RWQ0Rko3YnhYekEzeHBHSW9VTVhTcEp2aEpJMlVkOEVnUEhjMVFrT3d5UTNxNzR4TVBNZU51cWpFbk5zMHdiXzVhTQ?oc=5",
+  "file": "news-1.md"
+ },
+ {
+  "id": "S2",
+  "kind": "news",
+  "title": "How Old Am I? - Neurology® Journals (18 Dec 2026)",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KelZYbHExYTZicU9VSWV2cm9nc1QxVlF5V3FTYmpXdng2bl8xc0NFN3g2cnEtVzBuQkNoWjREOGNfcVhITnRWS0tKQzhSNVdrQ1NsN1BKMThNZ25zWW9kek5pN24zenhvN3c?oc=5",
+  "file": "news-2.md"
+ },
+ {
+  "id": "S3",
+  "kind": "news",
+  "title": "The secret to a longer life may involve less protein, not fewer calories - Science Daily (16 Dec 2026)",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Idmd1a3JfY1FWOVN5QXdWa2VQekZ1SDZ5dnVtWFRPOFcwa3Aya1V0Qmx4dFhVMGxvV0ZheGVjODdTaEdVcmJCY2dJdE85aGRybVZFcVB5U1dQZTNJVTlJZnZlTGZCRzRlSUJFZjZkNA?oc=5",
+  "file": "news-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "news",
+  "title": "5 pills that could reverse ageing (including some you may already take) - BBC Science Focus Magazine (16 Dec 2026)",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rZkxPeWY1RFd5ZkxrVDdScFNveXgxRFItbW00NG53VTFnQkVoRGlZdFBNNmpzT2NPSVVSV0h2TzVqa3M0T3IzbXVCTk00UWlFVlM0WnJLTmR2ejBwVkZaZzcta2V1eVFVQ0xkRzJyeVRpamlIOGRN?oc=5",
+  "file": "news-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "news",
+  "title": "Estée Lauder partners with Stanford School of Medicine on study to advance skin longevity research - Cosmetics Business (17 Dec 2026)",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkNKVVNETk84dDQtMkVNcktJU0FicFdQQm9FMEV0WGYtVFFSNEk4THF1RWlpMWRIeWw0Nms1Y1c3ZkJsTGdhVlZhUG0wdlQ1V1JpVGN1by1lWnJYS3QyZ1hYdlR6VUFuR0UzRnVGS2RNS1U1dmhzQmx3Wnc5dDFTSGU4M0s2TU5nMldJdFprQ1VLbUU?oc=5",
+  "file": "news-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Ageing",
+  "url": "https://en.wikipedia.org/wiki/Ageing",
+  "file": "wiki-en-6.txt"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Which Is the Most Significant Cause of Aging?",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4712935",
+  "file": "web-7.md"
+ }
+]

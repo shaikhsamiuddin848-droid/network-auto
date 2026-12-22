@@ -3,13 +3,29 @@
  "channel": "longevity-lab",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T19:13:54.942Z",
+   "at": "2026-12-22T19:16:29.309Z",
+   "result": {
+    "sources": 7,
+    "facts": false
+   },
+   "seconds": 153
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T19:16:29.309Z",
+   "at": "2026-12-22T19:16:30.570Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T19:16:30.571Z"
   },
   "approve_script": {
    "status": "todo"
@@ -43,5 +59,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T19:12:34.536Z"
+ "updated": "2026-12-22T19:16:30.571Z"
 }
