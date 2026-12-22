@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Amazon rainforest",
+  "url": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Rain Spencer",
+  "url": "https://en.wikipedia.org/wiki/Rain_Spencer",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Singin' in the Rain",
+  "url": "https://en.wikipedia.org/wiki/Singin%27_in_the_Rain",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Amazon could shrink by 85% due to climate change, scientists say",
+  "url": "https://www.theguardian.com/environment/2009/mar/11/amazon-global-warming-trees",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Drought threatens Amazon basin",
+  "url": "https://www.theguardian.com/world/2006/jul/17/brazil.topstories3",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Desert Dust Feeds Amazon Forests - NASA Science",
+  "url": "https://science.nasa.gov/science-news/science-at-nasa/2015/29apr_amazondust/",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Study finds human influence in the Amazon's third 1-in-100 year drought since 2005",
+  "url": "https://www.theguardian.com/environment/climate-consensus-97-per-cent/2017/aug/03/study-finds-human-influence-in-the-amazons-third-1-in-100-year-drought-since-2005",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "The Amazon effect: how deforestation is starving São Paulo of water",
+  "url": "https://www.theguardian.com/cities/2017/nov/28/sao-paulo-water-amazon-deforestation",
+  "file": "web-8.md"
+ }
+]
