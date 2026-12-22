@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Antônio de Sena Madureira",
+  "url": "https://en.wikipedia.org/wiki/Ant%C3%B4nio_de_Sena_Madureira",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "pt",
+  "title": "Antônio de Sena Madureira",
+  "url": "https://pt.wikipedia.org/wiki/Ant%C3%B4nio_de_Sena_Madureira",
+  "file": "wiki-pt-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Marina Sena",
+  "url": "https://en.wikipedia.org/wiki/Marina_Sena",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Questão Militar",
+  "url": "http://www.mundoeducacao.com/historiadobrasil/questao-militar.htm",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Guerra no Papel",
+  "url": "https://clubedeautores.com.br/book/144712--Guerra_no_Papel",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Human Verification | Open Library",
+  "url": "https://openlibrary.org/works/OL1334540A?mode=all",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "De ‘doida da cidade’ a aposta de popstar, Marina Sena desponta com álbum solo: ‘Eu sabia que ia bombar’",
+  "url": "https://oglobo.globo.com/cultura/musica/de-doida-da-cidade-aposta-de-popstar-marina-sena-desponta-com-album-solo-eu-sabia-que-ia-bombar-1-25170626",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Marina Sena desponta como revelação do pop de 2021 com músicas sobre amor e 'voz agreste'",
+  "url": "https://g1.globo.com/pop-arte/musica/noticia/2021/09/13/marina-sena-desponta-como-revelacao-do-pop-de-2021-com-musicas-sobre-amor-e-voz-agreste.ghtml",
+  "file": "web-8.md"
+ }
+]
