@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:09:01.386Z",
+ "updated": "2026-12-22T19:09:13.854Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2276,6 +2276,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-22T19:08:57.237Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "por-que-cuesta--why-avocados-got-expensive",
+   "channel": "por-que-cuesta",
+   "topic": "Why avocados got expensive",
+   "status": "active",
+   "added": "2026-12-22",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "todo",
+    "script": "todo",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": null,
+   "stage": "research",
+   "stageStatus": "todo",
+   "who": "auto",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-22T19:09:13.578Z",
    "preview": null,
    "final": null
   }
