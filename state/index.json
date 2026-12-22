@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:37:18.309Z",
+ "updated": "2026-12-22T18:37:29.493Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1100,7 +1100,7 @@
    "youtube": null,
    "uploadedAt": null,
    "stages": {
-    "research": "todo",
+    "research": "failed",
     "script": "todo",
     "factcheck": "todo",
     "approve_script": "todo",
@@ -1114,13 +1114,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
+   "since": "2026-12-22T18:37:24.784Z",
    "stage": "research",
-   "stageStatus": "todo",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "only 0 source(s): add \"wiki\" titles or \"urls\" to this video in queue.json, then Run again",
    "title": null,
-   "updated": "2026-12-22T18:36:50.047Z",
+   "updated": "2026-12-22T18:37:24.784Z",
    "preview": null,
    "final": null
   },

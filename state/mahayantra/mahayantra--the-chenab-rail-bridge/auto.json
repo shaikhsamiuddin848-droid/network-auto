@@ -3,7 +3,10 @@
  "channel": "mahayantra",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "failed",
+   "error": "only 0 source(s): add \"wiki\" titles or \"urls\" to this video in queue.json, then Run again",
+   "started": "2026-12-22T18:37:23.116Z",
+   "at": "2026-12-22T18:37:24.784Z"
   },
   "script": {
    "status": "todo"
@@ -43,5 +46,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T18:36:50.047Z"
+ "updated": "2026-12-22T18:37:24.784Z"
 }
