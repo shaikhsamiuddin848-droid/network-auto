@@ -24,7 +24,7 @@ jobs:
         run: |
           for t in 60 75 90 120 240; do
             if sudo timeout -k 5 $t bash -c 'apt-get -o DPkg::Lock::Timeout=60 -o Acquire::http::Timeout=15 update -qq && DEBIAN_FRONTEND=noninteractive apt-get -o Acquire::http::Timeout=15 install -y -qq ffmpeg fonts-dejavu fonts-noto-core > /dev/null'; then exit 0; fi
-            echo "install try (${t}s) failed or hung"; sudo dpkg --configure -a || true; sleep 5
+            echo "install try (${t}s) failed or hung, other mirror next"; sudo sed -i "s#azure.archive.ubuntu.com#archive.ubuntu.com#g" /etc/apt/sources.list /etc/apt/sources.list.d/* /etc/apt/apt-mirrors.txt 2>/dev/null || true; sudo dpkg --configure -a || true; sleep 5
           done
           exit 1
       - name: Kaggle CLI (AI renders; used only when the KAGGLE_* secrets exist)
