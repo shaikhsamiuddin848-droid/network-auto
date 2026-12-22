@@ -81,10 +81,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T22:31:11.388Z",
+   "at": "2026-12-22T23:21:10.196Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-vanished--amelia-earhart/draft-preview.mp4",
+    "realPct": 52,
+    "aiPct": 29,
+    "warnings": 0,
+    "summary": "184 shots · 15.7 min · real 52% · AI 29% · graphics 19% (real ≥ 33% required)"
+   },
+   "seconds": 2997
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T23:21:10.197Z"
   },
   "delivery": {
    "status": "todo"
@@ -133,5 +145,5 @@
    "note": "Claude: 184 shots · 15.7 min · real 52% · AI 29% · graphics 19% (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-22T22:14:21.867Z"
+ "updated": "2026-12-22T23:21:10.197Z"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:21:50.386Z",
+ "updated": "2026-12-22T23:21:52.916Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -283,20 +283,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-22T23:21:10.197Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Amelia Earhart's Last Known Position",
-   "updated": "2026-12-22T22:14:21.867Z",
-   "preview": null,
+   "updated": "2026-12-22T23:21:10.197Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-vanished--amelia-earhart/draft-preview.mp4",
    "final": null
   },
   {
