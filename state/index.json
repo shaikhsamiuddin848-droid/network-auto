@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:47:55.531Z",
+ "updated": "2026-12-22T22:17:38.441Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -282,20 +282,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T21:24:46.796Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Amelia Earhart's Last Known Position",
-   "updated": "2026-12-22T21:24:46.796Z",
+   "updated": "2026-12-22T22:14:21.867Z",
    "preview": null,
    "final": null
   },
@@ -314,8 +314,8 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "todo",
-    "renders": "running",
-    "plan": "todo",
+    "renders": "todo",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
@@ -328,7 +328,7 @@
    "who": "auto",
    "error": null,
    "title": "Why One Vial of Insulin Cost $274",
-   "updated": "2026-12-22T21:00:25.557Z",
+   "updated": "2026-12-22T22:14:36.517Z",
    "preview": null,
    "final": null
   },

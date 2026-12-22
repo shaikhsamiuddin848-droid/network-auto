@@ -1,0 +1,269 @@
+You are the picture editor for the faceless YouTube channel PRICE EXPLAINED (English, engine E3 Cartoon). Video: "Why One Vial of Insulin Cost $274".
+I am attaching 3 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "PRICE TAG": giant tag cut down to $0, each cut a reason
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): num (PRICE TAG), bars (WHERE THE MONEY GOES).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 10% of the running time must be REAL material (cNNN). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 4–6 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: veranosensual, backedvibesclean, foxtalewaltzpart1instrumental, morning.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+a01 | AI STILL | giant-tag-on-vial | a tiny glass medicine vial with an enormous blank paper price tag tied to its neck, plain cream background, bright flat  | scene 1
+a02 | AI STILL | scissors-over-tag | a giant pair of scissors about to cut a long blank price tag, cream background, playful flat light | scene 1
+a03 | AI STILL | two-teaspoons | two teaspoons of clear liquid beside a small unlabeled glass vial on a kitchen table, morning light | scene 1
+a04 | AI STILL | pancreas-factory | a friendly cartoon pancreas drawn as a small factory sending out tiny keys, soft pastel background, even light | scene 2
+a05 | AI STILL | sugar-key-door | sugar cubes waiting outside the closed door of a cartoon body cell while a small key opens the lock, warm light | scene 2
+a06 | AI STILL | empty-key-hook | an empty key hook beside a locked cell door with sugar cubes piling up outside, cool light | scene 2
+a07 | AI STILL | old-and-new-vial | two unlabeled glass vials side by side, one dusty and one shiny, on a wooden shelf, warm light | scene 3
+a08 | AI STILL | bead-chain-two-swapped | a long chain of colored beads with two beads swapped for a different color, cream background, clean light | scene 3
+a09 | AI STILL | lunch-plate-clock | a dinner plate with a clock face in the middle and a small vial beside it, bright kitchen light | scene 3
+a10 | AI STILL | tag-first-cut | a giant blank price tag with its lower part snipped off and falling, cream background, flat light | scene 3
+a11 | AI STILL | three-shop-counters | three market stalls in a row each selling the same small unlabeled vial, empty street, sunny flat light | scene 4
+a12 | AI STILL | three-ladders | three identical ladders rising side by side to the same height with a blank tag at the top of each, clear sky, daylight | scene 4
+a13 | AI STILL | ninety-percent-pie | a round pie with only a tiny slice left over on a cream table, top view, bright light | scene 4
+a14 | AI STILL | staircase-of-vials | small unlabeled vials standing on a staircase that climbs steeply upward, cream background, long shadows | scene 5
+a15 | AI STILL | mirror-stalls | two shopkeepers with generic cartoon faces peeking at each other's blank price boards, sunny street, flat light | scene 5
+a16 | AI STILL | small-tag-big-tag | a tiny blank price tag beside a towering blank price tag, cream background, side light | scene 5
+a17 | AI STILL | middle-desk | a generic cartoon clerk at a desk standing exactly between a factory and a pharmacy, simple landscape, daylight | scene 6
+a18 | AI STILL | list-clipboard | a large clipboard with a blank checklist and small vials lined up beside it, desk lamp light | scene 6
+a19 | AI STILL | coins-flow-back | coins sliding backward along a pipe from a pharmacy toward an office building, cream background, flat light | scene 6
+a20 | AI STILL | gate-with-list | a garden gate opening for one tall vial while a small vial waits outside, daylight | scene 6
+a21 | AI STILL | two-tags-choice | a tall blank price tag and a short blank price tag on a balance scale, the tall one lifted higher, plain background, cle | scene 7
+a22 | AI STILL | shrinking-coin-stack | a tall stack of coins with most of it lifted away by a crane, leaving a short stack, warm light | scene 7
+a23 | AI STILL | committee-room | an empty hearing room with microphones and stacks of blank papers, generic, soft light | scene 7
+a24 | AI STILL | pharmacy-counter-surprise | a generic cartoon shopper at a pharmacy counter looking up at a giant blank price tag, warm indoor light | scene 8
+a25 | AI STILL | umbrella-insurance | an open umbrella with a hole in it, coins falling through like rain, gray sky, flat light | scene 8
+a26 | AI STILL | half-dose-table | a nearly empty small vial and a calendar with blank squares on a kitchen table, dim evening light | scene 8
+a27 | AI STILL | deductible-hill | a big boulder stuck halfway up a steep hill with a small green flag at the top, morning light | scene 8
+a28 | AI STILL | club-door | a heavy closed door with three keyholes and a small vial standing outside, cool light | scene 9
+a29 | AI STILL | factory-price-of-entry | a clean cartoon medicine factory with a long line of money bags leading to its entrance, daylight | scene 9
+a30 | AI STILL | dusty-cheap-vial | a small unlabeled vial with a short blank tag, forgotten at the back of a pharmacy shelf, dim light | scene 9
+a31 | AI STILL | tag-big-cut | giant scissors slicing most of a long blank price tag away in one cut, paper scraps flying, bright light | scene 10
+a32 | AI STILL | lifted-lid | a lid lifted off a tall jar of coins as coins begin to rise out of it, cream background, flat light | scene 10
+a33 | AI STILL | three-tags-falling | three blank price tags dropping together from three identical ladders, clear sky, daylight | scene 10
+a34 | AI STILL | short-tag-vial | a small unlabeled vial with a much shorter blank price tag, cream background, clean light | scene 10
+a35 | AI STILL | state-map-patchwork | a simple patchwork quilt in the rough shape of the United States with some patches missing, flat light | scene 11
+a36 | AI STILL | five-pens-box | five plain unlabeled injector pens in an open box on a counter, bright light | scene 11
+a37 | AI STILL | two-shoppers | two generic cartoon shoppers at the same pharmacy counter holding blank tags of very different lengths, indoor light | scene 11
+a38 | AI STILL | tank-brewing | a big steel brewing tank with happy round microbes inside, clean factory, cool light | scene 12
+a39 | AI STILL | cost-crumbs | a few coins beside a small unlabeled vial on a large empty table, top light | scene 12
+a40 | AI STILL | calendar-coins | a full-year wall calendar with a small pile of coins below it, warm light | scene 12
+a41 | AI STILL | one-coin | a single coin on an old wooden desk beside a fountain pen and a blank document, warm lamp light | scene 13
+a42 | AI STILL | tag-almost-gone | a tiny scrap of a price tag still tied to a small glass vial, cream background, soft light | scene 13
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 37.6s)
+  0.48  Here is a small glass vial.
+  2.75  Inside are two teaspoons of clear liquid.
+  5.94  At the start of twenty twenty three,
+  8.10  if you read the official price tag on this vial of insulin,
+  11.61  a brand called Humalog,
+  13.38  it said two hundred seventy four dollars and seventy cents.
+  17.17  Now here is the strange part. The discovery behind it was about a hundred
+  21.29  years old, and the people who made it had signed over their patent for one dollar.
+  26.00  So how does a one dollar patent turn into a two hundred seventy four dollar vial?
+  30.72  Let's take that giant price tag,
+  32.80  pick up the scissors and cut it down, one reason at a time.
+SCENE 02 (length 53.8s)
+  0.58  First, what is in there?
+  2.71  Insulin is a hormone made in your pancreas.
+  5.67  It lets sugar move out of your blood and into your cells.
+  9.38  In type one diabetes, the body destroys the cells that make it,
+  13.26  so it has to come from outside every day for life.
+  17.63  Researchers at the University of Toronto first isolated it in nineteen twenty one.
+  23.24  They patented the method, but not to get rich.
+  26.82  In a letter to the university,
+  28.75  they explained that they wanted to stop anyone else from securing, in their words,
+  33.47  a profitable monopoly.
+  35.61  Today, nearly twenty nine million American adults have been diagnosed with diabetes,
+  40.68  and about a third of them take insulin.
+  43.27  For many,
+  44.19  this is not something you can put back on the shelf because it costs too much.
+  48.58  Keep that in mind,
+  49.87  because every reason on our tag leans on it.
+SCENE 03 (chapter card: THE NEWER VERSION) (length 53.7s)
+  0.55  Reason one,
+  1.75  this is not quite the same insulin.
+  4.06  For decades, insulin came from animals.
+  6.81  Then came human insulin, made by engineered microbes.
+  10.81  Then came versions called analogs, which are human insulin with a small edit.
+  15.77  The one in our vial
+  16.89  differs from human insulin in just two of its fifty one building blocks.
+  21.06  That edit matters.
+  22.32  It works faster, so people don't have to inject long before a meal.
+  26.40  But each improvement also brought new patents,
+  29.29  and historians of the drug say those steps pushed the cost up.
+  33.03  You can see it on the shelf.
+  34.74  In early twenty twenty three, the same company's older human
+  38.63  insulin had a list price of one hundred forty eight dollars and seventy cents.
+  43.34  So the newer version accounts for a gap of a hundred and twenty six dollars.
+  47.91  Snip.
+  49.02  But a hundred and forty eight dollars is still a lot for the old recipe.
+SCENE 04 (chapter card: THREE SELLERS) (length 36.1s)
+  0.59  Reason two,
+  1.67  there are very few stores on this street.
+  4.14  Three companies, Eli, Lilly,
+  6.36  Novo, Nordisk, and Sanofi,
+  8.73  control around ninety percent of the insulin supply in the United States.
+  12.96  In a normal market,
+  14.40  if one seller raises a price, the others can steal its customers by staying cheap.
+  19.53  That is not what a two year Senate investigation described.
+  23.51  Its report, published in twenty twenty one, said the three companies
+  27.66  raised their list prices aggressively, and often in lockstep with each other.
+  32.42  When one tag went up, the next one followed.
+SCENE 05 (length 51.4s)
+  0.67  How far did they climb? According to the Federal Trade Commission,
+  4.49  a vial of Humalog was listed at twenty one dollars in nineteen ninety nine.
+  8.98  By twenty seventeen, it was two hundred seventy four.
+  12.13  That is an increase of more than twelve hundred percent for the same brand.
+  16.39  A rival, NovoLog, went from about one hundred twenty three dollars in twenty
+  20.89  twelve to about two hundred eighty nine in twenty eighteen.
+  24.49  And it was mostly an American story.
+  26.93  The research group RAND compared prices from twenty twenty two
+  31.45  and found that the tag price in the United States was almost ten times the average
+  36.37  in thirty three other high income countries.
+  39.28  But something here doesn't add up.
+  41.36  If the price rose that much, the companies must
+  44.16  have been swimming in extra money, right?
+  46.56  Not exactly.
+  47.76  And that brings us to the biggest cut of all.
+SCENE 06 (chapter card: THE REBATE) (length 54.6s)
+  0.59  Reason three,
+  1.94  most of the tag was never meant to be paid.
+  4.74  Between the drug company and your pharmacy sits a middleman
+  8.10  called a pharmacy benefit manager.
+  10.49  It decides which drugs go on your health plan's approved list.
+  14.29  Three of them handle about eighty percent of prescriptions in the country.
+  18.25  To get a good spot on that list, a drug company offers a rebate,
+  22.09  a discount paid later,
+  23.77  behind the scenes.
+  25.20  And the bigger the tag, the bigger the rebate it can offer.
+  28.64  So a company could raise its price,
+  30.80  hand back a larger slice,
+  32.56  and look more attractive to the middleman. The Federal Trade Commission
+  36.64  sued the three biggest managers in twenty twenty four. It claimed they
+  40.72  kept cheaper insulins off their lists and favored expensive ones with fat rebates.
+  45.67  The companies deny it.
+  47.35  They blame the drug makers for high prices
+  49.92  and say nearly all the rebates are passed on to their clients.
+SCENE 07 (length 53.4s)
+  0.58  So how big is that slice?
+  2.62  One analysis looked at four leading insulin products.
+  5.86  By twenty nineteen, rebates and
+  7.72  other discounts added up to more than eighty percent of the list price.
+  11.70  From twenty twelve to twenty nineteen,
+  14.17  sales at the tag price doubled,
+  16.21  from thirteen billion dollars to twenty seven billion.
+  19.76  But what was left after discounts actually fell, from eight billion to five.
+  24.97  Let's try that on our vial.
+  26.95  If it followed the average, an
+  28.72  eighty percent discount would leave about fifty five dollars.
+  32.24  That is our own arithmetic,
+  34.01  not a published price,
+  35.60  but it shows the size of the cut.
+  38.21  Snip,
+  39.16  two hundred and twenty dollars of the tag, gone.
+  42.30  Still, don't feel too relieved.
+  44.85  Even after estimated discounts, RAND found
+  47.67  that insulin cost more than twice as much in America as in those other countries.
+SCENE 08 (chapter card: WHO PAYS THE TAG) (length 45.4s)
+  0.72  Which leads to reason four,
+  2.98  somebody still pays the big number.
+  5.54  The rebate goes to the middleman and the health plan.
+  8.94  It doesn't automatically reach the person at the counter.
+  12.40  If you have no insurance or a plan with a high deductible,
+  16.50  you could be charged on the full tag,
+  18.81  the one that was puffed up to make room for the rebate.
+  22.58  One analysis said that could mean a thousand dollars a month or more.
+  26.62  So the people with the least protection were often looking at the highest price.
+  30.96  And some of them did what no one should have to do with insulin,
+  34.34  they stretched it.
+  35.82  A study released in twenty twenty two estimated that about one point three
+  40.58  million Americans had rationed their insulin in the past year.
+SCENE 09 (chapter card: A HARD CLUB TO JOIN) (length 41.1s)
+  0.58  Reason five, it is hard for a cheaper rival to get in.
+  5.07  Insulin is grown by living cells,
+  7.85  so you can't copy it the way you copy a simple pill.
+  11.46  Near copies are called biosimilars, and bringing one to market has been
+  16.08  estimated to cost a
+  17.29  hundred to two hundred million dollars in countries with strict regulators.
+  22.15  Then comes the second wall, that approved list.
+  25.32  One long acting
+  26.39  version arrived with a price sixty five percent below its brand name competitor.
+  31.10  Yet in twenty twenty three,
+  32.94  health policy experts wrote that few people were using it.
+  36.46  A lower price tag only helps if somebody lets you onto the shelf.
+SCENE 10 (chapter card: THE TAG FALLS) (length 55.2s)
+  0.58  Now for the twist.
+  2.09  In March twenty twenty three,
+  4.10  all three companies announced they would slash the tags on some of their insulins.
+  8.89  Our two hundred seventy four dollar vial would drop to sixty six
+  12.49  dollars and forty cents.
+  14.27  Lillys own unbranded version went down to twenty five.
+  18.27  Did the insulin become cheaper to make that spring?
+  21.28  No. There was public pressure, and there were new competitors.
+  25.02  But the health research group KFF says the cuts have largely been traced to one rule.
+  29.84  Drug companies owe rebates to Medicaid, and those rebates used to have a ceiling.
+  34.71  A twenty twenty one law removed it.
+  37.27  If companies had kept their tags sky high, they could have owed Medicaid far more.
+  42.22  So the tag that took two decades to climb came down in a single year.
+  46.86  And look where it landed, at sixty six dollars,
+  50.06  not far from the fifty five we estimated was left after the discounts.
+SCENE 11 (length 62.9s)
+  0.58  So what does this mean at the counter today?
+  3.30  Since twenty twenty three,
+  4.98  people on Medicare generally pay no more than thirty five dollars a month.
+  9.19  As of October twenty twenty six,
+  11.45  twenty nine states and Washington, D.C.
+  13.93  have laws capping the cost for many people with private insurance.
+  17.77  The three manufacturers also run thirty five dollar programs.
+  22.04  California now sells a box of five long acting pens for fifty five dollars.
+  27.36  A federal report puts the average cost for a month of insulin
+  30.88  with commercial insurance at about eighteen dollars in twenty twenty five,
+  35.22  down from thirty nine in twenty eighteen.
+  38.07  But people paying cash still averaged around seventy
+  41.12  one. There was no nationwide cap for private insurance when we checked
+  45.05  in late twenty twenty six, and two of the three big middlemen
+  48.54  have settled with the government, without the case being decided in court.
+  52.84  If you're ever quoted a scary number,
+  54.94  ask the pharmacist about a savings program before you walk away,
+  58.56  and never switch or skip insulin without talking to your doctor.
+SCENE 12 (chapter card: WHAT IT COSTS TO MAKE) (length 38s)
+  0.66  One last cut.
+  2.18  What would insulin cost if the tag held little more than making it?
+  6.17  In twenty eighteen, researchers added up the ingredients, the glass,
+  10.21  the filling, the shipping, and a profit.
+  12.81  They estimated that with real competition,
+  15.37  a year of human insulin could sell for seventy two dollars or less.
+  19.54  For most of the newer analogs, a hundred and thirty three or less.
+  23.75  That works out to about eleven dollars a month. It's an estimate
+  27.12  for a market that didn't exist yet, and it doesn't cover inventing the next insulin,
+  31.84  but it tells you what most of that giant tag was not.
+  35.11  It was not the liquid in the vial.
+SCENE 13 (length 21.5s)
+  0.50  And at the very bottom, there's the scrap of tag we started with, January
+  4.81  nineteen twenty three,
+  6.35  the rights to insulin signed over to a university for one dollar.
+  11.28  The price was never a secret of chemistry.
+  13.92  It was built, one reason at a time.
+  16.71  And in twenty twenty three, we saw that it could be cut the same way.
