@@ -1,0 +1,54 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Roopkund",
+  "url": "https://en.wikipedia.org/wiki/Roopkund",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "hi",
+  "title": "रूपकुण्ड",
+  "url": "https://hi.wikipedia.org/wiki/%E0%A4%B0%E0%A5%82%E0%A4%AA%E0%A4%95%E0%A5%81%E0%A4%A3%E0%A5%8D%E0%A4%A1",
+  "file": "wiki-hi-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "List of unsolved deaths",
+  "url": "https://en.wikipedia.org/wiki/List_of_unsolved_deaths",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Ancient DNA from the skeletons of Roopkund Lake reveals Mediterranean migrants in India",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6702210",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Error 404 | District Almora, Government of Uttarakhand",
+  "url": "http://almora.nic.in/pages/display/158-roopkund-trek",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Statesman (2005.7.16): Skeletons AWOL! » Uttarakhand Solidarity Network",
+  "url": "http://uttarakhand.org/2005/07/statesman-2005716-skeletons-awol/",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "VIAF",
+  "url": "https://viaf.org/viaf/315170724",
+  "file": "web-7.md"
+ }
+]
