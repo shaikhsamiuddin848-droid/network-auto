@@ -556,6 +556,13 @@
    "topic": "Bohemian Rhapsody: the song the label did not want",
    "status": "active",
    "added": "2026-12-22"
+  },
+  {
+   "slug": "taquilla--how-a-cinema-ticket-is-split-in-spain",
+   "channel": "taquilla",
+   "topic": "How a cinema ticket is split in Spain",
+   "status": "active",
+   "added": "2026-12-22"
   }
  ]
 }
