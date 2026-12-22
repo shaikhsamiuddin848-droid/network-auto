@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Titanic",
+  "url": "https://en.wikipedia.org/wiki/Titanic",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Sinking of the Titanic",
+  "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Wreck of the Titanic",
+  "url": "https://en.wikipedia.org/wiki/Wreck_of_the_Titanic",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Last Titanic survivor, a baby put in a lifeboat, dies at 97",
+  "url": "https://www.theguardian.com/world/2009/jun/01/last-titanic-survivor-dies",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Iceberg Right Ahead! – review",
+  "url": "https://www.theguardian.com/stage/2012/mar/28/iceberg-right-ahead-review",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "The Titanic is sunk, with great loss of life",
+  "url": "https://www.theguardian.com/news/1912/apr/16/leadersandreply.mainsection",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "National Geographic",
+  "url": "https://video.nationalgeographic.com/tv/00000144-2f3a-df5d-abd4-ff7f31f90000",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Titanic digital scan reveals new details of ship's final hours",
+  "url": "https://www.bbc.co.uk/news/articles/cwy6gjwd0g6o",
+  "file": "web-8.md"
+ }
+]
