@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:49:56.497Z",
+ "updated": "2026-12-22T22:59:23.358Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -380,8 +380,8 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "todo",
-    "renders": "running",
-    "plan": "todo",
+    "renders": "todo",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
@@ -394,7 +394,7 @@
    "who": "auto",
    "error": null,
    "title": "Who Really Gets Your Movie Ticket Money",
-   "updated": "2026-12-22T22:17:43.476Z",
+   "updated": "2026-12-22T22:56:52.390Z",
    "preview": null,
    "final": null
   },

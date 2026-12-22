@@ -1,0 +1,211 @@
+You are the picture editor for the faceless YouTube channel BOX OFFICE BRIEF (English, engine E8 Fast-News). Video: "Who Really Gets Your Movie Ticket Money".
+I am attaching 1 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "OPENING-WEEKEND SCOREBOARD": horse-race bars of grosses vs a break-even line
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): bars (OPENING WEEKEND / BREAK-EVEN), stamp (HIT / FLOP), num (BUDGET).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 30% of the running time must be REAL material (cNNN). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 4–6 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: misuse, silverbluelight, spygroove, earthprelude.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+a01 | AI STILL | ticket-torn-in-two | a single blank movie ticket torn into two uneven halves on a dark velvet counter, a movie theater lobby, green neon ligh | scene 1
+a02 | AI STILL | race-bars-lobby | a row of tall glowing glass columns of different heights like a bar race, in a dark empty cinema lobby, moody blue light | scene 1
+a03 | AI STILL | cash-split-table | two neat stacks of dollar bills almost the same height on a theater counter, empty lobby behind, warm overhead light | scene 2
+a04 | AI STILL | empty-auditorium-glow | a huge empty multiplex auditorium with a blank glowing screen, rows of red seats, soft projector light | scene 2
+a05 | AI STILL | ticket-printer | a ticket machine printing a long strip of blank movie tickets, close-up on a counter, cool light | scene 3
+a06 | AI STILL | sliding-scale-machine | an old brass balance scale with film reels on one side and coins on the other, on a desk in a studio office, low light | scene 4
+a07 | AI STILL | contract-desk | a blank contract, a fountain pen and a film reel on a dark wooden desk, late evening lamp light | scene 4
+a08 | AI STILL | weeks-of-seats | four identical empty cinema rooms seen side by side through open doors, each darker than the last, blue light | scene 5
+a09 | AI STILL | popcorn-mountain | a giant bucket of popcorn standing next to one tiny blank movie ticket, cinema counter, warm golden light | scene 6
+a10 | AI STILL | concession-stand-empty | an empty concession stand glowing at night with a full popcorn machine, no people, warm light | scene 6
+a11 | AI STILL | world-map-screens | a dark world globe covered with small glowing cinema screens, studio table, dramatic side light | scene 7
+a12 | AI STILL | gate-of-screens | a long red-lit corridor of closed cinema doors with a single door open, modern multiplex, dramatic light | scene 8
+a13 | AI STILL | break-even-line | a long horizontal beam of green light crossing a dark cinema auditorium at half the height of the screen, haze | scene 9
+a14 | AI STILL | reel-weights | heavy film cans stacked on a freight scale in a warehouse, single overhead lamp | scene 9
+a15 | AI STILL | waterfall-of-coins | coins falling through a row of metal trays one below another, each tray holding some back, dark background, studio light | scene 10
+a16 | AI STILL | empty-vault | a large open steel vault with only a film reel inside, cold light | scene 10
+a17 | AI STILL | marquee-dusk | a blank glowing cinema marquee on an empty city street, wet pavement, dusk | scene 11
+a18 | AI STILL | last-ticket | one blank movie ticket lying on an empty red cinema seat, projector beam behind, soft light | scene 12
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 43.3s)
+  0.66  A movie that sells one hundred million
+  3.06  dollars in tickets does not hand its studio one hundred million dollars.
+  8.24  At AMCs theaters in the United States,
+  10.97  fifty one point two percent of ticket money in twenty twenty five went to what
+  15.56  the company calls film exhibition costs, mostly the rent it pays for the movies.
+  20.79  The rest stayed in the building.
+  23.16  So picture two bars racing up the scoreboard, the gross,
+  27.18  which makes the headline,
+  28.73  and the studio's share, which is roughly half as tall.
+  32.45  Somewhere above them both is a third line, break even.
+  36.12  This is how the money is really split,
+  38.54  and why the bar that wins the weekend can still lose the race.
+SCENE 02 (chapter card: TICKET MONEY) (length 48.8s)
+  0.58  Start with the largest number we can check.
+  3.12  In its annual report for twenty twenty five, AMC says its American theaters took
+  8.12  in one billion nine hundred ninety two million dollars in admissions.
+  13.11  That is the first bar.
+  14.96  Against it, the company recorded one billion
+  18.13  twenty point five million dollars in film exhibition costs.
+  22.16  That is the second bar,
+  23.69  a little over half.
+  25.44  Two notes from the fine print.
+  27.51  That cost line also includes certain advertising,
+  30.79  so it is not purely a check to the studios.
+  33.51  And seven distributors, including Disney,
+  36.23  Warner, Brothers, Universal, Sony, and Paramount, supplied the films
+  40.62  behind about eighty three percent of those American ticket sales.
+  44.62  This is a split between a few very large players.
+SCENE 03 (length 49.1s)
+  0.48  Now shrink it to a single seat.
+  2.99  Cinemark, another major American chain,
+  5.97  reported an average U.S ticket price of ten dollars and fifty
+  9.80  two cents in twenty twenty five.
+  12.17  Its film rentals and advertising came to fifty eight percent of admissions revenue.
+  17.40  Do that arithmetic on one ticket, and about six dollars and ten cents goes out
+  22.12  the door for the movie and its marketing.
+  24.64  About four dollars and forty cents remains.
+  27.77  From that,
+  28.78  the theater still has to cover wages, rent, electricity, and cleaning.
+  33.88  AMC and Cinemark do not count these costs in exactly the same way,
+  39.04  so the two percentages are not a contest, but they point in the same direction.
+  44.22  In America, more than half of the ticket is spent on the film.
+SCENE 04 (chapter card: THE SLIDING SCALE) (length 50.9s)
+  0.58  So why is there no single official percentage?
+  4.26  Because the split is negotiated movie by movie.
+  8.26  Cinemark says the majority of its film deals use a sliding scale.
+  12.61  The theater and the distributor agree on a table of rates before the film opens,
+  17.08  and the final rate depends on how well the movie performs over its full run.
+  21.76  The bigger the hit, the higher the studio's share.
+  25.03  Other deals use firm terms, meaning a percentage fixed in advance,
+  30.00  sometimes one that declines as the weeks go by,
+  33.10  and some are settled only after the run is over.
+  36.24  AMCs report shows the effect.
+  38.87  Its film cost percentage slipped slightly in twenty twenty five, and the
+  43.03  company's explanation was that more of the box office came from lower grossing films,
+  48.06  which typically cost less to rent.
+SCENE 05 (length 54.4s)
+  0.48  You may have heard that theaters keep only ten percent of a ticket.
+  5.04  In twenty seventeen, the film researcher Stephen Follows
+  9.30  asked people on both sides of the business in the United Kingdom.
+  13.11  A senior distribution source told him that figure probably came from one rare deal,
+  18.83  covering only the first slice of income.
+  21.94  What he found instead was a slope.
+  24.82  In his example, a distributor might receive fifty five percent of ticket
+  29.30  sales in weeks one and two,
+  31.86  fifty percent in week three,
+  34.10  forty five in week four,
+  36.14  and as little as thirty percent at the end.
+  39.07  Those are British numbers from one period,
+  41.81  not a rule for every country.
+  43.98  But when a deal works this way,
+  46.08  an early ticket is worth more to the studio than a late one,
+  49.84  and a film that lasts for weeks is worth more to the theater.
+SCENE 06 (chapter card: THE POPCORN LINE) (length 48.8s)
+  0.47  Here is where the theater's own bar starts to climb.
+  3.98  At Cinemarks American locations in twenty twenty five,
+  7.74  the average customer spent eight dollars and thirty cents on concessions.
+  12.42  The supplies behind those sales, the corn, the cups, the candy,
+  17.25  cost the company eighteen point nine percent of concession revenue.
+  21.53  Work it out,
+  22.57  and roughly six dollars and seventy cents per customer is left after supplies.
+  27.46  Compare that with the four dollars and forty cents or so left from the ticket.
+  32.17  Before wages and rent, the snack counter leaves more behind than the movie does.
+  37.06  That is not a trick.
+  38.64  It is the shape of the business.
+  40.61  The film brings the crowd in.
+  42.64  The studio takes the larger part of the ticket.
+  45.58  And the popcorn helps keep the lights on.
+SCENE 07 (chapter card: OVERSEAS) (length 47.5s)
+  0.47  Cross an ocean and the bars change height again.
+  3.86  In AMCs international markets, which are in Europe,
+  8.09  film exhibition costs
+  9.77  were thirty eight point five percent of admissions in twenty twenty five,
+  14.23  against fifty one point two percent at home.
+  17.28  The same hundred dollars in tickets sends a smaller share back toward the studio.
+  22.68  In some European territories, AMC says, film rent is set week by week,
+  28.57  and some licenses skip percentages entirely
+  31.83  and charge a flat amount per ticket.
+  34.30  So when a headline says a film made most of its money overseas,
+  38.38  that is good news with an asterisk.
+  40.86  A dollar of foreign gross
+  42.70  is usually not worth the same as a dollar of domestic gross.
+SCENE 08 (length 46.1s)
+  0.58  The sharpest example is China.
+  3.33  In twenty twelve,
+  4.82  China and the United States signed an agreement on film imports.
+  9.63  According to a twenty fifteen report by the U.S.-China Economic and Security
+  14.50  Review Commission, it allowed thirty four revenue sharing foreign films a year,
+  19.62  and gave their studios twenty five percent of box office receipts.
+  24.06  Other films were sold for a flat fee, with no share of the tickets at all.
+  28.67  Movies co produced with Chinese companies escaped the quota, and could bring in
+  32.99  forty three percent. Those are the terms as that report described them, and
+  37.17  they may have changed since.
+  38.83  But they show how two films with the same worldwide gross can end up sending home
+  43.47  very different amounts of money.
+SCENE 09 (chapter card: BREAK-EVEN) (length 45.7s)
+  0.47  Now draw the break even line.
+  2.58  Take an invented film with
+  4.20  a production budget of one hundred million dollars and ignore marketing for a moment.
+  9.19  If the studio received AMCs American rate of about fifty one percent,
+  14.09  the film would need around one hundred ninety five million dollars in tickets
+  18.46  just to return its budget.
+  20.49  At AMCs European rate, about two hundred sixty million.
+  24.79  At Chinas twenty five percent, four hundred million.
+  28.46  Those are our own calculations from the published rates, not a studios books.
+  33.51  And marketing, which the distributor pays, pushes the line higher still.
+  38.34  This is why a movie can gross more than it cost, top the weekend chart,
+  42.71  and still be nowhere near a hit.
+SCENE 10 (length 49.9s)
+  0.48  Even the studio's half is not the end.
+  3.31  Follows walked an invented thirty million dollar film through the chain.
+  7.53  It grossed seventy five million dollars worldwide.
+  11.10  After sales taxes,
+  12.68  the theaters, the distributors, the sales fees and the marketing were paid,
+  16.98  the investors got their money back, plus one point eight million.
+  21.00  Inside Hollywood, the last line can shrink even further.
+  25.27  In nineteen ninety, a court heard that Coming to America,
+  29.40  a comedy that grossed two hundred eighty eight million dollars,
+  33.13  had made no net profit.
+  35.29  The court called Paramount's actions unconscionable,
+  38.76  and the studio settled with the writer Art Buchwald for
+  42.09  nine hundred thousand dollars.
+  44.15  In this business,
+  45.50  gross and profit are two very different words.
+SCENE 11 (chapter card: WHAT TO WATCH) (length 44.3s)
+  0.48  So the next time a weekend number lands, check three bars instead of one.
+  5.62  First, the gross, which is only what audience is paid.
+  9.62  Second, where it was earned,
+  11.78  because a domestic ticket, a European ticket, and a Chinese ticket
+  16.39  do not pay the studio equally.
+  18.82  Third, the budget, and whether marketing is included.
+  23.06  And watch what happens after opening weekend.
+  25.87  Cinemark warns investors that some studios have meaningfully shortened
+  30.22  the time a film plays only in theaters.
+  33.52  If that window keeps shrinking, theaters have fewer weeks to earn from each movie,
+  38.71  and the argument over who gets which half of the ticket will only get louder.
+SCENE 12 (length 11.8s)
+  0.48  The gross tells you how many people showed up, the split tells you who got paid,
+  5.37  and the break even line tells you whether it was worth it.
+  8.71  This has been box office brief.
