@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Biryani",
+  "url": "https://en.wikipedia.org/wiki/Biryani",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Varieties of biryani",
+  "url": "https://en.wikipedia.org/wiki/Varieties_of_biryani",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Hyderabadi biryani",
+  "url": "https://en.wikipedia.org/wiki/Hyderabadi_biryani",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Nasi Biryani Recipe • 4★",
+  "url": "https://cooking.nytimes.com/recipes/1022901-nasi-biryani",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "From Iran to India: The journey and evolution of biriyani",
+  "url": "https://www.bbc.com/news/world-asia-india-36423412",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "India’s biryani wars",
+  "url": "https://www.bbc.co.uk/travel/article/20161006-indias-biryani-wars",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Food Safari : In search of Ambur Biryani",
+  "url": "https://www.thehindu.com/features/metroplus/Food/food-safari-in-search-of-ambur-biryani/article3452311.ece",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "A Beginner’s Guide to Biryani, the Ultimate Rice Dish",
+  "url": "https://www.saveur.com/south-asian-indian-biryani-guide",
+  "file": "web-8.md"
+ }
+]
