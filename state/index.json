@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:41:37.475Z",
+ "updated": "2026-12-22T18:41:26.751Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1418,6 +1418,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-22T18:40:57.988Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "filmi-sach--dangal-the-phogat-sisters",
+   "channel": "filmi-sach",
+   "topic": "Dangal: the Phogat sisters",
+   "status": "active",
+   "added": "2026-12-22",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "todo",
+    "script": "todo",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": null,
+   "stage": "research",
+   "stageStatus": "todo",
+   "who": "auto",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-22T18:41:26.522Z",
    "preview": null,
    "final": null
   }
