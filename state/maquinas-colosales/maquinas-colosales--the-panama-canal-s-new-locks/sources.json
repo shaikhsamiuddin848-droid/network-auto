@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Panama Canal locks",
+  "url": "https://en.wikipedia.org/wiki/Panama_Canal_locks",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "es",
+  "title": "Esclusas del canal de Panamá",
+  "url": "https://es.wikipedia.org/wiki/Esclusas_del_canal_de_Panam%C3%A1",
+  "file": "wiki-es-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Panama Canal",
+  "url": "https://en.wikipedia.org/wiki/Panama_Canal",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Panama Canal expansion project",
+  "url": "https://en.wikipedia.org/wiki/Panama_Canal_expansion_project",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Annual report",
+  "url": "https://www.govinfo.gov/content/pkg/GOVPUB-Y3_P19_2-396a06e28e30284d334990ab3b1d0d27/pdf/GOVPUB-Y3_P19_2-396a06e28e30284d334990ab3b1d0d27.pdf",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Panama Canal Commission, Special Item Project Records, 1941-43",
+  "url": "https://www.archives.gov/files/records-mgmt/rcs/schedules/departments/department-of-the-interior/rg-0185/n1-185-98-003_sf115.pdf",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Página no encontrada - Autoridad del Canal de Panamá",
+  "url": "http://www.pancanal.com/eng/noticiero/canal-faqs/index.html",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Design Of The Locks - Autoridad del Canal de Panamá",
+  "url": "https://pancanal.com/en/design-of-the-locks/",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "My First Journey Through The Panama Canal – 4th Engineer Describes His Experience",
+  "url": "https://www.marineinsight.com/life-at-sea/first-journey-panama-canal-4th-engineer-describes-experience/",
+  "file": "web-9.md"
+ }
+]
