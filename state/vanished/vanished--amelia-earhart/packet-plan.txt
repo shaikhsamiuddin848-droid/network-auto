@@ -1,5 +1,5 @@
 You are the picture editor for the faceless YouTube channel VANISHED (English, engine E1 Doc-VO). Video: "Amelia Earhart's Last Known Position".
-I am attaching 2 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
 FORMAT "LAST KNOWN POSITION": pulsing last point; theories as routes; probability bars
 SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): bars (THEORIES (PROBABILITY)), card (LAST KNOWN POSITION), counter (DAYS MISSING).
 
@@ -60,6 +60,146 @@ a29 | AI STILL | jungle-wreck-vines | an unrecognizable corroded aircraft engine
 a30 | AI STILL | courtroom-empty | an empty 1930s courtroom with wooden benches and tall windows, cold winter light | scene 16
 a31 | AI STILL | beacon-on-island | a small weathered stone day beacon on a flat treeless island beneath a huge sky, seen from far away, sunset | scene 17
 a32 | AI STILL | ocean-horizon-last | an empty ocean horizon with one low band of cloud, last light of dusk | scene 17
+c001 | real | USS Pennsylvania moving into Lingayen Gulf.jpg | The U.S. Navy battleship USS Pennsylvania (BB-38) leads USS Colorado (BB-45), USS Louisville (CA-28), USS Portland (CA-3 | 1945-01 | scene 8
+c002 | real | Howland Island NWR.jpg | Howland Island National Wildlife Refuge, part of the Pacific Remote Islands Marine National Monument, was established in | 2019-08-24 | scene 1
+c003 | real | Amelia Earhart standing under nose of her Lockheed Model 10-E Electra, small.jpg | Amelia Earhart standing under nose of her Lockheed Model 10-E Electra. Gelatin silver print, 1937. National Portrait Gal | 1937-03 | scene 1
+c004 | real | The Fun of It-fp022-class in automobile repair.jpg | Photo of class in Automobile Repair; illustration facing page 22 of "The Fun of It", first edition, published 1932. | 1932date Q | scene 2
+c005 | real | Lockheed Vega 5B, Amelia Earhart - Transatlantikflug.jpg | Amelia Earhart Lockheed Vega 5B (A19670093000) at the Smithsonian Institution National Air and Space Museum. Photo taken | 2016-12-28 | scene 2
+c006 | real | Receiver, Western Wireless, Type 7, Earhart, 1935 Pacific Flight - DPLA - 3b50bd | Western Wireless Receiver, Type 7, Ser. No. 141Amelia Earhart used this Western Wireless Type 7 radio receiver on her 19 | 1930-1934 | scene 3
+c007 | real | Lockheed 12A Electra Junior ‘NR16020’ (F-AZLL) (49819232942).jpg | c/n 1287 Built June 1941 as NC33615. Almost immediately impressed into US Navy service as an R3O-2 with the Bureau No 02 | 2019-06-09 | scene 3
+c008 | real | ISS010-E-9292 - View of Howland Island.jpg | View of Howland Island taken during ISS Expedition 10. | 2004-12-03 | scene 5
+c009 | real | Dieter Erhard Legend.jpg | Die Legend war auf Gründlacher Schwemmweiher. In Kronach gewann sie den Publikumspreis. Jetzt ist sie im Internationalen | 2021-05-29 | scene 5
+c010 | real | Howland Reef.jpg | Howland Island, surrounding coral reef (Windward) | 2008-08-19 | scene 6
+c011 | real | An orbital sunrise above the Pacific Ocean illuminates Earth's atmosphere (iss07 | iss074e0796544 (July 10, 2026) --- An orbital sunrise above the Pacific Ocean illuminates Earth's atmosphere, revealing  | Taken on 1 | scene 7
+c012 | real | SBD on USS Lexington (CV-2) 1941.jpg | U.S. Navy plane handlers maneuver a Douglas SBD-2 Dauntless of bombing squadron VB-2 into position on the flight deck of | 1941 | scene 8
+c013 | real | Earhart Light.jpg | Day beacon "Earhart" on Howland Island in the Pacific Ocean | 2008-08-19 | scene 9
+c014 | real | Ботанический сад Петра Великого (субтропический маршрут) 03.jpg | Peter the Great Botanical Garden (subtropical route). Greenhouse No. 1, Phoenix canariensis | 2025-04-27 | scene 10
+c015 | real | EV Nautilus.jpg | EV Nautilus | 2015 | scene 12
+c016 | real | Wing on a C-47 Skytrain Plane.jpg | Wing on a C-47 Skytrain Plane in the Musée de l'Air et de l'Espace in Le Bourget, France. | 2022-07-16 | scene 12
+c017 | real | Coconut crab on Palmyra Atoll (54341933093).jpg | A coconut crab shows off its impressive size and powerful pincers on Palmyra Atoll National Wildlife Refuge about 1,000  | Taken on 2 | scene 13
+c018 | real | 12 days in Tarawa - Day Eight DVIDS312879.jpg | Anthropologist Dr. Gregory Fox (left) and U.S. Army Staff Sgt. Tyler Green, both of the Joint POW/MIA Accounting Command | 2010-08-12 | scene 13
+c019 | real | Tokyo National Diet Library interior.jpg | Tokyo National Diet Library - interior view | 2025-03-03 | scene 14
+c020 | real | (Aerial view of rainforest in Central Highlands, Papua New Guinea) - DPLA - b893 | Photograph of areal view of rainforest near Eacham Lake.1 photograph : positive, col. ; 35 mm. | 1960 | scene 15
+c021 | real | A faint airglow blankets Earth's horizon above the Pacific Ocean (iss073e0780028 | iss073e0780028 (Sept. 2, 2025) --- A faint airglow blankets Earth's horizon in this photograph taken from the Internatio | Taken on 2 | scene 17
+c022 | real | Howland Hook Arthur Kill Staten Island.jpg | Flight to Newark Liberty International Airport (EWR) with view over Kill van Kull and Arthur Kill | Taken on 1 | scene 1
+c023 | real | Lockheed Vega 5B piloted by Amelia Earhart during her historic 1932 solo transat | The Lockheed Vega 5B piloted by Amelia Earhart during her historic 1932 solo transatlantic flight, on display at the Smi | 2015-08-01 | scene 2
+c024 | real | NASM-A19670093000-NASM2018-10364-000001.jpg | Amelia Earhart Lockheed Vega 5B (A19670093000) at the Smithsonian Institution National Air and Space Museum. Photo taken | 2016-12-28 | scene 2
+c025 | real | The flight of the Friendship, June 17-June 18, 1928, NYT map.png | Caption text says "Taking off at Trepassey, Newfoundland, Sunday morning, the Friendship flew the course indicated in tw | 1928-06-19 | scene 2
+c026 | real | Amelia Earhart birthplace from NE 1.JPG | Amelia Earhart birthplace, at 223 N. Terrace in Atchison, Kansas; seen from the northeast. | 2015-04-30 | scene 2
+c027 | real | Receiver, Western Wireless, Type 7, Earhart, 1935 Pacific Flight - DPLA - 3b50bd | Western Wireless Receiver, Type 7, Ser. No. 141Amelia Earhart used this Western Wireless Type 7 radio receiver on her 19 | 1930-1934 | scene 3
+c028 | real | Lockheed 12A Electra Junior ‘NR16020’ (F-AZLL) (49818923296).jpg | c/n 1287 Built June 1941 as NC33615. Almost immediately impressed into US Navy service as an R3O-2 with the Bureau No 02 | 2019-06-09 | scene 3
+c029 | real | Old-lae-airfield.jpg | Photo overlooking the old Lae airfield from "Top Town" - Lae CBD. At the bottom of the photo is the Amelia Earhart memor | 2014-01-29 | scene 5
+c030 | real | Government House on Howland Island (80-CF-79868-11).jpg | The Government House on Howland Island during the American Equatorial Islands Colonization Project. | 1937-01-23 | scene 5
+c031 | real | Plane wreckage on Howland Island.jpg | Wreckage from a U.S. Navy Martin PBM-3D Mariner flying boat (BuNo 48199) of Patrol Squadron 16 (VP-16) on Howland Island | 2008-08-19 | scene 5
+c032 | real | 2023 Virginia Beach tornado CCTV still.png | The 2023 Virginia Beach, Virginia EF3 tornado | May 1, 202 | scene 6
+c033 | real | Sunrise from Paranal (f-brunier-paranal-0036).tiff | The shadow of Mount Paranal is pojected over the clouds that cover the Pacific Ocean, during sunrise. | 4 April 20 | scene 7
+c034 | real | Lot-2406-54 (26987189455).jpg | Lot-2406-54: Japanese minelayer Yaeyama, at Shanghai, China, April 1937. Yaeyama was sunk by aircraft from USS Intrepid  | 2016-05-12 | scene 8
+c035 | real | USS Colorado (BB-45) New York 1932.jpg | The modernized U.S. Navy battleship USS Colorado (BB-45) steams off lower Manhattan (New York City, USA), circa 1932.[1] | circa 1932 | scene 8
+c036 | real | Nikumaroro oli 2014209 lrg cropped.jpg | Nikumaroro atoll | 2014-07-28 | scene 10
+c037 | real | Coconut crab on Palmyra Atoll (54340807542).jpg | A coconut crab shows off its impressive size and powerful pincers on Palmyra Atoll National Wildlife Refuge about 1,000  | Taken on 2 | scene 13
+c038 | real | 12 days in Tarawa - Day Five DVIDS312881.jpg | U.S. Army Staff Sgt. Tyler Green of the Joint POW/MIA Accounting Command, Joint Base Pearl Harbor-Hickam, Hawaii, shovel | 2010-08-09 | scene 13
+c039 | real | National Diet Library 20250212.jpg | West gate of National Diet Library in Tokyo. 12 February 2025. | 2025-02-12 | scene 14
+c040 | real | (Mountainous rainforest in Wantoat Valley, Papua New Guinea) - DPLA - 223fa0e23a | Photograph of landscape of Morobe mountainous rainforest.1 photograph : positive, col. ; 35 mm. | 1960 | scene 15
+c041 | real | 1940 Bendix RA-1B Radio Direction Finding Aircraft Receiver.jpg | As used before, during and after WWII including on the Hughes H-4 Hercules and aboard Amelia Earhart's Lockheed Electra | 2024-07-14 | scene 16
+c042 | real | Earth's thin blue atmosphere traces the planet's horizon above the Pacific Ocean | iss074e0089803 (Jan. 16, 2026) --- Earth's thin blue atmosphere traces the planet's horizon as the sun's glint beams off | Taken on 1 | scene 17
+c043 | real | Note signed A.E. (Amelia Earhart), ca. 1932 - DPLA - 67c9acbcf2aa6c6e2c76db44def | Note to Charles Lindbergh accompanying a revision of her manuscript. She asks for Lindbergh's opinion on the work. | ca. 1932 | scene 2
+c044 | real | NASM-A19670093000-NASM2018-10370-000001.jpg | Amelia Earhart Lockheed Vega 5B (A19670093000) at the Smithsonian Institution National Air and Space Museum. Photo taken | 2017-11-14 | scene 2
+c045 | real | The Three Crew Member of Friendship, Burry Port 1928.png | Friendship crew members | 2025-05-04 | scene 2
+c046 | real | Amelia Earhart birthplace from SE 1.JPG | Amelia Earhart birthplace, at 223 N. Terrace in Atchison, Kansas; seen from the southeast. | 2015-04-30 | scene 2
+c047 | real | Receiver, Western Wireless, Type 7, Earhart, 1935 Pacific Flight - DPLA - 3b50bd | Western Wireless Receiver, Type 7, Ser. No. 141Amelia Earhart used this Western Wireless Type 7 radio receiver on her 19 | 1930-1934 | scene 3
+c048 | real | Linda Finch Arrival Oakland 1997 (4477491462).jpg | Linda Finch and her Lockheed 10E Electra arriving back at Oakland on May 28, 1997 after circling the world to follow Ame | 2006-10-30 | scene 3
+c049 | real | Airnewguinea-old-lae-airfield.jpg | Photo of original Air Niugini terminal at old Lae airfield. Taken 29 Jan 2014 | 2014-01-29 | scene 5
+c050 | real | Hauling Water on Howland Island (80-CF-79868-1).jpg | Hauling water drums and supplies to Howland Island camp during the American Equatorial Islands Colonization Project. | 1937-01-23 | scene 5
+c051 | real | Sunrise from Paranal (f-brunier-paranal-0036).jpg | The shadow of Mount Paranal is pojected over the clouds that cover the Pacific Ocean, during sunrise. | 4 April 20 | scene 7
+c052 | real | USS Colorado 3.jpg | USS Colorado off Tinian, 1944 | 1944-07-24 | scene 8
+c053 | real | Earhart Day Beacon at Howland Island NWR (48614319971).jpg | Photo by USFWS Howland Island National Wildlife Refuge, part of the Pacific Remote Islands Marine National Monument, was | Taken on 4 | scene 9
+c054 | real | Haria - Phoenix canariensis 01.jpg | A group of Phoenix canariensis near Haría, Lanzarote, Canary Islands, Spain. | 2018-05-11 | scene 10
+c055 | real | Nikumaroro Lagoon Entrance AKK new.jpg | Western entrance to Nikumaroro's lagoon as seen from near the village ruins. | 2017-02-27 | scene 11
+c056 | real | Two USAAF C-47A Skytrains.jpg | Two USAAF C-47A Skytrains (based on the Douglas DC-3) from the 81st Troop Carrier Squadron, loaded with paratroopers on  | Taken on 1 | scene 12
+c057 | real | Palmyra coconut crab (54034280637).jpg | Close-up shot of coconut crab highlights its large pincers and face on Palmyra Atoll National Wildlife Refuge, April 9,  | Taken on 9 | scene 13
+c058 | real | Building Readiness Across Oceania- Partners Train for Future Disasters in Papua  | A representative from Watom Island receives feedback for a scenario during the East New Britain Tsunami Preparedness and | Taken on 6 | scene 15
+c059 | real | (Aerial view of Sarawaket Range, Papua New Guinea) - DPLA - b41ef8d084992c4fc607 | Aerial photograph of area around Sarawaket mountain range in Papua New Guinea. The mountainous terrain of steep slopes c | 1963-03~ | scene 15
+c060 | real | Amelia Earhart, 1928.jpg | Photo of Amelia Earhart just prior to her transatlantic crossing of June 17, 1928. Earhart did not do any flying during  | The earlie | scene 16
+c061 | real | Paul Mantz (1).jpg | Stunt pilot and entrepreneur Paul Mantz. Mantz received his pilot's license in 1926 while serving with the Army Air Serv | circa 1936 | scene 16
+c062 | real | Iss064e006316 (Nov 21, 2020) --- Earth's limb, or horizon, is pictured from the  | iss064e006316 (Nov. 21, 2020) --- Earth's limb, or horizon, is pictured from the International Space Station as it orbit | Taken on 2 | scene 17
+c063 | real | Note signed A.E. (Amelia Earhart), ca. 1932 - DPLA - 67c9acbcf2aa6c6e2c76db44def | Note to Charles Lindbergh accompanying a revision of her manuscript. She asks for Lindbergh's opinion on the work. | ca. 1932 | scene 2
+c064 | real | NASM-A19670093000-NASM2018-10371-000001.jpg | Amelia Earhart Lockheed Vega 5B (A19670093000) at the Smithsonian Institution National Air and Space Museum. Photo taken | 2017-11-14 | scene 2
+c065 | real | Amelia Earhart - GPN-2002-000211 (restored).jpg | Amelia Earhart standing in front of the Lockheed Electra in which she disappeared in July 1937. Born in Atchison, Kansas | scene 2
+c066 | real | Receiver, Western Wireless, Type 7, Earhart, 1935 Pacific Flight - DPLA - 3b50bd | Western Wireless Receiver, Type 7, Ser. No. 141Amelia Earhart used this Western Wireless Type 7 radio receiver on her 19 | 1930-1934 | scene 3
+c067 | real | (TAA Plane, Papua New Guinea) - DPLA - cbf0507ee87d5c60e39d44d1be50b756.jpg | Photograph of a Trans-Australia Airlines plane that is parked and being unloaded in an airfield in Papua New Guinea. The | 1963-02~ | scene 5
+c068 | real | The Moon and Venus at sunset (moon beletsky-cc).tiff | A thin crescent Moon hangs below Venus in the twilight sky as seen from Paranal. A ripple of mountains at the bottom of  | 17 August  | scene 7
+c069 | real | Phoenix Islands map.png | Map of Phoenix Islands in the Pacific, mostly belonging to island nation Kiribati. Two northernmost islands belong to th | 2016-05-08 | scene 10
+c070 | real | Nikumaroro Lagoon Entrance AKK.jpg | Tatiman Passage in the northwest of the Atoll is the only navigable entrance into the lagoon of Nikumaroro (formerly Gar | not specif | scene 11
+c071 | real | DDay 81 (9099060).jpg | Col. Matthew Bartlett, 435th Air Ground Operations Wing commander delivers a speech in both French and English during a  | Taken on 2 | scene 12
+c072 | real | Coconut Crab Birgus latro.jpg | Diego Garcia (Chagos Archipelago), British Indian Ocean Territory | 2009-06-21 | scene 13
+c073 | real | Tokyo Main Library of the National Diet Library 20190202.jpg | Tokyo Main Library of the National Diet Library | 2019-02-02 | scene 14
+c074 | real | Building Readiness Across Oceania- Partners Train for Future Disasters in Papua  | A representative from the West New Britain Provincial Administration receives instructions during the East New Britain T | Taken on 6 | scene 15
+c075 | real | (Mountain village in Finisterre Range, Papua New Guinea) - DPLA - 1a03d526a5034a | Photograph of an aerial view of mountain village in Finisterres, Paupa New Guinea. The rooftops stick out of the dense r | 1960~ | scene 15
+c076 | real | Amelia Earhart 1937.tif | Photograph showing Amelia Earhart sitting in the cockpit of an Electra airplane. | scene 16
+c077 | real | Paul Mantz (2).jpg | Stunt pilot and entrepreneur Paul Mantz. Mantz received his pilot's license in 1926 while serving with the Army Air Serv | circa 1936 | scene 16
+c078 | real | Coast Guard Cutter Kimball interdicts illegal drugs in Eastern Pacific Ocean (89 | U.S. Coast Guard Cutter Kimball (WMSL 756) crewmembers recover the cutter’s 26-foot over-the-horizon small boat while tr | Taken on 4 | scene 17
+c079 | real | Arrivée d'Amélie Earhart et de son mari à Paris, aviatrice qui a traversé l'Atla | Sujet : Earhart, Amelia (1897-1937) -- Portraits Paris (France) Référence bibliographique : Mondial, 2212 Appartient à l | 1932date Q | scene 2
+c080 | real | Lockheed Vega 5B, Amelia Earhart - Blick ins Cockpit.jpg | Cockpit of Amelia Earhart's Lockheed Model 5B Vega (r/n NR7952) [Lockheed Vega 5B, Amelia Earhart, A19670093000]; Smiths | 2015-10-05 | scene 2
+c081 | real | FORMER HOME OF AVIATRIX AMELIA EARHART, WHO DISAPPEARED ON A ROUND THE WORLD FLI |  | June 1974d | scene 2
+c082 | real | A-20 attacking Lae airfield with G4M c1943.jpg | Low-level attack run of A USAAF Douglas A-20 Havoc on a Japanese Mitsubishi G4M Betty bomber in Lae, New Guinea, circa 1 | circa 1943 | scene 5
+c083 | real | Unloading Boat at Howland Island (80-CF-79868-2).jpg | Several people work to unload a boat at Howland Island during the American Equatorial Islands Colonization Project. | 1937-01-23 | scene 5
+c084 | real | USS Colorado (BB-45) - NH 55275.jpg | Photographed during the middle or later 1930s, after the addition of additional machinegun positions on her foremast top | 1930sdate  | scene 8
+c085 | real | Earhart Day Beacon at Howland Island NWR (48614315351).jpg | Photo by USFWS / Dana Schot Howland Island National Wildlife Refuge, part of the Pacific Remote Islands Marine National  | Taken on 9 | scene 9
+c086 | real | 352 SOW Supports D-Day 80 (8489699).jpg | Two 67th Special Operations Squadron MC-130J Commando IIs assigned to the 352nd Special Operations Wing fly in formation | Taken on 7 | scene 12
+c087 | real | Female coconut crab in bajo.jpg | coconut crab is the largest in the crab family, it can be found in labuhan bajo togian island in indonesia | 2015-05-08 | scene 13
+c088 | real | National Diet Library Signboard.jpg | Signboard at the entrance of Tokyo Main Library of the National Diet Library | 2019-02-02 | scene 14
+c089 | real | Langila, Ulawun, and Rabaul Volcanoes Erupt (5748).jpg | The troublesome trio on Papua New Guinea’s West New Britain erupted simultaneously on August 9, 2005. Langila, Ulawun, a | Taken on 9 | scene 15
+c090 | real | (Forests landscape from mountains in Saruwaged Range, Papua New Guinea) - DPLA - | Photograph of landscape of rainforests on the mountain in Morobe, Papua New Guinea.1 photograph : positive, col. ; 35 mm | 1963-03~ | scene 15
+c091 | real | Paul Mantz, stunt pilot.jpg | Stunt pilot and entrepreneur Paul Mantz poses with one of his airplanes. Mantz received his pilot's license in 1926 whil | circa Febr | scene 16
+c092 | real | An orbital sunset silhouettes the cloud tops above the Pacific Ocean (iss074e004 | iss074e0046371 (Jan. 3, 2025) --- An orbital sunset silhouettes the cloud tops above the Pacific Ocean as the atmosphere | Taken on 3 | scene 17
+c093 | real | Amelia Earhart Plaque at Portal of the Folded Wings.jpg | Amelia Earhart Plaque at Valhalla Memorial Park, North Hollywood, CA | 2008-03 | scene 2
+c094 | real | NASM-A19670093000-NASM2018-10361-000001.jpg | Amelia Earhart Lockheed Vega 5B (A19670093000) at the Smithsonian Institution National Air and Space Museum. Photo taken | 2016-12-28 | scene 2
+c095 | real | FORMER HOME OF AVIATRIX AMELIA EARHART, WHO DISAPPEARED ON A ROUND THE WORLD FLI |  | June 1974d | scene 2
+c096 | real | General view of camp at Howland Island (80-CF-79868-5).jpg | General view of camp at Howland Island during the American Equatorial Islands Colonization Project. | 1937-01-23 | scene 5
+c097 | real | Aerial view of the Puget Sound Naval Shipyard on 25 October 1951.jpg | Aerial view of the reserve fleet berthing area at the U.S. Puget Sound Naval Shipyard, Bremerton, Washington (USA), on 2 | 1951-10-25 | scene 8
+c098 | real | Phoenix canariensis 003.jpg | Phoenix canariensis Chabaud (1882), nom. cons. prop., Canary Island Date Palm; Eco Finca Molino de Agua, Fataga, Gran Ca | 2016-11-02 | scene 10
+c099 | real | Inaugural "Coconut Crab" Competition (9088021).jpg | APRA HARBOR, Guam (June 5, 2025) An explosive ordnance disposal (EOD) technician assigned to EOD Mobile Unit 5 (EODMU 5) | Taken on 5 | scene 13
+c100 | real | National Diet Library Entrance 02.jpg | Entrance of Tokyo Main Library of the National Diet Library | 2019-02-02 | scene 14
+c101 | real | Building Readiness Across Oceania- Partners Train for Future Disasters in Papua  | A member of the International Organization for Migration (IOM) in Papua New Guinea explains a scenario to participants d | Taken on 5 | scene 15
+c102 | real | Aerial roots (48975284922).jpg | Variata National Park, Port Moresby. PNG | 2019-08-07 | scene 15
+c103 | real | Coast Guard Cutter Kimball interdicts illegal drugs in Eastern Pacific Ocean (89 | The U.S. Coast Guard Cutter Kimball’s (WMSL 756) crew recovers the cutter’s 26-foot over-the-horizon small boat carrying | Taken on 4 | scene 17
+c104 | real | Lockheed Vega 5B, Amelia Earhart - DPLA - 17901a4d2c93d49987e58e0b46efd42c (page | NR7952. High-speed cabin monoplane with cantilever wings and streamlined design. On May 20-21, 1932, Amelia Earhart flew | 1927-1929 | scene 1
+c105 | real | Arrivée d'Amélie Earhart et de son mari à Paris, aviatrice qui a traversé l'Atla | Sujet : Earhart, Amelia (1897-1937) -- Portraits Paris (France) Référence bibliographique : Mondial, 2210 Appartient à l | 1932date Q | scene 2
+c106 | real | NASM-A19670093000-NASM2018-10367-000001.jpg | Amelia Earhart Lockheed Vega 5B (A19670093000) at the Smithsonian Institution National Air and Space Museum. Photo taken | 2017-11-14 | scene 2
+c107 | real | ONE PORTION OF THE FORMER HOME OF AVIATRIX AMELIA EARHART WHO DISAPPEARED ON A R |  | June 1974d | scene 2
+c108 | real | View of Camp on Howland Island - 80-CF-79868-7 (1937-01-23).jpg | View of the camp "Itascatown" at Howland Island during the American Equatorial Islands Colonization Project. | 1937-01-23 | scene 5
+c109 | real | Earhart Day Beacon at Howland Island NWR (48614315636).jpg | Photo by USFWS / Dana Schot Howland Island National Wildlife Refuge, part of the Pacific Remote Islands Marine National  | Taken on 9 | scene 9
+c110 | real | Phoenix canariensis avenue, The Junction, Newcastle, New South Wales, Australia. | Row of Canary Island date palms (Phoenix canariensis) planted along a street in The Junction, Newcastle, New South Wales | 2026-06-19 | scene 10
+c111 | real | DOUGLAS C-47D Skytrain "Kilroy Is Here".jpg | From the museum website: The C-47 was a military derivative of the world famous Douglas DC-3 commercial airliner. The fi | 2015-07-18 | scene 12
+c112 | real | Inaugural "Coconut Crab" Competition (9088017).jpg | APRA HARBOR, Guam (June 5, 2025) Explosive ordnance disposal (EOD) technicians assigned to EOD Mobile Unit 5 (EODMU 5) s | Taken on 5 | scene 13
+c113 | real | National Diet Library Entrance 01.jpg | Entrance of Tokyo Main Library of the National Diet Library | 2019-02-02 | scene 14
+c114 | real | Building Readiness Across Oceania- Partners Train for Future Disasters in Papua  | A member from the Papua New Guinea Red Cross provides feedback to participants during the East New Britain Tsunami Prepa | Taken on 5 | scene 15
+c115 | real | Hutan lestari.jpg | Forest expanse with river flow in Cendrawasih Bay National Park, West Papua | 2016-05-13 | scene 15
+c116 | real | The Fun of It-frontispiece-Amelia Earhart.jpg | Portrait photo of Amelia Earhart; the frontispiece of "The Fun of It", first edition, published 1932. | 1932date Q | scene 16
+c117 | real | Iss064e002872 (Nov 1, 2020) --- The Earth's limb, or horizon, with the Sun's gli | iss064e002872 (Nov. 1, 2020) --- The Earth's limb, or horizon, with the Sun's glint beaming off the Pacific Ocean and Sa | Taken on 1 | scene 17
+c118 | real | Amerikaanse pilote, vliegenier Amelia Earhart (1897-1937) in vliegoverall bij ee | American aviator/pilot Amelia Earhart (1897-1937) standing by her Lockheed Electra dressed in overalls, with Fred Noonan | 6 June 193 | scene 1
+c119 | real | Arrivée d'Amélie Earhart et de son mari à Paris, aviatrice qui a traversé l'Atla | Sujet : Earhart, Amelia (1897-1937) -- Portraits Paris (France) Référence bibliographique : Mondial, 2214 Appartient à l | 1932date Q | scene 2
+c120 | real | NASM-A19670093000-NASM2018-10368-000001.jpg | Amelia Earhart Lockheed Vega 5B (A19670093000) at the Smithsonian Institution National Air and Space Museum. Photo taken | 2017-11-14 | scene 2
+c121 | real | Atchison, Kansas 207-209-223 N. Terrace from SE 1.JPG | Houses on west side of 200s block of N. Terrace in Atchison, Kansas. From left (south) to right (north) are 207 N. Terra | 2015-04-30 | scene 2
+c122 | real | Howland sign.jpg | Howland Island, US Fish &amp; Wildlife sign with daylight beacon "Earhart Light" in background | 2008-08-19 | scene 9
+c123 | real | DOUGLAS C-47D Skytrain "Kilroy Is Here" - 51168568585.jpg | From the museum website: The C-47 was a military derivative of the world famous Douglas DC-3 commercial airliner. The fi | 2015-07-18 | scene 12
+c124 | real | Inaugural "Coconut Crab" Competition (9088010).jpg | APRA HARBOR, Guam (June 5, 2025) Explosive ordnance disposal (EOD) technicians assigned to EOD Mobile Unit 5 (EODMU 5) s | Taken on 5 | scene 13
+c125 | real | National Diet Library 20170208.jpg | National Diet Library | Taken on 8 | scene 14
+c126 | real | Building Readiness Across Oceania- Partners Train for Future Disasters in Papua  | A Member of the International Organization for Migration (IOM) in Papua New Guinea presents a scenario to participants d | Taken on 5 | scene 15
+c127 | real | Hutanku lestari.jpg | Hamparan hutan dengan aliran sungai di Taman Nasional Teluk Cendrawasih, Papua Barat | 2016-05-13 | scene 15
+c128 | real | Paranal and the Pacific at sunset (dsc4068).jpg | The setting Sun dips below the horizon of the Pacific Ocean, bathing the Paranal platform in light in this amazing aeria | 27 October | scene 17
+c129 | real | Amelia Earhart - GPN-2002-000211.jpg | Amelia Earhart standing in front of the Lockheed Electra in which she disappeared in July 1937. Born in Atchison, Kansas | scene 1
+c130 | real | Arrivée d'Amélie Earhart et de son mari à Paris, aviatrice qui a traversé l'Atla | Sujet : Earhart, Amelia (1897-1937) -- Portraits Paris (France) Référence bibliographique : Mondial, 2213 Appartient à l | 1932date Q | scene 2
+c131 | real | NASM-A19670093000-NASM2018-10372-000001.jpg | Amelia Earhart Lockheed Vega 5B (A19670093000) at the Smithsonian Institution National Air and Space Museum. Photo taken | 2017-11-14 | scene 2
+c132 | real | USS Colorado (BB-45) - NH 64516.jpg | At sea off Honolulu, Hawaii, during the later 1920s or early 1930s. She has two Loening OL-6 on her turret catapult and  | scene 8
+c133 | real | Low-key image of Canary Island date palm bark (Phoenix canariensis), Jardim Botâ | Low-key image of Canary Island date palm bark (Phoenix canariensis), Jardim Botânico Tropical, Lisbon, Portugal | 2023-01-02 | scene 10
+c134 | real | DOUGLAS C-47D Skytrain "Kilroy Is Here" - 51168568130.jpg | From the museum website: The C-47 was a military derivative of the world famous Douglas DC-3 commercial airliner. The fi | 2015-07-18 | scene 12
+c135 | real | Inaugural "Coconut Crab" Competition (9088004).jpg | APRA HARBOR, Guam (June 5, 2025) An MH-60S helicopter attached to the “Island Knights” of Helicopter Sea Combat Squadron | Taken on 5 | scene 13
+c136 | real | President Gives Speech to The National Diet in Tokyo Japan - DPLA - 10c44d2102aa |  | 11 Novembe | scene 14
+c137 | real | Building Readiness Across Oceania- Partners Train for Future Disasters in Papua  | A representative from Watom Island awaits instructions for a scenario during the East New Britain Tsunami Preparedness a | Taken on 5 | scene 15
+c138 | real | Smithsonian - NPG- Earhart - NPG.2011.77.2.jpg | Amelia Earhart, 24 Jul 1897 - c. 2 Jul 1937 | 20 July 19 | scene 16
+c139 | real | Paranal and the Pacific at sunset (dsc4056).jpg | The setting Sun dips below the horizon of the Pacific Ocean, bathing the Paranal platform in light in this amazing aeria | 27 October | scene 17
+c140 | real | Amelia Earhart standing under nose of her Lockheed Model 10-E Electra.jpg | Informal head and shoulders portrait of Amelia Earhart standing under nose of of her Lockheed Model 10-E Electra (r/n NR | 1937-03 | scene 1
 
 ========== NARRATION (start time in seconds | sentence) ==========
 SCENE 01 (length 52.8s)
