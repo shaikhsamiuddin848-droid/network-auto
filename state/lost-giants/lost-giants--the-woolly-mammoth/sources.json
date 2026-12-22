@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Woolly mammoth",
+  "url": "https://en.wikipedia.org/wiki/Woolly_mammoth",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Revival of the woolly mammoth",
+  "url": "https://en.wikipedia.org/wiki/Revival_of_the_woolly_mammoth",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Mammoth",
+  "url": "https://en.wikipedia.org/wiki/Mammoth",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "BBC NEWS | Science/Nature | Baby mammoth discovery unveiled",
+  "url": "http://news.bbc.co.uk/1/hi/sci/tech/6284214.stm",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Bringing Them Back to Life",
+  "url": "http://www.nationalgeographic.com/magazine/2013/04/species-revival-bringing-back-extinct-animals/",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Mammoth genome sequence completed",
+  "url": "https://www.bbc.co.uk/news/science-environment-32432693",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Genomic DNA Sequences from Mastodon and Woolly Mammoth Reveal Deep Speciation of Forest and Savanna Elephants",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3006346",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "URL Source: http://mammoth.psu.edu/press_release.html",
+  "url": "http://mammoth.psu.edu/press_release.html",
+  "file": "web-8.md"
+ }
+]
