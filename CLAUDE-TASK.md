@@ -11,6 +11,10 @@ node projects/network-auto/cloud.mjs pull <slug>          # project files from r
 node projects/network-auto/studio.mjs status <slug>
 ```
 
+## Lock (one Claude per gate)
+Before a gate write `projects/network-hq/gate-locks/<channel>-<slug>.lock` (current time); skip a video whose lock is younger
+than 3 hours (another session is on it). Delete the lock when the gate is pushed. The hourly task `claude-gates-24x7` uses the same locks.
+
 ## Gate 1: script + fact check (stage `factcheck` = waiting)
 ```
 node projects/network-auto/packet.mjs build <slug> factcheck      # → projects/<channel>/<slug>/work/packet-factcheck.txt

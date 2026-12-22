@@ -56,3 +56,9 @@ music) → finish (description in the channel's language, credits, 3 themed thum
 - Proof: `black-box--tenerife-1977` (EN, E2) and `tareekh-files--mohenjo-daro-and-harappa-who-lived-there` (UR, E1) went
   research → Claude script + fact check on the PC and wait at the user's script approval.
 - Waiting for the user: GitHub sign-in in Chrome so Claude can create the repo + token (then setup steps 2–5).
+
+## Deadline mode (user, 2026-12-22: every channel started before Fri 2026-12-25)
+- `LAUNCH-PLAN.md` = 3 days, ~29 channels/day (`node launch-plan.mjs 2026-12-22 3`).
+- Until the GitHub repo exists, start a day's channels on the PC: `node projects/network-auto/start-day.mjs <day> [parallel]`
+  (queues topic 1 of each channel, runs research + free draft, exports `state/index.json` so HQ and `claude-gates-24x7` see the
+  fact-check gates). Gate locks: `projects/network-hq/gate-locks/<channel>-<slug>.lock` (CLAUDE-TASK.md).
