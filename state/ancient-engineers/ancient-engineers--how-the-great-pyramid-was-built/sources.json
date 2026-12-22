@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Construction of the Egyptian pyramids",
+  "url": "https://en.wikipedia.org/wiki/Construction_of_the_Egyptian_pyramids",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Great Pyramid of Cholula",
+  "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Great Pyramid of Giza",
+  "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "BBC NEWS | World | Middle East",
+  "url": "http://news.bbc.co.uk/2/hi/middle_east/6514155.stm",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Great Pyramid tombs unearth 'proof' workers were not slaves",
+  "url": "https://www.theguardian.com/world/2010/jan/11/great-pyramid-tombs-slaves-egypt",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "BBC - History -",
+  "url": "https://www.bbc.co.uk/history/ancient/egyptians/pyramid_builders_01.shtml",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "On the possible use of hydraulic force to assist with building the step pyramid of saqqara",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11299825",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "LacusCurtius • Strabo's Geography — Book XVII Chapter 1 (§§ 25‑54)",
+  "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/17A3*.html#1.34.4",
+  "file": "web-8.md"
+ }
+]
