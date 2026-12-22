@@ -49,7 +49,7 @@ function git(...a) {
       return execFileSync("git", ["-c", "credential.helper=", "-c", `http.extraHeader=Authorization: Basic ${Buffer.from("x-access-token:" + TOKEN).toString("base64")}`, ...a], { cwd: AUTO, stdio: ["ignore", "pipe", "pipe"] }).toString();
     } catch (e) {
       const msg = String(e.stderr || e.message);
-      if (i >= 5 || !/Failed to connect|Could not resolve|timed out|Connection reset|early EOF|unexpected disconnect|RPC failed|SSL/i.test(msg)) throw new Error(msg.replace(/Authorization: Basic \S+/g, "Authorization: ***").trim());
+      if (i >= 5 || !/Failed to connect|Could not resolve|timed out|Connection reset|early EOF|unexpected disconnect|RPC failed|SSL|index\.lock|cannot lock ref/i.test(msg)) throw new Error(msg.replace(/Authorization: Basic \S+/g, "Authorization: ***").trim());
       execFileSync(process.execPath, ["-e", `setTimeout(()=>{},${10000 * i})`]);
     }
   }
@@ -121,7 +121,7 @@ export function exportState() {
   writeJson(path.join(STATE, "index.json"), { updated: new Date().toISOString(), repo: REPO, videos: index });
 }
 let buildPacketSync = () => { throw new Error("packet module not loaded"); };
-const loadPacket = async () => { const m = await import("./packet.mjs"); buildPacketSync = (s, g) => m.buildPacket(s, g).text; return m; };
+export const loadPacket = async () => { const m = await import("./packet.mjs"); buildPacketSync = (s, g) => m.buildPacket(s, g).text; return m; };
 
 // ---------------------------------------------------------------- dashboard actions (state/inbox.json, written by the Worker)
 const appliedFile = path.join(AUTO, "cloud/applied.json");
@@ -182,7 +182,23 @@ export async function sync() {
   if (git("status", "--porcelain").trim()) { git("commit", "-q", "-m", `sync ${new Date().toISOString().slice(0, 16)}`); pushRetry(); console.log("pushed"); }
 }
 // restore a cloud video on the PC (for Claude Code at a gate, or a hand fix): project files from the release, state from the repo
-export function pull(slug) {
+// PC: several Claude sessions + night.mjs share this checkout, so git work takes turns (a lock older than 20 min is a dead process)
+let held = 0;
+function turn(fn) {
+  if (process.env.GITHUB_ACTIONS || held) return fn();
+  const lock = path.join(AUTO, ".git", "na-pc.lock");
+  for (;;) {
+    try { mkdirSync(lock); break; } catch (e) {
+      if (e.code !== "EEXIST" && e.code !== "EPERM") throw e;
+      try { if (Date.now() - statSync(lock).mtimeMs > 20 * 60e3) { rmSync(lock, { recursive: true, force: true }); continue; } } catch {}
+      spawnSync(process.execPath, ["-e", "setTimeout(()=>{},1500)"]);
+    }
+  }
+  held++;
+  try { return fn(); } finally { held--; rmSync(lock, { recursive: true, force: true }); }
+}
+export const pull = (slug) => turn(() => pullNow(slug));
+function pullNow(slug) {
   git("pull", "--rebase", "--autostash", "origin", "main");
   const tgz = path.join(ROOT, `project-${slug}.tgz`);
   const rel = gh(`/releases/tags/${TAG(slug)}`), a = (rel?.assets || []).find((x) => x.name === "project.tgz");
@@ -194,7 +210,8 @@ export function pull(slug) {
 }
 
 // send a cloud video's project + state back up and let pipeline.yml carry on (after a step done on the PC)
-function pushBack(slug, msg) {
+export const pushBack = (slug, msg) => turn(() => pushBackNow(slug, msg));
+function pushBackNow(slug, msg) {
   packProject(slug);
   exportState();
   git("add", "-A", "state", "queue.json", "cloud/applied.json");
