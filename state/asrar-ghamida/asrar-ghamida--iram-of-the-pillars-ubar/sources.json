@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Iram of the Pillars",
+  "url": "https://en.wikipedia.org/wiki/Iram_of_the_Pillars",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "ar",
+  "title": "إرم ذات العماد",
+  "url": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B1%D9%85_%D8%B0%D8%A7%D8%AA_%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%AF",
+  "file": "wiki-ar-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Atlantis of the Sands",
+  "url": "https://en.wikipedia.org/wiki/Atlantis_of_the_Sands",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Space Radar Image of Ubar Optical/Radar - NASA Science",
+  "url": "https://photojournal.jpl.nasa.gov/catalog/PIA01302",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Space Radar Image of the Lost City of Ubar - NASA Science",
+  "url": "https://photojournal.jpl.nasa.gov/catalog/PIA01721",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "The Frankincense Route Emerges From the Desert",
+  "url": "https://www.nytimes.com/1992/04/21/science/the-frankincense-route-emerges-from-the-desert.html",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Meet Me in Iram",
+  "url": "https://www.lightspeedmagazine.com/fiction/meet-me-in-iram/",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Southern Arabian Desert Trade Routes, Frankincense, Myrrh, and the Ubar Legend",
+  "url": "https://doi.org/10.1007%2F0-387-44455-6_3",
+  "file": "web-8.md"
+ }
+]
