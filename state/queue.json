@@ -428,6 +428,13 @@
    "topic": "The San José galleon",
    "status": "active",
    "added": "2026-12-22"
+  },
+  {
+   "slug": "tarikh-al-hadarat--sumer-the-first-cities",
+   "channel": "tarikh-al-hadarat",
+   "topic": "Sumer: the first cities",
+   "status": "active",
+   "added": "2026-12-22"
   }
  ]
 }
