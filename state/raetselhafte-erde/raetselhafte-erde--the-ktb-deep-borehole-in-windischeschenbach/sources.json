@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Kola Superdeep Borehole",
+  "url": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "de",
+  "title": "Kola-Bohrung",
+  "url": "https://de.wikipedia.org/wiki/Kola-Bohrung",
+  "file": "wiki-de-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "German Continental Deep Drilling Programme",
+  "url": "https://en.wikipedia.org/wiki/German_Continental_Deep_Drilling_Programme",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "The World's Deepest Hole | Geophysical Institute",
+  "url": "https://www.gi.alaska.edu/alaska-science-forum/worlds-deepest-hole",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "China begins drilling one of world’s deepest holes in hunt for discoveries deep inside the Earth",
+  "url": "https://www.theguardian.com/world/2023/jun/06/china-begins-drilling-one-of-worlds-deepest-holes-in-hunt-for-discoveries-deep-inside-the-earth",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "The deepest hole we have ever dug",
+  "url": "https://www.bbc.com/future/article/20190503-the-deepest-hole-we-have-ever-dug",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "The Most Boring Story Ever Told",
+  "url": "http://www.damninteresting.com/the-deepest-hole/",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "1994%20smythe%20etal%20kola92%20project%20eos.pdf",
+  "url": "http://www.davidsmythe.org/professional/pdf/1994%20smythe%20etal%20kola92%20project%20eos.pdf",
+  "file": "web-8.md"
+ }
+]
