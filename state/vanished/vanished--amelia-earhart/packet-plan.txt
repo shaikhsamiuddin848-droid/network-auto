@@ -1,0 +1,361 @@
+You are the picture editor for the faceless YouTube channel VANISHED (English, engine E1 Doc-VO). Video: "Amelia Earhart's Last Known Position".
+I am attaching 2 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "LAST KNOWN POSITION": pulsing last point; theories as routes; probability bars
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): bars (THEORIES (PROBABILITY)), card (LAST KNOWN POSITION), counter (DAYS MISSING).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: orion300xb, pastsadness, thunderhead, egmontoverture.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+a01 | AI STILL | tiny-island-dawn | a tiny flat island seen from high above in an endless dark ocean, scattered cloud shadows, first dawn light | scene 1
+a02 | AI STILL | radio-set-glow | an old 1930s ship radio receiver with glowing dials and a pair of headphones, dark radio room, dim amber light | scene 1
+a03 | AI STILL | hangar-extra-tanks | large bare metal fuel tanks inside the narrow cabin of a 1930s twin-engine aircraft, dim hangar light | scene 3
+a04 | AI STILL | globe-route-line | an old globe on a wooden desk with a thin thread stretched around it near the equator, warm lamp light | scene 4
+a05 | AI STILL | navigation-table | an old brass sextant, dividers and a blank ocean chart on a small wooden table, low morning light | scene 4
+a06 | AI STILL | jungle-airstrip-morning | an empty grass airstrip ending at the edge of a tropical sea, distant mountains, hazy morning light | scene 5
+a07 | AI STILL | electra-over-ocean | a small silver 1930s twin-engine plane seen from far away above an endless ocean, towering clouds, late afternoon light | scene 5
+a08 | AI STILL | cloud-shadows-sea | dozens of dark cloud shadows shaped like small islands on a wide blue ocean, high aerial view, morning sun | scene 5
+a09 | AI STILL | black-smoke-ship | a white 1930s cutter seen from far away making a column of dark smoke beside a flat island, early morning light | scene 6
+a10 | AI STILL | loop-antenna | a round metal loop antenna on top of a 1930s silver aircraft, dark sky, rim light | scene 6
+a11 | AI STILL | night-flight-stars | a small silver plane as a tiny shape between dark cloud banks under a starry sky, moonlight | scene 6
+a12 | AI STILL | low-over-water | a tiny silver twin-engine plane flying low over a glittering empty ocean, seen from far away, blinding morning sun | scene 7
+a13 | AI STILL | line-of-position | an old blank ocean chart with one straight pencil line drawn across it and a small lamp beside it, dark room | scene 7
+a14 | AI STILL | empty-headphones | headphones lying on a radio desk beside a blank logbook, gray morning light through a porthole | scene 7
+a15 | AI STILL | search-planes-ocean | three small 1930s biplanes as distant dots over an immense empty ocean, hard noon light | scene 8
+a16 | AI STILL | deep-seafloor-dark | a silt-covered seafloor plain in total darkness with one narrow beam of light, deep ocean | scene 8
+a17 | AI STILL | sonar-tow | a yellow torpedo-shaped sonar instrument gliding above a dark deep seafloor, faint blue light | scene 9
+a18 | AI STILL | seafloor-rocks-shape | a cluster of rocks on a dark flat seafloor, murky blue light, seen from above | scene 9
+a19 | AI STILL | reef-flat-low-tide | a wide flat coral reef at low tide with a rusted freighter wreck in the far distance, stormy light | scene 10
+a20 | AI STILL | home-radio-night | a wooden 1930s home radio glowing in a dark empty living room, night, warm dial light | scene 10
+a21 | AI STILL | tree-and-box | an old empty wooden instrument box under a large tropical tree on a coral island, dappled light | scene 11
+a22 | AI STILL | measuring-table | a wooden table with old measuring calipers and blank paper forms, empty 1940s office, window light | scene 11
+a23 | AI STILL | rov-reef-cliff | a small underwater robot with lights descending beside a steep coral cliff, deep blue water | scene 12
+a24 | AI STILL | aluminum-sheet | a torn corroded sheet of riveted aluminum on coral sand, harsh sunlight | scene 12
+a25 | AI STILL | lagoon-shape-below | a blurry pale elongated shape beneath the shallow turquoise water of a lagoon, seen from directly above, noon light | scene 13
+a26 | AI STILL | fallen-trunks-sandspit | large weathered tree trunks half buried in a pale sandspit in a tropical lagoon, bright light | scene 13
+a27 | AI STILL | empty-dock-atoll | an empty wooden dock on a Pacific atoll with an old steamship in the distance, faded evening light | scene 14
+a28 | AI STILL | travel-book-desk | an old closed travel book on a library desk beside a magnifying glass, single lamp, dark room | scene 14
+a29 | AI STILL | jungle-wreck-vines | an unrecognizable corroded aircraft engine covered with vines in dense jungle, green filtered light | scene 15
+a30 | AI STILL | courtroom-empty | an empty 1930s courtroom with wooden benches and tall windows, cold winter light | scene 16
+a31 | AI STILL | beacon-on-island | a small weathered stone day beacon on a flat treeless island beneath a huge sky, seen from far away, sunset | scene 17
+a32 | AI STILL | ocean-horizon-last | an empty ocean horizon with one low band of cloud, last light of dusk | scene 17
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 52.8s)
+  0.51  Just before eight in the morning on July second, nineteen thirty seven,
+  4.89  a woman's voice filled the radio room of the Coast Guard cutter Itasca.
+  9.58  The signal was as strong as a signal could be.
+  12.49  To the men listening,
+  13.93  it meant that Amelia Earhart's plane had to be in the immediate area,
+  18.56  somewhere just above the clouds, beside a tiny island in the middle of the Pacific.
+  23.68  They could hear her clearly.
+  25.56  She could not hear their voices at all.
+  28.33  Soon after, she sent one more message,
+  31.27  a line on a chart that ran through the island.
+  34.07  Then nothing.
+  35.43  The biggest air and sea search the United States had ever mounted found no plane,
+  40.73  no raft, and no trace of the two people on board.
+  44.62  This is the last known position of Amelia Earhart,
+  48.06  and from this one point, four very different routes lead away.
+SCENE 02 (length 56.6s)
+  0.58  By that summer, she was one of the most famous women in the world.
+  5.03  Born in Atchison, Kansas, in eighteen ninety seven,
+  8.90  Earhart became a celebrity in nineteen twenty eight,
+  12.21  as the first woman to cross the Atlantic by airplane.
+  15.69  But she had been a passenger.
+  17.47  She kept the flight log while two men did the flying.
+  20.83  Four years later, she settled the matter.
+  23.51  In nineteen thirty two, she flew the Atlantic again, nonstop and alone,
+  28.64  the first woman ever to do it, and she was awarded the Distinguished Flying Cross.
+  33.84  In nineteen thirty five,
+  35.45  she became the first person to fly solo from Honolulu to Oakland.
+  40.10  She wrote bestselling books,
+  42.14  helped found an organization for women pilots,
+  45.37  and advised female students at Purdue University on their careers.
+  50.04  What was left was the longest line anyone could draw,
+  53.96  all the way around the world.
+SCENE 03 (length 58.8s)
+  0.47  Purdue set up a fund and put fifty thousand dollars toward the airplane.
+  5.22  It was a twin engine Lockheed Electra,
+  7.89  delivered in nineteen thirty six and packed with extra fuel tanks.
+  12.39  Earhart called it her flying laboratory.
+  15.57  The first attempt,
+  16.98  in March nineteen thirty seven, went west, from California to Hawaii.
+  22.41  On the takeoff from Honolulu, the Electra swung out of control,
+  26.73  the landing gear collapsed, and the plane slid along the runway on its belly.
+  31.65  Some witnesses said a tire blew,
+  33.93  others blamed the pilot.
+  35.69  The cause was never settled,
+  37.61  but the crash changed something that would matter later.
+  40.97  One of the men on board,
+  42.57  Harry Manning, was a skilled radio operator who knew Morse code.
+  47.52  By the time the plane was repaired, he had left the crew.
+  51.37  For the second attempt, there would be only two people on board,
+  55.37  and neither of them was a radio specialist.
+SCENE 04 (length 56.8s)
+  0.48  The second person was Fred Noonan.
+  3.22  He was a licensed ship's captain who had
+  5.67  become one of the most experienced air navigators over the Pacific.
+  10.02  He had mapped out seaplane routes for Pan American
+  13.22  and trained the airline's navigators.
+  15.78  This time they flew east.
+  18.09  They left Miami on June first
+  20.50  and crossed South America, Africa, and southern Asia.
+  24.82  And on June twenty nine they landed at Lae in New Guinea.
+  29.46  Behind them were about twenty two thousand miles or thirty five thousand kilometers.
+  35.37  Ahead were seven thousand more, almost all of it water.
+  39.70  Some of the equipment was already giving trouble.
+  42.70  A fuse had blown in the radio direction finder on the way to Australia.
+  47.30  It was replaced,
+  48.66  but during a test at Lae,
+  50.62  Earhart could not get a bearing with it.
+  53.04  The next leg was the one where they would need it most.
+SCENE 05 (length 56.3s)
+  0.58  Their target was Howland Island,
+  2.99  two thousand five hundred fifty six miles away,
+  6.23  or about four thousand one hundred kilometers.
+  9.37  It is roughly a mile and a quarter long, a third of a mile wide,
+  13.56  and only about ten feet above the sea.
+  16.35  From an airplane, that is almost nothing.
+  19.68  On July second at ten in the morning,
+  22.45  the heavily loaded Electra took off from Lae
+  25.51  with around eleven hundred gallons of gasoline.
+  28.62  The flight was expected to take about twenty hours,
+  31.74  through the night and across the international date line,
+  35.18  so they would arrive on the morning of the same date they had left. In the afternoon,
+  40.14  Earhart reported that she was flying at ten thousand feet,
+  44.45  but would come down because of thick clouds.
+  47.48  A few hours later, she was at seven thousand.
+  50.68  Then darkness fell, and the plane flew on toward the ship that was waiting.
+SCENE 06 (length 53.1s)
+  0.49  The Itasca had been sent to Howland to bring them in.
+  4.02  It could talk by radio,
+  5.78  send out a homing signal, and pour black smoke into the sky from its boilers.
+  11.22  During the night, Earharts' first calls came through in bursts of static.
+  15.85  Cloudy,
+  16.82  overcast.
+  18.07  At six fourteen in the morning,
+  20.10  she said they were within two hundred miles,
+  22.90  and asked the ship to take a bearing on her.
+  25.54  She whistled into the microphone so they would have a steady sound to follow.
+  29.94  But the ship's direction finder could not tune to the frequency she was using.
+  34.66  The radio man, Leo Bellarts, later said he was sitting there,
+  39.46  sweating blood because I couldn't do a darn thing about it.
+  43.02  Half an hour later, she asked again.
+  45.54  She now thought they were a hundred miles out.
+  48.26  The ship was hearing her, it just could not tell her where she was.
+SCENE 07 (length 54.8s)
+  0.47  Between seven thirty and seven forty,
+  3.06  the ship's log noted that the plane had only half an hour of fuel left.
+  7.89  The log also shows they believed they were near the ship but couldn't see it
+  12.65  and were flying at just a thousand feet.
+  15.28  At seven fifty-eight came the loudest signal of all.
+  19.24  Earhart asked for a voice signal so she could take a bearing.
+  23.35  The ship could not send voice on the frequency she wanted,
+  26.71  so it tapped out Morse code.
+  28.72  She heard it but could not tell which direction it was coming from.
+  32.65  Then came the last message.
+  34.86  They were on a line running north and south,
+  37.98  one five seven three three seven.
+  40.93  It was a position line that passed through Howland.
+  44.05  But a line is not a point.
+  45.96  They knew which street they were on.
+  48.20  They did not know the house number.
+  50.36  And after that, the Itasca never heard them again.
+SCENE 08 (chapter card: CRASH AND SINK) (length 59.3s)
+  0.49  The first route out of that point is the shortest one,
+  4.18  straight down.
+  5.53  It is the official conclusion, and the one most historians accept.
+  10.17  The Electra ran out of fuel and went into the sea close to Howland.
+  14.73  About an hour after the last message,
+  17.29  the Itasca began to search north and west of the island.
+  21.02  The Navy joined in with ships and planes.
+  23.92  The official search lasted until July nineteen
+  27.36  and cost four million dollars, the most expensive in American history up to then.
+  32.95  It found nothing.
+  34.41  Richard Black, a naval officer who had been in the Itasca's radio room,
+  39.10  said decades later that the plane went into the sea around ten in the morning,
+  43.93  not far from Howland.
+  45.66  If he was right, it may be lying in water about seventeen thousand feet deep,
+  51.11  more than five kilometers.
+  53.09  That is deeper than the wreck of the Titanic,
+  55.73  and it would explain a lot about the silence.
+SCENE 09 (length 53.2s)
+  0.48  So why not just go down and look?
+  2.82  People have.
+  3.92  In the early two thousands, a team swept about twelve
+  7.05  hundred square miles of seafloor north and west of Howland with deep sea sonar.
+  12.41  Its two searches cost four and a half million dollars and found no wreckage.
+  17.49  Then, in twenty twenty four,
+  19.90  a company called Deep Sea Vision reported a sonar image from about
+  24.29  a hundred miles away from Howland.
+  26.63  It showed a shape that looked a lot like an airplane.
+  29.99  For a few months, it seemed the mystery might be over.
+  33.74  Later that year, the team went back for a closer look.
+  37.18  It was a pile of rocks.
+  39.22  That is the weakness of the strongest theory.
+  42.13  It fits the fuel, the radio calls, and the empty ocean.
+  46.29  But in almost ninety years,
+  48.53  nobody has brought up a single piece of the airplane to prove it.
+SCENE 10 (chapter card: THE CASTAWAYS) (length 62.1s)
+  0.49  The second route follows the line itself.
+  3.30  If you are on a course that runs north and south, and the island isn't there,
+  8.06  you can turn and follow it south.
+  10.73  About four hundred miles down that way,
+  13.29  lies an atoll that was then called Gardner Island.
+  16.73  Today, it is Nikumaroro, part of Kiribati.
+  20.76  The theory says that Earhart and Noonan reached it,
+  24.32  landed on the flat reef near a wrecked freighter,
+  27.43  and survived for a while as castaways.
+  30.40  After the disappearance,
+  32.06  radio operators across the Pacific and in the United States
+  36.38  reported faint signals that might have come from the Electra.
+  39.99  At least one listener at home said she heard a distressed woman and a man
+  44.62  calling out that the water was knee deep.
+  47.39  None of it was ever confirmed.
+  49.57  A week after the disappearance,
+  51.65  Navy planes flew over Gardner Island.
+  54.45  They saw signs that people had recently been there.
+  57.57  They circled again and again.
+  59.88  No one came out.
+SCENE 11 (length 58.5s)
+  0.49  In nineteen forty,
+  2.02  a British colonial officer named Gerald Gallagher sent a startling radio message.
+  7.61  On the island, he had found part of a skeleton,
+  10.81  possibly that of a woman, with a bottle,
+  13.53  a shoe, and a box that had once held a sextant.
+  17.13  The bones were sent to Fiji, where a doctor measured them.
+  21.08  His verdict was firm, they belonged to a man, probably older than Earhart.
+  26.70  Then the bones were lost.
+  28.82  Decades later, other researchers went back to his measurements,
+  32.71  and argued that he had been wrong.
+  34.79  With no bones left to test, neither side can prove it.
+  38.60  The box is a different story.
+  40.96  In twenty eighteen,
+  42.43  records showed that one of its numbers matched a sextant from an American
+  46.79  survey ship that had visited the island in nineteen thirty nine,
+  50.82  two years after Earhart vanished.
+  53.30  One of the best clues on the island, probably had nothing to do with her.
+SCENE 12 (length 58.3s)
+  0.48  From nineteen eighty eight on,
+  2.50  a group called TIGHAR sent expedition after expedition to the island.
+  7.70  They brought back improvised tools,
+  10.13  part of a woman's shoe,
+  11.73  and a sheet of aluminum that they said matched a patch on the Electra.
+  16.02  In two thousand seventeen,
+  17.86  a museum pointed out that its rivets lined up with the wing of a different aircraft,
+  23.43  a wartime C four seven transport,
+  26.15  and one of those had crashed on a nearby island.
+  29.28  In two thousand nineteen,
+  31.08  Robert Ballard,
+  32.39  the ocean explorer who had found the Titanic,
+  35.54  searched the steep underwater slopes around the atoll.
+  38.90  His team found nothing from the plane.
+  41.37  Allison Fundis, who helped lead the search,
+  44.26  said they felt that if it had been there, they would have found it early on.
+  48.66  Supporters of the theory did not give up.
+  51.13  They had already noticed something else.
+  53.52  It was not on the outer reef.
+  55.54  It was inside the lagoon.
+SCENE 13 (length 62.4s)
+  0.48  It was called the Taraia Object,
+  3.06  a long pale shape in shallow water,
+  6.07  first noticed in satellite images in twenty twenty. Supporters said it could
+  10.70  be seen in aerial photographs from as early as nineteen thirty eight.
+  14.96  In October twenty twenty six,
+  17.36  seventeen people sailed five days from Tarawa to examine it,
+  21.60  in a project led by the Archaeological Legacy Institute and Purdue,
+  26.48  the university that had helped to buy Earharts plane.
+  29.90  They surveyed the lagoon with sonar and with an instrument that detects iron.
+  34.95  Then came the answer.
+  36.77  The shape was most likely a collection of large trees,
+  40.46  washed up along a sand spit.
+  42.58  Much of it had already broken apart and drifted away.
+  46.21  Purdue said there was no conclusive evidence of the airplane.
+  49.81  The team's leader, Rick Pettigrew,
+  51.97  still thinks it very likely that Earhart and Noonan ended up on that island.
+  56.44  Historians generally call the idea possible,
+  59.24  but less likely than a crash at sea.
+SCENE 14 (chapter card: JAPANESE CAPTURE) (length 60.2s)
+  0.48  The third route leads toward Japan.
+  3.27  In the nineteen thirties,
+  4.90  Japan controlled island groups to the north and west of Howland,
+  8.90  and in this version, the two flyers came down there, were captured,
+  13.45  and died as prisoners.
+  15.29  A book made the case in nineteen sixty six
+  18.14  and placed their deaths on Saipan.
+  20.57  But Saipan is more than twenty seven hundred miles from Howland.
+  25.04  Later versions moved the crash to the Marshall Islands,
+  28.40  about eight hundred miles away.
+  30.34  Witnesses came forward over the years,
+  32.72  and no independent evidence ever backed them up.
+  35.96  In twenty seventeen,
+  37.59  a television documentary presented an old photograph of a dock in the
+  42.24  Marshalls and suggested that Earhart and Noonan were in it.
+  46.31  It took a Japanese blogger to find the original.
+  49.42  The photograph had been printed in a travel book in October
+  52.70  nineteen thirty five,
+  54.26  almost two years before the flight.
+  56.70  The people on that dock were somebody else.
+SCENE 15 (chapter card: THE TURN BACK) (length 50.8s)
+  0.48  The fourth route is the strangest because it goes backward.
+  4.66  It says that Earhart gave up on Howland, turned around and
+  8.49  tried to get back to an airfield at Rabaul on the island of New Britain.
+  13.06  That is about twenty two hundred miles from Howland,
+  16.09  a very long way for a plane that had just reported it was nearly out of fuel.
+  20.80  The idea rests mainly on a veteran's memory.
+  23.91  An Australian who had fought on New Britain said in nineteen ninety that
+  28.41  he had seen a wrecked aircraft in the jungle there in nineteen forty five.
+  33.17  Searches of the area have not found it.
+  35.66  Beyond that,
+  36.78  the routes fade into legend.
+  39.01  A book in nineteen seventy
+  40.85  even claimed that Earhart had come home and was living under another name.
+  45.56  The woman it named sued and the publisher pulled the book from the market.
+SCENE 16 (length 59.4s)
+  0.48  So put all four back on the chart.
+  2.90  No one can honestly give you an exact percentage, but historians do rank them.
+  8.25  At the top, by a clear distance, is the crash at sea near Howland.
+  12.83  Next, possible but unproven, is the landing on Nikumaroro.
+  17.80  Far below them are capture by Japan and the long flight back,
+  22.74  which rest on memories and rumors.
+  25.52  For the people left behind, the waiting had to end somehow.
+  30.00  Earharts husband, George Putnam,
+  32.53  paid for searches of his own that summer,
+  35.03  and they found nothing either.
+  37.00  The law normally asked for seven years before
+  39.90  a missing person could be declared dead.
+  42.54  He asked a court in Los Angeles to waive that,
+  45.91  and on January fifth, nineteen thirty nine,
+  49.09  five hundred and fifty two days after the last message,
+  52.69  Amelia Earhart was legally dead.
+  55.49  She had been thirty nine years old when she disappeared.
+SCENE 17 (length 25.6s)
+  0.58  What we have is still what the radio room had that morning,
+  4.35  a strong voice, a line on a chart, and an ocean on every side.
+  9.38  On Howland Island, a small beacon was named after her.
+  13.31  It was meant to help a traveler find the island by day.
+  16.83  It no longer works.
+  18.41  The runway that was waiting for her was never the end of her journey.
+  22.11  It is only the place where we lost track of it.
