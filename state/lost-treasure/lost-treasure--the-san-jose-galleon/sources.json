@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Spanish galleon San José",
+  "url": "https://en.wikipedia.org/wiki/Spanish_galleon_San_Jos%C3%A9",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Galleon",
+  "url": "https://en.wikipedia.org/wiki/Galleon",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Manila galleon",
+  "url": "https://en.wikipedia.org/wiki/Manila_galleon",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Spanish galleon with rumoured £1bn treasure hoard found, says Colombia's president",
+  "url": "https://www.theguardian.com/world/2015/dec/05/spanish-galleon-with-rumoured-1bn-treasure-hoard-found-says-colombias-president",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Spanish galleon may contain biggest treasure haul ever found on seabed",
+  "url": "https://www.theguardian.com/world/2015/dec/06/wreck-spanish-galleon-treasure-haul",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Colombia says treasure-laden San Jose galleon found",
+  "url": "https://www.bbc.co.uk/news/world-latin-america-35014600",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Colombia begins exploring 'holy grail of shipwrecks'",
+  "url": "https://www.bbc.co.uk/news/articles/c4nn983qmepo",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Bolivian Indigenous groups assert claim to treasure of ‘holy grail of shipwrecks’",
+  "url": "https://www.theguardian.com/environment/2024/mar/29/bolivia-shipwreck-colombia-treasure",
+  "file": "web-8.md"
+ }
+]
