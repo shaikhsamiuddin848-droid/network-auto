@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:13:15.394Z",
+ "updated": "2026-12-22T19:13:27.777Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2639,6 +2639,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-22T19:13:11.567Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "future-built--iter-where-it-stands",
+   "channel": "future-built",
+   "topic": "ITER: where it stands",
+   "status": "active",
+   "added": "2026-12-22",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "todo",
+    "script": "todo",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": null,
+   "stage": "research",
+   "stageStatus": "todo",
+   "who": "auto",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-22T19:13:27.544Z",
    "preview": null,
    "final": null
   }
