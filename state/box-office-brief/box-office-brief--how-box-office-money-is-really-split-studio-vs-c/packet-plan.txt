@@ -1,5 +1,5 @@
 You are the picture editor for the faceless YouTube channel BOX OFFICE BRIEF (English, engine E8 Fast-News). Video: "Who Really Gets Your Movie Ticket Money".
-I am attaching 1 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+I am attaching 8 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
 FORMAT "OPENING-WEEKEND SCOREBOARD": horse-race bars of grosses vs a break-even line
 SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): bars (OPENING WEEKEND / BREAK-EVEN), stamp (HIT / FLOP), num (BUDGET).
 
@@ -46,6 +46,146 @@ a15 | AI STILL | waterfall-of-coins | coins falling through a row of metal trays
 a16 | AI STILL | empty-vault | a large open steel vault with only a film reel inside, cold light | scene 10
 a17 | AI STILL | marquee-dusk | a blank glowing cinema marquee on an empty city street, wet pavement, dusk | scene 11
 a18 | AI STILL | last-ticket | one blank movie ticket lying on an empty red cinema seat, projector beam behind, soft light | scene 12
+c001 | real | Billy Wilder films at New Beverly Cinema.jpg | This is for a presentation of the films, Some Like It Hot and Avanti! on film | 2022-02-24 | scene 1
+c002 | real | Movie Ticket for A Minecraft Movie (2025).jpg | Movie Ticket for A Minecraft Movie (2025) in Hendersonville, North Carolina | 2025-04-08 | scene 1
+c003 | real | AMC Dine-In Yorktown 18 Theater 02.jpg | Exterior of AMC Dine-In Yorktown 18 movie theater in Lombard, Illinois, US. | 2026-04-26 | scene 2
+c004 | real | Kino Atlas Interier K.jpg | The interior spaces of the Atlas Cinema, located at Ke Štvanici 371/4, 18600 Prague 8 - Karlín. The cinema has two audit | 2026-02-13 | scene 2
+c005 | real | Cinema Cinemark Salvador Shopping - 02.jpg | Sala Extreme Digital Cinema do Cinemark do Salvador Shopping | 2026-04-21 | scene 3
+c006 | real | Regent Hokitika Interior MRD 03.jpg | NEC NC2000C DLP Digital Cinema Projector in the 1935 Regent Theatre in Hokitika, New Zealand. | 2023-04-26 | scene 4
+c007 | real | Jollibee, Leicester Square, WC2.jpg | An outpost of the Filipino restaurant chain right there on Leicester Square, nestled in between a former hotel/empty bui | 2025-09-28 | scene 5
+c008 | real | Gardena Cinema - Concession Stand.jpg | The concession stand at the Gardena Cinema in Gardena, California. | 2025-02-22 | scene 6
+c009 | real | Popcorn machine.jpg | Blue painted popcorn machine with popcorns atop for selling in Lukaya, Kalungu district | 2025-04-27 | scene 6
+c010 | real | Berlin 20260808 UCI Luxe East Side Gallery IMAX 02.jpg | IMAX Kinosaal im UCI Luxe East Side Gallery in Berlin-Friedrichshain, Deutschland | 2026-08-08 | scene 7
+c011 | real | Multiplex Cinema 14 sale con Bowling e Ristorante.jpg | Multiplex Cinema 14 sale con Bowling e Ristorante. | 2022-11-02 | scene 7
+c012 | real | GD 廣東 Guangdong 東莞 Guangguan 虎門 Humen Town 萬達廣場 Wanda Plaza mall shop 影城 Wanda C | GD 廣東 Guangdong 東莞 Guangguan 虎門 Humen Town 萬達廣場 Wanda Plaza mall shop 影城 Wanda Cinemas IMAX in December 2025 | 2025-12-17 | scene 8
+c013 | real | Lumière Pavilions Movie Theater at Parkview Green (20210126171920).jpg | This "Lumière" is actually a Chinese company... | 2021-01-26 | scene 8
+c014 | real | 2021 IMAX Theater, National Museum of Marine Science & Technology in Taiwan.jpg | ​2021國立海洋科技博物館 IMAX 3D海洋劇場 IMAX Theater, National Museum of Marine Science &amp; Technology in Taiwan | 2021-06-03 | scene 8
+c015 | real | Universal Studios Lot 14.jpg | Lot 14 on Universal Studios Lot, taken during the Studio Tour at Universal Studios Hollywood | 2026-08-16 | scene 9
+c016 | real | Clapperboardinuse.jpg | On-set photo from "The Flies", a short film shot in London. Taken on 2007-03-06 by en:User:Girolamo Savonarola. Uploaded | 25 May 200 | scene 9
+c017 | real | Stanleymoskcourthouse.jpg |  | scene 10
+c018 | real | Hollywood Sign.jpg | Hollywood Sign in Los Angeles, California. This view can be seen in the Columbo tv-series episode "Ashes to Ashes" (1998 | 2015-09-11 | scene 10
+c019 | real | MJK 15557 Franz Rogowski und Thomas Stuber (In den Gängen, Berlinale 2018).jpg | Franz Rogowski and Thomas Stuber presenting the movie In the Aisles in the competition of the Berlinale 2018 | 2018-02-23 | scene 12
+c020 | real | Brea-edwards cinema night.jpg | Edwards Cinema in downtown Brea, CA at night. | 6 August 2 | scene 1
+c021 | real | Movie tickets of Surya Cinema, North Lakhimpur, Assam.jpg | An old movie tickets (circa 2000) of Surya Cinema, North Lakhimpur, Assam | 2019-09-11 | scene 1
+c022 | real | AMC Dine-In Yorktown 18 Theater 01.jpg | Exterior of AMC Dine-In Yorktown 18 movie theater in Lombard, Illinois, US. | 2026-04-26 | scene 2
+c023 | real | Strood 510 seat Queens Cinema auditorium and proscenium arch 5708.jpg | The buildings were once used as the Gem Cinema, renamed to the Queens Cinema. There were two other cinemas in Strood, th | 2020-06-19 | scene 2
+c024 | real | Hyland Cinema's Projection booth.png | The projectionist booth at the Hyland Cinema, featuring their 35mm projector, digital projector and 70mm projector. | 2025-11-19 | scene 4
+c025 | real | Leicester Square Film Sprockets.jpg | On all four platforms, film sprockets are painted down the entire length and on the top and bottom of the display area ( | 2021-12-07 | scene 5
+c026 | real | Movie theater popcorn machine.jpg | A concessions stand popcorn machine in Valley View, Ohio. | 2017-12-11 | scene 6
+c027 | real | Playhouse Cinema Hamilton, Ontario, Canada Concession Stand.png | The concession stand of the Playhouse Cinema in Hamilton, Ontario, Canada. | 2025-11-04 | scene 6
+c028 | real | Person self-serves popcorn from popcorn machine.jpg | Person gets popcorn from machine | 2026-10-16 | scene 6
+c029 | real | Berlin 20260808 UCI Luxe East Side Gallery IMAX 01.jpg | IMAX Kinosaal im UCI Luxe East Side Gallery in Berlin-Friedrichshain, Deutschland | 2026-08-08 | scene 7
+c030 | real | Hollywood Sign (Zuschnitt).jpg | Hollywood Sign in Los Angeles, California | 2015-09-11 | scene 10
+c031 | real | Multiplex Astra.jpg | Avezzano, Abruzzo, Italia | 2024-04-01 | scene 7
+c032 | real | GD 廣東 Guangdong 東莞 Guangguan 虎門 Humen Town 萬達廣場 Wanda Plaza mall shop 影城 Wanda C | GD 廣東 Guangdong 東莞 Guangguan 虎門 Humen Town 萬達廣場 Wanda Plaza mall shop 影城 Wanda Cinemas IMAX in December 2025 | 2025-12-17 | scene 8
+c033 | real | Screen of China National Film Museum IMAX Theater 20251025.jpg | ​中国电影博物馆 IMAX屏幕 | 2025-10-25 | scene 8
+c034 | real | Upper and Lower Lot Path escalator, Universal Studios Hollywood, 2005.jpg | Upper and Lower Lot Path escalator, Universal Studios Hollywood, 2005 | 2005-08-05 | scene 9
+c035 | real | Patrick Lategan on the film set with young actors.jpg | On the film set for the motion picture June in Mitchells Plain, Cape Town | 2022-08-13 | scene 9
+c036 | real | Mary H. O'Connor at Paramount.png | Screenwriter Mary H. O'Connor at Paramount | 1921-01-01 | scene 10
+c037 | real | Kern County Superior Court House.jpg | Kern County Superior Court House | Unknown da | scene 10
+c038 | real | 1932 - Rialto Theater Marquee.jpg | Entrance to the Rialto Theater, 943 Hamilton Street, Allentown, Pennsylvania in 1932 after the installation of the grand | 1932 | scene 11
+c039 | real | MJK 15446 Sandra Hüller und Thomas Stuber (In den Gängen, Berlinale 2018).jpg | Sandra Hüller and Thomas Stuber presenting the movie In the Aisles in the competition of the Berlinale 2018 | 2018-02-23 | scene 12
+c040 | real | Gardena Cinema - Screen.jpg | The screen of the Gardena Cinema in Gardena, California. | 2025-02-22 | scene 12
+c041 | real | Guild Cinema at night, Albuquerque NM.jpg | Guild Cinema at night, Albuquerque New Mexico | 2016-12-16 | scene 1
+c042 | real | Alexandria AMC Theatren exterior view.jpg |  | 14 April 2 | scene 2
+c043 | real | Strood 510 seat Queens Cinema, auditorium and proscenium arch 5709.jpg | The buildings were once used as the Gem Cinema, renamed to the Queens Cinema. There were two other cinemas in Strood, th | 2020-06-19 | scene 2
+c044 | real | Cinema Cinemark Salvador Shopping - 03.jpg | Sala Extreme Digital Cinema do Cinemark do Salvador Shopping | 2026-04-21 | scene 3
+c045 | real | Maurice Costello & John Bunny & Florence Turner & Jean (dog) c. 1912.jpg | Maurice Costello &amp; John Bunny &amp; Florence Turner &amp; Jean (dog) c. 1912 Identifier: cinenewgaz01cine (find matc | 1912 | scene 4
+c046 | real | Odeon Luxe West End - The Londoner, Leicester Square - 2025-07-30.jpg | There used to be a cinema on this site (it closed in 2015), and now they've rebuilt it as part of a big new hotel develo | 2025-07-30 | scene 5
+c047 | real | Don Otello - Concession Stand.jpg | The concession stand at the Don Otello, a historic cinema in Irkutsk, Siberia. | 2026-04-06 | scene 6
+c048 | real | POPCORN MACHINE MAKER POPPER1.jpg | POPCORN MACHINE MAKER POPPER | 2018-04-14 | scene 6
+c049 | real | UCI-Kinowelt Gera.jpg | UCI cinema in Gera, Germany | 2011-09-13 | scene 7
+c050 | real | Prato Multiplex.jpg | Ingresso del cinema multisala Prato Multiplex. | 2024-04-15 | scene 7
+c051 | real | Berlijn. Nachtopname van de Hardenbergstrasse met een toegang tot de U-bahnhalte | Van de Poll photo collection. Berlin. A night shot of Hardenbergstrasse, showing an entrance to the Zoologische Garten U | Taken in N | scene 8
+c052 | real | GD 廣東 Guangdong 東莞 Guangguan 虎門 Humen Town 萬達廣場 Wanda Plaza mall shop 影城 Wanda C | GD 廣東 Guangdong 東莞 Guangguan 虎門 Humen Town 萬達廣場 Wanda Plaza mall shop 影城 Wanda Cinemas IMAX in December 2025 | 2025-12-17 | scene 8
+c053 | real | On a Break at Charlie Chaplin's Studio on La Brea Ave. in Hollywood.jpg | Actors take a break in front of Charlie Chaplin's Studio on La Brea Ave. in Hollywood - the studio was across the street | Bet. 1920- | scene 9
+c054 | real | Daria on a set of "Boundary Edge" short Film.jpg | "Boundary Edge" Film Set | 2014-01-02 | scene 9
+c055 | real | California nebula NGC1499.jpg | The nebula, so named due to its shape resembling the current borders of the state of California, lies at about a distanc | 2023-12-15 | scene 10
+c056 | real | Los Angeles county Superior Court Norwalk California.jpg | Los Angeles County Superior Court Building, 12720 Norwalk Bvld, Norwalk California | scene 10
+c057 | real | Rialto Theater building - Bozeman Montana - 2013-070-09.jpg | The Rialto Theater (10 West Main), in Bozeman, Montana. The Bozeman Opera House had been showing kinetoscopes and motion | 2013-07-09 | scene 11
+c058 | real | MJK 15529 Thomas Stuber (In den Gängen, Berlinale 2018).jpg | Thomas Stuber presenting the movie In the Aisles in the competition of the Berlinale 2018 | 2018-02-23 | scene 12
+c059 | real | 31st Acad Awards.jpg | Title: Crowd lining street under the marquee of the Pantages Theater at the 31st Academy Awards in 1959 Published captio | 1959-04-07 | scene 1
+c060 | real | 2026 Poland movie theater ticket Multikino Katowice.jpg | Movie theater ticket Multikino Katowice ("The Doll" by Kawalski), Poland, October 2026. | 2026-10-21 | scene 1
+c061 | real | AMC Theatres sign at Union Station (52679286194).png | Sign for the AMC Theatres facility at Union Station in Washington, DC. This theater closed in 2009, and was later replac | 2003-02-08 | scene 2
+c062 | real | Kino Atlas Interier E.jpg | The interior spaces of the Atlas Cinema, located at Ke Štvanici 371/4, 18600 Prague 8 - Karlín. The cinema has two audit | 2026-02-13 | scene 2
+c063 | real | Cinema Cinemark Salvador Shopping - 01.jpg | Sala Extreme Digital Cinema do Cinemark do Salvador Shopping | 2026-04-21 | scene 3
+c064 | real | PikiWiki Israel 79176 cinema projector in shefayim.jpg | Cinema projector in Shefayim | 2021-06-24 | scene 4
+c065 | real | Escalator in Vue West End cinema 2008-01-20.jpg | Vue cinema in Leicester Square | 2008-01-20 | scene 5
+c066 | real | Fungus that looks like popcorn which grows in Semuliki National Forest on 6th Ju | A rare observation on July 6, 2026, within Semuliki National Forest, this photograph captures a unique species of fungus | 2026-06-06 | scene 6
+c067 | real | Concession stand at Showcase Cinema Avonmeads - August 2026.jpg | A picture of in a concession stand at Showcase Avonmeads in Bristol, England. | 01 August  | scene 6
+c068 | real | POPCORN MACHINE MAKER POPPER.jpg | POPCORN MACHINE MAKER POPPER | 2018-04-14 | scene 6
+c069 | real | UCI-Nordhorn.jpg | UCI-Kino, Nino-Allee 7, Nordhorn | 2022-04-12 | scene 7
+c070 | real | Wanda Cinema and Bubugao Mall 2021061101.jpg | The Wanda Cinema and Bubugao Mall in Tianxin District of Changsha, Hunan, China. | 2021-06-11 | scene 8
+c071 | real | The Walt Disney Studios Lot, Animation Courtyard.jpg | A photo of The Walt Disney Studios Lot / Animation Courtyard themed land at Disney's Hollywood Studios. | 2026-05-21 | scene 9
+c072 | real | Clapper Lady.jpg | This is an image of "African people at work" from | 2017-09-22 | scene 9
+c073 | real | Paramount Studios at Night.jpg | View of Stage 25 and the water tower at Paramount Studios. | 2024-06-12 | scene 10
+c074 | real | Palo Alto Superior Courthouse.jpg | Palo Alto Superior Courthouse | Unknown da | scene 10
+c075 | real | Hollywood sign hill view.jpg | The Hollywood sign from the opposite side and looking down at the houses and buildings below. | 24 Februar | scene 10
+c076 | real | Former Granada Theatre, Buffalo, New York - 20201231.jpg | The former Granada Theatre, 3176 Main Street at West Northrup Place, Buffalo, New York, December 2020. Built in 1928, th | 2020-12-31 | scene 11
+c077 | real | Theater Entrance Court North East Mall.jpg | Entrace to North East Mall Adjacent to Movie Theater Promenade | 2025-10-25 | scene 11
+c078 | real | MJK 15462 Thomas Stuber (In den Gängen, Berlinale 2018).jpg | Thomas Stuber presenting the movie In the Aisles in the competition of the Berlinale 2018 | 2018-02-23 | scene 12
+c079 | real | Cinema Village August 2023.jpg | Cinema Village in New York City | 2023-08-26 | scene 1
+c080 | real | Movie Ticket for Snow White (2025).jpg | Movie Ticket for Snow White (2025) in Hendersonville, North Carolina | 2025-03-21 | scene 1
+c081 | real | Dolby Cinema at AMC - Theatre Entrance.png | This is the exterior of a Dolby Cinema at AMC Theatre (2019) | 2019-03-06 | scene 2
+c082 | real | The Cinema Beckenham 2018-11-17.jpg | The Regal Cinema opened on 22nd September 1930 with Lawrence Tibbett in “The Rogue Song”. It is located in Beckenham, wh | 2018-11-17 | scene 2
+c083 | real | Cinema Cinemark Salvador Shopping - 04.jpg | Bilheteria do cinema Cinemark do Salvador Shopping | 2026-04-21 | scene 3
+c084 | real | Dresden D21 cinema projectors.JPG | Image was taken with Canon Digital IXUS 950IS and may be digitally altered or cropped using iPhoto English: Two old Germ | 2008-03-23 | scene 4
+c085 | real | Lobby, Cottage Road Cinema, Leeds.jpg | Lobby, featuring ticket office and concession stand, at Cottage Road Cinema | 2026-06-01 | scene 6
+c086 | real | POPCORN MACHINE MAKER POPPER IN TEMPLE CAR FESTIVAL IN PUTTUR.jpg | POPCORN MACHINE MAKER POPPER | 2018-04-14 | scene 6
+c087 | real | 内蒙古呼和浩特赛罕区万达影城.jpg | Wanda Cinema, Saihan District, Hohhot, Inner Mongolia | 2025-01-03 | scene 8
+c088 | real | Disney's Hollywood Studios in Orlando, Florida. US.jpg | After you leave your car at the parking lot, walking towards the park entrance at Disney's Hollywood Studios in Orlando, | 2022-09-20 | scene 9
+c089 | real | Paramountpicturesmelrosegate.jpg | The Melrose Gate entrance to the studio lot of Paramount Pictures in the Hollywood neighborhood of Los Angeles, Californ | 2014-10-26 | scene 9
+c090 | real | Clara on Continuity role.jpg | This is an image of "African people at work" from | 2017-09-21 | scene 9
+c091 | real | The Lion nebula.jpg | The Lion Nebula is an extended emission nebula in the constellation Cepheus. Its apparent distance is more than 10,000 l | 2023-12-15 | scene 10
+c092 | real | Movie Theater Entrance at Union Terminal in Cincinnati.jpg | Incredibly unique movie theater doors at Union Terminal in Cincinnati | 2019-06-23 | scene 11
+c093 | real | MJK 15405 Peter Kurth, Sandra Hüller, Thomas Stuber und Franz Rogowski (In den G | Peter Kurth, Sandra Hüller, Thomas Stuber and Franz Rogowski presenting the movie In the Aisles in the competition of th | 2018-02-23 | scene 12
+c094 | real | Ticket stubs of the Hongōza Movie Theater 1937-1940.jpg | 1937年～1940年（昭和12年～15年）の本郷座（昭和5年から常設映画館）の半券。 | between 19 | scene 1
+c095 | real | AMC Veterans 24 exterior in Tampa, Florida, US, at night on 14 March 2025.jpg | The front exterior of an AMC Theatres multiplex cinema, AMC Veterans 24, located at 9302 Anderson Rd in Tampa, Florida,  | 2025-03-14 | scene 2
+c096 | real | Kino Atlas Interier J.jpg | The interior spaces of the Atlas Cinema, located at Ke Štvanici 371/4, 18600 Prague 8 - Karlín. The cinema has two audit | 2026-02-13 | scene 2
+c097 | real | A movie theater concession stand in Hiawassee, Georgia.jpg | A movie theater concession stand in Hiawassee, Georgia | 2023-07-18 | scene 6
+c098 | real | Popcorn processing.jpg | A popcorn seller processing popcorn with a machine and selling at Makumbusho bus stand in Dar es salaam Tanzania. | 2024-03-29 | scene 6
+c099 | real | Aeon Cinema Yonezawa2026.jpg | Exterior of On Cinema Yonezawa (Photographed in 2026) | 2026-06-28 | scene 8
+c100 | real | 20211214 Wanda Cinema at Zhengzhou Huiji Wanda Plaza 02.jpg | ​Wanda Cinema at Zhengzhou Huiji Wanda Plaza | 2021-12-14 | scene 8
+c101 | real | Universal Studios Stage 50.jpg | Stage 50 at the Universal Studios Lot, taken during Studio Tour | 2026-08-16 | scene 9
+c102 | real | Bitwa warszawska 1920 klaps.jpg | Clapperboard on Jerzy Hoffman's movie "Bitwa warszawska 1920" set in Lublin, June 8th 2010 | 2010-07-08 | scene 9
+c103 | real | Paramount Pictures Studio 3.jpg | Paramount Pictures Studio, hollywood | 2011-03-13 | scene 10
+c104 | real | Winston Grand Stadium 18 & IMAX 2.jpg | Winston Grand Stadium 18 &amp; IMAX (movie theater in Winston-Salem, North Carolina, United States) | 4 October  | scene 11
+c105 | real | Late Night Marquee (52941264548).jpg | Late Night Marquee | 2023-05-30 | scene 1
+c106 | real | STAR Cineplex Movie Ticket.jpg | STAR Cineplex Movie Ticket | 2025-07-17 | scene 1
+c107 | real | AMC Citywalk Stadium 19.JPG | Exterior of the AMC at Universal Studios Citywalk in Universal City, CA. | 2009-06-14 | scene 2
+c108 | real | Kino Atlas Interier G.jpg | The interior spaces of the Atlas Cinema, located at Ke Štvanici 371/4, 18600 Prague 8 - Karlín. The cinema has two audit | 2026-02-13 | scene 2
+c109 | real | Odeon, Leicester Square, WC2 (7939351244).jpg | The main cinema in this cinema-heavy part of London. It also includes the smaller Odeon Mezzanine cinema (to the right). | 2012-08-20 | scene 5
+c110 | real | Odeon Oxford George Street concession stand, January 2025.jpg | Concession stand at the former Odeon George Street cinema. This photo was taken on the day the cinema closed and you can | 2025-01-28 | scene 6
+c111 | real | 50th FSS hosts free movie night (4075056).jpg | A popcorn machine is on display during the 50th Force Support Squadron’s “free food and flick Friday” in the event cente | Taken on 5 | scene 6
+c112 | real | 20250911 Peace Cinema 01.jpg | Peace Cinema, Xi'an | 2025-09-11 | scene 8
+c113 | real | 20211214 Wanda Cinema at Zhengzhou Huiji Wanda Plaza 01.jpg | Wanda Cinema at Zhengzhou Huiji Wanda Plaza | 2021-12-14 | scene 8
+c114 | real | St. Denis Medical hospital.jpg | The set for the TV series St. Denis Medical taken on the Studio Tour at Universal Studios Hollywood | 2026-08-16 | scene 9
+c115 | real | Paramount Pictures Melrose Gate.jpg | Paramount Studios, Hollywood | 2005-06-04 | scene 9
+c116 | real | Serie televisive 2.png | Icona grafica per rappresentare le serie televisive. Questa icona utilizza i file seguenti: File:Round-TV.png e File:Cla | 2012-03-23 | scene 9
+c117 | real | Paramount Pictures Studio.jpg | Paramount Pictures Studio, hollywood | 2011-03-13 | scene 10
+c118 | real | Hollywood sign hill view (cropped).jpg | The Hollywood sign from the opposite side and looking down at the houses and buildings below. | 24 Februar | scene 10
+c119 | real | Gym Lous Winslow Theater Winslow AZ 2026-04-06 12-28-46.jpg | The front of the Winslow Theater, powered by Gym Lou's. It is a two-story brick building. 115 North Kinsley Avenue, Wins | 2026-04-06 | scene 11
+c120 | real | 20260810 133808 Wensin Showtime Cinemas ScreenX.jpg | ScreenX in Wensin Showtime Cinemas, Taichung, Taiwan | 2026-08-10 | scene 12
+c121 | real | The Playhouse 1984 London Cinema Marquee.jpg | This photo of The Playhouse 1984 cinema was taken in London in 2016. | 2016-10-18 | scene 1
+c122 | real | Ratatouille movie ticket from 2007.jpg | Ratatouille movie ticket from 2007 | 2007-11-17 | scene 1
+c123 | real | AMC Woodlands Square 20 in Oldsmar, Florida, US, on 28 March 2022.jpg | The front exterior of AMC Woodlands Square 20, a multiplex cinema in Oldsmar, Florida, United States, on 28 March 2022,  | 2022-03-28 | scene 2
+c124 | real | Kino Atlas Interier H.jpg | The interior spaces of the Atlas Cinema, located at Ke Štvanici 371/4, 18600 Prague 8 - Karlín. The cinema has two audit | 2026-02-13 | scene 2
+c125 | real | Costa Coffee Stand at Toho Cinemas Lalaport Kadoma.jpg | Costa Coffee Stand at Toho Cinemas Lalaport Kadoma | 25 June 20 | scene 6
+c126 | real | Bowl of Popcorn (Unsplash).jpg | Alex Munsell 2015-05-20 | 2015-05-20 | scene 6
+c127 | real | 20250911 Peace Cinema 03.jpg | Peace Cinema, Xi'an | 2025-09-11 | scene 8
+c128 | real | Building of Wanda Cinema in Loudi, Hunan, China.jpg | Building of Wanda Cinema in Loudi, Hunan, China. | 2018-06-01 | scene 8
+c129 | real | Universal Studios Hollywood Lower Lot 1992.jpg | The Lower Lot in 1992. | 1992-08-01 | scene 9
+c130 | real | Paramount Pictures entrance gate Los Angeles.jpg | entrance to Paramount Pictures in Hollywood, Los Angeles, California, USA | 30 Decembe | scene 9
+c131 | real | Paramount Pictures Studio 2.jpg | Paramount Pictures Studio, hollywood | 2011-03-13 | scene 10
+c132 | real | THE HOLLYWOOD SIGN SEPTEMBER 16TH 2007 PICTURE PATRICE RAUNET HOLLYWOOD.jpg |  | scene 10
+c133 | real | Fyrisbiografen November 2025 01.jpg | Entrance to Fyrisbiografen – a historic movie theater in Uppsala, founded in 1911. | 2025-11-15 | scene 11
+c134 | real | Miracle Theater, Coral Gables Florida - Night view with illuminated marquee, Feb | The Miracle Theatre opened on December 7, 1948 with Glenn Ford in “The Return of October”. It was a neighborhood movie h | 2021-02-20 | scene 1
+c135 | real | National Cinema Day September 12 2026 Cinema Exhibitors Association of the Phili | Est. 1953 Cinema Exhibitors Association of the Philippines (CEAP) National Cinema Day on September 12 P100 movie tickets | 2026-09-12 | scene 1
+c136 | real | Cinéma Rialto à Casablanca le 19 juillet 2026 - Photo Bertrand SOUBEYRAND.jpg | Viewpoint on the Rialto cinema and theatre in Casablanca, Morocco, on 19/07/2026. Open to the public since 1929 on Boule | 19 July 20 | scene 2
+c137 | real | Second-floor concession queue at AMC Kips Bay 15.jpg | Moviegoers queuing at the second-floor concession counter at AMC Kips Bay 15 in Manhattan. | 2026-09-06 | scene 6
+c138 | real | Popcorn Machine (2704737482).jpg | Popcorn Machine | 2008-07-24 | scene 6
+c139 | real | 20250911 Peace Cinema 02.jpg | Peace Cinema, Xi'an | 2025-09-11 | scene 8
+c140 | real | Wanda International Cinema in Yinzhou District, Ningbo.jpg | Wanda International Cinema in Yinzhou District, Ningbo | 2011-04-12 | scene 8
 
 ========== NARRATION (start time in seconds | sentence) ==========
 SCENE 01 (length 43.3s)
