@@ -3,7 +3,10 @@
  "channel": "ueberleben",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "running",
+   "error": null,
+   "started": "2026-12-22T15:15:09.564Z",
+   "at": "2026-12-22T15:15:09.605Z"
   },
   "script": {
    "status": "todo"
@@ -43,5 +46,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T14:57:21.434Z"
+ "updated": "2026-12-22T15:15:09.605Z"
 }

@@ -3,13 +3,21 @@
  "channel": "sleepy-history",
  "stages": {
   "research": {
-   "status": "running",
+   "status": "done",
    "error": null,
    "started": "2026-12-22T15:09:29.770Z",
-   "at": "2026-12-22T15:09:29.775Z"
+   "at": "2026-12-22T15:13:12.245Z",
+   "result": {
+    "sources": 8,
+    "facts": true
+   },
+   "seconds": 222
   },
   "script": {
-   "status": "todo"
+   "status": "running",
+   "error": null,
+   "started": "2026-12-22T15:13:15.692Z",
+   "at": "2026-12-22T15:13:15.694Z"
   },
   "factcheck": {
    "status": "todo"
@@ -46,5 +54,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T15:09:29.775Z"
+ "updated": "2026-12-22T15:13:15.694Z"
 }

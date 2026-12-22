@@ -3,7 +3,10 @@
  "channel": "lollywood-tareekh",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "running",
+   "error": null,
+   "started": "2026-12-22T15:12:10.861Z",
+   "at": "2026-12-22T15:12:10.866Z"
   },
   "script": {
    "status": "todo"
@@ -43,5 +46,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T14:57:21.426Z"
+ "updated": "2026-12-22T15:12:10.866Z"
 }

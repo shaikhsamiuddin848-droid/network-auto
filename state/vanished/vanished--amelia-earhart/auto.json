@@ -14,13 +14,19 @@
    "seconds": 473
   },
   "script": {
-   "status": "running",
+   "status": "done",
    "error": null,
    "started": "2026-12-22T15:10:43.638Z",
-   "at": "2026-12-22T15:10:43.640Z"
+   "at": "2026-12-22T15:15:02.269Z",
+   "result": {
+    "words": 2397,
+    "draft": true
+   },
+   "seconds": 259
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T15:15:02.279Z"
   },
   "approve_script": {
    "status": "todo"
@@ -54,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T15:10:43.640Z"
+ "updated": "2026-12-22T15:15:02.279Z"
 }

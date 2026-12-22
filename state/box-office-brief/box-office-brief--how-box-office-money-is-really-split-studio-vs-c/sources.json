@@ -1,0 +1,59 @@
+[
+ {
+  "id": "S1",
+  "kind": "news",
+  "title": "GTA VI Biggest Entertainment Launch: $3.79B Explained - shattered.io (22 Dec 2026)",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUm1JRk1LUDlCdmJLZWx5LWFkb3dDbmhEMTJqRmVNb2tzMklaYWViZkZwZHN4Mmw1aFgyTmRLNWszRGVYYUhIWWo5TTlHNk9GY2ZzOUxlem9ZbHhYZmY5eGYzSU1naHF0bzV6dXh0ZlNyS3J1OFprOGkxTXpzVl8tbUdNS2NldHFLODdTaGtMMGxQMzBXeU5DX2Q0NTA?oc=5",
+  "file": "news-1.md"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Dhurandhar",
+  "url": "https://en.wikipedia.org/wiki/Dhurandhar",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "Pakistan bans all cultural exchanges with India",
+  "url": "https://www.dawn.com/news/1498886",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Dhurandhar: New Bollywood film divides opinions in India and Pakistan",
+  "url": "https://www.bbc.com/news/articles/c0q5pygel84o",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Cinematic Propaganda and the Ethics of Style: Analysing \"Dhurandhar\" and the Rise of Fascist Aesthetics in Indian Cinema",
+  "url": "https://frontline.thehindu.com/columns/dhurandhar-propaganda-fascist-aesthetics-indian-cinema/article70403607.ece",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "The mood, the styling, the silence — Ranveer Singh's first look from 'Dhurandhar' sets the tone for the big...",
+  "url": "https://www.firstpost.com/entertainment/the-mood-the-styling-the-silence-ranveer-singhs-first-look-from-dhurandhar-sets-the-tone-for-the-biggest-film-of-the-year-13903564.html",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Dhurandhar: Massive public demand pushes early release of ‘Ishq Jalakar – Karvaan’",
+  "url": "https://www.bollywoodhungama.com/news/features/dhurandhar-massive-public-demand-pushes-early-release-ishq-jalakar-karvaan/",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "SCOOP: Ranveer Singh-starrer Dhurandhar to release on December 5; to CLASH with Prabhas’ horror comedy The Raja Saab",
+  "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-ranveer-singh-starrer-dhurandhar-release-december-5-clash-prabhas-horror-comedy-raja-saab/",
+  "file": "web-8.md"
+ }
+]

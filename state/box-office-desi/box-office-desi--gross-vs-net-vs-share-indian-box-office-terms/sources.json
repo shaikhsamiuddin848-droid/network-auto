@@ -42,5 +42,53 @@
   "title": "Godzilla x Kong: Supernova Movie | Official Movie Site | Warner Bros. Pictures",
   "url": "https://www.godzillavskong.com/",
   "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Net, Gross, Share, Footfalls: How Indian Box Office Is Actually Counted - Sacnilk (27 Oct 2026)",
+  "url": "https://www.sacnilk.com/news/net-gross-share-footfalls-how-indian-box-office-is-actually-counted",
+  "file": "web-7.md",
+  "addedBy": "Claude fact check"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Film Distribution in India: MG, Commission and Distributor Share Explained - Sacnilk (5 Dec 2026)",
+  "url": "https://www.sacnilk.com/news/film-distribution-in-india-mg-commission-and-distributor-share-explained",
+  "file": "web-8.md",
+  "addedBy": "Claude fact check"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Ramayana Full Fledged Advance Booking Faces Delay as Distributors Demand 60% Revenue Share - Sacnilk (20 Oct 2026)",
+  "url": "https://www.sacnilk.com/news/ramayana-full-fledged-advance-booking-faces-delay-as-distributors-demand-60-revenue-share",
+  "file": "web-9.md",
+  "addedBy": "Claude fact check"
+ },
+ {
+  "id": "S10",
+  "kind": "web",
+  "title": "OPINION: Is Ramayana finally the film that breaks Bollywood's outdated box office revenue sharing system - Pinkvilla (Oct 2026)",
+  "url": "https://www.pinkvilla.com/entertainment/box-office/opinion-is-ramayana-finally-the-film-that-breaks-bollywoods-outdated-box-office-revenue-sharing-system-1406013",
+  "file": "web-10.md",
+  "addedBy": "Claude fact check"
+ },
+ {
+  "id": "S11",
+  "kind": "web",
+  "title": "How should the Sooryavanshi stalemate be broken? - Film Information (11 Feb 2021)",
+  "url": "https://filminformation.com/featured/how-should-the-sooryavanshi-stalemate-be-broken-11-february-2021/",
+  "file": "web-11.md",
+  "addedBy": "Claude fact check"
+ },
+ {
+  "id": "S12",
+  "kind": "web",
+  "title": "GST slash on movie tickets: single screens to get a boost - The Hans India (Sep 2025)",
+  "url": "https://www.thehansindia.com/cinema/tollywood/gst-slash-on-movie-tickets-single-screens-to-get-a-boost-1003459",
+  "file": "web-12.md",
+  "addedBy": "Claude fact check"
  }
 ]
