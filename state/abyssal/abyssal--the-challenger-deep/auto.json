@@ -3,13 +3,30 @@
  "channel": "abyssal",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:39:57.732Z",
+   "at": "2026-12-22T15:45:40.119Z",
+   "result": {
+    "sources": 8,
+    "facts": true
+   },
+   "seconds": 342
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:45:40.130Z",
+   "at": "2026-12-22T15:48:36.272Z",
+   "result": {
+    "words": 2549,
+    "draft": true
+   },
+   "seconds": 176
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T15:48:36.276Z"
   },
   "approve_script": {
    "status": "todo"
@@ -43,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T14:57:21.665Z"
+ "updated": "2026-12-22T15:48:36.276Z"
 }

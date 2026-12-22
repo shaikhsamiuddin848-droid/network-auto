@@ -3,13 +3,30 @@
  "channel": "planeta-extrano",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:20:33.625Z",
+   "at": "2026-12-22T15:25:50.213Z",
+   "result": {
+    "sources": 9,
+    "facts": true
+   },
+   "seconds": 317
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:25:51.310Z",
+   "at": "2026-12-22T15:29:18.589Z",
+   "result": {
+    "words": 2230,
+    "draft": true
+   },
+   "seconds": 207
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T15:29:18.659Z"
   },
   "approve_script": {
    "status": "todo"
@@ -43,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T14:57:21.442Z"
+ "updated": "2026-12-22T15:29:18.659Z"
 }

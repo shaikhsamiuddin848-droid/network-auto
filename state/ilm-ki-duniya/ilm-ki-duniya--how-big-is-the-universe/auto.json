@@ -3,13 +3,30 @@
  "channel": "ilm-ki-duniya",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:43:23.652Z",
+   "at": "2026-12-22T15:46:49.045Z",
+   "result": {
+    "sources": 9,
+    "facts": true
+   },
+   "seconds": 205
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:46:49.847Z",
+   "at": "2026-12-22T15:50:55.378Z",
+   "result": {
+    "words": 2368,
+    "draft": true
+   },
+   "seconds": 246
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T15:50:55.382Z"
   },
   "approve_script": {
    "status": "todo"
@@ -43,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T14:57:21.686Z"
+ "updated": "2026-12-22T15:50:55.382Z"
 }

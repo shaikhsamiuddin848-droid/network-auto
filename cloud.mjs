@@ -297,7 +297,9 @@ export async function job(slug) {
     await applyInbox(slug);
     const t = loadQueue().videos.find((x) => x.slug === slug);
     if (!t) console.log(`${slug} is not in the queue (yet): nothing to run`);
-    else if (t.status === "active" && existsSync(path.join(dirOf(slug), "auto.json"))) {
+    else if (t.status === "active") {
+      // a video started from the PC or HQ has no project files in the cloud yet (no release): create its state here
+      if (!existsSync(path.join(dirOf(slug), "auto.json"))) { saveState(loadState(slug)); console.log(`${slug}: new video, state created`); }
       const r = spawnSync(process.execPath, [path.join(AUTO, "studio.mjs"), "next", slug], { cwd: ROOT, stdio: "inherit", env: process.env });
       if (r.status) failure = new Error("a stage failed (see the log above and the dashboard)");
     } else console.log(`${slug}: status ${t.status}, nothing to run`);

@@ -3,16 +3,30 @@
  "channel": "box-office-brief",
  "stages": {
   "research": {
-   "status": "running",
+   "status": "done",
    "error": null,
    "started": "2026-12-22T15:09:30.243Z",
-   "at": "2026-12-22T15:09:30.249Z"
+   "at": "2026-12-22T15:18:16.697Z",
+   "result": {
+    "sources": 8,
+    "facts": true
+   },
+   "seconds": 526
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:18:16.719Z",
+   "at": "2026-12-22T15:20:28.348Z",
+   "result": {
+    "words": 1198,
+    "draft": true
+   },
+   "seconds": 132
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T15:20:28.357Z"
   },
   "approve_script": {
    "status": "todo"
@@ -46,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T15:09:30.249Z"
+ "updated": "2026-12-22T15:20:28.357Z"
 }

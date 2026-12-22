@@ -1,0 +1,53 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Kayaköy",
+  "url": "https://en.wikipedia.org/wiki/Kayak%C3%B6y",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Kayaköy, İzmir",
+  "url": "https://en.wikipedia.org/wiki/Kayak%C3%B6y,_%C4%B0zmir",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "Turkey’s religious ghost town",
+  "url": "http://www.bbc.com/travel/story/20140626-turkeys-religious-ghost-town",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Kayaköy, Turkey Panoramic Scene | zmetro.com",
+  "url": "http://www.zmetro.com/?p=5019",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "For rent from Culture Ministry: Fascinating ghost town and bargain cultural heritage",
+  "url": "http://www.hurriyetdailynews.com/for-rent-from-culture-ministry-fascinating-ghost-town-and-bargain-cultural-heritage.aspx?pageID=238&nID=71611&NewsCatID=341",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Death by Government",
+  "url": "http://www.greek-genocide.net/index.php/bibliography/books/256-persecution-and-extermination-of-the-communities-of-livissi-and-macri",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Kayaköy aka Karmilyssos by Dick Osseman",
+  "url": "https://pbase.com/dosseman/kayakoy",
+  "file": "web-7.md"
+ }
+]

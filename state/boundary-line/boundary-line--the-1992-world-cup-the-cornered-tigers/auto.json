@@ -3,13 +3,30 @@
  "channel": "boundary-line",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:47:08.756Z",
+   "at": "2026-12-22T15:50:49.021Z",
+   "result": {
+    "sources": 8,
+    "facts": true
+   },
+   "seconds": 220
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:50:50.340Z",
+   "at": "2026-12-22T15:55:37.517Z",
+   "result": {
+    "words": 2221,
+    "draft": true
+   },
+   "seconds": 287
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T15:55:37.521Z"
   },
   "approve_script": {
    "status": "todo"
@@ -43,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T14:57:21.723Z"
+ "updated": "2026-12-22T15:55:37.521Z"
 }

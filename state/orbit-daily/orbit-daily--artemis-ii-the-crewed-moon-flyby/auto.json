@@ -3,13 +3,30 @@
  "channel": "orbit-daily",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:40:38.342Z",
+   "at": "2026-12-22T15:44:31.718Z",
+   "result": {
+    "sources": 8,
+    "facts": true
+   },
+   "seconds": 233
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:44:33.496Z",
+   "at": "2026-12-22T15:49:18.552Z",
+   "result": {
+    "words": 1307,
+    "draft": true
+   },
+   "seconds": 285
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T15:49:18.556Z"
   },
   "approve_script": {
    "status": "todo"
@@ -43,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T14:57:21.677Z"
+ "updated": "2026-12-22T15:49:18.556Z"
 }

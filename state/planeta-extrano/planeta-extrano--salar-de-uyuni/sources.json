@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Salar de Uyuni",
+  "url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "es",
+  "title": "Salar de Uyuni",
+  "url": "https://es.wikipedia.org/wiki/Salar_de_Uyuni",
+  "file": "wiki-es-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Salar de Atacama",
+  "url": "https://en.wikipedia.org/wiki/Salar_de_Atacama",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Uyuni",
+  "url": "https://en.wikipedia.org/wiki/Uyuni",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "BBC NEWS | Business | Bolivia holds key to electric car future",
+  "url": "http://news.bbc.co.uk/1/hi/business/7707847.stm",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Lithium Harvesting at Salar de Uyuni - NASA Science",
+  "url": "https://earthobservatory.nasa.gov/images/144976/lithium-harvesting-at-salar-de-uyuni",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Uyuni Salt Flats | EROS CalVal Center of Excellence",
+  "url": "https://calval.cr.usgs.gov/apps/uyuni-salt-flats",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Cordón de Lila-Sierra de Almeyda Cambro-Ordovicic batholith: geochemistry of the plutonic rocks. Antofagasta region ,Chile",
+  "url": "http://www.andeangeology.cl/index.php/revista1/article/view/V47n3-3305/html",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "VIAF",
+  "url": "https://viaf.org/viaf/239633171",
+  "file": "web-9.md"
+ }
+]

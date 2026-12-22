@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Challenger Deep",
+  "url": "https://en.wikipedia.org/wiki/Challenger_Deep",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Deepsea Challenger",
+  "url": "https://en.wikipedia.org/wiki/Deepsea_Challenger",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "List of people who descended to Challenger Deep",
+  "url": "https://en.wikipedia.org/wiki/List_of_people_who_descended_to_Challenger_Deep",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Oceans' deepest depth re-measured",
+  "url": "https://www.bbc.co.uk/news/science-environment-15845550",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "National Geographic",
+  "url": "http://news.nationalgeographic.com/news/2012/03/120325-james-cameron-mariana-trench-challenger-deep-deepest-science-sub/",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Nereus deep sea sub 'implodes' 10km-down",
+  "url": "https://www.bbc.com/news/science-environment-27374326",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Mariana Trench: Deepest-ever sub dive finds plastic bag",
+  "url": "https://www.bbc.co.uk/news/science-environment-48230157",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Race to the bottom of the ocean: Cameron",
+  "url": "https://www.bbc.co.uk/news/science-environment-17013038",
+  "file": "web-8.md"
+ }
+]

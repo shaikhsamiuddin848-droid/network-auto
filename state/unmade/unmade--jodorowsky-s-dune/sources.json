@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Jodorowsky's Dune",
+  "url": "https://en.wikipedia.org/wiki/Jodorowsky%27s_Dune",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Dune (cancelled film)",
+  "url": "https://en.wikipedia.org/wiki/Dune_(cancelled_film)",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Dune (1984 film)",
+  "url": "https://en.wikipedia.org/wiki/Dune_(1984_film)",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Is Jodorowsky’s Dune the greatest film never made?",
+  "url": "https://www.bbc.com/culture/article/20190312-is-jodorowskys-dune-the-greatest-film-never-made",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Alejandro Jodorowsky - Unseen Dune - Dune",
+  "url": "http://www.duneinfo.com/unseen/jodorowsky.asp",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "‘Birdman’ leads 2014 Florida Film Critics Awards Nominations",
+  "url": "http://www.floridafilmcritics.com/2014/12/16/2014-florida-film-critics-award-nominations/",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Jodorowsky’s Dune",
+  "url": "https://www.memphisflyer.com/jodorowskys-dune/",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Movie review: Jodorowsky’s Dune",
+  "url": "https://indyweek.com/culture/archives-culture/movie-review-jodorowsky-s-dune/",
+  "file": "web-8.md"
+ }
+]

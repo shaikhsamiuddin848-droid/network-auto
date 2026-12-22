@@ -3,13 +3,30 @@
  "channel": "ajaib-al-ard",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:22:40.241Z",
+   "at": "2026-12-22T15:32:01.681Z",
+   "result": {
+    "sources": 9,
+    "facts": true
+   },
+   "seconds": 561
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:32:01.690Z",
+   "at": "2026-12-22T15:36:06.568Z",
+   "result": {
+    "words": 1931,
+    "draft": true
+   },
+   "seconds": 245
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T15:36:06.573Z"
   },
   "approve_script": {
    "status": "todo"
@@ -43,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T14:57:21.462Z"
+ "updated": "2026-12-22T15:36:06.573Z"
 }

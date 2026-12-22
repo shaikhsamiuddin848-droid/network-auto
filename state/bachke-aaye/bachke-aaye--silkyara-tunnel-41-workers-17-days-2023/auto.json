@@ -3,13 +3,30 @@
  "channel": "bachke-aaye",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:21:17.061Z",
+   "at": "2026-12-22T15:24:17.744Z",
+   "result": {
+    "sources": 8,
+    "facts": true
+   },
+   "seconds": 181
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:24:19.641Z",
+   "at": "2026-12-22T15:27:58.146Z",
+   "result": {
+    "words": 2676,
+    "draft": true
+   },
+   "seconds": 218
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T15:27:58.158Z"
   },
   "approve_script": {
    "status": "todo"
@@ -43,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T14:57:21.452Z"
+ "updated": "2026-12-22T15:27:58.158Z"
 }

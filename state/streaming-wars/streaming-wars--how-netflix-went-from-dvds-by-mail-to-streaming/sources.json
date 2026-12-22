@@ -1,0 +1,59 @@
+[
+ {
+  "id": "S1",
+  "kind": "news",
+  "title": "The 11 Best Movies and TV Shows to Watch This Weekend - Vulture (18 Dec 2026)",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEtkS3poNmVkZWR5blhrWk5XcjQ3Y1pVdkRQYXFZQUVuX2ZDcVN4TlBUakRINXVkUXRLYTI1MjQtU3ROMW9kS3o2ZjU4ZHlVWjdrbVNXLXdkX2ZqemxFaTBseGtXbnptbnBzTmZoUTlLZ3ZpSGI3NklKeHNqSGNhSWhpZWVBNXpjV1dGVzFoWC1RU1ZWeHRkbVdlbWdzdw?oc=5",
+  "file": "news-1.md"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Netflix, Inc.",
+  "url": "https://en.wikipedia.org/wiki/Netflix,_Inc.",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "Marvel TV shows to debut on Netflix",
+  "url": "https://www.bbc.co.uk/news/entertainment-arts-24864631",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "'Clone Wars' Moves to Netflix",
+  "url": "https://archive.nytimes.com/artsbeat.blogs.nytimes.com/2014/02/13/clone-wars-moves-to-netflix/",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "With Four New Adam Sandler Films, Netflix Takes Aim at Theaters",
+  "url": "https://www.nytimes.com/2014/10/02/business/media/with-four-new-adam-sandler-films-netflix-takes-aim-at-theaters.html",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Netflix Signs Shonda Rhimes in Counterpunch to ABC and Disney",
+  "url": "https://www.nytimes.com/2017/08/14/business/media/shonda-rhimes-netflix-deal.html",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "‘SpongeBob’ Spinoff Highlights Netflix-Nickelodeon Deal",
+  "url": "https://www.nytimes.com/2019/11/13/business/media/netflix-nickelodeon-spongebob-squarepants.html",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "EDGAR Entity Landing Page",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1065280",
+  "file": "web-8.md"
+ }
+]

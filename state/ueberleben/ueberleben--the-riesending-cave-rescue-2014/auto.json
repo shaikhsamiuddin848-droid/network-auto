@@ -3,16 +3,30 @@
  "channel": "ueberleben",
  "stages": {
   "research": {
-   "status": "running",
+   "status": "done",
    "error": null,
    "started": "2026-12-22T15:15:09.564Z",
-   "at": "2026-12-22T15:15:09.605Z"
+   "at": "2026-12-22T15:18:42.879Z",
+   "result": {
+    "sources": 9,
+    "facts": true
+   },
+   "seconds": 213
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:18:44.768Z",
+   "at": "2026-12-22T15:22:39.458Z",
+   "result": {
+    "words": 2511,
+    "draft": true
+   },
+   "seconds": 235
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T15:22:39.467Z"
   },
   "approve_script": {
    "status": "todo"
@@ -46,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T15:15:09.605Z"
+ "updated": "2026-12-22T15:22:39.467Z"
 }

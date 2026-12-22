@@ -3,13 +3,30 @@
  "channel": "hadsa-files",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:31:30.062Z",
+   "at": "2026-12-22T15:36:44.318Z",
+   "result": {
+    "sources": 9,
+    "facts": true
+   },
+   "seconds": 314
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:36:44.326Z",
+   "at": "2026-12-22T15:40:38.191Z",
+   "result": {
+    "words": 2402,
+    "draft": true
+   },
+   "seconds": 234
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T15:40:38.196Z"
   },
   "approve_script": {
    "status": "todo"
@@ -43,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T14:57:21.512Z"
+ "updated": "2026-12-22T15:40:38.196Z"
 }

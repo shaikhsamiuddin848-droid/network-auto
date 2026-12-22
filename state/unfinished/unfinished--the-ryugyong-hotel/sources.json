@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Ryugyong Hotel",
+  "url": "https://en.wikipedia.org/wiki/Ryugyong_Hotel",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Yanggakdo International Hotel",
+  "url": "https://en.wikipedia.org/wiki/Yanggakdo_International_Hotel",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "List of hotels in North Korea",
+  "url": "https://en.wikipedia.org/wiki/List_of_hotels_in_North_Korea",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "BBC News - Will 'Hotel of Doom' ever be finished?",
+  "url": "http://news.bbc.co.uk/2/hi/asia-pacific/8306697.stm",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "North Korea's Ryugyong 'Hotel of Doom' pictures released",
+  "url": "https://www.bbc.com/news/world-asia-19741830",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Specialising in North Korean tours, travel and holidays to DPRK",
+  "url": "http://koryogroup.com/blog/?p=1156",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "The man who went to the North Korean place that ‘doesn’t exist’",
+  "url": "https://www.bbc.com/news/stories-44469005",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Creepy North Korea: The Hidden 5th Floor",
+  "url": "http://monsoondiaries.com/2011/08/23/piso-cinco/",
+  "file": "web-8.md"
+ }
+]

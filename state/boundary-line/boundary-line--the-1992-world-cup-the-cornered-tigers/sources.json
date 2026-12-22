@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "1992 Cricket World Cup",
+  "url": "https://en.wikipedia.org/wiki/1992_Cricket_World_Cup",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "ur",
+  "title": "کرکٹ عالمی کپ 1992ء",
+  "url": "https://ur.wikipedia.org/wiki/%DA%A9%D8%B1%DA%A9%D9%B9_%D8%B9%D8%A7%D9%84%D9%85%DB%8C_%DA%A9%D9%BE_1992%D8%A1",
+  "file": "wiki-ur-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "1992 Cricket World Cup squads",
+  "url": "https://en.wikipedia.org/wiki/1992_Cricket_World_Cup_squads",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "BBC SPORT | Cricket | Test Match Special | Stump the Bearded Wonder No 143",
+  "url": "https://news.bbc.co.uk/sport2/hi/cricket/tms/6502207.stm",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Can Black Caps recreate the summer of '92?",
+  "url": "http://www.stuff.co.nz/sport/cricket/8996320/Can-Black-Caps-recreate-the-summer-of-92",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "World Cup Captains - 1992",
+  "url": "http://shugalmelaa.blogspot.com/2011/02/world-cup-captains-1992.html",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Ken Rutherford digs in on racing's sticky wicket",
+  "url": "http://www.stuff.co.nz/sport/cricket/64120084/ken-rutherford-digs-in-on-racings-sticky-wicket",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Benson & Hedges World Cup 1992: Pakistan’s fairytale & 5 other top Highlights",
+  "url": "https://www.india.com/viral/benson-hedges-world-cup-1992-pakistans-fairytale-5-other-top-highlights-266628/",
+  "file": "web-8.md"
+ }
+]

@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Bagger 288",
+  "url": "https://en.wikipedia.org/wiki/Bagger_288",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "de",
+  "title": "Bagger 288",
+  "url": "https://de.wikipedia.org/wiki/Bagger_288",
+  "file": "wiki-de-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Bagger 293",
+  "url": "https://en.wikipedia.org/wiki/Bagger_293",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Type SRs 8000 bucket-wheel excavator",
+  "url": "https://en.wikipedia.org/wiki/Type_SRs_8000_bucket-wheel_excavator",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "GeoHack - Bagger 288",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=Bagger_288&params=51.065_N_6.5078_E_",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "How the Bagger 288 Excavator Moved Between Two German Mines",
+  "url": "https://www.odditycentral.com/auto/bagger-288-the-worlds-largest-excavator.html",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Biggest mining machines in the world: Bagger 288 | Sibo Bushings",
+  "url": "https://www.sibo.eu/en/biggest-mining-machines-in-the-world-bagger-288/",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "GeoHack - Bagger 293",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=Bagger_293&params=50_53_23_N_6_30_51_E_type:landmark_source:kolossus-frwiki",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "The Bagger 288 – the largest land vehicle",
+  "url": "https://miningzimbabwe.com/the-bagger-288-the-largest-land-vehicle/",
+  "file": "web-9.md"
+ }
+]

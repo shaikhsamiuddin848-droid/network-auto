@@ -3,13 +3,30 @@
  "channel": "streaming-wars",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:50:55.516Z",
+   "at": "2026-12-22T15:55:52.083Z",
+   "result": {
+    "sources": 8,
+    "facts": true
+   },
+   "seconds": 297
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:55:54.600Z",
+   "at": "2026-12-22T16:03:29.805Z",
+   "result": {
+    "words": 1548,
+    "draft": true
+   },
+   "seconds": 455
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T16:03:29.809Z"
   },
   "approve_script": {
    "status": "todo"
@@ -43,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T14:57:22.059Z"
+ "updated": "2026-12-22T16:03:29.809Z"
 }

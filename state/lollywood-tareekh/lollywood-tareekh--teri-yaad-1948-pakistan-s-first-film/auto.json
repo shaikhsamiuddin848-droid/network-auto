@@ -3,16 +3,30 @@
  "channel": "lollywood-tareekh",
  "stages": {
   "research": {
-   "status": "running",
+   "status": "done",
    "error": null,
    "started": "2026-12-22T15:12:10.861Z",
-   "at": "2026-12-22T15:12:10.866Z"
+   "at": "2026-12-22T15:17:28.056Z",
+   "result": {
+    "sources": 9,
+    "facts": true
+   },
+   "seconds": 317
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:17:31.729Z",
+   "at": "2026-12-22T15:21:14.808Z",
+   "result": {
+    "words": 2925,
+    "draft": true
+   },
+   "seconds": 223
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T15:21:14.817Z"
   },
   "approve_script": {
    "status": "todo"
@@ -46,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T15:12:10.866Z"
+ "updated": "2026-12-22T15:21:14.817Z"
 }

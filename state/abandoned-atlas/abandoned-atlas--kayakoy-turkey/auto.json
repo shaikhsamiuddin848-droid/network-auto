@@ -3,13 +3,30 @@
  "channel": "abandoned-atlas",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:36:09.416Z",
+   "at": "2026-12-22T15:39:55.583Z",
+   "result": {
+    "sources": 7,
+    "facts": true
+   },
+   "seconds": 226
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:39:57.714Z",
+   "at": "2026-12-22T15:43:21.662Z",
+   "result": {
+    "words": 2383,
+    "draft": true
+   },
+   "seconds": 204
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T15:43:21.666Z"
   },
   "approve_script": {
    "status": "todo"
@@ -43,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T14:57:21.528Z"
+ "updated": "2026-12-22T15:43:21.666Z"
 }

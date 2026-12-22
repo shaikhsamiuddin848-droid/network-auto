@@ -3,13 +3,30 @@
  "channel": "drama-industry",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T15:49:18.692Z",
+   "at": "2026-12-22T16:01:00.343Z",
+   "result": {
+    "sources": 6,
+    "facts": true
+   },
+   "seconds": 702
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T16:01:01.644Z",
+   "at": "2026-12-22T16:05:12.450Z",
+   "result": {
+    "words": 2030,
+    "draft": true
+   },
+   "seconds": 251
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T16:05:12.455Z"
   },
   "approve_script": {
    "status": "todo"
@@ -43,5 +60,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T14:57:21.937Z"
+ "updated": "2026-12-22T16:05:12.455Z"
 }
