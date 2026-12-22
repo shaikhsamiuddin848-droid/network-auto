@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:11:27.910Z",
+ "updated": "2026-12-22T19:11:40.142Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -14,8 +14,8 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
-    "voice": "todo",
+    "approve_script": "done",
+    "voice": "running",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -25,13 +25,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T14:45:13.276Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2026-12-22T19:11:38.405Z",
+   "stage": "voice",
+   "stageStatus": "running",
+   "who": "auto",
    "error": null,
    "title": "Tenerife 1977: How Two 747s Collided in the Fog",
-   "updated": "2026-12-22T18:22:55.310Z",
+   "updated": "2026-12-22T19:11:38.406Z",
    "preview": null,
    "final": null
   },
@@ -2507,6 +2507,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-22T19:11:03.406Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "bachar-golpo--bhola-cyclone-1970",
+   "channel": "bachar-golpo",
+   "topic": "Bhola cyclone (1970)",
+   "status": "active",
+   "added": "2026-12-22",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "todo",
+    "script": "todo",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": null,
+   "stage": "research",
+   "stageStatus": "todo",
+   "who": "auto",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-22T19:11:39.871Z",
    "preview": null,
    "final": null
   }
