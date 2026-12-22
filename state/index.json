@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:14:30.725Z",
+ "updated": "2026-12-22T19:14:34.323Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -376,8 +376,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -388,13 +388,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T15:20:28.357Z",
-   "stage": "factcheck",
+   "since": "2026-12-22T19:14:32.905Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T18:22:55.344Z",
+   "title": "Who Really Gets Your Movie Ticket Money",
+   "updated": "2026-12-22T19:14:32.905Z",
    "preview": null,
    "final": null
   },
