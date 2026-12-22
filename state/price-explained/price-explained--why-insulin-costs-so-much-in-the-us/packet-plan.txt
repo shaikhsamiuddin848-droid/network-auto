@@ -1,5 +1,5 @@
 You are the picture editor for the faceless YouTube channel PRICE EXPLAINED (English, engine E3 Cartoon). Video: "Why One Vial of Insulin Cost $274".
-I am attaching 3 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+I am attaching 10 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
 FORMAT "PRICE TAG": giant tag cut down to $0, each cut a reason
 SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): num (PRICE TAG), bars (WHERE THE MONEY GOES).
 
@@ -70,6 +70,146 @@ a39 | AI STILL | cost-crumbs | a few coins beside a small unlabeled vial on a la
 a40 | AI STILL | calendar-coins | a full-year wall calendar with a small pile of coins below it, warm light | scene 12
 a41 | AI STILL | one-coin | a single coin on an old wooden desk beside a fountain pen and a blank document, warm lamp light | scene 13
 a42 | AI STILL | tag-almost-gone | a tiny scrap of a price tag still tied to a small glass vial, cream background, soft light | scene 13
+c001 | real | Bromine vial in acrylic cube.jpg | The chemical element bromine, purity 99,8%, amount ~2g, sealed in a borosilicate glass vial (ampoule), sealed in a 2-inc | 2009-07-10 | scene 12
+c002 | real | Capitol at Dusk 2.jpg | US Capitol at dusk as seen from the eastern side | 2013-09-03 | scene 7
+c003 | real | Fiasp insulin vial with Euro.jpg | Fiasp insulin vial with Euro | 2025-06-19 | scene 1
+c004 | real | American Collar II by Jan Yager.jpg | American Collar II, by Jan Yager, is part of the City Flora/City Flotsam series. Diameter: 13in / 39cm. Materials: (139) | 1999 | scene 1
+c005 | real | School of Hygiene plaque - Fitzgerald Building 150 College Street Toronto ON M5S | "School of Hygiene 1927 Located in this building for more than 50 years, the University of Toronto's School of Hygiene w | 2026-08-11 | scene 2
+c006 | real | CLRV Rounds the Connaught Laboratories 0612 (4519144617).jpg | The University of Toronto Connaught Laboratories sit smack in the middle of Spadina Avenue. So southbound streetcars suc | 2009-04-13 | scene 2
+c007 | real | Insulin lispro dodecamer 6NWV.png | Cartoon diagram of an insulin lispro dodecamer.The histidine residues coordinating the central zinc atom are shown as st | 2020-11-07 | scene 3
+c008 | real | Eli Lilly and Company Headquarters ca1919 b1007511 003 tif zs25x9459.png | Eli Lilly and Company. “Principal Office and Laboratories, Indianapolis, U.S.A.” Ink on paper, from the Hand Book of Pha | 1919date Q | scene 4
+c009 | real | Novo Nordisk headquarters building Denmark.jpg | Headquarters building of Novo Nordisk in Bagsværd, Denmark. | Taken on 8 | scene 4
+c010 | real | Rue de la Boétie, 54-56.jpg | Sanofi head office, 54-56 rue de la Boétie, Paris 8th arr. Former head office of Alcatel-Lucent. | 2015-03-23 | scene 4
+c011 | real | 2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg | Federal Trade Commission Building, Washington, D.C., Foto 2014 | 2014-04-04 | scene 6
+c012 | real | 86 MDSS pharmacy support during OAR (6828128).jpg | U.S. Air Force Amn Joel Madrigal, 86th Medical Support Squadron pharmacy technician, looks through the medication shelve | Taken on 9 | scene 6
+c013 | real | Food for sale at the counter of Dispensary, Poetry Pharmacy 2026-09-16.jpg | food for sale at the counter of Dispensary, Poetry Pharmacy | 2026-09-16 | scene 6
+c014 | real | Senate Appropriations Subcommittee on Defense hearing on the fiscal 2024 budget  | Secretary of Defense Lloyd J. Austin III, Michael J. McCord, Under Secretary of Defense (Comptroller) and Chairman of th | 2023-05-11 | scene 7
+c015 | real | Accu-Answer blood glucose meter with accessories.jpg | An Accu-Answer blood glucose monitoring kit including a glucometer, test strips, lancets and lancing device used for cap | 2026-07-02 | scene 8
+c016 | real | Used Insulin Syringe in Wolf Point- bloodborne pathogens lurking in garage.jpg | Used insulin syringes found on top of cupboard in a garage after the owner purchased it, former rental home on the Fort  | 2022-10-30 | scene 8
+c017 | real | Toujeo 300 IU-ml inj.jpg | Toujeo, proprietary medicinal product, 1 ml contains 300 IU of insulin glargine. Manufacturer Sanofi. | 2019-07-24 | scene 9
+c018 | real | US Capitol west side.JPG | US Capitol, west side | 2013-09-05 | scene 10
+c019 | real | Dome and pediment with sculptures, California State Capitol, Sacramento, 2011.jp | Dome and pediment with sculptures, California State Capitol, Sacramento, 2011 | 2011-07-26 | scene 11
+c020 | real | Insulin analog 100 IU-1ml novomix pen white background.jpg | insulin analog 100 IU/1ml pen | 2018-05-15 | scene 11
+c021 | real | The interior of a modern pharmacy shop in the United States.jpg | The interior of a modern pharmacy shop in the United States | 2022-11-29 | scene 11
+c022 | real | 2018-01-31 Insulin production memorandum of understanding signing Novo Nordisk E | On January 31, 2018, Wednesday, a Memorandum of Understanding (MoU) regarding insulin production between Novo Nordisk an | 31 January | scene 12
+c023 | real | Banting House, London, Ontario, 2026-07-31 01.jpg | Banting House, London, Ontario, 2026-07-31; sculpture of Sir Frederick G. Banting | 2026-07-31 | scene 13
+c024 | real | American Deal Collar by Jan Yager.jpg | This collar is made with the plastic caps of crack cocaine vials found on the sidewalk outside my studio, and the used i | 2008 | scene 1
+c025 | real | School of Hygiene plaque location - Fitzgerald Building 150 College Street Toron | "School of Hygiene 1927 Located in this building for more than 50 years, the University of Toronto's School of Hygiene w | 2026-08-11 | scene 2
+c026 | real | Lilly - Building 44.jpg | Eli Lilly Corporate Headquarters, Indianapolis | 2011-02-16 | scene 4
+c027 | real | Novo Nordisk Headquarters, NN1.jpg | Novo Nordisk på Krogshøjvej i Bagsværd, NN1 | 2024-06-04 | scene 4
+c028 | real | Insulin Basaglar Pen.jpg | Insulin Basaglar Pen | 2025-02-23 | scene 5
+c029 | real | Aerial view of Washington, D.C. The pie-shaped building to the left is the Feder | Title: Aerial view of Washington, D.C. The pie-shaped building to the left is the Federal Trade Commission Building, at  | between 19 | scene 6
+c030 | real | World Pharmacist Day- Meet Your Los Angeles AFB Pharmacists (240923-X-BU946-1003 | Flight Commander Maj. Ronald Elazegui and Pharmacy Element Chief Capt. Xrystina Nims of the 61st Medical Squadron (MDS), | Taken on 2 | scene 6
+c031 | real | HK 屯門醫院 Tuen Mun Hospital ground floor Pharmacy service counter window n waiting | HK zh:屯門醫院 Tuen Mun Hospital in July 2016 | 2016-07-21 | scene 6
+c032 | real | Capitol Building Full View.jpg | The western front of the United States Capitol. The Capitol serves as the seat of government for the United States Congr | 3 April 20 | scene 10
+c033 | real | Sacramento,-California---State-Capitol.jpg | Sacramento, View of California State Capitol from 10th Street | 2014-03-09 | scene 11
+c034 | real | Senate Appropriations Subcommittee on Defense hearing on the fiscal 2024 budget  | Secretary of Defense Lloyd J. Austin III, Michael J. McCord, Under Secretary of Defense (Comptroller) and Chairman of th | 2023-05-11 | scene 7
+c035 | real | Insulin syringe foto.jpg | Insulin syringe | 2017-11-17 | scene 8
+c036 | real | Estimated Sustainable Cost-Based Prices, per Month.png | "When formulated in vials, the CBPs for regular human insulin (RHI) and insulin NPH were between 97% lower to 24% higher | 2024-03-27 | scene 9
+c037 | real | The interior of a Walgreens pharmacy in Murphy, North Carolina, United States 02 | The interior of a Walgreens pharmacy in Murphy, North Carolina, United States | 2025-01-06 | scene 11
+c038 | real | Glowing noble gases.jpg | Glowing noble gases in glass vials with low pressure inside. Power supply: 5 kV, 20 mA, 25 kHz. | 2009-08-22 | scene 12
+c039 | real | Banting House, London, Ontario, 2026-07-31 03.jpg | Banting House, London, Ontario, 2026-07-31; Globe in the Global Garden | 2026-07-31 | scene 13
+c040 | real | Insulin Collage.png | From left to right starting with top row: Humulin R, Admelog, Apidra, Novorapid, Dipisulin, Lantus, Novomix 30 | 2025-03-05 | scene 1
+c041 | real | Lilly 1.jpg | Eli Lilly Corporate Headquarters, Indianapolis | 2011-02-16 | scene 4
+c042 | real | Novo Nordisk Nature Park 3.JPG | The "Novo Nordisk Nature Park", a private owned park at Novo Nordisk headquarters, Bagsværd, Denmark. | 2015-10-14 | scene 4
+c043 | real | Insulin pen inside a refridgerator.png | a blue insulin pen inside a fridge | 2025-09-15 | scene 5
+c044 | real | Aerial view of the construction of Penn Quarter building, Washington, D.C LCCN20 | Title: Aerial view of the construction of Penn Quarter building, Washington, D.C Physical description: 1 transparency :  | between 19 | scene 6
+c045 | real | Pacific Partnership 2025 Conducts Mission Stop in Nuku’Alofa, Tonga, June 21, 20 | NUKU’ALOFA, Tonga (June 21, 2025) U.S. Navy Capt. Mark B. Stefanik, mission commander of Pacific Partnership 2025 (PP-25 | Taken on 2 | scene 6
+c046 | real | 52nd MDG Pharmacy (7580222).jpg | A 52nd Medical Group pharmacist uses an automated pill counter to fill prescription orders at Spangdahlem Air Base, Germ | Taken on 1 | scene 6
+c047 | real | United States Capitol - west front.jpg | The western front of the United States Capitol. The Neoclassical style building is in Washington, D.C., on Capitol Hill, | 1997 | scene 7
+c048 | real | General Mark Milley at a Senate Appropriations Subcommittee on Defense hearing o | Secretary of Defense Lloyd J. Austin III, Michael J. McCord, Under Secretary of Defense (Comptroller) and Chairman of th | 2023-05-11 | scene 7
+c049 | real | Insulin syringe in disassembled form.jpg | Insulin syringe in disassembled form | 2017-11-17 | scene 8
+c050 | real | Louisiana State Capitol Building.jpg | Louisiana State Capitol in Baton Rouge. | 2012-12-30 | scene 10
+c051 | real | The interior of a Walgreens pharmacy in Murphy, North Carolina, United States 03 | The interior of a Walgreens pharmacy in Murphy, North Carolina, United States | 2025-01-06 | scene 11
+c052 | real | 020260816 Reconstructed early medieval glass vials in a basket.jpg | Reconstructed early medieval glass vials in a basket | 2026-08-16 | scene 12
+c053 | real | Banting House, London, Ontario, 2026-07-31 02.jpg | Banting House, London, Ontario, 2026-07-31; Flame of Hope | 2026-07-31 | scene 13
+c054 | real | Please Put Cigarettes in Receptacales.jpg | Sign at Eli Lilly Corporate Headquarters, Indianapolis | 2011-02-16 | scene 4
+c055 | real | Novo Nordisk Nature Park 2.JPG | The "Novo Nordisk Nature Park", a private park at Novo Nordisk headquarters, Bagsværd, Denmark. | 2015-10-14 | scene 4
+c056 | real | The Apex Building, headquarters of the Federal Trade Commission, on Constitution | The Apex Building, headquarters of the Federal Trade Commission, on Constitution Avenue and 7th Streets in Washington, D | 2008-04-11 | scene 6
+c057 | real | Castellon Pharmacy New Orleans Empty Shelves where TP and Wipes were.jpg | Carrollton Riverbend section of New Orleans, early days of the COVD-19 pandemic. No wipes or toilet paper at the drugsto | 2020-03-24 | scene 6
+c058 | real | Satellite Pharmacy serves the KMC (7976141).jpg | U.S. Air Force Staff Sgt. Latanya Lambre, Kaiserslautern Military Community Center Satellite Pharmacy noncommissioned of | Taken on 1 | scene 6
+c059 | real | United States Capitol west front edit2.jpg | The western front of the United States Capitol. The Neoclassical style building is located in Washington, D.C., on top o | 1997 | scene 7
+c060 | real | Secretary of Defense Lloyd J. Austin III at a Senate Appropriations Subcommittee | Secretary of Defense Lloyd J. Austin III, Michael J. McCord, Under Secretary of Defense (Comptroller) and Chairman of th | 2023-05-11 | scene 7
+c061 | real | Channon prototype insulin pump 1978-79.jpg | This device, currently in the Bristol Industrial Museum (Engine Shed), was used to treat an insulin dependent diabetic ( | 1979 | scene 8
+c062 | real | (20250417) Blood glucose meter 01.jpg | Blood sugar monitor GlucoCheck XL (model TD-4277) and accessories | 2025-04-17 | scene 8
+c063 | real | Used syringe hidden and ready to stick someone on the top of a cupboard.jpg | Used insulin syringes found on top of cupboard in a garage next to other trash like children's toys after the owner purc | 2022-10-30 | scene 8
+c064 | real | US Capitol dome Jan 2006.jpg | The dome of the US Capitol building. | 2006-01 | scene 10
+c065 | real | RS Sacramento- Regulator Run (9172917).jpg | U.S. Marines with Recruiting Station Sacramento pose for a photograph in front of the California State Capitol in Sacram | Taken on 9 | scene 11
+c066 | real | The interior of a Walgreens pharmacy in Murphy, North Carolina, United States 01 | The interior of a Walgreens pharmacy in Murphy, North Carolina, United States | 2025-01-06 | scene 11
+c067 | real | Banting House National Historic Site.jpg | The Banting House of Sir Frederick Banting in London, Ontario | 2025-07-29 | scene 13
+c068 | real | Fiasp Vial.jpg | Vial of Fiasp insulin aspart | 2026-12-12 | scene 1
+c069 | real | Eli Lilly.jpg | Relief at Eli Lilly Corporate Headquarters | 2011-02-16 | scene 4
+c070 | real | Novo Nordisk Nature Park 8.JPG | The "Novo Nordisk Nature Park", a private owned park at Novo Nordisk headquarters, Bagsværd, Denmark. | 2015-10-14 | scene 4
+c071 | real | Insulinspritze 2018.jpg | Kanüle auf Insulin-Pen | 2018-11-18 | scene 5
+c072 | real | FTC Building curve Washington DC 2025-02-07 13-33-01 1.jpg | The Federal Trade Commission building is located on a triangle of land bounded by Pennsylvania Ave, Constitution Ave, an | 2025-02-07 | scene 6
+c073 | real | Schriever pharmacy provides free OTC medication (4025376).jpg | Tech. Sgt. Kevin Kramer, 21st Medical Squadron support flight chief, hands an over-the-counter medication to an Airman a | Taken on 6 | scene 6
+c074 | real | Secretary of Defense Lloyd J. Austin III at a Senate Appropriations Subcommittee | Secretary of Defense Lloyd J. Austin III, Michael J. McCord, Under Secretary of Defense (Comptroller) and Chairman of th | 2023-05-11 | scene 7
+c075 | real | (20250417) Blood glucose meter 09.jpg | As blood is applied to the test strip, the device shows a reading of 5.3 mmol/l . Using blood sugar monitor GlucoCheck X | 2025-04-17 | scene 8
+c076 | real | Insulin&Syringe.JPG | this photo take from Insulin and Syringe | 2013-12-13 | scene 8
+c077 | real | California State Capitol (top), NW view up.jpg | Northwest view up to the pediment, rotunda, and dome of the California State Capitol in Sacramento | Taken on 2 | scene 10
+c078 | real | RS Sacramento- Regulator Run (9172920).jpg | U.S. Marines with Recruiting Station Sacramento pose for a photograph in front of the California State Capitol in Sacram | Taken on 9 | scene 11
+c079 | real | Buckley Pharmacy- Your Prescription for Efficiency and Satisfaction (8722734).jp | U.S. Air Force Senior Airman Jasmine Geany, pharmacy technician fills prescription at the Buckley Pharmacy on Buckley Sp | Taken on 1 | scene 11
+c080 | real | Ground vitreous enamel powder in different colors.jpg | Small glass vials with ground vitreous enamel powder in different colors. The enamel is for copper, silver or gold jewel | 2021-02-26 | scene 12
+c081 | real | Banting House, London, Ontario, 2026-07-31 05.jpg | Banting House, London, Ontario, 2026-07-31; detail of sculpture of Sir Frederick G. Banting | 2026-07-31 | scene 13
+c082 | real | Kirsty Vial.jpg | Vial of Kirsty insulin aspart-xjhz | 2026-12-12 | scene 1
+c083 | real | Novo Nordisk Nature Park 7.JPG | The "Novo Nordisk Nature Park", a private owned park at Novo Nordisk headquarters, Bagsværd, Denmark. | 2015-10-14 | scene 4
+c084 | real | Insulatard insulin pens.jpg | Two Insulatard insulin pens and a NovoRapid insulin pen in the backround. | 2022-12-26 | scene 5
+c085 | real | FTC Building edge Washington DC 2025-02-07 13-33-20 1.jpg | The Federal Trade Commission building is located on a triangle of land bounded by Pennsylvania Ave, Constitution Ave, an | 2025-02-07 | scene 6
+c086 | real | 379th EMDS pharmacy administers health, ensures readiness (9531866).jpg | U.S. Air Force Tech. Sgt. Scott Wadsworth, 379th Expeditionary Medical Squadron pharmacy services section chief, helps a | Taken on 1 | scene 6
+c087 | real | National Guard at the Dirksen Senate Office Building in Washington, D.C., during | Air Force Gen. Steve Nordhaus, chief, National Guard Bureau, addresses attendees of the National Guard’s 388th Birthday  | 2024-12-11 | scene 7
+c088 | real | Syringe with insulin for a cat.jpg | Stinky, or Stinky Lessa Sweetness, is almost 17 years old. Last week, she was diagnosed with diabetes. She gets injectio | 2007-05-05 | scene 8
+c089 | real | (20250417) Blood glucose meter 06.jpg | Blood sugar monitor GlucoCheck XL (model TD-4277) and accessories | 2025-04-17 | scene 8
+c090 | real | Insulin syringe white background.jpg | Insulin syringe | 2018-05-15 | scene 8
+c091 | real | US Capitol east side.JPG | "Capitol Hill" | 2013-09-02 | scene 10
+c092 | real | RS Sacramento- Regulator Run (9172897).jpg | U.S. Marine Corps Maj. Kao Saeteurn, commanding officer of Recruiting Station Sacramento, speaks to Marines at the Calif | Taken on 9 | scene 11
+c093 | real | Buckley Pharmacy- Your Prescription for Efficiency and Satisfaction (8722733).jp | U.S. Air Force Senior Airman Naya Abercrombie, pharmacy technician, fills prescriptions at the Buckley Pharmacy on Buckl | Taken on 1 | scene 11
+c094 | real | Esther Bubley - An instructor of the Capitol Transit Company teaching a woman to | 'Washington, D.C. An instructor of the Capitol Transit Company teaching a woman to operate a one-man streetcar.' Negativ | 1943-06 | scene 10
+c095 | real | Banting House, London, Ontario, 2026-07-31 04.jpg | Banting House, London, Ontario, 2026-07-31; detail of sculpture of Sir Frederick G. Banting | 2026-07-31 | scene 13
+c096 | real | Lyumjev Vial.jpg | Vial of Lyumjev insulin lispro-aabc | 2026-12-12 | scene 1
+c097 | real | Insulin hexamer 4INS.png | Ribbon diagram of a pig insulin hexamer.The histidine residues coordinating the central zinc atom are shown as sticks, a | 2020-11-07 | scene 3
+c098 | real | Novo Nordisk Nature Park 6.JPG | The "Novo Nordisk Nature Park", a private owned park at Novo Nordisk headquarters, Bagsværd, Denmark. | 2015-10-14 | scene 4
+c099 | real | Two insulin pens, Insulatard and NovoRapid.jpg | Two insulin pens next to eachother. Insulatard and NovoRapid 3ml. | 2022-12-26 | scene 5
+c100 | real | FTC Building sign Washington DC 2025-02-07 13-30-31 1.jpg | A sign outside of the Federal Trade Commission building. 600 Pennsylvania Avenue NW, Washington, DC 20580. | 2025-02-07 | scene 6
+c101 | real | 379th EMDS pharmacy administers health, ensures readiness (9531858).jpg | U.S. Air Force Tech. Sgt. Scott Wadsworth, 379th Expeditionary Medical Squadron pharmacy services section chief, helps a | Taken on 1 | scene 6
+c102 | real | Ben Cardin Capitol Senate Portrait.jpg | Ben Cardin, posing at the capitol in 2024 | 2024-12-27 | scene 7
+c103 | real | National Guard at the Dirksen Senate Office Building in Washington, D.C., during | Air Force Gen. Steve Nordhaus, chief, National Guard Bureau, addresses attendees of the National Guard’s 388th Birthday  | 2024-12-11 | scene 7
+c104 | real | Vet Pen Kit.jpg | kit pour injection d'insulin pour chien | 2026-04-23 | scene 8
+c105 | real | (20250417) Blood glucose meter 04.jpg | Blood sugar monitor GlucoCheck XL (model TD-4277) and accessories | 2025-04-17 | scene 8
+c106 | real | Insulin syringe yellow background.jpg | Insulin syringe | 2018-05-15 | scene 8
+c107 | real | State Insectary (1908).jpg | State Insectary, Capitol Park, Sacramento | 1908 | scene 11
+c108 | real | Buckley Pharmacy- Your Prescription for Efficiency and Satisfaction (8722735).jp | U.S. Air Force Senior Airman Rhona Reyes, pharmacy vault custodian fills prescriptions at the Buckley Pharmacy on Buckle | Taken on 1 | scene 11
+c109 | real | Banting House, London, Ontario, 2026-07-31 07.jpg | Banting House, London, Ontario, 2026-07-31; house and square | 2026-07-31 | scene 13
+c110 | real | Insulin monomer 4INS.png | Ribbon diagram of a pig insulin monomer.Oriented as in the classic representation by Jane D. Richardson. Created using P | 2020-11-07 | scene 3
+c111 | real | Novo Nordisk Nature Park 10.JPG | The "Novo Nordisk Nature Park", a private owned park at Novo Nordisk headquarters, Bagsværd, Denmark. | 2015-10-14 | scene 4
+c112 | real | Mixed and unmixed insulatard in insulin pens (2).jpg | Comparasion between mixed and unmixed Insulatard insulin inside two 3ml insulin pens. | 2022-12-26 | scene 5
+c113 | real | FTC Building entrance Washington DC 2025-02-07 13-30-57.jpg | One of the entrances to the Federal Trade Commission building. Above the door is a bas-relief panel symbolizing foreign  | 2025-02-07 | scene 6
+c114 | real | 379th EMDS pharmacy administers health, ensures readiness (9531860).jpg | U.S. Air Force Maj. Richard Baker, 379th Expeditionary Medical Squadron pharmacy services director, demonstrates the fun | Taken on 1 | scene 6
+c115 | real | National Guard at the Dirksen Senate Office Building in Washington, D.C., during | Air Force Gen. Steve Nordhaus, chief, National Guard Bureau, addresses attendees of the National Guard’s 388th Birthday  | 2024-12-11 | scene 7
+c116 | real | Costs of Insulin Treatment per Person per Year, With Estimated Sustainable Cost- | "The estimated cost of treatment per person per year was as low as US $61 using twice-daily mixed insulin NPH and US $11 | 2024-03-27 | scene 8
+c117 | real | (20250417) Blood glucose meter 10.jpg | Blood sugar monitor GlucoCheck XL (model TD-4277) and accessories | 2025-04-17 | scene 8
+c118 | real | United States Capitol - west front tilt correct.jpg | The western front of the United States Capitol. The Neoclassical style building is located in Washington, D.C., on top o | 2011-12-20 | scene 10
+c119 | real | Capitol of California in Sacramento, from the General Government and State Capit | Print; Prints/Ephemera | 1889date Q | scene 11
+c120 | real | 86th Medical Group to close KMCC pharmacy (8368698).jpg | U.S. Air Force Maj. Joshua Dalzell, 86th Medical Group Pharmacy officer in charge, fills a prescription at Ramstein Air  | Taken on 1 | scene 11
+c121 | real | Apothecary glass vials 01.jpg | Gläserne historische Flaschen für Medizin. Ausgestellt im The Old Operating Theatre and Herb Garrett, London, UK. | 0011-01-07 | scene 12
+c122 | real | Banting House, London, Ontario, 2026-07-31 06.jpg | Banting House, London, Ontario, 2026-07-31 | 2026-07-31 | scene 13
+c123 | real | Novo Nordisk Nature Park 1.JPG | The "Novo Nordisk Nature Park", a private park at Novo Nordisk headquarters, Bagsværd, Denmark. | 2015-10-14 | scene 4
+c124 | real | Mixing Cloudy Insulin in Insulin Pen.png | An illustration showing how to mix cloudy insulin in insulin pen. | 2017-03-22 | scene 5
+c125 | real | Schriever pharmacy provides free OTC medication (4025379).jpg | Medications available for free through the 21st Medical Squadron pharmacy’s Over-the-Counter Medication Program are on d | Taken on 6 | scene 6
+c126 | real | Capitol Subway System - RSOB.jpg | The Russell Senate Office Building station in the United States Capitol Subway System | 2003 | scene 7
+c127 | real | National Guard at the Dirksen Senate Office Building in Washington, D.C., during | From left to right, Army Lt. Gen. Jonathon Stubbs, Air Force Gen. Steve Nordhaus, chief, National Guard Bureau, Air Nati | 2024-12-11 | scene 7
+c128 | real | (20250417) Blood glucose meter 03.jpg | Blood sugar monitor GlucoCheck XL (model TD-4277) and accessories | 2025-04-17 | scene 8
+c129 | real | Used Syringes Next to Childrens Toys on the Fort Peck Indian Reservation.jpg | Used insulin syringes found next to children's toys on top of cupboard in a garage after the owner purchased it, former  | 2022-10-30 | scene 8
+c130 | real | US Capitol evening of 2021 storming of the United States Capitol by Tina Smith 0 | US Capitol evening of 2021 storming of the United States Capitol by Tina Smith. | 2021-01-06 | scene 10
+c131 | real | California State Capitol during blue hour-3982.jpg | The California State Capitol in Sacramento during blue hour on April 8, 2022. | 2022-04-08 | scene 11
+c132 | real | Buckley Pharmacy- Your Prescription for Efficiency and Satisfaction (8722737).jp | U.S. Air Force Senior Airman Naya Abercrombie, pharmacy technician, speaks with a customer over the phone at the Buckley | Taken on 1 | scene 11
+c133 | real | Novo Nordisk Nature Park 5.JPG | The "Novo Nordisk Nature Park", a private owned park at Novo Nordisk headquarters, Bagsværd, Denmark. | 2015-10-14 | scene 4
+c134 | real | Mixed and unmixed insulatard in insulin pens.jpg | Comparasion between mixed and unmixed Insulatard insulin inside two 3ml insulin pens. | 2022-12-26 | scene 5
+c135 | real | Ben Cardin Capitol Portrait - Cropped.jpg | Ben Cardin posing at the capitol in 2024 | 2024-10 | scene 7
+c136 | real | National Guard at the Dirksen Senate Office Building in Washington, D.C., during | Air Force Gen. Steve Nordhaus, chief, National Guard Bureau, addresses attendees of the National Guard’s 388th Birthday  | 2024-12-11 | scene 7
+c137 | real | (20250417) Blood glucose meter 07.jpg | Blood sugar monitor GlucoCheck XL (model TD-4277) and accessories | 2025-04-17 | scene 8
+c138 | real | US Capitol evening of 2021 storming of the United States Capitol by Tina Smith 0 | US Capitol evening of 2021 storming of the United States Capitol by Tina Smith. | 2021-01-06 | scene 10
+c139 | real | California Capitol 2025a.jpg | The California State Capitol in Sacramento, California in 2025 | 2025-01-27 | scene 11
+c140 | real | The 31 MDG pharmacy takes care of everyone (8469054).jpg | Tirza Ontiveros, 31 Medical Group pharmacy technician, finds a patient’s medication at Aviano Air Base, Italy, June 12,  | Taken on 1 | scene 11
 
 ========== NARRATION (start time in seconds | sentence) ==========
 SCENE 01 (length 37.6s)
