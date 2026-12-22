@@ -8,4 +8,4 @@
 - Left out: "most expensive excavator", "equal to 40,000 workers" (company blog), 23,240,000 m³ (typo in S9), Ferropolis.
 - Second person ("du stehst …") is the channel's format; no real person is quoted.
 
-Result: 1415 words (~9 min), 16 scenes, 6 chapters, 38 AI stills. Title: "Bagger 288: Fünf Tests für einen 13.000-Tonnen-Riesen"
+Result: 1411 words (~9 min), 16 scenes, 6 chapters, 38 AI stills. Title: "Bagger 288: Fünf Tests für einen 13.000-Tonnen-Riesen"

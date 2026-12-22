@@ -14,7 +14,7 @@ Format: written + fact-checked by Claude from the raw sources (Network Auto), se
 ## Scene 2: Der Prüfling
 **VISUAL:** real: Bagger 288 side view · Bagger 288 full view · Tagebau Hambach · bucket-wheel excavator Hambach | AI: giant-in-pit, steel-lattice, cathedral-scale
 
-**VO:** Geh ein Stück zurück. Noch weiter. Erst jetzt passt er ganz in dein Blickfeld. Etwa 220 Meter lang, das sind mehr als zwei Fußballfelder hintereinander. 96 Meter hoch, damit überragt er die meisten Kirchtürme. Sein Gewicht wird je nach Quelle mit 12.840 bis 13.500 Tonnen angegeben. Gebaut hat ihn Krupp für das Unternehmen Rheinbraun. Fünf Jahre lang wurde er geplant und gefertigt, noch einmal fünf Jahre lang zusammengebaut. Die Kosten: rund hundert Millionen Dollar. Und das alles für eine einzige Aufgabe. Im Tagebau Hambach lag die Braunkohle unter einer dicken Schicht aus Sand, Kies und Ton. Jemand musste sie wegräumen.
+**VO:** Geh ein Stück zurück. Noch weiter. Erst jetzt passt er ganz in dein Blickfeld. Etwa 220 Meter lang, das sind mehr als zwei Fußballfelder hintereinander. 96 Meter hoch, damit überragt er die meisten Kirchtürme. Sein Gewicht wird je nach Quelle mit 12.840 bis 13.500 Tonnen angegeben. Gebaut hat ihn Krupp für das Unternehmen Rheinbraun. Fünf Jahre lang wurde er geplant und gefertigt, noch einmal fünf Jahre lang zusammengebaut. Die Kosten: rund hundert Millionen Dollar. Und das alles für eine einzige Aufgabe. Im Tagebau Hambach lag die Braunkohle unter einer dicken Schicht Erde. Jemand musste sie wegräumen.
 
 # LAST
 
@@ -91,12 +91,12 @@ Format: written + fact-checked by Claude from the raw sources (Network Auto), se
 ## Scene 15: Der Preis
 **VISUAL:** real: Hambacher Forst · Manheim Kerpen · Immerath · Tagebau Hambach Sophienhöhe | AI: empty-village, forest-edge-pit
 
-**VO:** Dreh dich noch einmal um und schau in das Loch. Es gehört zur Bilanz dazu. Für die Tagebaue im Rheinland mussten Menschen ihre Dörfer verlassen, manche davon waren über tausend Jahre alt. Vom Hambacher Forst, einem alten Wald, ist nur noch ein Rest übrig. Und die Kohle, die hier gefördert wird, belastet beim Verbrennen das Klima. Andererseits kam aus diesem Revier jahrzehntelang ein wichtiger Teil des Stroms. Darüber wird in Deutschland heftig gestritten, bis heute. Entschieden ist: In Garzweiler soll ab 2030 keine Braunkohle mehr abgebaut werden.
+**VO:** Dreh dich noch einmal um und schau in das Loch. Es gehört zur Bilanz dazu. Für die Tagebaue im Rheinland mussten Menschen ihre Dörfer verlassen, manche davon waren über tausend Jahre alt. Vom Hambacher Forst, einem alten Wald, ist nur noch ein Rest übrig. Und die Kohle, die hier gefördert wird, belastet beim Verbrennen das Klima. Andererseits wird aus ihr in den Kraftwerken der Region seit Jahrzehnten Strom gemacht. Darüber wird in Deutschland heftig gestritten, bis heute. Entschieden ist: In Garzweiler soll ab 2030 keine Braunkohle mehr abgebaut werden.
 
 ## Scene 16: Wenn das Rad stehen bleibt
 **VISUAL:** real: Tagebau Hambach panorama · Sophienhöhe · Bagger 288 sunset | AI: future-lake, silent-wheel
 
-**VO:** Aus dem Loch von Hambach soll einmal ein See werden, einer der tiefsten in Deutschland. Und der Bagger? Eines Tages wird jemand den Strom abschalten. Das Rad dreht sich noch ein Stück, dann hängen die Schaufeln still. Zum ersten Mal seit 1978 hörst du nichts. Nur den Wind.
+**VO:** Aus dem Loch von Hambach soll einmal ein See werden, einer der tiefsten in Deutschland. Und der Bagger? Eines Tages wird jemand den Strom abschalten. Das Rad dreht sich noch ein Stück, dann hängen die Schaufeln still. Und dann hörst du nichts mehr. Nur den Wind.
 
 ## Sources
 - Bagger 288 — Wikipedia: https://de.wikipedia.org/wiki/Bagger_288
