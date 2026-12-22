@@ -253,6 +253,13 @@
    "topic": "The Panama Canal's new locks",
    "status": "active",
    "added": "2026-12-22"
+  },
+  {
+   "slug": "terra-estranha--lencois-maranhenses",
+   "channel": "terra-estranha",
+   "topic": "Lençóis Maranhenses",
+   "status": "active",
+   "added": "2026-12-22"
   }
  ]
 }

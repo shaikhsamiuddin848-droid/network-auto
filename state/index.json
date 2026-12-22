@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:36:00.368Z",
+ "updated": "2026-12-22T18:36:25.843Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1055,6 +1055,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-22T18:36:00.170Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "terra-estranha--lencois-maranhenses",
+   "channel": "terra-estranha",
+   "topic": "Lençóis Maranhenses",
+   "status": "active",
+   "added": "2026-12-22",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "todo",
+    "script": "todo",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": null,
+   "stage": "research",
+   "stageStatus": "todo",
+   "who": "auto",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-22T18:36:25.640Z",
    "preview": null,
    "final": null
   }
