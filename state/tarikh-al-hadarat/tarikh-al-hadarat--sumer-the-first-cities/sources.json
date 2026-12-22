@@ -1,0 +1,40 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Sumer",
+  "url": "https://en.wikipedia.org/wiki/Sumer",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "ar",
+  "title": "سومر",
+  "url": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%85%D8%B1",
+  "file": "wiki-ar-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Sumer (journal)",
+  "url": "https://en.wikipedia.org/wiki/Sumer_(journal)",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Margins of Writing, Origins of Cultures",
+  "url": "http://oi.uchicago.edu/pdf/OIS2.pdf",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Genomic insights into the origin of farming in the ancient Near East",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5003663",
+  "file": "web-5.md"
+ }
+]
