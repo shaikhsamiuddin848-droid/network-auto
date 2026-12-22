@@ -53,17 +53,58 @@
   "file": "web-7.md"
  },
  {
-  "id": "S8",
-  "kind": "web",
-  "title": "Cordón de Lila-Sierra de Almeyda Cambro-Ordovicic batholith: geochemistry of the plutonic rocks. Antofagasta region ,Chile",
-  "url": "http://www.andeangeology.cl/index.php/revista1/article/view/V47n3-3305/html",
-  "file": "web-8.md"
+  "id": "S10",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Train graveyard",
+  "url": "https://en.wikipedia.org/wiki/Train_graveyard",
+  "file": "wiki-en-10.txt"
  },
  {
-  "id": "S9",
+  "id": "S11",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Isla Incahuasi",
+  "url": "https://en.wikipedia.org/wiki/Isla_Incahuasi",
+  "file": "wiki-en-11.txt"
+ },
+ {
+  "id": "S12",
+  "kind": "wikipedia",
+  "lang": "es",
+  "title": "Isla Incahuasi",
+  "url": "https://es.wikipedia.org/wiki/Isla_Incahuasi",
+  "file": "wiki-es-12.txt"
+ },
+ {
+  "id": "S13",
+  "kind": "wikipedia",
+  "lang": "es",
+  "title": "Tunupa",
+  "url": "https://es.wikipedia.org/wiki/Tunupa",
+  "file": "wiki-es-13.txt"
+ },
+ {
+  "id": "S14",
+  "kind": "wikipedia",
+  "lang": "es",
+  "title": "Yacimientos de Litio Bolivianos",
+  "url": "https://es.wikipedia.org/wiki/Yacimientos_de_Litio_Bolivianos",
+  "file": "wiki-es-14.txt"
+ },
+ {
+  "id": "S15",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Lake Tauca",
+  "url": "https://en.wikipedia.org/wiki/Lake_Tauca",
+  "file": "wiki-en-15.txt"
+ },
+ {
+  "id": "S17",
   "kind": "web",
-  "title": "VIAF",
-  "url": "https://viaf.org/viaf/239633171",
-  "file": "web-9.md"
+  "title": "Bolivia’s Lithium Explained for 2026",
+  "url": "https://www.riotimesonline.com/bolivia-lithium-explained-2026/",
+  "file": "web-17.md"
  }
 ]
