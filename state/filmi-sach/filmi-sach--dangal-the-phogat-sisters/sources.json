@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Dangal (2016 film)",
+  "url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "hi",
+  "title": "दंगल (फ़िल्म)",
+  "url": "https://hi.wikipedia.org/wiki/%E0%A4%A6%E0%A4%82%E0%A4%97%E0%A4%B2_(%E0%A4%AB%E0%A4%BC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%AE)",
+  "file": "wiki-hi-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Dangal",
+  "url": "https://en.wikipedia.org/wiki/Dangal",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Dangal (TV channel)",
+  "url": "https://en.wikipedia.org/wiki/Dangal_(TV_channel)",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Dangal: India's wrestling blockbuster delights China",
+  "url": "https://www.bbc.com/news/world-asia-39958041",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Fatima Shaikh and Sanya Malhotra talk about their upcoming film, Dangal",
+  "url": "https://www.thehindu.com/entertainment/movies/Braving-the-bruises/article16907284.ece",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "‘King Richard’ movie review: A heart-warming triumph of human spirit",
+  "url": "https://www.thehindu.com/entertainment/reviews/king-richard-movie-review-a-heart-warming-triumph-of-human-spirit/article65261917.ece",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Recovery from just one platform like TV is impossible: Enterr10 TV MD",
+  "url": "https://www.business-standard.com/amp/companies/interviews/recovery-from-just-one-platform-like-tv-is-impossible-enterr10-tv-md-124050201180_1.html",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "How Dangal TV beat the likes of Zee, Star, Sony for top spot on TRP charts",
+  "url": "https://www.business-standard.com/amp/article/entertainment/how-dangal-tv-beat-the-likes-of-zee-star-sony-for-top-spot-on-trp-charts-119110601549_1.html",
+  "file": "web-9.md"
+ }
+]
