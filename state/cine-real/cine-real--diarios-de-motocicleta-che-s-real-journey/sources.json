@@ -1,0 +1,48 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "The Motorcycle Diaries (film)",
+  "url": "https://en.wikipedia.org/wiki/The_Motorcycle_Diaries_(film)",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "es",
+  "title": "Diarios de motocicleta (película)",
+  "url": "https://es.wikipedia.org/wiki/Diarios_de_motocicleta_(pel%C3%ADcula)",
+  "file": "wiki-es-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "The Motorcycle Diaries (book)",
+  "url": "https://en.wikipedia.org/wiki/The_Motorcycle_Diaries_(book)",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "The Chorus (soundtrack)",
+  "url": "https://en.wikipedia.org/wiki/The_Chorus_(soundtrack)",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "BBC NEWS | World | Americas",
+  "url": "https://news.bbc.co.uk/2/hi/americas/4518213.stm",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "My ride with Che",
+  "url": "https://www.theguardian.com/film/2004/feb/13/1",
+  "file": "web-6.md"
+ }
+]
