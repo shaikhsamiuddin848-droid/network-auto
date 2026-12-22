@@ -1,5 +1,5 @@
 You are the picture editor for the faceless YouTube channel TAREEKH FILES (Urdu, engine E1 Doc-VO). Video: "موہن جو دڑو اور ہڑپہ: یہاں اصل میں کون رہتا تھا؟".
-I am attaching 2 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
 FORMAT "DASTAAN": dastangoi voice; miniature-painting art; calligraphy chapters
 SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Urdu): card (فائل), dateline (سن).
 
@@ -58,6 +58,146 @@ a27 | AI STILL | dry-river-bed | a dry cracked riverbed on a desert plain, scatt
 a28 | AI STILL | abandoned-street | an abandoned ancient brick street half buried in sand, broken drains, evening wind | scene 14
 a29 | AI STILL | crumbling-wall | an ancient brick wall crumbling at the base with white salt crust, close up, afternoon light | scene 15
 a30 | AI STILL | ruins-sunset | ancient brick ruins on a river plain at sunset, long shadows, quiet and empty | scene 15
+c001 | real | Dancing girl of Mohenjo-daro.jpg | The Dancing Girl of Mohenjo-daro; 2300-1750 BC; bronze; height: 10.8 cm (4​1⁄4 in.); National Museum (New Delhi, India) | 2019-04-21 | scene 1
+c002 | real | Mohenjo-daro.jpg | Excavated ruins of Mohenjo-daro, with the Great Bath in the foreground and the granary mound in the background | 2014-03-08 | scene 1
+c003 | real | Dancing Girl - National Museum, New Delhi.jpg | The Dancing Girl | 2022-08-21 | scene 1
+c004 | real | Sunset view at Indus river sindh pakistan.jpg | Sunset view at Indus river sindh pakistan | 2024-09-22 | scene 2
+c005 | real | Details of the main circuit railway connection between Multan–Lahore, from distr | Details of the main circuit railway connection between Multan and Lahore, from district main circuit maps showing the Mu | ca.1870–19 | scene 3
+c006 | real | Cunningham Seal - BM.jpg | 'Cunningham' Seal. Steatite seal from the Harappan civilisation, found by the engineer-archaeologist Alexander Cunningha | 2020-03-09 | scene 3
+c007 | real | By @ibneAzhar'The Taxila Museum-Near Rwp-Pakistan (15).JPG | This is a photo of a monument in Pakistan identified as the | 2014-09-15 | scene 4
+c008 | real | Mohenja-daro excavations 1924.jpg | Mohenja-daro excavations in 1924 | 1924 | scene 4
+c009 | real | Charles Sims--portrait of George V--Illustrated London News--1924.tif | Charles Sims, portrait of George V, reproduced in the Illustrated London News, May 10, 1924; courtesy of HathiTrust. Pre | 1924 | scene 4
+c010 | real | Mohenjo-daro complex entrance gate.JPG | Modern main entrance gate of the 5,000 old archeological site of Mohenjo-daro. Mohenjo-daro is one of the world's earlie | 2014-03-08 | scene 5
+c011 | real | The Great Bath at Mohenjo-daro. Wellcome L0005461.jpg | The Great Bath at Mohenjo-daro. General Collections Keywords: Balneology | scene 6
+c012 | real | Mohenjodaro - view of the stupa mound (cropped).JPG | A view of the Buddhist stupa in the background located in the higher settlement to the west, generally referred to as th | 2014-03-08 | scene 7
+c013 | real | Harappan (Indus Valley) Balance & Weights.jpg | Harappan (Indus Valley) Balance &amp; Weights. Harappan (Indus Valley) Civilization Gallery, India National Museum, New  | 2015-11-12 | scene 8
+c014 | real | Harappan Burnished and Painted Clay Ovoid Vase with Round Carnelian Beads in Nat | Harappan Burnished and Painted Clay Ovoid Vase with Round Carnelian Beads in National Museum, Delhi (3rd Millennium-2nd  | 2010-01-01 | scene 9
+c015 | real | Pakistan (MODIS 2020-10-11).jpg | The Indus River gently curves across Pakistan, first rising in Tibet then travelling about 1,800 miles (3000 km) to meet | Taken on 9 | scene 9
+c016 | real | Harappan shell bangles - BM.jpg | Shell bangles, from Mohenjo-daro and Harappa, Harappan civilisation, Mature Period (c. 2600-1900 BC). British Museum : 1 | 2020-03-09 | scene 9
+c017 | real | Indus civilisation seal unicorn at Indian Museum, Kolkata.jpg | Indus seal unicorn at Indian Museum | 2014-12-31 | scene 10
+c018 | real | Indus Valley Figurines-1-Govt.museum-salem-India.jpg | சிந்து சமவெளி நாகரிக கலைப்பொருட்கள் உருவங்கள் (மாதிரிகள்) | 2026-03-28 | scene 11
+c019 | real | Harappa Indus Valley seal with fighting scene.jpg | Harappa Indus Valley seal with fighting scene | 2019-04-21 | scene 12
+c020 | real | Valle dell'indo, barca a forma di toro, periodo kot-dijan, 2800-2600 ac ca. (col | Intuition (Palazzo Fortuny 2017 exhibition) | 2017-06-26 | scene 13
+c021 | real | Cemetery H Pottery.png | Pottery urns from Harappa (Cemetery H period, c. 1900-1300 BCE), displayed in National Museum, New Delhi | 2017-11-18 | scene 13
+c022 | real | Harappa Ruins - II.jpg | This is a photo of a monument in Pakistan identified as the | 2014-09-11 | scene 14
+c023 | real | Course and major tributaries of the Indus.jpg | The course and the major tributaries of the Indus in a geographical map of Upper South Asia | 1909-06-30 | scene 14
+c024 | real | Mohenjodaro conservation.jpg | This is a photo of a monument in Pakistan identified as the | 2014-03-08 | scene 15
+c025 | real | Capital, Mohenjo Daro - UNESCO - PHOTO0000003177 0001.tiff | The pre-excavation remains of the acropolis of the ancient city. | 1969date Q | scene 15
+c026 | real | Bronze "Dancing Girl," Mohenjo-daro, c. 2500 BC.jpg | Bronze "Dancing Girl," Mohenjo-daro, c. 2500 BC. Harappan (Indus Valley) Civilization Gallery, India National Museum, Ne | 2015-11-12 | scene 1
+c027 | real | Mohenjodaro - view of the stupa mound.JPG | A view of the Buddhist stupa in the background located in the higher settlement to the west, generally referred to as th | 2014-03-08 | scene 1
+c028 | real | The Dancing Lady, Indus Valley.jpg | The Dancing Lady, Indus Valley | 2022-06-23 | scene 1
+c029 | real | Sukkur Skyline along the shores of the River Indus.jpg | Skyline of Sukkur as visible from across the mighty River Indus in Sindh, Pakistan. | 2021-08-15 | scene 2
+c030 | real | Another view of Granary and Great Hall on Mound F.JPG | This is a photo of a monument in Pakistan identified as the | 2013-12-01 | scene 3
+c031 | real | Details of the main circuit railway connection between Multan–Lahore, from distr | Details of the main circuit railway connection between Multan and Lahore, from district main circuit maps showing the Mu | ca.1870–19 | scene 3
+c032 | real | Buddhist stupa, Mohenjo-daro.JPG | this stupa is the the highest and most prominent structure of Mohenjo-daro, and is located atop the citadel mound. The s | 2014-03-08 | scene 5
+c033 | real | Great bath - Mohenjo-daro.jpg | This is a photo of a monument in Pakistan identified as the | 2016-09-15 | scene 6
+c034 | real | Big hole - Mohenjo-daro.jpg | This is a photo of a monument in Pakistan identified as the | 2016-09-15 | scene 6
+c035 | real | Harappan carnelian beads - Ur cemetery.jpg | Carnelian beads, produced in Harappan workshops, exported from Indus to Mesopotamia. Found in Ur "royal" cemetery. C. 20 | 2020-03-09 | scene 9
+c036 | real | Harappan (Indus Valley) Shell Bracelets.jpg | Harappan (Indus Valley) Shell Bracelets. Harappan (Indus Valley) Civilization Gallery, India National Museum, New Delhi. | 2015-11-12 | scene 9
+c037 | real | Horned deities on an Indus Valley seal with detail.jpg | Horned deities on an Indus Valley seal with detail | 1935-01-01 | scene 10
+c038 | real | National Museum of Pakistan, Karachi.jpg | A great view of Museum in sunny day. | 2016-01-18 | scene 11
+c039 | real | Indus Valley Figurines-2-Govt.museum-salem-India.jpg | சிந்து சமவெளி நாகரிக கலைப்பொருட்கள் உருவங்கள் (மாதிரிகள்) | 2026-03-28 | scene 11
+c040 | real | Indus Script Falsifiability Sheet v2 (Michael L. Grasa, 2025).png | Indus Script Falsifiability Sheet (v2). Public-facing worksheet for recording ORI (direction) and OVR (placement) with a | 2025-11-04 | scene 12
+c041 | real | Pashupati Seal from the Harappan Civilization.jpg | Pashupati Seal. From the Harappan Civilization, Mohenjo-Daro, Terracotta, 2700 – 2100 BCE. Presently kept at the Nationa | 2023-02-04 | scene 12
+c042 | real | Male figurine 1. Mature Harappan period. Indus civilization.jpg | Male figurine. Terracotta. 2700-2000. From a series of figurines of Mature Harappan sites : Mohenjodaro, Harappa, Dholav | 2012-01-18 | scene 13
+c043 | real | National Museum in Delhi 4 - Harappan burial (29212713228).jpg | Harappan burial from Rakhigarhi A skeleton excavated from Rakhigarhi (in present day Haryana) is on display in the galle | 2015-11-07 | scene 13
+c044 | real | Harappa Ruins - IV.jpg | This is a photo of a monument in Pakistan identified as the | 2014-09-11 | scene 14
+c045 | real | Mohenjo-daro museum relics3.JPG | Mohenjo-daro museum relics | 2014-03-08 | scene 15
+c046 | real | Capital, Mohenjo Daro - UNESCO - PHOTO0000003177 0000.tiff | The pre-excavation remains of the acropolis of the ancient city. | 1969date Q | scene 15
+c047 | real | Delhi-National Museum-Dancing girls-20131006.jpg | Dancing girls. | 1750 | scene 1
+c048 | real | Workers busy at Archaeological site of Harappa.jpg | This is a photo of a monument in Pakistan identified as the | 2014-07-09 | scene 2
+c049 | real | Mound AB Central Area - Archaeological Museum, Harappa.jpg | This is a photo of a monument in Pakistan identified as the | 2015-09-02 | scene 3
+c050 | real | Details of the main circuit railway connection between Lahore–Amritsar–Jalandhar | Details of the main circuit railway connection between Lahore, Amritsar, and Jalandhar, from district main circuit maps  | ca.1870–19 | scene 3
+c051 | real | Mohenjo-daro-2010.jpg | A city-settlement of the Indus Valley Civilization, ca. 2600-1500 BCE. | 2010-06-01 | scene 5
+c052 | real | Great Bath of Mohenjo-daro.jpg | This is a photo of a monument in Pakistan identified as the | 2014-09-29 | scene 6
+c053 | real | Harappan face (Indus Valley).jpg | Harappan (Indus Valley) Civilization Gallery, India National Museum, New Delhi. Complete indexed photo collection at Wor | 2015-11-12 | scene 8
+c054 | real | Harappan carnelian and terracotta beads - Mohenjo-daro.jpg | Two cornelian beads and four terracotta beads, from Mohenjo-daro (Pakistan), Mature Harappan period (c. 2600-1900 BC). C | 2020-03-09 | scene 9
+c055 | real | Indus Valley Twin Unicorns.jpg | Indus Valley Twin Unicorns | 2019-04-21 | scene 10
+c056 | real | Indus Valley civilization cylinder seal.jpg | Indus Valley civilization cylinder seal | 2019-04-05 | scene 10
+c057 | real | King Priest, Pakistan.jpg | King Priest, Pakistan | 2023-08-13 | scene 11
+c058 | real | Female figurine 4. Mature Harappan period. Indus civilization.JPG | Female figurine. Terracotta. 2700-2000. From a series of figurines of Mature Harappan sites : Mohenjodaro, Harappa, Dhol | 2012-01-18 | scene 13
+c059 | real | Convergence of the Middle Asian, North Asian, and Prehistoric Chinese (East Asia | Convergence of the Middle Asian, North Asian, and Prehistoric Chinese (East Asian) Interaction Spheres during the late 3 | 2025-04-27 | scene 13
+c060 | real | Harappa Ruins - I.jpg | This is a photo of a monument in Pakistan identified as the | 2014-09-11 | scene 14
+c061 | real | Mohenjo-daro museum relics.JPG | Mohenjo-daro museum relics | 2014-03-08 | scene 15
+c062 | real | Mohana fishermen hunters use lures from real birds to catch more birds.jpg | Not far from Mohenjo-Daro (or Mohenjodaro) - - These Mohana fishermen/hunters use lures from real birds to catch more bi | 2009-09-28 | scene 15
+c063 | real | Archaeological Ruins at Moenjodaro-108221.jpg | Archaeological Ruins at Moenjodaro (Pakistan) | scene 1
+c064 | real | Map of the Indus River and neighbouring countries, comprising Sindh, parts of Ba | Map of the Indus River and neighbouring countries, comprising Sindh, parts of Balochistan and Afghanistan, Kashmir, Punj | 1834-04 | scene 2
+c065 | real | Well In Mound AB Central Area - Archaeological Museum, Harappa.jpg | This is a photo of a monument in Pakistan identified as the | 2015-09-02 | scene 3
+c066 | real | Details of the main circuit railway connection between Lahore–Amritsar–Jalandhar | Details of the main circuit railway connection between Lahore, Amritsar, and Jalandhar, from district main circuit maps  | ca.1870–19 | scene 3
+c067 | real | Picture of original Godess.jpg | This is a photo of a monument in Pakistan identified as the | 2013-11-16 | scene 5
+c068 | real | Harappan seals (Indus Valley).jpg | Harappan (Indus Valley) Civilization Gallery, India National Museum, New Delhi. Complete indexed photo collection at Wor | 2015-11-12 | scene 8
+c069 | real | Harappan natural resources 1 1 1 1.png | Harappan natural resources - minerals | 2025-04-03 | scene 9
+c070 | real | IndusValleySeals.JPG | Collection of seals of the Indus Valley Civilization. also showing Swastikas. British Museum. | 2005-08-14 | scene 10
+c071 | real | British Museum Middle East 14022019 Gold and carnelian beads 2600-2300 BC Royal  | British Museum Middle East 14022019 Gold and carnelian beads 2600-2300 BC Royal cemetery of Ur (necklace) | 2020-04-13 | scene 10
+c072 | real | Priest King (Sculpture) of Mohenjo-daro.jpg | Priest King (Sculpture) of Mohenjo-daro in Kolkata Museum. | 2022-06-21 | scene 11
+c073 | real | National Museum, Karachi, Pakistan.jpg | Beautiful gate and park of National Museum of Pakistan in Karachi | 2017-04-02 | scene 11
+c074 | real | Female figurine 3. Mature Harappan period. Indus civilization (detail).jpg | Female figurine 3. Mature Harappan period. Indus civilization (detail). Female figurine. Terracotta. 2700-2000. From a s | 2021-12-16 | scene 11
+c075 | real | Figurine at National Museum.jpg | These are terracotta sculpture displayed in harappa gallery. One has been shown carrying a child in lap. | 2017-04-18 | scene 13
+c076 | real | Harappa Ruins - III.jpg | This is a photo of a monument in Pakistan identified as the | 2014-09-11 | scene 14
+c077 | real | Mohenjo-daro museum relics6.JPG | Mohenjo-daro museum relics | 2014-03-08 | scene 15
+c078 | real | Indus dancing girl from the Brighton Flint Grotto.jpg | A flint statue by Rory McCormack on Brighton beach, based on a bronze statuette from Mohenjo Daro | 2023-09-08 | scene 1
+c079 | real | Moen Jo Daro (The Mond of the Deads).jpg | This is a photo of a monument in Pakistan identified as the | 2015-04-04 | scene 1
+c080 | real | Harapa Archaeology sites - Archaeological Museum, Harappa.jpg | This is a photo of a monument in Pakistan identified as the | 2014-09-29 | scene 2
+c081 | real | Excavated Portion towards east of Mound F - Archaeological site of Harappa.jpg | This is a photo of a monument in Pakistan identified as the | 2013-12-01 | scene 3
+c082 | real | Details of the main circuit railway connection from Multan onwards toward Lahore | Details of the main circuit railway connection from Multan onwards, from district main circuit maps showing the Multan–J | ca.1870–19 | scene 3
+c083 | real | Albert G3 (1919-1924).jpg | Albert G3 (1919-1924) | 1919 | scene 4
+c084 | real | Terracotta Rings - Mohenjo-daro.jpg | Terracotta Rings, Mohenjadaro | 24 October | scene 5
+c085 | real | Water canal for the great bath - Mohenjo-daro.jpg | This is a photo of a monument in Pakistan identified as the | 2013-11-16 | scene 6
+c086 | real | Monejodaro well - panoramio.jpg | Monejodaro well | Taken on 2 | scene 6
+c087 | real | Shulgi inscription carnelian bead BM.jpg | Carnelian bead, elongated (7 cm), harappan style, provenance unknown. Bearing a cuneiform commemorative inscription of S | 2020-03-09 | scene 9
+c088 | real | British Museum Middle East 14022019 Gold and carnelian beads 2600-2300 BC Royal  | British Museum Middle East 14022019 Gold and carnelian beads 2600-2300 BC Royal cemetery of Ur tomb PG 55(composite) | 2020-04-13 | scene 10
+c089 | real | KING PRIEST.jpg | King-Priest of Mohin Jo Daro | 2017-05-17 | scene 11
+c090 | real | Park National Museum, Karachi, Pakistan.jpg | Park side of National Museum of Pakistan in Karachi, view towards another building | 2017-04-02 | scene 11
+c091 | real | Indus Script Falsifiability Sheet v3 (Michael L. Grasa, 2025).png | One-page Indus script falsifiability worksheet (version 3) for logging candidate readings of the CL2 “buffalo” seal. Tes | 2025-12-06 | scene 12
+c092 | real | Pasupati Seal, National Museum, New Delhi.jpg | Pasupati Seal showing a Proto-Shiva | 2014-01-25 | scene 12
+c093 | real | British Museum (48931018368).jpg | Terracotta figurine, elephant, from Dabarkot, Pakistan (Baluchistan), Mature Harappan period (c. 2600-1900 BC). British  | 2020-03-09 | scene 13
+c094 | real | Harappa Ruins - V - Workshop.jpg | This is a photo of a monument in Pakistan identified as the | 2014-09-11 | scene 14
+c095 | real | Mohenjo-daro museum - Kot diji.JPG | Mohenjo-daro museum - Kot Diji | 2014-03-08 | scene 15
+c096 | real | Dancing Girl of Mohenjo-daro.jpg | Replica of 'Dancing Girl' of Mohenjo-daro at Chhatrapati Shivaji Maharaj Vastu Sangrahalaya in Mumbai, India. | 2011-01-07 | scene 1
+c097 | real | Other side of Moenjodaro by Usman Ghani.jpg | This is a photo of a monument in Pakistan identified as the | 2014-04-08 | scene 1
+c098 | real | View of Granary and Great Hall on Mound F - Archaeological site of Harappa.jpg | This is a photo of a monument in Pakistan identified as the | 2013-12-01 | scene 2
+c099 | real | Rohu fish- Kurriro, Danbiro Machi of Indus River.jpg | Rohu fish- Kurriro, Danbiro Machi of Indus River. | 2019-01-26 | scene 2
+c100 | real | Details of Walls in Granary Area, Mound F - Archaeological site of Harappa.jpg | This is a photo of a monument in Pakistan identified as the | 2013-12-01 | scene 3
+c101 | real | Details of the main circuit railway connection from Multan onwards toward Lahore | Details of the main circuit railway connection from Multan onwards, from district main circuit maps showing the Multan–J | ca.1870–19 | scene 3
+c102 | real | The Priest King of Moenjo Daro.jpg | The Priest King of Moenjo Daro. This is the Indus Valley artifact called the Priest King. He is the iconic representatio | 2014-11-02 | scene 5
+c103 | real | Buddhist stupa View From Great Bath - Mohenjo-daro.jpg | This is a photo of a monument in Pakistan identified as the | 2014-09-29 | scene 6
+c104 | real | The well outside city Moenjodaro.jpg | This is a photo of a monument in Pakistan identified as the | 2013-11-16 | scene 6
+c105 | real | Harappan Male torso (Indus Valley).jpg | Harappan (Indus Valley) Civilization Gallery, India National Museum, New Delhi. Complete indexed photo collection at Wor | 2015-11-12 | scene 8
+c106 | real | British Museum Middle East 14022019 Gold and carnelian beads 2600-2300 BC Royal  | Gold and carnelian beads. From the Royal cemetery area at Ur, Early Dynastic III period, 2600-2300 BC. At least the two  | 2019-02-14 | scene 10
+c107 | real | Priest King Models.jpg | This is a photo of a monument in Pakistan identified as the | 2014-09-29 | scene 11
+c108 | real | National Museum Front, Karachi, Pakistan.jpg | Beautiful front view of National Museum of Pakistan in Karachi | 2017-04-02 | scene 11
+c109 | real | Female figurine. Mature Harappan period. Indus civilization (detail).jpg | Mother Goddess wearing tight-fitted short skirt part fastened with a broad waistband using a medallion like clasp, neckl | 2021-12-16 | scene 11
+c110 | real | Harappa seals nm india 02.JPG | Some Seals of the Harappan Civilization on display in the National Museum | 2014-01-05 | scene 12
+c111 | real | Ruins of Mosque at Harappa Archaeology.jpg | This is a photo of a monument in Pakistan identified as the | 2014-09-29 | scene 14
+c112 | real | Mohenjo-daro museum relics8.JPG | Mohenjo-daro museum relics | 2014-03-08 | scene 15
+c113 | real | Dancing girl. Mohenjodaro.jpg | Copper "Dancing girl" statuette. 14 cm high. Found in 1926 in a house in Mohenjo-daro. | 2012-01-18 | scene 1
+c114 | real | Excavated ruins of Mohenjo-daro.jpg | This is a photo of a monument in Pakistan identified as the | 2016-09-15 | scene 1
+c115 | real | Archaeological site of Harappa.jpg | This is a photo of a monument in Pakistan identified as the | 2007-01-08 | scene 2
+c116 | real | Harappa Ruins - VI - Mounds.jpg | This is a photo of a monument in Pakistan identified as the | 2014-09-11 | scene 3
+c117 | real | Details of the main circuit railway connection from Multan onwards toward Lahore | Details of the main circuit railway connection from Multan onwards, from district main circuit maps showing the Multan–J | ca.1870–19 | scene 3
+c118 | real | Buddhist Stupa, Mohenjo-daro 3.jpg | This is a photo of a monument in Pakistan identified as the | 2014-04-11 | scene 5
+c119 | real | Budhist Stupa view from the great bath - Mohenjo-daro.jpg | This is a photo of a monument in Pakistan identified as the | 2014-09-29 | scene 6
+c120 | real | Moenjodaro - Others 1 - by nadzir81.jpg | This is a photo of a monument in Pakistan identified as the | 2017-09-09 | scene 6
+c121 | real | Post-urban Harappan sites near Haryana 1.png | Post-urban Harappan sites Near Haryana. Alsosome Cemetery H, OCP and Bara cultures sites. | 2025-04-25 | scene 8
+c122 | real | Bead inscribed to Shulgi-Sb 6627-IMG 7123.jpg | Carnelian bead with dedicatory inscription by Shulgi-Sb 6627. Found in Susa by Jacques de Morgan (Sb 6627). Louvre Museu | Taken on 1 | scene 9
+c123 | real | British Museum Middle East 14022019 Beads About 2500 BC Ur 3730 1.jpg | Beads ( gold, carnelian, lapis lazuli, shell ), all found at the neck of the Body C and restrung. Grave PG 1054, Royal C | 2019-02-14 | scene 10
+c124 | real | Priest King Monument.jpg | This is a photo of a monument in Pakistan identified as the | 2014-09-29 | scene 11
+c125 | real | National Museum Play Area, Karachi, Pakistan.jpg | Family Play Area (park) of National Museum of Pakistan in Karachi | 2017-04-02 | scene 11
+c126 | real | Cylinder seal Indus 1960 0718 1 1.jpg | Fragmentary cylinder seal, steatite, with Indus script characters. Ca 2000 BC. British Museum 1960,0718.1.1 https://www. | 2022-08-24 | scene 12
+c127 | real | A local walking through the ruins for her toil.JPG | This is a photo of a monument in Pakistan identified as the | 2013-02-03 | scene 14
+c128 | real | Mohenjo-daro museum relics10.JPG | Mohenjo-daro museum relics | 2014-03-08 | scene 15
+c129 | real | Dancing girl.jpg | "Dancing girl" statuette. Copper. 14 cm high. Found in 1926 in a house in Mohenjo-daro. | 2012-01-18 | scene 1
+c130 | real | Buddhist stupa, Mohenjo-daro (cropped).JPG | Buddhist stupa is the the highest and most prominent structure of Mohenjo-daro, and is located atop the citadel mound. T | 2014-03-08 | scene 1
+c131 | real | Archaeological Site of Harappa by smn121 -6.JPG | This is a photo of a monument in Pakistan identified as the | 2013-08-31 | scene 2
+c132 | real | Mounds at Harappa.JPG | This is a photo of a monument in Pakistan identified as the | 2013-02-03 | scene 3
+c133 | real | Towards houses - Mohenjo-daro .jpg | This is a photo of a monument in Pakistan identified as the | 2013-11-16 | scene 5
+c134 | real | Great Bath, Mohenjo-daro 20160806 JYN-02.jpg | This is a photo of a monument in Pakistan identified as the | 2016-08-06 | scene 6
+c135 | real | Moenjodaro by smn121 -11.JPG | This is a photo of a monument in Pakistan identified as the | 2013-08-30 | scene 6
+c136 | real | Harappan female dancer (Indus Valley).jpg | Harappan (Indus Valley) Civilization Gallery, India National Museum, New Delhi. Complete indexed photo collection at Wor | 2015-11-12 | scene 8
+c137 | real | Gold, lapis-lazuli and carnelian beads - Ur OB.jpg | Three necklaces: two made of carnelian beads (imported from the Indus Valley) and on made of beads of bitumen covered wi | 2019-09-30 | scene 10
+c138 | real | Priest King.jpg | This is a photo of a monument in Pakistan identified as the | 2014-09-29 | scene 11
+c139 | real | Nearby Building Of National Museum, Karachi, Pakistan.jpg | View from National Museum of Pakistan (park) in Karachi towards another building | 2017-04-02 | scene 11
+c140 | real | Terracotta Bird Figurines from Indus Valley Civilisation.jpg | Terracotta Bird Figurines from c. 2700-2000 B.C.E., Harappan Sites of India and Pakistan. Presently kept at the National | 2023-02-04 | scene 11
 
 ========== NARRATION (start time in seconds | sentence) ==========
 SCENE 01 (length 61.6s)
