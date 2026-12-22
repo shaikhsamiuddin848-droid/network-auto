@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "ITER",
+  "url": "https://en.wikipedia.org/wiki/ITER",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Iter-pisha",
+  "url": "https://en.wikipedia.org/wiki/Iter-pisha",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Satires (Horace)",
+  "url": "https://en.wikipedia.org/wiki/Satires_(Horace)",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "EU member states agree on Iter funding shortfall",
+  "url": "https://www.bbc.co.uk/news/10614542",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Nuclear fusion finance plan rejected by EU Parliament",
+  "url": "https://www.bbc.co.uk/news/science-environment-12007965",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "UK centre to shoot for nuclear fusion record",
+  "url": "https://www.bbc.com/news/science-environment-27138087",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "IAM-ESS |  Research - Research Groups - Fusion Ceramics",
+  "url": "https://www.iam.kit.edu/ess/english/1287.php",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Q. Horatius Flaccus (Horace), Satyrarum libri,",
+  "url": "https://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus:text:1999.02.0062",
+  "file": "web-8.md"
+ }
+]
