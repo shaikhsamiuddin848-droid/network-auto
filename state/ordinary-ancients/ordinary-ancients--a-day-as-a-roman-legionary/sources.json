@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Legionary",
+  "url": "https://en.wikipedia.org/wiki/Legionary",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Roman legion",
+  "url": "https://en.wikipedia.org/wiki/Roman_legion",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Cohort (military unit)",
+  "url": "https://en.wikipedia.org/wiki/Cohort_(military_unit)",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "The Marian Reforms | The turning point in Roman history",
+  "url": "https://u.osu.edu/marduburn/",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "The Army in the Roman Revolution – Bryn Mawr Classical Review",
+  "url": "https://bmcr.brynmawr.edu/2008/2008.07.52/",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "les soldats prolétaires dans les légions romaines au dernier siècle de la République – Bryn Mawr Classical Review",
+  "url": "https://bmcr.brynmawr.edu/2021/2021.06.02/",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "The Wars of the Jews by Flavius Josephus",
+  "url": "https://www.gutenberg.org/files/2850/2850-h/2850-h.htm#link32HCH0005",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Reformy Mariusza, czyli długie trwanie historiograficznego mitu",
+  "url": "https://journals.umcs.pl/rh/article/view/9157",
+  "file": "web-8.md"
+ }
+]

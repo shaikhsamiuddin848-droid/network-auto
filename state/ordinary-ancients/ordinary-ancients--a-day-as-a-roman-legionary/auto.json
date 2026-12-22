@@ -3,13 +3,29 @@
  "channel": "ordinary-ancients",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T18:40:26.426Z",
+   "at": "2026-12-22T18:41:24.789Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 57
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T18:41:24.790Z",
+   "at": "2026-12-22T18:41:26.365Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T18:41:26.365Z"
   },
   "approve_script": {
    "status": "todo"
@@ -43,5 +59,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-22T18:39:31.411Z"
+ "updated": "2026-12-22T18:41:26.365Z"
 }
