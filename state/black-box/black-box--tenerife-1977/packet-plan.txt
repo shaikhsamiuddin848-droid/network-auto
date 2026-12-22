@@ -1,0 +1,518 @@
+You are the picture editor for the faceless YouTube channel BLACK BOX (English, engine E2 Survival-Recon). Video: "Tenerife 1977: How Two 747s Collided in the Fog".
+I am attaching 7 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "COCKPIT REPLAY": instrument panel + flight path in real time; report findings checklist
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): counter (ALTITUDE / SPEED), checklist (REPORT FINDINGS).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 25% of the running time must be REAL material (cNNN). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 4–6 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: stoneworldbattle, pleasantporridge, bentandbroken, shamanistic.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Het verongelukte KLM-toestel De Rijn, Bestanddeelnr 929-1003 (cropped) (cropped) | Collectie / Archief : Fotocollectie Anefo Reportage / Serie : Vliegramp Tenerife op 27 maart 1977 Beschrijving : Het ver | 1977-03-27 | scene 1
+c002 | real | Santa Cruz de Tenerife airport runway, Canary Islands, Spain - panoramio.jpg | Santa Cruz de Tenerife airport runway, Canary Islands, Spain | Taken on 1 | scene 1
+c003 | real | KLM Boeing 747-200 PH-BUF (7491686916).jpg | KLM Boeing 747-206B (PH-BUF) named The Rhine. This aircraft would be destroyed in March 1977 in the Tenerife disaster.(C | Before 27  | scene 2
+c004 | real | Airporttower(Cran Canaria) - panoramio.jpg | Airport tower (Gran Canaria) | Taken on 1 | scene 3
+c005 | real | At Tenerife 2023 1753 - Binter Canarias aircraft (EC-MPI) at Tenerife North Airp | Binter Canarias aircraft (EC-MPI) at Tenerife North Airport | 2023-09-30 | scene 4
+c006 | real | Cathay Pacific Boeing 747-400 and Airbus A340-300 at Hong Kong International Air | An elevated view across a hazy apron at Hong Kong International Airport (HKG) on Chek Lap Kok, photographed on June 24,  | 2012-03-12 | scene 4
+c007 | real | COVID-19- Ramstein ready for refueling (6202325).jpg | AJ Juarez, left, and Justin Graham, 721st Aircraft Maintenance Squadron crew chiefs, refuel a Boeing 747 at Ramstein Air | Taken on 5 | scene 5
+c008 | real | 914th Airman defuels aircraft refueling truck (7805717).jpg | Senior Airman Cody Stoddard, a 914th logistics readiness squadron fuels distribution technician, leans over a fuel tank  | Taken on 1 | scene 5
+c009 | real | Terminal tfn.jpg | Nuevo Edificio Terminal | 25 May 200 | scene 6
+c010 | real | Boeing 747 Jumbo front cockpit windows.jpg | Cockpit window of a Boeing 747-400 of ANA Airline | Taken on 1 | scene 6
+c011 | real | Leah Robson and Bridgette Puljiz in the flight deck of NASA's 747 shuttle carrie | Leah Robson and Bridgette Puljiz of Tehachapi in the flight deck of NASA's modified Boeing 747 space shuttle carrier air | Taken on 2 | scene 6
+c012 | real | Surface Movement Guidance Control System Key airport lighting and markings.png | The SMGCS low visibility taxi plan includes the enhancement of taxiway and runway signs, markings, and lighting, as well | 2017-09-14 | scene 7
+c013 | real | Lufthansa Boeing 747-8i D-ABYT taxiing at San Francisco February 2026 1.jpg | Lufthansa Boeing 747-8i retrojet D-ABYT, having just landed as flight 454 from Frankfurt, taxis to gate at San Francisco | 2026-02-01 | scene 7
+c014 | real | Fog in Tenerife (Unsplash).jpg | View of Roque Cinchado near Roques de García on Tenerife, Spain | 2017-05-10 | scene 8
+c015 | real | U S Marines with MACS-24 work alongside U S Navy during Distributed Aviation Ope | U.S. Marine Corps Sgt. Kiara Tims, left, a native of Florida and an air traffic controller with Marine Air Control Squad | Taken on 1 | scene 9
+c016 | real | Costa Adeje (Tenerife, Spain), Statue "Javier Pérez Ramos" -- 2026 -- 5422.jpg | “Javier Pérez Ramos” Statue (2015) on the promenade, Costa Adeje, Adeje, Tenerife, Spain | Taken on 1 | scene 13
+c017 | real | SAS Boeing 747-B, The instruments are nicely arranged and not at all as complica | S SAS Boeing 747-B, The instruments are nicely arranged and not at all as complicated as they look, according to S/O J.H | 1971 | scene 14
+c018 | real | Tenerife South Airport, Canary Islands, Spain, December 2025.jpg | Tenerife South Airport, Canary Islands, Spain, December 2025 | 2025-12-23 | scene 15
+c019 | real | At Tenerife 2023 1411.jpg | Unidentified Aeoniums on Tenerife, Canary Islands, Spain. | 2023-09-25 | scene 16
+c020 | real | Vickers Viscount 806 ‘EC-DXU’ (25095317865).jpg | c/n 264. Built 1958 as G-AOYO for BEA (British European Airways). Sold in May 1968, she flew for BKS Air Transport which | 2016-01-20 | scene 16
+c021 | real | Het verongelukte KLM-toestel De Rijn, Bestanddeelnr 929-1005 - cropped.jpg | Wreckage on the runway of Los Rodeos after the Tenerife airport disaster of March 27, 1977 | 1977-03-27 | scene 1
+c022 | real | Santa Cruz de Tenerife airport runway, Canary Islands, Spain - panoramio (1).jpg | Santa Cruz de Tenerife airport runway, Canary Islands, Spain | Taken on 1 | scene 1
+c023 | real | KLM Boeing 747-200; PH-BUF@LHR, August 1975.jpg | KLM Boeing 747-200; PH-BUF@LHR, August 1975 45 years ago: "Rijn" was destroyed at Tenerife on March 27, 1977 in a runway | 1975-08 | scene 2
+c024 | real | Vueling Airlines Airbus A320neo EC-NDC at Gran Canaria Airport (GCLP) December 2 | Vueling Airlines Airbus A320neo EC-NDC at Gran Canaria Airport | 2024-12-31 | scene 3
+c025 | real | At Tenerife 2023 1750.jpg | The interior of Tenerife North Airport | 2023-09-30 | scene 4
+c026 | real | Cathay Pacific Airbus A330-300 and British Airways Boeing 747-400 at Hong Kong I | A Cathay Pacific Airbus A330-300 taxiing past a parked British Airways Boeing 747-400 on the Terminal 1 apron at Hong Ko | 2013-06-24 | scene 4
+c027 | real | COVID-19- Ramstein ready for refueling (6202326).jpg | U.S. Air Force Senior Airman Juan Castro, 86th Logistics Readiness Squadron fuels distribution operator, finishes refuel | Taken on 5 | scene 5
+c028 | real | 914th Airman defuels aircraft refueling truck (7805708).jpg | Staff Sgt. Aaron Carr, a fuels journeyman with the 914th Logistics Readiness Squadron from Niagara Falls Air Reserve Sta | Taken on 1 | scene 5
+c029 | real | Lufthansa Boeing 747-200 Cockpit, Sinsheim (Ank Kumar) 01.jpg | Lufthansa Boeing 747-200 Cockpit at Auto and Technik Museum, Sinsheim, Germany | 2015-11-16 | scene 6
+c030 | real | Cathay.b747-400.b-hud.arp.jpg |  | scene 6
+c031 | real | Lufthansa Boeing 747-8i D-ABYT taxiing at San Francisco February 2026 4.jpg | Lufthansa Boeing 747-8i retrojet D-ABYT, having just landed as flight 454 from Frankfurt, taxis to gate at San Francisco | 2026-02-01 | scene 7
+c032 | real | View from Risco Verde towards El Teide, Tenerife, Spain.jpg | Tenerife, Canary Islands, Spain | Taken on 2 | scene 8
+c033 | real | United Airlines Boeing 747-400 takeoff at FRA.jpg | Eine Boeing 747-400 der United Airlines hebt am Flughafen Frankfurt ab | 2017-04-30 | scene 10
+c034 | real | Base Aérea de Torrejón-2.jpg | Airbase in Torrejón de Ardoz, Community of Madrid, Spain. | 31 May 200 | scene 12
+c035 | real | Tenerife Dan-Air Disaster memorial.jpg | Tenerife Air Disaster memorial, Southern Cemetery, Manchester, UK | 2005-01-12 | scene 13
+c036 | real | Cockpit voice recorder of the 2023 Elmina plane crash.jpg | Cockpit voice recorder (CVR) of the 2023 Elmina plane crash, on displayed by the Air Accident Investigation Bureau (AAIB | 2026-09-12 | scene 14
+c037 | real | Ryanair Boeing disembarking at Tenerife South Airport.jpg | Ryanair Boeing disembarking at Tenerife South Airport | 2019-06-16 | scene 15
+c038 | real | At Tenerife 2023 1369.jpg |  | 2023-09-25 | scene 16
+c039 | real | Vickers Viscount 806 ‘EC-DXU’ (24464647474).jpg | c/n 264. Built 1958 as G-AOYO for BEA (British European Airways). Sold in May 1968, she flew for BKS Air Transport which | 2016-01-20 | scene 16
+c040 | real | Santa Cruz de Tenerife airport runway landing system, Canary Islands, Spain - pa | Santa Cruz de Tenerife airport runway landing system, Canary Islands, Spain | Taken on 1 | scene 1
+c041 | real | N736PA Clipper Victor Pan Am Boeing 747-121, London Heathrow.jpg | Delivered in 1970. Photo taken just over three weeks before it was destroyed in a fatal collision with Boeing 747 PH-BUF | 1977-03-05 | scene 2
+c042 | real | Ryanair – Boeing 737 MAX 8-200 (EI-HET) at Gran Canaria Airport (GCLP) December  | Ryanair – Boeing 737 MAX 8-200 (EI-HET) at Gran Canaria Airport (GCLP) December 2024 | 2024-12-31 | scene 3
+c043 | real | At Tenerife 2023 674.jpg | Old terminal at Tenerife North Airport | 2023-03-13 | scene 4
+c044 | real | Cathay Pacific Boeing 747-400 parked at Terminal 1 at Hong Kong International Ai | An elevated view across the Terminal 1 apron at Hong Kong International Airport (HKG) on Chek Lap Kok, photographed on J | 2013-06-24 | scene 4
+c045 | real | COVID-19- Ramstein ready for refueling (6202316).jpg | U.S. Airmen assigned to the 86th Logistics Readiness Squadron and 721st Aircraft Maintenance Squadron refuel a Boeing 74 | Taken on 5 | scene 5
+c046 | real | 198ap - KLM Boeing 747-206B (SUD), PH-BUM@AMS,01.12.2002 - Flickr - Aero Icarus. | 198ap - KLM Boeing 747-206B (SUD); PH-BUM@AMS;01.12.2002 | 2010-12-23 | scene 5
+c047 | real | 914th Airman defuels aircraft refueling truck (7805712).jpg | Staff Sgt. Aaron Carr, a fuels journeyman with the 914th Logistics Readiness Squadron from Niagara Falls Air Reserve Sta | Taken on 1 | scene 5
+c048 | real | Lufthansa Boeing 747-200 Cockpit, Sinsheim (Ank Kumar) 04.jpg | Lufthansa Boeing 747-200 Cockpit at Auto and Technik Museum, Sinsheim, Germany | 2015-11-16 | scene 6
+c049 | real | Lufthansa Boeing 747-8i D-ABYT taxiing at San Francisco February 2026 3.jpg | Lufthansa Boeing 747-8i retrojet D-ABYT, having just landed as flight 454 from Frankfurt, taxis to gate at San Francisco | 2026-02-01 | scene 7
+c050 | real | View from the Roque de Marrubio towards El Teide, Tenerife, Spain.jpg | Tenerife, Canary Islands, Spain | Taken on 2 | scene 8
+c051 | real | Douglas C-133B Cargomaster 59-0527 (8042353565).jpg | Douglas C-133B Cargomaster 59-0527 at Pima Air and Space Museum. From Wikipedia: The Douglas C-133 Cargomaster was a lar | 2012-09-30 | scene 12
+c052 | real | US Air Force delivers helicopter, strengthens NATO, Spain relations (7597122).jp | A C-17 Globemaster III assigned to Dover Air Force Base, Delaware, sits on the flightline during a foreign military sale | Taken on 1 | scene 12
+c053 | real | At Tenerife 2023 1399.jpg |  | 2023-09-25 | scene 13
+c054 | real | N134CG Cockpit Voice recorder.png | The cockpit voice recorder of aircraft N134CG which was recovered from the aeroplane's wreckage. | 2020-01-25 | scene 14
+c055 | real | Aeropuerto de Tenerife Sur.jpg | View of the platform on a busy day. | 2007-08-17 | scene 15
+c056 | real | At Tenerife 2023 1368.jpg |  | 2023-09-25 | scene 16
+c057 | real | Tenerife Memorial, Westminster Memorial Park.jpg | Memorial for the Tenerife airport disaster in Westminster Memorial Park | 2026-05-04 | scene 1
+c058 | real | Vliegtuigmotor van één van de verongelukte jumbojets, Bestanddeelnr 929-1008 (cr | Collectie / Archief : Fotocollectie Anefo Reportage / Serie : Vliegramp Tenerife op 27 maart 1977 Beschrijving : Vliegtu | 1977-03-27 | scene 2
+c059 | real | Air Berlin aircrafts R01.jpg | Two aircrafts of Air Berlin at Gran Canaria Airport, November 2010 | 2010-11-10 | scene 3
+c060 | real | At Tenerife 2026 566 - Musaceae flower.jpg | Musaceae (banana plant) flower at the Palmetum de Santa Cruz de Tenerife, Canary Islands | 2026-03-23 | scene 3
+c061 | real | At Tenerife 2023 676.jpg | Old terminal at Tenerife North Airport | 2023-03-13 | scene 4
+c062 | real | COVID-19- Ramstein ready for refueling (6202319).jpg | U.S. Airmen assigned to the 86th Logistics Readiness Squadron and 721st Aircraft Maintenance Squadron refuel a Boeing 74 | Taken on 5 | scene 5
+c063 | real | Aircraft refueling truck - 01.jpg | Aircraft refueling truck | 2023-07-14 | scene 5
+c064 | real | Lufthansa Boeing 747-200 Cockpit, Sinsheim (Ank Kumar) 02.jpg | Lufthansa Boeing 747-200 Cockpit at Auto and Technik Museum, Sinsheim, Germany | 2015-11-16 | scene 6
+c065 | real | Boeing 747-100 Flight Deck (11735542293).jpg | Boeing 747-100 Flight Deck | Taken on 2 | scene 6
+c066 | real | Lufthansa Boeing 747-8i D-ABYT taxiing at San Francisco February 2026 2.jpg | Lufthansa Boeing 747-8i retrojet D-ABYT, having just landed as flight 454 from Frankfurt, taxis to gate at San Francisco | 2026-02-01 | scene 7
+c067 | real | Mount Etna Volcano Dawn at Paternò Sicilia Italy - Creative Commons by gnuckx (4 | News Etna, the Forge of Hephaestus - Etna, la fucina di Efesto by Francesco Pappalardo. This is an excellent Photography | 2010-07-07 | scene 8
+c068 | real | US Air Force delivers helicopter, strengthens NATO, Spain relations (7597125).jp | A CH-47F Chinook helicopter is unloaded from a C-17 Globemaster III assigned to Dover Air Force Base, Delaware, during a | Taken on 1 | scene 12
+c069 | real | At Tenerife 2023 1390.jpg |  | 2023-09-25 | scene 13
+c070 | real | United Airlines Flight 93 flight data recorder 2.jpg | The flight data recorder found at the scene in Somerset County, Pennsylvania, where Flight 93 crashed | 2001 | scene 14
+c071 | real | Tenerife South Airport. 18-12-2022.jpg | A view across a busy apron at Tenerife South, taken as we taxied out. From near to far the aircraft seen here are:- Airb | 2022-12-18 | scene 15
+c072 | real | At Tenerife 2023 1685.jpg |  | 2023-09-25 | scene 16
+c073 | real | TenerifeMemorial.JPG | Tenerife Memorial | 9 February | scene 1
+c074 | real | Vliegtuigmotor van één van de verongelukte jumbojets, Bestanddeelnr 929-1008.jpg | Collectie / Archief : Fotocollectie Anefo Reportage / Serie : Vliegramp Tenerife op 27 maart 1977 Beschrijving : Vliegtu | 1977-03-27 | scene 2
+c075 | real | 737-800 D-AHFD - Flughafen Gran Canaria.jpg | 737-800 D-AHFD - Flughafen Gran Canaria | 2007-12-31 | scene 3
+c076 | real | At La Palma 2023 097 - Salinas de Fuencaliente.jpg | Salinas de Fuencaliente salt extraction pans with the old and new Fuencaliente lighthouses in background, La Palma, Cana | 2023-10-01 | scene 3
+c077 | real | At Tenerife 2023 1752.jpg | Binter Open Corsa and ATR 72 at Tenerife North Airport | 2023-09-30 | scene 4
+c078 | real | Cathay Pacific Boeing 747-400 at Stand S101, Hong Kong International Airport.jpg | A three-quarter port view of a Cathay Pacific Boeing 747-400 parked at Stand S101 on the misty apron of Hong Kong Intern | 2012-03-11 | scene 4
+c079 | real | COVID-19- Ramstein ready for refueling (6202323).jpg | U.S. Air Force Senior Airman Juan Castro, 86th Logistics Readiness Squadron fuels distribution operator, refuels a Boein | Taken on 5 | scene 5
+c080 | real | Aircraft refueling truck - 02.jpg | Aircraft refueling truck | 2023-07-14 | scene 5
+c081 | real | Lufthansa Boeing 747-200 Cockpit, Sinsheim (Ank Kumar) 03.jpg | Lufthansa Boeing 747-200 Cockpit at Auto and Technik Museum, Sinsheim, Germany | 2015-11-16 | scene 6
+c082 | real | Boeing 747-100 Flight Deck (11735285715).jpg | Boeing 747-100 Flight Deck | Taken on 2 | scene 6
+c083 | real | China Airlines Cargo Boeing 747-400F B-18720 at Taoyuan February 2026 1.jpg | China Airlines Cargo Boeing 747-400F B-18720, operating flight 6651 to Bangkok, taxis for departure at Taiwan Taoyuan In | 2026-02-04 | scene 7
+c084 | real | Volcano Etna-Sicily-Italy - Creative Commons by gnuckx (3492495940).jpg | News Etna, the Forge of Hephaestus - Etna, la fucina di Efesto by Francesco Pappalardo. This is an excellent Photography | 2008-10-27 | scene 8
+c085 | real | NASA's Boeing 747 SCA with the Space Shuttle Endeavour on top climbs out after t | NASA's modified Boeing 747 Shuttle Carrier Aircraft with the Space Shuttle Endeavour on top climbs out after takeoff fro | Taken on 8 | scene 10
+c086 | real | US Air Force delivers helicopter, strengthens NATO, Spain relations (7597126).jp | A member of the Spanish army holds straps to unload a CH-47F Chinook helicopter from a C-17 Globemaster III assigned to  | Taken on 1 | scene 12
+c087 | real | At Tenerife 2023 1391.jpg |  | 2023-09-25 | scene 13
+c088 | real | Cockpit voice recorder (CVR) from the crash of the January 31, 2025 Learjet 55 ( | Cockpit voice recorder (CVR) of the Learjet 55 that crashed on Jan. 31 in Philadelphia. | 2025-02-02 | scene 14
+c089 | real | United Airlines Flight 93 flight data recorder.jpg | The flight data recorder found at the scene in Somerset County, Pennsylvania, where Flight 93 crashed | 2001 | scene 14
+c090 | real | Tenerife Sur Binter Canarias ATR62-700 EC-NJK 01.jpg | Binter Canarias ATR 72-600 (s/n 1635) EC-NJK op Tenerife Sur.Airport. | 2023-04-08 | scene 15
+c091 | real | At Tenerife 2023 1393.jpg |  | 2023-09-25 | scene 16
+c092 | real | Tenerife-airport-disaster-impact-still.png | Die an der Flugzeugkatastrophe von Teneriffa beteiligten Boeing 747 nur Momente vor dem Zusammenstoß. | 2017-03-31 | scene 1
+c093 | real | Leaving Gran Canaria by plane 2005-01-12 07.jpg | Indulás Gran Canaria repülőteréről | 2005-01-12 | scene 3
+c094 | real | At Tenerife 2023 1765.jpg | Guamasa, Tenerife, seen on approach to Tenerife North Airport | 2023-10-07 | scene 4
+c095 | real | Dragonair Airbus A320-232 (B-HSJ) and KLM Boeing 747-400 at Hong Kong Internatio | An elevated view across the Terminal 1 apron at Hong Kong International Airport (HKG) on Chek Lap Kok, photographed on J | 2013-06-24 | scene 4
+c096 | real | COVID-19- Ramstein ready for refueling (6202315).jpg | U.S. Air Force Senior Airman Juan Castro, 86th Logistics Readiness Squadron fuels distribution operator, refuels a Boein | Taken on 5 | scene 5
+c097 | real | Youyang 4000IG aircraft refueler truck of RMAF.jpg | Youyang 4000IG aircraft refueler truck of RMAF | 2026-06-20 | scene 5
+c098 | real | China Airlines Cargo Boeing 747-400F B-18720 at Taoyuan February 2026 2.jpg | China Airlines Cargo Boeing 747-400F B-18720, operating flight 6651 to Bangkok, taxis for departure at Taiwan Taoyuan In | 2026-02-04 | scene 7
+c099 | real | Light through fog - Teide national park (15182097372).jpg | Tenerife, Canary Islands, Spain | 2014-04-22 | scene 8
+c100 | real | Mount Etna Volcano Dawn at Paternò Sicilia Italy - Creative Commons by gnuckx (4 | News Etna, the Forge of Hephaestus - Etna, la fucina di Efesto by Francesco Pappalardo. This is an excellent Photography | 2010-07-07 | scene 8
+c101 | real | US Air Force delivers helicopter, strengthens NATO, Spain relations (7597128).jp | A CH-47F Chinook helicopter is unloaded from a C-17 Globemaster III assigned to Dover Air Force Base, Delaware, during a | Taken on 1 | scene 12
+c102 | real | At Tenerife 2023 1380.jpg |  | 2023-09-25 | scene 13
+c103 | real | Soviet MS-61 Cockpit Voice Recorder.jpg | Picture of a Soviet MS-61 Cockpit Voice Recorder. During the Cold War, the Soviet Union controlled its pilots closely, i | 2017-12-28 | scene 14
+c104 | real | Airport Tenerife Sur 01.jpg | De internationale luchthaven Tenerife Sur. | 2023-04-01 | scene 15
+c105 | real | At Tenerife 2023 1409.jpg |  | 2023-09-25 | scene 16
+c106 | real | Tenerife-airport-disaster-before-impact-german.png | Übersicht aus der Vogelperspektive über den Rollweg der beiden an der Flugzeugkatastrophe von Teneriffa beteiligten Boei | 2017-03-30 | scene 1
+c107 | real | Leaving Gran Canaria by plane 2005-01-12 02.jpg | Indulás Gran Canaria repülőteréről | 2005-01-12 | scene 3
+c108 | real | Map by the US Army Map Service - West - canary islands 400k - txu-pclmaps-oclc-6 | West - 1:400,000 (5.4 MB) - Canary Islands, Series 4121, 1:400,000, U.S. Army Map Service, 1941 | scene 3
+c109 | real | At Tenerife 2023 1766.jpg | Guamasa, Tenerife, seen on approach to Tenerife North Airport | 2023-10-07 | scene 4
+c110 | real | An aerial right side view of an Air Force E-4A Advanced Airborne Command Post (A | The original finding aid described this photograph as: Base: Andrews Air Force Base State: Maryland (MD) Country: United | 1981-01-01 | scene 4
+c111 | real | COVID-19- Ramstein ready for refueling (6202321).jpg | U.S. Air Force Senior Airman Juan Castro, 86th Logistics Readiness Squadron fuels distribution operator, refuels a Boein | Taken on 5 | scene 5
+c112 | real | An airstair with aircraft refueling truck.jpg | An airstair with aircraft refueling truck | 2023-07-14 | scene 5
+c113 | real | Front and Cockpit of a Boeing 747.jpg | A Boeing 747 Airplane on Display at Musée de l'Air et de l'Espace on the Tarmac at Le Bourget Airport in Le Bourget, Fra | 2022-07-16 | scene 6
+c114 | real | JAL Boeing 747-400 flight deck.jpg | JAL 機体整備工場 見学会 | 2011-02-19 | scene 6
+c115 | real | United Parcel Service Boeing 747-400F at Hong Kong International Airport.jpg | A southward profile view of a United Parcel Service (UPS) Boeing 747-400F cargo aircraft taxiing past the red Runway 25L | 2013-06-24 | scene 7
+c116 | real | Ognina Catania Sicilia Italy.jpg | News Etna, the Forge of Hephaestus - Etna, la fucina di Efesto by Francesco Pappalardo. This is an excellent Photography | 2013-11-17 | scene 8
+c117 | real | US Air Force delivers helicopter, strengthens NATO, Spain relations (7597130).jp | A CH-47F Chinook helicopter is unloaded from a C-17 Globemaster III assigned to Dover Air Force Base, Delaware, during a | Taken on 1 | scene 12
+c118 | real | At Tenerife 2023 1383.jpg |  | 2023-09-25 | scene 13
+c119 | real | Investigator Robert Swaim with the flight data recorder (15978107931).jpg | NTSB Investigator Robert Swaim recovers the flight data recorder at the scene of the December 8, 2014 airplane crash in  | Taken on 8 | scene 14
+c120 | real | Tenerife Sur Binter Canarias ATR62-700 EC-NJK 02.jpg | Binter Canarias ATR 72-600 (s/n 1635) EC-NJK op Tenerife Sur.Airport. | 2023-04-08 | scene 15
+c121 | real | At Tenerife 2023 1396.jpg |  | 2023-09-25 | scene 16
+c122 | real | Tenerife-airport-disaster-crashsite-overview-german.png | Übersicht aus der Vogelperspektive über den Rollweg der beiden an der Flugzeugkatastrophe von Teneriffa beteiligten Boei | 2017-03-30 | scene 1
+c123 | real | Leaving Gran Canaria by plane 2005-01-12 04.jpg | Indulás Gran Canaria repülőteréről | 2005-01-12 | scene 3
+c124 | real | Map by the US Army Map Service - East - canary islands 400k - txu-pclmaps-oclc-6 | East - 1:400,000 (4.8 MB) - Canary Islands, Series 4121, 1:400,000, U.S. Army Map Service, 1941 | scene 3
+c125 | real | At Tenerife 2023 1768.jpg | Guamasa, Tenerife, seen on approach to Tenerife North Airport | 2023-10-07 | scene 4
+c126 | real | BTF 25-2 cargo download (8865618).jpg | Pathfinders support the refueling of a Boeing 747 cargo aircraft on RAF Fairford, England, Feb. 10, 2025. Pathfinders ca | Taken on 1 | scene 5
+c127 | real | 914th Airman defuels aircraft refueling truck (7805702).jpg | Master Sgt. Sam Minick, a 914th logistics readiness squadron fuels craftsman, opens a valve to release fuel into a large | Taken on 1 | scene 5
+c128 | real | Boeing 747-400LCF Dreamlifter (N747BC).jpg | Boeing 747-400LCF Dreamlifter (N747BC) taxiing at Paine Field in Everett, Washington. The modified 747-400 is one of fou | 2018-06-29 | scene 7
+c129 | real | Boeing 747-8 Takeoff.JPG | Taken outside Seattle Museum of Flight. | 2011-12-13 | scene 10
+c130 | real | At Tenerife 2023 1394.jpg |  | 2023-09-25 | scene 13
+c131 | real | Den-cvr (50970296378).jpg | WASHINGTON (Feb. 22, 2021) — Kyle Garner an aerospace engineer (recorder specialist) in the NTSB’s Vehicle Recorder Divi | Taken on 2 | scene 14
+c132 | real | Tenerife Sur Binter Canarias ATR62-700 EC-NJK 03.jpg | Binter Canarias ATR 72-600 (s/n 1635) EC-NJK op Tenerife Sur.Airport. | 2023-04-08 | scene 15
+c133 | real | At Tenerife 2023 1374.jpg |  | 2023-09-25 | scene 16
+c134 | real | At Tenerife 2023 1764.jpg | Guamasa, Tenerife, seen on approach to Tenerife North Airport | 2023-10-07 | scene 4
+c135 | real | Airmen participate in joint wet-wing contingency exercise (8365172).jpg | A U.S. Air Force Airman assigned to the 52nd Maintenance Group runs with a fuel hose attached to a R-11 aircraft refueli | Taken on 2 | scene 5
+c136 | real | Boeing 747 Cockpit (37049773794).jpg | Technik Museum Speyer | 2017-08-27 | scene 6
+c137 | real | Lufthansa Boeing 747-8i at San Francisco September 2023.jpg | Lufthansa Boeing 747-8i D-ABYI at San Francisco September 2023. This plane was formerly in a special "Siegerflieger" liv | 2023-09-12 | scene 7
+c138 | real | AirBridgeCargo Boeing 747-8F takeoff at SVO.jpg | AirBridgeCargo Boeing 747-8F takeoff at SVO | 2018-08-17 | scene 10
+c139 | real | US Air Force delivers helicopter, strengthens NATO, Spain relations (7597127).jp | Senior Airman Matthew Warren, 3rd Airlift Squadron loadmaster, secures cargo chains on a C-17 Globemaster III assigned t | Taken on 1 | scene 12
+c140 | real | At Tenerife 2023 1382.jpg |  | 2023-09-25 | scene 13
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 71.9s)
+  0.58  Seventeen oh six Greenwich time,
+  3.54  March twenty seventh, nineteen seventy seven.
+  6.73  A Boeing seven forty seven is racing down a runway on the island of Tenerife
+  12.18  at about a hundred and sixty miles an hour.
+  14.89  Its pilots cannot see more than a few hundred yards ahead.
+  18.66  Somewhere inside the cloud in front of them,
+  21.22  another seven forty seven is still taxiing on the same strip of concrete.
+  26.18  Neither crew can see the other.
+  28.18  The control tower cannot see either of them
+  30.97  because the airport has no ground radar and the fog has swallowed everything.
+  36.18  In the next few seconds,
+  38.10  five hundred and eighty three people will die.
+  40.82  It is still the deadliest accident in the history of aviation,
+  44.88  and almost nothing about it was a mechanical failure.
+  48.66  Both aircraft worked.
+  50.50  Both crews were experienced.
+  52.75  What failed was a chain of small things:
+  55.98  a bomb on another island,
+  58.16  a crowded taxiway,
+  60.07  a fuel stop,
+  61.54  a drifting cloud,
+  63.29  and a handful of radio words that meant one thing to the person who said them
+  68.52  and something else to the person who heard them.
+SCENE 02 (length 79.7s)
+  0.47  The first aircraft is KLM flight four eight zero five,
+  4.93  a charter for Holland International Travel Group,
+  8.03  flying from Amsterdam.
+  9.65  Its captain is Jacob Veldhuyzen van Zanten,
+  13.54  fifty years old,
+  15.06  KLM's chief flight instructor,
+  17.51  with eleven thousand seven hundred flight hours.
+  20.89  His photograph is in KLM's advertising,
+  24.08  including the in-flight magazine on board this very plane.
+  28.02  Beside him sit first officer Klaas Meurs
+  31.13  and flight engineer Willem Schreuder.
+  33.71  Two hundred and thirty four passengers are on board,
+  36.83  most of them Dutch, fifty two of them children.
+  40.12  The second aircraft is Pan Am flight one seven three six,
+  44.78  a charter that left Los Angeles and stopped in New York.
+  48.81  It is carrying three hundred and eighty passengers,
+  52.16  mostly of retirement age,
+  54.14  on their way to a cruise ship called the Golden Odyssey,
+  57.53  for fourteen days on the Mediterranean.
+  60.19  Their captain is Victor Grubs, fifty six,
+  64.24  with more than twenty one thousand hours.
+  67.16  The plane itself has history.
+  69.36  It is Clipper Victor,
+  71.09  the very first seven forty seven,
+  73.55  ever to fly a commercial airline flight,
+  76.45  back in January nineteen seventy.
+SCENE 03 (chapter card: DIVERSION) (length 54.8s)
+  0.58  Neither flight was ever meant to land on Tenerife.
+  4.10  Both were heading to Gran Canaria Airport,
+  6.90  which serves Las Palmas on the neighboring island.
+  9.93  At one fifteen in the afternoon,
+  12.24  a bomb planted by a separatist group, the Canary Islands Independence Movement,
+  17.45  exploded in the terminal at Gran Canaria,
+  20.36  injuring eight people.
+  22.28  Because of the threat of a second bomb,
+  24.68  the authorities closed the airport and sent every incoming flight somewhere else.
+  30.16  The Pan Am crew asked to stay in a holding pattern instead.
+  34.23  They had enough fuel to circle for about two more hours.
+  37.84  They were ordered to divert anyway.
+  40.29  So both jumbo jets turned toward the same small regional airport on Tenerife,
+  45.75  a field called Los Rodeos.
+  48.07  It was a Sunday afternoon,
+  49.99  and an ordinary charter trip had just become an unscheduled stop.
+SCENE 04 (length 52.2s)
+  0.59  Los, Rodeos was not built for this.
+  3.30  It had one runway and one main taxiway running beside it,
+  7.69  joined by four short connecting taxiways.
+  10.81  Now it had to absorb the traffic from Gran, Canaria,
+  14.23  including five large airliners.
+  16.85  The diverted planes took up so much room on the apron
+  20.47  that they had to park on the long taxiway itself,
+  23.66  which meant that taxiway could no longer be used for taxiing.
+  27.42  Any aircraft that wanted to leave would have to roll down the runway itself
+  32.31  to reach the far end,
+  33.90  turn around, and take off.
+  36.14  Pilots call that a back taxi or backtrack.
+  39.49  It is a normal procedure on a quiet day at a small field.
+  43.25  On this day, it meant that departing jumbo jets and the active runway would share the
+  48.44  same piece of concrete at the same time.
+SCENE 05 (length 57.9s)
+  0.47  Then the news came that Gran, Canaria had reopened.
+  4.49  The Pan Am crew was ready to go,
+  7.05  but they could not reach the runway.
+  9.36  The KLM jet and a refueling vehicle were in the way,
+  13.29  and the gap between the two aircraft was just twelve feet,
+  16.90  about three point seven meters,
+  19.07  too little to squeeze a seven forty seven past.
+  22.24  The KLM captain had decided to fill his tanks here at Tenerife
+  26.84  instead of in Las Palmas,
+  28.89  apparently to save time on the next leg home to Amsterdam.
+  33.25  The crew was worried about a limit on their working hours
+  36.47  that Dutch law had only recently tightened.
+  39.34  The refueling took about thirty five minutes.
+  42.49  Investigators would later list what that decision added.
+  46.06  More waiting time while the weather changed.
+  49.13  More than forty five tons of extra weight, which made the takeoff run longer,
+  54.05  and far more fuel to burn if anything went wrong.
+SCENE 06 (chapter card: GROUND DELAY) (length 55.5s)
+  0.47  While the tanks filled, the KLM passengers were brought back out to the plane.
+  5.38  A Dutch family of four had
+  7.16  not returned, and the search for them delayed the flight further.
+  11.15  One passenger made a different choice.
+  13.78  Robina van Lanschot, a tour guide for Holland International,
+  17.95  lived on Tenerife.
+  19.62  Flying on to Gran, Canaria,
+  21.89  only to come back the next day,
+  24.04  seemed pointless, so she stayed behind.
+  27.56  That decision would make her the only person who flew from Amsterdam to Tenerife
+  32.18  on flight four eight oh five,
+  34.09  and survived the day.
+  35.78  Inside the Pan Am cockpit,
+  37.88  the crew had been sitting with the engines ready for a long time,
+  42.18  watching the larger jet block their path.
+  44.95  By late afternoon,
+  46.47  both crews wanted the same thing,
+  48.86  to leave this crowded island airport, and finish their journey,
+  52.90  before anything else went wrong.
+SCENE 07 (length 64.7s)
+  0.46  The tower told KLM to taxi down the entire length of the runway
+  5.21  and make a one hundred eighty degree turn at the end.
+  8.47  Pan Am was told to follow behind it on the same runway,
+  11.75  then leave by the third exit on the left and continue on the parallel taxiway.
+  16.73  The Pan Am crew was not sure whether they had heard first or third,
+  20.72  so they asked again.
+  22.16  The controller answered,
+  23.93  the third one, sir.
+  25.38  One, two, three,
+  27.54  third, third one.
+  29.43  The exits had no signs or markings.
+  32.31  Using a paper diagram, the crew counted the first two as they passed them.
+  36.69  Their own cockpit discussion shows they never saw the third.
+  40.30  And the third exit was a strange one.
+  42.78  It required a turn of one hundred forty eight degrees, then another one hundred
+  47.42  forty eight degree turn at the other end.
+  49.82  A pilots association study later called that second turn
+  54.06  a practical impossibility for a seven forty seven.
+  58.05  The next exit, number four,
+  60.56  needed two gentle thirty five degree turns instead.
+SCENE 08 (chapter card: INTO THE FOG) (length 57.7s)
+  0.51  Los, Rodeos sits at two thousand seventy seven feet,
+  4.58  about six hundred and thirty three meters above the sea.
+  7.95  Clouds that float two thousand feet above the nearby coast
+  11.73  sit right on the ground up here.
+  14.09  Visibility can change from clear to below the legal minimum in moments.
+  18.97  As Pan Am entered the runway,
+  21.36  visibility was roughly sixteen hundred feet, about five hundred meters.
+  26.35  Shortly after they turned onto it,
+  28.48  it fell below three hundred thirty feet, about a hundred meters.
+  32.87  At the far end,
+  34.23  the KLM jet finished its turn in relatively clear air
+  38.16  and lined up on runway thirty.
+  40.47  But the next cloud was only about three thousand feet down the runway,
+  45.10  drifting toward them at around fourteen miles an hour.
+  48.69  Behind that cloud, invisible,
+  51.38  Pan Am was still rolling along the runway,
+  54.22  looking for an exit it would never find.
+SCENE 09 (length 63.1s)
+  0.47  Now the radio calls.
+  2.30  Almost as soon as the KLM jet lined up,
+  5.36  the captain advanced the throttles.
+  7.65  The first officer reminded him
+  9.78  that they did not have their air traffic control clearance yet. No,
+  13.87  I know that, the captain replied.
+  16.17  Go ahead, ask.
+  17.98  The first officer radioed that they were ready for takeoff
+  21.49  and waiting for their clearance.
+  23.78  The tower read back the route the plane should fly after departure
+  27.74  and used the word takeoff in that message.
+  31.14  But it was a route clearance,
+  33.01  not permission to takeoff.
+  35.20  The first officer read it back
+  37.43  and ended with a phrase that is still not certain on the tape.
+  41.65  Either, we are now at takeoff, or, we are now,
+  46.01  uh, taking off.
+  47.86  The captain cut in,
+  49.32  we're going.
+  50.47  The controller,
+  51.66  who could not see the runway,
+  53.62  answered, okay.
+  55.38  Then he added,
+  56.83  stand by for takeoff,
+  58.60  I will call you.
+  59.90  That last sentence never arrived.
+SCENE 10 (chapter card: TAKEOFF ROLL) (length 63.2s)
+  0.61  At the same moment,
+  2.12  the Pan Am crew keyed their own microphone.
+  5.45  They had heard the exchange, and they were alarmed.
+  8.82  We're still taxiing down the runway.
+  11.38  Clipper one seven three thirty six.
+  13.77  Two transmissions on one frequency collided,
+  16.99  and in the KLM cockpit,
+  19.00  they became a shrill three second whistle.
+  21.80  The tower's standby was lost.
+  24.56  So was Pan Am's warning.
+  26.50  Either one,
+  27.61  heard in time, would have stopped the takeoff.
+  30.86  The KLM jet was already rolling.
+  33.49  Then the tower asked Pan Am to report when the runway was clear,
+  37.43  and Pan Am replied that it would.
+  39.73  In the KLM cockpit,
+  41.82  the flight engineer heard that and asked, is he not clear,
+  46.06  that Pan American?
+  47.50  The captain answered firmly,
+  49.43  oh yes.
+  50.54  The takeoff continued.
+  52.30  The engineer,
+  53.49  by the investigator's account,
+  55.42  seemed reassured.
+  56.85  The fog rolled down the runway toward them.
+  59.57  At about the same moment, they rolled into it.
+SCENE 11 (length 69.6s)
+  0.48  On the Pan Am flight deck,
+  2.54  Captain Grubbs saw landing lights in the fog.
+  5.55  There he is,
+  6.90  as the lights kept coming at takeoff speed.
+  9.70  First Officer Robert Bragg shouted,
+  12.11  get off,
+  13.09  get off,
+  14.05  get off.
+  15.22  Grubbs pushed the throttles to full power and turned hard left toward the grass.
+  20.52  In the KLM cockpit,
+  22.40  the crew saw the other jet too late. They were already past the speed at which
+  27.05  they could stop.
+  28.17  The pilots pulled the nose up early,
+  30.30  trying to jump over it,
+  31.76  and dragged the tail along the runway for about seventy two feet.
+  35.69  The KLM jet left the ground less than about three
+  38.58  hundred thirty feet from the Pan Am, at roughly a hundred and sixty miles an hour.
+  43.60  Its nose gear cleared.
+  45.60  Its left engines, lower body, and main landing gear did not.
+  50.80  They tore through the top of the Pan Am jet,
+  53.71  just above the wing.
+  55.33  The KLM plane stayed in the air for a moment,
+  59.12  stalled,
+  60.05  hit the runway about five hundred feet farther on,
+  63.84  and slid another thousand feet as its full load of fuel exploded.
+SCENE 12 (chapter card: AFTERMATH) (length 67s)
+  0.46  Everyone on board the KLM jet,
+  3.15  two hundred and forty eight people, died.
+  6.07  On the Pan Am jet,
+  7.65  the survivors were all in the front section.
+  10.50  Many climbed out through holes in the fuselage onto the left wing,
+  14.55  the side away from the impact.
+  16.72  Its engines were still running.
+  18.81  The roof of the cockpit,
+  20.49  where the shutoff switches were,
+  22.37  had been torn away.
+  24.13  Then the people on the wing waited.
+  26.70  Help did not come quickly,
+  28.79  because the firefighters did not know there were two aircraft.
+  32.72  In the fog and smoke,
+  34.57  they were working on the KLM wreck, hundreds of yards away.
+  38.80  In the end,
+  40.00  most survivors jumped from the wing to the ground.
+  43.52  Seventy people came out of the Pan Am plane alive,
+  46.93  and nine of them later died of their injuries.
+  49.92  Sixty one survived,
+  51.61  among them all three Pan Am pilots.
+  54.31  The airport closed.
+  55.92  The first investigators arrived the next day,
+  58.64  by a three hour boat ride from Las Palmas.
+  61.60  A United States Air Force C one thirty later flew the injured out.
+SCENE 13 (length 60.2s)
+  0.50  Five hundred and eighty three people died at Los, Rodeos.
+  4.28  Behind that number are families on both sides of the Atlantic.
+  8.26  Many of the Pan, Am passengers came from California.
+  11.50  In nineteen seventy seven, a cross in Rancho Bernardo,
+  15.30  San Diego, was dedicated to nineteen people from that one area.
+  20.01  The Dutch victims of the KLM flight,
+  22.88  have a national memorial and final resting place in Amsterdam,
+  27.58  at Westgaarde cemetery.
+  29.58  There is another memorial in Westminster, California.
+  32.86  For thirty years,
+  34.29  the two communities grieved apart.
+  36.65  In two thousand seven, on the thirtieth anniversary,
+  40.39  Dutch and American relatives
+  42.62  and the people of Tenerife who had helped on that day,
+  45.94  came together for the first time,
+  48.18  and an international memorial was unveiled on the hill of Mesa, Mota.
+  52.57  A spiral staircase reaching up toward the sky,
+  56.08  designed by the Dutch sculptor, Rudi van der Wint.
+SCENE 14 (chapter card: FINDINGS) (length 69.5s)
+  0.58  Spains accident investigation commission led the inquiry
+  4.42  with about seventy people involved,
+  6.66  including representatives from the United States, the Netherlands,
+  10.59  and both airlines.
+  12.14  Their finding was direct:
+  14.18  the fundamental cause was that the KLM captain
+  17.52  attempted to take off without clearance,
+  20.26  most likely because he wanted to leave quickly
+  22.92  within the new duty time limits and before the weather got worse.
+  27.12  The other major factors were the sudden fog and the radio interference.
+  32.26  Contributing factors were the non standard phrases
+  35.95  "we're at takeoff"from the cockpit and
+  39.21  "OK"from the tower,
+  41.34  Pan Am not leaving at the third exit,
+  43.99  and an airport overloaded by diverted traffic.
+  47.49  The Dutch authorities pushed back.
+  50.26  They accepted that the captain had taken off prematurely
+  53.94  but argued for a mutual misunderstanding,
+  56.82  an ambiguous clearance from the tower, and the limits of radio itself.
+  61.78  In the end,
+  63.06  KLM accepted responsibility
+  65.53  and compensated the families of all the victims.
+SCENE 15 (length 73.4s)
+  0.47  Tenerife was one of the first investigations to study human
+  4.66  factors in the cockpit.
+  6.39  The first officer had challenged the captain once,
+  9.70  when the throttles first went forward, but not the second time.
+  13.56  The flight engineer asked his question,
+  16.24  then accepted the answer.
+  18.00  They were speaking to the airline's most respected pilot.
+  21.49  What followed changed flying everywhere.
+  24.47  Report finding one,
+  26.26  standard phrases,
+  27.71  and a greater emphasis on English as a common working language.
+  32.34  Finding two,
+  33.64  okay, is no longer an answer.
+  36.59  Key instructions must be read back.
+  39.22  Finding three,
+  40.50  the word takeoff is now used only to give
+  44.10  or cancel the actual takeoff clearance.
+  47.02  Before that,
+  48.08  pilots and controllers say departure.
+  51.39  Finding four, in the cockpit, rank matters less than the team.
+  56.26  Junior pilots are expected to speak up, and captains are expected to listen.
+  61.31  That idea grew into crew resource management,
+  64.74  and by the nineteen nineties, the American aviation regulator
+  68.91  made that training mandatory for all major airlines.
+SCENE 16 (length 41s)
+  0.47  Tenerife changed too.
+  2.34  A new airport opened in the south of the island in nineteen seventy eight
+  6.74  and took most of the international tourist flights.
+  9.87  Los Rodeos became Tenerife North
+  12.80  and Spain installed the ground radar it never had on that Sunday.
+  16.87  Every day all over the world a pilot says
+  20.71  ready for departure instead of ready for takeoff
+  24.42  and a controller waits for a full readback instead of an OK.
+  28.97  Most of them have never heard of flight four eight oh five or Clipper Victor.
+  33.49  They follow those rules anyway because of a runway in the clouds where two
+  38.24  crews could not see each other.
