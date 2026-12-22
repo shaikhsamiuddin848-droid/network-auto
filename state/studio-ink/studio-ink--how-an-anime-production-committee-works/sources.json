@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Anime",
+  "url": "https://en.wikipedia.org/wiki/Anime",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "GoHands",
+  "url": "https://en.wikipedia.org/wiki/GoHands",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Akira (1988 film)",
+  "url": "https://en.wikipedia.org/wiki/Akira_(1988_film)",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "The History of Anime and Manga",
+  "url": "http://novaonline.nvcc.edu/eli/evans/his135/Events/Anime62/Anime62.html",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "How a demon-slaying film is drawing Japan back to the cinemas",
+  "url": "https://www.bbc.com/news/world-asia-54730487",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Anime: How Japanese animation has taken the West by storm",
+  "url": "https://www.bbc.com/news/entertainment-arts-60865649",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Manga-nifique! How France became obsessed with Japanese anime",
+  "url": "https://www.theguardian.com/film/2023/mar/29/france-manga-anime-murakami-macron",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "ERIC - EJ1142396 - The Use of Anime in Teaching Japanese as a Foreign Language, Malaysian Online Journal of Educational Technology, 2017",
+  "url": "https://eric.ed.gov/?id=EJ1142396",
+  "file": "web-8.md"
+ }
+]
