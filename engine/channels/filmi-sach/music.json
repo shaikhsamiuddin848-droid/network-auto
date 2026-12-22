@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/filmi-sach/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "SCP-x6x (Hopes)",
+   "file": "SCP-x6x.mp3",
+   "slug": "scpx6xhopes",
+   "feel": "Dark, Mysterious, Somber",
+   "length": "00:03:30"
+  },
+  {
+   "role": "lift",
+   "title": "Truth in the Stones",
+   "file": "Truth in the Stones.mp3",
+   "slug": "truthinthestones",
+   "feel": "Calming, Grooving, Mystical",
+   "length": "00:06:13"
+  },
+  {
+   "role": "tension",
+   "title": "Dub Eastern",
+   "file": "Dub Eastern.mp3",
+   "slug": "dubeastern",
+   "feel": "Calming, Dark, Grooving, Mystical, Relaxed",
+   "length": "00:03:53"
+  },
+  {
+   "role": "low",
+   "title": "Shadowlands 7 - Codex",
+   "file": "Shadowlands 7 - Codex.mp3",
+   "slug": "shadowlands7codex",
+   "feel": "Eerie, Intense, Unnerving",
+   "length": "00:03:32"
+  }
+ ]
+}

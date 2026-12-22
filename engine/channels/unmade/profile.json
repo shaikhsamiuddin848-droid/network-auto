@@ -1,0 +1,129 @@
+{
+  "id": "unmade",
+  "displayName": "Unmade",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 16,
+  "wave": "W3",
+  "engine": "E1 Doc-VO",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "M1 Movies: behind the film",
+  "angle": "Cancelled / lost / never-made films",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Unmade: Cancelled / lost / never-made films. Faceless, voiceover only (no AI avatar or presenter). Format \"SCRIPT PAGES\": told through typed script + own storyboard sketches; 'what it would have cost' card.",
+  "minMinutes": 12,
+  "targetMinutes": [
+    12,
+    16
+  ],
+  "script": {
+    "wordsRange": [
+      1656,
+      2448
+    ],
+    "wordsTarget": 2052,
+    "scenes": [
+      12,
+      20
+    ],
+    "renders": [
+      20,
+      45
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_uEXIdxQlplZlIcgxoZhe",
+    "name": "AN - Deep, Encouraging, Serious",
+    "speed": 1,
+    "wpm": 150,
+    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/unmade",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "ambient wonder",
+      "low mystery",
+      "slow cinematic"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "SCRIPT PAGES",
+    "spine": "told through typed script + own storyboard sketches; 'what it would have cost' card",
+    "chapterWord": "PAGE",
+    "chapterStyle": "tab",
+    "signature": [
+      {
+        "kind": "card",
+        "labels": [
+          "SCRIPT PAGE"
+        ]
+      },
+      {
+        "kind": "num",
+        "labels": [
+          "WHAT IT WOULD HAVE COST"
+        ]
+      },
+      {
+        "kind": "stamp",
+        "labels": [
+          "CANCELLED"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      5,
+      7
+    ],
+    "realMin": 33,
+    "feel": "told through typed script + own storyboard sketches; 'what it would have cost' card"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Libre Baskerville (#1b1a17 with one word in #b5312a), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/unmade",
+  "outputDir": "output/unmade",
+  "publish": {
+    "tags": [
+      "Unmade"
+    ],
+    "hashtags": [
+      "#Unmade"
+    ],
+    "footer": "Unmade: Cancelled / lost / never-made films.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#efe9dc",
+      "surface": "#e2d9c6",
+      "text": "#1b1a17",
+      "muted": "#6d665a",
+      "accent": "#b5312a",
+      "accent2": "#2c4a7a"
+    },
+    "fonts": {
+      "title": "Libre Baskerville",
+      "text": "Cutive Mono",
+      "data": "Cutive Mono"
+    },
+    "mark": "Unmade",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

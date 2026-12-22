@@ -1,0 +1,123 @@
+{
+  "id": "ueberleben",
+  "displayName": "Ueberleben",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 35,
+  "wave": "W2",
+  "engine": "E2 Survival-Recon",
+  "lang": "DE",
+  "language": "German — standard German (Hochdeutsch), clear sentences; kilometres and metres; numbers as they are read aloud.",
+  "audience": "Germany, Austria, Switzerland",
+  "niche": "D1 Survival: new languages",
+  "angle": "Alps / North Sea / WWII escapes",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Ueberleben: Alps / North Sea / WWII escapes. Faceless, voiceover only (no AI avatar or presenter). Format \"ENTSCHEIDUNG\": pauses at 3 decisions - 'what would you do?' - then the real choice.",
+  "minMinutes": 15,
+  "targetMinutes": [
+    15,
+    20
+  ],
+  "script": {
+    "wordsRange": [
+      2001,
+      2958
+    ],
+    "wordsTarget": 2480,
+    "scenes": [
+      14,
+      22
+    ],
+    "renders": [
+      30,
+      55
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_KSCfwwaXLQsqVymGuS2M",
+    "name": "Auré Lia - Warm & Calm",
+    "speed": 1,
+    "wpm": 145,
+    "note": "Picked for E2 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 German catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/ueberleben",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "tension",
+      "cold ambient",
+      "hope"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "ENTSCHEIDUNG",
+    "spine": "pauses at 3 decisions - 'what would you do?' - then the real choice",
+    "chapterWord": "TEIL",
+    "chapterStyle": "box",
+    "signature": [
+      {
+        "kind": "checklist",
+        "labels": [
+          "ENTSCHEIDUNG"
+        ]
+      },
+      {
+        "kind": "stamp",
+        "labels": [
+          "WAS WÜRDEST DU TUN?"
+        ]
+      }
+    ],
+    "endLine": "ABONNIEREN",
+    "reconLabel": "KI-REKONSTRUKTION"
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 25,
+    "feel": "pauses at 3 decisions - 'what would you do?' - then the real choice"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Chakra Petch (#eef0ec with one word in #ffcc00), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/ueberleben",
+  "outputDir": "output/ueberleben",
+  "publish": {
+    "tags": [
+      "Ueberleben"
+    ],
+    "hashtags": [
+      "#Ueberleben"
+    ],
+    "footer": "Ueberleben: Alps / North Sea / WWII escapes.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0e1112",
+      "surface": "#1d2326",
+      "text": "#eef0ec",
+      "muted": "#9aa39f",
+      "accent": "#ffcc00",
+      "accent2": "#d7263d"
+    },
+    "fonts": {
+      "title": "Chakra Petch",
+      "text": "Hanken Grotesk",
+      "data": "Ubuntu Sans Mono"
+    },
+    "mark": "Ueberleben",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

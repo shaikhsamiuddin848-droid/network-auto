@@ -1,0 +1,123 @@
+{
+  "id": "garip-dunya",
+  "displayName": "Garip Dunya",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 46,
+  "wave": "W4",
+  "engine": "E1 Doc-VO",
+  "lang": "TR",
+  "language": "Turkish — standard Istanbul Turkish, natural spoken style; kilometres and metres.",
+  "audience": "Turkey first, Turkish speakers in Europe second",
+  "niche": "D4 Strange places: more languages",
+  "angle": "Strange places for Turkey",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Garip Dunya: Strange places for Turkey. Faceless, voiceover only (no AI avatar or presenter). Format \"COMPASS\": needle swings to the next place; bearing + distance from Istanbul.",
+  "minMinutes": 12,
+  "targetMinutes": [
+    12,
+    16
+  ],
+  "script": {
+    "wordsRange": [
+      1656,
+      2448
+    ],
+    "wordsTarget": 2052,
+    "scenes": [
+      12,
+      20
+    ],
+    "renders": [
+      20,
+      45
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_XoPigySk4as5cKgN6BJg",
+    "name": "Ahmet Esen - Warm, Calm",
+    "speed": 1,
+    "wpm": 150,
+    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Turkish catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/garip-dunya",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "ambient wonder",
+      "low mystery",
+      "slow cinematic"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "COMPASS",
+    "spine": "needle swings to the next place; bearing + distance from Istanbul",
+    "chapterWord": "YÖN",
+    "chapterStyle": "plate",
+    "signature": [
+      {
+        "kind": "card",
+        "labels": [
+          "İSTANBUL'DAN UZAKLIK"
+        ]
+      },
+      {
+        "kind": "counter",
+        "labels": [
+          "KM"
+        ]
+      }
+    ],
+    "endLine": "ABONE OL",
+    "reconLabel": "YAPAY ZEKÂ CANLANDIRMA"
+  },
+  "look": {
+    "shotSeconds": [
+      5,
+      7
+    ],
+    "realMin": 33,
+    "feel": "needle swings to the next place; bearing + distance from Istanbul"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Sora (#eef6fb with one word in #ffb400), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/garip-dunya",
+  "outputDir": "output/garip-dunya",
+  "publish": {
+    "tags": [
+      "Garip Dunya"
+    ],
+    "hashtags": [
+      "#GaripDunya"
+    ],
+    "footer": "Garip Dunya: Strange places for Turkey.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0e1a24",
+      "surface": "#1b3142",
+      "text": "#eef6fb",
+      "muted": "#94b0c3",
+      "accent": "#ffb400",
+      "accent2": "#e4572e"
+    },
+    "fonts": {
+      "title": "Sora",
+      "text": "Figtree",
+      "data": "Oxygen Mono"
+    },
+    "mark": "Garip Dunya",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

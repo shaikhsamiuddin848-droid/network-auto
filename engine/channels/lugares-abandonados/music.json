@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/lugares-abandonados/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Ignosi",
+   "file": "Ignosi.mp3",
+   "slug": "ignosi",
+   "feel": "Dark, Epic, Intense, Somber, Unnerving",
+   "length": "00:03:04"
+  },
+  {
+   "role": "lift",
+   "title": "Canon in D for Autoharp",
+   "file": "Canon in D for Autoharp.mp3",
+   "slug": "canonindforautoharp",
+   "feel": "Bright, Calming, Relaxed",
+   "length": "00:05:40"
+  },
+  {
+   "role": "tension",
+   "title": "Mystic Force",
+   "file": "Mystic Force.mp3",
+   "slug": "mysticforce",
+   "feel": "Mystical, Eerie, Mysterious, Calming, Dark",
+   "length": "00:03:44"
+  },
+  {
+   "role": "low",
+   "title": "Rising Tide (faster)",
+   "file": "Rising Tide (faster).mp3",
+   "slug": "risingtidefaster",
+   "feel": "Mysterious, Grooving, Driving",
+   "length": "00:04:01"
+  }
+ ]
+}

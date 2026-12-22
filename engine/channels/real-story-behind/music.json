@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/real-story-behind/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Promises to Keep",
+   "file": "Promises to Keep.mp3",
+   "slug": "promisestokeep",
+   "feel": "Calming, Somber, Uplifting",
+   "length": "00:05:04"
+  },
+  {
+   "role": "lift",
+   "title": "Prelude in C (BWV 846)",
+   "file": "Prelude in C - BWV 846.mp3",
+   "slug": "preludeincbwv846",
+   "feel": "Calming",
+   "length": "00:02:59"
+  },
+  {
+   "role": "tension",
+   "title": "Hotrock",
+   "file": "Hotrock.mp3",
+   "slug": "hotrock",
+   "feel": "Intense, Driving, Aggressive",
+   "length": "00:03:25"
+  },
+  {
+   "role": "low",
+   "title": "Comfortable Mystery",
+   "file": "Comfortable Mystery.mp3",
+   "slug": "comfortablemystery",
+   "feel": "Relaxed, Eerie, Mystical, Calming",
+   "length": "00:03:56"
+  }
+ ]
+}

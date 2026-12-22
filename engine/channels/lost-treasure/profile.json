@@ -1,0 +1,123 @@
+{
+  "id": "lost-treasure",
+  "displayName": "Lost Treasure",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 72,
+  "wave": "W4",
+  "engine": "E1 Doc-VO",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "D10 Mysteries (gap angles)",
+  "angle": "Treasure hunts / shipwreck gold / new finds",
+  "type": "trend+evergreen",
+  "style": "footage",
+  "description": "Lost Treasure: Treasure hunts / shipwreck gold / new finds. Faceless, voiceover only (no AI avatar or presenter). Format \"TREASURE MAP\": parchment map; X moves with clues; 'value today' counter.",
+  "minMinutes": 14,
+  "targetMinutes": [
+    14,
+    18
+  ],
+  "script": {
+    "wordsRange": [
+      1932,
+      2754
+    ],
+    "wordsTarget": 2343,
+    "scenes": [
+      12,
+      20
+    ],
+    "renders": [
+      20,
+      45
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_kjjHZ9Z9xSYogUIuC2Fg",
+    "name": "Ilia - Calm & Articulate Narrator",
+    "speed": 1,
+    "wpm": 150,
+    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/lost-treasure",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "ambient wonder",
+      "low mystery",
+      "slow cinematic"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "TREASURE MAP",
+    "spine": "parchment map; X moves with clues; 'value today' counter",
+    "chapterWord": "CLUE",
+    "chapterStyle": "scroll",
+    "signature": [
+      {
+        "kind": "counter",
+        "labels": [
+          "VALUE TODAY"
+        ]
+      },
+      {
+        "kind": "card",
+        "labels": [
+          "CLUE"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      5,
+      7
+    ],
+    "realMin": 33,
+    "feel": "parchment map; X moves with clues; 'value today' counter"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Pirata One (#fbefd5 with one word in #ffc94a), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "clear news headline with the key fact, ≤ 60 characters, no clickbait words, no ALL CAPS",
+  "projectsDir": "projects/lost-treasure",
+  "outputDir": "output/lost-treasure",
+  "publish": {
+    "tags": [
+      "Lost Treasure"
+    ],
+    "hashtags": [
+      "#LostTreasure"
+    ],
+    "footer": "Lost Treasure: Treasure hunts / shipwreck gold / new finds.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#1b130a",
+      "surface": "#3a2a16",
+      "text": "#fbefd5",
+      "muted": "#d2b98e",
+      "accent": "#ffc94a",
+      "accent2": "#2a9d8f"
+    },
+    "fonts": {
+      "title": "Pirata One",
+      "text": "Merriweather",
+      "data": "PT Mono"
+    },
+    "mark": "Lost Treasure",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

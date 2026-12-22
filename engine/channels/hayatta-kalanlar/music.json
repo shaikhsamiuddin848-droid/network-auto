@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/hayatta-kalanlar/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Wounded",
+   "file": "Wounded.mp3",
+   "slug": "wounded",
+   "feel": "Dark, Somber, Unnerving",
+   "length": "00:03:21"
+  },
+  {
+   "role": "lift",
+   "title": "Mana Two - Part 3",
+   "file": "Mana Two - Part 3.mp3",
+   "slug": "manatwopart3",
+   "feel": "Calming, Relaxed",
+   "length": "00:03:12"
+  },
+  {
+   "role": "tension",
+   "title": "Industrial Cinematic",
+   "file": "Industrial Cinematic.mp3",
+   "slug": "industrialcinematic",
+   "feel": "Driving, Suspenseful",
+   "length": "00:04:04"
+  },
+  {
+   "role": "low",
+   "title": "Cephalopod",
+   "file": "Cephalopod.mp3",
+   "slug": "cephalopod",
+   "feel": "Aggressive, Dark",
+   "length": "00:04:08"
+  }
+ ]
+}

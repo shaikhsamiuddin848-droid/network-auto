@@ -1,0 +1,122 @@
+{
+  "id": "hallyu-desk",
+  "displayName": "Hallyu Desk",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 21,
+  "wave": "W5",
+  "engine": "E8 Fast-News",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "M2 Streaming & Asian entertainment",
+  "angle": "K-drama / K-pop industry news + global charts",
+  "type": "TREND",
+  "style": "footage",
+  "description": "Hallyu Desk: K-drama / K-pop industry news + global charts. Faceless, voiceover only (no AI avatar or presenter). Format \"WEEKLY CHART\": pastel-neon Seoul look; ranking ladder moves up/down.",
+  "minMinutes": 6,
+  "targetMinutes": [
+    6,
+    10
+  ],
+  "script": {
+    "wordsRange": [
+      883,
+      1632
+    ],
+    "wordsTarget": 1258,
+    "scenes": [
+      8,
+      14
+    ],
+    "renders": [
+      10,
+      25
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_21QKA2DLyNFpiT1LGrde",
+    "name": "David - Rich, Clear, Engaging",
+    "speed": 1,
+    "wpm": 160,
+    "note": "Picked for E8 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/hallyu-desk",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "news pulse",
+      "modern electronic"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "WEEKLY CHART",
+    "spine": "pastel-neon Seoul look; ranking ladder moves up/down",
+    "chapterWord": "CHART",
+    "chapterStyle": "tab",
+    "signature": [
+      {
+        "kind": "ladder",
+        "labels": [
+          "THIS WEEK"
+        ]
+      },
+      {
+        "kind": "bars",
+        "labels": [
+          "CHART"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 30,
+    "feel": "pastel-neon Seoul look; ranking ladder moves up/down"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Black Han Sans (#fff4fb with one word in #ff7ac6), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "clear news headline with the key fact, ≤ 60 characters, no clickbait words, no ALL CAPS",
+  "projectsDir": "projects/hallyu-desk",
+  "outputDir": "output/hallyu-desk",
+  "publish": {
+    "tags": [
+      "Hallyu Desk"
+    ],
+    "hashtags": [
+      "#HallyuDesk"
+    ],
+    "footer": "Hallyu Desk: K-drama / K-pop industry news + global charts.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#16121f",
+      "surface": "#251e36",
+      "text": "#fff4fb",
+      "muted": "#b9a8c9",
+      "accent": "#ff7ac6",
+      "accent2": "#7af0ff"
+    },
+    "fonts": {
+      "title": "Black Han Sans",
+      "text": "Gowun Dodum",
+      "data": "Nanum Gothic Coding"
+    },
+    "mark": "Hallyu Desk",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

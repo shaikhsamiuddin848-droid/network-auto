@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/terra-estranha/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Aftermath",
+   "file": "Aftermath.mp3",
+   "slug": "aftermath",
+   "feel": "Dark, Eerie, Mysterious",
+   "length": "00:03:13"
+  },
+  {
+   "role": "lift",
+   "title": "Night of the Owl",
+   "file": "Night of the Owl.mp3",
+   "slug": "nightoftheowl",
+   "feel": "Dark, Mystical",
+   "length": "00:03:53"
+  },
+  {
+   "role": "tension",
+   "title": "This House",
+   "file": "This House.mp3",
+   "slug": "thishouse",
+   "feel": "Dark, Eerie, Unnerving",
+   "length": "00:04:29"
+  },
+  {
+   "role": "low",
+   "title": "Just As Soon",
+   "file": "Just As Soon.mp3",
+   "slug": "justassoon",
+   "feel": "Dark, Somber, Calming",
+   "length": "00:03:48"
+  }
+ ]
+}

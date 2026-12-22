@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/vanished/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Orion 300XB",
+   "file": "Orion 300XB.mp3",
+   "slug": "orion300xb",
+   "feel": "Calming, Eerie, Mysterious, Mystical",
+   "length": "00:03:43"
+  },
+  {
+   "role": "lift",
+   "title": "Past Sadness",
+   "file": "Past Sadness.mp3",
+   "slug": "pastsadness",
+   "feel": "Calming, Grooving, Relaxed",
+   "length": "00:03:33"
+  },
+  {
+   "role": "tension",
+   "title": "Thunderhead",
+   "file": "Thunderhead.mp3",
+   "slug": "thunderhead",
+   "feel": "Dark, Mystical",
+   "length": "00:02:55"
+  },
+  {
+   "role": "low",
+   "title": "Egmont Overture",
+   "file": "Egmont Overture.mp3",
+   "slug": "egmontoverture",
+   "feel": "Dark, Epic, Intense, Mysterious, Somber, Uplifting",
+   "length": "00:09:06"
+  }
+ ]
+}

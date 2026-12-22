@@ -1,0 +1,110 @@
+{
+  "id": "sleepy-cosmos",
+  "displayName": "Sleepy Cosmos",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 85,
+  "wave": "W3",
+  "engine": "E7 Sleep",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "D13 Sleep & calm long-form",
+  "angle": "Calm space for sleep",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Sleepy Cosmos: Calm space for sleep. Faceless, voiceover only (no AI avatar or presenter). Format \"Slow drift Sun to the edge; star-field only; no text\": Slow drift Sun to the edge; star-field only; no text.",
+  "minMinutes": 120,
+  "targetMinutes": [
+    120,
+    180
+  ],
+  "script": {
+    "wordsRange": [
+      12420,
+      20700
+    ],
+    "wordsTarget": 16560,
+    "scenes": [
+      24,
+      60
+    ],
+    "renders": [
+      30,
+      70
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_gKHZxDRVzJdcdL4N2Gu0",
+    "name": "Kru Mike - Calm Canadian Narrator",
+    "speed": 0.88,
+    "wpm": 115,
+    "note": "Picked for E7 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/sleepy-cosmos",
+    "dbUnderVoice": -16,
+    "crossfade": 4,
+    "moods": [
+      "sleep ambient",
+      "soft piano",
+      "drone"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "Slow drift Sun to the edge; star-field only; no text",
+    "spine": "Slow drift Sun to the edge; star-field only; no text",
+    "chapterWord": "",
+    "chapterStyle": "rules",
+    "signature": [],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      18,
+      40
+    ],
+    "realMin": 30,
+    "feel": "Slow drift Sun to the edge; star-field only; no text"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Tenor Sans (#dfe6ff with one word in #a5b4fc), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/sleepy-cosmos",
+  "outputDir": "output/sleepy-cosmos",
+  "publish": {
+    "tags": [
+      "Sleepy Cosmos"
+    ],
+    "hashtags": [
+      "#SleepyCosmos"
+    ],
+    "footer": "Sleepy Cosmos: Calm space for sleep.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#02030a",
+      "surface": "#0a0d1f",
+      "text": "#dfe6ff",
+      "muted": "#7d88b5",
+      "accent": "#a5b4fc",
+      "accent2": "#fcd34d"
+    },
+    "fonts": {
+      "title": "Tenor Sans",
+      "text": "Quattrocento Sans",
+      "data": "Fira Mono"
+    },
+    "mark": "Sleepy Cosmos",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

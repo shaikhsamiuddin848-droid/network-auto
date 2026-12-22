@@ -1,0 +1,123 @@
+{
+  "id": "bachke-aaye",
+  "displayName": "Bachke Aaye",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 37,
+  "wave": "W2",
+  "engine": "E2 Survival-Recon",
+  "lang": "HI",
+  "language": "Hindi — Hindi in Devanagari, everyday spoken Hindustani (not Sanskritised); common English words may stay; kilometres and metres; rupee amounts in lakh/crore.",
+  "audience": "India first, Hindi speakers worldwide second",
+  "niche": "D2 Survival: Asian languages",
+  "angle": "Indian + world survival stories",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Bachke Aaye: Indian + world survival stories. Faceless, voiceover only (no AI avatar or presenter). Format \"AKHBAAR\": told through day-by-day newspaper front pages.",
+  "minMinutes": 15,
+  "targetMinutes": [
+    15,
+    20
+  ],
+  "script": {
+    "wordsRange": [
+      2001,
+      2958
+    ],
+    "wordsTarget": 2480,
+    "scenes": [
+      14,
+      22
+    ],
+    "renders": [
+      30,
+      55
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_M3Bm3Dh38u6AnJuEOcXR",
+    "name": "Adwani Pradeep - Versatile",
+    "speed": 1,
+    "wpm": 145,
+    "note": "Picked for E2 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Hindi catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/bachke-aaye",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "tension",
+      "cold ambient",
+      "hope"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "AKHBAAR",
+    "spine": "told through day-by-day newspaper front pages",
+    "chapterWord": "दिन",
+    "chapterStyle": "rules",
+    "signature": [
+      {
+        "kind": "card",
+        "labels": [
+          "अख़बार"
+        ]
+      },
+      {
+        "kind": "counter",
+        "labels": [
+          "दिन"
+        ]
+      }
+    ],
+    "endLine": "सब्सक्राइब करें",
+    "reconLabel": "AI पुनर्निर्माण"
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 25,
+    "feel": "told through day-by-day newspaper front pages"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Tiro Devanagari Hindi (#171512 with one word in #b80c09), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/bachke-aaye",
+  "outputDir": "output/bachke-aaye",
+  "publish": {
+    "tags": [
+      "Bachke Aaye"
+    ],
+    "hashtags": [
+      "#BachkeAaye"
+    ],
+    "footer": "Bachke Aaye: Indian + world survival stories.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#ece6d6",
+      "surface": "#d9cfb8",
+      "text": "#171512",
+      "muted": "#5a5346",
+      "accent": "#b80c09",
+      "accent2": "#0b4f6c"
+    },
+    "fonts": {
+      "title": "Tiro Devanagari Hindi",
+      "text": "Mukta",
+      "data": "Inconsolata"
+    },
+    "mark": "Bachke Aaye",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

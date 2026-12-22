@@ -1,0 +1,73 @@
+{
+ "slug": "black-box--tenerife-1977",
+ "channel": "black-box",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T14:35:35.114Z",
+   "at": "2026-12-22T14:43:18.997Z",
+   "result": {
+    "sources": 8,
+    "facts": true
+   },
+   "seconds": 464
+  },
+  "script": {
+   "status": "done",
+   "note": "written by Claude from the sources",
+   "at": "2026-12-22T14:45:13.266Z"
+  },
+  "factcheck": {
+   "status": "done",
+   "note": "Claude: 2433 words, 16 scenes",
+   "request": null,
+   "error": null,
+   "at": "2026-12-22T14:45:13.271Z"
+  },
+  "approve_script": {
+   "status": "waiting",
+   "at": "2026-12-22T14:45:13.276Z"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [
+  {
+   "at": "2026-12-22T14:45:13.266Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-22T14:45:13.271Z",
+   "stage": "factcheck",
+   "note": "Claude: 2433 words, 16 scenes"
+  }
+ ],
+ "updated": "2026-12-22T14:45:13.276Z"
+}

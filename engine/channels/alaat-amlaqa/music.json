@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/alaat-amlaqa/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Habanera",
+   "file": "Habanera.mp3",
+   "slug": "habanera",
+   "feel": "Bright, Epic",
+   "length": "00:04:08"
+  },
+  {
+   "role": "lift",
+   "title": "Overture",
+   "file": "Overture.mp3",
+   "slug": "overture",
+   "feel": "Uplifting, Mysterious, Dark",
+   "length": "00:03:44"
+  },
+  {
+   "role": "tension",
+   "title": "Adventures in Adventureland",
+   "file": "Adventures in Adventureland.mp3",
+   "slug": "adventuresinadventureland",
+   "feel": "Action, Bright, Grooving",
+   "length": "00:04:21"
+  },
+  {
+   "role": "low",
+   "title": "SCP-x4x (Mind Leech)",
+   "file": "SCP-x4x.mp3",
+   "slug": "scpx4xmindleech",
+   "feel": "Dark, Eerie, Unnerving",
+   "length": "00:05:36"
+  }
+ ]
+}

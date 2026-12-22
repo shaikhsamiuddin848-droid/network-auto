@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/rahasya-files/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Gypsy Shoegazer",
+   "file": "Gypsy Shoegazer.mp3",
+   "slug": "gypsyshoegazer",
+   "feel": "Calming, Dark, Eerie, Somber",
+   "length": "00:04:20"
+  },
+  {
+   "role": "lift",
+   "title": "The Snow Queen",
+   "file": "The Snow Queen.mp3",
+   "slug": "thesnowqueen",
+   "feel": "Mysterious, Mystical",
+   "length": "00:03:40"
+  },
+  {
+   "role": "tension",
+   "title": "Ibn Al-Noor",
+   "file": "Ibn Al-Noor.mp3",
+   "slug": "ibnalnoor",
+   "feel": "Action, Eerie, Suspenseful",
+   "length": "00:03:38"
+  },
+  {
+   "role": "low",
+   "title": "With a Creation",
+   "file": "With a Creation.mp3",
+   "slug": "withacreation",
+   "feel": "Dark, Eerie, Mystical, Unnerving",
+   "length": "00:05:15"
+  }
+ ]
+}

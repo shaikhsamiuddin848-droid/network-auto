@@ -1,0 +1,123 @@
+{
+  "id": "terre-etrange",
+  "displayName": "Terre Etrange",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 47,
+  "wave": "W5",
+  "engine": "E1 Doc-VO",
+  "lang": "FR",
+  "language": "French — standard French (France), clear spoken style; kilometres and metres.",
+  "audience": "France, Belgium, Switzerland, Québec, francophone Africa",
+  "niche": "D4 Strange places: more languages",
+  "angle": "Strange places for French speakers",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Terre Etrange: Strange places for French speakers. Faceless, voiceover only (no AI avatar or presenter). Format \"CARNET\": watercolour sketchbook pages paint themselves.",
+  "minMinutes": 12,
+  "targetMinutes": [
+    12,
+    16
+  ],
+  "script": {
+    "wordsRange": [
+      1656,
+      2448
+    ],
+    "wordsTarget": 2052,
+    "scenes": [
+      12,
+      20
+    ],
+    "renders": [
+      20,
+      45
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_DZeU95FfxvXu8aNMqcMZ",
+    "name": "Aude - Educational narration",
+    "speed": 1,
+    "wpm": 150,
+    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 French catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/terre-etrange",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "ambient wonder",
+      "low mystery",
+      "slow cinematic"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "CARNET",
+    "spine": "watercolour sketchbook pages paint themselves",
+    "chapterWord": "CARNET",
+    "chapterStyle": "tab",
+    "signature": [
+      {
+        "kind": "card",
+        "labels": [
+          "CARNET"
+        ]
+      },
+      {
+        "kind": "timeline",
+        "labels": [
+          "ÉTAPES"
+        ]
+      }
+    ],
+    "endLine": "ABONNEZ-VOUS",
+    "reconLabel": "RECONSTITUTION IA"
+  },
+  "look": {
+    "shotSeconds": [
+      5,
+      7
+    ],
+    "realMin": 33,
+    "feel": "watercolour sketchbook pages paint themselves"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Amatic SC (#26221c with one word in #3a7ca5), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/terre-etrange",
+  "outputDir": "output/terre-etrange",
+  "publish": {
+    "tags": [
+      "Terre Etrange"
+    ],
+    "hashtags": [
+      "#TerreEtrange"
+    ],
+    "footer": "Terre Etrange: Strange places for French speakers.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#f4efe6",
+      "surface": "#e8dccb",
+      "text": "#26221c",
+      "muted": "#6e6457",
+      "accent": "#3a7ca5",
+      "accent2": "#d1495b"
+    },
+    "fonts": {
+      "title": "Amatic SC",
+      "text": "Crimson Pro",
+      "data": "Fira Mono"
+    },
+    "mark": "Terre Etrange",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

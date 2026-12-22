@@ -1,0 +1,123 @@
+{
+  "id": "lollywood-tareekh",
+  "displayName": "Lollywood Tareekh",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 23,
+  "wave": "W2",
+  "engine": "E1 Doc-VO",
+  "lang": "UR",
+  "language": "Urdu — Urdu in Urdu script (never Roman Urdu), simple spoken Pakistani Urdu (not heavy Persian/Arabic vocabulary); common English words (crash, report, engine) may stay in English in Urdu script; numbers in words or digits as they are spoken; dates like ۱۹۴۷ or 1947 read naturally; kilometres and metres.",
+  "audience": "Pakistan first, Urdu speakers worldwide (UK, Gulf, India) second",
+  "niche": "M3 Desi cinema & dramas",
+  "angle": "Pakistani film history (golden era Lahore to today)",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Lollywood Tareekh: Pakistani film history (golden era Lahore to today). Faceless, voiceover only (no AI avatar or presenter). Format \"CINEMA HOARDING\": hand-painted billboard art style; reels as chapter cards.",
+  "minMinutes": 16,
+  "targetMinutes": [
+    16,
+    22
+  ],
+  "script": {
+    "wordsRange": [
+      2208,
+      3366
+    ],
+    "wordsTarget": 2787,
+    "scenes": [
+      12,
+      20
+    ],
+    "renders": [
+      20,
+      45
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_zrZlxsY1nfEVjan39rYm",
+    "name": "Elaaf - Documentary & Narrator",
+    "speed": 1,
+    "wpm": 150,
+    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Urdu catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/lollywood-tareekh",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "ambient wonder",
+      "low mystery",
+      "slow cinematic"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "CINEMA HOARDING",
+    "spine": "hand-painted billboard art style; reels as chapter cards",
+    "chapterWord": "ریل",
+    "chapterStyle": "ticket",
+    "signature": [
+      {
+        "kind": "card",
+        "labels": [
+          "فلم"
+        ]
+      },
+      {
+        "kind": "timeline",
+        "labels": [
+          "سنہری دور"
+        ]
+      }
+    ],
+    "endLine": "سبسکرائب کریں",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      5,
+      7
+    ],
+    "realMin": 33,
+    "feel": "hand-painted billboard art style; reels as chapter cards"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Baloo Bhaijaan 2 (#fff1d6 with one word in #ff4f2e), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/lollywood-tareekh",
+  "outputDir": "output/lollywood-tareekh",
+  "publish": {
+    "tags": [
+      "Lollywood Tareekh"
+    ],
+    "hashtags": [
+      "#LollywoodTareekh"
+    ],
+    "footer": "Lollywood Tareekh: Pakistani film history (golden era Lahore to today).",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#1a0f0a",
+      "surface": "#3a2216",
+      "text": "#fff1d6",
+      "muted": "#d1b48a",
+      "accent": "#ff4f2e",
+      "accent2": "#ffd23f"
+    },
+    "fonts": {
+      "title": "Baloo Bhaijaan 2",
+      "text": "Noto Naskh Arabic",
+      "data": "Sono"
+    },
+    "mark": "Lollywood Tareekh",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

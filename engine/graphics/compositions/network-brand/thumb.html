@@ -1,0 +1,43 @@
+<!doctype html>
+<!-- Network Auto thumbnail (1280x720), one template themed per channel by projects/network-auto/stages/finish.mjs (headless Chrome):
+     thumb.html?img=<file url>&l1=<words>&hl=<accent words>&era=<small tag>&side=left|right&pos=50% 50%&zoom=120%
+       &bg=#hex&text=#hex&acc=#hex&acc2=#hex&ft=<Google font>&dir=ltr|rtl
+     One big picture, 2–4 words in the channel's title font (text colour + one accent line), optional small tag. No arrows, circles, logos. -->
+<html><head><meta charset="UTF-8" />
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1280px; height:720px; overflow:hidden; background:#000; }
+#bg { position:absolute; inset:0; background-size:cover; background-position:50% 50%; filter:saturate(1.12) contrast(1.12) brightness(1.04); }
+#shade, #vig { position:absolute; inset:0; }
+#text { position:absolute; top:0; bottom:0; max-width:760px; display:flex; flex-direction:column; justify-content:center; line-height:1.02; }
+#l1, #hl { font-size:104px; text-shadow:0 4px 24px rgba(0,0,0,.9),0 2px 0 rgba(0,0,0,.6); }
+#era { margin-top:22px; font-family:monospace; font-weight:600; font-size:26px; letter-spacing:.22em; opacity:.9; }
+#rule { width:120px; height:4px; margin:22px 0 0; }
+</style></head>
+<body>
+<div id="bg"></div><div id="shade"></div><div id="vig"></div>
+<div id="text"><div id="l1"></div><div id="hl"></div><div id="rule"></div><div id="era"></div></div>
+<script>
+const q = new URLSearchParams(location.search), $ = (id) => document.getElementById(id);
+const bg = q.get("bg") || "#111111", text = q.get("text") || "#ffffff", acc = q.get("acc") || "#ffcc00", ft = q.get("ft") || "Oswald";
+const link = document.createElement("link"); link.rel = "stylesheet";
+link.href = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(ft).replace(/%20/g, "+")}:wght@400;700;800&display=block`;
+document.head.appendChild(link);
+const rgba = (h, a) => { const n = parseInt(h.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${a})`; };
+document.body.style.background = bg;
+document.documentElement.dir = q.get("dir") || "ltr";
+$("bg").style.backgroundImage = `url("${q.get("img")}")`;
+if (q.get("zoom")) $("bg").style.backgroundSize = q.get("zoom");
+if (q.get("pos")) $("bg").style.backgroundPosition = q.get("pos");
+$("text").style.fontFamily = `'${ft}', sans-serif`; $("text").style.fontWeight = "700";
+$("l1").style.color = text; $("hl").style.color = acc; $("era").style.color = text; $("rule").style.background = acc;
+if (q.get("size")) ["l1", "hl"].forEach((i) => $(i).style.fontSize = q.get("size") + "px");
+$("l1").textContent = q.get("l1") || ""; $("hl").textContent = q.get("hl") || "";
+$("era").textContent = q.get("era") || ""; if (!q.get("era")) $("era").style.display = "none";
+if (q.get("v") === "top") { $("text").style.justifyContent = "flex-start"; $("text").style.paddingTop = "58px"; }
+const side = q.get("side") || "left";
+$("text").style[side] = "64px"; $("text").style.textAlign = side; $("text").style.alignItems = side === "left" ? "flex-start" : "flex-end";
+$("shade").style.background = `linear-gradient(${side === "left" ? 90 : 270}deg,${rgba(bg, .88)},${rgba(bg, .38)} 45%,${rgba(bg, 0)} 72%)`;
+$("vig").style.background = `radial-gradient(ellipse at 55% 50%,rgba(0,0,0,0) 45%,${rgba(bg, .7)} 100%)`;
+</script>
+</body></html>

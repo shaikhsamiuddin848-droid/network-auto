@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/taquilla/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "EDM Detection Mode",
+   "file": "EDM Detection Mode.mp3",
+   "slug": "edmdetectionmode",
+   "feel": "Driving",
+   "length": "00:06:06"
+  },
+  {
+   "role": "lift",
+   "title": "Gymnopedie No. 1",
+   "file": "Gymnopedie No 1.mp3",
+   "slug": "gymnopedieno1",
+   "feel": "Calming, Relaxed, Uplifting",
+   "length": "00:03:07"
+  },
+  {
+   "role": "tension",
+   "title": "The Lift",
+   "file": "The Lift.mp3",
+   "slug": "thelift",
+   "feel": "Driving, Suspenseful",
+   "length": "00:07:47"
+  },
+  {
+   "role": "low",
+   "title": "Gymnopedie No. 2",
+   "file": "Gymnopedie No 2.mp3",
+   "slug": "gymnopedieno2",
+   "feel": "Calming, Relaxed, Uplifting",
+   "length": "00:02:39"
+  }
+ ]
+}

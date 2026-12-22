@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/hallyu-desk/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Griphop",
+   "file": "Griphop.mp3",
+   "slug": "griphop",
+   "feel": "Aggressive, Dark, Driving, Grooving, Intense",
+   "length": "00:03:27"
+  },
+  {
+   "role": "lift",
+   "title": "Tiki Bar Mixer",
+   "file": "Tiki Bar Mixer.mp3",
+   "slug": "tikibarmixer",
+   "feel": "Bright, Grooving, Relaxed",
+   "length": "00:03:32"
+  },
+  {
+   "role": "tension",
+   "title": "Shadowlands 4 - Breath",
+   "file": "Shadowlands 4 - Breath.mp3",
+   "slug": "shadowlands4breath",
+   "feel": "Eerie, Intense, Unnerving",
+   "length": "00:03:50"
+  },
+  {
+   "role": "low",
+   "title": "Sunday Dub",
+   "file": "Sunday Dub.mp3",
+   "slug": "sundaydub",
+   "feel": "Grooving, Relaxed, Mysterious",
+   "length": "00:03:29"
+  }
+ ]
+}

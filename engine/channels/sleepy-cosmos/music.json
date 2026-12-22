@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/sleepy-cosmos/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Soaring",
+   "file": "Soaring.mp3",
+   "slug": "soaring",
+   "feel": "Mystical, Calming, Relaxed",
+   "length": "00:06:20"
+  },
+  {
+   "role": "lift",
+   "title": "Tranquility",
+   "file": "Tranquility.mp3",
+   "slug": "tranquility",
+   "feel": "Calming, Relaxed",
+   "length": "00:16:27"
+  },
+  {
+   "role": "tension",
+   "title": "Cryptic Sorrow",
+   "file": "Cryptic Sorrow.mp3",
+   "slug": "crypticsorrow",
+   "feel": "Eerie, Somber, Dark",
+   "length": "00:08:00"
+  },
+  {
+   "role": "low",
+   "title": "Dream Catcher",
+   "file": "Dream Catcher.mp3",
+   "slug": "dreamcatcher",
+   "feel": "Mysterious, Relaxed, Grooving",
+   "length": "00:06:17"
+  }
+ ]
+}

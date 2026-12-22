@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/bumi-aneh/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "The Other Side of the Door",
+   "file": "The Other Side of the Door.mp3",
+   "slug": "theothersideofthedoor",
+   "feel": "Driving, Mysterious, Mystical",
+   "length": "00:02:48"
+  },
+  {
+   "role": "lift",
+   "title": "Eastminster",
+   "file": "Eastminster.mp3",
+   "slug": "eastminster",
+   "feel": "Calming, Relaxed",
+   "length": "00:06:45"
+  },
+  {
+   "role": "tension",
+   "title": "Unseen Horrors",
+   "file": "Unseen Horrors.mp3",
+   "slug": "unseenhorrors",
+   "feel": "Dark, Eerie, Unnerving",
+   "length": "00:04:11"
+  },
+  {
+   "role": "low",
+   "title": "Redletter",
+   "file": "Redletter.mp3",
+   "slug": "redletter",
+   "feel": "Dark, Eerie, Intense, Suspenseful, Unnerving",
+   "length": "00:04:28"
+  }
+ ]
+}

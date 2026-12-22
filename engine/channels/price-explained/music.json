@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/price-explained/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Verano Sensual",
+   "file": "Verano Sensual.mp3",
+   "slug": "veranosensual",
+   "feel": "Bouncy, Bright, Grooving",
+   "length": "00:05:01"
+  },
+  {
+   "role": "lift",
+   "title": "Backed Vibes (clean)",
+   "file": "Backed Vibes Clean.mp3",
+   "slug": "backedvibesclean",
+   "feel": "Grooving, Relaxed",
+   "length": "00:03:48"
+  },
+  {
+   "role": "tension",
+   "title": "Fox Tale Waltz Part 1 Instrumental",
+   "file": "Fox Tale Waltz Part 1 Instrumental.mp3",
+   "slug": "foxtalewaltzpart1instrumental",
+   "feel": "Bouncy, Bright, Grooving",
+   "length": "00:07:09"
+  },
+  {
+   "role": "low",
+   "title": "Morning",
+   "file": "Morning.mp3",
+   "slug": "morning",
+   "feel": "Bright, Calming, Relaxed",
+   "length": "00:02:33"
+  }
+ ]
+}

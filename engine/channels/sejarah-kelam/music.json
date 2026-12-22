@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/sejarah-kelam/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Shadowlands 1 - Horizon",
+   "file": "Shadowlands 1 - Horizon.mp3",
+   "slug": "shadowlands1horizon",
+   "feel": "Eerie, Intense, Somber",
+   "length": "00:03:40"
+  },
+  {
+   "role": "lift",
+   "title": "Del Rio Bravo",
+   "file": "Del Rio Bravo.mp3",
+   "slug": "delriobravo",
+   "feel": "Calming, Grooving, Bright",
+   "length": "00:03:24"
+  },
+  {
+   "role": "tension",
+   "title": "Firebrand",
+   "file": "Firebrand.mp3",
+   "slug": "firebrand",
+   "feel": "Action, Driving, Grooving, Intense",
+   "length": "00:05:59"
+  },
+  {
+   "role": "low",
+   "title": "March of the Mind",
+   "file": "March of the Mind.mp3",
+   "slug": "marchofthemind",
+   "feel": "Somber, Unnerving, Eerie, Mystical",
+   "length": "00:02:48"
+  }
+ ]
+}

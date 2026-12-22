@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/rail-giants/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Arcane",
+   "file": "Arcane.mp3",
+   "slug": "arcane",
+   "feel": "Bright, Epic, Intense",
+   "length": "00:05:23"
+  },
+  {
+   "role": "lift",
+   "title": "Procession of the King",
+   "file": "Procession of the King.mp3",
+   "slug": "processionoftheking",
+   "feel": "Intense, Uplifting",
+   "length": "00:03:04"
+  },
+  {
+   "role": "tension",
+   "title": "Ready Aim Fire",
+   "file": "Ready Aim Fire.mp3",
+   "slug": "readyaimfire",
+   "feel": "Aggressive, Driving, Intense",
+   "length": "00:03:37"
+  },
+  {
+   "role": "low",
+   "title": "Chromatic Fuge (Bach BWV 930)",
+   "file": "Chomatic2Fuge.mp3",
+   "slug": "chromaticfugebachbwv930",
+   "feel": "Intense, Dark",
+   "length": "00:05:54"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "price-explained",
+  "displayName": "Price Explained",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 77,
+  "wave": "W1",
+  "engine": "E3 Cartoon",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "D11 How it's made & what it costs",
+  "angle": "Why X is so expensive",
+  "type": "evergreen",
+  "style": "cartoon",
+  "description": "Price Explained: Why X is so expensive. Faceless, voiceover only (no AI avatar or presenter). Format \"PRICE TAG\": giant tag cut down to $0, each cut a reason.",
+  "minMinutes": 8,
+  "targetMinutes": [
+    8,
+    12
+  ],
+  "script": {
+    "wordsRange": [
+      1141,
+      1897
+    ],
+    "wordsTarget": 1519,
+    "scenes": [
+      10,
+      16
+    ],
+    "renders": [
+      35,
+      65
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_G7H9cejL1IXb7Qrj2JIF",
+    "name": "Suzyanah - Friendly and Warm",
+    "speed": 1,
+    "wpm": 155,
+    "note": "Picked for E3 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/price-explained",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "playful",
+      "light jazz",
+      "quirky"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "PRICE TAG",
+    "spine": "giant tag cut down to $0, each cut a reason",
+    "chapterWord": "REASON",
+    "chapterStyle": "ticket",
+    "signature": [
+      {
+        "kind": "num",
+        "labels": [
+          "PRICE TAG"
+        ]
+      },
+      {
+        "kind": "bars",
+        "labels": [
+          "WHERE THE MONEY GOES"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": ""
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 10,
+    "feel": "giant tag cut down to $0, each cut a reason"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Titan One (#1d1b16 with one word in #ef233c), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/price-explained",
+  "outputDir": "output/price-explained",
+  "publish": {
+    "tags": [
+      "Price Explained"
+    ],
+    "hashtags": [
+      "#PriceExplained"
+    ],
+    "footer": "Price Explained: Why X is so expensive.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#fff8ec",
+      "surface": "#ffe8c7",
+      "text": "#1d1b16",
+      "muted": "#6b6252",
+      "accent": "#ef233c",
+      "accent2": "#06d6a0"
+    },
+    "fonts": {
+      "title": "Titan One",
+      "text": "Nunito",
+      "data": "Sometype Mono"
+    },
+    "mark": "Price Explained",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/abandoned-atlas/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Spider Eyes",
+   "file": "Spider Eyes.mp3",
+   "slug": "spidereyes",
+   "feel": "Dark, Eerie, Mysterious, Suspenseful, Unnerving",
+   "length": "00:03:35"
+  },
+  {
+   "role": "lift",
+   "title": "Americana",
+   "file": "Americana.mp3",
+   "slug": "americana",
+   "feel": "Epic, Uplifting",
+   "length": "00:03:22"
+  },
+  {
+   "role": "tension",
+   "title": "Level Up",
+   "file": "Level Up.mp3",
+   "slug": "levelup",
+   "feel": "Dark, Intense",
+   "length": "00:03:39"
+  },
+  {
+   "role": "low",
+   "title": "Pride",
+   "file": "Pride.mp3",
+   "slug": "pride",
+   "feel": "Relaxed, Somber, Uplifting",
+   "length": "00:05:49"
+  }
+ ]
+}

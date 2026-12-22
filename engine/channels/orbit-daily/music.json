@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/orbit-daily/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Motherlode",
+   "file": "Motherlode.mp3",
+   "slug": "motherlode",
+   "feel": "Driving",
+   "length": "00:03:57"
+  },
+  {
+   "role": "lift",
+   "title": "Bossa Antigua",
+   "file": "Bossa Antigua.mp3",
+   "slug": "bossaantigua",
+   "feel": "Bright, Grooving, Relaxed",
+   "length": "00:04:43"
+  },
+  {
+   "role": "tension",
+   "title": "8bit Dungeon Level",
+   "file": "8bit Dungeon Level.mp3",
+   "slug": "8bitdungeonlevel",
+   "feel": "Dark, Suspenseful",
+   "length": "00:03:37"
+  },
+  {
+   "role": "low",
+   "title": "On Hold for You",
+   "file": "On Hold for You.mp3",
+   "slug": "onholdforyou",
+   "feel": "Bright, Grooving, Relaxed",
+   "length": "00:03:38"
+  }
+ ]
+}

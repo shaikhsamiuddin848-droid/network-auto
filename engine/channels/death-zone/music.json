@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/death-zone/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Crowd Hammer",
+   "file": "Crowd Hammer.mp3",
+   "slug": "crowdhammer",
+   "feel": "Dark, Eerie, Relaxed",
+   "length": "00:03:27"
+  },
+  {
+   "role": "lift",
+   "title": "Life of Riley",
+   "file": "Life of Riley.mp3",
+   "slug": "lifeofriley",
+   "feel": "Bright, Relaxed, Uplifting",
+   "length": "00:03:55"
+  },
+  {
+   "role": "tension",
+   "title": "Shadowlands 3 - Machine",
+   "file": "Shadowlands 3 - Machine.mp3",
+   "slug": "shadowlands3machine",
+   "feel": "Eerie, Intense, Unnerving",
+   "length": "00:03:50"
+  },
+  {
+   "role": "low",
+   "title": "Blue Scorpion",
+   "file": "Blue Scorpion.mp3",
+   "slug": "bluescorpion",
+   "feel": "Aggressive, Dark, Intense",
+   "length": "00:03:18"
+  }
+ ]
+}

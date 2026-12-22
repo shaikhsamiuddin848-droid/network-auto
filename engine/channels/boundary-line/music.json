@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/boundary-line/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Tenebrous Brothers Carnival - Intermission",
+   "file": "Tenebrous Brothers Carnival - Intermission.mp3",
+   "slug": "tenebrousbrotherscarnivalintermission",
+   "feel": "Aggressive, Eerie, Intense, Mysterious, Unnerving",
+   "length": "00:02:56"
+  },
+  {
+   "role": "lift",
+   "title": "BossaBossa",
+   "file": "BossaBossa.mp3",
+   "slug": "bossabossa",
+   "feel": "Calming, Grooving, Bright",
+   "length": "00:02:47"
+  },
+  {
+   "role": "tension",
+   "title": "Touching Moments Three - Deeper",
+   "file": "Touching Moments Three - Deeper.mp3",
+   "slug": "touchingmomentsthreedeeper",
+   "feel": "Dark, Somber",
+   "length": "00:03:28"
+  },
+  {
+   "role": "low",
+   "title": "Impromptu in Quarter Comma Meantone",
+   "file": "Impromptu in Quarter Comma Meantone.mp3",
+   "slug": "impromptuinquartercommameantone",
+   "feel": "Calming, Eerie, Somber",
+   "length": "00:02:33"
+  }
+ ]
+}

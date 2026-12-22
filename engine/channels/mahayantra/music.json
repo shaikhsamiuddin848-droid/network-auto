@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/mahayantra/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "The Complex",
+   "file": "The Complex.mp3",
+   "slug": "thecomplex",
+   "feel": "Action, Aggressive, Dark, Driving, Epic, Intense, Mysterious",
+   "length": "00:04:28"
+  },
+  {
+   "role": "lift",
+   "title": "Virtutes Vocis",
+   "file": "Virtutes Vocis.mp3",
+   "slug": "virtutesvocis",
+   "feel": "Calming, Mystical, Somber, Uplifting",
+   "length": "00:04:19"
+  },
+  {
+   "role": "tension",
+   "title": "Ujangong Mix",
+   "file": "Ujangong Mix.mp3",
+   "slug": "ujangongmix",
+   "feel": "Dark, Driving, Grooving, Intense, Unnerving",
+   "length": "00:02:53"
+  },
+  {
+   "role": "low",
+   "title": "Myst on the Moor",
+   "file": "Myst on the Moor.mp3",
+   "slug": "mystonthemoor",
+   "feel": "Dark, Eerie, Mystical",
+   "length": "00:03:49"
+  }
+ ]
+}

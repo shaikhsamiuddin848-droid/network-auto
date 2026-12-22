@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/built-big/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Rynos Theme",
+   "file": "Rynos Theme.mp3",
+   "slug": "rynostheme",
+   "feel": "Action, Epic, Intense, Suspenseful",
+   "length": "00:03:06"
+  },
+  {
+   "role": "lift",
+   "title": "Airship Serenity",
+   "file": "Airship Serenity.mp3",
+   "slug": "airshipserenity",
+   "feel": "Calming, Uplifting",
+   "length": "00:04:00"
+  },
+  {
+   "role": "tension",
+   "title": "Voltaic",
+   "file": "Voltaic.mp3",
+   "slug": "voltaic",
+   "feel": "Action, Driving, Grooving",
+   "length": "00:03:16"
+  },
+  {
+   "role": "low",
+   "title": "Air Prelude",
+   "file": "Air Prelude.mp3",
+   "slug": "airprelude",
+   "feel": "Dark, Mysterious, Eerie, Mystical",
+   "length": "00:05:41"
+  }
+ ]
+}

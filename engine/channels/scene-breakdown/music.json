@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/scene-breakdown/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Easy Jam",
+   "file": "Easy Jam.mp3",
+   "slug": "easyjam",
+   "feel": "Dark, Grooving",
+   "length": "00:04:56"
+  },
+  {
+   "role": "lift",
+   "title": "Finding the Balance",
+   "file": "Finding the Balance.mp3",
+   "slug": "findingthebalance",
+   "feel": "Bright, Grooving, Intense",
+   "length": "00:03:28"
+  },
+  {
+   "role": "tension",
+   "title": "StompDance",
+   "file": "StompDance.mp3",
+   "slug": "stompdance",
+   "feel": "Dark, Driving, Intense",
+   "length": "00:03:43"
+  },
+  {
+   "role": "low",
+   "title": "Magic Forest",
+   "file": "Magic Forest.mp3",
+   "slug": "magicforest",
+   "feel": "Mystical, Dark, Mysterious",
+   "length": "00:04:20"
+  }
+ ]
+}

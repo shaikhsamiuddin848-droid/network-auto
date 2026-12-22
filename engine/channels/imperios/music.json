@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/imperios/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Calmant",
+   "file": "Calmant.mp3",
+   "slug": "calmant",
+   "feel": "Relaxed, Somber",
+   "length": "00:03:24"
+  },
+  {
+   "role": "lift",
+   "title": "Universal",
+   "file": "Universal.mp3",
+   "slug": "universal",
+   "feel": "Relaxed, Mystical",
+   "length": "00:04:30"
+  },
+  {
+   "role": "tension",
+   "title": "Giant Wyrm",
+   "file": "Giant Wyrm.mp3",
+   "slug": "giantwyrm",
+   "feel": "Eerie, Unnerving, Dark",
+   "length": "00:04:19"
+  },
+  {
+   "role": "low",
+   "title": "Metaphysik",
+   "file": "Metaphysik.mp3",
+   "slug": "metaphysik",
+   "feel": "Dark, Mysterious, Unnerving",
+   "length": "00:04:38"
+  }
+ ]
+}

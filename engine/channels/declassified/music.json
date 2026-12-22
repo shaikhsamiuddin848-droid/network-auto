@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/declassified/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "DD Groove",
+   "file": "DD Groove.mp3",
+   "slug": "ddgroove",
+   "feel": "Calming, Relaxed, Somber",
+   "length": "00:03:41"
+  },
+  {
+   "role": "lift",
+   "title": "Devonshire Waltz Andante",
+   "file": "Devonshire Waltz Andante.mp3",
+   "slug": "devonshirewaltzandante",
+   "feel": "Relaxed, Calming, Grooving",
+   "length": "00:06:28"
+  },
+  {
+   "role": "tension",
+   "title": "The Machine Thinks",
+   "file": "The Machine Thinks.mp3",
+   "slug": "themachinethinks",
+   "feel": "Dark, Eerie, Unnerving",
+   "length": "00:02:54"
+  },
+  {
+   "role": "low",
+   "title": "Birch Run",
+   "file": "Birch Run.mp3",
+   "slug": "birchrun",
+   "feel": "Dark, Eerie, Mystical",
+   "length": "00:04:27"
+  }
+ ]
+}

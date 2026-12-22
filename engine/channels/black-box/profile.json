@@ -1,0 +1,124 @@
+{
+  "id": "black-box",
+  "displayName": "Black Box",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 59,
+  "wave": "W1",
+  "engine": "E2 Survival-Recon",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "D7 Transport disasters",
+  "angle": "Air-crash investigations",
+  "type": "trend+evergreen",
+  "style": "footage",
+  "description": "Black Box: Air-crash investigations. Faceless, voiceover only (no AI avatar or presenter). Format \"COCKPIT REPLAY\": instrument panel + flight path in real time; report findings checklist.",
+  "minMinutes": 15,
+  "targetMinutes": [
+    15,
+    20
+  ],
+  "script": {
+    "wordsRange": [
+      2001,
+      2958
+    ],
+    "wordsTarget": 2480,
+    "scenes": [
+      14,
+      22
+    ],
+    "renders": [
+      30,
+      55
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_bLk7eGxsHh3NWYiwW4h2",
+    "name": "Emily - American Documentary Narrator",
+    "speed": 1,
+    "wpm": 145,
+    "note": "Picked for E2 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/black-box",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "tension",
+      "cold ambient",
+      "hope"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "COCKPIT REPLAY",
+    "spine": "instrument panel + flight path in real time; report findings checklist",
+    "chapterWord": "FLIGHT PHASE",
+    "chapterStyle": "bar",
+    "signature": [
+      {
+        "kind": "counter",
+        "labels": [
+          "ALTITUDE",
+          "SPEED"
+        ]
+      },
+      {
+        "kind": "checklist",
+        "labels": [
+          "REPORT FINDINGS"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 25,
+    "feel": "instrument panel + flight path in real time; report findings checklist"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Orbitron (#e6f2ef with one word in #39ff88), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "clear news headline with the key fact, ≤ 60 characters, no clickbait words, no ALL CAPS",
+  "projectsDir": "projects/black-box",
+  "outputDir": "output/black-box",
+  "publish": {
+    "tags": [
+      "Black Box"
+    ],
+    "hashtags": [
+      "#BlackBox"
+    ],
+    "footer": "Black Box: Air-crash investigations.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#05090c",
+      "surface": "#0f1a20",
+      "text": "#e6f2ef",
+      "muted": "#7f9c97",
+      "accent": "#39ff88",
+      "accent2": "#ffb020"
+    },
+    "fonts": {
+      "title": "Orbitron",
+      "text": "Roboto Condensed",
+      "data": "Share Tech Mono"
+    },
+    "mark": "Black Box",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

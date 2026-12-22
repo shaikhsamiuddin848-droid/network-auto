@@ -1,0 +1,117 @@
+{
+  "id": "factory-floor",
+  "displayName": "Factory Floor",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 76,
+  "wave": "W3",
+  "engine": "E4 Cinematic",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "D11 How it's made & what it costs",
+  "angle": "How everyday things are made at scale",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Factory Floor: How everyday things are made at scale. Faceless, voiceover only (no AI avatar or presenter). Format \"ONE ITEM JOURNEY\": single item raw material to your hand; station counter.",
+  "minMinutes": 10,
+  "targetMinutes": [
+    10,
+    14
+  ],
+  "script": {
+    "wordsRange": [
+      1380,
+      2142
+    ],
+    "wordsTarget": 1761,
+    "scenes": [
+      12,
+      20
+    ],
+    "renders": [
+      40,
+      70
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_nex7DxQU5Fcu84wJVpK9",
+    "name": "Akeem Manhertz - Deep",
+    "speed": 1,
+    "wpm": 150,
+    "note": "Picked for E4 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/factory-floor",
+    "dbUnderVoice": -17,
+    "crossfade": 4,
+    "moods": [
+      "epic",
+      "industrial pulse",
+      "rising"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "ONE ITEM JOURNEY",
+    "spine": "single item raw material to your hand; station counter",
+    "chapterWord": "STATION",
+    "chapterStyle": "bar",
+    "signature": [
+      {
+        "kind": "counter",
+        "labels": [
+          "STATION"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      3,
+      4
+    ],
+    "realMin": 25,
+    "feel": "single item raw material to your hand; station counter"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Pathway Gothic One (#f1f3f2 with one word in #ff6f00), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/factory-floor",
+  "outputDir": "output/factory-floor",
+  "publish": {
+    "tags": [
+      "Factory Floor"
+    ],
+    "hashtags": [
+      "#FactoryFloor"
+    ],
+    "footer": "Factory Floor: How everyday things are made at scale.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0f1214",
+      "surface": "#1f2529",
+      "text": "#f1f3f2",
+      "muted": "#9ca5a6",
+      "accent": "#ff6f00",
+      "accent2": "#00bfa6"
+    },
+    "fonts": {
+      "title": "Pathway Gothic One",
+      "text": "Heebo",
+      "data": "Roboto Mono"
+    },
+    "mark": "Factory Floor",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/unfinished/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Water Prelude",
+   "file": "Water Prelude.mp3",
+   "slug": "waterprelude",
+   "feel": "Calming, Mysterious, Eerie, Mystical",
+   "length": "00:05:25"
+  },
+  {
+   "role": "lift",
+   "title": "Laid Back Guitars",
+   "file": "Laid Back Guitars.mp3",
+   "slug": "laidbackguitars",
+   "feel": "Relaxed, Calming",
+   "length": "00:04:04"
+  },
+  {
+   "role": "tension",
+   "title": "Evening of Chaos",
+   "file": "Evening of Chaos.mp3",
+   "slug": "eveningofchaos",
+   "feel": "Dark, Eerie, Mysterious, Suspenseful, Unnerving",
+   "length": "00:04:42"
+  },
+  {
+   "role": "low",
+   "title": "Shadowlands 6 - The Pit",
+   "file": "Shadowlands 6 - The Pit.mp3",
+   "slug": "shadowlands6thepit",
+   "feel": "Eerie, Intense, Unnerving",
+   "length": "00:03:26"
+  }
+ ]
+}

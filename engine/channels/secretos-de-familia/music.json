@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/secretos-de-familia/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Rainbows",
+   "file": "Rainbows.mp3",
+   "slug": "rainbows",
+   "feel": "Bright, Calming, Grooving",
+   "length": "00:03:39"
+  },
+  {
+   "role": "lift",
+   "title": "Celebration",
+   "file": "Celebration.mp3",
+   "slug": "celebration",
+   "feel": "Grooving, Relaxed",
+   "length": "00:04:38"
+  },
+  {
+   "role": "tension",
+   "title": "Symmetry",
+   "file": "Symmetry.mp3",
+   "slug": "symmetry",
+   "feel": "Eerie, Suspenseful, Unnerving",
+   "length": "00:06:06"
+  },
+  {
+   "role": "low",
+   "title": "Ghost Story",
+   "file": "Ghost Story.mp3",
+   "slug": "ghoststory",
+   "feel": "Calming, Mysterious, Relaxed",
+   "length": "00:05:20"
+  }
+ ]
+}

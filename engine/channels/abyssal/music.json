@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/abyssal/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Anamalie",
+   "file": "Anamalie.mp3",
+   "slug": "anamalie",
+   "feel": "Dark, Calming, Mysterious",
+   "length": "00:03:28"
+  },
+  {
+   "role": "lift",
+   "title": "Symbiosis",
+   "file": "Symbiosis.mp3",
+   "slug": "symbiosis",
+   "feel": "Calming, Dark",
+   "length": "00:04:19"
+  },
+  {
+   "role": "tension",
+   "title": "Dragon and Toast",
+   "file": "Dragon and Toast.mp3",
+   "slug": "dragonandtoast",
+   "feel": "Dark, Eerie, Intense, Mystical, Unnerving",
+   "length": "00:05:53"
+  },
+  {
+   "role": "low",
+   "title": "Penumbra",
+   "file": "Penumbra.mp3",
+   "slug": "penumbra",
+   "feel": "Dark, Eerie, Mysterious",
+   "length": "00:04:56"
+  }
+ ]
+}

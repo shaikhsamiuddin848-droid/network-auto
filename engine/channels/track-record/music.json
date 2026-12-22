@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/track-record/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Olde Timey",
+   "file": "Olde Timey.mp3",
+   "slug": "oldetimey",
+   "feel": "Bouncy, Humorous",
+   "length": "00:03:15"
+  },
+  {
+   "role": "lift",
+   "title": "Twisted",
+   "file": "Twisted.mp3",
+   "slug": "twisted",
+   "feel": "Driving, Grooving",
+   "length": "00:03:07"
+  },
+  {
+   "role": "tension",
+   "title": "Outfoxing the Fox",
+   "file": "Outfoxing the Fox.mp3",
+   "slug": "outfoxingthefox",
+   "feel": "Grooving, Driving, Action",
+   "length": "00:02:55"
+  },
+  {
+   "role": "low",
+   "title": "Valse Gymnopedie",
+   "file": "Valse Gymnopedie.mp3",
+   "slug": "valsegymnopedie",
+   "feel": "Grooving, Relaxed",
+   "length": "00:03:12"
+  }
+ ]
+}

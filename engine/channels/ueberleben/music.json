@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/ueberleben/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Inner Sanctum",
+   "file": "Inner Sanctum.mp3",
+   "slug": "innersanctum",
+   "feel": "Dark, Unnerving, Eerie, Mystical",
+   "length": "00:04:10"
+  },
+  {
+   "role": "lift",
+   "title": "Slow Heat",
+   "file": "Slow Heat.mp3",
+   "slug": "slowheat",
+   "feel": "Bright, Calming, Relaxed",
+   "length": "00:03:42"
+  },
+  {
+   "role": "tension",
+   "title": "Hit the Streets v2",
+   "file": "Hit the Streets v2.mp3",
+   "slug": "hitthestreetsv2",
+   "feel": "Grooving, Intense",
+   "length": "00:03:20"
+  },
+  {
+   "role": "low",
+   "title": "Smash (Sketch)",
+   "file": "Smash Sketch.mp3",
+   "slug": "smashsketch",
+   "feel": "Dark, Grooving",
+   "length": "00:03:34"
+  }
+ ]
+}

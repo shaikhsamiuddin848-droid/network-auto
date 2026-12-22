@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/por-que-cuesta/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Industrious Ferret",
+   "file": "Industrious Ferret.mp3",
+   "slug": "industriousferret",
+   "feel": "Bouncy, Grooving, Relaxed",
+   "length": "00:03:37"
+  },
+  {
+   "role": "lift",
+   "title": "ZigZag",
+   "file": "ZigZag.mp3",
+   "slug": "zigzag",
+   "feel": "Grooving, Relaxed",
+   "length": "00:03:45"
+  },
+  {
+   "role": "tension",
+   "title": "Covert Affair",
+   "file": "Covert Affair.mp3",
+   "slug": "covertaffair",
+   "feel": "Bouncy, Suspenseful",
+   "length": "00:03:14"
+  },
+  {
+   "role": "low",
+   "title": "Late Night Radio",
+   "file": "Late Night Radio.mp3",
+   "slug": "latenightradio",
+   "feel": "Calming, Relaxed",
+   "length": "00:04:24"
+  }
+ ]
+}

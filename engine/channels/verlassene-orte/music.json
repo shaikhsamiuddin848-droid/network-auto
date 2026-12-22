@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/verlassene-orte/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Danse Morialta",
+   "file": "Danse Morialta.mp3",
+   "slug": "dansemorialta",
+   "feel": "Calming, Relaxed, Somber, Uplifting",
+   "length": "00:03:56"
+  },
+  {
+   "role": "lift",
+   "title": "White",
+   "file": "White.mp3",
+   "slug": "white",
+   "feel": "Relaxed, Calming",
+   "length": "00:03:05"
+  },
+  {
+   "role": "tension",
+   "title": "Vanishing",
+   "file": "Vanishing.mp3",
+   "slug": "vanishing",
+   "feel": "Dark, Eerie, Mysterious",
+   "length": "00:03:55"
+  },
+  {
+   "role": "low",
+   "title": "Kool Kats",
+   "file": "Kool Kats.mp3",
+   "slug": "koolkats",
+   "feel": "Grooving, Mysterious",
+   "length": "00:03:21"
+  }
+ ]
+}

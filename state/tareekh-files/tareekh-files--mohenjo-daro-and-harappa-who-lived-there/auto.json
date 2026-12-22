@@ -1,0 +1,73 @@
+{
+ "slug": "tareekh-files--mohenjo-daro-and-harappa-who-lived-there",
+ "channel": "tareekh-files",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T14:43:23.988Z",
+   "at": "2026-12-22T14:53:13.366Z",
+   "result": {
+    "sources": 9,
+    "facts": true
+   },
+   "seconds": 589
+  },
+  "script": {
+   "status": "done",
+   "note": "written by Claude from the sources",
+   "at": "2026-12-22T14:47:59.888Z"
+  },
+  "factcheck": {
+   "status": "done",
+   "note": "Claude: 2746 words, 15 scenes",
+   "request": null,
+   "error": null,
+   "at": "2026-12-22T14:47:59.892Z"
+  },
+  "approve_script": {
+   "status": "waiting",
+   "at": "2026-12-22T14:47:59.896Z"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [
+  {
+   "at": "2026-12-22T14:47:59.888Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-22T14:47:59.892Z",
+   "stage": "factcheck",
+   "note": "Claude: 2746 words, 15 scenes"
+  }
+ ],
+ "updated": "2026-12-22T14:53:13.366Z"
+}

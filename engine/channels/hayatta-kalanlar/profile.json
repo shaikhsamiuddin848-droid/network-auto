@@ -1,0 +1,123 @@
+{
+  "id": "hayatta-kalanlar",
+  "displayName": "Hayatta Kalanlar",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 39,
+  "wave": "W5",
+  "engine": "E2 Survival-Recon",
+  "lang": "TR",
+  "language": "Turkish — standard Istanbul Turkish, natural spoken style; kilometres and metres.",
+  "audience": "Turkey first, Turkish speakers in Europe second",
+  "niche": "D2 Survival: Asian languages",
+  "angle": "Survival stories for Turkey (quake / mountain / sea)",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Hayatta Kalanlar: Survival stories for Turkey (quake / mountain / sea). Faceless, voiceover only (no AI avatar or presenter). Format \"POCKET WATCH\": one ticking watch counts the hours; sepia grade.",
+  "minMinutes": 15,
+  "targetMinutes": [
+    15,
+    20
+  ],
+  "script": {
+    "wordsRange": [
+      2001,
+      2958
+    ],
+    "wordsTarget": 2480,
+    "scenes": [
+      14,
+      22
+    ],
+    "renders": [
+      30,
+      55
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_OVLqyKfaQKjPtBBddxGs",
+    "name": "Ahmed KS - Storyteller",
+    "speed": 1,
+    "wpm": 145,
+    "note": "Picked for E2 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Turkish catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/hayatta-kalanlar",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "tension",
+      "cold ambient",
+      "hope"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "POCKET WATCH",
+    "spine": "one ticking watch counts the hours; sepia grade",
+    "chapterWord": "SAAT",
+    "chapterStyle": "plate",
+    "signature": [
+      {
+        "kind": "counter",
+        "labels": [
+          "SAAT"
+        ]
+      },
+      {
+        "kind": "quote",
+        "labels": [
+          "TANIK"
+        ]
+      }
+    ],
+    "endLine": "ABONE OL",
+    "reconLabel": "YAPAY ZEKÂ CANLANDIRMA"
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 25,
+    "feel": "one ticking watch counts the hours; sepia grade"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Old Standard TT (#f5e8d0 with one word in #c8963e), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/hayatta-kalanlar",
+  "outputDir": "output/hayatta-kalanlar",
+  "publish": {
+    "tags": [
+      "Hayatta Kalanlar"
+    ],
+    "hashtags": [
+      "#HayattaKalanlar"
+    ],
+    "footer": "Hayatta Kalanlar: Survival stories for Turkey (quake / mountain / sea).",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#1a140e",
+      "surface": "#35291d",
+      "text": "#f5e8d0",
+      "muted": "#c5aa86",
+      "accent": "#c8963e",
+      "accent2": "#8c2f39"
+    },
+    "fonts": {
+      "title": "Old Standard TT",
+      "text": "Libre Franklin",
+      "data": "Xanh Mono"
+    },
+    "mark": "Hayatta Kalanlar",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

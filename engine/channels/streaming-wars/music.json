@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/streaming-wars/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Wretched Destroyer",
+   "file": "Wretched Destroyer.mp3",
+   "slug": "wretcheddestroyer",
+   "feel": "Eerie, Dark, Driving",
+   "length": "00:03:18"
+  },
+  {
+   "role": "lift",
+   "title": "Clear Air",
+   "file": "Clear Air.mp3",
+   "slug": "clearair",
+   "feel": "Bright, Calming, Relaxed",
+   "length": "00:03:04"
+  },
+  {
+   "role": "tension",
+   "title": "Scissors",
+   "file": "Scissors.mp3",
+   "slug": "scissors",
+   "feel": "Intense, Mysterious, Suspenseful",
+   "length": "00:03:28"
+  },
+  {
+   "role": "low",
+   "title": "Immersed",
+   "file": "Immersed.mp3",
+   "slug": "immersed",
+   "feel": "Calming, Mystical, Relaxed, Somber",
+   "length": "00:04:09"
+  }
+ ]
+}

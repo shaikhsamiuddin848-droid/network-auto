@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/garip-dunya/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Mary Celeste",
+   "file": "Mary Celeste.mp3",
+   "slug": "maryceleste",
+   "feel": "Dark, Mysterious, Intense",
+   "length": "00:02:42"
+  },
+  {
+   "role": "lift",
+   "title": "Drone in D",
+   "file": "Drone in D.mp3",
+   "slug": "droneind",
+   "feel": "Calming, Relaxed",
+   "length": "00:21:23"
+  },
+  {
+   "role": "tension",
+   "title": "Invariance",
+   "file": "Invariance.mp3",
+   "slug": "invariance",
+   "feel": "Dark, Driving, Mysterious, Suspenseful",
+   "length": "00:03:37"
+  },
+  {
+   "role": "low",
+   "title": "Man Down",
+   "file": "Man Down.mp3",
+   "slug": "mandown",
+   "feel": "Suspenseful, Dark, Somber",
+   "length": "00:03:19"
+  }
+ ]
+}

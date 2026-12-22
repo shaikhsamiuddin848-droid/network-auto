@@ -1,0 +1,16 @@
+*.log
+.env
+node_modules/
+engine/.env
+engine/projects/
+engine/output/
+engine/music/
+engine/graphics/compositions/*/
+!engine/graphics/compositions/network-brand/
+engine/graphics/assets/*/
+!engine/graphics/assets/explainer/
+!engine/graphics/assets/network/
+*.tgz
+voices/test/
+voices/catalog.json
+music/incompetech.json

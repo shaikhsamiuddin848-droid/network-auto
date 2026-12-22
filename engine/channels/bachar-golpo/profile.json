@@ -1,0 +1,123 @@
+{
+  "id": "bachar-golpo",
+  "displayName": "Bachar Golpo",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 40,
+  "wave": "W6",
+  "engine": "E2 Survival-Recon",
+  "lang": "BN",
+  "language": "Bengali — standard Bengali (Bangla) in Bengali script, natural spoken style; kilometres and metres; taka amounts as spoken.",
+  "audience": "Bangladesh first, West Bengal (India) second",
+  "niche": "D2 Survival: Asian languages",
+  "angle": "Bangladesh + Bengal cyclone / river / flood survival",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Bachar Golpo: Bangladesh + Bengal cyclone / river / flood survival. Faceless, voiceover only (no AI avatar or presenter). Format \"WATER LEVEL\": a rising water gauge is the spine; each metre = a chapter.",
+  "minMinutes": 15,
+  "targetMinutes": [
+    15,
+    20
+  ],
+  "script": {
+    "wordsRange": [
+      2001,
+      2958
+    ],
+    "wordsTarget": 2480,
+    "scenes": [
+      14,
+      22
+    ],
+    "renders": [
+      30,
+      55
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_R5iTDqj0a4wU6k0Cx2mb",
+    "name": "Afsar - Narrator & Presentor",
+    "speed": 1,
+    "wpm": 145,
+    "note": "Picked for E2 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Bengali catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/bachar-golpo",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "tension",
+      "cold ambient",
+      "hope"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "WATER LEVEL",
+    "spine": "a rising water gauge is the spine; each metre = a chapter",
+    "chapterWord": "মিটার",
+    "chapterStyle": "bar",
+    "signature": [
+      {
+        "kind": "meter",
+        "labels": [
+          "জলের উচ্চতা"
+        ]
+      },
+      {
+        "kind": "counter",
+        "labels": [
+          "মিটার"
+        ]
+      }
+    ],
+    "endLine": "সাবস্ক্রাইব করুন",
+    "reconLabel": "এআই পুনর্গঠন"
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 25,
+    "feel": "a rising water gauge is the spine; each metre = a chapter"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Galada (#eaf6ff with one word in #4cc9f0), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/bachar-golpo",
+  "outputDir": "output/bachar-golpo",
+  "publish": {
+    "tags": [
+      "Bachar Golpo"
+    ],
+    "hashtags": [
+      "#BacharGolpo"
+    ],
+    "footer": "Bachar Golpo: Bangladesh + Bengal cyclone / river / flood survival.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0a1622",
+      "surface": "#123047",
+      "text": "#eaf6ff",
+      "muted": "#8bb3cc",
+      "accent": "#4cc9f0",
+      "accent2": "#f77f00"
+    },
+    "fonts": {
+      "title": "Galada",
+      "text": "Hind Siliguri",
+      "data": "Fragment Mono"
+    },
+    "mark": "Bachar Golpo",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

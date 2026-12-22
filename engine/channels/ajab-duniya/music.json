@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/ajab-duniya/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "One Sly Move",
+   "file": "One Sly Move.mp3",
+   "slug": "oneslymove",
+   "feel": "Grooving, Mysterious, Relaxed, Somber",
+   "length": "00:02:42"
+  },
+  {
+   "role": "lift",
+   "title": "Jellyfish in Space",
+   "file": "Jellyfish in Space.mp3",
+   "slug": "jellyfishinspace",
+   "feel": "Relaxed, Calming",
+   "length": "00:06:31"
+  },
+  {
+   "role": "tension",
+   "title": "Shiny Tech II",
+   "file": "Shiny Tech2.mp3",
+   "slug": "shinytechii",
+   "feel": "Driving, Action, Intense, Dark",
+   "length": "00:03:43"
+  },
+  {
+   "role": "low",
+   "title": "Blue Feather",
+   "file": "Blue Feather.mp3",
+   "slug": "bluefeather",
+   "feel": "Calming, Dark, Eerie, Mysterious, Relaxed, Somber, Unnerving",
+   "length": "00:04:38"
+  }
+ ]
+}

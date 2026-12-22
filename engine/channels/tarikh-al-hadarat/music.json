@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/tarikh-al-hadarat/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Twisting",
+   "file": "Twisting.mp3",
+   "slug": "twisting",
+   "feel": "Grooving, Driving, Mysterious",
+   "length": "00:05:18"
+  },
+  {
+   "role": "lift",
+   "title": "Wind of the Rainforest",
+   "file": "Wind of the Rainforest.mp3",
+   "slug": "windoftherainforest",
+   "feel": "Calming, Relaxed",
+   "length": "00:58:54"
+  },
+  {
+   "role": "tension",
+   "title": "Stay the Course",
+   "file": "Stay the Course.mp3",
+   "slug": "staythecourse",
+   "feel": "Suspenseful, Dark, Calming",
+   "length": "00:04:32"
+  },
+  {
+   "role": "low",
+   "title": "Phantom from Space",
+   "file": "Phantom from Space.mp3",
+   "slug": "phantomfromspace",
+   "feel": "Eerie, Mysterious",
+   "length": "00:02:36"
+  }
+ ]
+}

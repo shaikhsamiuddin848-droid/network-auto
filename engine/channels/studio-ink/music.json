@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/studio-ink/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "No Frills Salsa",
+   "file": "No Frills Salsa.mp3",
+   "slug": "nofrillssalsa",
+   "feel": "Relaxed, Bright",
+   "length": "00:02:47"
+  },
+  {
+   "role": "lift",
+   "title": "Vadodora",
+   "file": "Vadodora.mp3",
+   "slug": "vadodora",
+   "feel": "Intense, Grooving",
+   "length": "00:03:43"
+  },
+  {
+   "role": "tension",
+   "title": "Nothing Broken",
+   "file": "Nothing Broken.mp3",
+   "slug": "nothingbroken",
+   "feel": "Bouncy, Bright, Uplifting",
+   "length": "00:02:46"
+  },
+  {
+   "role": "low",
+   "title": "Dewdrop Fantasy",
+   "file": "Dewdrop Fantasy.mp3",
+   "slug": "dewdropfantasy",
+   "feel": "Bright, Calming, Relaxed",
+   "length": "00:34:58"
+  }
+ ]
+}

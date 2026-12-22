@@ -1,0 +1,129 @@
+{
+  "id": "streaming-wars",
+  "displayName": "Streaming Wars",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 19,
+  "wave": "W3",
+  "engine": "E8 Fast-News",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "M2 Streaming & Asian entertainment",
+  "angle": "Netflix / Disney / Prime business news",
+  "type": "TREND",
+  "style": "footage",
+  "description": "Streaming Wars: Netflix / Disney / Prime business news. Faceless, voiceover only (no AI avatar or presenter). Format \"SUBSCRIBER BATTLE\": platforms as armies on a world map; subscriber counters.",
+  "minMinutes": 8,
+  "targetMinutes": [
+    8,
+    12
+  ],
+  "script": {
+    "wordsRange": [
+      1178,
+      1958
+    ],
+    "wordsTarget": 1568,
+    "scenes": [
+      8,
+      14
+    ],
+    "renders": [
+      10,
+      25
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_pzqZKhY9hnFbZBEMNZwk",
+    "name": "Truman – Warm, Wry & Clear",
+    "speed": 1,
+    "wpm": 160,
+    "note": "Picked for E8 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/streaming-wars",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "news pulse",
+      "modern electronic"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "SUBSCRIBER BATTLE",
+    "spine": "platforms as armies on a world map; subscriber counters",
+    "chapterWord": "FRONT",
+    "chapterStyle": "tab",
+    "signature": [
+      {
+        "kind": "bars",
+        "labels": [
+          "SUBSCRIBERS"
+        ]
+      },
+      {
+        "kind": "counter",
+        "labels": [
+          "SUBSCRIBERS"
+        ]
+      },
+      {
+        "kind": "versus",
+        "labels": [
+          "PLATFORM",
+          "PLATFORM"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 30,
+    "feel": "platforms as armies on a world map; subscriber counters"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Russo One (#f5f0ff with one word in #ff2e63), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "clear news headline with the key fact, ≤ 60 characters, no clickbait words, no ALL CAPS",
+  "projectsDir": "projects/streaming-wars",
+  "outputDir": "output/streaming-wars",
+  "publish": {
+    "tags": [
+      "Streaming Wars"
+    ],
+    "hashtags": [
+      "#StreamingWars"
+    ],
+    "footer": "Streaming Wars: Netflix / Disney / Prime business news.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#10081c",
+      "surface": "#221338",
+      "text": "#f5f0ff",
+      "muted": "#a596c4",
+      "accent": "#ff2e63",
+      "accent2": "#08d9d6"
+    },
+    "fonts": {
+      "title": "Russo One",
+      "text": "Nunito Sans",
+      "data": "Share Tech Mono"
+    },
+    "mark": "Streaming Wars",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

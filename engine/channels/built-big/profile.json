@@ -1,0 +1,123 @@
+{
+  "id": "built-big",
+  "displayName": "Built Big",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 56,
+  "wave": "W4",
+  "engine": "E4 Cinematic",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "D6 Megaprojects & rail",
+  "angle": "Megaprojects under construction now",
+  "type": "TREND",
+  "style": "footage",
+  "description": "Built Big: Megaprojects under construction now. Faceless, voiceover only (no AI avatar or presenter). Format \"PROGRESS REPORT\": % complete bar; satellite before/after.",
+  "minMinutes": 8,
+  "targetMinutes": [
+    8,
+    12
+  ],
+  "script": {
+    "wordsRange": [
+      1104,
+      1836
+    ],
+    "wordsTarget": 1470,
+    "scenes": [
+      12,
+      20
+    ],
+    "renders": [
+      40,
+      70
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_pDmeOK1wphaijj26pOYK",
+    "name": "James - Deep American Storyteller",
+    "speed": 1,
+    "wpm": 150,
+    "note": "Picked for E4 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/built-big",
+    "dbUnderVoice": -17,
+    "crossfade": 4,
+    "moods": [
+      "epic",
+      "industrial pulse",
+      "rising"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "PROGRESS REPORT",
+    "spine": "% complete bar; satellite before/after",
+    "chapterWord": "UPDATE",
+    "chapterStyle": "bar",
+    "signature": [
+      {
+        "kind": "meter",
+        "labels": [
+          "% COMPLETE"
+        ]
+      },
+      {
+        "kind": "scan",
+        "labels": [
+          "SATELLITE BEFORE / AFTER"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      3,
+      4
+    ],
+    "realMin": 25,
+    "feel": "% complete bar; satellite before/after"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Familjen Grotesk (#f5f7f4 with one word in #f9c80e), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "clear news headline with the key fact, ≤ 60 characters, no clickbait words, no ALL CAPS",
+  "projectsDir": "projects/built-big",
+  "outputDir": "output/built-big",
+  "publish": {
+    "tags": [
+      "Built Big"
+    ],
+    "hashtags": [
+      "#BuiltBig"
+    ],
+    "footer": "Built Big: Megaprojects under construction now.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0f1316",
+      "surface": "#1e262c",
+      "text": "#f5f7f4",
+      "muted": "#9eaab0",
+      "accent": "#f9c80e",
+      "accent2": "#43bccd"
+    },
+    "fonts": {
+      "title": "Familjen Grotesk",
+      "text": "Public Sans",
+      "data": "Source Code Pro"
+    },
+    "mark": "Built Big",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

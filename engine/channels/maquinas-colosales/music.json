@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/maquinas-colosales/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Action",
+   "file": "Action.mp3",
+   "slug": "action",
+   "feel": "Dark, Epic, Action",
+   "length": "00:03:15"
+  },
+  {
+   "role": "lift",
+   "title": "Stoic Morning",
+   "file": "Stoic Morning.mp3",
+   "slug": "stoicmorning",
+   "feel": "Uplifting",
+   "length": "00:02:36"
+  },
+  {
+   "role": "tension",
+   "title": "Severe Tire Damage",
+   "file": "Severe Tire Damage.mp3",
+   "slug": "severetiredamage",
+   "feel": "Aggressive, Driving",
+   "length": "00:06:52"
+  },
+  {
+   "role": "low",
+   "title": "SCP-x3x (I am Not OK)",
+   "file": "SCP-x3x.mp3",
+   "slug": "scpx3xiamnotok",
+   "feel": "Dark, Eerie, Unnerving",
+   "length": "00:04:40"
+  }
+ ]
+}

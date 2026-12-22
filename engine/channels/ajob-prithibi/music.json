@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/ajob-prithibi/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "The Parting",
+   "file": "The Parting.mp3",
+   "slug": "theparting",
+   "feel": "Calming, Relaxed, Somber, Uplifting",
+   "length": "00:03:04"
+  },
+  {
+   "role": "lift",
+   "title": "Porch Swing Days - faster",
+   "file": "Porch Swing Days - faster.mp3",
+   "slug": "porchswingdaysfaster",
+   "feel": "Bright, Calming, Relaxed, Uplifting",
+   "length": "00:03:05"
+  },
+  {
+   "role": "tension",
+   "title": "Celtic Impulse",
+   "file": "Celtic Impulse.mp3",
+   "slug": "celticimpulse",
+   "feel": "Dark, Driving, Mystical",
+   "length": "00:02:38"
+  },
+  {
+   "role": "low",
+   "title": "Night of Chaos",
+   "file": "Night of Chaos.mp3",
+   "slug": "nightofchaos",
+   "feel": "Dark, Eerie, Mysterious, Unnerving",
+   "length": "00:03:30"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/mesin-raksasa/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Urban Gauntlet",
+   "file": "Urban Gauntlet.mp3",
+   "slug": "urbangauntlet",
+   "feel": "Epic, Intense",
+   "length": "00:03:29"
+  },
+  {
+   "role": "lift",
+   "title": "Big Mojo",
+   "file": "Big Mojo.mp3",
+   "slug": "bigmojo",
+   "feel": "Action, Dark, Driving, Epic, Grooving, Intense, Mystical",
+   "length": "00:02:37"
+  },
+  {
+   "role": "tension",
+   "title": "I Feel You",
+   "file": "I Feel You.mp3",
+   "slug": "ifeelyou",
+   "feel": "Driving, Grooving",
+   "length": "00:03:08"
+  },
+  {
+   "role": "low",
+   "title": "Controlled Chaos",
+   "file": "Controlled Chaos.mp3",
+   "slug": "controlledchaos",
+   "feel": "Dark, Eerie, Intense, Mysterious, Suspenseful, Unnerving",
+   "length": "00:05:52"
+  }
+ ]
+}

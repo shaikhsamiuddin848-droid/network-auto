@@ -1,0 +1,124 @@
+{
+  "id": "tarikh-al-hadarat",
+  "displayName": "Tarikh Al Hadarat",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 93,
+  "wave": "W4",
+  "engine": "E1 Doc-VO",
+  "lang": "AR",
+  "language": "Arabic — Modern Standard Arabic (فصحى) kept simple and spoken-sounding; kilometres and metres; Hijri dates only next to Gregorian ones.",
+  "audience": "Egypt, Saudi Arabia, the Gulf and the whole Arab world",
+  "niche": "D15 History in under-served languages",
+  "angle": "Civilisations + Islamic golden age",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Tarikh Al Hadarat: Civilisations + Islamic golden age. Faceless, voiceover only (no AI avatar or presenter). Format \"MANUSCRIPT\": illuminated pages animate; 'then -> today' inventions.",
+  "minMinutes": 18,
+  "targetMinutes": [
+    18,
+    25
+  ],
+  "script": {
+    "wordsRange": [
+      2484,
+      3825
+    ],
+    "wordsTarget": 3155,
+    "scenes": [
+      12,
+      20
+    ],
+    "renders": [
+      20,
+      45
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_LNz3DVVqUbPGc36ka8wR",
+    "name": "Ali - Deep & Clear Arabic Narration",
+    "speed": 1,
+    "wpm": 150,
+    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Arabic catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/tarikh-al-hadarat",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "ambient wonder",
+      "low mystery",
+      "slow cinematic"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "MANUSCRIPT",
+    "spine": "illuminated pages animate; 'then -> today' inventions",
+    "chapterWord": "المخطوطة",
+    "chapterStyle": "scroll",
+    "signature": [
+      {
+        "kind": "versus",
+        "labels": [
+          "آنذاك",
+          "اليوم"
+        ]
+      },
+      {
+        "kind": "card",
+        "labels": [
+          "اختراع"
+        ]
+      }
+    ],
+    "endLine": "اشترك",
+    "reconLabel": "إعادة بناء بالذكاء الاصطناعي"
+  },
+  "look": {
+    "shotSeconds": [
+      5,
+      7
+    ],
+    "realMin": 33,
+    "feel": "illuminated pages animate; 'then -> today' inventions"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Katibeh (#fbf0d4 with one word in #c99a2e), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/tarikh-al-hadarat",
+  "outputDir": "output/tarikh-al-hadarat",
+  "publish": {
+    "tags": [
+      "Tarikh Al Hadarat"
+    ],
+    "hashtags": [
+      "#TarikhAlHadarat"
+    ],
+    "footer": "Tarikh Al Hadarat: Civilisations + Islamic golden age.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#1e1609",
+      "surface": "#3b2c12",
+      "text": "#fbf0d4",
+      "muted": "#d5bd8b",
+      "accent": "#c99a2e",
+      "accent2": "#2b5f75"
+    },
+    "fonts": {
+      "title": "Katibeh",
+      "text": "Alexandria",
+      "data": "Cousine"
+    },
+    "mark": "Tarikh Al Hadarat",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

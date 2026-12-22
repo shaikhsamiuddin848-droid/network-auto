@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/lost-giants/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Double Drift",
+   "file": "Double Drift.mp3",
+   "slug": "doubledrift",
+   "feel": "Grooving, Dark, Mysterious",
+   "length": "00:04:08"
+  },
+  {
+   "role": "lift",
+   "title": "Sunshine (version 2)",
+   "file": "Sunshine ver 2.mp3",
+   "slug": "sunshineversion2",
+   "feel": "Bright, Calming, Relaxed",
+   "length": "00:03:45"
+  },
+  {
+   "role": "tension",
+   "title": "Fire Prelude",
+   "file": "Fire Prelude.mp3",
+   "slug": "fireprelude",
+   "feel": "Unnerving, Mysterious, Eerie, Intense",
+   "length": "00:05:04"
+  },
+  {
+   "role": "low",
+   "title": "With the Sea",
+   "file": "With the Sea.mp3",
+   "slug": "withthesea",
+   "feel": "Relaxed, Somber",
+   "length": "00:02:43"
+  }
+ ]
+}

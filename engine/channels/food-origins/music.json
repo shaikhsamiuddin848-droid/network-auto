@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/food-origins/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Smoother Move",
+   "file": "Smoother Move.mp3",
+   "slug": "smoothermove",
+   "feel": "Calming, Somber",
+   "length": "00:04:38"
+  },
+  {
+   "role": "lift",
+   "title": "Temple of the Manes",
+   "file": "Temple of the Manes.mp3",
+   "slug": "templeofthemanes",
+   "feel": "Dark, Mystical",
+   "length": "00:02:36"
+  },
+  {
+   "role": "tension",
+   "title": "Spellbound",
+   "file": "Spellbound.mp3",
+   "slug": "spellbound",
+   "feel": "Mystical, Eerie, Mysterious, Calming, Dark",
+   "length": "00:03:50"
+  },
+  {
+   "role": "low",
+   "title": "Trio for Piano, Cello, and Clarinet",
+   "file": "Trio for Piano, Cello, and Clarinet.mp3",
+   "slug": "trioforpianocelloandclarinet",
+   "feel": "Relaxed, Calming, Somber",
+   "length": "00:02:39"
+  }
+ ]
+}

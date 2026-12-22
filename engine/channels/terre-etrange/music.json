@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/terre-etrange/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Satiate - only percussion",
+   "file": "Satiate Percussion.mp3",
+   "slug": "satiateonlypercussion",
+   "feel": "Dark, Mysterious, Unnerving",
+   "length": "00:03:13"
+  },
+  {
+   "role": "lift",
+   "title": "Elf Meditation",
+   "file": "Elf Meditation.mp3",
+   "slug": "elfmeditation",
+   "feel": "Calming, Relaxed",
+   "length": "00:58:54"
+  },
+  {
+   "role": "tension",
+   "title": "Night on the Docks - Piano",
+   "file": "Night on the Docks.mp3",
+   "slug": "nightonthedockspiano",
+   "feel": "Dark, Somber, Relaxed",
+   "length": "00:02:54"
+  },
+  {
+   "role": "low",
+   "title": "Sancho Panza gets a Latte",
+   "file": "Sancho Panza gets a Latte.mp3",
+   "slug": "sanchopanzagetsalatte",
+   "feel": "Relaxed, Eerie, Mystical, Calming",
+   "length": "00:03:13"
+  }
+ ]
+}

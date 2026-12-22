@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/future-built/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Colossus",
+   "file": "Colossus.mp3",
+   "slug": "colossus",
+   "feel": "Action, Dark, Epic, Intense",
+   "length": "00:04:31"
+  },
+  {
+   "role": "lift",
+   "title": "Funky Chunk",
+   "file": "Funky Chunk.mp3",
+   "slug": "funkychunk",
+   "feel": "Bright, Grooving, Uplifting",
+   "length": "00:03:59"
+  },
+  {
+   "role": "tension",
+   "title": "The House of Leaves",
+   "file": "The House of Leaves.mp3",
+   "slug": "thehouseofleaves",
+   "feel": "Dark, Eerie, Intense, Suspenseful, Unnerving",
+   "length": "00:03:26"
+  },
+  {
+   "role": "low",
+   "title": "Digital Bark",
+   "file": "Digital Bark.mp3",
+   "slug": "digitalbark",
+   "feel": "Dark, Unnerving, Mysterious, Eerie",
+   "length": "00:04:27"
+  }
+ ]
+}

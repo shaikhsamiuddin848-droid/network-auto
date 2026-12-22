@@ -1,0 +1,101 @@
+no,niche,channel,status,language,type,angle,length_min,format (unique to this channel),engine,wave
+1,E0 Already running,Last Light,LIVE,EN,evergreen,Castaways / lost at sea / polar / desert survival,15-25,Linear film; photoreal AI reconstruction of the real people (disclosed); teal/ember grade; cut every 4-6 s,E2 Survival-Recon,W0
+2,E0 Already running,Dernier Souffle,PLANNED,FR,evergreen,Survival stories for France/Belgium/Swiss/Quebec,15-25,Storm-grey/flare-red film; countdown of the survivor's decisions,E2 Survival-Recon,W0
+3,E0 Already running,Strange Earth,LIVE,EN,evergreen,Strangest real places on Earth today,12+,Explorer's field journal; real place >= half,E1 Doc-VO,W0
+4,E0 Already running,Deep Time,LIVE,EN,evergreen,Earth's lost past + the discoveries,25-35,Premium museum film; slow full-screen past worlds,E1 Doc-VO,W0
+5,E0 Already running,Odd Origins,LIVE,EN,evergreen,Strangest living animals + evolution,25-35,Night-dive naturalist film; ink/biolume-cyan,E1 Doc-VO,W0
+6,E0 Already running,Buried Atlas,LIVE,EN,evergreen,Archaeology discoveries and HOW found,25-35,Museum catalogue come alive; umber/papyrus/lapis,E1 Doc-VO,W0
+7,E0 Already running,Decoded Planet,LIVE,EN,trend+evergreen,Geopolitics / megaprojects / mysteries for the US,12+,Dark news documentary; DOC cards,E1 Doc-VO,W0
+8,E0 Already running,Mega Machines,LIVE,EN,evergreen,Cinematic machines and megaprojects,12+,Full-screen; cut every 3-4 s; almost no text; second-person VO,E4 Cinematic,W0
+9,E0 Already running,Impact Desk,LIVE,EN,TREND,Disaster reconstruction in 24-72 h,10-15,Paper case-file look; blueprint cut-aways,E8 Fast-News,W0
+10,E0 Already running,Sketchy Money,LIVE,EN,evergreen,Cartoon money explainers,12+,Flat doodle cartoon; purple/blue dusk,E3 Cartoon,W0
+11,E0 Already running,Real Vice,LIVE,EN,TREND,Everything GTA 6,8-15,Neon Miami; official Rockstar media + commentary,E6 Media-Commentary,W0
+12,E0 Already running,Bell to Bell,LIVE,EN,evergreen,Boxing fight stories,15-25,Fight-night look; round cards,E1 Doc-VO,W0
+13,E0 Already running,Rishtay,LIVE,UR,evergreen,Urdu desi family drama,episodic,Classic PTV-serial look,E5 Drama,W0
+14,E0 Already running,Closed Doors,LIVE,EN,evergreen,English South Asian family thriller,episodic,Moody city-night thriller,E5 Drama,W0
+15,M1 Movies: behind the film,Real Story Behind,NEW,EN,evergreen,The true events behind famous films (archive-based),14-18,"FILM vs FACT: poster/still left, archive right; accuracy % meter fills per scene",E1 Doc-VO,W1
+16,M1 Movies: behind the film,Unmade,NEW,EN,evergreen,Cancelled / lost / never-made films,12-16,"SCRIPT PAGES: told through typed script + own storyboard sketches; 'what it would have cost' card",E1 Doc-VO,W3
+17,M1 Movies: behind the film,Scene Breakdown,NEW,EN,evergreen,How famous scenes / stunts / VFX were made,10-14,"ON-SET MAP: overhead set diagram with camera + crew dots moving; official featurette clips <= 8 s",E6 Media-Commentary,W4
+18,M1 Movies: behind the film,Box Office Brief,NEW,EN,TREND,Weekly box office + budgets + hit/flop,6-9,"OPENING-WEEKEND SCOREBOARD: horse-race bars of grosses vs a break-even line",E8 Fast-News,W2
+19,M2 Streaming & Asian entertainment,Streaming Wars,NEW,EN,TREND,Netflix / Disney / Prime business news,8-12,"SUBSCRIBER BATTLE: platforms as armies on a world map; subscriber counters",E8 Fast-News,W3
+20,M2 Streaming & Asian entertainment,Studio Ink,NEW,EN,evergreen,Anime industry business + studio stories (not recaps),12-16,"ANIMATION CEL: hand-drawn cels stack layer by layer; cost-per-episode meter",E3 Cartoon,W4
+21,M2 Streaming & Asian entertainment,Hallyu Desk,NEW,EN,TREND,K-drama / K-pop industry news + global charts,6-10,"WEEKLY CHART: pastel-neon Seoul look; ranking ladder moves up/down",E8 Fast-News,W5
+22,M2 Streaming & Asian entertainment,Track Record,NEW,EN,evergreen,Stories behind famous songs + music business,10-14,"VINYL: a record spins; each groove = a chapter; chart-position line drawn live",E3 Cartoon,W6
+23,M3 Desi cinema & dramas,Lollywood Tareekh,NEW,UR,evergreen,Pakistani film history (golden era Lahore to today),16-22,"CINEMA HOARDING: hand-painted billboard art style; reels as chapter cards",E1 Doc-VO,W2
+24,M3 Desi cinema & dramas,Drama Industry,NEW,UR,trend+evergreen,Pakistani TV-drama business: ratings / channels / costs,10-14,"TRP METER: ratings meter + cost-per-episode; channel-vs-channel scoreboard",E3 Cartoon,W3
+25,M3 Desi cinema & dramas,Filmi Sach,NEW,HI,evergreen,Real stories behind Indian + Pakistani films,12-16,"ASLI vs FILMI: newspaper-clipping collage; 'asli' / 'filmi' stamps per scene",E1 Doc-VO,W4
+26,M3 Desi cinema & dramas,Box Office Desi,NEW,HI,TREND,Bollywood / Lollywood box office day by day,6-9,"HOUSEFULL BOARD: cinema ticket-window board; day-wise collection; HIT/FLOP stamp",E8 Fast-News,W1
+27,M3 Desi cinema & dramas,Dizi Ki Asal Tareekh,NEW,UR,trend+evergreen,Turkish historical dramas vs real Ottoman/Seljuk history,14-20,"DRAMA MEIN / TAREEKH MEIN: Ottoman-miniature maps; two-column truth cards",E1 Doc-VO,W1
+28,M4 Films in Arabic & Spanish,Hikayat Al Aflam,NEW,AR,evergreen,Real stories behind famous films (Arab audience),12-16,"FILM STRIP: archive photos ride a moving film strip; calligraphy chapter titles",E1 Doc-VO,W3
+29,M4 Films in Arabic & Spanish,Haqiqat Al Musalsal,NEW,AR,trend+evergreen,Arabic + Turkish historical series vs real history,14-20,"MAJLIS: storyteller's majlis set; verdict scroll unrolls after each claim",E1 Doc-VO,W5
+30,M4 Films in Arabic & Spanish,Cine Real,NEW,ES,evergreen,Real stories behind films (LatAm + Hollywood),12-16,"EXPEDIENTE: folder per film; REAL / INVENTADO rubber stamps",E1 Doc-VO,W4
+31,M4 Films in Arabic & Spanish,Taquilla,NEW,ES,TREND,Weekly box office Spain + LatAm,6-9,"LUCHA BRACKET: films fight in a wrestling-style weekly bracket",E8 Fast-News,W6
+32,D1 Survival: new languages,Ultimo Aliento,NEW,ES,evergreen,LatAm survivors first (Andes / Amazon / Atacama),18-25,"DAY COUNTER: DIA 1, DIA 2...; water/food/body meter on screen",E2 Survival-Recon,W1
+33,D1 Survival: new languages,Death Zone,NEW,EN,trend+evergreen,Mountain / Everest / climbing / cave disasters,15-20,"ALTITUDE: 3D mountain spine; each camp = chapter; oxygen + temperature gauge",E2 Survival-Recon,W1
+34,D1 Survival: new languages,Al Najat,NEW,AR,evergreen,Arab-world desert + sea survival,15-20,"SURVIVOR'S VOICE: first person (narrated, disclosed); silhouettes only",E2 Survival-Recon,W3
+35,D1 Survival: new languages,Ueberleben,NEW,DE,evergreen,Alps / North Sea / WWII escapes,15-20,"ENTSCHEIDUNG: pauses at 3 decisions - 'what would you do?' - then the real choice",E2 Survival-Recon,W2
+36,D1 Survival: new languages,Sobreviventes,NEW,PT-BR,evergreen,Amazon / sea / flood survival (Brazil first),15-20,"RADIO DIARY: recreated radio-log entries + map pings; warm-tropical palette",E2 Survival-Recon,W5
+37,D2 Survival: Asian languages,Bachke Aaye,NEW,HI,evergreen,Indian + world survival stories,15-20,"AKHBAAR: told through day-by-day newspaper front pages",E2 Survival-Recon,W2
+38,D2 Survival: Asian languages,Selamat,NEW,ID,evergreen,Indonesian + Asian survival (volcano / sea / jungle),15-20,"RESCUE MAP: told from the rescuers' side; search grid fills square by square",E2 Survival-Recon,W4
+39,D2 Survival: Asian languages,Hayatta Kalanlar,NEW,TR,evergreen,Survival stories for Turkey (quake / mountain / sea),15-20,"POCKET WATCH: one ticking watch counts the hours; sepia grade",E2 Survival-Recon,W5
+40,D2 Survival: Asian languages,Bachar Golpo,NEW,BN,evergreen,Bangladesh + Bengal cyclone / river / flood survival,15-20,"WATER LEVEL: a rising water gauge is the spine; each metre = a chapter",E2 Survival-Recon,W6
+41,D3 Strange places: big languages,Planeta Extrano,NEW,ES,evergreen,Strange places + mysteries (LatAm first),12-16,"EXPEDITION: GPS title cards; route line; 'expedition day' chapters",E1 Doc-VO,W2
+42,D3 Strange places: big languages,Terra Estranha,NEW,PT-BR,evergreen,Strange places (Brazil first),12-16,"MAPA VIVO: hand-drawn map inks itself; 'perigo' danger rating",E1 Doc-VO,W3
+43,D3 Strange places: big languages,Ajaib Al Ard,NEW,AR,evergreen,Wonders of the Arab world + Earth,12-16,"TOP-5 COUNTDOWN: desert-gold look; 5 places per video",E1 Doc-VO,W2
+44,D3 Strange places: big languages,Ajab Duniya,NEW,HI,evergreen,Strange places for an Indian audience,12-16,"POSTCARD: each place flips in as a postcard with a danger stamp",E1 Doc-VO,W3
+45,D3 Strange places: big languages,Bumi Aneh,NEW,ID,evergreen,Strange places for Indonesia,12-16,"FEAR LADDER: places climb a 1-10 scariness ladder; scariest last",E1 Doc-VO,W4
+46,D4 Strange places: more languages,Garip Dunya,NEW,TR,evergreen,Strange places for Turkey,12-16,"COMPASS: needle swings to the next place; bearing + distance from Istanbul",E1 Doc-VO,W4
+47,D4 Strange places: more languages,Terre Etrange,NEW,FR,evergreen,Strange places for French speakers,12-16,"CARNET: watercolour sketchbook pages paint themselves",E1 Doc-VO,W5
+48,D4 Strange places: more languages,Raetselhafte Erde,NEW,DE,evergreen,Strange places for German speakers,12-16,"GUTACHTEN: scientific report template - hypothesis / evidence / verdict",E1 Doc-VO,W5
+49,D4 Strange places: more languages,Ajob Prithibi,NEW,BN,evergreen,Strange places in Bengali,12-16,"NOUKA: a boat travels the rivers of a map to each place",E1 Doc-VO,W6
+50,D5 Giant machines: new languages,Maquinas Colosales,NEW,ES,evergreen,Giant machines (mining / ports / Panama Canal),10-14,"RECORD BREAKER: vs the previous record holder; podium at the end",E4 Cinematic,W3
+51,D5 Giant machines: new languages,Giganten,NEW,DE,evergreen,German engineering + giant machines,10-14,"5 TESTS: load / heat / speed...; pass/fail stamps; Bauhaus look",E4 Cinematic,W2
+52,D5 Giant machines: new languages,Alaat Amlaqa,NEW,AR,evergreen,Gulf megaprojects + giant machines,10-14,"NUMBERS-FIRST: every scene opens on a giant Arabic numeral",E4 Cinematic,W4
+53,D5 Giant machines: new languages,Mahayantra,NEW,HI,evergreen,Giant machines for India,10-14,"JUGAAD vs GIANT: everyday desi tool vs the giant machine doing the same job",E4 Cinematic,W3
+54,D5 Giant machines: new languages,Mesin Raksasa,NEW,ID,evergreen,Giant machines for Indonesia (mining / ports),10-14,"12-HOUR SHIFT: one work shift of the machine; clock + output counter",E4 Cinematic,W5
+55,D6 Megaprojects & rail,Unfinished,NEW,EN,evergreen,Failed / abandoned megaprojects,14-18,"BUDGET OVERRUN: cost meter climbs from promised budget to final loss",E1 Doc-VO,W2
+56,D6 Megaprojects & rail,Built Big,NEW,EN,TREND,Megaprojects under construction now,8-12,"PROGRESS REPORT: % complete bar; satellite before/after",E4 Cinematic,W4
+57,D6 Megaprojects & rail,Rail Giants,NEW,EN,evergreen,Trains / railways / high-speed lines,14-18,"CAB RIDE: whole video rides the line first to last station",E4 Cinematic,W3
+58,D6 Megaprojects & rail,Ancient Engineers,NEW,EN,evergreen,How ancients built it,12-16,"BUILD-ALONG: monument rises from empty ground; workforce/years/stones counters",E4 Cinematic,W5
+59,D7 Transport disasters,Black Box,NEW,EN,trend+evergreen,Air-crash investigations,15-20,"COCKPIT REPLAY: instrument panel + flight path in real time; report findings checklist",E2 Survival-Recon,W1
+60,D7 Transport disasters,Deep Hull,NEW,EN,evergreen,Ship disasters and sinkings,15-20,"TILT: ship cross-section tilts and floods compartment by compartment",E2 Survival-Recon,W3
+61,D7 Transport disasters,Airline Ledger,NEW,EN,evergreen,Airline / airport business,10-14,"TICKET BREAKDOWN: one ticket cut into fuel / tax / crew / profit slices",E3 Cartoon,W5
+62,D7 Transport disasters,Hadsa Files,NEW,UR,trend+evergreen,Air / rail / bus / building disasters in Urdu,12-16,"INQUIRY REPORT: kya hua / kyun hua / zimmedar kaun / sabaq headings",E2 Survival-Recon,W2
+63,D8 Abandoned & underground,Abandoned Atlas,NEW,EN,evergreen,Ghost towns / abandoned cities,14-18,"THEN/NOW: wipe between alive (archive) and dead (today); year ticks to last resident",E1 Doc-VO,W2
+64,D8 Abandoned & underground,Under Ground,NEW,EN,evergreen,Caves / underground cities / bunkers / mines,12-16,"DESCENT: one vertical cross-section scrolls down; depth meter",E1 Doc-VO,W4
+65,D8 Abandoned & underground,Verlassene Orte,NEW,DE,evergreen,Abandoned places for German speakers,12-16,"INVENTORY: objects left behind catalogued like museum labels",E1 Doc-VO,W6
+66,D8 Abandoned & underground,Lugares Abandonados,NEW,ES,evergreen,Abandoned places (LatAm + Spain),12-16,"LA LLAVE: a key opens the site room by room",E1 Doc-VO,W6
+67,D9 Ocean / giants / daily-life history,Abyssal,NEW,EN,evergreen,Deep ocean only,15-20,"DIVE: one submersible descent; depth/pressure/light gauges",E1 Doc-VO,W2
+68,D9 Ocean / giants / daily-life history,Lost Giants,NEW,EN,trend+evergreen,Extinct megafauna / de-extinction news,14-18,"SIZE-UP: every giant next to a human/bus; 'could it live today?' verdict",E1 Doc-VO,W4
+69,D9 Ocean / giants / daily-life history,Ordinary Ancients,NEW,EN,evergreen,What daily life was really like,12-16,"SECOND-PERSON DAY: 'You wake up in Rome, 79 AD' hour by hour",E1 Doc-VO,W3
+70,D9 Ocean / giants / daily-life history,Food Origins,NEW,EN,evergreen,History of foods (spices / sugar / biryani),12-16,"SPICE ROUTE: food travels a trade-route map; recipe card changes per stop",E1 Doc-VO,W6
+71,D10 Mysteries (gap angles),Declassified,NEW,EN,TREND,Newly released government files,10-14,"REDACTED: real document pages; black bars lift one by one",E1 Doc-VO,W3
+72,D10 Mysteries (gap angles),Lost Treasure,NEW,EN,trend+evergreen,Treasure hunts / shipwreck gold / new finds,14-18,"TREASURE MAP: parchment map; X moves with clues; 'value today' counter",E1 Doc-VO,W4
+73,D10 Mysteries (gap angles),Vanished,NEW,EN,evergreen,Real disappearances,14-18,"LAST KNOWN POSITION: pulsing last point; theories as routes; probability bars",E1 Doc-VO,W1
+74,D10 Mysteries (gap angles),Rahasya Files,NEW,HI,evergreen,Mysteries for an Indian audience,12-16,"GUPT FILE: typewriter dossier pages; SULJHA / ANSULJHA verdict",E1 Doc-VO,W4
+75,D10 Mysteries (gap angles),Asrar Ghamida,NEW,AR,evergreen,Mysteries in Arabic,12-16,"THEORY TOURNAMENT: 8 theories in a knockout bracket",E1 Doc-VO,W6
+76,D11 How it's made & what it costs,Factory Floor,NEW,EN,evergreen,How everyday things are made at scale,10-14,"ONE ITEM JOURNEY: single item raw material to your hand; station counter",E4 Cinematic,W3
+77,D11 How it's made & what it costs,Price Explained,NEW,EN,evergreen,Why X is so expensive,8-12,"PRICE TAG: giant tag cut down to $0, each cut a reason",E3 Cartoon,W1
+78,D11 How it's made & what it costs,Keemat Kyun,NEW,UR,evergreen,Why things cost so much in Pakistan + world,8-12,"BAZAAR: cartoon shopkeeper haggles; each reason moves the price",E3 Cartoon,W2
+79,D11 How it's made & what it costs,Por Que Cuesta,NEW,ES,evergreen,Why X is so expensive (Spanish),8-12,"SUBASTA: auction - price climbs bid by bid, each bid a reason",E3 Cartoon,W5
+80,D12 Fast-turn science & tech,Orbit Daily,NEW,EN,TREND,Space news in 24-72 h,6-9,"NEWS DESK: 3 numbered stories; launch board; next-launch countdown",E8 Fast-News,W2
+81,D12 Fast-turn science & tech,EV Shift,NEW,EN,TREND,EV + battery news / China car industry,8-12,"CHARGE BAR: battery icon fills per story; weekly range/price table",E8 Fast-News,W5
+82,D12 Fast-turn science & tech,Longevity Lab,NEW,EN,TREND,Ageing-science news (no medical advice),8-12,"TRIAL TRACKER: mouse-to-human pipeline; 'how sure are we' dial",E8 Fast-News,W6
+83,D12 Fast-turn science & tech,Future Built,NEW,EN,trend+evergreen,Fusion / quantum / robots / batteries,12-16,"READINESS SCALE: 1-9 ladder; 'when can you buy it' verdict",E4 Cinematic,W6
+84,D13 Sleep & calm long-form,Sleepy History,NEW,EN,evergreen,Calm history for sleep,120-180,"Candle-lit study; very slow painting pans; whisper-soft VO",E7 Sleep,W1
+85,D13 Sleep & calm long-form,Sleepy Cosmos,NEW,EN,evergreen,Calm space for sleep,120-180,"Slow drift Sun to the edge; star-field only; no text",E7 Sleep,W3
+86,D13 Sleep & calm long-form,Sleepy Earth,NEW,EN,evergreen,Calm nature / ocean for sleep,120-180,"Rain + ocean bed; one landscape per 10 min",E7 Sleep,W5
+87,D13 Sleep & calm long-form,Neend Kahaniyan,NEW,UR,evergreen,Calm Urdu stories for sleep,60-120,"Raat ki kahani; lantern-lit village art; folk tale + history",E7 Sleep,W4
+88,D14 Urdu documentaries,Tareekh Files,NEW,UR,evergreen,Subcontinent history (Mughals / Partition),18-25,"DASTAAN: dastangoi voice; miniature-painting art; calligraphy chapters",E1 Doc-VO,W1
+89,D14 Urdu documentaries,Duniya Decoded,NEW,UR,TREND,Geopolitics explained in Urdu,10-14,"KHABAR KE PEECHAY: headline + 3 sawal (kya / kyun / Pakistan pe asar)",E8 Fast-News,W1
+90,D14 Urdu documentaries,Ilm Ki Duniya,NEW,UR,evergreen,Science / space / Earth in Urdu,12-16,"SAWAL-JAWAB: one question per video; chalkboard + real footage",E1 Doc-VO,W2
+91,D14 Urdu documentaries,Islami Tareekh,NEW,UR,evergreen,Islamic history (scholar-checked),18-25,"SAFARNAMA: city-by-city journey; geometric frames; sources card",E1 Doc-VO,W3
+92,D14 Urdu documentaries,Boundary Line,NEW,UR,trend+evergreen,Cricket stories + big-match context,12-16,"SCORECARD: overs = chapters, wickets = setbacks; live scoreboard",E1 Doc-VO,W2
+93,D15 History in under-served languages,Tarikh Al Hadarat,NEW,AR,evergreen,Civilisations + Islamic golden age,18-25,"MANUSCRIPT: illuminated pages animate; 'then -> today' inventions",E1 Doc-VO,W4
+94,D15 History in under-served languages,Imperios,NEW,ES,evergreen,Aztec / Inca / Maya / Spanish empire,18-25,"CODEX MURAL: story painted across one long scrolling mural",E1 Doc-VO,W5
+95,D15 History in under-served languages,Itihasher Golpo,NEW,BN,evergreen,Bengal + world history in Bengali,16-22,"PATACHITRA: scroll-painting art unrolls with the story",E1 Doc-VO,W6
+96,D15 History in under-served languages,Sejarah Kelam,NEW,ID,evergreen,Dark / hidden history for Indonesia,16-22,"WAYANG: shadow-puppet silhouettes act out the history",E1 Doc-VO,W5
+97,D16 AI drama in new languages,Secretos de Familia,NEW,ES,evergreen,Telenovela-style family drama,episodic,"TELENOVELA: bright colours; dramatic zooms; freeze-frame cliffhanger",E5 Drama,W4
+98,D16 AI drama in new languages,Bayt Al Asrar,NEW,AR,evergreen,Arabic Gulf family drama,episodic,"DIARY: each episode from one family member's diary; rotating narrator",E5 Drama,W5
+99,D16 AI drama in new languages,Kisah Keluarga,NEW,ID,evergreen,Indonesian family drama (sinetron audience),episodic,"THE HOUSE NARRATES: the family home tells each episode",E5 Drama,W6
+100,D16 AI drama in new languages,Aile Sirlari,NEW,TR,evergreen,Turkish family drama,episodic,"DINNER TABLE: slow cinematic takes; every episode ends at the family dinner table",E5 Drama,W6

@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/bayt-al-asrar/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Deep Relaxation",
+   "file": "Deep Relaxation.mp3",
+   "slug": "deeprelaxation",
+   "feel": "Calming, Relaxed",
+   "length": "00:51:08"
+  },
+  {
+   "role": "lift",
+   "title": "Apero Hour",
+   "file": "Apero Hour.mp3",
+   "slug": "aperohour",
+   "feel": "Bright, Grooving, Relaxed",
+   "length": "00:04:43"
+  },
+  {
+   "role": "tension",
+   "title": "I Knew a Guy",
+   "file": "I Knew a Guy.mp3",
+   "slug": "iknewaguy",
+   "feel": "Dark, Mysterious",
+   "length": "00:02:47"
+  },
+  {
+   "role": "low",
+   "title": "Moorland",
+   "file": "Moorland.mp3",
+   "slug": "moorland",
+   "feel": "Dark, Somber",
+   "length": "00:05:39"
+  }
+ ]
+}

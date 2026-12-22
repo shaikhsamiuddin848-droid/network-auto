@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/sleepy-history/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "The Sky of our Ancestors",
+   "file": "The Sky of our Ancestors.mp3",
+   "slug": "theskyofourancestors",
+   "feel": "Calming, Grooving, Mystical",
+   "length": "00:07:11"
+  },
+  {
+   "role": "lift",
+   "title": "Ancient Winds",
+   "file": "Ancient Winds.mp3",
+   "slug": "ancientwinds",
+   "feel": "Calming, Relaxed",
+   "length": "00:58:54"
+  },
+  {
+   "role": "tension",
+   "title": "That Zen Moment",
+   "file": "That Zen Moment.mp3",
+   "slug": "thatzenmoment",
+   "feel": "Calming, Mystical, Relaxed",
+   "length": "00:10:02"
+  },
+  {
+   "role": "low",
+   "title": "Moonlight Beach",
+   "file": "Moonlight Beach.mp3",
+   "slug": "moonlightbeach",
+   "feel": "Bright, Grooving, Relaxed",
+   "length": "00:05:39"
+  }
+ ]
+}

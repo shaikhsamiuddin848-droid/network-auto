@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/giganten/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Martian Cowboy",
+   "file": "Martian Cowboy.mp3",
+   "slug": "martiancowboy",
+   "feel": "Dark, Eerie, Epic, Somber, Unnerving",
+   "length": "00:02:58"
+  },
+  {
+   "role": "lift",
+   "title": "Stormfront",
+   "file": "Stormfront.mp3",
+   "slug": "stormfront",
+   "feel": "Dark, Epic, Intense, Suspenseful, Unnerving",
+   "length": "00:05:34"
+  },
+  {
+   "role": "tension",
+   "title": "Cognitive Dissonance",
+   "file": "Cognitive Dissonance.mp3",
+   "slug": "cognitivedissonance",
+   "feel": "Driving, Aggressive, Action",
+   "length": "00:04:48"
+  },
+  {
+   "role": "low",
+   "title": "The Path of the Goblin King",
+   "file": "The Path of the Goblin King.mp3",
+   "slug": "thepathofthegoblinking",
+   "feel": "Mysterious, Relaxed",
+   "length": "00:03:26"
+  }
+ ]
+}

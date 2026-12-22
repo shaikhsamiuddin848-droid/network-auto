@@ -1,0 +1,110 @@
+{
+  "id": "neend-kahaniyan",
+  "displayName": "Neend Kahaniyan",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 87,
+  "wave": "W4",
+  "engine": "E7 Sleep",
+  "lang": "UR",
+  "language": "Urdu — Urdu in Urdu script (never Roman Urdu), simple spoken Pakistani Urdu (not heavy Persian/Arabic vocabulary); common English words (crash, report, engine) may stay in English in Urdu script; numbers in words or digits as they are spoken; dates like ۱۹۴۷ or 1947 read naturally; kilometres and metres.",
+  "audience": "Pakistan first, Urdu speakers worldwide (UK, Gulf, India) second",
+  "niche": "D13 Sleep & calm long-form",
+  "angle": "Calm Urdu stories for sleep",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Neend Kahaniyan: Calm Urdu stories for sleep. Faceless, voiceover only (no AI avatar or presenter). Format \"Raat ki kahani; lantern-lit village art; folk tale + history\": Raat ki kahani; lantern-lit village art; folk tale + history.",
+  "minMinutes": 60,
+  "targetMinutes": [
+    60,
+    120
+  ],
+  "script": {
+    "wordsRange": [
+      6210,
+      13800
+    ],
+    "wordsTarget": 10005,
+    "scenes": [
+      24,
+      60
+    ],
+    "renders": [
+      30,
+      70
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_xii3UtXQzEFyOzNYw7F1",
+    "name": "Khairul Bashar - Warm & Conversational",
+    "speed": 0.88,
+    "wpm": 115,
+    "note": "Picked for E7 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Urdu catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/neend-kahaniyan",
+    "dbUnderVoice": -16,
+    "crossfade": 4,
+    "moods": [
+      "sleep ambient",
+      "soft piano",
+      "drone"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "Raat ki kahani; lantern-lit village art; folk tale + history",
+    "spine": "Raat ki kahani; lantern-lit village art; folk tale + history",
+    "chapterWord": "",
+    "chapterStyle": "rules",
+    "signature": [],
+    "endLine": "سبسکرائب کریں",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      18,
+      40
+    ],
+    "realMin": 30,
+    "feel": "Raat ki kahani; lantern-lit village art; folk tale + history"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Mirza (#f8ecd2 with one word in #ffb347), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/neend-kahaniyan",
+  "outputDir": "output/neend-kahaniyan",
+  "publish": {
+    "tags": [
+      "Neend Kahaniyan"
+    ],
+    "hashtags": [
+      "#NeendKahaniyan"
+    ],
+    "footer": "Neend Kahaniyan: Calm Urdu stories for sleep.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0d0a14",
+      "surface": "#1d1729",
+      "text": "#f8ecd2",
+      "muted": "#b8a68a",
+      "accent": "#ffb347",
+      "accent2": "#6c5b9e"
+    },
+    "fonts": {
+      "title": "Mirza",
+      "text": "Gulzar",
+      "data": "Fira Mono"
+    },
+    "mark": "Neend Kahaniyan",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

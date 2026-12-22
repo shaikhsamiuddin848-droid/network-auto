@@ -1,0 +1,123 @@
+{
+  "id": "ev-shift",
+  "displayName": "EV Shift",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 81,
+  "wave": "W5",
+  "engine": "E8 Fast-News",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "D12 Fast-turn science & tech",
+  "angle": "EV + battery news / China car industry",
+  "type": "TREND",
+  "style": "footage",
+  "description": "EV Shift: EV + battery news / China car industry. Faceless, voiceover only (no AI avatar or presenter). Format \"CHARGE BAR\": battery icon fills per story; weekly range/price table.",
+  "minMinutes": 8,
+  "targetMinutes": [
+    8,
+    12
+  ],
+  "script": {
+    "wordsRange": [
+      1178,
+      1958
+    ],
+    "wordsTarget": 1568,
+    "scenes": [
+      8,
+      14
+    ],
+    "renders": [
+      10,
+      25
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_KvF881AAumkuIe41Xt0N",
+    "name": "Josh - Professional, Warm, Deep",
+    "speed": 1,
+    "wpm": 160,
+    "note": "Picked for E8 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/ev-shift",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "news pulse",
+      "modern electronic"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "CHARGE BAR",
+    "spine": "battery icon fills per story; weekly range/price table",
+    "chapterWord": "CHARGE",
+    "chapterStyle": "bar",
+    "signature": [
+      {
+        "kind": "meter",
+        "labels": [
+          "CHARGE"
+        ]
+      },
+      {
+        "kind": "bars",
+        "labels": [
+          "RANGE",
+          "PRICE"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 30,
+    "feel": "battery icon fills per story; weekly range/price table"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Krona One (#eafff4 with one word in #00f5a0), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "clear news headline with the key fact, ≤ 60 characters, no clickbait words, no ALL CAPS",
+  "projectsDir": "projects/ev-shift",
+  "outputDir": "output/ev-shift",
+  "publish": {
+    "tags": [
+      "EV Shift"
+    ],
+    "hashtags": [
+      "#EVShift"
+    ],
+    "footer": "EV Shift: EV + battery news / China car industry.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#06130e",
+      "surface": "#0f2a1f",
+      "text": "#eafff4",
+      "muted": "#8fc2a9",
+      "accent": "#00f5a0",
+      "accent2": "#ffe066"
+    },
+    "fonts": {
+      "title": "Krona One",
+      "text": "Urbanist",
+      "data": "Reddit Mono"
+    },
+    "mark": "EV Shift",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/bachke-aaye/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Eternal Terminal",
+   "file": "Eternal Terminal.mp3",
+   "slug": "eternalterminal",
+   "feel": "Dark, Driving, Epic",
+   "length": "00:03:18"
+  },
+  {
+   "role": "lift",
+   "title": "Grand Dark Waltz Allegretto",
+   "file": "Grand Dark Waltz Allegretto.mp3",
+   "slug": "granddarkwaltzallegretto",
+   "feel": "Relaxed, Calming, Grooving",
+   "length": "00:07:30"
+  },
+  {
+   "role": "tension",
+   "title": "Right Behind You",
+   "file": "Right Behind You.mp3",
+   "slug": "rightbehindyou",
+   "feel": "Eerie, Mysterious, Unnerving",
+   "length": "00:04:22"
+  },
+  {
+   "role": "low",
+   "title": "Tikopia",
+   "file": "Tikopia.mp3",
+   "slug": "tikopia",
+   "feel": "Dark, Driving, Grooving",
+   "length": "00:03:48"
+  }
+ ]
+}

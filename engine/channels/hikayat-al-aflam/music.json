@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/hikayat-al-aflam/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Brittle Rille",
+   "file": "Brittle Rille.mp3",
+   "slug": "brittlerille",
+   "feel": "Bright, Calming, Mysterious",
+   "length": "00:03:49"
+  },
+  {
+   "role": "lift",
+   "title": "Lobby Time",
+   "file": "Lobby Time.mp3",
+   "slug": "lobbytime",
+   "feel": "Calming, Grooving, Relaxed",
+   "length": "00:03:13"
+  },
+  {
+   "role": "tension",
+   "title": "Day of Chaos",
+   "file": "Day of Chaos.mp3",
+   "slug": "dayofchaos",
+   "feel": "Dark, Eerie, Mysterious, Suspenseful, Unnerving",
+   "length": "00:04:10"
+  },
+  {
+   "role": "low",
+   "title": "Exotic Battle",
+   "file": "Exotic Battle.mp3",
+   "slug": "exoticbattle",
+   "feel": "Action, Aggressive, Epic, Mysterious, Unnerving",
+   "length": "00:02:49"
+  }
+ ]
+}

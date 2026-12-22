@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/sobreviventes/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Hidden Wonders",
+   "file": "Hidden Wonders.mp3",
+   "slug": "hiddenwonders",
+   "feel": "Grooving, Dark, Mysterious",
+   "length": "00:03:00"
+  },
+  {
+   "role": "lift",
+   "title": "Study And Relax",
+   "file": "Study And Relax.mp3",
+   "slug": "studyandrelax",
+   "feel": "Calming, Grooving, Relaxed",
+   "length": "00:03:43"
+  },
+  {
+   "role": "tension",
+   "title": "Shadowlands 5 - Antechamber",
+   "file": "Shadowlands 5 - Antechamber.mp3",
+   "slug": "shadowlands5antechamber",
+   "feel": "Eerie, Intense, Unnerving",
+   "length": "00:02:58"
+  },
+  {
+   "role": "low",
+   "title": "Spacial Harvest",
+   "file": "Spacial Harvest.mp3",
+   "slug": "spacialharvest",
+   "feel": "Dark, Eerie, Mysterious, Mystical, Unnerving",
+   "length": "00:10:54"
+  }
+ ]
+}

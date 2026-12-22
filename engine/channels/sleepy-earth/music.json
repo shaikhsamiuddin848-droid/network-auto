@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/sleepy-earth/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Perspectives",
+   "file": "Perspectives.mp3",
+   "slug": "perspectives",
+   "feel": "Calming, Relaxed, Uplifting",
+   "length": "00:11:58"
+  },
+  {
+   "role": "lift",
+   "title": "Port Horizon",
+   "file": "Port Horizon.mp3",
+   "slug": "porthorizon",
+   "feel": "Calming, Relaxed, Unnerving",
+   "length": "00:05:23"
+  },
+  {
+   "role": "tension",
+   "title": "Limit 70",
+   "file": "Limit 70.mp3",
+   "slug": "limit70",
+   "feel": "Calming, Grooving, Relaxed",
+   "length": "00:05:02"
+  },
+  {
+   "role": "low",
+   "title": "Space Jazz",
+   "file": "Space Jazz.mp3",
+   "slug": "spacejazz",
+   "feel": "Bright, Grooving, Relaxed",
+   "length": "00:06:10"
+  }
+ ]
+}

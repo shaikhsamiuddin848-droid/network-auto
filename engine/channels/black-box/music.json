@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/black-box/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Stoneworld Battle",
+   "file": "Stoneworld Battle.mp3",
+   "slug": "stoneworldbattle",
+   "feel": "Action, Aggressive, Dark, Driving, Eerie",
+   "length": "00:03:54"
+  },
+  {
+   "role": "lift",
+   "title": "Pleasant Porridge",
+   "file": "Pleasant Porridge.mp3",
+   "slug": "pleasantporridge",
+   "feel": "Calming, Grooving, Relaxed",
+   "length": "00:02:51"
+  },
+  {
+   "role": "tension",
+   "title": "Bent and Broken",
+   "file": "Bent and Broken.mp3",
+   "slug": "bentandbroken",
+   "feel": "Dark, Eerie, Intense, Mysterious, Unnerving",
+   "length": "00:04:28"
+  },
+  {
+   "role": "low",
+   "title": "Shamanistic",
+   "file": "Shamanistic.mp3",
+   "slug": "shamanistic",
+   "feel": "Dark, Driving, Eerie, Mysterious, Mystical",
+   "length": "00:03:02"
+  }
+ ]
+}

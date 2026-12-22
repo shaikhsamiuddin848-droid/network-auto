@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Tenerife airport disaster",
+  "url": "https://en.wikipedia.org/wiki/Tenerife_airport_disaster",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Tenerife North–Ciudad de La Laguna Airport",
+  "url": "https://en.wikipedia.org/wiki/Tenerife_North%E2%80%93Ciudad_de_La_Laguna_Airport",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "International Tenerife Memorial March 27, 1977",
+  "url": "https://en.wikipedia.org/wiki/International_Tenerife_Memorial_March_27,_1977",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Tenerife 1977: The Runway Collision That Changed the Language of Aviation",
+  "url": "https://aerocorner.com/blog/tenerife-1977/",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Final Report Collision between B747 KLM and B747 PAN AM Los Rodeos ...",
+  "url": "https://skybrary.aero/bookshelf/final-report-collision-between-b747-klm-and-b747-pan-am-los-rodeos-tenerife-spain-27031977",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "NewspaperSG",
+  "url": "http://eresources.nlb.gov.sg/newspapers/Digitised/Page/newnation19770404-1.1.5",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Collision at Los Rodeos, Tenerife",
+  "url": "https://spiral.lynn.edu/studentpubs/99",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "The Tenerife Airport Disaster - the worst in aviation history",
+  "url": "http://www.tenerife-information-centre.com/tenerife-airport-disaster.html",
+  "file": "web-8.md"
+ }
+]

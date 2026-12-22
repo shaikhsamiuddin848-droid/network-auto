@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/factory-floor/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Thaxted (Holst)",
+   "file": "Thaxted.mp3",
+   "slug": "thaxtedholst",
+   "feel": "Uplifting, Epic",
+   "length": "00:02:33"
+  },
+  {
+   "role": "lift",
+   "title": "Enchanted Journey",
+   "file": "Enchanted Journey.mp3",
+   "slug": "enchantedjourney",
+   "feel": "Bright, Calming, Mystical, Uplifting",
+   "length": "00:04:30"
+  },
+  {
+   "role": "tension",
+   "title": "Jerry Five",
+   "file": "Jerry Five.mp3",
+   "slug": "jerryfive",
+   "feel": "Driving, Grooving, Relaxed",
+   "length": "00:02:40"
+  },
+  {
+   "role": "low",
+   "title": "Teller of the Tales",
+   "file": "Teller of the Tales.mp3",
+   "slug": "tellerofthetales",
+   "feel": "Calming, Mysterious, Relaxed, Somber",
+   "length": "00:03:32"
+  }
+ ]
+}

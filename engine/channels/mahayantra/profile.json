@@ -1,0 +1,118 @@
+{
+  "id": "mahayantra",
+  "displayName": "Mahayantra",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 53,
+  "wave": "W3",
+  "engine": "E4 Cinematic",
+  "lang": "HI",
+  "language": "Hindi — Hindi in Devanagari, everyday spoken Hindustani (not Sanskritised); common English words may stay; kilometres and metres; rupee amounts in lakh/crore.",
+  "audience": "India first, Hindi speakers worldwide second",
+  "niche": "D5 Giant machines: new languages",
+  "angle": "Giant machines for India",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Mahayantra: Giant machines for India. Faceless, voiceover only (no AI avatar or presenter). Format \"JUGAAD vs GIANT\": everyday desi tool vs the giant machine doing the same job.",
+  "minMinutes": 10,
+  "targetMinutes": [
+    10,
+    14
+  ],
+  "script": {
+    "wordsRange": [
+      1380,
+      2142
+    ],
+    "wordsTarget": 1761,
+    "scenes": [
+      12,
+      20
+    ],
+    "renders": [
+      40,
+      70
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_qTfOSzFD6Gj0Lqj24KTF",
+    "name": "Heena M - Engaging Cinematic Narrator",
+    "speed": 1,
+    "wpm": 150,
+    "note": "Picked for E4 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Hindi catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/mahayantra",
+    "dbUnderVoice": -17,
+    "crossfade": 4,
+    "moods": [
+      "epic",
+      "industrial pulse",
+      "rising"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "JUGAAD vs GIANT",
+    "spine": "everyday desi tool vs the giant machine doing the same job",
+    "chapterWord": "काम",
+    "chapterStyle": "box",
+    "signature": [
+      {
+        "kind": "versus",
+        "labels": [
+          "जुगाड़",
+          "महायंत्र"
+        ]
+      }
+    ],
+    "endLine": "सब्सक्राइब करें",
+    "reconLabel": "AI पुनर्निर्माण"
+  },
+  "look": {
+    "shotSeconds": [
+      3,
+      4
+    ],
+    "realMin": 25,
+    "feel": "everyday desi tool vs the giant machine doing the same job"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Teko (#fff8ea with one word in #ff9933), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/mahayantra",
+  "outputDir": "output/mahayantra",
+  "publish": {
+    "tags": [
+      "Mahayantra"
+    ],
+    "hashtags": [
+      "#Mahayantra"
+    ],
+    "footer": "Mahayantra: Giant machines for India.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#14110c",
+      "surface": "#2c261b",
+      "text": "#fff8ea",
+      "muted": "#cbbd9e",
+      "accent": "#ff9933",
+      "accent2": "#138808"
+    },
+    "fonts": {
+      "title": "Teko",
+      "text": "Rajdhani",
+      "data": "Kode Mono"
+    },
+    "mark": "Mahayantra",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

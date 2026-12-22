@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/planeta-extrano/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Vulcan",
+   "file": "Vulcan.mp3",
+   "slug": "vulcan",
+   "feel": "Dark, Eerie, Mysterious, Mystical",
+   "length": "00:03:35"
+  },
+  {
+   "role": "lift",
+   "title": "Parting of the Ways - Part 1",
+   "file": "Parting of the Ways - Part 1.mp3",
+   "slug": "partingofthewayspart1",
+   "feel": "Relaxed, Calming",
+   "length": "00:09:24"
+  },
+  {
+   "role": "tension",
+   "title": "Perigrine Grandeur",
+   "file": "Perigrine Grandeur.mp3",
+   "slug": "perigrinegrandeur",
+   "feel": "Driving, Grooving, Intense, Mysterious",
+   "length": "00:03:41"
+  },
+  {
+   "role": "low",
+   "title": "Lamentation",
+   "file": "Lamentation.mp3",
+   "slug": "lamentation",
+   "feel": "Somber",
+   "length": "00:03:18"
+  }
+ ]
+}

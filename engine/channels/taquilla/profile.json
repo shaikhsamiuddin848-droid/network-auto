@@ -1,0 +1,130 @@
+{
+  "id": "taquilla",
+  "displayName": "Taquilla",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 31,
+  "wave": "W6",
+  "engine": "E8 Fast-News",
+  "lang": "ES",
+  "language": "Spanish — neutral Latin-American Spanish (understood in Mexico, Colombia, Argentina and Spain); kilometres and metres; numbers as they are read aloud.",
+  "audience": "Mexico + Latin America first, Spain second, US Hispanics third",
+  "niche": "M4 Films in Arabic & Spanish",
+  "angle": "Weekly box office Spain + LatAm",
+  "type": "TREND",
+  "style": "footage",
+  "description": "Taquilla: Weekly box office Spain + LatAm. Faceless, voiceover only (no AI avatar or presenter). Format \"LUCHA BRACKET\": films fight in a wrestling-style weekly bracket.",
+  "minMinutes": 6,
+  "targetMinutes": [
+    6,
+    9
+  ],
+  "script": {
+    "wordsRange": [
+      883,
+      1469
+    ],
+    "wordsTarget": 1176,
+    "scenes": [
+      8,
+      14
+    ],
+    "renders": [
+      10,
+      25
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_tnBkvv65Q7ApopoTflpb",
+    "name": "Juan - Clear Professional Narrator",
+    "speed": 1,
+    "wpm": 160,
+    "note": "Picked for E8 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Spanish catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/taquilla",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "news pulse",
+      "modern electronic"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "LUCHA BRACKET",
+    "spine": "films fight in a wrestling-style weekly bracket",
+    "chapterWord": "ROUND",
+    "chapterStyle": "ticket",
+    "signature": [
+      {
+        "kind": "versus",
+        "labels": [
+          "PELÍCULA",
+          "PELÍCULA"
+        ]
+      },
+      {
+        "kind": "bars",
+        "labels": [
+          "TAQUILLA"
+        ]
+      },
+      {
+        "kind": "stamp",
+        "labels": [
+          "GANA",
+          "PIERDE"
+        ]
+      }
+    ],
+    "endLine": "SUSCRÍBETE",
+    "reconLabel": "RECONSTRUCCIÓN IA"
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 30,
+    "feel": "films fight in a wrestling-style weekly bracket"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Luckiest Guy (#fff5e6 with one word in #ffde00), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "clear news headline with the key fact, ≤ 60 characters, no clickbait words, no ALL CAPS",
+  "projectsDir": "projects/taquilla",
+  "outputDir": "output/taquilla",
+  "publish": {
+    "tags": [
+      "Taquilla"
+    ],
+    "hashtags": [
+      "#Taquilla"
+    ],
+    "footer": "Taquilla: Weekly box office Spain + LatAm.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#170a2b",
+      "surface": "#2d1452",
+      "text": "#fff5e6",
+      "muted": "#c6a8e8",
+      "accent": "#ffde00",
+      "accent2": "#ff006e"
+    },
+    "fonts": {
+      "title": "Luckiest Guy",
+      "text": "Poppins",
+      "data": "Kode Mono"
+    },
+    "mark": "Taquilla",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

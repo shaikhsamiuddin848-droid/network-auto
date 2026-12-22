@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/unmade/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Night on the Docks - Trumpet",
+   "file": "Night on the Docks - Trumpet.mp3",
+   "slug": "nightonthedockstrumpet",
+   "feel": "Dark, Somber, Relaxed",
+   "length": "00:02:54"
+  },
+  {
+   "role": "lift",
+   "title": "Controlled Chaos - no percussion",
+   "file": "Controlled Chaos - no percussion.mp3",
+   "slug": "controlledchaosnopercussion",
+   "feel": "Dark, Mysterious, Mystical, Suspenseful, Unnerving",
+   "length": "00:05:51"
+  },
+  {
+   "role": "tension",
+   "title": "Unlight",
+   "file": "Unlight.mp3",
+   "slug": "unlight",
+   "feel": "Aggressive, Dark, Eerie, Epic, Intense, Unnerving",
+   "length": "00:03:09"
+  },
+  {
+   "role": "low",
+   "title": "Impending Boom",
+   "file": "Impending Boom.mp3",
+   "slug": "impendingboom",
+   "feel": "Driving, Epic, Intense, Mysterious, Suspenseful",
+   "length": "00:02:37"
+  }
+ ]
+}

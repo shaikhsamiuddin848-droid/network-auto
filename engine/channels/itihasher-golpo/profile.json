@@ -1,0 +1,123 @@
+{
+  "id": "itihasher-golpo",
+  "displayName": "Itihasher Golpo",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 95,
+  "wave": "W6",
+  "engine": "E1 Doc-VO",
+  "lang": "BN",
+  "language": "Bengali — standard Bengali (Bangla) in Bengali script, natural spoken style; kilometres and metres; taka amounts as spoken.",
+  "audience": "Bangladesh first, West Bengal (India) second",
+  "niche": "D15 History in under-served languages",
+  "angle": "Bengal + world history in Bengali",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Itihasher Golpo: Bengal + world history in Bengali. Faceless, voiceover only (no AI avatar or presenter). Format \"PATACHITRA\": scroll-painting art unrolls with the story.",
+  "minMinutes": 16,
+  "targetMinutes": [
+    16,
+    22
+  ],
+  "script": {
+    "wordsRange": [
+      2208,
+      3366
+    ],
+    "wordsTarget": 2787,
+    "scenes": [
+      12,
+      20
+    ],
+    "renders": [
+      20,
+      45
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_bryAGjUvyuKznXufUdjk",
+    "name": "Antorjoyi - Literary Bangla Narrator",
+    "speed": 1,
+    "wpm": 150,
+    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Bengali catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/itihasher-golpo",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "ambient wonder",
+      "low mystery",
+      "slow cinematic"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "PATACHITRA",
+    "spine": "scroll-painting art unrolls with the story",
+    "chapterWord": "পট",
+    "chapterStyle": "scroll",
+    "signature": [
+      {
+        "kind": "timeline",
+        "labels": [
+          "পট"
+        ]
+      },
+      {
+        "kind": "card",
+        "labels": [
+          "ইতিহাস"
+        ]
+      }
+    ],
+    "endLine": "সাবস্ক্রাইব করুন",
+    "reconLabel": "এআই পুনর্গঠন"
+  },
+  "look": {
+    "shotSeconds": [
+      5,
+      7
+    ],
+    "realMin": 33,
+    "feel": "scroll-painting art unrolls with the story"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Atma (#fff0d9 with one word in #f2c14e), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/itihasher-golpo",
+  "outputDir": "output/itihasher-golpo",
+  "publish": {
+    "tags": [
+      "Itihasher Golpo"
+    ],
+    "hashtags": [
+      "#ItihasherGolpo"
+    ],
+    "footer": "Itihasher Golpo: Bengal + world history in Bengali.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#2a0f0a",
+      "surface": "#4a1d12",
+      "text": "#fff0d9",
+      "muted": "#e0b38a",
+      "accent": "#f2c14e",
+      "accent2": "#2f9e8f"
+    },
+    "fonts": {
+      "title": "Atma",
+      "text": "Noto Serif Bengali",
+      "data": "Inconsolata"
+    },
+    "mark": "Itihasher Golpo",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

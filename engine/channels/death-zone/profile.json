@@ -1,0 +1,124 @@
+{
+  "id": "death-zone",
+  "displayName": "Death Zone",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 33,
+  "wave": "W1",
+  "engine": "E2 Survival-Recon",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "D1 Survival: new languages",
+  "angle": "Mountain / Everest / climbing / cave disasters",
+  "type": "trend+evergreen",
+  "style": "footage",
+  "description": "Death Zone: Mountain / Everest / climbing / cave disasters. Faceless, voiceover only (no AI avatar or presenter). Format \"ALTITUDE\": 3D mountain spine; each camp = chapter; oxygen + temperature gauge.",
+  "minMinutes": 15,
+  "targetMinutes": [
+    15,
+    20
+  ],
+  "script": {
+    "wordsRange": [
+      2001,
+      2958
+    ],
+    "wordsTarget": 2480,
+    "scenes": [
+      14,
+      22
+    ],
+    "renders": [
+      30,
+      55
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_mJLoRs5SbVkwvjq6r9h4",
+    "name": "Andrew - Calm, Warm & Authoritative",
+    "speed": 1,
+    "wpm": 145,
+    "note": "Picked for E2 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/death-zone",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "tension",
+      "cold ambient",
+      "hope"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "ALTITUDE",
+    "spine": "3D mountain spine; each camp = chapter; oxygen + temperature gauge",
+    "chapterWord": "CAMP",
+    "chapterStyle": "plate",
+    "signature": [
+      {
+        "kind": "counter",
+        "labels": [
+          "ALTITUDE"
+        ]
+      },
+      {
+        "kind": "meter",
+        "labels": [
+          "OXYGEN",
+          "TEMPERATURE"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 25,
+    "feel": "3D mountain spine; each camp = chapter; oxygen + temperature gauge"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Exo 2 (#eef3f8 with one word in #7cc6fe), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "clear news headline with the key fact, ≤ 60 characters, no clickbait words, no ALL CAPS",
+  "projectsDir": "projects/death-zone",
+  "outputDir": "output/death-zone",
+  "publish": {
+    "tags": [
+      "Death Zone"
+    ],
+    "hashtags": [
+      "#DeathZone"
+    ],
+    "footer": "Death Zone: Mountain / Everest / climbing / cave disasters.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0a1018",
+      "surface": "#16212e",
+      "text": "#eef3f8",
+      "muted": "#93a4b8",
+      "accent": "#7cc6fe",
+      "accent2": "#ff4d4d"
+    },
+    "fonts": {
+      "title": "Exo 2",
+      "text": "Titillium Web",
+      "data": "B612 Mono"
+    },
+    "mark": "Death Zone",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

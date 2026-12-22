@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/itihasher-golpo/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Plaint",
+   "file": "Plaint.mp3",
+   "slug": "plaint",
+   "feel": "Calming, Dark, Somber",
+   "length": "00:03:17"
+  },
+  {
+   "role": "lift",
+   "title": "Nonstop",
+   "file": "Nonstop.mp3",
+   "slug": "nonstop",
+   "feel": "Driving, Grooving, Uplifting",
+   "length": "00:03:11"
+  },
+  {
+   "role": "tension",
+   "title": "Rhinoceros",
+   "file": "Rhinoceros.mp3",
+   "slug": "rhinoceros",
+   "feel": "Intense, Action",
+   "length": "00:03:24"
+  },
+  {
+   "role": "low",
+   "title": "Amazing Grace 2011",
+   "file": "Amazing Grace 2011.mp3",
+   "slug": "amazinggrace2011",
+   "feel": "Calming, Relaxed, Somber",
+   "length": "00:03:09"
+  }
+ ]
+}

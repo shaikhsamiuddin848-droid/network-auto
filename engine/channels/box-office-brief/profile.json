@@ -1,0 +1,130 @@
+{
+  "id": "box-office-brief",
+  "displayName": "Box Office Brief",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 18,
+  "wave": "W2",
+  "engine": "E8 Fast-News",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "M1 Movies: behind the film",
+  "angle": "Weekly box office + budgets + hit/flop",
+  "type": "TREND",
+  "style": "footage",
+  "description": "Box Office Brief: Weekly box office + budgets + hit/flop. Faceless, voiceover only (no AI avatar or presenter). Format \"OPENING-WEEKEND SCOREBOARD\": horse-race bars of grosses vs a break-even line.",
+  "minMinutes": 6,
+  "targetMinutes": [
+    6,
+    9
+  ],
+  "script": {
+    "wordsRange": [
+      883,
+      1469
+    ],
+    "wordsTarget": 1176,
+    "scenes": [
+      8,
+      14
+    ],
+    "renders": [
+      10,
+      25
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_aYBKsdaXKq5dP7nn6PMg",
+    "name": "Caspian - Calm, Clear Narrator",
+    "speed": 1,
+    "wpm": 160,
+    "note": "Picked for E8 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/box-office-brief",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "news pulse",
+      "modern electronic"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "OPENING-WEEKEND SCOREBOARD",
+    "spine": "horse-race bars of grosses vs a break-even line",
+    "chapterWord": "WEEKEND",
+    "chapterStyle": "bar",
+    "signature": [
+      {
+        "kind": "bars",
+        "labels": [
+          "OPENING WEEKEND",
+          "BREAK-EVEN"
+        ]
+      },
+      {
+        "kind": "stamp",
+        "labels": [
+          "HIT",
+          "FLOP"
+        ]
+      },
+      {
+        "kind": "num",
+        "labels": [
+          "BUDGET"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 30,
+    "feel": "horse-race bars of grosses vs a break-even line"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Alfa Slab One (#f4f6fb with one word in #39d98a), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "clear news headline with the key fact, ≤ 60 characters, no clickbait words, no ALL CAPS",
+  "projectsDir": "projects/box-office-brief",
+  "outputDir": "output/box-office-brief",
+  "publish": {
+    "tags": [
+      "Box Office Brief"
+    ],
+    "hashtags": [
+      "#BoxOfficeBrief"
+    ],
+    "footer": "Box Office Brief: Weekly box office + budgets + hit/flop.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#08111f",
+      "surface": "#13233b",
+      "text": "#f4f6fb",
+      "muted": "#8ea0bc",
+      "accent": "#39d98a",
+      "accent2": "#ff5a5f"
+    },
+    "fonts": {
+      "title": "Alfa Slab One",
+      "text": "Work Sans",
+      "data": "Chivo Mono"
+    },
+    "mark": "Box Office Brief",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/box-office-brief/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Misuse",
+   "file": "Misuse.mp3",
+   "slug": "misuse",
+   "feel": "Dark, Driving, Mysterious",
+   "length": "00:06:51"
+  },
+  {
+   "role": "lift",
+   "title": "Silver Blue Light",
+   "file": "Silver Blue Light.mp3",
+   "slug": "silverbluelight",
+   "feel": "Bright, Calming, Relaxed",
+   "length": "00:05:50"
+  },
+  {
+   "role": "tension",
+   "title": "Spy Groove",
+   "file": "Spy Groove.mp3",
+   "slug": "spygroove",
+   "feel": "Dark, Grooving, Intense, Mysterious",
+   "length": "00:03:01"
+  },
+  {
+   "role": "low",
+   "title": "Earth Prelude",
+   "file": "Earth Prelude.mp3",
+   "slug": "earthprelude",
+   "feel": "Dark, Mysterious, Calming, Mystical",
+   "length": "00:03:49"
+  }
+ ]
+}

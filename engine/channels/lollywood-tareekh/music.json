@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/lollywood-tareekh/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "When The Wind Blows",
+   "file": "When The Wind Blows.mp3",
+   "slug": "whenthewindblows",
+   "feel": "Calming, Somber",
+   "length": "00:04:26"
+  },
+  {
+   "role": "lift",
+   "title": "Inner Light",
+   "file": "Inner Light.mp3",
+   "slug": "innerlight",
+   "feel": "Calming, Uplifting, Relaxed",
+   "length": "00:09:36"
+  },
+  {
+   "role": "tension",
+   "title": "Danse Macabre",
+   "file": "Danse Macabre.mp3",
+   "slug": "dansemacabre",
+   "feel": "Epic, Intense, Mysterious",
+   "length": "00:06:46"
+  },
+  {
+   "role": "low",
+   "title": "Leaving Home",
+   "file": "Leaving Home.mp3",
+   "slug": "leavinghome",
+   "feel": "Dark, Grooving, Somber",
+   "length": "00:08:10"
+  }
+ ]
+}

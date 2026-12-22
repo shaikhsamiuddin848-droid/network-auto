@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/ev-shift/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Delay Rock",
+   "file": "Delay Rock.mp3",
+   "slug": "delayrock",
+   "feel": "Driving, Intense",
+   "length": "00:02:59"
+  },
+  {
+   "role": "lift",
+   "title": "Manor",
+   "file": "Magic Scout - Manor.mp3",
+   "slug": "manor",
+   "feel": "Bright, Calming, Relaxed",
+   "length": "00:03:54"
+  },
+  {
+   "role": "tension",
+   "title": "Chromatic Fantasia (Bach BWV 930)",
+   "file": "Chomatic3Fantasia.mp3",
+   "slug": "chromaticfantasiabachbwv930",
+   "feel": "Intense, Dark",
+   "length": "00:06:41"
+  },
+  {
+   "role": "low",
+   "title": "Decline",
+   "file": "Decline.mp3",
+   "slug": "decline",
+   "feel": "Relaxed, Somber",
+   "length": "00:03:27"
+  }
+ ]
+}

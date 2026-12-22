@@ -1,0 +1,123 @@
+{
+  "id": "planeta-extrano",
+  "displayName": "Planeta Extrano",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 41,
+  "wave": "W2",
+  "engine": "E1 Doc-VO",
+  "lang": "ES",
+  "language": "Spanish — neutral Latin-American Spanish (understood in Mexico, Colombia, Argentina and Spain); kilometres and metres; numbers as they are read aloud.",
+  "audience": "Mexico + Latin America first, Spain second, US Hispanics third",
+  "niche": "D3 Strange places: big languages",
+  "angle": "Strange places + mysteries (LatAm first)",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Planeta Extrano: Strange places + mysteries (LatAm first). Faceless, voiceover only (no AI avatar or presenter). Format \"EXPEDITION\": GPS title cards; route line; 'expedition day' chapters.",
+  "minMinutes": 12,
+  "targetMinutes": [
+    12,
+    16
+  ],
+  "script": {
+    "wordsRange": [
+      1656,
+      2448
+    ],
+    "wordsTarget": 2052,
+    "scenes": [
+      12,
+      20
+    ],
+    "renders": [
+      20,
+      45
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_0CCJpiceoNMePQe3mzng",
+    "name": "Carito - Warm & calm",
+    "speed": 1,
+    "wpm": 150,
+    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Spanish catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/planeta-extrano",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "ambient wonder",
+      "low mystery",
+      "slow cinematic"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "EXPEDITION",
+    "spine": "GPS title cards; route line; 'expedition day' chapters",
+    "chapterWord": "DÍA DE EXPEDICIÓN",
+    "chapterStyle": "tab",
+    "signature": [
+      {
+        "kind": "card",
+        "labels": [
+          "COORDENADAS"
+        ]
+      },
+      {
+        "kind": "dateline",
+        "labels": [
+          "RUTA"
+        ]
+      }
+    ],
+    "endLine": "SUSCRÍBETE",
+    "reconLabel": "RECONSTRUCCIÓN IA"
+  },
+  "look": {
+    "shotSeconds": [
+      5,
+      7
+    ],
+    "realMin": 33,
+    "feel": "GPS title cards; route line; 'expedition day' chapters"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Bricolage Grotesque (#eef5e9 with one word in #b5e655), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/planeta-extrano",
+  "outputDir": "output/planeta-extrano",
+  "publish": {
+    "tags": [
+      "Planeta Extrano"
+    ],
+    "hashtags": [
+      "#PlanetaExtrano"
+    ],
+    "footer": "Planeta Extrano: Strange places + mysteries (LatAm first).",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0d1410",
+      "surface": "#1c2b22",
+      "text": "#eef5e9",
+      "muted": "#9fb69f",
+      "accent": "#b5e655",
+      "accent2": "#ff7b54"
+    },
+    "fonts": {
+      "title": "Bricolage Grotesque",
+      "text": "Outfit",
+      "data": "Geist Mono"
+    },
+    "mark": "Planeta Extrano",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

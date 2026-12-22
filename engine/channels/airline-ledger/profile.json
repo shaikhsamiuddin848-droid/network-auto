@@ -1,0 +1,126 @@
+{
+  "id": "airline-ledger",
+  "displayName": "Airline Ledger",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 61,
+  "wave": "W5",
+  "engine": "E3 Cartoon",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "D7 Transport disasters",
+  "angle": "Airline / airport business",
+  "type": "evergreen",
+  "style": "cartoon",
+  "description": "Airline Ledger: Airline / airport business. Faceless, voiceover only (no AI avatar or presenter). Format \"TICKET BREAKDOWN\": one ticket cut into fuel / tax / crew / profit slices.",
+  "minMinutes": 10,
+  "targetMinutes": [
+    10,
+    14
+  ],
+  "script": {
+    "wordsRange": [
+      1426,
+      2213
+    ],
+    "wordsTarget": 1820,
+    "scenes": [
+      10,
+      16
+    ],
+    "renders": [
+      35,
+      65
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_nUW12wFQlNKSxLWWr57n",
+    "name": "Jordon - Warm & Friendly Narration",
+    "speed": 1,
+    "wpm": 155,
+    "note": "Picked for E3 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/airline-ledger",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "playful",
+      "light jazz",
+      "quirky"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "TICKET BREAKDOWN",
+    "spine": "one ticket cut into fuel / tax / crew / profit slices",
+    "chapterWord": "BOARDING",
+    "chapterStyle": "ticket",
+    "signature": [
+      {
+        "kind": "bars",
+        "labels": [
+          "FUEL",
+          "TAX",
+          "CREW",
+          "PROFIT"
+        ]
+      },
+      {
+        "kind": "num",
+        "labels": [
+          "TICKET PRICE"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": ""
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 10,
+    "feel": "one ticket cut into fuel / tax / crew / profit slices"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Fredoka (#151b2d with one word in #ff5a36), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/airline-ledger",
+  "outputDir": "output/airline-ledger",
+  "publish": {
+    "tags": [
+      "Airline Ledger"
+    ],
+    "hashtags": [
+      "#AirlineLedger"
+    ],
+    "footer": "Airline Ledger: Airline / airport business.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#f5f7fb",
+      "surface": "#e4e9f2",
+      "text": "#151b2d",
+      "muted": "#5a6680",
+      "accent": "#ff5a36",
+      "accent2": "#2b59c3"
+    },
+    "fonts": {
+      "title": "Fredoka",
+      "text": "Nunito Sans",
+      "data": "Roboto Mono"
+    },
+    "mark": "Airline Ledger",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/ordinary-ancients/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Music for Funeral Home - Part 11",
+   "file": "Music for Funeral Home - Part 11.mp3",
+   "slug": "musicforfuneralhomepart11",
+   "feel": "Calming, Relaxed, Somber",
+   "length": "00:07:33"
+  },
+  {
+   "role": "lift",
+   "title": "Devonshire Waltz Allegretto",
+   "file": "Devonshire Waltz Allegretto.mp3",
+   "slug": "devonshirewaltzallegretto",
+   "feel": "Relaxed, Calming, Grooving",
+   "length": "00:05:13"
+  },
+  {
+   "role": "tension",
+   "title": "Sardana",
+   "file": "Sardana.mp3",
+   "slug": "sardana",
+   "feel": "Mysterious, Intense",
+   "length": "00:03:12"
+  },
+  {
+   "role": "low",
+   "title": "Hard Boiled",
+   "file": "Hard Boiled.mp3",
+   "slug": "hardboiled",
+   "feel": "Grooving, Mysterious, Relaxed",
+   "length": "00:03:01"
+  }
+ ]
+}

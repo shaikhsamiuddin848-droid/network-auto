@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/under-ground/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Overworld",
+   "file": "Overworld.mp3",
+   "slug": "overworld",
+   "feel": "Eerie, Mysterious, Driving",
+   "length": "00:02:53"
+  },
+  {
+   "role": "lift",
+   "title": "Kalimba Relaxation Music",
+   "file": "Kalimba Relaxation Music.mp3",
+   "slug": "kalimbarelaxationmusic",
+   "feel": "Calming, Relaxed",
+   "length": "00:07:08"
+  },
+  {
+   "role": "tension",
+   "title": "Deadly Roulette",
+   "file": "Deadly Roulette.mp3",
+   "slug": "deadlyroulette",
+   "feel": "Dark, Grooving, Relaxed",
+   "length": "00:02:39"
+  },
+  {
+   "role": "low",
+   "title": "River of Io",
+   "file": "River of Io.mp3",
+   "slug": "riverofio",
+   "feel": "Driving, Mysterious, Suspenseful",
+   "length": "00:04:09"
+  }
+ ]
+}

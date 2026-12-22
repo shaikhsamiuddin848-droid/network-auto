@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/bachar-golpo/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Mind Scrape",
+   "file": "Mind Scrape.mp3",
+   "slug": "mindscrape",
+   "feel": "Dark, Mystical",
+   "length": "00:02:48"
+  },
+  {
+   "role": "lift",
+   "title": "Sovereign",
+   "file": "Sovereign.mp3",
+   "slug": "sovereign",
+   "feel": "Dark, Calming",
+   "length": "00:06:12"
+  },
+  {
+   "role": "tension",
+   "title": "El Magicia",
+   "file": "El Magicia.mp3",
+   "slug": "elmagicia",
+   "feel": "Aggressive, Driving, Intense, Dark, Action",
+   "length": "00:04:06"
+  },
+  {
+   "role": "low",
+   "title": "Summon the Rawk",
+   "file": "Summon the Rawk.mp3",
+   "slug": "summontherawk",
+   "feel": "Aggressive, Dark, Driving, Grooving, Intense",
+   "length": "00:03:28"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/deep-hull/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Canon in D Major",
+   "file": "Canon in D Major.mp3",
+   "slug": "canonindmajor",
+   "feel": "Relaxed, Somber, Uplifting",
+   "length": "00:05:56"
+  },
+  {
+   "role": "lift",
+   "title": "Concentration",
+   "file": "Concentration.mp3",
+   "slug": "concentration",
+   "feel": "Calming, Relaxed",
+   "length": "00:29:53"
+  },
+  {
+   "role": "tension",
+   "title": "The Whip (Extended Version)",
+   "file": "The Whip Theme (Extended Version).mp3",
+   "slug": "thewhipextendedversion",
+   "feel": "Action, Aggressive, Intense",
+   "length": "00:03:56"
+  },
+  {
+   "role": "low",
+   "title": "Lithium",
+   "file": "Lithium.mp3",
+   "slug": "lithium",
+   "feel": "Somber",
+   "length": "00:02:36"
+  }
+ ]
+}

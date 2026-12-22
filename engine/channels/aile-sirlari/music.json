@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/aile-sirlari/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Fantastic Dim Bar",
+   "file": "Fantastic Dim Bar.mp3",
+   "slug": "fantasticdimbar",
+   "feel": "Dark, Unnerving, Eerie, Somber",
+   "length": "00:03:09"
+  },
+  {
+   "role": "lift",
+   "title": "Simple Duet",
+   "file": "Simple Duet.mp3",
+   "slug": "simpleduet",
+   "feel": "Relaxed, Uplifting",
+   "length": "00:03:19"
+  },
+  {
+   "role": "tension",
+   "title": "Black Bird",
+   "file": "Black Bird.mp3",
+   "slug": "blackbird",
+   "feel": "Dark, Mystical",
+   "length": "00:02:54"
+  },
+  {
+   "role": "low",
+   "title": "Majestic Hills",
+   "file": "Majestic Hills.mp3",
+   "slug": "majestichills",
+   "feel": "Dark, Epic, Somber",
+   "length": "00:03:19"
+  }
+ ]
+}

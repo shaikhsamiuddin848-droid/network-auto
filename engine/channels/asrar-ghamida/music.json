@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/asrar-ghamida/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Phantasm",
+   "file": "Phantasm.mp3",
+   "slug": "phantasm",
+   "feel": "Dark, Eerie, Mysterious, Somber, Unnerving",
+   "length": "00:03:39"
+  },
+  {
+   "role": "lift",
+   "title": "Almost Bliss",
+   "file": "Almost Bliss.mp3",
+   "slug": "almostbliss",
+   "feel": "Bright, Calming, Relaxed",
+   "length": "00:05:17"
+  },
+  {
+   "role": "tension",
+   "title": "Ossuary 3 - Words",
+   "file": "Ossuary 3 - Words.mp3",
+   "slug": "ossuary3words",
+   "feel": "Dark, Eerie, Mysterious",
+   "length": "00:03:57"
+  },
+  {
+   "role": "low",
+   "title": "Unwritten Return",
+   "file": "Unwritten Return.mp3",
+   "slug": "unwrittenreturn",
+   "feel": "Grooving, Mysterious",
+   "length": "00:05:09"
+  }
+ ]
+}

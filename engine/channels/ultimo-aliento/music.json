@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/ultimo-aliento/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Hand Balance Redux",
+   "file": "Hand Balance Redux.mp3",
+   "slug": "handbalanceredux",
+   "feel": "Dark, Driving, Intense, Mysterious",
+   "length": "00:07:17"
+  },
+  {
+   "role": "lift",
+   "title": "Funkorama",
+   "file": "Funkorama.mp3",
+   "slug": "funkorama",
+   "feel": "Grooving, Uplifting",
+   "length": "00:03:21"
+  },
+  {
+   "role": "tension",
+   "title": "Tenebrous Brothers Carnival - Snake Lady",
+   "file": "Tenebrous Brothers Carnival - Snake Lady.mp3",
+   "slug": "tenebrousbrotherscarnivalsnakelady",
+   "feel": "Eerie, Epic, Mysterious, Mystical, Unnerving",
+   "length": "00:03:22"
+  },
+  {
+   "role": "low",
+   "title": "Malicious",
+   "file": "Malicious.mp3",
+   "slug": "malicious",
+   "feel": "Dark, Driving, Eerie",
+   "length": "00:03:43"
+  }
+ ]
+}

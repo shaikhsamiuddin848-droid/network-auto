@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/kisah-keluarga/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Fresh Air",
+   "file": "Fresh Air.mp3",
+   "slug": "freshair",
+   "feel": "Calming, Relaxed",
+   "length": "00:04:54"
+  },
+  {
+   "role": "lift",
+   "title": "Odyssey",
+   "file": "Odyssey.mp3",
+   "slug": "odyssey",
+   "feel": "Bright, Uplifting, Mystical",
+   "length": "00:05:06"
+  },
+  {
+   "role": "tension",
+   "title": "Lewis and Dekalb",
+   "file": "Lewis and Dekalb.mp3",
+   "slug": "lewisanddekalb",
+   "feel": "Aggressive, Dark",
+   "length": "00:03:17"
+  },
+  {
+   "role": "low",
+   "title": "Virtutes Instrumenti",
+   "file": "Virtutes Instrumenti.mp3",
+   "slug": "virtutesinstrumenti",
+   "feel": "Calming, Mystical, Somber, Uplifting",
+   "length": "00:04:22"
+  }
+ ]
+}

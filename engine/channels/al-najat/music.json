@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/al-najat/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Tenebrous Brothers Carnival - Act One",
+   "file": "Tenebrous Brothers Carnival - Act One.mp3",
+   "slug": "tenebrousbrotherscarnivalactone",
+   "feel": "Dark, Eerie, Mysterious, Mystical, Unnerving",
+   "length": "00:03:57"
+  },
+  {
+   "role": "lift",
+   "title": "Porch Swing Days - slower",
+   "file": "Porch Swing Days - slower.mp3",
+   "slug": "porchswingdaysslower",
+   "feel": "Bright, Calming, Relaxed, Uplifting",
+   "length": "00:03:36"
+  },
+  {
+   "role": "tension",
+   "title": "I Can Feel it Coming",
+   "file": "I Can Feel it Coming.mp3",
+   "slug": "icanfeelitcoming",
+   "feel": "Driving, Suspenseful, Mysterious",
+   "length": "00:03:35"
+  },
+  {
+   "role": "low",
+   "title": "Witch Hunt",
+   "file": "Witch Hunt.mp3",
+   "slug": "witchhunt",
+   "feel": "Aggressive, Dark, Driving, Unnerving",
+   "length": "00:03:31"
+  }
+ ]
+}

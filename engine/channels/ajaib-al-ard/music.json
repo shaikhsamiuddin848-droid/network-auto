@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/ajaib-al-ard/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Andreas Theme",
+   "file": "Andreas Theme.mp3",
+   "slug": "andreastheme",
+   "feel": "Grooving, Mysterious, Calming",
+   "length": "00:03:37"
+  },
+  {
+   "role": "lift",
+   "title": "River Flute",
+   "file": "River Flute.mp3",
+   "slug": "riverflute",
+   "feel": "Calming, Relaxed, Mystical",
+   "length": "00:20:28"
+  },
+  {
+   "role": "tension",
+   "title": "Feral Angel Waltz",
+   "file": "Feral Angel Waltz .mp3",
+   "slug": "feralangelwaltz",
+   "feel": "Grooving, Intense, Somber",
+   "length": "00:05:32"
+  },
+  {
+   "role": "low",
+   "title": "Nerves",
+   "file": "Nerves.mp3",
+   "slug": "nerves",
+   "feel": "Action, Dark, Eerie, Epic, Intense, Suspenseful",
+   "length": "00:02:52"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/cine-real/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Tenebrous Brothers Carnival - Mermaid",
+   "file": "Tenebrous Brothers Carnival - Mermaid.mp3",
+   "slug": "tenebrousbrotherscarnivalmermaid",
+   "feel": "Eerie, Intense, Mysterious, Mystical, Relaxed, Suspenseful, Unnerving",
+   "length": "00:04:27"
+  },
+  {
+   "role": "lift",
+   "title": "Tabuk",
+   "file": "Tabuk.mp3",
+   "slug": "tabuk",
+   "feel": "Calming, Epic, Mysterious",
+   "length": "00:02:39"
+  },
+  {
+   "role": "tension",
+   "title": "Send for the Horses",
+   "file": "Send for the Horses.mp3",
+   "slug": "sendforthehorses",
+   "feel": "Dark, Mystical, Somber",
+   "length": "00:03:05"
+  },
+  {
+   "role": "low",
+   "title": "Exotics",
+   "file": "Exotics.mp3",
+   "slug": "exotics",
+   "feel": "Intense, Mysterious, Mystical, Aggressive",
+   "length": "00:05:20"
+  }
+ ]
+}

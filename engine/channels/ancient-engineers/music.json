@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/ancient-engineers/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Toccata and Fugue in D Minor",
+   "file": "Toccata and Fugue in D Minor.mp3",
+   "slug": "toccataandfugueindminor",
+   "feel": "Dark, Epic",
+   "length": "00:08:41"
+  },
+  {
+   "role": "lift",
+   "title": "Shiny Tech",
+   "file": "Shiny Tech.mp3",
+   "slug": "shinytech",
+   "feel": "Driving, Action, Intense, Uplifting, Bright",
+   "length": "00:03:43"
+  },
+  {
+   "role": "tension",
+   "title": "Shadowlands 2 - Bridge",
+   "file": "Shadowlands 2 - Bridge.mp3",
+   "slug": "shadowlands2bridge",
+   "feel": "Eerie, Intense, Unnerving",
+   "length": "00:03:28"
+  },
+  {
+   "role": "low",
+   "title": "Mysterioso March",
+   "file": "Mysterioso March.mp3",
+   "slug": "mysteriosomarch",
+   "feel": "Dark, Mysterious, Mystical",
+   "length": "00:02:48"
+  }
+ ]
+}

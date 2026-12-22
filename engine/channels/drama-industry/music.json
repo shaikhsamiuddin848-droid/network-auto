@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/drama-industry/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Shenyang",
+   "file": "Shenyang.mp3",
+   "slug": "shenyang",
+   "feel": "Bright, Relaxed",
+   "length": "00:02:31"
+  },
+  {
+   "role": "lift",
+   "title": "Wholesome",
+   "file": "Wholesome.mp3",
+   "slug": "wholesome",
+   "feel": "Calming, Grooving, Relaxed",
+   "length": "00:06:04"
+  },
+  {
+   "role": "tension",
+   "title": "Cool Rock",
+   "file": "Cool Rock.mp3",
+   "slug": "coolrock",
+   "feel": "Intense, Driving, Aggressive",
+   "length": "00:03:29"
+  },
+  {
+   "role": "low",
+   "title": "Opportunity Walks",
+   "file": "Opportunity Walks.mp3",
+   "slug": "opportunitywalks",
+   "feel": "Relaxed, Driving",
+   "length": "00:02:42"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/airline-ledger/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "No Frills Comparsa",
+   "file": "Comparsa.mp3",
+   "slug": "nofrillscomparsa",
+   "feel": "Bright, Driving, Bouncy",
+   "length": "00:02:40"
+  },
+  {
+   "role": "lift",
+   "title": "Blown Away",
+   "file": "Blown Away.mp3",
+   "slug": "blownaway",
+   "feel": "Aggressive, Driving, Grooving, Intense",
+   "length": "00:03:46"
+  },
+  {
+   "role": "tension",
+   "title": "Lively Lumpsucker",
+   "file": "Lively Lumpsucker.mp3",
+   "slug": "livelylumpsucker",
+   "feel": "Bouncy, Bright, Humorous",
+   "length": "00:03:42"
+  },
+  {
+   "role": "low",
+   "title": "River Fire",
+   "file": "River Fire.mp3",
+   "slug": "riverfire",
+   "feel": "Calming, Grooving, Mystical",
+   "length": "00:06:40"
+  }
+ ]
+}

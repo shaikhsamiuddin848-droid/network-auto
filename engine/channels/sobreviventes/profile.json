@@ -1,0 +1,123 @@
+{
+  "id": "sobreviventes",
+  "displayName": "Sobreviventes",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 36,
+  "wave": "W5",
+  "engine": "E2 Survival-Recon",
+  "lang": "PT-BR",
+  "language": "Brazilian Portuguese — Brazilian Portuguese (not European), natural spoken style; kilometres and metres; reais as spoken.",
+  "audience": "Brazil first, Portuguese speakers second",
+  "niche": "D1 Survival: new languages",
+  "angle": "Amazon / sea / flood survival (Brazil first)",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Sobreviventes: Amazon / sea / flood survival (Brazil first). Faceless, voiceover only (no AI avatar or presenter). Format \"RADIO DIARY\": recreated radio-log entries + map pings; warm-tropical palette.",
+  "minMinutes": 15,
+  "targetMinutes": [
+    15,
+    20
+  ],
+  "script": {
+    "wordsRange": [
+      2001,
+      2958
+    ],
+    "wordsTarget": 2480,
+    "scenes": [
+      14,
+      22
+    ],
+    "renders": [
+      30,
+      55
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_CdB4loOsd2iuUrRJZNRC",
+    "name": "Alisson - Calm, Narration",
+    "speed": 1,
+    "wpm": 145,
+    "note": "Picked for E2 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Brazilian Portuguese catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/sobreviventes",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "tension",
+      "cold ambient",
+      "hope"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "RADIO DIARY",
+    "spine": "recreated radio-log entries + map pings; warm-tropical palette",
+    "chapterWord": "DIÁRIO",
+    "chapterStyle": "ticket",
+    "signature": [
+      {
+        "kind": "card",
+        "labels": [
+          "DIÁRIO DE RÁDIO"
+        ]
+      },
+      {
+        "kind": "counter",
+        "labels": [
+          "DIA"
+        ]
+      }
+    ],
+    "endLine": "INSCREVA-SE",
+    "reconLabel": "RECONSTRUÇÃO IA"
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 25,
+    "feel": "recreated radio-log entries + map pings; warm-tropical palette"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Righteous (#fff6e5 with one word in #ff9f1c), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/sobreviventes",
+  "outputDir": "output/sobreviventes",
+  "publish": {
+    "tags": [
+      "Sobreviventes"
+    ],
+    "hashtags": [
+      "#Sobreviventes"
+    ],
+    "footer": "Sobreviventes: Amazon / sea / flood survival (Brazil first).",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0f1f1b",
+      "surface": "#1c3a32",
+      "text": "#fff6e5",
+      "muted": "#bfd3c1",
+      "accent": "#ff9f1c",
+      "accent2": "#2ec4b6"
+    },
+    "fonts": {
+      "title": "Righteous",
+      "text": "Mulish",
+      "data": "Syne Mono"
+    },
+    "mark": "Sobreviventes",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/raetselhafte-erde/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Secrets of the Schoolyard",
+   "file": "Secrets of the Schoolyard.mp3",
+   "slug": "secretsoftheschoolyard",
+   "feel": "Dark, Mysterious",
+   "length": "00:02:58"
+  },
+  {
+   "role": "lift",
+   "title": "Cool Vibes",
+   "file": "Cool Vibes.mp3",
+   "slug": "coolvibes",
+   "feel": "Calming, Relaxed",
+   "length": "00:03:38"
+  },
+  {
+   "role": "tension",
+   "title": "Satiate - only strings",
+   "file": "Satiate Strings.mp3",
+   "slug": "satiateonlystrings",
+   "feel": "Dark, Intense, Suspenseful, Unnerving",
+   "length": "00:03:12"
+  },
+  {
+   "role": "low",
+   "title": "The Way Out",
+   "file": "The Way Out.mp3",
+   "slug": "thewayout",
+   "feel": "Driving, Action, Eerie, Dark",
+   "length": "00:02:53"
+  }
+ ]
+}

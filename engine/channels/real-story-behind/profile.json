@@ -1,0 +1,131 @@
+{
+  "id": "real-story-behind",
+  "displayName": "Real Story Behind",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-22",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 15,
+  "wave": "W1",
+  "engine": "E1 Doc-VO",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "M1 Movies: behind the film",
+  "angle": "The true events behind famous films (archive-based)",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Real Story Behind: The true events behind famous films (archive-based). Faceless, voiceover only (no AI avatar or presenter). Format \"FILM vs FACT\": poster/still left, archive right; accuracy % meter fills per scene.",
+  "minMinutes": 14,
+  "targetMinutes": [
+    14,
+    18
+  ],
+  "script": {
+    "wordsRange": [
+      1932,
+      2754
+    ],
+    "wordsTarget": 2343,
+    "scenes": [
+      12,
+      20
+    ],
+    "renders": [
+      20,
+      45
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_uc1AwaGowBPR04aIRbTZ",
+    "name": "Alden - Warm, Grounded & Authoritative",
+    "speed": 1,
+    "wpm": 150,
+    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/real-story-behind",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "ambient wonder",
+      "low mystery",
+      "slow cinematic"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "FILM vs FACT",
+    "spine": "poster/still left, archive right; accuracy % meter fills per scene",
+    "chapterWord": "REEL",
+    "chapterStyle": "slate",
+    "signature": [
+      {
+        "kind": "versus",
+        "labels": [
+          "FILM",
+          "FACT"
+        ]
+      },
+      {
+        "kind": "meter",
+        "labels": [
+          "ACCURACY"
+        ]
+      },
+      {
+        "kind": "stamp",
+        "labels": [
+          "TRUE",
+          "INVENTED"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      5,
+      7
+    ],
+    "realMin": 33,
+    "feel": "poster/still left, archive right; accuracy % meter fills per scene"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Abril Fatface (#f3ece0 with one word in #e8b04b), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/real-story-behind",
+  "outputDir": "output/real-story-behind",
+  "publish": {
+    "tags": [
+      "Real Story Behind"
+    ],
+    "hashtags": [
+      "#RealStoryBehind"
+    ],
+    "footer": "Real Story Behind: The true events behind famous films (archive-based).",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0f0d12",
+      "surface": "#1d1923",
+      "text": "#f3ece0",
+      "muted": "#a99f92",
+      "accent": "#e8b04b",
+      "accent2": "#d2443c"
+    },
+    "fonts": {
+      "title": "Abril Fatface",
+      "text": "Lato",
+      "data": "Fira Code"
+    },
+    "mark": "Real Story Behind",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

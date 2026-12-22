@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/haqiqat-al-musalsal/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Inexorable",
+   "file": "Inexorable.mp3",
+   "slug": "inexorable",
+   "feel": "Dark, Eerie, Mysterious, Mystical, Unnerving",
+   "length": "00:06:29"
+  },
+  {
+   "role": "lift",
+   "title": "Farm",
+   "file": "Magic Scout - Farm.mp3",
+   "slug": "farm",
+   "feel": "Bright, Calming, Relaxed",
+   "length": "00:04:52"
+  },
+  {
+   "role": "tension",
+   "title": "We Got Trouble",
+   "file": "We Got Trouble.mp3",
+   "slug": "wegottrouble",
+   "feel": "Dark, Epic, Action",
+   "length": "00:04:41"
+  },
+  {
+   "role": "low",
+   "title": "Welcome to HorrorLand",
+   "file": "Welcome to HorrorLand.mp3",
+   "slug": "welcometohorrorland",
+   "feel": "Dark, Eerie, Intense, Unnerving",
+   "length": "00:04:10"
+  }
+ ]
+}

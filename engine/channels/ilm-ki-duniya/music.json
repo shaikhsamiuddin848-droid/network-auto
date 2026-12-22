@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/ilm-ki-duniya/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Love Song",
+   "file": "Love Song.mp3",
+   "slug": "lovesong",
+   "feel": "Relaxed, Somber, Eerie, Mysterious",
+   "length": "00:03:00"
+  },
+  {
+   "role": "lift",
+   "title": "Rite of Passage",
+   "file": "Rite of Passage.mp3",
+   "slug": "riteofpassage",
+   "feel": "Grooving, Mystical, Relaxed",
+   "length": "00:04:41"
+  },
+  {
+   "role": "tension",
+   "title": "Future Gladiator",
+   "file": "Future Gladiator.mp3",
+   "slug": "futuregladiator",
+   "feel": "Aggressive, Dark, Driving, Epic, Mysterious, Unnerving",
+   "length": "00:03:37"
+  },
+  {
+   "role": "low",
+   "title": "Mystery Sax",
+   "file": "Mystery Sax.mp3",
+   "slug": "mysterysax",
+   "feel": "Grooving, Mysterious, Action",
+   "length": "00:04:35"
+  }
+ ]
+}

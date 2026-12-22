@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/islami-tareekh/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Willow and the Light",
+   "file": "Willow and the Light.mp3",
+   "slug": "willowandthelight",
+   "feel": "Mysterious, Mystical",
+   "length": "00:03:12"
+  },
+  {
+   "role": "lift",
+   "title": "Chill",
+   "file": "Chill.mp3",
+   "slug": "chill",
+   "feel": "Calming, Dark, Grooving, Relaxed",
+   "length": "00:03:51"
+  },
+  {
+   "role": "tension",
+   "title": "Black Vortex",
+   "file": "Black Vortex.mp3",
+   "slug": "blackvortex",
+   "feel": "Action, Aggressive, Dark, Driving, Epic, Intense, Suspenseful",
+   "length": "00:02:50"
+  },
+  {
+   "role": "low",
+   "title": "Atlantean Twilight",
+   "file": "Atlantean Twilight.mp3",
+   "slug": "atlanteantwilight",
+   "feel": "Mystical, Somber",
+   "length": "00:02:51"
+  }
+ ]
+}

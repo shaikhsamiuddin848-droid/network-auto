@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/lost-treasure/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Mirage",
+   "file": "Mirage.mp3",
+   "slug": "mirage",
+   "feel": "Calming, Eerie, Mysterious, Relaxed",
+   "length": "00:04:00"
+  },
+  {
+   "role": "lift",
+   "title": "Organic Meditations Three",
+   "file": "Organic Meditations Three.mp3",
+   "slug": "organicmeditationsthree",
+   "feel": "Calming, Relaxed",
+   "length": "00:16:07"
+  },
+  {
+   "role": "tension",
+   "title": "SCP-x2x (Unseen Presence)",
+   "file": "SCP-x2x.mp3",
+   "slug": "scpx2xunseenpresence",
+   "feel": "Dark, Eerie, Unnerving",
+   "length": "00:04:53"
+  },
+  {
+   "role": "low",
+   "title": "Relent",
+   "file": "Relent.mp3",
+   "slug": "relent",
+   "feel": "Eerie, Somber",
+   "length": "00:02:55"
+  }
+ ]
+}

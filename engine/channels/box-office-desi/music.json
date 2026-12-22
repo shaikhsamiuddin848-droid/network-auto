@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/box-office-desi/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Neolith",
+   "file": "Neolith.mp3",
+   "slug": "neolith",
+   "feel": "Aggressive, Driving, Intense",
+   "length": "00:02:47"
+  },
+  {
+   "role": "lift",
+   "title": "Realizer",
+   "file": "Realizer.mp3",
+   "slug": "realizer",
+   "feel": "Grooving, Bright, Driving",
+   "length": "00:05:10"
+  },
+  {
+   "role": "tension",
+   "title": "Go Cart",
+   "file": "Go Cart.mp3",
+   "slug": "gocart",
+   "feel": "Aggressive, Bright, Driving, Intense",
+   "length": "00:03:33"
+  },
+  {
+   "role": "low",
+   "title": "Suave Standpipe",
+   "file": "Suave Standpipe.mp3",
+   "slug": "suavestandpipe",
+   "feel": "Grooving, Relaxed",
+   "length": "00:03:39"
+  }
+ ]
+}

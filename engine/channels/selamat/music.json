@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/selamat/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Distant Tension",
+   "file": "Distant Tension.mp3",
+   "slug": "distanttension",
+   "feel": "Unnerving, Somber, Eerie",
+   "length": "00:03:48"
+  },
+  {
+   "role": "lift",
+   "title": "Organic Meditations Two",
+   "file": "Organic Meditations Two.mp3",
+   "slug": "organicmeditationstwo",
+   "feel": "Calming, Relaxed",
+   "length": "00:15:55"
+  },
+  {
+   "role": "tension",
+   "title": "Ghostpocalypse - 2 The Call",
+   "file": "Ghostpocalypse - 2 The Call.mp3",
+   "slug": "ghostpocalypse2thecall",
+   "feel": "Eerie, Intense, Unnerving",
+   "length": "00:02:48"
+  },
+  {
+   "role": "low",
+   "title": "Hidden Past",
+   "file": "Hidden Past.mp3",
+   "slug": "hiddenpast",
+   "feel": "Eerie, Mystical, Somber",
+   "length": "00:03:12"
+  }
+ ]
+}
