@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Riesending Cave rescue",
+  "url": "https://en.wikipedia.org/wiki/Riesending_Cave_rescue",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "de",
+  "title": "Rettungsaktion in der Riesending-Schachthöhle",
+  "url": "https://de.wikipedia.org/wiki/Rettungsaktion_in_der_Riesending-Schachth%C3%B6hle",
+  "file": "wiki-de-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Riesending Cave",
+  "url": "https://en.wikipedia.org/wiki/Riesending_Cave",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Cave rescue",
+  "url": "https://en.wikipedia.org/wiki/Cave_rescue",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Höhlenunglück: Riesending-Rettung kostete knapp eine Million Euro",
+  "url": "https://www.welt.de/vermischtes/article145511801/Riesending-Rettung-kostete-knapp-eine-Million-Euro.html",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Höhlenforscher erlitt Schädel-Hirn-Trauma",
+  "url": "https://www.nzz.ch/panorama/hoehlenforscher-erlitt-schaedel-hirn-trauma-1.18319827",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Seite nicht gefunden - ingenieur.de - Jobbörse und Nachrichtenportal für Ingenieure",
+  "url": "http://www.ingenieur.de/Panorama/Am-Rande/Forscher-Westhauser-Riesending-Schachthoehle-gerettet",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Dem »Riesending« auf den Grund gegangen",
+  "url": "http://www.berchtesgadener-anzeiger.de/region+lokal/landkreis-berchtesgadener-land/marktschellenberg_artikel,-Dem-Riesending-auf-den-Grund-gegangen-_arid,137233.html",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Nach Forscher-Unglück: Bayerns Innenminister will Riesending-Höhle schließen",
+  "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/nach-forscher-unglueck-bayerns-innenminister-will-riesending-hoehle-schliessen-12997979.html",
+  "file": "web-9.md"
+ }
+]
