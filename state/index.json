@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:07:47.700Z",
+ "updated": "2026-12-22T19:07:59.888Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2111,6 +2111,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-22T19:07:44.077Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "raetselhafte-erde--the-ktb-deep-borehole-in-windischeschenbach",
+   "channel": "raetselhafte-erde",
+   "topic": "The KTB deep borehole in Windischeschenbach",
+   "status": "active",
+   "added": "2026-12-22",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "todo",
+    "script": "todo",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": null,
+   "stage": "research",
+   "stageStatus": "todo",
+   "who": "auto",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-22T19:07:59.642Z",
    "preview": null,
    "final": null
   }
