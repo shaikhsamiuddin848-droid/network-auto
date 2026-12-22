@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:33:00.797Z",
+ "updated": "2026-12-22T21:34:01.237Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1201,8 +1201,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -1213,13 +1213,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T18:41:12.272Z",
-   "stage": "factcheck",
+   "since": "2026-12-22T21:33:55.935Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T18:41:12.272Z",
+   "title": "Trans-Siberian Railway: Riding 5,772 Miles of Track",
+   "updated": "2026-12-22T21:33:55.935Z",
    "preview": null,
    "final": null
   },
@@ -1334,8 +1334,8 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
-    "voice": "todo",
+    "approve_script": "done",
+    "voice": "running",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -1345,13 +1345,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T21:32:58.670Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2026-12-22T21:33:22.396Z",
+   "stage": "voice",
+   "stageStatus": "running",
+   "who": "auto",
    "error": null,
    "title": "What the JFK Files Released Since 2017 Really Say",
-   "updated": "2026-12-22T21:32:58.671Z",
+   "updated": "2026-12-22T21:33:22.396Z",
    "preview": null,
    "final": null
   },
