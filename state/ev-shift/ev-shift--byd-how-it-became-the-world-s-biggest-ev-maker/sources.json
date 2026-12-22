@@ -1,0 +1,17 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "BYD Auto",
+  "url": "https://en.wikipedia.org/wiki/BYD_Auto",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "web",
+  "title": "Arsenal caught up in fraud probe at carmaker sponsor",
+  "url": "https://www.bbc.com/news/business-44857362",
+  "file": "web-2.md"
+ }
+]
