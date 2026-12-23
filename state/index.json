@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:17:36.222Z",
+ "updated": "2026-12-23T06:18:48.919Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1207,20 +1207,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-23T06:18:37.961Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Trans-Siberian Railway: Riding 5,772 Miles of Track",
-   "updated": "2026-12-23T05:31:42.863Z",
-   "preview": null,
+   "updated": "2026-12-23T06:18:37.961Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-rail-giants--the-trans-siberian-railway/draft-preview.mp4",
    "final": null
   },
   {

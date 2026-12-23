@@ -80,10 +80,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T05:43:30.160Z",
+   "at": "2026-12-23T06:18:37.960Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-rail-giants--the-trans-siberian-railway/draft-preview.mp4",
+    "realPct": 81,
+    "aiPct": 0,
+    "warnings": 4,
+    "summary": "196 shots · 13.0 min · real 81% · AI 0% · graphics 19% (real ≥ 25% required)"
+   },
+   "seconds": 2107
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-23T06:18:37.961Z"
   },
   "delivery": {
    "status": "todo"
@@ -132,5 +144,5 @@
    "note": "Claude: 196 shots · 13.0 min · real 81% · AI 0% · graphics 19% (real ≥ 25% required) · 4 warnings"
   }
  ],
- "updated": "2026-12-23T05:31:42.863Z"
+ "updated": "2026-12-23T06:18:37.961Z"
 }
