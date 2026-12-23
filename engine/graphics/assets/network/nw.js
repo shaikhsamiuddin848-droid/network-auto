@@ -70,9 +70,11 @@
       <div style="${TF}font-size:${o.size || 120}px;color:${o.color || paper};line-height:1.08;${shadow}">${text}</div>
       ${sub ? `<div style="${TF}font-size:${Math.round((o.size || 120) * .55)}px;color:${c.acc};margin-top:14px;${shadow}">${sub}</div>` : ""}</div>`;
 
+  // "130 كم" must read right to left; commas and letters with tails need more room above the unit line
+  const plain = (h) => String(h).replace(/<[^>]*>/g, ""), ARAB = /[\u0600-\u06ff]/;
   NW.num = (big, unit, o = {}) => `<div style="text-align:${o.align || "center"};${DIR}">
-      <div style="${MF}font-weight:500;font-size:${o.size || 210}px;line-height:.95;color:${c.acc};letter-spacing:-.03em;white-space:nowrap;direction:ltr;${rtl && o.align === "left" ? "text-align:right;" : ""}${shadow}">${big}</div>
-      ${unit ? `<div style="${TF}font-size:${o.unit || 52}px;color:${paper};margin-top:16px;${shadow}">${unit}</div>` : ""}
+      <div style="${MF}font-weight:500;font-size:${o.size || 210}px;line-height:.95;color:${c.acc};letter-spacing:${ARAB.test(plain(big)) ? 0 : "-.03em"};white-space:nowrap;direction:${rtl && ARAB.test(plain(big)) ? "rtl" : "ltr"};${rtl && o.align === "left" ? "text-align:right;" : ""}${shadow}">${big}</div>
+      ${unit ? `<div style="${TF}font-size:${o.unit || 52}px;color:${paper};margin-top:${ARAB.test(plain(big)) ? 80 : /,/.test(plain(big)) || o.tail ? 46 : 16}px;${shadow}">${unit}</div>` : ""}
       ${o.note ? `<div style="${SF}font-size:30px;color:${light && !onPage ? c.surf : c.muted};margin-top:12px">${o.note}</div>` : ""}</div>`;
 
   NW.note = (text, o = {}) => `<div style="display:inline-block;${DIR}${o.w ? `width:${o.w}px;` : "white-space:nowrap;"}border-${rtl ? "right" : "left"}:5px solid ${c.acc};padding:6px 22px 8px;background:linear-gradient(${rtl ? 270 : 90}deg,${rgba(ink, .82)},${rgba(ink, 0)})">

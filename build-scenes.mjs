@@ -80,7 +80,7 @@ export function buildScenes(slug, only = []) {
       if (e.title) items.push(I(`NW.title(${q(esc(e.title))},${q(esc(e.sub || ""))},{size:96})`, 0, 330, 1920, 0.6));
     } else if (b.s === "g:timeline") items.push(I(`NW.timeline(${q((b.timeline || []).map(([a, c]) => [esc(a), esc(c)]))},{hi:${+b.hi || 0}})`, 210, 380, 1500, 0.4, "up"));
     else if (b.s === "g:quote") items.push(I(`NW.quote(${q(esc(b.quote?.text))},${q(esc(String(b.quote?.by || "")))})`, 210, 290, 1500, 0.4, "up"));
-    else if (b.s === "g:num") { const n = b.num || {}; items.push(I(`NW.num(${q(numHtml(n))},${q(esc(n.unit))},{note:${q(esc(n.note))}})`, 0, 330, 1920, 0.4, "up", n.to ? { count: { to: +n.to, dur: 1.4, sep: numSep(n) } } : {})); }
+    else if (b.s === "g:num") { const n = b.num || {}; items.push(I(`NW.num(${q(numHtml(n))},${q(esc(n.unit))},{note:${q(esc(n.note))},tail:${numSep(n) === ","}})`, 0, 330, 1920, 0.4, "up", n.to ? { count: { to: +n.to, dur: 1.4, sep: numSep(n) } } : {})); }
     else if (b.s === "g:bars") { const x = b.bars || {}; items.push(I(`NW.bars(${q((x.items || []).map(([l, v, t]) => [esc(l), +v || 0, esc(t ?? v)]))},{title:${q(esc(x.title || ""))},hi:${+x.hi || 0}${x.line ? `,line:${q({ at: +x.line.at || 0, label: esc(x.line.label) })}` : ""}})`, 210, 260, 1500, 0.4, "up")); }
     else if (b.s === "g:versus") { const v = b.versus || {}; items.push(I(`NW.versus(${q({ title: esc(v.l?.title), text: esc(v.l?.text) })},${q({ title: esc(v.r?.title), text: esc(v.r?.text) })})`, 160, 300, 1600, 0.4, "up")); }
     else if (b.s === "g:checklist") { const k = b.checklist || {}; items.push(I(`NW.checklist(${q(esc(k.title || ""))},${q((k.items || []).map(([t, s]) => [esc(t), s || "ok"]))})`, 310, 220, 1300, 0.4, "up")); }
@@ -113,7 +113,7 @@ export function buildScenes(slug, only = []) {
     if (b.num) {
       const n = b.num, big = numHtml(n);
       s.items.push({ js: q(`<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(${theme.dir === "rtl" ? 270 : 90}deg,${hexA(ink, .82)} 0%,${hexA(ink, .5)} 40%,${hexA(ink, 0)} 66%)"></div>`), x: 0, y: 0, w: 1920, at: 0.3, anim: "fade", dur: 0.5 });
-      s.items.push(I(`NW.num(${q(big)},${q(esc(n.unit || ""))},{align:${q(theme.dir === "rtl" ? "right" : "left")},size:${String(n.big || "").length > 8 ? 150 : 200},note:${q(esc(n.note || ""))}})`, theme.dir === "rtl" ? 680 : 140, 330, 1100, 0.5, "up", n.to ? { count: { to: +n.to, dur: 1.4, sep: numSep(n) } } : {}));
+      s.items.push(I(`NW.num(${q(big)},${q(esc(n.unit || ""))},{align:${q(theme.dir === "rtl" ? "right" : "left")},size:${String(n.big || "").length > 8 ? 150 : 200},tail:${numSep(n) === ","},note:${q(esc(n.note || ""))}})`, theme.dir === "rtl" ? 680 : 140, 330, 1100, 0.5, "up", n.to ? { count: { to: +n.to, dur: 1.4, sep: numSep(n) } } : {}));
     }
     return s;
   };
