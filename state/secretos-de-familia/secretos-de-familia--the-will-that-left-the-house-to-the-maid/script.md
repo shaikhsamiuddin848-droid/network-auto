@@ -45,7 +45,7 @@ Format: written + fact-checked by Claude from the raw sources (Network Auto), se
 ## Scene 7: Los recibos
 **VISUAL:** real: Puebla market · Mexican town street colorful | AI: lucia-finds-receipts, receipts-closeup, lucia-market-old-woman
 
-**VO:** Mientras tanto, Lucía buscaba respuestas en el desván. Encontró cajas de azulejos, disfraces de la escuela y, debajo de todo, un paquete de recibos atado con una cinta verde. Eran envíos de dinero. Uno cada mes, durante treinta años, siempre a la misma ciudad, Atlixco, y siempre a la misma persona, una mujer llamada Amparo Ruiz. Todos los había pagado su padre. Pero la letra de los sobres no era la de don Octavio. Era la de Rosaura. Lucía fue al mercado, a buscar a la vendedora de flores más antigua del barrio, y le preguntó por aquel nombre. La anciana dejó de cortar tallos. Amparo, respondió, era partera. Y venía a esta casa, hija, el año en que tú naciste.
+**VO:** Mientras tanto, Lucía buscaba respuestas en el desván. Encontró cajas de azulejos, disfraces de la escuela y, debajo de todo, un paquete de recibos atado con una cinta verde. Eran envíos de dinero. Uno cada mes, durante veinticinco años, siempre a la misma ciudad, Atlixco, y siempre a la misma persona, una mujer llamada Amparo Ruiz. Todos los había pagado su padre, en efectivo, y en ninguno explicaba por qué. En el último solo había escrito tres palabras: que Dios perdone. Lucía fue al mercado, a buscar a la vendedora de flores más antigua del barrio, y le preguntó por aquel nombre. La anciana dejó de cortar tallos. Amparo, respondió, era partera. Y venía a esta casa, hija, el año en que tú naciste.
 
 # EL CUARTO CERRADO
 
@@ -55,28 +55,28 @@ Format: written + fact-checked by Claude from the raw sources (Network Auto), se
 **VO:** Lucía no esperó los treinta días. Esa noche, encontró a Rosaura en el pasillo, frente a la puerta azul, con una llave en la mano. No sé si tengo derecho, dijo Rosaura. Lucía le contestó que, según el notario, era la única que lo tenía. La cerradura tardó en ceder. Adentro no había humedad. Había papel amarillo en las paredes, un móvil de estrellas y una cuna blanca, cubierta con una sábana. En la madera, alguien había grabado una inicial. Lucía esperaba encontrar una L. Pero no era una L. Era una D. Rosaura puso la mano sobre la baranda, y lloró como lloran las personas que han aprendido a hacerlo sin ruido.
 
 ## Scene 9: Treinta años antes
-**VISUAL:** real:  | AI: young-rosaura-pregnant, hospital-corridor-old, young-beatriz-empty-arms
+**VISUAL:** real:  | AI: young-rosaura-pregnant, hospital-corridor-old, young-beatriz-baby
 
-**VO:** Rosaura habló en voz baja, sin levantar la vista. Un año después de llegar a la casa, quedó embarazada de un muchacho que se marchó sin despedirse. Pensó que la echarían. Pero don Octavio le dijo que se quedara, y preparó ese cuarto. Al mismo tiempo, doña Beatriz también esperaba un bebé. Las dos dieron a luz la misma semana, en una noche de tormenta, con la misma partera. Por la mañana, a Rosaura le dijeron que su hijo, un varón, no había sobrevivido. No la dejaron verlo. Le dieron una semana de descanso, y después le pusieron en los brazos a la niña de la señora, porque lloraba y nadie más lograba calmarla. Esa niña eras tú, le dijo a Lucía.
+**VO:** Rosaura habló en voz baja, sin levantar la vista. Un año después de llegar a la casa, quedó embarazada de un muchacho que se marchó sin despedirse. Pensó que la echarían. Pero don Octavio le dijo que se quedara, y preparó ese cuarto. Al mismo tiempo, doña Beatriz también esperaba un bebé. Las dos dieron a luz la misma semana, en una noche de tormenta, con la misma partera. Por la mañana, a Rosaura le dijeron que su hijo, un varón que iba a llamarse Daniel, no había sobrevivido. No la dejaron verlo. Le dieron una semana de descanso, y después le pusieron en los brazos a la niña de la señora, porque lloraba y nadie más lograba calmarla. Esa niña eras tú, le dijo a Lucía.
 
 # LA CARTA
 
 ## Scene 10: La carta
 **VISUAL:** real:  | AI: letter-handwriting, octavio-writing, beatriz-reads-letter
 
-**VO:** Debajo del colchón de la cuna había un sobre. Era la letra de don Octavio. Rosaura, empezaba, llevo media vida sin valor para decirte esto en la cocina. Tu hijo no murió. Lucía tuvo que leer la línea dos veces. La carta decía que doña Beatriz había perdido a su bebé aquella noche, que se hundió en una tristeza sin fondo, y que Amparo, la partera, tomó una decisión terrible. Él se enteró años después. Pagó para encontrar la verdad, y luego pagó para esconderla. La casa no es un regalo, terminaba la carta. Es una deuda. Desde la puerta se oyó un ruido. Doña Beatriz estaba en el pasillo, y había escuchado cada palabra.
+**VO:** Debajo del colchón de la cuna había un sobre. Era la letra de don Octavio. Rosaura, empezaba, llevo media vida sin valor para decirte esto en la cocina. Tu hijo no murió. Lucía tuvo que leer la línea dos veces. La carta decía que el bebé que murió aquella noche fue el de doña Beatriz, y que nadie se atrevió a decírselo. Amparo, la partera, cobraba por entregar niños a otras familias, y tomó una decisión terrible. Él se enteró cinco años después. Pagó para encontrar la verdad, y luego pagó para esconderla. La casa no es un regalo, terminaba la carta. Es una deuda. Desde la puerta se oyó un ruido. Doña Beatriz estaba en el pasillo, y había escuchado cada palabra.
 
 ## Scene 11: El libro del registro
 **VISUAL:** real: Atlixco Puebla street · Atlixco flowers | AI: bus-to-atlixco, registry-book, lucia-reads-registry
 
-**VO:** Pero algo no encajaba. Si doña Beatriz perdió a su bebé, entonces, ¿quién era Lucía? A la mañana siguiente, Lucía tomó el primer autobús a Atlixco. Amparo Ruiz ya no vivía, pero el registro civil guardaba sus libros. Una empleada puso el dedo sobre una línea. Aquella semana, la partera había registrado a dos recién nacidos. Un niño, Daniel, entregado a una familia del pueblo. Y una niña sin apellido, hija de una joven que no podía criarla. La niña había salido del pueblo ese mismo día, hacia Puebla. Lucía cerró el libro. Ella no era una Arrieta. Tampoco era hija de Rosaura. Era la tercera criatura de aquella noche, la que nadie había mencionado.
+**VO:** Pero algo no encajaba. Si el bebé de doña Beatriz había muerto, entonces, ¿quién era Lucía? A la mañana siguiente, Lucía tomó el primer autobús a Atlixco. Amparo Ruiz ya no vivía, pero el registro civil guardaba sus libros. Una empleada puso el dedo sobre una línea. Aquella semana, la partera había registrado a dos recién nacidos. Un niño, Daniel, entregado a una familia del pueblo. Y una niña sin apellido, hija de una joven que no podía criarla. La niña había salido del pueblo ese mismo día, hacia Puebla. Lucía cerró el libro. Ella no era una Arrieta. Tampoco era hija de Rosaura. Era la tercera criatura de aquella noche, la que nadie había mencionado.
 
 # LA MESA
 
 ## Scene 12: La última cena
 **VISUAL:** real:  | AI: table-confrontation, rodrigo-hands-head
 
-**VO:** Esa noche, por primera vez en treinta y un años, Rosaura no sirvió la mesa. Se sentó a la cabecera. Doña Beatriz se quedó de pie. Rodrigo quiso hablar de abogados, y Lucía puso los recibos sobre el mantel, uno por uno. Usted lo sabía, dijo Rosaura. No era una pregunta. Durante treinta años me vio poner flores en una tumba vacía, y me pidió más café. Doña Beatriz abrió la boca, y no salió nada. Rodrigo miró a su madre, después a su hermana, y entendió que la casa era lo menos importante que se había perdido en esa familia. Bajó la cabeza, y por primera vez no pidió nada.
+**VO:** Esa noche, por primera vez en treinta y un años, Rosaura no sirvió la mesa. Se sentó a la cabecera. Doña Beatriz se quedó de pie. Rodrigo quiso hablar de abogados, y Lucía puso los recibos sobre el mantel, uno por uno. Usted lo sabía, dijo Rosaura. No era una pregunta. Durante veinticinco años me vio poner flores en una tumba vacía, y me pidió más café. Doña Beatriz abrió la boca, y no salió nada. Rodrigo miró a su madre, después a su hermana, y entendió que la casa era lo menos importante que se había perdido en esa familia. Bajó la cabeza, y por primera vez no pidió nada.
 
 ## Scene 13: Lo que se dijo
 **VISUAL:** real:  | AI: beatriz-kneels-memory, rosaura-lucia-hands

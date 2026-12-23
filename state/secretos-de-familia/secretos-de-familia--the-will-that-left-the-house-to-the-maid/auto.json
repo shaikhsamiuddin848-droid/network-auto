@@ -17,7 +17,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-22T18:47:45.471Z",
-   "at": "2026-12-23T00:20:12.247Z",
+   "at": "2026-12-23T00:21:32.866Z",
    "result": {
     "byClaude": true
    },
@@ -26,14 +26,14 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-23T00:20:12.248Z",
-   "note": "Claude: 1601 words, 14 scenes",
+   "at": "2026-12-23T00:21:32.867Z",
+   "note": "Claude: 1618 words, 14 scenes",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "waiting",
-   "at": "2026-12-23T00:20:12.250Z"
+   "at": "2026-12-23T00:21:32.869Z"
   },
   "voice": {
    "status": "todo"
@@ -73,7 +73,17 @@
    "at": "2026-12-23T00:20:12.248Z",
    "stage": "factcheck",
    "note": "Claude: 1601 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-23T00:21:32.866Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-23T00:21:32.867Z",
+   "stage": "factcheck",
+   "note": "Claude: 1618 words, 14 scenes"
   }
  ],
- "updated": "2026-12-23T00:20:12.250Z"
+ "updated": "2026-12-23T00:21:32.869Z"
 }
