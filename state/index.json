@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:08:00.863Z",
+ "updated": "2026-12-23T05:15:24.380Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -435,7 +435,7 @@
    "slug": "ueberleben--the-riesending-cave-rescue-2014",
    "channel": "ueberleben",
    "topic": "The Riesending cave rescue (2014)",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -450,19 +450,19 @@
     "plan": "done",
     "draft": "done",
     "approve_draft": "done",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
    "since": null,
-   "stage": "delivery",
-   "stageStatus": "todo",
-   "who": "auto",
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Riesending: 274 Stunden verletzt in 1000 Metern Tiefe",
-   "updated": "2026-12-23T04:31:21.703Z",
+   "updated": "2026-12-23T05:14:54.353Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-ueberleben--the-riesending-cave-rescue-2014/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-ueberleben--the-riesending-cave-rescue-2014/ueberleben--the-riesending-cave-rescue-2014.mp4"
   },
   {
    "slug": "planeta-extrano--salar-de-uyuni",

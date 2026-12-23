@@ -101,13 +101,36 @@
    "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T04:57:42.991Z",
+   "at": "2026-12-23T05:14:49.330Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51251752207"
+   },
+   "seconds": 1025
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/ueberleben--the-riesending-cave-rescue-2014.mp4"
+   },
+   "at": "2026-12-23T05:14:49.329Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T05:14:49.330Z",
+   "at": "2026-12-23T05:14:54.353Z",
+   "result": {
+    "descriptionChars": 2751,
+    "chapters": 9,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 4
   }
  },
  "log": [
@@ -155,7 +178,12 @@
    "at": "2026-12-23T04:31:21.702Z",
    "stage": "approve_draft",
    "note": "every frame sheet checked by Claude, user permission 2026-12-23"
+  },
+  {
+   "at": "2026-12-23T05:14:49.329Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-23T04:31:21.703Z"
+ "updated": "2026-12-23T05:14:54.353Z"
 }

@@ -114,9 +114,10 @@
    "slug": "ueberleben--the-riesending-cave-rescue-2014",
    "channel": "ueberleben",
    "topic": "The Riesending cave rescue (2014)",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
-   "started": "2026-12-22T14:57:21.437Z"
+   "started": "2026-12-22T14:57:21.437Z",
+   "doneAt": "2026-12-23"
   },
   {
    "slug": "planeta-extrano--salar-de-uyuni",
