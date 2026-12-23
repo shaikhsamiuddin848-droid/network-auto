@@ -81,10 +81,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T00:26:27.088Z",
+   "at": "2026-12-23T01:04:04.675Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-box-office-brief--how-box-office-money-is-really-split-studio-vs-c/draft-preview.mp4",
+    "realPct": 55,
+    "aiPct": 21,
+    "warnings": 4,
+    "summary": "119 shots · 9.0 min · real 55% · AI 21% · graphics 24% (real ≥ 30% required)"
+   },
+   "seconds": 2256
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-23T01:04:04.676Z"
   },
   "delivery": {
    "status": "todo"
@@ -123,5 +135,5 @@
    "note": "Claude: 119 shots · 9.0 min · real 55% · AI 21% · graphics 24% (real ≥ 30% required) · 4 warnings"
   }
  ],
- "updated": "2026-12-23T00:13:10.505Z"
+ "updated": "2026-12-23T01:04:04.676Z"
 }
