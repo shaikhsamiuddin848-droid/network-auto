@@ -16,4 +16,4 @@ Added sources read by Claude: AM = Archaeology Magazine 2013; BP = Banglapedia W
 - 99% of coins lost: Habibullah Pathan's own estimate to The Daily Star (search extract). Carbon-14 450 BC (S2). Side lane 31 m (BP). No Mauryan rule proven, Vanga coins not from excavation layers (BP coins). Ministry money from Jan 2010, before that also GrameenPhone (S1, S5). River shift after an earthquake: 1762 (S1) or 1783 (AM): 'eighteenth century'.
 - Left out: Gangaridai army figures (not linked to this site), "oldest road after the Indus" as a fact, "Stone Age" tools (disputed).
 
-Result: 2200 words (~15 min), 16 scenes, 7 chapters, 30 AI stills. Title: "উয়ারী-বটেশ্বর: এক স্কুলশিক্ষক খুঁজে পেলেন হারানো নগর"
+Result: 2222 words (~15 min), 16 scenes, 7 chapters, 30 AI stills. Title: "উয়ারী-বটেশ্বর: এক স্কুলশিক্ষক খুঁজে পেলেন হারানো নগর"
