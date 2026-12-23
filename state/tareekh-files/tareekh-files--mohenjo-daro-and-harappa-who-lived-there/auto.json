@@ -74,10 +74,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T23:58:13.585Z",
+   "at": "2026-12-23T00:55:01.941Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-tareekh-files--mohenjo-daro-and-harappa-who-lived-there/draft-preview.mp4",
+    "realPct": 74,
+    "aiPct": 9,
+    "warnings": 0,
+    "summary": "165 shots · 15.6 min · real 74% · AI 9% · graphics 17% (real ≥ 33% required)"
+   },
+   "seconds": 3407
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-23T00:55:01.943Z"
   },
   "delivery": {
    "status": "todo"
@@ -116,5 +128,5 @@
    "note": "Claude: 165 shots · 15.6 min · real 74% · AI 9% · graphics 17% (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-22T23:38:56.788Z"
+ "updated": "2026-12-23T00:55:01.943Z"
 }
