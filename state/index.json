@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:29:04.650Z",
+ "updated": "2026-12-23T06:31:57.807Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2290,8 +2290,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -2302,13 +2302,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T19:46:10.755Z",
-   "stage": "factcheck",
+   "since": "2026-12-23T06:26:55.382Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T19:46:10.755Z",
+   "title": "¿Por qué se encareció el aguacate? La subasta mundial",
+   "updated": "2026-12-23T06:26:55.382Z",
    "preview": null,
    "final": null
   },
