@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:35:28.459Z",
+ "updated": "2026-12-23T04:43:32.441Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -415,19 +415,19 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-23T03:35:33.097Z",
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-23T04:43:14.146Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "تیری یاد: نوے دن میں بنی پاکستان کی پہلی فلم",
-   "updated": "2026-12-23T03:35:33.099Z",
+   "updated": "2026-12-23T04:43:14.146Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-lollywood-tareekh--teri-yaad-1948-pakistan-s-first-film/draft-preview.mp4",
    "final": null
   },
