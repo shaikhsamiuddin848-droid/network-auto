@@ -1,0 +1,384 @@
+You are the picture editor for the faceless YouTube channel ILM KI DUNIYA (Urdu, engine E1 Doc-VO). Video: "کائنات کتنی بڑی ہے؟ اور کیا اس کا کوئی کنارہ ہے؟".
+I am attaching 7 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "SAWAL-JAWAB": one question per video; chalkboard + real footage
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Urdu): card (سوال), quote (جواب).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Urdu):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: lovesong, riteofpassage, futuregladiator, mysterysax.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Urdu that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Orion Nebula - Hubble 2006 mosaic 18000.jpg | In one of the most detailed astronomical images ever produced, NASA/ESA's Hubble Space Telescope captured an unprecedent | 2006-01-11 | scene 4
+c002 | real | Hubble ultra deep field.jpg | The Hubble Ultra Deep Field, is an image of a small region of space in the constellation Fornax, composited from Hubble  | between 3  | scene 1
+c003 | real | NGC 6302 Hubble 2009.full.jpg | Butterfly Emerges from Stellar Demise in Planetary Nebula NGC 6302 The Wide Field Camera 3 (WFC3), a new camera aboard N | 2009-07-27 | scene 10
+c004 | real | Andromeda Galaxy (with h-alpha).jpg | The Andromeda Galaxy is a spiral galaxy approximately 2.5 million light-years away in the constellation Andromeda. The i | 2010-09-18 | scene 2
+c005 | real | The Day the Earth Smiled - PIA17172.jpg | On July 19, 2013, in an event celebrated the world over, NASA's Cassini spacecraft slipped into Saturn's shadow and turn | 2013-11-12 | scene 13
+c006 | real | James Webb Primary Mirror.jpg | NASA engineer Ernie Wright looks on as the first six flight ready James Webb Space Telescope's primary mirror segments a | Taken on 1 | scene 4
+c007 | real | CMB Timeline300 no WMAP.jpg | Timeline of the universe. A representation of the evolution of the universe over 13.77 billion years. The far left depic | circa 2006 | scene 7
+c008 | real | Apollo 11 Crew.jpg | The Apollo 11 lunar landing mission crew, pictured from left to right, Neil A. Armstrong, commander; Michael Collins, co | 14 April 1 | scene 5
+c009 | real | Horn Antenna-in Holmdel, New Jersey - restoration1.jpg | The 15 meter Holmdel horn antenna at Bell Telephone Laboratories in Holmdel, New Jersey was built in 1959 for pioneering | 1962-06 | scene 6
+c010 | real | Webb's First Deep Field.jpg | SMACS 0723-73 (1RXS J072319.7-732735, SMACS J0723.3-7327) NASA’s James Webb Space Telescope has produced the deepest and | 2022-06-07 | scene 1
+c011 | real | Night Sky from Hawai‘i and Chile (iotw2225c).jpg | This is a composite panorama of the entire night sky taken from the platforms of Gemini South in Chile (left) and Gemini | 12 July 20 | scene 1
+c012 | real | Heavens Above Her.jpg | Milky Way lying above a lady's silhouette, at Trona Pinnacles National Landmark, California. The yellow section at the b | 23 July 20 | scene 2
+c013 | real | Blue Marble Western Hemisphere.jpg | RELEASE DATE: OCTOBER 9, 2007 Credit: NASA/Goddard Space Flight Center/Reto Stöckli A day’s clouds. The shape and textur | 2007-10-02 | scene 2
+c014 | real | Observable Universe logarithmic illustration (circular layout english annotation | Logarithmic scale conception of the observable universe with the Solar System at the center, inner and outer planets, Ku | 2012-12-21 | scene 3
+c015 | real | Portion of the Hubble eXtreme Deep Field (potm2507b).jpg | This image shows a portion of the Hubble eXtreme Deep Field, or XDF, as seen by the NASA/ESA Hubble Space Telescope. Thi | 1 August 2 | scene 3
+c016 | real | Center of the Milky Way Galaxy IV – Composite.jpg | In celebration of the International Year of Astronomy 2009, NASA's Great Observatories -- the Hubble Space Telescope, th | 2009-11-10 | scene 3
+c017 | real | Hooker Telescope Mount Wilson 2019.jpg | Hooker 100-inch telescope at Mount Wilson Observatory in 2019 | 2019-05-20 | scene 5
+c018 | real | WMAP image of the CMB anisotropy.jpg | صورة مكونة باستخدام البيانات التي قدمها مرصد مسبار ويلكينسون لقياس التباين الميكروي (WMAP) للإشعاع المنبعث بعد فترة لا ت | scene 6
+c019 | real | Cosmic Microwave Background (Planck-CMB-SMICA).tiff | Cosmic Microwave Background | 25 Novembe | scene 6
+c020 | real | WMAP spacecraft diagram.jpg | en:WMAP. | scene 7
+c021 | real | A Sampling of Galaxies From the Hubble Ultra Deep Field Image (2004-07-1463).jpg | A galactic brawl. A close encounter with a spiral galaxy. Blue wisps of galaxies. These close-up snapshots of galaxies i | 9 March 20 | scene 8
+c022 | real | Messier83 - Heic1403a.jpg | This new Hubble image shows the scatterings of bright stars and thick dust that make up spiral galaxy Messier 83, otherw | 2014-01-09 | scene 8
+c023 | real | The James Webb Space Telescope maps full picture of how Phoenix Galaxy Cluster f | This image of the Phoenix cluster combines data from NASA/ESA Hubble Space Telescope, NASA's Chandra X-ray Observatory,  | 17 Februar | scene 8
+c024 | real | Swift Observatory spacecraft model.png | NASA's Swift Gamma Ray Burst Detecting Satellite | scene 9
+c025 | real | Most Distant Known Object in Universe (gemini0902a).tiff | The fading infrared afterglow of GRB 090423 appears in the center of this false-color image taken with the Gemini North  | 30 April 2 | scene 9
+c026 | real | Planck Microwave All Sky (AllSky-10 Micro05-10mm-Planck-Radio-multiband).jpg | Planck Microwave All Sky | 30 Septemb | scene 10
+c027 | real | Abell 1689.jpg | This image shows the galaxy cluster Abell 1689, with the mass distribution of the dark matter in the gravitational lens  | 2010-08-19 | scene 10
+c028 | real | Bullet Cluster (NIRCam Image) (bullet-cluster).tiff | All galaxies are made up of stars, gas, dust, and dark matter, which are bound together by gravity. The Bullet Cluster i | 30 June 20 | scene 10
+c029 | real | Comparison of Type Ia Supernovas (2007-deml238-more-3).tiff | Comparison of Type Ia Supernovas This 4-panel compares the Chandra image of DEM L238 with the Chandra image of 3 Type Ia | 4 January  | scene 11
+c030 | real | Hubble Deep Field South full mosaic.jpg | The deepest visible/ultraviolet light image of the universe ever taken, revealing galaxies down to 30th magnitude. Glari | 1998-11-23 | scene 12
+c031 | real | Local Group Galaxies Comparison.png | This is a size comparison of the six largest galaxies of the Local Group, based on their isophotal diameter D25. Image r | 2022-09-04 | scene 12
+c032 | real | Crab Nebula.jpg | This is a mosaic image, one of the largest ever taken by NASA's Hubble Space Telescope, of the Crab Nebula, a six-light- | 2005-12-01 | scene 10
+c033 | real | Hubble ultra deep field high rez edit1.jpg | The Hubble Ultra Deep Field, is an image of a small region of space in the constellation Fornax, composited from Hubble  | between 3  | scene 1
+c034 | real | Star-sizes.jpg | Relative sizes of the planets in the solar system and several well known stars. Star colours are estimated (based on tem | 2008-07-30 | scene 15
+c035 | real | Messier51 sRGB.jpg | The Whirlpool Galaxy (Spiral Galaxy M51, NGC 5194), a classic spiral galaxy located in the Canes Venatici constellation, | 2005-01 | scene 8
+c036 | real | The Earth seen from Apollo 17.jpg | "The Blue Marble" is a famous photograph of the Earth taken on December 7, 1972, by the crew of the Apollo 17 spacecraft | 7 December | scene 2
+c037 | real | UGC 1810 and UGC 1813 in Arp 273 (captured by the Hubble Space Telescope).jpg | This Hubble Space Telescope image shows a group of interacting galaxies called Arp 273. The larger of the spiral galaxie | 2010-12-17 | scene 2
+c038 | real | Euclid’s view of the Horsehead Nebula ESA25170866.jpg | Euclid shows us a spectacularly panoramic and detailed view of the Horsehead Nebula, also known as Barnard 33 and part o | 7 November | scene 14
+c039 | real | Over the course of several hours, technicians meticulously connected the inner a | Over the course of several hours, technicians meticulously connected the inner and outer segments of NASA’s Nancy Grace  | 4 December | scene 14
+c040 | real | Jupiter Showcases Auroras, Hazes (NIRCam Closeup).jpg | Jupiter dominates the black background of space. The image is a composite, and shows Jupiter in enhanced color, featurin | 2022-07-27 | scene 14
+c041 | real | Hubble Spectrum of White Dwarf HS 0209+0832 (heic2613b).tiff | Hubble Spectrum of White Dwarf HS 0209+0832 | 5 October  | scene 15
+c042 | real | Hubble showcases 6 galaxy mergers ESA22408274.tiff | To celebrate a new year, the NASA/ESA Space Telescope has published a montage of six beautiful galaxy mergers. Each of t | 7 January  | scene 15
+c043 | real | Ranger silhouette on a stargazing program.jpg | Virginia State Parks photo | 2023-05-06 | scene 16
+c044 | real | 036 Milky Way during Perseids seen from Oeschinensee with water reflections Phot | Vertical panorama of the Milky Way during Perseids photographed from Oeschinensee with water reflections. Here is a step | Taken on 1 | scene 1
+c045 | real | Webb's First Deep Field.tif | SMACS 0723-73 (1RXS J072319.7-732735, SMACS J0723.3-7327) NASA’s James Webb Space Telescope has produced the deepest and | 2022-06-07 | scene 1
+c046 | real | The Milky Way above the Atacama Desert.jpg | This picture captures the Milky Way streaking across the skies above the Chilean Atacama Desert. Dark wisps of interstel | 2020-03-30 | scene 2
+c047 | real | Observable Universe Logarithmic Map (horizontal layout english annotations).png | Logarithmic scheme of the observable universe with some of the notable astronomical objects known today. From left to ri | 2018-08-09 | scene 3
+c048 | real | The Hubble eXtreme Deep Field.jpg | This image, called the Hubble eXtreme Deep Field (XDF), combines Hubble observations taken over the past decade of a sma | 2012-09-25 | scene 3
+c049 | real | Stephan's Quintet Hubble 2009.full.jpg | Galactic Wreckage in Stephan's Quintet A clash among members of a famous galaxy quintet reveals an assortment of stars a | 2009-07 | scene 3
+c050 | real | NASA-SNR0519690-ChandraXRayObservatory-20150122.jpg | X-ray &amp; Optical Images of SNR E0519-69.0 - When a massive star exploded in the Large Magellanic Cloud, a satellite g | 2015-01-22 | scene 4
+c051 | real | James Webb Space Telescope Mirrors Will Piece Together Cosmic Puzzles (301081249 | The primary mirror of NASA's James Webb Space Telescope consisting of 18 hexagonal mirrors looks like a giant puzzle pie | 28 October | scene 4
+c052 | real | Mount Wilson Observatory museum.jpg | Mount Wilson Observatory museum building in Los Angeles County, California, USA. | 2023-04-22 | scene 5
+c053 | real | Horn Antenna-in Holmdel, New Jersey.jpeg | The 15 meter Holmdel horn antenna at Bell Telephone Laboratories in Holmdel, New Jersey was built in 1959 for pioneering | 1962-06 | scene 6
+c054 | real | Planck WMAP comparison ESA148562.jpg | This image shows the Cosmic Microwave Background as seen by ESA's Planck satellite (upper right half) and by its predece | 21 March 2 | scene 6
+c055 | real | Cosmic Microwave Background (Planck-CMB-SMICA).jpg | Cosmic Microwave Background | 25 Novembe | scene 6
+c056 | real | Schema del WMAP.png | en:WMAP. http://map.gsfc.nasa.gov/m_ig/990115/990115L.jpg | 2009-02-25 | scene 7
+c057 | real | Planck all-sky frequency maps ESA150139.jpg | The combination of data collected at all of Planck's nine frequencies is crucial to achieve an optimal reconstruction of | 25 April 2 | scene 7
+c058 | real | Hubble Ultra Deep Field Infrared View of Galaxies Billions of Light-Years Away ( | This infrared view reveals galaxies far, far away that existed long, long ago. Taken by the Near Infrared Camera and Mul | 9 March 20 | scene 8
+c059 | real | Webb spotlights gravitational arcs in ‘El Gordo’ galaxy cluster (NIRCam image) ( | Webb’s infrared image of the galaxy cluster El Gordo (“the Fat One”) reveals hundreds of galaxies, some never before see | 2 August 2 | scene 8
+c060 | real | Hubble studies gamma-ray burst with the highest energy ever seen ESA21469684.jpg | New observations from the NASA/ESA Hubble Space Telescope have investigated the nature of the gamma-ray burst GRB 190114 | 21 Novembe | scene 9
+c061 | real | Galaxy MXDFz4 4 (Hubble and Webb compass image) (heic2609c).jpg | This shows the galaxy MXDFz4.4, enlarged at right, in the Hubble Ultra Deep Field (HUDF), captured by both the Hubble Sp | 23 June 20 | scene 9
+c062 | real | Planck Spacecraft (Artist Concept) (PIA13953).tiff | This is an artist's concept of the Planck spacecraft. Planck was launched with the Herschel spacecraft, though the two m | 2013-03-21 | scene 10
+c063 | real | Illustration of Strong Gravitational Lensing (2020-05-4617).jpg | Gravitational Lensing Provides Clues to Tiny Dark Matter Clumps This graphic illustrates how a faraway quasar's light is | 8 January  | scene 10
+c064 | real | Bullet Cluster (NIRCam Image) (bullet-cluster).jpg | All galaxies are made up of stars, gas, dust, and dark matter, which are bound together by gravity. The Bullet Cluster i | 30 June 20 | scene 10
+c065 | real | NGC2207+IC2163.jpg | Near colliding NGC 2207 and IC 2163 as seen by the NASA/ESA Hubble Space Telescope. | scene 8
+c066 | real | WMAP 2010.png | The Cosmic Microwave Background temperature fluctuations from the 7-year Wilkinson Microwave Anisotropy Probe data seen  | scene 6
+c067 | real | James Webb Space Telescope Mirror37.jpg | Caption: During cryogenic testing, the mirrors will be subjected to temperatures dipping to 24 Kelvins, permitting engin | 2010-07-13 | scene 4
+c068 | real | Andromeda Galaxy M31 - Heic1502a Full resolution.jpg | This image, captured with the NASA/ESA Hubble Space Telescope, is the largest and sharpest image ever taken of the Andro | 2015-01-05 | scene 2
+c069 | real | Messier 24 (infrared, red, green).jpg | This 3-panel mosaic of Messier 24, the Small Sagittarius Star Cloud, was taken in the infrared, red and green bands, rev | 2025-07-02 | scene 15
+c070 | real | Supernova 1994D in the galaxy NGC 4526 (ann11014a).jpg | This image obtained by the Hubble Space Telescope shows the galaxy NGC 4526 and its supernova 1994D (lower left). | 31 March 2 | scene 11
+c071 | real | Mapping distant galaxies (eso0610b).tiff | Three examples of results obtained with GIRAFFE on distant galaxies. In the first column, images of galaxies as obtained | 15 March 2 | scene 11
+c072 | real | HubbleDeepField.800px.jpg | The Hubble Deep Field, a picture taken over the course of ten consecutive days in December 1995, by the Hubble Space Tel | 1996-01-15 | scene 12
+c073 | real | The Pegasus Local Group dwarf galaxy (noao-peg).tiff | The Pegasus Local Group dwarf galaxy, as observed with the KPNO Mayall 4-m telescope and Mosaic camera as part of the NO | 30 June 20 | scene 12
+c074 | real | NGC 646 imaged by the Euclid Space Telescope.png | NGC 646 imaged by the Euclid Space Telescope. It shows a bright barred spiral galaxy with two sweeping arms glowing in s | 22 Decembe | scene 14
+c075 | real | Pillars of Creation (NIRCam Image).jpg | The Pillars of Creation are set off in a kaleidoscope of color in NASA’s James Webb Space Telescope’s near-infrared-ligh | 2022-08-14 | scene 14
+c076 | real | Hubble Spectrum of White Dwarf HS 0209+0832 (heic2613b).jpg | Hubble Spectrum of White Dwarf HS 0209+0832 | 5 October  | scene 15
+c077 | real | Firestorm of Star Birth in Galaxy Centaurus A.jpg | Resembling looming rain clouds on a stormy day, dark lanes of dust crisscross the giant elliptical galaxy Centaurus A. H | 2012-03-09 | scene 15
+c078 | real | Collision Scenario for Milky Way and Andromeda Galaxy Encounter (2012-20-3029).j | This illustration shows the inevitable collision between our Milky Way galaxy and the Andromeda galaxy approximately 4 b | 31 May 201 | scene 15
+c079 | real | Stargazing couple.png | stargazing couple | 2022-03-24 | scene 16
+c080 | real | 360-degree Panorama of the Southern Sky.jpg | The Milky Way arches across this 360-degree panorama of the night sky above the Paranal Observatory, home of ESO’s Very  | 2009-11-09 | scene 1
+c081 | real | NASA-JWST-FirstDeepField-20220712.png | NOTEː A very minor crop has been made to the upper top of the original JWST image ( https://www.nasa.gov/sites/default/f | 2022-06-07 | scene 1
+c082 | real | Milky Way over Paranal (vlt-panorama-cc).tiff | The Milky Way hangs over the Very Large Telescope (VLT) in this spellbinding panorama taken at ESO's Paranal Observatory | 5 Septembe | scene 2
+c083 | real | Blue Marble Eastern Hemisphere.jpg | Composite rendering of the Eastern Hemisphere of Earth, based on data from the Terra and Aqua satellites' MODIS instrume | 2007-10-02 | scene 2
+c084 | real | Observable Universe Japanese Annotations.png | Logarithmic scale conception of the observable universe with the Solar System at the center, inner and outer planets, Ku | 2019-08-09 | scene 3
+c085 | real | The Hubble eXtreme Deep Field (eso1633c).jpg | This image, called the Hubble eXtreme Deep Field (XDF), combines Hubble observations taken over the past decade of a sma | 22 Septemb | scene 3
+c086 | real | NGC 2683 Spiral galaxy.jpg | The NASA Hubble Space Telescope has spotted the "UFO Galaxy." NGC 2683 is a spiral galaxy seen almost edge-on, giving it | 2012-03-31 | scene 3
+c087 | real | The Hubble Space Telescope in orbit (ann18034d).tiff | This image shows an artist's impression of the ESA/NASA/ESA Hubble Space Telescope in its orbit 600 km above the Earth. | 17 May 201 | scene 4
+c088 | real | PORTRAIT - ALDRIN, EDWIN E , JR , ASTRONAUT (s63-20056).jpg | S63-20056 (1963) --- Astronaut Edwin E. "Buzz" Aldrin, Jr. in civilian clothes. | Taken on 1 | scene 5
+c089 | real | Mt Wilson Hooker Telescope dome.png | The building housing the 100-inch Hooker Telescope on Mount Wilson, California | 2023-04-22 | scene 5
+c090 | real | Musée L 0032.jpg | L'Hypothèse de l'Atome primitif (The Primeval Atom – an Essay on Cosmogony); Georges Lemaître (1946); collection of the  | 2019-06-15 | scene 5
+c091 | real | Mount Wilson Observatory.jpg | A day of research in the formation of the universe | 2018-09-10 | scene 5
+c092 | real | Holmdel Horn Antenna view of inside of horn.jpg | A view of the inside of the Holmdel Horn Antenna's horn, at the Bell Labs annex complex on Crawford Hill. | 2023-06-03 | scene 6
+c093 | real | WMAP launch.jpg | The WMAP Spacecraft was launched on June 30, 2001. It was an almost perfect launch, on time to the second. Photo taken a | 2001-06-30 | scene 7
+c094 | real | Most-Distant Galaxy Candidates in the Hubble Ultra Deep Field (opo0428b).jpg | Detailed analyses of mankind's deepest optical view of the universe, the Hubble Ultra Deep Field (HUDF), by several expe | 23 Septemb | scene 8
+c095 | real | Webb spotlights gravitational arcs in ‘El Gordo’ galaxy cluster (NIRCam image) ( | Webb’s infrared image of the galaxy cluster El Gordo (“the Fat One”) reveals hundreds of galaxies, some never before see | 2 August 2 | scene 8
+c096 | real | Hubble studies gamma-ray burst with the highest energy ever seen ESA21469684.tif | New observations from the NASA/ESA Hubble Space Telescope have investigated the nature of the gamma-ray burst GRB 190114 | 21 Novembe | scene 9
+c097 | real | Eta Carinae Nebula 1.jpg | A composite image of NGC 3372 based on data from Hubble Space Telescope (HST) and NOIRLab. The image is a composite of 4 | 2007-04-24 | scene 10
+c098 | real | Starburst in NGC 4449 (captured by the Hubble Space Telescope).jpg | Hundreds of thousands of vibrant blue and red stars blaze in this image taken by NASA's Hubble Space Telescope. Hot blui | 2005-11 | scene 3
+c099 | real | The Blue Marble, AS17-148-22727.jpg | The Blue Marble, by Apollo 17, AS17-148-22727. | 1972-12-07 | scene 2
+c100 | real | Gemini Observatory Releases Image of Most Distant Known Object in Universe (gemi | Distribution of redshifts and corresponding age of the Universe forgamma-ray bursts detected by NASA's Swift satellite.  | 30 April 2 | scene 9
+c101 | real | Galaxy MXDFz4 4 (Hubble and Webb compass image) (heic2609c).tiff | This shows the galaxy MXDFz4.4, enlarged at right, in the Hubble Ultra Deep Field (HUDF), captured by both the Hubble Sp | 23 June 20 | scene 9
+c102 | real | Planck Microwave All Sky (AllSky-10 Micro05-10mm-Planck-Radio-multiband).tiff | Planck Microwave All Sky | 30 Septemb | scene 10
+c103 | real | The Progenitor of a Type Ia Supernova (2004-34-1620).jpg | The Progenitor of a Type Ia Supernova | 27 October | scene 11
+c104 | real | Supernova 1994D in the galaxy NGC 4526 (ann11014a).tiff | This image obtained by the Hubble Space Telescope shows the galaxy NGC 4526 and its supernova 1994D (lower left). | 31 March 2 | scene 11
+c105 | real | Einstein cross.jpg | تقاطع أينشتاين: أربع صور لنفس النجم الزائف البعيد (وذلك بفعل عدسة الجاذبية الناتجة عن المجرة الأقرب لنا، والظاهرة في الم | 1990-09-13 | scene 11
+c106 | real | Hubble deep field.jpg |  | scene 12
+c107 | real | The Pegasus Local Group dwarf galaxy (noao-peg).jpg | The Pegasus Local Group dwarf galaxy, as observed with the KPNO Mayall 4-m telescope and Mosaic camera as part of the NO | 30 June 20 | scene 12
+c108 | real | NGC 6451 Imaged by Euclid Space Telescope.png | NGC 6451 Imaged by Euclid Space Telescope | 2026-06-24 | scene 14
+c109 | real | Roman-pixel-certificate Virtual Guest Boarding Pass Nancy Grace Roman Space Tele | Virtual Guest Boarding Pass Nancy Grace Roman Space Telescope in August 2026 | 2026-08-29 | scene 14
+c110 | real | Tarantula Nebula by JWST.jpg | The James Webb Space Telescope reveals details of the structure and composition of the Tarantula Nebula, as well as doze | Taken on 2 | scene 14
+c111 | real | Flaring red dwarf star (artist's impression) (opo1102a).jpg | This is an artist's concept of a red dwarf star undergoing a powerful eruption, called a stellar flare. A hypothetical p | 10 January | scene 15
+c112 | real | White Dwarfs in NGC 6397 (Hubble) (opo0742d).tiff | White Dwarfs in NGC 6397 (Hubble) | 4 December | scene 15
+c113 | real | Hubble Hunts an Unusual Galaxy (potw2247a).tiff | The galaxy merger Arp-Madore 417-391 steals the spotlight in this image from the NASA/ESA Hubble Space Telescope. The Ar | 21 Novembe | scene 15
+c114 | real | Pale Blue Dot.tif | The IAU stands in solidarity with protesters worldwide, united in rejecting the racist and discriminatory behaviour that | 10 June 20 | scene 16
+c115 | real | Supermassive black holes in Hubble Ultra Deep Field ESA501383.tiff | This is a new image of the Hubble Ultra Deep Field. The first deep imaging of the field was done with Hubble in 2004. Th | 17 Septemb | scene 1
+c116 | real | In the photo there is one Perseid, Milky Way and Andromega galaxy and light poll | Looking for the Perseids meteor shower in Luhasoo bog in Estonia. In the photo there is one Perseid, Milky Way and Andro | 2015-08-12 | scene 1
+c117 | real | NASA-JWST-JADES-FirstDeepField-20221209.png | NASA’s Webb Reaches New Milestone in Quest for Distant Galaxies[1][2] December 9, 2022 https://webbtelescope.org/content | 2022-12-09 | scene 1
+c118 | real | Milky Way over La Residencia (colosimo-130704-009).tiff | The Milky Way looms over the Residencia at the Paranal Observatory in Chile's Atacama Desert.This residence provides she | 30 July 20 | scene 2
+c119 | real | ESO - Milky Way.jpg | This magnificent 360-degree panoramic image, covering the entire southern and northern celestial sphere, reveals the cos | 2009-09-14 | scene 2
+c120 | real | Observable Universe German Annotations.png | Logarithmische Konzeption des beobachtbaren Universums mit dem Sonnensystem im Zentrum, inneren und äußeren Planeten, Ku | 2019-08-09 | scene 3
+c121 | real | The Hubble eXtreme Deep Field (eso1633c).tiff | This image, called the Hubble eXtreme Deep Field (XDF), combines Hubble observations taken over the past decade of a sma | 22 Septemb | scene 3
+c122 | real | The Hubble Space Telescope flies over South America (paranal-hubble).jpg | This stunning image shows the Hubble Space Telescope in orbit over South America. From the perspective of Hubble's domai | 15 May 200 | scene 4
+c123 | real | James Webb Space Telescope primary mirror captured by it from Lagrange 2 point.j | James Webb Space Telescope primary mirror captured by it from Lagrange 2 point Bonus image! When it’s time to focus, som | 2022-02-11 | scene 4
+c124 | real | Saturn Apollo Program (8903695).jpg | This is the official crew portrait of the Apollo 11 astronauts. Pictured from left to right are: Neil A. Armstrong, Comm | Taken on 3 | scene 5
+c125 | real | Hooker 100 in eyepiece.jpg | Eyepiece of the Hooker 100" telescope, Mount Wilson Observatory, Los Angeles County, California, USA. | 2023-04-22 | scene 5
+c126 | real | Charleroi - Diord Jean-François - Hommage à Georges Lemaître - 01.jpg | Charleroi - Hommage à Georges Lemaître. Œuvre de Jean-François Diord installée sur un plan d'eau devant l'ancien musée d | 2016-11-07 | scene 5
+c127 | real | Drawing of sunspots 04-01-1917.jpg | This is the first drawing of sunspots from Mount Wilson Observatory by Ferdinand Ellerman, made in January 4, 1917, feat | 1917-01-04 | scene 5
+c128 | real | Holmdel Horn Antenna with American Physical Society marker.jpg | A view of the Holmdel Horn Antenna at the Bell Labs annex complex on Crawford Hill. In the foreground is a marker from t | 2023-06-03 | scene 6
+c129 | real | Cosmic Microwave Background (CMB).jpeg | This map of the Cosmic Microwave Background radiation, imprinted on the sky when the universe was 370,000 years old, sho | 21 March 2 | scene 6
+c130 | real | WMAP spacecraft model.png | Image of the WMAP spacecraft with transparent background. | scene 7
+c131 | real | Hubble2005-01-barred-spiral-galaxy-NGC1300.jpg | Barred spiral galaxy NGC 1300 photographed by Hubble telescope. In the core of the larger spiral structure of NGC 1300,  | 2004-09 | scene 3
+c132 | real | Laser Towards Milky Ways Centre.jpg | In mid-August 2010 ESO Photo Ambassador Yuri Beletsky snapped this photo at ESO’s Paranal Observatory, Chile. A group of | 2010-09-06 | scene 1
+c133 | real | M101 hires STScI-PRC2006-10a.jpg | The galaxy Messier 101 (M101, also known as NGC 5457 and also nicknamed the Pinwheel Galaxy) lies in the northern circum | 2006-02-28 | scene 8
+c134 | real | M31-Andromede-16-09-2023-Hamois.jpg | The Andromeda galaxy. | 2023-10-21 | scene 2
+c135 | real | Polarization map ESA Planck 2018.jpg | Polarization map of the cosmic microwave background from ESA’s Planck mission (2018), showing temperature fluctuations w | 2025-05-09 | scene 7
+c136 | real | NASA’s Webb Reveals Galaxy Population Driving Cosmic Renovation (SVS14857 - Pand | This Webb composite of galaxy cluster Abell 2744 incorporates images taken through three NIRCam filters (F200W as blue,  | 11 June 20 | scene 8
+c137 | real | Gemini Observatory Releases Image of Most Distant Known Object in Universe (gemi | Distribution of redshifts and corresponding age of the Universe forgamma-ray bursts detected by NASA's Swift satellite.  | 30 April 2 | scene 9
+c138 | real | Webb Spectrum and Image Animations (SVS14947 - Webb JADES MostDistantGalaxy Stil | This infrared image from NASA’s James Webb Space Telescope was taken by the NIRCam (Near-Infrared Camera) for the JWST A | 20 January | scene 9
+c139 | real | Bersanelli-smoot.jpg | Marco Bersanelli and George Smoot were on hand to watch the launch of the Planck mission from the ESA’s base in French G | Taken on 1 | scene 10
+c140 | real | Hubble Optical and Lensing Images of MACS J0025 4-1222 (2008-macs-more-2 - macs  | Hubble Optical and Lensing Images of MACS J0025.4-1222 Optical data from Hubble is used to trace the mass. This result h | 27 August  | scene 10
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 37.7s)
+  0.50  रात को कभी छत पर लेटकर आसमान देखें,
+  3.53  जो रोशनी आपकी आँख तक पहुँच रही है वो बहुत पुरानी है।
+  8.22  कायनात में सबसे पुरानी रोशनी
+  10.48  तकरीबन तेरह point आठ अरब साल से सफर में है,
+  13.83  यानी वो इस वक्त चली थी जब ना ज़मीन थी, ना सूरज, ना कोई कहकशा।
+  19.20  अब एक अजीब बात सुनें,
+  21.03  जिस जगह से वो रोशनी चली थी वो जगह आज हमसे
+  24.62  तेरह point आठ अरब नूरी साल दूर
+  27.18  नहीं है, वो तकरीबन छियालीस अरब नूरी साल
+  30.45  दूर है। रोशनी से तेज़ कोई सिग्नल नहीं चल सकता,
+  33.97  तो फिर ये फासला इतना बड़ा कैसे हो गया?
+SCENE 02 (length 49.6s)
+  0.50  इस सवाल का जवाब किलोमीटर में देना मुश्किल है,
+  3.94  क्योंकि हिंस से इतने लंबे हो जाते हैं कि उनका कोई मतलब नहीं रहता।
+  8.64  इसलिए साइंसदान एक और पैमाना इस्तेमाल करते हैं। नूरी साल
+  13.44  नाम में साल है,
+  14.80  लेकिन ये वक्त नहीं,
+  16.28  फासला है। रोशनी एक साल में जितना सफर करती है,
+  20.71  उसे एक नूरी साल कहते हैं।
+  23.03  इस पैमाने का एक हैरान कुन नतीजा है।
+  26.15  अगर कोई चीज़ बहुत दूर है, तो उसकी रोशनी को हम तक आने में बहुत वक्त लगा है।
+  32.06  यानी हम इस चीज़ को वैसा नहीं देखते जैसी वो आज है,
+  36.53  बल्कि वैसा देखते हैं, जैसी वो रोशनी निकलने के वक्त थी।
+  40.61  आसमान में दूर देखना
+  42.39  असल में माज़ी में देखना है और माज़ी की एक शुरुआत है। यहीं से हमारी नज़र की हद शुरू होती है।
+SCENE 03 (chapter card: نظر کی حد) (length 32.4s)
+  0.50  तो पहला जवाब ये है,
+  2.30  कायनात का एक हिस्सा है जिसे हम नाप सकते हैं.
+  6.02  साइंसदान उसे काबिले मुशाहिदा कायनात कहते हैं,
+  9.32  यानी वो हिस्सा जिसकी रोशनी को हम तक पहुंचने का वक्त मिल चुका है.
+  13.98  ये एक बहुत बड़े गोले की तरह है जिसके बीच में हम हैं.
+  18.18  ज़मीन से उसके किनारे तक का फासला हर सिमित में
+  21.84  तकरीबन छियालीस पांच अरब नूरी साल है.
+  24.96  एक किनारे से दूसरे किनारे तक ये नारी जगह खास है.
+  28.48  कायनात की हर जगह का अपना एक ऐसा ही गोला है.
+SCENE 04 (length 48.5s)
+  0.50  यहाँ एक गलतफहमी दूर कर लेते हैं।
+  3.24  बहुत से लोग समझते हैं कि हम इससे आगे इसलिए नहीं देख सकते कि हमारी दूरबीनें अभी कमज़ोर हैं।
+  10.33  ऐसा नहीं है। ये हद मशीन की नहीं,
+  13.19  खुद रोशनी की है। कोई सिग्नल रोशनी से तेज़ नहीं चल सकता।
+  17.37  और कायनात को बने तकरीबन चौदह अरब साल ही हुए हैं।
+  21.44  जो चीज़ें इतनी दूर हैं कि उनकी रोशनी अभी रास्ते में हैं,
+  25.52  उन्हें दुनिया की बेहतरीन दूरबीन भी नहीं दिखा सकती।
+  28.80  ये बिल्कुल समंदर के उफक जैसा है।
+  31.50  कश्ती में खड़ा आदमी एक हद तक पानी देखता है, लेकिन समंदर वहाँ खत्म नहीं होता,
+  37.26  बस उसकी नज़र वहाँ खत्म होती है। मगर एक सवाल अभी बाकी है।
+  42.06  चौदह अरब साल से भी कम वक्त में
+  44.46  छःतालीस अरब नूरी साल का फासला कैसे बन गया?
+SCENE 05 (chapter card: پھیلتی ہوئی جگہ) (length 50.7s)
+  0.50  इसका जवाब बीसवीं सदी में मिलना शुरू हुआ। इस वक्त
+  4.91  खुद आइंस्टाइन और उनके साथी ये मानते थे
+  8.49  कि कायनात ठहरी हुई है। आइंस्टाइन ने तो अपनी इक्वेशन्स में
+  13.44  एक इजाफी चीज भी डाल दी थी ताकि हिसाब में कायनात साक़िन रहे।
+  18.32  उन्नीस सौ सत्ताईस में बेल्जियम के जॉर्ज लूमिटर ने वो ख्याल पेश किया
+  23.27  जिसे आज हम बुकबैंग कहते हैं।
+  25.75  में अमरीकी माहिरे फलकियात एडविन हेबल ने
+  29.13  दूर की कहकशाओं के खास सितारों का मुताला करके ऐलान किया
+  33.26  कि कायनात फैल रही है। कहकशाएं एक दूसरे से दूर जा रही हैं।
+  38.54  आइंस्टाइन ने बाद में अपनी इस इजाफी चीज को
+  42.01  अपनी जिंदगी की सबसे बड़ी गलती लिखा,
+  44.77  लेकिन अगर आज सब कुछ दूर जा रहा है तो कभी सब कुछ करीब भी रहा होगा।
+SCENE 06 (length 50.6s)
+  0.50  कई साल तक साइंसदान दो हिस्सों में बिटे रहे.
+  3.54  उन्नीस सौ अड़तालीस में फ्रेड ह्वेल ने कहा कि कायनात फैलती तो है
+  7.98  मगर नया मादा बनता रहता है,
+  10.17  इसलिए वो हमेशा एक जैसी रहती है.
+  12.92  फैसला उन्नीस सौ पैंसठ में हुआ.
+  15.20  आर्नो पेंजियास और राबर्ट विल्सन ने
+  17.84  एक हल्की सी माइक्रोवेव रोशनी दरियाफ्त की
+  20.88  जो कायनात के इप्तिदाई दौर की बची हुई चमक है.
+  24.23  बिग बैंग का नज़रिया इस चमक की पेशगोई करता था.
+  28.23  दूसरा नज़रिया उसे समझा नहीं सका.
+  31.34  ये रोशनी बिग बैंग के तकरीबन तीन लाख
+  34.86  उसी हज़ार साल बाद आज़ाद हुई थी.
+  37.82  उससे पहले की कोई रोशनी हम तक सीधी नहीं आ सकती,
+  41.88  यानी ये कायनात की सबसे पुरानी तस्वीर है और यही रोशनी
+  47.01  हमें फासले की पहेली हल करके देती है.
+SCENE 07 (length 46.4s)
+  0.58  सोचें कि एक चिविंटी लंबे रबड़ पर चल रही है
+  3.79  और रबड़ मुसलसल खंज रहा है। चिविंटी ने जितना सफर खुद किया,
+  8.42  उसके पीछे का रास्ता उससे कहीं ज़्यादा लंबा हो चुका है।
+  12.43  रोशनी के साथ भी यही हुआ। हिसाब बताता है
+  15.94  कि जब वो सबसे पुरानी रोशनी चली,
+  18.66  तो जिस मादे से वो निकली थी,
+  20.66  वो हमसे सिर्फ तकरीबन चार करोड़ बीस लाख नूरी साल दूर था।
+  24.98  लेकिन रोशनी के सफर के दौरान खुद जगह फैलती रही।
+  28.58  आज वही मादा, जो अब ज़्यादातर कहकशाओं में बदल चुका है,
+  32.66  तकरीबन छियालीस अरब नूरी साल दूर है। तब से अब तक कायनात
+  37.06  तकरीबन एक हज़ार नौ गुना खिंच चुकी है।
+  40.01  इसलिए किसी चीज़ ने रोशनी की रफ्तार का कानून नहीं तोड़ा,
+  43.67  सिर्फ रास्ता लंबा होता गया।
+SCENE 08 (chapter card: کائنات کی گنتی) (length 34.8s)
+  0.41  अब देखते हैं कि इस गोले के अंदर है क्या?
+  3.19  यहाँ सच ये है कि गिनती पर अभी इत्तेफाक नहीं है। एक अंदाज़े के मुताबिक
+  8.10  काबिले मुशाहिदा कायनात में दो ट्रिलियन तक कहकशाएँ हो सकती हैं,
+  12.17  यानी बीस खरब। दूसरे अंदाज़े कहते हैं कि नहीं,
+  15.69  तादाद कुछ सोर्ब है। दोनों सूरतों में ये तादाद हमारी सोच से बाहर है।
+  20.56  सितारों का अंदाज़ा और भी बड़ा है। एक लिखें और उसके आगे
+  24.56  चौबीस सिफर लगा दें।
+  26.08  कहा जाता है कि ये ज़मीन के तमाम साहिलों की रेत के ज़रों से भी ज़्यादा है।
+  30.51  ज़रा मिट्ठी भर रेत का सोचें,
+  32.48  फिर पूरे साहिल का।
+SCENE 09 (length 33.4s)
+  0.42  तो हमने अब तक सबसे दूर किया देखा है.
+  3.13  दो हज़ार नौ में खला से गामा शुआओं की एक चमक पकड़ी गई.
+  6.96  ये एक सितारे के खत्म होने की चमक थी.
+  9.39  और वो सितारा उस वक्त फटा था जब कायनात की उम्र सिर्फ तयसठ करोड़ साल थी.
+  14.59  खबरों में लिखा गया कि ये तेरह अरब नूरी साल दूर है.
+  18.33  ये रोशनी के सफर का फासला था.
+  20.51  अगर आज का असल फासला नापे तो वो तकरीबन तीस अरब नूरी साल बनता है.
+  25.45  एक ही चीज़.
+  26.56  दो फासले और दोनों के पीछे वही फैलती हुई जगह है.
+  30.24  उसके बाद और भी दूर की चीज़ें मिलें. MoM-z चौदह
+SCENE 10 (length 52.1s)
+  0.42  इतने सितारे सुनकर लगता है कि कायनात भरी हुई है,
+  4.46  असल में ये तकरीबन खाली है। अगर कायनात का सारा मादा
+  8.73  और सारी तवानाई बराबर फैला दी जाए, तो एक मीटर लंबे,
+  13.22  एक मीटर चौड़े और एक मीटर ऊंचे डब्बे में
+  16.97  सिर्फ पांच हाइड्रोजन आटम के बराबर वजन आएगा।
+  20.25  और इस थोड़े से में भी ज़्यादा हिस्सा ऐसा है जिसे हम समझते नहीं।
+  24.96  यूरोप की प्लैंक दोरबीन के मुताबिक आम मादा,
+  28.29  जिससे सितारे,
+  29.68  ज़मीन और हम खुद बने हैं,
+  32.08  सिर्फ चार पॉइंट आठ फीसद है।
+  34.48  तकरीबन छब्बीस आठ फीसद डार्क मीटर है
+  37.84  और छह सीट पॉइंट तीन फीसद डार्क एनर्जी,
+  41.31  यानी कायनात का तकरीबन पचानवे फीसद हिस्सा वो है
+  45.98  जिसका हम नाम तो जानते हैं, लेकिन ये नहीं जानते कि वो असल में है क्या।
+SCENE 11 (chapter card: جہاں پہنچنا ممکن نہیں) (length 45.7s)
+  0.52  डार्क एनर्जी का नाम एक हैरत से निकला।
+  3.46  पहले बड़ा सवाल ये था कि कशिशे सकल कायनात के फैलाव को
+  7.93  कितना सस्त कर रही है और क्या एक दिन सब कुछ वापस सिमट जाएगा?
+  12.76  लेकिन उन्नीस सौ अट्ठानवे से दूर की कहक्षाओं में
+  16.16  फटते सितारों के मुशाहिदे कुछ और बताने लगे। फैलाव सस नहीं हो रहा,
+  21.19  तेज हो रहा है। जो चीज़ उसे तेज कर रही है,
+  24.63  उसे डार्क एनर्जी का नाम दिया गया।
+  27.20  सादा लफ्ज़ों में ये हमारी ला एलमी का नाम है
+  30.22  और उसका नतीजा बहुत अजीब है। बहुत दूर के इलाके
+  34.21  हमसे रोशनी की रफ्तार से भी ज़्यादा तेज़ी से दूर हो रहे हैं।
+  38.69  वो खुद खला में दौड़ नहीं रहे,
+  40.92  बीच की जगह बढ़ रही है। तो क्या हम वहाँ कभी जा सकते हैं?
+SCENE 12 (length 49.7s)
+  0.51  फर्श करें कि आज एक जहाज़ रोशनी की रफ़्तार से रवाना हो
+  4.98  और कभी न रुके.
+  6.33  फिर भी वो सिर्फ़ उन कहकशाओं तक पहुँच सकेगा जो आज तक़रीबन
+  11.05  सोलह अरब नूरी साल के अंदर हैं.
+  13.44  उससे आगे की कहकशाएँ हमें नज़र तो आती हैं,
+  17.12  मगर वहाँ पहुँचना हमेशा के लिए नामुमकिन है.
+  20.63  जो रोशनी वो आज छोड़ रही हैं,
+  23.66  वो भी हम तक कभी नहीं आएगी.
+  25.82  देखने की भी एक आख़िरी हद है.
+  28.25  अगर डार्क एनर्जी ऐसी ही रही
+  30.78  तो जो चीज़ें बासठ अरब नूरी साल से आगे हैं,
+  33.97  उनकी रोशनी ज़मीन तक कभी नहीं पहुँचेगी,
+  37.01  चाहे हम हमेशा इंतज़ार करें.
+  39.86  बहुत दूर के मुस्तकबिल में हमारे करीबी गुरु के बाहर की कहकशाएँ
+  44.02  सुर्ख़ और मध्यम होती जाएँगी और आख़िरकार नज़र से गायब हो जाएँगी.
+SCENE 13 (chapter card: کنارے کے پار) (length 52.5s)
+  0.50  अब असल सवाल पर आते हैं। इस गोले के पार क्या है?
+  4.42  ईमानदार जवाब ये है कि पूरी कायनात का साइज़ मालूम नहीं
+  8.65  हो सकता है। वो लाम्हे दूध हो, यानी कहीं खत्म ही न हो।
+  12.80  कई नज़रियात कहते हैं कि पूरी कायनात इस हिस्से से बहुत बड़ी है
+  17.37  जो हमें नज़र आता है,
+  19.12  लेकिन एक और इमकान भी है। कायनात महदूद हो,
+  23.12  फिर भी उसका कोई किनारा न हो। ये सुनने में नामुमकिन लगता है,
+  27.83  मगर ज़मीन को देखें। ज़मीन की सतह महदूद है,
+  31.67  फिर भी आप चलते रहें तो कोई किनारा नहीं आता।
+  34.93  कायनात भी उसी तरह हो सकती है,
+  37.28  सिर्फ एक ज़्यादा मुश्किल शक्ल में। नासा के WMAP मिशन ने नापा
+  42.15  कि कायनात तकरीबन सीधी है,
+  44.31  यानी मुतवाज़ी लकीरें मुतवाज़ी रहती हैं।
+  47.34  इस पैमाइश में गलती की गुंजाइश सिर्फ ज़ीरो पॉइंट फोर फ़ीसद है।
+SCENE 14 (length 48.3s)
+  0.42  तो क्या इससे साबित हो गया कि कायनात लामहेदूद है?
+  3.82  नहीं, हम सिर्फ अपना हिस्सा नाप सकते हैं
+  6.97  और जो इलाका हमसे कटा हुआ है,
+  9.29  उसे बुरा ही रास देखना मुमकिन ही नहीं। एक नज़रिया इन्फ्लेशन कहलाता है,
+  14.48  उसके मुताबिक बिल्कुल शुरू में कायनात एक बहुत ही छोटे लम्हे में
+  18.75  बेहद तेजी से फैली थी। अगर ये दुरुस्त है,
+  22.39  तो पूरी कायनात में
+  23.93  सितारों की तादाद एक के आगे सौ सिफर से भी ज़्यादा हो सकती है।
+  28.62  लेकिन ये एक अगर है,
+  30.38  सबूत नहीं। और इन्फ्लेशन से पहले क्या था?
+  33.66  ये किसी को मालूम नहीं। अब यूक्लिड,
+  36.53  जेम्स, वेब और नैंसी, ग्रेस, रोमन जैसी दूरबीनों से उम्मीद है
+  40.69  कि वो डार्क एनर्जी को बेहतर समझाएंगी।
+  43.53  शायद वो ये भी बदल दें कि हम इस सवाल को पूछते कैसे हैं।
+SCENE 15 (length 47.5s)
+  0.50  कायनात कल आज से बड़ी होगी। रियाज़ी दान जान बीज लिखते हैं
+  5.31  कि अगर डार्क एनर्जी हमारी तवक्को के मुताबिक चली,
+  8.74  तो जो चीज़ें कशिश से आपस में बंधी हुई नहीं हैं,
+  12.33  उनका फासला हर बारह अरब साल में दुगना होता जाएगा।
+  16.38  ज़्यादातर शिवाहिद यही कहते हैं कि फैलाव हमेशा जारी रहेगा।
+  21.16  अगरचे दूसरे इमकान अभी मुकम्मल तौर पर रद्द नहीं हुए,
+  24.92  नए सितारे अभी बहुत लंबे अरसे तक बनते रहेंगे।
+  28.50  शायद एक ट्रिलियन साल से लेकर सौ ट्रिलियन साल तक
+  32.18  फिर गैस खत्म होगी, सितारे एक एक करके बुझेंगे
+  36.03  और आसमान आहिस्ता आहिस्ता अंधेरा हो जाएगा।
+  39.30  इस लिहाज़ से हमे खुश किस्मत वक़्त में रहते हैं।
+  42.51  आज आसमान रौशन है और दूर की कहकशाएँ अभी नज़र आती हैं।
+SCENE 16 (length 32.8s)
+  0.42  तो कायनात कितनी बड़ी है?
+  2.42  जो हिस्सा हमें नज़र आता है,
+  4.42  वो एक किनारे से दूसरे किनारे तक तिरानवे अरब नूरी साल है।
+  8.82  पूरी कायनात उससे बड़ी है,
+  10.87  शायद बहुत बड़ी,
+  12.29  शायद ला मेहदूद। और शायद ये जवाब हमें कभी पूरा ना मिले,
+  16.58  लेकिन एक छोटे से सियारे पर रहने वाली मखलोक ने सिर्फ़ पुरानी रोशनी को पढ़कर
+  21.76  यहाँ तक का हिसाब लगा लिया है। ऐसे ही सवालों के लिए
+  25.51  चैनल को सब्सक्राइब कर सकते हैं।
+  27.62  और आज रात अगर आसमान साफ हो, तो एक बार ऊपर ज़रूर देखें।
