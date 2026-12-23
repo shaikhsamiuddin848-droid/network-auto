@@ -81,10 +81,10 @@
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-23T03:55:45.559Z",
-   "at": "2026-12-23T04:43:14.145Z",
+   "at": "2026-12-23T07:08:23.146Z",
    "result": {
     "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-lollywood-tareekh--teri-yaad-1948-pakistan-s-first-film/draft-preview.mp4",
     "realPct": 53,
@@ -93,45 +93,48 @@
     "summary": "166 shots · 14.1 min · real 53% · AI 33% · graphics 14% (real ≥ 33% required)"
    },
    "seconds": 2847,
-   "note": "photo-with-watermark-replaced"
+   "note": "voice repaired: missing lines and two years"
   },
   "approve_draft": {
-   "status": "done",
-   "at": "2026-12-23T05:02:56.247Z",
-   "note": "every frame sheet checked by Claude, user permission 2026-12-23",
+   "status": "todo",
+   "at": "2026-12-23T07:08:23.149Z",
+   "note": null,
    "error": null
   },
   "delivery": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-23T05:23:10.416Z",
-   "at": "2026-12-23T05:34:47.180Z",
+   "at": "2026-12-23T07:08:23.151Z",
    "result": {
     "where": "cloud",
     "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51255890773"
    },
-   "seconds": 695
+   "seconds": 695,
+   "note": null
   },
   "mix": {
-   "status": "done",
-   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "status": "todo",
+   "note": null,
    "result": {
     "file": "output/<channel>/lollywood-tareekh--teri-yaad-1948-pakistan-s-first-film.mp4"
    },
-   "at": "2026-12-23T05:34:47.180Z"
+   "at": "2026-12-23T07:08:23.152Z",
+   "error": null
   },
   "finish": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-23T05:34:47.180Z",
-   "at": "2026-12-23T05:34:51.574Z",
+   "at": "2026-12-23T07:08:23.153Z",
    "result": {
     "descriptionChars": 2176,
     "chapters": 7,
     "pinnedComments": 1,
     "thumbs": 3
    },
-   "seconds": 3
+   "seconds": 3,
+   "note": null
   }
  },
  "log": [
@@ -179,7 +182,12 @@
    "at": "2026-12-23T05:34:47.180Z",
    "stage": "mix",
    "note": "mixed in the cloud (-14 LUFS, no watermark)"
+  },
+  {
+   "at": "2026-12-23T07:08:23.146Z",
+   "stage": "draft",
+   "note": "voice repaired: missing lines and two years"
   }
  ],
- "updated": "2026-12-23T05:34:51.574Z"
+ "updated": "2026-12-23T07:08:23.153Z"
 }
