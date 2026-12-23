@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:41:57.635Z",
+ "updated": "2026-12-23T06:43:01.404Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -765,7 +765,7 @@
    "slug": "orbit-daily--artemis-ii-the-crewed-moon-flyby",
    "channel": "orbit-daily",
    "topic": "Artemis II: the crewed Moon flyby",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -780,19 +780,19 @@
     "plan": "done",
     "draft": "done",
     "approve_draft": "done",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
    "since": null,
-   "stage": "delivery",
-   "stageStatus": "todo",
-   "who": "auto",
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Artemis II: 252,756 Miles From Earth, and What Is Next",
-   "updated": "2026-12-23T06:22:27.254Z",
+   "updated": "2026-12-23T06:42:41.444Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-orbit-daily--artemis-ii-the-crewed-moon-flyby/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-orbit-daily--artemis-ii-the-crewed-moon-flyby/orbit-daily--artemis-ii-the-crewed-moon-flyby.mp4"
   },
   {
    "slug": "ilm-ki-duniya--how-big-is-the-universe",

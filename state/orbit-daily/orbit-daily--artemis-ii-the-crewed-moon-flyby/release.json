@@ -1,5 +1,8 @@
 {
  "draftPreview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-orbit-daily--artemis-ii-the-crewed-moon-flyby/draft-preview.mp4",
  "repo": "shaikhsamiuddin848-droid/network-auto",
- "tag": "na-orbit-daily--artemis-ii-the-crewed-moon-flyby"
+ "tag": "na-orbit-daily--artemis-ii-the-crewed-moon-flyby",
+ "renderStarted": "2026-12-23T06:33:04.216Z",
+ "quality": "delivery",
+ "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-orbit-daily--artemis-ii-the-crewed-moon-flyby/orbit-daily--artemis-ii-the-crewed-moon-flyby.mp4"
 }

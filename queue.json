@@ -196,9 +196,10 @@
    "slug": "orbit-daily--artemis-ii-the-crewed-moon-flyby",
    "channel": "orbit-daily",
    "topic": "Artemis II: the crewed Moon flyby",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
-   "started": "2026-12-22T14:57:21.680Z"
+   "started": "2026-12-22T14:57:21.680Z",
+   "doneAt": "2026-12-23"
   },
   {
    "slug": "ilm-ki-duniya--how-big-is-the-universe",
