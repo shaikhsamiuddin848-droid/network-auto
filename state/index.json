@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:33:14.647Z",
+ "updated": "2026-12-23T06:33:34.238Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -119,18 +119,18 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
+    "approve_draft": "done",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-23T06:04:37.607Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "delivery",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Apollo 13: What the Movie Changed About the Real Rescue",
-   "updated": "2026-12-23T06:04:37.607Z",
+   "updated": "2026-12-23T06:32:26.308Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-real-story-behind--apollo-13-1995-the-real-1970-rescue/draft-preview.mp4",
    "final": null
   },
@@ -2389,8 +2389,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -2401,13 +2401,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T19:47:41.142Z",
-   "stage": "factcheck",
+   "since": "2026-12-23T06:32:57.038Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T19:47:41.142Z",
+   "title": "Rain in the Amazon: A Slow Night Journey for Sleep",
+   "updated": "2026-12-23T06:32:57.039Z",
    "preview": null,
    "final": null
   },
