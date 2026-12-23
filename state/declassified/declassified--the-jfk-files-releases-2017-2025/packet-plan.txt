@@ -1,0 +1,395 @@
+You are the picture editor for the faceless YouTube channel DECLASSIFIED (English, engine E1 Doc-VO). Video: "What the JFK Files Released Since 2017 Really Say".
+I am attaching 7 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "REDACTED": real document pages; black bars lift one by one
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): stamp (DECLASSIFIED / TOP SECRET), card (DOCUMENT).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: ddgroove, devonshirewaltzandante, themachinethinks, birchrun.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Capitol1846.jpg | United States Capitol, Washington, D.C., east front elevation (image restoration of digital file from color film copy tr | 1846 | scene 2
+c002 | real | Robert Kennedy CORE rally speech2.jpg | Attorney General Robert F. Kennedy speaking to a crowd of African Americans and whites through a megaphone outside the J | Taken on 1 | scene 10
+c003 | real | CharltonHestonCivilRightsMarch1963Retouched.jpg | Actor Charlton Heston at the Civil Rights March in Washington, D.C. in August 1963. | 1963-08-28 | scene 1
+c004 | real | Fra Angelico, Fra Filippo Lippi, The Adoration of the Magi.jpg | adoration of the Magi | (c. 1440 - | scene 2
+c005 | real | Civil Rights March on Washington, D.C. (Dr. Martin Luther King, Jr. and Mathew A | Martin Luther King Jr. during the 1963 March on Washington for Jobs and Freedom, during which he delivered his historic  | 28 August  | scene 10
+c006 | real | Ruby shoots Oswald.jpg | Jack Ruby (52) shoots Lee Harvey Oswald (24). Winner of the 1964 Pulitzer Prize for Photography. | Taken on 2 | scene 8
+c007 | real | JFK Motorcade GettyImages-517330536.jpg | Picture of President Kennedy in the limousine in Dallas, Texas, on Main Street, minutes before the assassination. Also i | Taken on 2 | scene 1
+c008 | real | Martyr's Park and Dealey Plaza in Dallas Texas May 2024.png | Martyr's Park and Dealey Plaza in Dallas Texas May 2024 seen from Reunion Tower | 2024-05-05 | scene 1
+c009 | real | Stack Area of the National Archives Building - DPLA - 22173d52df99d88fcac968c1f9 | This is a photograph of a floor-level view of a stack area in the National Archives Building. This photograph was taken  | 1955date Q | scene 4
+c010 | real | KGB-FSB headquarters, Lubyanka Square, Moscow, Russia.jpg | Lubyanka Square. Moscow, Russia. | Taken on 2 | scene 4
+c011 | real | President Trump in Miami on June 16, 2017, signing the Presidential Memorandum f | President Donald J. Trump signs the National Security Presidential Memorandum on Strengthening the Policy of the United  | Taken on 1 | scene 5
+c012 | real | Files by Rolf Dupuy.jpg | Boxes of files used by historian Rolf Dupuy to classify his researchs. Part of a project by Archives Anarchistes and oth | 2025-11-25 | scene 5
+c013 | real | Chamizal convention 1963 Mann Tello.jpg | U.S. Ambassador to Mexico, Thomas C. Mann, left, and the Mexican Secretary of Foreign Affairs, Manuel Tello Baurraud, ri | 1963-08-29 | scene 7
+c014 | real | President Joe Biden signs HR 6256.jpg | President Joe Biden signs H.R. 6256, an act “to ensure that goods made with forced labor in the Xinjiang Uyghur Autonomo | Taken on 2 | scene 9
+c015 | real | Mobilization for Justice & Peace 1987 Langley CIA-sign.tif | As part of the Mobilization for Justice &amp; Peace in Central America &amp; Southern Africa organized simultaneously in | 1987-04-27 | scene 9
+c016 | real | AI Sauna at the reading room of the Finland National Archives.jpg | AI Sauna at the reading room in the Finland National Archives, Helsinki, 2024 | 6 May 2024 | scene 9
+c017 | real | Commandant, Gen Smith, Visits U S Embassy, France (8447488).jpg | The 39th Commandant of the Marine Corps, Gen. Eric M. Smith, and the 20th Sergeant Major of the Marine Corps, Carlos A.  | Taken on 2 | scene 11
+c018 | real | Cosmonaut Valentina Tereshkova with Fidel Castro in Cuba, October 1963.jpg | Cosmonaut Valentina Tereshkova with Fidel Castro in Cuba, October 1963. The photo is signed "V. Tereshkova". | 1963-10-01 | scene 12
+c019 | real | Stacks of corrugated K-ration boxes.jpg | Stacks of corrugated K-ration boxes From: "Cherbourg Port De La Liberté In The Battle Of Normandy" by Robert Lerouvilloi | 1945-01-16 | scene 13
+c020 | real | John F Kennedy grave at Arlington with Eternal Flame, May 1964.jpg | This was what John F Kennedy's Arlington Cemetery grave looked like in May 1964 before redevelopment of the grave and Et | 2023-03-13 | scene 14
+c021 | real | Dallas July 2015 05 (Dealey memorial).jpg | A memorial to George Dealey at Dealey Plaza in Dallas, Texas (United States). | Taken on 4 | scene 14
+c022 | real | S119E006157 - Koichi Wakata on Middeck.jpg | The original finding aid described this as: Description: View of John Phillips on the middeck (MDDK) as he works with a  | 16 March 2 | scene 14
+c023 | real | JFK in the Dallas motorcade (cropped).jpg | Picture of President Kennedy in the limousine in Dallas, Texas, on Main Street, minutes before the assassination. Also i | Taken on 2 | scene 1
+c024 | real | 1990-03 Texas - Dealey Memorial, Dealey Plaza, Dallas.jpg | 1990-03 Texas - Dealey Memorial, Dealey Plaza, Dallas | 1990-03-19 | scene 1
+c025 | real | 11thstreetbridges 1992.jpg | Aerial view of the southeast quadrant of Washington, D.C., looking northwest from above the Anacostia River. The 11th St | 1992 | scene 2
+c026 | real | Lubyanka in MoscowJPG.jpg |  | scene 4
+c027 | real | Photo of the Day October 18, 2017 (26150669349).jpg | President Donald J. Trump in the Oval Office | October 17, 2017 (Official White House Photo by D. Myles Cullen) | 2017-10-17 | scene 5
+c028 | real | President Joe Biden signs the Alaska Tourism Restoration Act into law.jpg | Today, I signed the Alaska Tourism Restoration Act into law. Tourism is vital to the state of Alaska — and this law will | Taken on 2 | scene 9
+c029 | real | Mobilization for Justice & Peace 1987 Langley CIA-sign 02.tif | Demonstrator on April 27, 1987 occupying the entrance to the CIA headquarters in Langley, VA as part of the Mobilization | 1987-04-27 | scene 9
+c030 | real | President Donald Trump welcomes Prime Minister Shigeru Ishiba to the Oval Office | 2/7/25 | THE OVAL OFFICE @POTUS 🇺🇸 @JPN_PMO 🇯🇵 | 2025-02-07 | scene 10
+c031 | real | Martin Luther King press conference 01269u edit.jpg | Dr. Martin Luther King at a press conference. | Taken on 2 | scene 10
+c032 | real | Arthur Schlesinger in his office.jpg | Title: Arthur Schlesinger [historian-biographer] in his office, NYC Creator(s): Gotfryd, Bernard, photographer Date Crea | 1988-04-21 | scene 11
+c033 | real | CMC Visits France (4418586).jpg | Commandant of the Marine Corps Gen. Robert B. Neller speaks to Marine Security Guards (MSG) at the Embassy of the United | Taken on 2 | scene 11
+c034 | real | Fidel Castro in Moscow 02.jpg | Во время митинга на Красной площади, посвящённого прибытию в СССР премьер-министра Республики Куба Ф. Кастро Рус. Москва | 1963-04-28 | scene 12
+c035 | real | John F. Kennedy grave Arlington VA1.jpg | The graves of John F. Kennedy and Jacqueline Bouvier Kennedy Onassis, flanked by the graves of Patrick and Arabella Kenn | 2017-06-20 | scene 14
+c036 | real | Downtown Dallas from N Houston St.jpg | Downtown Dallas, Texas viewed from North Houston Street just north of the Texas School Book Depository Building. | 2013-11-29 | scene 14
+c037 | real | STS079-343-037 - STS-079 - Views of the transfer tunnel and the Spacehab module  | The original finding aid described this as: Description: Overall view of the Spacehab module. Subject Terms: SPACEHAB, T | 29 October | scene 14
+c038 | real | QAnon Dealey Plaza5.jpg | QAnon Trump supporters on the triple underpass at Dealey Plaza in Dallas, Texas on November 22, 2021. | 2021-11-22 | scene 1
+c039 | real | AERIAL VIEW LOOKING SOUTHEAST - Long Bridge, Spanning Potomac River near Jeffers |  | 1992date Q | scene 2
+c040 | real | 2014-04-04-National-Archives-Building-Washington-DC.jpg | National Archives Building, Washington, D.C., Foto 2014 | 2014-04-04 | scene 2
+c041 | real | Jim Garrison, Theologian.jpg | Jim Garrison, Theologian, Author, President Wisdom University | 2008-07-09 | scene 3
+c042 | real | Lubyanka Square 9.jpg | Lubyanka Square: New KGB Headquarters, Solovetsky Stone, "Lubyanka Building" | 2019-12-25 | scene 4
+c043 | real | White House illuminated pink in 2017.jpg | The White House illuminated pink in honor of National Breast Cancer Awareness Month | October 2, 2017 (Official White Ho | 2017-10-01 | scene 5
+c044 | real | VLT dummy mirror meets the mirror handling tool (eso9728i).tiff | Here it is placed directly underneath the Mirror Handling Tool which will lift the mirror off the box. The lower part of | 17 Novembe | scene 5
+c045 | real | Washington DC FBI J. Edgar Hoover Building Brunswyk (2012). Edgar Hoover Buildin | J. Edgar Hoover Building (FBI) | 2012-07-13 | scene 6
+c046 | real | Martin Luther King Jr. is welcomed with a kiss from his wife, Coretta Scott King | Martin Luther King Jr. is welcomed with a kiss from his wife, Coretta Scott King, after leaving court in Montgomery, AL, | 1956-03-22 | scene 10
+c047 | real | President Kennedy and his brothers. Attorney General Robert F. Kennedy, Senator  |  | 28 August  | scene 10
+c048 | real | Jack Ruby 1963 Mugshot.jpg | Mugshot of Jack Ruby taken November 24, 1963, after his arrest for killing Lee Harvey Oswald. | Taken on 2 | scene 8
+c049 | real | Mobilization for Justice Peace Langley ocupation 01 s01 mod.tif | Demonstrators on April 27, 1987 occupying the entrance to the CIA headquarters in Langley, VA as part of the Mobilizatio | 1987-04-27 | scene 9
+c050 | real | President Donald Trump welcomes Prime Minister Shigeru Ishiba to the Oval Office | 2/7/25 | THE OVAL OFFICE @POTUS 🇺🇸 @JPN_PMO 🇯🇵 | 2025-02-07 | scene 10
+c051 | real | Martin Luther King Jr Coretta Scott King Tomb.jpg | Tomb of Martin Luther King, Jr. &amp; Coretta Scott King | 08/11/2007 | scene 10
+c052 | real | Japanese Embassy to Europe Members in Paris 1862.png | CDV showing members of the 1862 Japanese Embassy to Europe while in Paris. The mission was led by Shibata Sadataro (sitt | 1862 | scene 11
+c053 | real | CIA Seal from US diplomat hat.jpg | CIA Seal from US diplomat hat. | 2021-09-24 | scene 11
+c054 | real | Fidel Castro in Moscow 03.jpg | Премьер-министр Республики Куба Ф. Кастро Рус беседует с москвичами на Красной площади. Москва, 29 апреля 1963 г. Фото В | 1963-04-29 | scene 12
+c055 | real | Dallas July 2015 03 (Kennedy memorial).jpg | A memorial to John F. Kennedy at Dealey Plaza in Dallas, Texas (United States). | Taken on 4 | scene 14
+c056 | real | QAnon Dealey Plaza2.jpg | QAnon Trump supporters on the triple underpass at Dealey Plaza in Dallas, Texas on November 22, 2021. | 2021-11-22 | scene 1
+c057 | real | AERIAL VIEW LOOKING SOUTHEAST - Long Bridge, Spanning Potomac River near Jeffers |  | 1992date Q | scene 2
+c058 | real | Archives building Washington DC 360 panorama 2025-08-17 08-32-46 1.jpg | 360 degree panorama of the National Archives Museum on Constitution Ave with the National Gallery of Art Sculpture Garde | 2025-08-17 | scene 2
+c059 | real | President Donald Trump signs a Presidential Memorandum.jpg | President Donald J. Trump, joined by First Lady Melania Trump, signs a Presidential Memorandum ordering the Acting Secre | 2017-10-26 | scene 5
+c060 | real | Trump and Abe 2017 (37198977710).jpg | President Donald J. Trump and Prime Minister Shinzō Abe of Japan at the United Nations General Assembly (Official White  | 2017-10-02 | scene 5
+c061 | real | J. Edgar Hoover House (4936 30th Place NW).jpg | 4936 30th Place NW, Washington D.C. J. Edgar Hoover lived in this house from 1939 until his death in 1972. | 2025-01-01 | scene 6
+c062 | real | 1956 Press Photo Communist Party Secretary Nikita S. Khrushchev in Moscow (cropp | Retouched official picture of Soviet leader Nikita Khrushchev. | Original:  | scene 8
+c063 | real | President Biden after signing the Infrastructure Investment and Job Act into law | President Joe Biden signing the Infrastructure Investment and Jobs Act, Monday, November 15, 2021, on the South Lawn of  | 2021-11-15 | scene 9
+c064 | real | Mobilization for Justice & Peace 1987 Langley Quaker-witness.tif | As part of the Mobilization for Justice &amp; Peace in Central America &amp; Southern Africa organized simultaneously in | 1987-04-27 | scene 9
+c065 | real | Vanha tutkijasali.jpg | Old Reading Room at the Finnish National Archives | 2015-06-15 | scene 9
+c066 | real | President Donald Trump welcomes Prime Minister Shigeru Ishiba to the Oval Office | 2/7/25 | THE OVAL OFFICE @POTUS 🇺🇸 @JPN_PMO 🇯🇵 | 2025-02-07 | scene 10
+c067 | real | JFK and Marilyn Monroe 1962.jpg | U.S. President John F. Kennedy (with his back to the camera), U.S. Attorney General Robert Kennedy (far left), and actre | 1962-05-19 | scene 11
+c068 | real | Liberation of Paris 75th anniversary (5700146).jpg | U.S. Marine Corps Lt. Col. Ed Norris, the Navy defense attaché for U.S. Embassy France, lays a wreath during the Liberat | Taken on 2 | scene 11
+c069 | real | Fidel Castro in Moscow 01.jpg | Трудящиеся Москвы приветствуют премьер-министра Республики Куба Ф. Кастро Рус, прибывшего в столицу. Москва, 28 апреля 1 | 1963-04-28 | scene 12
+c070 | real | Canal Street New Orleans 1963.jpg | Canal Street, New Orleans, 1963. Looking riverwards ; intersection with Bourbon Street is at center left at "Imperial Sh | 1963 | scene 12
+c071 | real | Lyndon Johnson signing Civil Rights Act, July 2, 1964.jpg | President Lyndon B. Johnson signs the 1964 Civil Rights Act as Martin Luther King, Jr., and others, look on. | Taken on 2 | scene 10
+c072 | real | 21-12-054-memorial.jpg | Kennedy Memorial | 2021-08-26 | scene 14
+c073 | real | QAnon Dealey Plaza4.jpg | QAnon Trump supporters on the triple underpass at Dealey Plaza in Dallas, Texas on November 22, 2021. | 2021-11-22 | scene 1
+c074 | real | AERIAL VIEW SOUTHWEST ALONG DELAWARE AVENUE CORRIDOR FROM FLORIDA AVENUE, NE. -  | Railroad tracks approaching Union Station, Washington, D.C. | 1992date Q | scene 2
+c075 | real | National Archives Building 2.jpg | archives | 31 May 202 | scene 2
+c076 | real | Jim Garrison.jpg | Photo of New Orleans District Attorney Jim Garrison in the Seattle underground paper Helix, April 25, 1968. | 25 April 1 | scene 3
+c077 | real | 2019-07-26-Moscow-3198-KGB headquarters.jpg | Siège du FSB, place Lubyanka | 2019-07-26 | scene 4
+c078 | real | President Donald J. Trump and Emir Sabah al-Ahmed al-Jaber al-Sabah of Kuwait, S | Photo of the Day: September 8, 2017 President Donald J. Trump and Amir Sabah al-Ahmed al-Jaber al-Sabah of Kuwait | Sept | 2017-10-02 | scene 5
+c079 | real | Water-damaged paper collections-03.jpg | Water-damaged archival document storage box Water-Damaged Paper Collections Agents of deterioration Photograph by Bob He | 2024-11-09 | scene 5
+c080 | real | RPPC New Dining Room Hotel Geneve Mexico City.jpg | Dining room, Hotel Geneve, Mexico City, circa 1950s | circa 1950 | scene 7
+c081 | real | Biden signs the Capitol Police Emergency Assistance Act of 2021 (51898075323).jp | President Joe Biden signs S. 3377, the "Capitol Police Emergency Assistance Act of 2021", Wednesday, December 22, 2021,  | Taken on 2 | scene 9
+c082 | real | Reading room at The National Archives.jpg | Reading room at The National Archives, Kew, as seen in early March 2020. The tables are numbered so that researchers hav | 2020-03-04 | scene 9
+c083 | real | President Donald Trump welcomes Prime Minister Shigeru Ishiba to the Oval Office | 2/7/25 | THE OVAL OFFICE @POTUS 🇺🇸 @JPN_PMO 🇯🇵 | 2025-02-07 | scene 10
+c084 | real | President John F. Kennedy with Robert F. Kennedy, Jr. (02).jpg | President John F. Kennedy visits with his nephew, Robert F. Kennedy, Jr.; RFK, Jr., presented his uncle with a salamande | 1961-03-11 | scene 10
+c085 | real | Liberation of Paris 75th anniversary (5700141).jpg | U.S. Marine Corps Lt. Col. Ed Norris, the Navy defense attaché for U.S. Embassy France, shakes hands with a French band  | Taken on 2 | scene 11
+c086 | real | Carmela Conroy CIA Agency Seal Award Certificate.jpg | Photograph of the certificate accompanying the CIA Agency Seal Medal awarded to Carmela Conroy for her service as U.S. C | 2025-11-17 | scene 11
+c087 | real | John F. Kennedy Eternal Flame.jpg | The John F. Kennedy Eternal Flame is a presidential memorial at the gravesite of U.S. President John F. Kennedy, in Arli | 2011-08-12 | scene 14
+c088 | real | The John Fitzgerald Kennedy Memorial, a monument to U.S. President John Fitzgera | Title: The John Fitzgerald Kennedy Memorial, a monument to U.S. President John Fitzgerald Kennedy in the West End Histor | Taken on 9 | scene 14
+c089 | real | QAnon Dealey Plaza1.jpg | QAnon Trump supporters on the triple underpass at Dealey Plaza in Dallas, Texas on November 22, 2021. | 2021-11-22 | scene 1
+c090 | real | AERIAL VIEW NORTHEAST ALONG THE DELAWARE AVENUE CORRIDOR FROM FORT MCNAIR. - Del |  | 1992date Q | scene 2
+c091 | real | National Archives Building 3.jpg | archives | 31 May 202 | scene 2
+c092 | real | Jim Garrison, Theologian, Author, President Wisdom University.jpg | Photo, Jim Garrison, 2010 | 2010-04-09 | scene 3
+c093 | real | KGB-Lubyanka-1983.jpg | View of Lubyanka (KGB headquarters) in 1983, while it was undergoing renovation and the third storey was added.to the le | 1983 | scene 4
+c094 | real | President Trump participates in a Diwali Ceremonial Lighting of the Diya - Octob | President Trump participates in a Diwali Ceremonial Lighting of the Diya | October 17, 2017 (Official White House Photo  | 2017-10-17 | scene 5
+c095 | real | Hoover-JEdgar-LOC.jpg | J. Edgar Hoover, head of the U.S. Federal Bureau of Investigation, 1961. | 1961-09-28 | scene 6
+c096 | real | St. Elizabeth's Hospital, Wash. D.C In 1918 - Corner of reading room - American  | Scope and content: Date Taken: 1918 Photographer: American Library Association | 1917 – 191 | scene 9
+c097 | real | Donald Trump and Benjamin Netanyahu at White House 2025 (3).jpg | On February 4, 2025, President Donald Trump welcomes Israeli Prime Minister Benjamin Netanyahu at the White House. | 2025-02-04 | scene 10
+c098 | real | President John F. Kennedy and his nephew, Robert F. Kennedy, Jr. (RFK, Jr.) and  | President John F. Kennedy and his nephew, Robert F. Kennedy, Jr. (RFK, Jr.) and presented his uncle with a salamander, " | 1961-03-11 | scene 10
+c099 | real | Martin Luther King Jr. Crypt, Atlanta, Ga.png | A view of Martin Luther King Jr.'s crypt as it appeared circa 1990 at the Martin Luther King Jr. Center for Nonviolent S | circa 1990 | scene 10
+c100 | real | Plate XIII - Officials at Burmese Embassy at Paris.png | Officials at Burmese Embassy at Paris | 1900 | scene 11
+c101 | real | Carmela Conroy CIA Agency Seal Medal Front.jpg | Photograph of the front side of the CIA Agency Seal Medal awarded to Carmela Conroy for her service as U.S. Consul Gener | 2025-11-17 | scene 11
+c102 | real | Teresjkova og Castro, Havana, 1963.jpg | Valentina Teresjkova og Fidel Castro, Havana, 1963. Fotografiet findes på Museet for Kosmonauter, Moskva. | 1963 | scene 12
+c103 | real | Marina Oswald before Warren Commission.jpg | Marina Oswald in sunglasses before testifying to the Warren Commission | 1964-02-03 | scene 13
+c104 | real | Eternal flame at the grave of John F. Kennedy in Arlington National Cemetery.jpg | Eternal flame at the Grave of John F. Kennedy in Arlington National Cemetery. | 2011-05-21 | scene 14
+c105 | real | The John Fitzgerald Kennedy Memorial, a monument to U.S. President John Fitzgera | Title: The John Fitzgerald Kennedy Memorial, a monument to U.S. President John Fitzgerald Kennedy in the West End Histor | Taken on 9 | scene 14
+c106 | real | QAnon Dealey Plaza.jpg | QAnon Trump supporters on the triple underpass at Dealey Plaza in Dallas, Texas on November 22, 2021. | 2021-11-22 | scene 1
+c107 | real | AERIAL VIEW OF DELAWARE AVENUE, LOOKING SOUTHWEST FROM FLORIDA AVENUE, NE. - Del | Approach to Union Station, Washington, D.C. | 1992date Q | scene 2
+c108 | real | National Archives Building 4.jpg | archives | 31 May 202 | scene 2
+c109 | real | Garrison Playground thru fence jeh.jpg | Garrison Playground | scene 3
+c110 | real | Moscow Russia KGB Headquarters.jpg | Russia | 2012-06-09 | scene 4
+c111 | real | Photo of the Day October 25, 2017 (37873246256).jpg | President Donald J. Trump welcomed guests to the White House to celebrate Minority Enterprise Development Week | October | 2017-10-24 | scene 5
+c112 | real | SOA Praha Assembling of Funds A.jpg | State Regional Archive in Prague (Archivní 2257/4, 14900 Praha 11 - Chodov, Czech Republic), a room for checking documen | 2024-06-21 | scene 5
+c113 | real | Fidel Castro and Nikita Khrushchev hug at United Nations 1960.jpg | Fidel Castro and Nikita Khrushchev hug at the United Nations in 1960 | Taken on 2 | scene 8
+c114 | real | President Joe Biden signs the Alaska Tourism Restoration Act.jpg | Alaska Congressional Delegation at White House Bill Signing Ceremony. | Taken on 2 | scene 9
+c115 | real | Donald Trump and Benjamin Netanyahu at White House 2025 (4).jpg | On February 4, 2025, President Donald Trump welcomes Israeli Prime Minister Benjamin Netanyahu at the White House. | 2025-02-04 | scene 10
+c116 | real | Commandant, Gen Smith, Visits U S Embassy, France (8447489).jpg | The 39th Commandant of the Marine Corps, Gen. Eric M. Smith, meets with Marine Security Guards assigned to the U.S. Emba | Taken on 2 | scene 11
+c117 | real | Carmela Conroy CIA Agency Seal Medal Back.jpg | Photograph of the back side of the CIA Agency Seal Medal awarded to Carmela Conroy for her service as U.S. Consul Genera | 2025-11-17 | scene 11
+c118 | real | Fidel en Moscu.tif | Fidel Castro visit Soviet Union. Red Square | 1963-07-08 | scene 12
+c119 | real | John F Kennedy eternal flame is relit - 2013-05-17.JPG | Randy Barton, Arlington National Cemetery engineering technician, re-lights the Eternal Flame at the President John F. K | 2013-05-17 | scene 14
+c120 | real | The John Fitzgerald Kennedy Memorial, a monument to U.S. President John Fitzgera | Title: The John Fitzgerald Kennedy Memorial, a monument to U.S. President John Fitzgerald Kennedy in the West End Histor | Taken on 9 | scene 14
+c121 | real | Joan Baez 1963.jpg | Civil Rights March on Washington, D.C. [Entertainment: Vocalist Joan Baez. A sign hanging near the microphones reads "We | 1963-08-28 | scene 1
+c122 | real | 2006 Elm st.2.jpg | mother and son near TSBD, Dallas | 2006-01 | scene 1
+c123 | real | AERIAL VIEW LOOKING NORTHEAST - Long Bridge, Spanning Potomac River near Jeffers |  | 1992date Q | scene 2
+c124 | real | Federal Archive Building (1952).jpg | The New York Federal Records Center moved in 1952 from Brooklyn to what was known as the “Federal Office Building” locat | 1952 | scene 2
+c125 | real | Amer Bank Note Tiffany Garrison jeh.jpg | Looking southeast at banknote building on a mostly sunny early afternoon. NYTimes | Taken on 7 | scene 3
+c126 | real | Lubyanka Building.jpg | The Lubyanka building (former KGB headquarters) in Moscow | 2010-07-19 | scene 4
+c127 | real | J. Edgar Hoover grave plaque.jpg | Grave of J. Edgar Hoover in Congressional Cemetery, Washington, D.C. | 2026-04-01 | scene 6
+c128 | real | Aerial view of CIA headquarters, langley, virginia 14768a.tif |  | between 19 | scene 9
+c129 | real | Reading Nursery - (catalog) 1875. (1875) (14576903370).jpg | Identifier: readingnurseryca1875read (find matches) Title: Reading Nursery : (catalog) 1875. Year: 1875 (1870s) Authors: | 1875 | scene 9
+c130 | real | Donald Trump and Benjamin Netanyahu at White House 2025 (3) (cropped).jpg | On February 4, 2025, President Donald Trump welcomes Israeli Prime Minister Benjamin Netanyahu at the White House. | 2025-02-04 | scene 10
+c131 | real | ST-C422-108-63. Jacqueline Kennedy and Robert F. Kennedy at St. Matthew's Cathed | Jacqueline Kennedy and Attorney General, Robert F. Kennedy (both with backs to camera), stand with other members of the  | Taken on 2 | scene 10
+c132 | real | Martin Luther King Jr NYWTS 3.jpg | Martin Luther King, Jr., half-length portrait, facing left, with left arm raised, at freedom rally, Washington Temple Ch | 1962 | scene 10
+c133 | real | Arthur Schlesinger, Jr. NBC-TV program 1951.JPG | Photo of Arthur M. Schlesinger, Jr. from an early television program he hosted on NBC. | Has a 1951 | scene 11
+c134 | real | Commandant, Gen Smith, Visits U S Embassy, France (8447486).jpg | The 39th Commandant of the Marine Corps, Gen. Eric M. Smith, meets with U.S. Ambassador to the French Republic and Princ | Taken on 2 | scene 11
+c135 | real | John F Kennedy eternal flame after 2013 upgrade - 2013-05-30.jpg | The eternal flame at the John F. Kennedy grave site in Arlington National Cemetery in Arlington County, Virginia, in the | 2013-05-30 | scene 14
+c136 | real | The John Fitzgerald Kennedy Memorial, a monument to U.S. President John Fitzgera | Title: The John Fitzgerald Kennedy Memorial, a monument to U.S. President John Fitzgerald Kennedy in the West End Histor | Taken on 9 | scene 14
+c137 | real | QAnon Dealey Plaza3.jpg | QAnon Trump supporters on the triple underpass at Dealey Plaza in Dallas, Texas on November 22, 2021. | 2021-11-22 | scene 1
+c138 | real | AERIAL VIEW SOUTHWEST ALONG DELAWARE AVENUE CORRIDOR FROM ABOVE UNION STATION. - | Union Station, Washington, D.C. | 1992date Q | scene 2
+c139 | real | National Archives Building Portico 20240531.jpg | Portico of The National Archives Building | 2024-05-31 | scene 2
+c140 | real | Bronx Glass & Lights 901 Garrison & HPA jeh.jpg | Looking northwest across Garrison at curved facade on a sunny midday. | Taken on 1 | scene 3
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 42.5s)
+  0.47  March eighteenth, twenty twenty five, seven in the evening in Washington.
+  5.13  The National Archives puts more than eleven hundred files online.
+  9.29  Three and a half hours later, it does it again.
+  12.25  Within three days,
+  13.60  seventy seven thousand one hundred pages about the murder of President John F.
+  18.96  Kennedy are open to anyone with a phone.
+  21.83  For more than sixty years, many of those pages carried black bars.
+  26.63  A name, a city, a single line, covered over.
+  30.78  Now the bars are lifting.
+  32.62  So what was underneath them?
+  34.30  Not what many people expected, and not nothing either.
+  37.90  To understand it, we have to open the file from the beginning.
+SCENE 02 (chapter card: THE LAW) (length 50.4s)
+  0.66  Document one is a law.
+  2.79  It took effect on October twenty sixth, nineteen ninety two,
+  7.27  and it told the National Archives to gather
+  9.70  every government record on the assassination into one collection.
+  14.09  It also set a deadline.
+  16.42  Every record had to be public, in full, within twenty five years,
+  21.10  unless the president certified that a release would do real harm,
+  24.90  to the military, to intelligence work, to law enforcement, or to foreign relations.
+  30.34  The push had come partly from a movie.
+  32.83  Oliver Stones film JFK had shown millions of people a story in which
+  37.54  government agents were the conspirators.
+  40.01  The officials who later carried out the law said openly that the film
+  43.94  helped to bring it about.
+  45.50  The date on the promise was October twenty sixth, twenty seventeen.
+SCENE 03 (length 58.8s)
+  0.47  To decide what could stay hidden,
+  2.82  Congress created an independent panel,
+  5.55  the Assassination Records, Review, Board.
+  8.09  It was not asked to solve the murder.
+  10.73  Its job was to find the paper.
+  12.89  By the end of its four years, almost all the documents of the Warren Commission,
+  17.98  the first official investigation, were public.
+  21.50  The search was not always polite.
+  24.08  In New Orleans,
+  25.44  files from a famous local investigation were supposed to have been burned.
+  29.92  According to the board's report,
+  31.84  the investigator who was told to destroy them took them home instead.
+  36.55  It's not every day, he said, that you are assigned to burn
+  40.33  the records of an investigation into the assassination of a president.
+  44.63  In early nineteen ninety five, the Secret Service destroyed
+  48.16  reports on some of Kennedys trips from the autumn of nineteen sixty three.
+  52.38  The board found out a week later.
+  54.54  Even with a law in force, paper could disappear.
+SCENE 04 (chapter card: THE FIRST BOXES) (length 58.4s)
+  0.59  Now move to the summer of the deadline.
+  3.22  By then, the collection held about five million pages,
+  7.30  and eighty eight percent of it had been fully opened since the late nineties.
+  11.77  What remained was the hard part.
+  14.36  Tens of thousands of documents with something blacked out,
+  18.33  and more than three thousand that no one outside the government had ever seen.
+  23.79  On July twenty fourth, twenty seventeen, the first group appeared online.
+  28.73  Three thousand eight hundred and ten documents.
+  31.93  With them came seventeen sound recordings.
+  34.96  The voice on them belongs to Yuri Nosenko,
+  37.92  a KGB officer who had defected in January nineteen sixty four.
+  42.68  He claimed to have been in charge of the Soviet file on Lee Harvey Oswald,
+  47.27  the man arrested for the murder,
+  49.28  who had once lived in the Soviet Union.
+  51.77  What had the KGB known about him?
+  54.15  Nothing worth having,
+  55.60  Nosenko told the FBI.
+SCENE 05 (length 56.9s)
+  0.58  Five days before the deadline, President Donald Trump wrote that
+  4.26  he would allow the files to be opened.
+  6.57  On the day itself, two things happened at once.
+  9.82  The Archives released two thousand eight hundred and ninety one records,
+  14.61  and the president, at the request of the FBI and the CIA, held back others,
+  20.32  saying that he had no choice.
+  22.51  The agencies got six more months to justify every bar that was left.
+  27.12  After that, the releases came in waves.
+  29.99  Six hundred and seventy six in early November,
+  33.19  more than thirteen thousand a week later,
+  35.82  then ten thousand more, all from the FBI.
+  39.40  By the middle of December, only eighty six documents were still completely closed.
+  44.46  In April twenty eighteen, came another nineteen thousand.
+  48.61  From that point on, no record covered by that part of the law was hidden in full,
+  53.65  but many still had their black bars.
+SCENE 06 (chapter card: UNDER THE BARS) (length 60.3s)
+  0.77  So what do the pages say?
+  2.67  Lift one bar.
+  4.02  This is a memo by J.
+  5.46  Edgar Hoover, the director of the FBI.
+  8.34  It was written in November nineteen sixty three,
+  11.38  just after Oswald himself had been shot dead by a man named Jack Ruby.
+  15.94  There is nothing further on the Oswald case, it begins, except that he is dead.
+  21.46  Then Hoover writes something remarkable.
+  24.18  The night before, a man with a calm voice
+  27.49  had called the FBI office in Dallas
+  30.37  and said he belonged to a committee organized to kill Oswald.
+  34.66  The FBI warned the Dallas police.
+  37.26  It warned them again in the morning.
+  39.47  Oswald was killed anyway.
+  41.63  And in the same memo is a sentence that has been argued over ever since.
+  46.03  Hoover was concerned, he said, about
+  48.19  having something issued to convince the public that Oswald was the real assassin.
+  52.71  It can be read as a cover up.
+  54.48  It can also be read as a man who already believed it
+  57.66  and could see the rumors coming.
+SCENE 07 (length 58.9s)
+  0.58  Next page.
+  1.78  Mexico City.
+  3.22  About two months before the assassination,
+  6.10  Oswald had gone there and visited the Soviet embassy.
+  9.46  American intelligence knew, because it was listening to the telephone.
+  13.77  In a call on October first, he gave his own name, in broken Russian,
+  18.81  and asked if there was any news about a telegram to Washington.
+  22.98  The official he had met was Valeriy Kostikov,
+  26.26  a CIA memo,
+  27.84  written the day after the assassination,
+  30.38  calls him an identified KGB officer,
+  33.36  from a department responsible for sabotage and assassination.
+  37.19  That sounds like the end of the search.
+  39.43  But the same memo goes on to say that an agent on a secret mission would not
+  43.99  usually make such open contact with an embassy.
+  47.11  The FBI's own reading was simpler.
+  49.76  Oswald wanted help with a passport or a visa.
+  52.86  One page, two explanations,
+  55.37  and the CIA itself was not sure.
+SCENE 08 (length 61.3s)
+  0.48  Other files show how frightened everyone else was.
+  4.10  According to one FBI source,
+  6.50  Soviet officials called Oswald a neurotic maniac,
+  10.20  disloyal to his own country and to everything else.
+  13.77  They suspected a conspiracy too,
+  16.25  only from the other direction,
+  18.19  perhaps a right wing coup,
+  20.14  and they were afraid that, without leadership,
+  23.13  some irresponsible American general might launch a missile at them.
+  27.28  In Cuba, one CIA memo says,
+  30.54  the ambassador and his staff greeted the news with happy delight,
+  35.01  and then began to worry about what the Americans might do.
+  38.47  Fifteen years later,
+  40.07  Fidel Castro told visiting members of Congress that Cuba had played no part.
+  45.11  And there are pages that have little to do with Dallas at all, CIA plots against
+  50.07  foreign leaders, and bookkeeping for secret programs, receipt after receipt.
+  55.42  That was one of the surprises.
+  57.42  Some of the bars had been protecting other secrets.
+SCENE 09 (chapter card: THE DELAY) (length 49.9s)
+  0.88  Then the lifting slowed down.
+  3.46  In twenty twenty one, President Joe
+  5.78  Biden postponed the remaining releases and gave the pandemic as the reason.
+  11.05  Agencies that wanted to keep a bar now had to explain why
+  14.97  in writing and say when it might come off.
+  18.00  A smaller release that December added little that was new.
+  22.16  In December twenty twenty two, came thirteen thousand more.
+  26.64  By the middle of twenty twenty three, the National Archives had finished its review
+  31.43  and ninety nine percent of the documents were reported to be public.
+  35.35  It sounded like the end, but the New York Times counted the rest.
+  39.67  Four thousand six hundred and eighty four documents
+  43.12  still withheld in full or in part.
+  45.66  One percent of a very large pile is still a pile.
+SCENE 10 (chapter card: MARCH 2025) (length 47.3s)
+  0.48  On January twenty third, twenty twenty five,
+  3.75  President Trump, back in office,
+  6.17  signed an order to declassify the remaining Kennedy records.
+  9.93  It also covered the files on two other murders of the nineteen sixties,
+  14.45  those of the president's brother, Robert Kennedy,
+  17.36  and of Martin Luther King, Junior.
+  19.43  Two months later came that evening in March.
+  22.64  Thirty two thousand pages at seven o'clock.
+  25.66  Another thirty one thousand, four hundred at half past ten.
+  29.74  Two nights later, thirteen thousand, seven hundred more.
+  33.81  It was a flood without a guide.
+  35.89  The pages were posted as scanned files, more than two thousand of
+  39.98  them, and readers had to work out for themselves what was new,
+  43.72  and which bar had been lifted from which line.
+SCENE 11 (length 50.1s)
+  0.46  What they found was less a hidden gunman than a hidden government.
+  4.58  The pages show more clearly how closely the CIA had been watching Oswald before
+  9.55  the shooting.
+  10.49  The FBI had been looking for him as well.
+  13.05  Its agents in New Orleans had
+  14.81  lost track of him that autumn and thought he might be near Dallas.
+  18.73  And one note by Kennedys advisor Arthur Schlesinger described how
+  23.20  large the CIAs presence inside American embassies had become,
+  27.51  even in a friendly country like France.
+  29.90  The reports on these releases do not describe a page that names another killer.
+  34.63  But the pages help to explain why the agencies fought so long over single lines.
+  40.38  The question people were asking was, who killed the president?
+  44.38  The question the censors were asking was, what else will this page give away?
+SCENE 12 (chapter card: THE MISSING MAN) (length 61.6s)
+  0.45  There is one bar, though, that did hide something about the case itself.
+  4.98  The name under it is George Joannides.
+  8.15  In nineteen sixty-three, he was a CIA officer based in Miami,
+  12.89  and he handled the agency's links with a group of anti-Castro Cuban students.
+  17.85  Months before the assassination,
+  20.09  Oswald had a public fight with members of that group.
+  23.76  The CIA never told the Warren Commission about Joannides.
+  27.92  In the nineteen seventies, when Congress investigated again,
+  31.90  the CIA appointed a liaison to work with the investigators.
+  36.07  It was Joannides, and they were not told about his past.
+  39.83  The review board was misled.
+  41.59  It had set his files aside as not relevant, relying on what it was told.
+  46.38  Its former chairman, John Tunheim, later called it an example of treachery.
+  51.72  "If they fooled us on that,"he said, "they may have fooled us on other things."
+  56.38  New documents about Joannides came out in July twenty twenty-five.
+SCENE 13 (length 39.7s)
+  0.58  What does that prove?
+  2.10  It proves that the CIA concealed a connection.
+  5.77  It does not prove what the connection meant.
+  8.35  That is the honest state of the file.
+  10.62  The review board itself gave a warning that is still useful.
+  14.24  Weigh all the evidence,
+  15.69  allow for human error, and do not treat one statement as proof of a theory.
+  21.03  And the collection is still not complete.
+  23.60  After the release of March twenty twenty five,
+  26.41  Jefferson Morley, a former Washington Post reporter, said there were
+  30.47  more documents in the National Archives that had not been released,
+  34.32  and others at the CIA and the FBI that had not been accounted for.
+SCENE 14 (length 31.5s)
+  0.47  The law of nineteen ninety two asked for something simple,
+  4.48  that every page should be presumed open,
+  7.21  unless someone could show why not.
+  9.72  More than thirty years later, and well past its own deadline,
+  13.66  that is still not quite finished.
+  15.81  But the black bars have come off almost everywhere.
+  19.12  Under most of them, there was no answer.
+  21.71  There was a name, a street, an embassy, a phone that someone was listening to.
+  27.51  And, now and then, a reason to keep reading.
