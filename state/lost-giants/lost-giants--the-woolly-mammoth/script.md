@@ -2,7 +2,7 @@
 
 Channel: Lost Giants (lost-giants) · engine E1 Doc-VO · 14–18 min (1932–2754 words) · English
 Rules: channels/lost-giants/rules.md
-Title: Woolly Mammoths Outlived the Great Pyramid. Then They Vanished
+Title: Woolly Mammoths Outlived the Great Pyramid, Then Vanished
 Alt titles: "The Last Woolly Mammoths Died 4,000 Years Ago" · "Could the Woolly Mammoth Live Today? The First Calf Is Delayed" · "How Big Was a Woolly Mammoth, and Could It Come Back?"
 Format: written + fact-checked by Claude from the raw sources (Network Auto), see factcheck.md
 

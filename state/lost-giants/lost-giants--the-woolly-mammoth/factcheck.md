@@ -13,4 +13,4 @@ Sources: S1 Woolly mammoth (full article read), S2, S5 NatGeo 2013, plus added: 
 - Bus roof (about 10–11 ft) and kitchen table comparisons are Claude's own scale comparisons.
 - Left out: mammoth-meat dinner stories, meatball, "10 million frozen mammoths" (dealers' estimate).
 
-Result: 2226 words (~15 min), 18 scenes, 7 chapters, 31 AI stills. Title: "Woolly Mammoths Outlived the Great Pyramid. Then They Vanished"
+Result: 2226 words (~15 min), 18 scenes, 7 chapters, 31 AI stills. Title: "Woolly Mammoths Outlived the Great Pyramid, Then Vanished"
