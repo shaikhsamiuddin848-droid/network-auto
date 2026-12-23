@@ -74,8 +74,11 @@
    "seconds": 8
   },
   "plan": {
-   "status": "waiting",
-   "at": "2026-12-22T23:23:37.311Z"
+   "status": "done",
+   "at": "2026-12-23T00:13:10.504Z",
+   "note": "Claude: 119 shots · 9.0 min · real 55% · AI 21% · graphics 24% (real ≥ 30% required) · 4 warnings",
+   "request": null,
+   "error": null
   },
   "draft": {
    "status": "todo"
@@ -108,7 +111,17 @@
    "at": "2026-12-22T19:56:08.200Z",
    "stage": "approve_script",
    "note": "approved by Claude with the user's permission (night of 2026-12-23)"
+  },
+  {
+   "at": "2026-12-23T00:12:58.679Z",
+   "stage": "plan",
+   "note": "Claude: 122 shots · 9.0 min · real 53% · AI 23% · graphics 24% (real ≥ 30% required) · 10 warnings"
+  },
+  {
+   "at": "2026-12-23T00:13:10.504Z",
+   "stage": "plan",
+   "note": "Claude: 119 shots · 9.0 min · real 55% · AI 21% · graphics 24% (real ≥ 30% required) · 4 warnings"
   }
  ],
- "updated": "2026-12-22T23:23:37.311Z"
+ "updated": "2026-12-23T00:13:10.505Z"
 }
