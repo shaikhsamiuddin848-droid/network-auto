@@ -101,13 +101,36 @@
    "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T08:06:01.648Z",
+   "at": "2026-12-23T08:21:27.107Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51283178480"
+   },
+   "seconds": 924
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/abandoned-atlas--kayakoy-turkey.mp4"
+   },
+   "at": "2026-12-23T08:21:27.107Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T08:21:27.108Z",
+   "at": "2026-12-23T08:21:41.835Z",
+   "result": {
+    "descriptionChars": 1660,
+    "chapters": 8,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 13
   }
  },
  "log": [
@@ -140,7 +163,12 @@
    "at": "2026-12-23T07:33:13.289Z",
    "stage": "approve_draft",
    "note": "every frame sheet checked by Claude, user permission 2026-12-23"
+  },
+  {
+   "at": "2026-12-23T08:21:27.107Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-23T07:33:13.290Z"
+ "updated": "2026-12-23T08:21:41.835Z"
 }

@@ -173,9 +173,10 @@
    "slug": "abandoned-atlas--kayakoy-turkey",
    "channel": "abandoned-atlas",
    "topic": "Kayaköy, Turkey",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
-   "started": "2026-12-22T14:57:21.652Z"
+   "started": "2026-12-22T14:57:21.652Z",
+   "doneAt": "2026-12-23"
   },
   {
    "slug": "keemat-kyun--why-petrol-costs-what-it-costs-in-pakistan",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:20:28.659Z",
+ "updated": "2026-12-23T08:22:10.881Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -666,7 +666,7 @@
    "slug": "abandoned-atlas--kayakoy-turkey",
    "channel": "abandoned-atlas",
    "topic": "Kayaköy, Turkey",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -681,19 +681,19 @@
     "plan": "done",
     "draft": "done",
     "approve_draft": "done",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
    "since": null,
-   "stage": "delivery",
-   "stageStatus": "todo",
-   "who": "auto",
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Kayaköy: Why 500 Stone Houses Were Left Empty",
-   "updated": "2026-12-23T07:33:13.290Z",
+   "updated": "2026-12-23T08:21:41.835Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-abandoned-atlas--kayakoy-turkey/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-abandoned-atlas--kayakoy-turkey/abandoned-atlas--kayakoy-turkey.mp4"
   },
   {
    "slug": "keemat-kyun--why-petrol-costs-what-it-costs-in-pakistan",
