@@ -81,10 +81,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T05:38:35.965Z",
+   "at": "2026-12-23T06:17:25.197Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-giganten--bagger-288/draft-preview.mp4",
+    "realPct": 73,
+    "aiPct": 0,
+    "warnings": 5,
+    "summary": "145 shots · 9.6 min · real 73% · AI 0% · graphics 27% (real ≥ 25% required)"
+   },
+   "seconds": 2328
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-23T06:17:25.198Z"
   },
   "delivery": {
    "status": "todo"
@@ -133,5 +145,5 @@
    "note": "Claude: 145 shots · 9.6 min · real 73% · AI 0% · graphics 27% (real ≥ 25% required) · 5 warnings"
   }
  ],
- "updated": "2026-12-23T05:27:32.654Z"
+ "updated": "2026-12-23T06:17:25.198Z"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:04:50.484Z",
+ "updated": "2026-12-23T06:17:36.222Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -580,20 +580,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-23T06:17:25.198Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Bagger 288: Fünf Tests für einen 13.000-Tonnen-Riesen",
-   "updated": "2026-12-23T05:27:32.654Z",
-   "preview": null,
+   "updated": "2026-12-23T06:17:25.198Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-giganten--bagger-288/draft-preview.mp4",
    "final": null
   },
   {
