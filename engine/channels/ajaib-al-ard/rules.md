@@ -12,7 +12,7 @@ Faceless Arabic channel #43 of the network (wave W2), made with the shared pipel
 ## Format: TOP-5 COUNTDOWN (unique to this channel)
 - desert-gold look; 5 places per video
 - Signature graphics (the pipeline's themed kit): **ladder** (العجائب الخمس), **counter** (رقم).
-- Chapter cards: "رقم I, II …" (box style).
+- Chapter cards: "الفصل 1, 2 …" (not رقم: the countdown counter uses it) (box style).
 - Look: background #1a1206, accent #f2b134 / #1f7a8c; fonts Lalezar (titles), Almarai (text), Nova Mono (numbers). Never another channel's cards, fonts or colours (`channels/STYLES.md`).
 - Voice: ai33 **Adil - Deep & Calm Arabic** (speed 1); voiceover only, no AI avatar or presenter.
 - Length: **12–16 min**, script **1,656–2,448 words**, 12–20 scenes, a cut every 5–7 s.
