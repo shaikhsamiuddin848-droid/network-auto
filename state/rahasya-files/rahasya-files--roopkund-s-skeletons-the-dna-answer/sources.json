@@ -50,5 +50,40 @@
   "title": "VIAF",
   "url": "https://viaf.org/viaf/315170724",
   "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Harney et al. 2019, full text (Nature Communications)",
+  "url": "https://www.nature.com/articles/s41467-019-11357-9",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Harney et al. 2019, Supplementary Information (Note 2: physical anthropology, Walimbe)",
+  "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-019-11357-9/MediaObjects/41467_2019_11357_MOESM1_ESM.pdf",
+  "file": "web-9.md"
+ },
+ {
+  "id": "S10",
+  "kind": "web",
+  "title": "Biomolecular analyses of Roopkund skeletons show Mediterranean migrants (Max Planck, 2019)",
+  "url": "https://www.shh.mpg.de/1438702/roopkund-lake-nayak",
+  "file": "web-10.md"
+ },
+ {
+  "id": "S11",
+  "kind": "web",
+  "title": "DNA study deepens mystery of lake full of skeletons (National Geographic, 2019)",
+  "url": "https://www.nationalgeographic.com/culture/article/dna-study-deepens-mystery-lake-skeletons-roopkund",
+  "file": "web-11.md"
+ },
+ {
+  "id": "S12",
+  "kind": "web",
+  "title": "The Skeletons at the Lake (The New Yorker, 2020)",
+  "url": "https://www.newyorker.com/magazine/2020/12/14/the-skeletons-at-the-lake",
+  "file": "web-12.md"
  }
 ]

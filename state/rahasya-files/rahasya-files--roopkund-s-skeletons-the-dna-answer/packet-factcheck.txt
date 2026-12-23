@@ -1066,3 +1066,321 @@ VIAF Cluster in XML RDF record
 [Send us a comment.](mailto:bibchange@oclc.org?subject=VIAF%20feedback)[About VIAF](https://www.oclc.org/viaf)[About the dataset](https://viaf.org/en/viaf/data)
 Last updated: 2024-09-04
 
+
+### SOURCE S8: Harney et al. 2019, full text (Nature Communications)
+https://www.nature.com/articles/s41467-019-11357-9
+
+Harney et al. 2019, full text (Nature Communications)
+https://www.nature.com/articles/s41467-019-11357-9
+
+id="Abs1-section">Abstract
+Situated at over 5,000 meters above sea level in the Himalayan Mountains, Roopkund Lake is home to the scattered skeletal remains of several hundred individuals of unknown origin. We report genome-wide ancient DNA for 38 skeletons from Roopkund Lake, and find that they cluster into three distinct groups. A group of 23 individuals have ancestry that falls within the range of variation of present-day South Asians. A further 14 have ancestry typical of the eastern Mediterranean. We also identify one individual with Southeast Asian-related ancestry. Radiocarbon dating indicates that these remains were not deposited simultaneously. Instead, all of the individuals with South Asian-related ancestry date to ~800 CE (but with evidence of being deposited in more than one event), while all other individuals date to ~1800 CE. These differences are also reflected in stable isotope measurements, which reveal a distinct dietary profile for the two main groups.
+Similar content being viewed by others
+100 ancient genomes show repeated population turnovers in Neolithic Denmark
+Article
+Open access
+10 January 2024
+Uniparental analysis of Deep Maniot Greeks reveals genetic continuity from the pre-Medieval era
+Article
+Open access
+04 February 2026
+The selection landscape and genetic legacy of ancient Eurasians
+Article
+Open access
+10 January 2024
+Explore related subjects
+Discover the latest articles and news in related subjects.
+Archaeology
+Genetic variation
+Population Genomics and Ancient DNA Analysis
+Introduction
+Nestled deep in the Himalayan mountains at 5029 m above sea level, Roopkund Lake is a small body of water (~40 m in diameter) that is colloquially referred to as Skeleton Lake due to the remains of several hundred ancient humans scattered around its shores (Fig. 1). Little is known about the origin of these skeletons, as they have never been subjected to systematic anthropological or archaeological scrutiny, in part due to the disturbed nature of the site, which is frequently affected by rockslides, and which is often visited by local pilgrims and hikers who have manipulated the skeletons and removed many of the artifacts. There have been multiple proposals to explain the origins of these skeletons. Local folklore describes a pilgrimage to the nearby shrine of the mountain goddess, Nanda Devi, undertaken by a king and queen and their many attendants, who—due to their inappropriate, celebratory behavior—were struck down by the wrath of Nanda Devi. It has also been suggested that these are the remains of an army or group of merchants who were caught in a storm. Finally, it has been suggested that they were the victims of an epidemic.
+Fig. 1Full size imageContext of Roopkund Lake. a Map showing the location of Roopkund Lake. The approximate route of the Nanda Devi Raj Jat pilgrimage relative to Roopkund Lake is shown in the inset. b Image of disarticulated skeletal elements scattered around the Roopkund Lake site. Photo by Himadri Sinha Roy. c Image of Roopkund Lake and surrounding mountains. Photo by Atish Waghwase
+To shed light on the origin of the skeletons of Roopkund, we analyzed their remains using a series of bioarcheological analyses, including ancient DNA, stable isotope dietary reconstruction, radiocarbon dating, and osteological analysis. We find that the Roopkund skeletons belong to three genetically distinct groups that were deposited during multiple events, separated in time by approximately 1000 years. These findings refute previous suggestions that the skeletons of Roopkund Lake were deposited in a single catastrophic event.
+Results
+Bioarcheological analysis of the Roopkund skeletons
+We obtained genome-wide data from 38 individuals by extracting DNA from powder drilled from long bones, producing next-generation sequencing libraries, and enriching them for approximately 1.2 million single nucleotide polymorphisms (SNPs) from across the genome, obtaining an average coverage of 0.51 × at targeted positions (Table 1, Supplementary Data 1). We also obtained PCR-based mitochondrial haplogroup determinations for 71 individuals (35 of these were ones for whom we also obtained genome-wide data that confirmed the PCR-based determinations) (Table 2, Supplementary Note 1). We generated stable isotope measurements (δC and δN) from 45 individuals, including 37 for whom we obtained genome-wide genetic data, and we obtained direct radiocarbon dates for 37 individuals for whom we also had both genetic and isotope data (Table 1).
+Table 1 Information on 38 individuals with genome-wide dataFull size tableTable 2 Mitochondrial DNA haplogroup determination for 71 individualsFull size tableIn this study, we also present an osteological assessment of health and stature performed on a different set of bones from Roopkund; this report was drafted well before genetic results from Roopkund were available but was never formally published (an edited version of the original report is presented here as Supplementary Note 2). The analysis suggests that the Roopkund individuals were broadly healthy, but also identifies three individuals with unhealed compression fractures; the report hypothesizes that these injuries could have transpired during a violent hailstorm of the type that sometimes occurs in the vicinity of Roopkund Lake, while also recognizing that other scenarios are plausible. The report also identifies the presence of both very robust and tall individuals (outside the range of almost all South Asians), and more gracile individuals, and hypothesizes based on this the presence of at least two distinct groups of individuals, consistent with our genetic findings (Supplementary Note 2).
+Our analysis of the genome-wide data from 38 Roopkund individuals shows that they include both genetic males (n = 23) and females (n = 15)—consistent with the physical anthropology evidence for the presence of both males and females (Supplementary Note 2). The relatively similar proportions of males and females is difficult to reconcile with the suggestion that these individuals might have been part of a military expedition. We detected no relative pairs (3rd degree or closer) among the sequenced individuals, providing evidence against the idea that the Roopkund skeletons might represent the remains of groups of families. We also found no evidence that the individuals were infected with bacterial pathogens, providing no support for the suggestion that these individuals died in an epidemic, although we caution that failure to find evidence for pathogen DNA in long bone powder may simply reflect the fact that it was present at too low a concentration to detect (Supplementary Note 3).
+Roopkund skeletons form three genetically distinct groups
+We explored the genetic diversity of the 38 Roopkund individuals using a previously established Principal Component Analysis (PCA) that is effective at visualizing genetic variation of diverse present-day people from South Asia (a term we use to refer to the territories of the present day countries of India, Pakistan, Nepal, Bhutan, Bangladesh, and Bhutan) relative to West Eurasian-related groups (a term we use to refer to the cluster of ancestry types common in Europe, the Near East, and Iran) and East Asian-related groups (a term we apply to the cluster of ancestry types common in East Asia including China, Japan, Southeast Asia, and western Indonesia). We find that the Roopkund individuals cluster into three distinct groups, which we will henceforth refer to as Roopkund_A, Roopkund_B, and Roopkund_C (Fig. 2a). Individuals in Roopkund_A (n = 23) fall along a genetic gradient that includes most present-day South Asians. However, they do not fall in a tight cluster along this gradient, suggesting that they do not comprise a single endogamous group, and instead derive from a diversity of groups. Individuals belonging to the Roopkund_B cluster (n = 14) do not fall along this gradient, and instead fall near present-day West Eurasians, suggesting that Roopkund_B individuals possess West Eurasian-related ancestry. A single individual, Roopkund_C, falls far from all other Roopkund individuals in the PCA, between the Onge (Andaman Islands) and Han Chinese, suggesting East Asian-related ancestry.
+Fig. 2Full size imageGenetic Structure of the Skeletons of Roopkund Lake. a Principal component analysis (PCA) of 1,453 present day individuals from selected groups throughout mainland South Asia (highlighted in gray). French individuals (representing the location where West Eurasian populations are known to cluster) are shown in purple, Chinese individuals are shown (representing the location where East Asian populations are known to cluster) in orange, and Andamanese individuals are shown in teal; the 38 Roopkund individuals are projected. b PCA of 988 present day West Eurasians with the Roopkund individuals projected. The PCA plot is truncated to remove Sardinians and southern Levantine groups; Present-day Greeks are shown in blue, Cretans in pink, Iranians in green, and all other West Eurasian populations in gray. A gray polygon encloses all the individuals in each Roopkund group with &gt; 100,000 SNPs. c ADMIXTURE analysis of 2344 present-day and 1877 ancient individuals with K = 4 ancestral components. Only a subset of individuals with ancestries relevant to the interpretation of the Roopkund individuals are shown. Consistent with the PCA, Roopkund_A has ancestry most closely matching Indian groups; Roopkund_B has ancestry most closely matching Greek and Cretan groups; and Roopkund_C has ancestry most closely matching Southeast Asian groups. Genetic differentiation (FST) between Roopkund_A (d) and diverse present-day populations, and Roopkund_B (e) and diverse present-day populations. We only plotted present-day populations for which we have latitudes and longitudes; deeper red coloration indicates less differentiation to the Roopkund genetic cluster being analyzed. The plotted data are provided in a Source Data file
+To further understand the West Eurasian-related affinity in the Roopkund_B cluster, we projected all the Roopkund individuals onto a second PCA designed to distinguish between sub-components of West Eurasian-related ancestry (Fig. 2b). Individuals assigned to the Roopkund_A and Roopkund_C groups cluster towards the top right of the PCA plot, close to present-day groups with Iranian ancestry, consistent with where populations with South Asian or East Asian ancestry cluster when projected onto such a plot. Individuals belonging to the Roopkund_B group cluster toward the center of the plot, close to present-day people from mainland Greece and Crete. We observe consistent patterns using the automated clustering software ADMIXTURE (Fig. 2c) and in pairwise FST statistics (Fig. 2d, e, Supplementary Data 2). The visual evidence from the PCA suggests that two individuals from the Roopkund_B group might represent genetic outliers (Fig. 2b). However, symmetry f4-statistics show that the two apparent outliers (one of which has relatively low coverage) are statistically indistinguishable in ancestry from individuals of the main Roopkund_B cluster relative to diverse comparison populations (Supplementary Data 3), and so we lump all the Roopkund_B individuals together in what follows.
+Skeletons at Roopkund Lake were deposited in multiple events
+The discovery of multiple, genetically distinct groups among the skeletons of Roopkund Lake raises the question of whether these individuals died simultaneously or during separate events. We used Accelerator Mass Spectrometry (AMS) radiocarbon dating to determine the age of the remains. We successfully generated radiocarbon dates from all but one of the individuals for which we have genetic data, using the same stocks of bone powder that we used for genetic analysis to ensure that the dates correspond directly to the genetic groupings. We find that the Roopkund_A and Roopkund_B groups are separated in time by ~1000 years, with the calibrated dates for individuals assigned to the Roopkund_A group ranging from the 7th–10th centuries CE, and the calibrated dates for individuals assigned to the Roopkund_B group ranging from the 17th–20th centuries CE (Table 1; Fig. 3a; Supplementary Data 4). The single individual assigned to Roopkund_C also dates to this later period. These results demonstrate that the skeletons of Roopkund Lake perished in at least two separate events. For Roopkund_A, we detect non-overlapping 95% confidence intervals (for example individual I6943 dates to 675–769 CE, while individual I6941 dates to 894–985 CE), suggesting that even these individuals may not have died simultaneously (Fig. 3a). In contrast, the calibrated dates obtained for 13 Roopkund_B individuals and the single Roopkund_C individual all have mutually overlapping 95% confidence intervals.
+Fig. 3Full size imageRadiocarbon and Isotopic Evidence of Distinct Origins of Roopkund Genetic Groups. a We generated 37 accelerator mass spectrometry radiocarbon dates and calibrated them using OxCal v4.3.2. The dating reveals that the individuals were deposited in at least two events ~1000 years apart. In fact, the Roopkund_A individuals (shown in yellow) may have been deposited over an extended period themselves, as the 95% confidence intervals for some of the radiocarbon dates (for example I6943 and I6941) do not overlap. Radiocarbon dates indicate that Roopkund_B (shown in red) and Roopkund_C (shown in white) individuals may have been deposited during a single event. Error bars indicate 95.4% confidence intervals. Calibration curves are shown in Supplementary Fig. 1. b We show normalized δC and δN values for samples with isotopic data: 37 for which genetic data were generated (circles with colors indicating their cluster), and eight for which no genetic data were generated (labeled Roopkund_U). In cases where 
+
+### SOURCE S9: Harney et al. 2019, Supplementary Information (Note 2: physical anthropology, Walimbe)
+https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-019-11357-9/MediaObjects/41467_2019_11357_MOESM1_ESM.pdf
+
+Harney et al. 2019, Supplementary Information (Note 2: physical anthropology, Walimbe)
+https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-019-11357-9/MediaObjects/41467_2019_11357_MOESM1_ESM.pdf
+
+        Supplementary Information
+
+                                          Harney et al.
+          Ancient DNA from the skeletons of Roopkund Lake reveals
+
+                        Mediterranean migrants in South Asia
+Table of Contents
+
+Supplementary Figure 1. Radiocarbon Dating Calibration Curve. ............................................ 2
+Supplementary Note 1- Mitochondrial Haplogroup Determination via Multiplex PCR............. 3
+Supplementary Note 2- Physical Anthropology Assessment of Roopkund Skeletons ............... 5
+Supplementary Note 3- Genetic screening for ancient pathogens ......................................... 13
+Supplementary Note 4- Stable carbon and nitrogen isotope analysis of bone collagen ......... 17
+Supplementary Note 5- Relationship of Roopkund_B to individuals from present-day Crete 19
+Supplementary Note 6- Modeling the ancestry of Roopkund_A and Roopkund_C individuals22
+Supplementary Note 7 - No affinity of Roopkund_A to modern Himalayan groups ............... 25
+Supplementary Note 8- Systematic ancestry differences in Roopkund_A males and females 29
+Supplementary Note 9- Constraints on the origin of Roopkund_B......................................... 33
+References............................................................................................................................ 36
+
+                                                                                                                    1
+Supplementary Figure 1. Radiocarbon Dating Calibration Curve.
+
+We generated 37 accelerator mass spectrometry radiocarbon dates and calibrated them using OxCal v4.3.2.
+Individuals are listed in order of mean calibrated radiocarbon date. Possible dates for each individual are indicated
+by the grey histogram (the higher the height of the histogram, the more likely that the individual dates to this time
+period). Source data are provided as a Source Data file.
+
+                                                                                                                    2
+ 1 Supplementary Note 1- Mitochondrial Haplogroup Determination via
+ 2 Multiplex PCR
+
+ 3
+ 4 We carried out mitochondrial DNA analysis of 76 skeletal samples from Roopkund at the Center
+ 5 for Cellular and Molecular Biology (CCMB) in Hyderabad, India using a multiplex PCR-based
+ 6 method.
+ 7
+ 8 Following the production of bone powder from each of the 76 bone samples (Table 2) using a
+ 9 sterile dentistry drill, we extracted DNA using a modified version of Yang, et al. 2. We dissolved
+10 approximately 100mg of bone powder in 1.5 mL extraction buffer (0.5 M EDTA pH 8.0, 0.5%
+11 SDS, and 500 �g/mL proteinase K) and incubated in a shaking incubator at 37�C overnight. After
+12 spinning down each tube at 4000 rpm for 5 minutes, we discarded the pellet containing the
+13 cellular debris and transferred the supernatant containing the DNA to a 4mL Amicon filter
+14 (Sigma-Aldrich�). We brought the volumes down to 250ul by spinning the samples through the
+15 filters for 2-5 minutes. We transferred the supernatants to a 2mL Eppendorf tube containing 5X
+16 PB binding buffer (Qiagen�). We then transferred the samples to MinElute spin columns
+17 (Qiagen�), spun them at 7000 rpm for 1 minute, and discarded the eluate. We added 710 �L of
+18 PE wash buffer (Qiagen�) to the filter and spun the samples at 10,000rpm for 1 minute. After
+19 discarding the supernatant containing ethanol to wash off the salts, we dry-spun each tube at
+20 14000 rpm for a minute to remove any trace ethanol. We discarded collection tubes and placed
+21 the filters in fresh 1.5mL Eppendorf tubes and added 45�L of EB elution buffer (Qiagen�) to the
+22 center of each filter. We followed this by incubation at 37oC for 15 minutes. After spinning the
+23 tube at 14000 rpm for 1 minute, we added an additional 30�L EB buffer to the same filter (to
+24 recover any leftover bound DNA molecules), incubated for another 10 minutes at 37oC and
+25 spun as above. We discarded the filter and retained the DNA eluate.
+26
+27 We amplified the mtDNA and genotyped it using the Sequenom iPLEX assay via the MassARRAY
+28 system (SEQUENOM, San Diego, CA), which requires a very small amount of input DNA
+29 (picogram scale) and is compatible with degraded, small-sized amplicons. Using this system, we
+
+                                                                                                                            3
+30 designed 4 panels (Supplementary Data 7) of amplification and extension primers, which target
+31 a total of 115 diagnostic mtDNA sites (23, 36, 31 and 25 sites, respectively). We performed
+32 multiplex PCR and genotyping according to the manufacturer's instructions. We report the
+33 genotyping results in Supplementary Data 8 for the 71 samples from which we were able to
+34 successfully extract ancient DNA. Assigned mitochondrial haplogroups are reported in Table 1
+35 and Table 2.
+
+                                                                                                                            4
+36
+
+37 Supplementary Note 2- Physical Anthropology Assessment of Roopkund
+38 Skeletons
+
+39
+40 The following section is an edited version of an unpublished report generated before genetic
+41 data were available by co-author Prof. Subhash Walimbe. The goal of our edits is to synthesize
+42 the anthropological discussions included in that report with the genetic findings. Newly added
+43 statements dealing directly with the genetic results are shown in italics. Some of the content of
+44 the original reports was used as part of the script of a National Geographic television
+45 documentary that was made describing the Roopkund Lake Site, so there are similarities
+46 between parts of the text that follows and that script1.
+47
+48 The high-altitude (5029 meters) lake of Roopkund is situated in the eastern part of Chamoli
+49 District of Uttaranchal State. It nestles in the lap of Trisul (7,122 m), one of the highest peaks in
+50 India. The lake (kund) is also known as `Skeleton Lake' for the puzzling occurrence of several
+51 hundred human skeletons in the lake itself and in the vicinity. The lake remains frozen for
+52 almost 11 months in a year, and when snow melts one can see these human skeletal remains,
+53 sometimes with flesh attached, well preserved in the alpine conditions.
+54
+55 At the time of the physical anthropology assessment and prior to the performance of genetic
+56 analysis, a set of five samples were analyzed by accelerator mass spectrometry (AMS)
+57 radiocarbon dating. Results are shown in Supplementary Table 1, and reveal that at least some
+58 of the samples at Roopkund Lake date to events approximately ~1200 years ago, a result that
+59 we confirmed through radiocarbon dating performed in this study for the 23 individuals from
+60 the Roopkund_A cluster. An additional 14 individuals from the Roopkund_B and Roopkund_C
+61 clusters had much more recent dates of ~200 years ago (see main text). The fact that individuals
+62 from this temporal cluster happened not to be included in the first round of dating explains why
+63 the previous report does not discuss the presence of a later group of individuals.
+64
+
+                                                                                                                            5
+65
+
+66 Supplementary Table 1. Radiocarbon dates obtained prior to the present study
+
+    OxCal ID   Sample ID*   Sample  13C (%)                                         Uncalibrated Date     95.4% calibrated
+                             Type                                                 (years before 1950 CE)       interval
+
+    OxA-12792  Roopkund 11  tooth   -19.4                                         1145�50 BP              727-995 CE
+
+    OxA-12793  Roopkund 13  bone    -17.7                                         1241�27 BP              684-875 CE
+
+    OxA-12794  Roopkund 14  hair    -13.2                                         1200�26 BP              722-892 CE
+
+    OxA-12795  Roopkund 15  tooth   -13                                           1142�27 BP              777-978 CE
+
+    OxA-12796  Roopkund 16  tooth   -9.4                                          1240�28 BP              685-876 CE
+
+67 Note: None of these sample IDs are ones for whom we obtained genetic results.
+
+68
+69 Many proposals have been suggested to explain the presence of skeletons at Roopkund Lake.
+70
+71 One proposal associates the skeletons to King Jasdhaval of Kannauj and his wife as well as their
+72 attendants. The theory is that the troupe perished in a blizzard following a Devi's wrath. This
+73 accident is suggested to have occurred around 1150 CE.
+74
+75 A second theory suggests that the skeletons are the remains of the Dogra General Zorawar
+76 Singh's army from Jammu which tried to invade Tibet in 1841, and which was beaten off and
+77 forced to find its way back home over the Himalayas.
+78
+79 Both these hypotheses are inconsistent with the five radiocarbon dates reported in
+80 Supplementary Table 1, which fall at neither of these times.
+81
+82 Anthropologists have known about the site since the early 1950s, and a few attempts were
+83 made to study these remains. Two expeditions travelled to Roopkund, one led by Prof. D. N.
+84 Mujumdar of Lucknow University, and the other by the Anthropological Survey of India,
+85 Kolkata. Both these teams estimated a population of 600-800 individuals who died at Roopkund
+86 Lake. The samples we studied anthropologically are randomly drawn from the skeletons.
+87
+
+                                                                                                                      6
+ 88 Most individuals are represented in the anthropological analysis by complete neurocranial
+ 89 vaults (skull caps), or fragments thereof. Although preservation of the bones is excellent (there
+ 90 is no weathering), no skull is complete. No significant bones of the facial region were found in
+ 91 articulation with the neurocranial vault (except in one or two cases, where nasal bones are in
+ 92 situ). There were around 20 complete or fragmentary gnathic bones, maxilla or mandible, with
+ 93 some teeth preserved in their sockets.
+ 94
+ 95 A set of 25 complete long bones, 3 broken long bones, and 3 girdle bones were also available
+ 96 for study. No bone of the thoracic cage, except 12 vertebrae and one sacrum, were analyzed.
+ 97
+ 98 Prof. Bhattacharya of Delhi University studied the phenotypic features of the skeletons. In his
+ 99 opinion articulated at the time of the original composition of this anthropological report (and
+100 thus prior to the availability of genetic data), there are two distinct groups of individuals: one
+101 with very robust features, and the other with moderate features. For the `robust' group, the
+102 robusticity is evident in the form of prominently developed features on the cranium, such as a
+103 prominent glabellar region (the central region immediately above the orbits), supra-orbital
+104 ridges, prominent temporal lines, occipital crest (where neck muscles are attached), and large
+105 mastoids. These are all places that provide surfaces for muscle attachment. The long bones,
+106 especially the femora from the Lucknow collection and humeri from the Pune collection, are
+107 extremely robust. On the other hand, there is also a `not so robust' group with less well-
+108 developed features.
+109
+110 Twenty-five complete long bones permit estimation of stature. Four individuals are very tall,
+111 with height in the range 184.41-187.55 cm. It is likely that these are males. Except for three
+112 individuals with statures of 178.16 cm, 181.33 cm, and 179.79 cm, respectively, all other
+113 individuals are below 175 cm in height. The minimum height recorded for the series is 145 cm.
+114 Some of the `short' individuals could be females. Inference of sex is based on robusticity, and
+115 because males tend to be more robust and females, there is some uncertainty in this
+116 classification. Nevertheless, there are at least two cases (in the Lucknow collection) where
+
+                                                                                                                             7
+117 confirmation of sex is based on the morphology of a wide sciatic notch, which unmistakably
+118 indicates female sex. Evidence of several shell bangles both in the Lucknow and Pune collection
+119 can be taken as supplementary pieces of evidence confirming that the Roopkund population
+120 consisted of both males and females. After the compilation of this physical anthropology report,
+121 we confirmed the presence of many females among the Roopkund individuals, with 23 genetic
+122 males and 15 genetic females (see the main text).
+123
+124 Does the differential expression in robusticity fall within the normal range of variation in a
+125 homogeneous population? This question is difficult one to answer. Is either of the sets of
+126 skeletons--the robust or the delicate ones--consistent with being local? Prof. Bhattacharya's
+127 study on morphological assessment of the series is important in this regard, and the following
+128 information may shed some light on these questions.
+129
+130 One of the major works undertaken by the Anthropological Survey of India is the study of
+131 biological variation in Indian populations. Most Indian communities have a stature of around
+132 163-165 cm. There are few communities reported to have a typical stature of more than 170
+133 cm, and they include Gujjar Muslims of Saho-Chamba (Himachal Pradesh) at 174 cm, Burishki-
+134 Hunza of Jammu-Kashmir at 171 cm, Maharatta Coorg of Karnataka at 174 cm, Moplas Sunni
+135 Muslims of Kerala at 176 cm, Jats and Sikhs of Punjab at 172-180 cm, Jats of Meerat at 174-182
+136 cm, and Rajput (
+
+### SOURCE S10: Biomolecular analyses of Roopkund skeletons show Mediterranean migrants (Max Planck, 2019)
+https://www.shh.mpg.de/1438702/roopkund-lake-nayak
+
+Biomolecular analyses of Roopkund skeletons show Mediterranean migrants (Max Planck, 2019)
+https://www.shh.mpg.de/1438702/roopkund-lake-nayak
+
+Biomolecular analyses of Roopkund skeletons show Mediterranean migrants in Indian Himalayas | Max Planck Institute of Geoanthropology
+Biomolecular analyses of Roopkund skeletons show Mediterranean migrants in Indian Himalayas
+Biomolecular Analyses of Roopkund Skeletons Show Mediterranean Migrants in Indian Himalayas
+The lake was thought to be the site of an ancient catastrophic event that left several hundred people dead, but the first ancient whole genome data from India shows that diverse groups of people died at the lake in multiple events approximately 1000 years apart.
+Context of Roopkund Lake. a) Map showing the location of Roopkund Lake. The approximate route of the Nanda Devi Raj Jat pilgrimage relative to Roopkund Lake is shown in the inset. b) Image of disarticulated skeletal elements scattered around the Roopkund Lake site. Photo by Himadri Sinha Roy. c) Image of Roopkund Lake and surrounding mountains. Photo by Atish Waghwase
+Context of Roopkund Lake. a) Map showing the location of Roopkund Lake. The approximate route of the Nanda Devi Raj Jat pilgrimage relative toRoopkund Lake is shown in the inset. b) Image of disarticulated skeletal elements scattered around the Roopkund Lake site. Photo by Himadri Sinha Roy.c) Image of Roopkund Lake and surrounding mountains. Photo by Atish Waghwase
+A large-scale study conducted by an international team of scientists has revealed that the mysterious skeletons of Roopkund Lake – once thought to have died during a single catastrophic event – belong to genetically highly distinct groups that died in multiple periods in at least two episodes separated by one thousand years. The study, published this week in Nature Communications, involved an international team of 28 researchers from institutions in India, the United States and Europe.
+Situated at over 5000 meters above sea-level in the Himalayan Mountains of India, Roopkund Lake has long puzzled researchers due to the presence of skeletal remains from several hundred ancient humans, scattered in and around the lake’s shores, earning it the nickname Skeleton Lake or Mystery Lake. "Roopkund Lake has long been subject to speculation about who these individuals were, what brought them to Roopkund Lake, and how they died," says senior author Niraj Rai, of the Birbal Sahni Institute of Palaeosciences in Lucknow, India, who began working on the Roopkund skeletons when he was a post-doctoral scientist at the CSIR Centre for Cellular and Molecular Biology (CCMB) in Hyderabad, India.
+The current publication, the final product of a more than decade-long study that presents the first whole genome ancient DNA data from India, reveals that the site has an even more complex history than imagined.
+Ayushi Nayak preparing samples for analysis in the Stable Isotope Laboratory at the Max Planck Institute for the Science of Human History. The Photo is a screen grab from the video "Sampling and Pretreatment of Tooth Enamel Carbonate for Stable Carbon and Oxygen Isotope Analysis" which can be found at: www.shh.mpg.de/1032332
+© Ventresca Miller, A., Fernandes, R., Janzen, A., Nayak, A., Swift, J., Zech, J., Boivin, N., Roberts, P. Sampling and Pretreatment of Tooth Enamel Carbonate for Stable Carbon and Oxygen Isotope Analysis. J. Vis. Exp. (138), e58002, doi:10.3791/58002 (2018).
+Ayushi Nayak preparing samples for analysis in the Stable Isotope Laboratory at the Max Planck Institute for the Science of Human History. The Photo is a screen grab from the video "Sampling and Pretreatment of Tooth Enamel Carbonate for Stable Carbon and Oxygen Isotope Analysis" which can be found at: www.shh.mpg.de/1032332
+© Ventresca Miller, A., Fernandes, R., Janzen, A., Nayak, A., Swift, J., Zech, J., Boivin, N., Roberts, P. Sampling and Pretreatment of Tooth Enamel Carbonate for Stable Carbon and Oxygen Isotope Analysis. J. Vis. Exp. (138), e58002, doi:10.3791/58002 (2018).
+Ancient DNA obtained from the skeletons of Roopkund Lake – representing the first ancient DNA ever reported from India – reveals that they derive from at least three distinct genetic groups. "We first became aware of the presence of multiple distinct groups at Roopkund after sequencing the mitochondrial DNA of 72 skeletons. While many of the individuals possessed mitochondrial haplogroups typical of present-day Indian populations, we also identified a large number of individuals with haplogroups that would be more typical of populations from West Eurasia," says co-senior author Kumarasamy Thangaraj of CCMB, who started the project more than a decade ago, in an ancient DNA clean lab that he and then-director of CCMB Lalji Singh (deceased) built to study Roopkund.
+Whole genome sequencing of 38 individuals revealed that there were at least three distinct groups among the Roopkund skeletons. The first group is composed of 23 individuals with ancestries that are related to people from present-day India, who do not appear to belong to a single population, but instead derived from many different groups. Surprisingly, the second largest group is made up of 14 individuals with ancestry that is most closely related to people who live in the eastern Mediterranean, especially present-day Crete and Greece. A third individual has ancestry that is more typical of that found in Southeast Asia. "We were extremely surprised by the genetics of the Roopkund skeletons. The presence of individuals with ancestries typically associated with the eastern Mediterranean suggests that Roopkund Lake was not just a site of local interest, but instead drew visitors from across the globe," says first-author Éadaoin Harney of Harvard University.
+Stable isotope dietary reconstruction of the skeletons also supports the presence of multiple distinct groups. "Individuals belonging to the Indian-related group had highly variable diets, showing reliance on C­3 and C4 derived food sources. These findings are consistent with the genetic evidence that they belonged to a variety of socioeconomic groups in South Asia," says co-senior author Ayushi Nayak of the Max Planck Institute for the Science of Human History.&nbsp; "In contrast, the individuals with eastern Mediterranean-related ancestry appear to have consumed a diet with very little millet."
+Two major groups at Roopkund Lake date to 1000 years apart, with the more recent around 1800 AD
+The findings also revealed a second surprise about the skeletons of Roopkund Lake. Radiocarbon dating indicates that the skeletons were not deposited at the same time, as previously assumed. Instead, the study finds that the two major genetic groups were actually deposited approximately 1000 years apart. First, during the 7th-10th centuries CE, individuals with Indian-related ancestry died at Roopkund, possibly during several distinct events. It was not until sometime during the 17th-20th centuries that the other two groups, likely composed of travelers from the eastern Mediterranean and Southeast Asia arrived at Roopkund Lake. “This finding shows the power of radiocarbon dating, as it had previously been assumed that the skeletons of Roopkund Lake were the result of a single catastrophic event,” says co-senior author Douglas J. Kennett of the University of California, Santa Barbara.
+"It is still not clear what brought these individuals to Roopkund Lake or how they died," says Rai. “We hope that this study represents the first of many analyses of this mysterious site."
+&nbsp;"Through the use of biomolecular analyses, such as ancient DNA, stable isotope dietary reconstruction, and radiocarbon dating, we discovered that the history of Roopkund Lake is more complex than we ever anticipated, and raises the striking question of how migrants from the eastern Mediterranean, who have an ancestry profile that is extremely atypical of the region today, died in this place only a few hundred years ago," concludes co-senior author David Reich of Harvard Medical School. "This study highlights the power of biomolecular tools to provide unexpected insights into our past."
+Harney, É.; Nayak, A.; Patterson, N.; Joglekar, P.; Mushrif-Tripathy, V.; Mallick, S.; Rohland, N.; Sedig, J.; Adamski, N.; Bernardos, R. et al.; Broomandkhoshbacht, N.; Culleton, B. J.; Ferry, M.; Harper, T. K.; Michel, M.; Oppenheimer, J.; Stewardson, K.; Zhang, Z.; Harashawaradhana, D.; Bartwal, M. S.; Kumar, S.; Diyundi, S. C.; Roberts, P.; Boivin, N.; Kennett, D. J.; Thangaraj, K.; Reich, D.; Rai, N.:  Ancient DNA from the skeletons of Roopkund Lake reveals Mediterranean migrants in India. Nature Communications 10 (1), 3670 (2019)
+
+### SOURCE S11: DNA study deepens mystery of lake full of skeletons (National Geographic, 2019)
+https://www.nationalgeographic.com/culture/article/dna-study-deepens-mystery-lake-skeletons-roopkund
+
+DNA study deepens mystery of lake full of skeletons (National Geographic, 2019)
+https://www.nationalgeographic.com/culture/article/dna-study-deepens-mystery-lake-skeletons-roopkund
+
+Hundreds of bodies at Roopkund Lake belonged to pilgrims who perished in a Himalayan storm more than a thousand years ago—or so researchers thought.
+This composite image made of multiple photographs shows Roopkund Lake and the surrounding mountains.Composite image by Atish WaghwaseByKristin RomeyPublished August 20, 2019•5 min read
+Roopkund, a remote lake high in the Indian Himalaya, is home to one of archaeology’s spookiest mysteries: the skeletons of as many as 800 people. The most recent scientific study of those human remains, published in the journal Nature Communications in 2019, attempts to unravel what happened at “Skeleton Lake”—but the results raise more questions than answers.
+In the early 2000s, preliminary DNA studies had suggested that the people who died at Roopkund were of South Asian ancestry, and radiocarbon dates from around the site cluster at 800 A.D., a sign that they all died in a single event.
+The first full genomic analyses from 38 sets of skeletal remains now upends that story. The results reveal that there were 23 people with south Asian ancestry at Roopkund, but they died during one or several events between the 7th and 10th centuries A.D. What’s more, the Roopkund skeletons contain another group of 14 victims who died there a thousand years later—likely in a single event.
+Human bones are scattered across the shores of Roopkund Lake in the Himalayas.Photograph by Himadri Sinha RoyAnd unlike the earlier South Asian skeletons, the later group who arrived at Roopkund around 1800 had a genetic ancestry tied to the Mediterranean—Greece and Crete, to be exact. (An additional individual, who died at the same time as the Mediterranean group, had east Asian ancestry.) None of the tested individuals were related to each other, and additional isotopic studies confirm that the South Asian and Mediterranean groups ate different diets.
+Why was a Mediterranean group at Roopkund, and how did they meet their end? Researchers don’t know and aren’t speculating.
+“We have tried to answer all possible sources of genetic ancestries of [the] Roopkund skeletons but failed to answer why Mediterranean people were traveling to this lake and what they were doing here,” says study co-author Niraj Rai, an archaeogeneticist at the Birbal Sahni Institute of Palaeosciences in Lucknow, India.
+Roopkund’s strangeness unnerves even professionals. In the 1950s, one explorer described the site to an Indian radio station as a “ghastly scene that made us catch our breath.” And for decades, many scholars have tried to figure out who the men and women at Roopkund were and when they died.
+The people’s cause of death has remained elusive. Death by battle is unlikely: The remains belong to both men and women, and no weapons or signs of combat violence have been found. The victims were also healthy when they died, which rules out a mass epidemic.
+But what if a local folk song memorializes how the victims died? The song describes a royal procession during the Raj Jat—a pilgrimage held in the region every 12 years to worship the goddess Nanda Devi—that defiled the holy landscape with dancing girls. In response, an enraged Nanda Devi struck the group down with “iron balls” thrown from the sky.
+The lake is a little more than 100 feet in diameter and is frozen 11 months of the year.Photograph by Pramod JoglekarOver the years, trekkers to Roopkund Lake have gathered bones for display.Photograph by Pramod JoglekarOne tantalizing possibility is that Roopkund victims were pilgrims who died during the Raj Jat after getting caught in a severe hailstorm. Parasols of a type used during the procession were reportedly found among the remains, and some individuals’ skulls bear unhealed fractures, perhaps a sign of large hailstones, the song’s lethal “iron balls.”
+To check this scenario and others, an international team of researchers performed genomic analyses of the Roopkund remains. The team didn’t have expectations for who the people at Roopkund might have been, but signs of Mediterranean ancestry high in the Indian Himalaya came as a surprise.
+“When we actually got the DNA back, it was super clear that some of these were not individuals with typical South Asian ancestry,” says Éadaoin Harney, study co-author and a researcher at Harvard’s department of organismic and evolutionary biology. “Definitely not something we were expecting at all.”
+Did the Mediterranean group come for the Raj Jat pilgrimage and then stay at the lake long enough to meet their ends there? William Sax, head of Heidelberg University’s anthropology department and author of a book on the pilgrimage, says that this type of scenario “wouldn’t make any sense.”
+Sax has made three trips to the lake, most recently in 2004 as part of a National Geographic television show, and says that modern pilgrims pay it little attention.
+“When pilgrims get up to [Roopkund], they're scrambling because they have much farther to go, so they sort of stop and briefly show a bit of respect, if you will—but it's not and never has been terribly important for the pilgrimage itself,” he says. “It's kind of a dark and dirty place where you sort of nod your head and move on.”
+This special offer is only available for the holidays. Subscribe to Nat Geo Digital + Print today!
+Follow usNational Geographic InstagramNational Geographic FacebookNational Geographic TwitterNational Geographic YoutubeNational Geographic LinkedinNational Geographic TiktokNational Geographic RedditUnited States (Change)© 1996–2015 National Geographic Society© 2015–2026 National Geographic Partners, LLC
+
+### SOURCE S12: The Skeletons at the Lake (The New Yorker, 2020)
+https://www.newyorker.com/magazine/2020/12/14/the-skeletons-at-the-lake
+
+The Skeletons at the Lake (The New Yorker, 2020)
+https://www.newyorker.com/magazine/2020/12/14/the-skeletons-at-the-lake
+
+Genetic analysis of human remains found in the Himalayas has raised baffling questions about who these people were and why they were there.By Douglas PrestonDecember 7, 2020Analysis of the human remains found at Roopkund, in the Himalayas, has raised baffling questions about who these people were and why they were there.Illustration by Bianca BagnarelliSave this storySave this storySave this storySave this storyIn the winter of 1942, on the shores of a lake high in the Himalayas, a forest ranger came across hundreds of bones and skulls, some with flesh still on them. When the snow and ice melted that summer, many more were visible through the clear water, lying on the bottom. The lake, a glacial tarn called Roopkund, was more than sixteen thousand feet above sea level, an arduous five-day trek from human habitation, in a mountain cirque surrounded by snowfields and battered by storms. In the midst of the Second World War, British officials in India initially worried that the dead might be the remains of Japanese soldiers attempting a secret invasion. The apparent age of the bones quickly dispelled that idea. But what had happened to all these people? Why were they in the mountains, and when and how had they died?
+In 1956, the Anthropological Survey of India, in Calcutta, sponsored several expeditions to Roopkund to investigate. A snowstorm forced the first expedition to turn back, but two months later another expedition made it and returned to Calcutta with remains for study. Carbon dating, still an unreliable innovation, indicated that the bones were between five hundred and eight hundred years old.
+Indian scientists were intensely interested in the Roopkund mystery. The lake, some thought, was a place where holy men committed ritual suicide. Or maybe the dead were a detachment of soldiers from a thirteenth-century army sent by the Sultan of Delhi in an ill-fated attempt to invade Tibet, or a group of Tibet-bound traders who had lost their way. Perhaps this was hallowed ground, an open-air cemetery, or a place where victims of an epidemic were dumped to prevent contagion.
+People in the villages below Roopkund had their own explanation, passed down in folk songs and stories. The villages are on the route of a pilgrimage to honor Nanda Devi, a manifestation of Parvati, a supreme goddess in Hinduism. The pilgrimage winds up through the foothills of the Trisul massif, where locals believe that the goddess lives with her husband, Shiva. It may be the longest and most dangerous pilgrimage in India, and a particularly perilous section—the Jyumra Gali, or Path of Death—runs along a ridge high above Roopkund. As the villagers tell it, long ago Nanda Devi left her home to visit a distant kingdom, where she was treated discourteously by the king and queen. Nanda Devi cursed the kingdom, unleashing drought and disaster, and infesting the milk and rice with maggots. In order to appease the goddess, the royal couple embarked on a pilgrimage. The king, who liked his entertainments, took along a bevy of dancing courtesans and musicians, in violation of the ascetic traditions of the pilgrimage. Nanda Devi was furious at the display of earthly pleasures, and she shoved the dancing girls down into the underworld. The pits into which they are said to have sunk are still visible high on a mountainside. Then, according to the legend, she sent down a blizzard of hail and a whirlwind, which swept all the pilgrims on the Path of Death into the lake. Their skeletons are a warning to those who would disrespect the goddess.
+This story is retold in “Mountain Goddess,” a 1991 book by the American anthropologist William Sax. Now a professor at Heidelberg University, he stumbled upon a reference to the lake and the bodies as an undergraduate, in the nineteen-seventies, and was fascinated. He and a friend travelled to the hamlet of Wan, the settlement closest to Roopkund, where a local man agreed to guide them up the pilgrim trail to the lake. The trail climbs through deep forests, emerging above the tree line, at eleven and a half thousand feet, into meadows carpeted with wildflowers. To the north is a vast wall of Himalayan peaks, some of the highest in the world. From there, the route follows steep ridgelines and leads past an ancient stone shrine, festooned with bronze bells and tridents and containing a statue of the elephant deity Ganesha. Then, at fifteen thousand feet, it goes over a pass and up a series of switchbacks through scree to Roopkund. The lake, about a hundred and thirty feet across and ten feet deep, is an emerald jewel nestled in a bowl of rock and ice. (In Hindi, roop kund means “beautifully shaped lake.”) Almost as soon as Sax and his companions arrived, they were engulfed by a blizzard and stumbled around the bone-strewn cirque in whiteout conditions, calling for one another and nearly adding their own bodies to the charnel ground.
+Exhausted and feverish, Sax barely made it back to Wan with his companions, and spent ten days recovering in his guide’s stone hut. Yet his passion for the place was undimmed. He went on to write a doctoral thesis about the local traditions surrounding Nanda Devi. In the late eighties, he went on the pilgrimage himself, the only Westerner to have done so at that time, after which he published “Mountain Goddess.” The book describes how the Himalayas, “associated for thousands of years in India’s literatures with famous pilgrimage places and powerful, ascetic renouncers,” became the setting for followers to show devotion to the goddess by “giving suffering” to their bodies.
+In 2005, Sax was featured in a National Geographic documentary about the lake. The Indian media company that made the film assembled a team of archeologists, anthropologists, geneticists, and technicians from research laboratories in India and the U.K. to collect and study the bones. In the decades since Sax first visited, the lake had become a popular destination in the trekking community and the site was being ruined. Bones had been stolen; others had been rearranged in fanciful patterns or piled in cairns. Almost none of the skeletons were intact, and it was impossible to tell which bones belonged together or where they had originally lain. Nature had added to the confusion, churning and fracturing the bones with rock slides and avalanches. But a recent landslide had exposed a cache of fresh bones and artifacts. Under a slab of rock, the team found the remains of a woman, bent double. The body was intact and still had skin and flesh. The scientists removed tissue samples for testing, shot video, and collected bones and artifacts. The team estimated that the area contained the remains of between three hundred and seven hundred people.
+“O.K., now, who ordered the glass half empty, and who ordered the glass half full?”Cartoon by Liana FinckCopy link to cartoonCopy link to cartoonLink copied
+ShopShopThe scientific analysis swiftly discounted most of the prevailing theories. These were not the remains of a lost army: the bones were from men, women, and children. Aside from a single iron spearhead, no weapons were found, and there was no trace of horses. The bones showed no evidence of battle, ritual suicide, murder, or epidemic disease. Nor was Roopkund a cemetery: most of the individuals were healthy and between eighteen and thirty-five years old. Meanwhile, the team’s geographic analysis laid to rest the idea of traders lost in the mountains, establishing that no trade route between India and Tibet had ever existed in the area. Although the Tibetan border is only thirty-five miles north of Roopkund, the mountains form an impassable barrier. Besides, no trade goods or beasts of burden were found with the bodies. Artifacts retrieved included dozens of leather slippers, pieces of parasols made of bamboo and birch bark, and bangles made of seashells and glass. Devotees of Nanda Devi carry parasols and wear bangles on the pilgrimage. The dead, it appeared, were most likely pilgrims.
+DNA analysis showed that all the victims appeared to have a genetic makeup typical of South Asian origin. Bone and tissue samples were sent to Oxford University for carbon dating. The new dates, far more accurate than the 1956 ones, formed a tight cluster in the ninth century. Tom Higham, who performed the analysis, concluded that the victims had perished in a single event and had “died instantaneously within hours of one another.” Meanwhile, a team of bioarcheologists and paleopathologists noted the presence of two distinct groups: there were “rugged, tall” people with long heads and also some “medium height, lightly built, round headed” people, who displayed a curious shallow groove across the vault of the skull. The scientists concluded that the dead represented two populations: a group of tall Brahmans from the plains of India and a company of shorter, local porters, whose skulls were marked by years of carrying heavy loads with a tumpline looped over their heads.
+The investigation also revealed that three or possibly four skulls had compression fractures on the crown that had probably occurred at the time of death. “It is not a weapon injury,” the researchers noted, but came “from a blow from a blunt and round heavy object.” This stretch of the Himalayas is notorious for hailstorms, which destroy crops and damage property. The team concluded that, around the year 800 A.D., a group of pilgrims were caught in a storm on the exposed ridge above Roopkund and were pummelled to death by giant hailstones. Over the years, landslides and avalanches had rolled the bodies down the steep slope into the lake and the surrounding area. Not only did the mystery of Roopkund appear to be solved; it also seemed that the local tales of Nanda Devi’s wrath had originated in an actual event.
+Last year, however, Nature Communications published the baffling results of a new study conducted by sixteen research institutions across three continents. Genetic analysis and new carbon dating revealed that a significant proportion of the Roopkund remains belonged to people from somewhere in the eastern Mediterranean, most likely near Crete, and that they had perished at the lake only a couple of centuries ago.
+India is an ideal country for studying human genetics, ancient and modern. There are fewer cultural barriers to handling human biological materials than in many parts of the world, and Indian scientists have eagerly pursued research into the peopling of the subcontinent. Genetici
