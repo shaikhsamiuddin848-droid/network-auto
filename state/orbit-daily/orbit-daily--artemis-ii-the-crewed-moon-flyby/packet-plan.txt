@@ -1,0 +1,331 @@
+You are the picture editor for the faceless YouTube channel ORBIT DAILY (English, engine E8 Fast-News). Video: "Artemis II: 252,756 Miles From Earth, and What Is Next".
+I am attaching 7 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "NEWS DESK": 3 numbered stories; launch board; next-launch countdown
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): counter (T-MINUS), checklist (LAUNCH BOARD).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 30% of the running time must be REAL material (cNNN). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 4–6 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: motherlode, bossaantigua, 8bitdungeonlevel, onholdforyou.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | NASA Apollo 17 Lunar Roving Vehicle.jpg | Apollo 17 mission, 12 December 1972. Astronaut Eugene A. Cernan, commander, makes a short checkout of the Lunar Roving V | 12 Decembe | scene 10
+c002 | real | The Earth seen from Apollo 17.jpg | "The Blue Marble" is a famous photograph of the Earth taken on December 7, 1972, by the crew of the Apollo 17 spacecraft | 7 December | scene 4
+c003 | real | James Webb Space Telescope Mirror37.jpg | Caption: During cryogenic testing, the mirrors will be subjected to temperatures dipping to 24 Kelvins, permitting engin | 2010-07-13 | scene 8
+c004 | real | Artemis 2 Crew Portrait.jpg | LOCATION: Bldg. 8, Room 183 - Photo Studio. SUBJECT: Official crew portrait for Artemis II, clockwise from left: NASA As | Taken on 2 | scene 1
+c005 | real | Earth From the Perspective of Artemis II.jpg | A view of Earth taken by NASA astronaut and Artemis II Commander Reid Wiseman from of the Orion spacecraft's window afte | Taken on 3 | scene 3
+c006 | real | Earthset (art002e009288).jpg | art002e009288 (April 6, 2026) – Earthset captured through the Orion spacecraft window at 6:41 p.m. EDT, April 6, 2026, d | Taken on 6 | scene 3
+c007 | real | Solar eclipse taken from Artemis II - April 2026.jpg | art002e009301 (April 6, 2026) – Captured by the Artemis II crew during their lunar flyby on April 6, 2026, this image sh | Taken on 6 | scene 1
+c008 | real | Artemis II on Launch Pad 39B (KSC-01282026-Artemis II Moon Shots-10).jpg | A side view shows the SLS (Space Launch System) Launch Vehicle Stage Adapter, Orion Stage Adapter, Orion spacecraft, and | Taken on 2 | scene 1
+c009 | real | A New View of the Moon.jpg | art002e009287 (April 6, 2026) – Earth sets at 6:41 p.m. EDT, April 6, 2026, over the Moon’s curved limb in this photo ca | Taken on 6 | scene 1
+c010 | real | Artemis II Launch (KSC-04012026-Artemis II Launch-6).jpg | Four astronauts aboard NASA’s Orion spacecraft atop the SLS (Space Launch System) rocket launch on the agency’s Artemis  | Taken on 1 | scene 2
+c011 | real | NASA’s Artemis II Rocket Arrives at Launch Pad 39B (55159003647).jpg | At 11:21 a.m. EDT on Friday, March 20, NASA’s Artemis II SLS (Space Launch System) rocket and Orion spacecraft arrived a | Taken on 2 | scene 2
+c012 | real | European Service Module 2 Ready to Ship (jsc2022e046194).jpg | In Bremen, Germany the Airbus Space team prepares the Orion European Service Module-2 for shipment to Kennedy Space Cent | Taken on 7 | scene 3
+c013 | real | Artemis II Visualization LOS Message.png | As Artemis II reaches the far side of the moon, signal has been lost (LOS), and this message is displayed on the visuali | 2026-04-06 | scene 4
+c014 | real | Artemis II Lunar Targeting Plan in Action -- art002e016186.jpg | art002e016186 (April 6, 2026) – CSA (Canadian Space Agency) astronaut and Artemis II Mission Specialist Jeremy Hansen is | Taken on 6 | scene 4
+c015 | real | Far side of the Moon - Lunar phases.png | This image shows the phases of the far side of the Moon. | scene 4
+c016 | real | Artemis II Beginning of Solar Eclipse.png | Beginning of the solar eclipse, as seen during the Artemis II mission. This screenshot was taken on Earth at 00:39:33 UT | 2026-04-06 | scene 5
+c017 | real | NASA’s Inspiration Tour at M&T Bank Stadium (NHQ202609200001).jpg | NASA astronaut and commander of the agency’s Artemis II mission, Reid Wiseman, a Baltimore native, holds Rise, the zero  | Taken on 2 | scene 5
+c018 | real | Artemis II Crew on Capitol Hill (NHQ202605120029).jpg | NASA astronaut Christina Koch, Artemis II mission specialist, is seen as he and fellow crew members NASA astronauts Reid | Taken on 1 | scene 5
+c019 | real | Artemis I Orion heat shield.jpg | After NASA’s Orion spacecraft was recovered at the conclusion of the Artemis I test flight and transported to NASA’s Ken | 2024-12-05 | scene 6
+c020 | real | Arc Jet Testing of Orion Heat Shield Avcoat (jsc2024e078233).jpg | A test block of Avcoat undergoes heat pulse testing inside an arc jet test chamber at NASA’s Ames Research Center in Cal | Taken on 5 | scene 6
+c021 | real | Artemis II Splashdown (KSC-20260410-PH-JMB01 0001).jpg | NASA's Orion spacecraft carrying Artemis II Commander Reid Wiseman, Pilot Victor Glover, and Mission Specialist Christin | Taken on 1 | scene 7
+c022 | real | Defining moment in human spaceflight and joint maritime operations aboard USS Jo | The Artemis II Orion capsule splashes down in the Pacific Ocean, April 10, 2026, as seen from amphibious transport dock  | Taken on 1 | scene 7
+c023 | real | JB5 0814.jpg | Date: 04-10-2026 Location: USS John P. Mertha Subject: On April 10, 2026, NASA Artemis II crew members Commander Reid Wi | Taken on 1 | scene 7
+c024 | real | AEDC conducts tests for Orion ahead of Artemis launch (7400163).jpg | An Orion Crew Exploration Vehicle heat shield material sample undergoes preproduction aerothermal testing in the Arnold  | Taken on 2 | scene 8
+c025 | real | Jsc2026e419984 (Sept 29, 2026) --- Members of the Artemis III science training t | jsc2026e419984 (Sept. 29, 2026) --- Members of the Artemis III science training team discuss the Crew Targeting Plan (CT | Taken on 2 | scene 9
+c026 | real | Artemis III Orion pressure vessel delivered to KSC (MAF 20211013 ArtemisIII Orio | Technician’s at NASA’s Michoud Assembly Facility in New Orleans prepared the newly-welded Artemis III mission Orion pres | Taken on 1 | scene 9
+c027 | real | Blue Moon Mark 1 testing.jpg | Environmental testing of Blue Origin’s Blue Moon Mark 1 (MK1) lunar lander has been completed inside Thermal Vacuum Cham | 2026-05-01 | scene 9
+c028 | real | Artemis Acceleration (Artemis IV SpaceX Concept of Operations).jpg | This graphic shows the concept of operations for an Artemis IV mission with SpaceX’s Starship lander | 2026-10-14 | scene 10
+c029 | real | Artemis III SLS Core Stage Integration (KSC-20261026-PH-FMX01 0032).jpg | Artemis III SLS Core Stage Integration | Taken on 2 | scene 10
+c030 | real | Lunar-south-pole--with-malapert-a-crater.jpg | Map of the lunar South Pole highlighting the Malapert-A crater. Arrow to Malapert crater added by self. Image of moon fr | 2024-02-14 | scene 10
+c031 | real | SLS Booster Segments for Artemis III head to Kennedy (NG 06022026 Artemis III Bo | These images capture the final booster motor segments for NASA’s Artemis III mission departing Northrop Grumman’s Railya | Taken on 2 | scene 11
+c032 | real | STS-79 rollout.jpg | The Space Shuttle Atlantis begins the slow journey to Launch Pad 39A from the Vehicle Assembly Building (VAB) in prepara | Taken on 2 | scene 11
+c033 | real | STS-125 and STS-400 on Launch Pads.jpg | With a rainbow serving as a backdrop in the sky, space shuttle Atlantis (foreground) sits on Launch Pad A and Endeavour  | Taken on 2 | scene 11
+c034 | real | NASA Crawler Transporter 2 on the crawlerway.jpg | NASA's upgraded crawler-transporter 2 (CT-2), carrying mobile launcher platform 1, moves slowly along the crawlerway at  | 2017-03-22 | scene 11
+c035 | real | The Edge of Two Worlds (art002e009285).jpg | art002e009285 (April 6, 2026) – Our planet draws closer to passing behind the Moon in this image captured by the Artemis | Taken on 6 | scene 1
+c036 | real | Artemis II at Launch Pad 39B (KSC-01282026-Artemis II Moon Shots-12).jpg | Lights illuminate NASA’s Artemis II SLS (Space Launch System) rocket and Orion spacecraft at Launch Complex 39B at NASA’ | Taken on 2 | scene 1
+c037 | real | Artemis II Launch (KSC-04012026-Artemis II Launch-3).jpg | Four astronauts aboard NASA’s Orion spacecraft atop the SLS (Space Launch System) rocket launch on the agency’s Artemis  | Taken on 1 | scene 2
+c038 | real | The Day the Earth Smiled - PIA17172.jpg | On July 19, 2013, in an event celebrated the world over, NASA's Cassini spacecraft slipped into Saturn's shadow and turn | 2013-11-12 | scene 4
+c039 | real | Jeanette Scissum at Marshall Space Flight Center.jpg | Jeanette Scissum at her desk at Marshall Space Flight Center | Between 19 | scene 8
+c040 | real | Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2 | "Tracy's Rock" (Split Rock), part of station 6 panorama by Apollo 17 commander Eugene A. Cernan on December 13, 1972 dur | 1972-12-13 | scene 10
+c041 | real | Sun sets on Full Artemis II Stack at Launch Pad 39B (Artemis II at the pad sunse | The sun sets on NASA’s Space Launch System (SLS) rocket and Orion spacecraft as they stand fully assembled atop the mobi | Taken on 2 | scene 2
+c042 | real | Artemis II crew (1286153850870).png | Artemis II crew.png | Taken on 4 | scene 2
+c043 | real | Integrity and ESM of Artemis II.jpg | NASA’s Orion spacecraft is pictured here from one of the cameras mounted on its solar array wings. At the time this phot | 2026-04-07 | scene 3
+c044 | real | European Service Module 2 Ready to Ship (jsc2022e046187).jpg | In Bremen, Germany the Airbus Space team prepares the Orion European Service Module-2 for shipment to Kennedy Space Cent | Taken on 7 | scene 3
+c045 | real | Artemis II Captures Dark Side of the Earth.jpg | A view of a backlit or “New” Earth taken by NASA astronaut and Artemis II Commander Reid Wiseman from one of the Orion s | Taken on 3 | scene 3
+c046 | real | Art002e012228 (April 6, 2026) – The Artemis II crew captured this view while obs | art002e012228 (April 6, 2026) – The Artemis II crew captured this view while observing volcanic terrain across the Moon’ | Taken on 6 | scene 4
+c047 | real | Lunar Flyby Observations – NASA astronaut Christina Koch (art002e016172).jpg | art002e016172 (April 6, 2026) – NASA astronaut and Artemis II Mission Specialist Christina Koch pictured here in the Ori | Taken on 6 | scene 4
+c048 | real | Artemis II Preflight (NHQ202601170155).jpg | NASA astronauts Victor Glover, Artemis II pilot, left, Christina Koch, Artemis II mission specialist, Reid Wiseman, Arte | Taken on 1 | scene 5
+c049 | real | Orion Heat Shield Char Loss After Artemis I Mission.png | NASA Office of Inspector General Page 9. Figure 3: Orion Heat Shield Char Loss After Artemis I Mission | 2024-05-01 | scene 6
+c050 | real | Eft-1 avcoat injection.jpg | technician injecting AVCOAT into the heat shield honeycomb | Jul 16, 20 | scene 6
+c051 | real | Port Dawgs support NASA and Lockheed Martin Mission (6945249).jpg | Jack Roberts, NASA Yulista contract loadmaster, watches as the Orion spacecraft heat shield for the NASA's Artemis IV mi | Taken on 1 | scene 8
+c052 | real | Artemis III Crew Announcement (NHQ20260609 admin 0005).jpg | NASA astronaut Andre Douglas, Artemis III mission specialist, is introduced during the Artemis III crew announcement eve | Taken on 9 | scene 9
+c053 | real | Artemis III Orion pressure vessel delivered to KSC (MAF 20211014 ArtemisIII Orio | Technician’s at NASA’s Michoud Assembly Facility in New Orleans prepared the newly-welded Artemis III mission Orion pres | Taken on 1 | scene 9
+c054 | real | Blue Moon Mark 1 (mo8a3794-26).jpg | Blue Origin’s Blue Moon Mark 1 lunar lander | Taken on 1 | scene 9
+c055 | real | Artist’s Concepts Depict SpaceX’s Starship HLS Test Article for NASA’s Artemis I | These artist’s concepts depict NASA’s Orion spacecraft and SpaceX’s Starship human landing system test article during re | 2026-07-16 | scene 9
+c056 | real | Planned Artemis IV Mission Profile (as of March 2024).png | Planned Artemis IV Mission Profile (as of March 2024) | 2024-08-08 | scene 10
+c057 | real | Artemis III SLS Core Stage Integration (KSC-20261026-PH-FMX01 0034).jpg | Artemis III SLS Core Stage Integration | Taken on 2 | scene 10
+c058 | real | The Lunar South Pole (LROC237).tiff | The Lunar South Pole | 27 Septemb | scene 10
+c059 | real | SLS Booster Segments for Artemis III head to Kennedy (NG 06022026 Artemis III Bo | These images capture the final booster motor segments for NASA’s Artemis III mission departing Northrop Grumman’s Railya | Taken on 2 | scene 11
+c060 | real | Vehicle-Assembly-Building-July-6-2005.jpg | NASA's Vehicle Assembly Building as seen on July 6, 2005. | Taken on 6 | scene 11
+c061 | real | STS 114 day before launch.jpg | Space Shuttle Discovery at night before the launch of STS-114 mission. | Taken on 1 | scene 11
+c062 | real | Artemis I First Rollout (NHQ202203180020).jpg | In this black and white infrared image, Crawler-Transporter 2 is seen outside the perimeter fence of Launch Complex 39B  | Taken on 1 | scene 11
+c063 | real | Artemis II lunar science team celebrates lunar flyby -- jsc2026e020764.jpg | Artemis II deputy lunar science lead, Jacob Richardson, left, and Artemis II lunar science team members, Kiarre Dumes, r | Taken on 6 | scene 1
+c064 | real | Artemis II at Launch Pad 39B (KSC-01282026-Artemis II Moon Shots-11).jpg | Lights illuminate NASA’s Artemis II SLS (Space Launch System) rocket and Orion spacecraft at Launch Complex 39B at NASA’ | Taken on 2 | scene 1
+c065 | real | Artemis II Crew at the White House, 2026-08-19.jpg | Artemis II Crew at the White House on August 19th. | Taken on 1 | scene 1
+c066 | real | Artemis II Launch (KSC-04012026-Artemis II Launch-1).jpg | Four astronauts aboard NASA’s Orion spacecraft atop the SLS (Space Launch System) rocket launch on the agency’s Artemis  | Taken on 1 | scene 2
+c067 | real | Sun sets on Full Artemis II Stack at Launch Pad 39B (Artemis II at the pad sunse | The sun sets behind NASA’s Space Launch System (SLS) rocket and Orion spacecraft as they stand fully assembled atop the  | Taken on 2 | scene 2
+c068 | real | Artemis II crew gradient (1286153810070).png | Artemis II crew gradient.png | Taken on 4 | scene 2
+c069 | real | European Service Module 2 Ready to Ship (jsc2022e046196).jpg | In Bremen, Germany the Airbus Space team prepares the Orion European Service Module-2 for shipment to Kennedy Space Cent | Taken on 7 | scene 3
+c070 | real | Artemis II (KSC-01172026-Artemis II Rollout-4).jpg | Lights illuminate NASA’s Artemis II SLS (Space Launch System) rocket and Orion spacecraft at Launch Complex 39B at NASA’ | Taken on 1 | scene 3
+c071 | real | Across the Moon’s Near Side and Far Side -- art002e012216.jpg | art002e012216 (April 6, 2026) – The Artemis II crew captured this view across the transition between the Moon’s near sid | Taken on 6 | scene 4
+c072 | real | Lunar Flyby Observations – NASA astronaut Victor Glover (art002e016204).jpg | art002e016204 (April 6, 2026) – NASA astronaut and Artemis II Pilot Victor Glover pictured here in the Orion spacecraft  | Taken on 6 | scene 4
+c073 | real | James Webb Primary Mirror.jpg | NASA engineer Ernie Wright looks on as the first six flight ready James Webb Space Telescope's primary mirror segments a | Taken on 1 | scene 8
+c074 | real | Apollo 17 Moon Panorama.jpg | Panorama of the moon taken during mission Apollo 17 (Station 1 East). Composed of 24 images: AS17-134-20408 to AS17-134- | 1972 | scene 10
+c075 | real | Apollo 13 Prime Crew.jpg | The actual Apollo 13 lunar landing mission prime crew from left to right are: Commander, James A. Lovell Jr., Command Mo | 10 April 1 | scene 4
+c076 | real | August 2010 CME SDO Multi-Wavelength.jpg | On August 1, 2010, almost the entire Earth-facing side of the sun erupted in a tumult of activity. This image from the S | 2010-08-01 | scene 4
+c077 | real | Solar Eclipse Emergence from Orion (art002e009299).jpg | art002e009299 (April 6, 2026) – Captured from the Orion spacecraft near the end of the Artemis II lunar flyby on April 6 | Taken on 7 | scene 5
+c078 | real | Artemis II Launch Crew Arrival at KSC (KSC-20260327-PH-KLS01 0089).jpg | From left to right, CSA (Canadian Space Agency) Jeremy Hansen and NASA astronaut Christina Koch arrive on Friday, March  | Taken on 2 | scene 5
+c079 | real | Artemis II rollout (NHQ20260117 admin 0006).jpg | NASA astronauts Reid Wiseman, Artemis II commander; Victor Glover, Artemis II pilot; Christina Koch, Artemis II mission  | Taken on 1 | scene 5
+c080 | real | Artemis II Heat Shield Installation (KSC-20230622-PH-CSH01 0012).jpg | Teams install the heat shield on the Artemis II Orion spacecraft inside the high bay of the Neil Armstrong Operations an | Taken on 2 | scene 6
+c081 | real | ARC-2009-ACD09-0083.tif | Pictured is the first Avcoat manufacturing demonstration unit for the Orion crew exploration vehicle. Approimately 30 pe | 2009-05-14 | scene 6
+c082 | real | Artemis II Visualization Mission Completion Message.png | A message shown on the Artemis II visualization (AROW), saying the mission has completed. This was taken at 8:03:16 PM E | 2026-04-10 | scene 6
+c083 | real | The heat shield for the Orion spacecraft.jpg | The heat shield for the Orion spacecraft has been placed on a work stand inside the Operations and Checkout Building hig | 2013-12-28 | scene 8
+c084 | real | Artemis III Crew Announcement (NHQ20260609 admin 0006).jpg | NASA astronaut Frank Rubio, Artemis III mission specialist, is introduced during the Artemis III crew announcement event | Taken on 9 | scene 9
+c085 | real | Artemis III Orion pressure vessel delivered to KSC (MAF 20211013 ArtemisIII Orio | Technician’s at NASA’s Michoud Assembly Facility in New Orleans prepared the newly-welded Artemis III mission Orion pres | Taken on 1 | scene 9
+c086 | real | Artemis Acceleration (Artemis IV Blue Origin Concept of Operations).jpg | This graphic shows the concept of operations for an Artemis IV mission with Blue Origin’s Blue Moon Mark 2 lander | 2026-10-14 | scene 9
+c087 | real | Starship Nosecone for NASA.jpg | Starship Human Lander System (HLS) nosecone prototype, SpaceX Boca Chica, December 2020 | 2020-12-10 | scene 9
+c088 | real | Artemis IV Mission profile as of April 2022.jpg | Artemis IV Mission profile as of April 2022 | 2022-03-30 | scene 10
+c089 | real | Artemis III SLS Core Stage Integration (KSC-20261026-PH-FMX01 0036).jpg | Artemis III SLS Core Stage Integration | Taken on 2 | scene 10
+c090 | real | SLS Booster Segments for Artemis III head to Kennedy (NG 06022026 Artemis III Bo | These images capture the final booster motor segments for NASA’s Artemis III mission departing Northrop Grumman’s Railya | Taken on 2 | scene 11
+c091 | real | A scrub jay perches on a branch near the Vehicle Assembly Building at NASA’s Ken | A scrub jay perches on a branch near the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on June 22, | 16 April 2 | scene 11
+c092 | real | ISS Pass over Launch Complex 39B (NHQ202204080031).jpg | In this 30-second exposure the International Space Station is seen as it passes over NASA’s Space Launch System (SLS) ro | Taken on 8 | scene 11
+c093 | real | KSC-20260117-PH-JBS01 0021 (55046287951).jpg | NASA’s crawler-transporter 2 carrying the agency’s Artemis II SLS (Space Launch System) rocket and Orion spacecraft, sec | Taken on 1 | scene 11
+c094 | real | Artemis II deputy lunar science lead, Marie Henderson -- jsc2026e020759.jpg | Artemis II deputy lunar science lead, Marie Henderson, reacts to the astronauts' verbal observations of the Moon during  | Taken on 6 | scene 1
+c095 | real | NASA’s Orion spacecraft - Artemis II - By Avi Solomon.png | NASA’s Orion spacecraft captures the Moon and the Earth in one frame during the Artemis II crew’s deep space journey at  | 2026-04-06 | scene 1
+c096 | real | Artemis II Crew at NASA Marshall.jpg | The crew of NASA’s Artemis II mission – NASA astronauts Christina Koch, Victor Glover, and Reid Wiseman and CSA (Canadia | 9 Septembe | scene 1
+c097 | real | Artemis II Launch (KSC-04012026-Artemis II Launch-4).jpg | Four astronauts aboard NASA’s Orion spacecraft atop the SLS (Space Launch System) rocket launch on the agency’s Artemis  | Taken on 1 | scene 2
+c098 | real | Sun sets on Full Artemis II Stack at Launch Pad 39B (Artemis II at the pad sunse | The sun sets behind NASA’s Space Launch System (SLS) rocket and Orion spacecraft as they stand fully assembled atop the  | Taken on 2 | scene 2
+c099 | real | Artemis II Preflight (NHQ202603300017).jpg | NASA astronauts Reid Wiseman, Artemis II commander, left, Victor Glover, Artemis II pilot, Christina Koch, Artemis II mi | Taken on 3 | scene 2
+c100 | real | Earth From the Perspective of Artemis II (upside down).jpg | A view of Earth taken by NASA astronaut and Artemis II Commander Reid Wiseman from of the Orion spacecraft's window afte | Taken on 3 | scene 3
+c101 | real | European Service Module 2 Ready to Ship (jsc2022e046182).jpg | In Bremen, Germany the Airbus Space team prepares the Orion European Service Module-2 for shipment to Kennedy Space Cent | Taken on 7 | scene 3
+c102 | real | Artemis II Looking Back at Earth (art002e000191).jpg | art002e000191 (April 3, 2026) - A view of Earth taken by NASA astronaut and Artemis II commander Reid Wiseman from one o | Taken on 2 | scene 3
+c103 | real | Over the Moon, Bea (art002e012632).jpg | art002e012632 (April 6, 2026) - The Artemis II crew captures the Moons curved limb during their journey around the far s | Taken on 6 | scene 4
+c104 | real | Lunar Flyby Observations – NASA astronaut Victor Glover (art002e016198).jpg | art002e016198 (April 6, 2026) – NASA astronaut and Artemis II Pilot Victor Glover pictured here in the Orion spacecraft  | Taken on 6 | scene 4
+c105 | real | Apollo 13 - Prime Crew Portrait (S69-62224).jpg | S69-62224 (December 1969) --- The members of the prime crew of the Apollo 13 lunar landing mission (left to right) are a | Taken on 1 | scene 4
+c106 | real | Far side of the moon 4k.png | Far side of the moon | 2025-12-14 | scene 4
+c107 | real | Eclipsed- A View from Orion (art002e009571).jpg | art002e009571 (April 6, 2026) - The Moon, backlit by the Sun during a solar eclipse, is photographed by NASA’s Orion spa | Taken on 7 | scene 5
+c108 | real | Artemis II Crew on Capitol Hill (NHQ202605120062).jpg | NASA astronauts Victor Glover, Artemis II pilot, left, Reid Wiseman, Artemis II commander, second from left, Christina K | Taken on 1 | scene 5
+c109 | real | Artemis II Heat Shield Inspection (KSC-20260430-PH KED01-0629).jpg | Inside the Multi-Payload Processing Facility at NASA’s Kennedy Space Center in Florida, NASA aerospace engineer Benjamin | Taken on 3 | scene 6
+c110 | real | Artemis II Splashdown (KSC-20260410-PH-JNV01 0002).jpg | Parachutes secured to NASA’s Orion spacecraft deploy before splashdown in the Pacific Ocean near San Diego, California,  | Taken on 1 | scene 6
+c111 | real | Iapetus as seen by the Cassini probe - 20071008.jpg | Iapetus as seen by the Cassini probe. Original NASA caption: Cassini captures the first high-resolution glimpse of the b | 2007-10-08 | scene 4
+c112 | real | Orion Heat Shield Transported Aboard Super Guppy Plane.jpg | The heat shield for NASA's Orion spacecraft was loaded onto a Super Guppy plane in Manchester, N.H. on Dec. 4, for trans | Taken on 4 | scene 8
+c113 | real | Maria von Braun 6330121 edited.jpg | This is a portrait of Maria von Braun, wife of the famous Marshall Space Flight Center (MSFC) director Wernher von Braun | 1 March 19 | scene 8
+c114 | real | Artemis III Crew Announcement (NHQ20260609 admin 0008).jpg | NASA astronaut Randy Bresnik, Artemis III commander, is introduced during the Artemis III crew announcement event, Tuesd | Taken on 9 | scene 9
+c115 | real | Artemis III Orion pressure vessel delivered to KSC (MAF 20211013 ArtemisIII Orio | Technician’s at NASA’s Michoud Assembly Facility in New Orleans prepared the newly-welded Artemis III mission Orion pres | Taken on 1 | scene 9
+c116 | real | Administrator Isaacman Meets with Blue Origin (NHQ20260113 admin 0007).jpg | NASA Administrator Jared Isaacman views Blue Origin’s Blue Moon Mark 1 lunar lander, named “Endurance,” Tuesday, Jan. 13 | Taken on 2 | scene 9
+c117 | real | Artemis IV Mission (1083828741619).png | Artemis IV Mission.png | Taken on 7 | scene 10
+c118 | real | NASA Rolls Out Artemis III Moon Rocket Core Stage (SLS 2026 APR20 CS3Rollout BCH | NASA moved the core stage, or the largest section, of the SLS (Space Launch System) rocket that will launch the crewed A | Taken on 2 | scene 10
+c119 | real | Concept for Base at the Lunar South Pole (liveenable-im4-craterlogistics-1).png | Artist’s rendering depicting lunar surface infrastructure supporting future Moon Base operations, including habitats, po | 22 May 202 | scene 10
+c120 | real | Apollo lunar mapping camera.jpg | This is the flight backup for the mapping cameras used on the last three Apollo missions. Mapping the lunar surface was  | 2022-06-19 | scene 10
+c121 | real | SLS Booster Segments for Artemis III head to Kennedy (NG 06022026 Artemis III Bo | These images capture the final booster motor segments for NASA’s Artemis III mission departing Northrop Grumman’s Railya | Taken on 2 | scene 11
+c122 | real | NASA Crawlerway leading to Launch Complex 39B (KSC-98PC-1054).jpg | This aerial view looking northeast shows a new stop (bottom) on the KSC bus tour that allow visitors to view Pad LC-39B  | Taken on 6 | scene 11
+c123 | real | KSC-20260117-PH-KLS01 0015 (55046066484).jpg | NASA’s crawler-transporter 2 carrying the agency’s Artemis II SLS (Space Launch System) rocket and Orion spacecraft, sec | Taken on 1 | scene 11
+c124 | real | Simulated Artemis II Lunar Flyby (SVS5536).jpg | The virtual camera in this visualization follows a possible trajectory for the Orion spacecraft during the Artemis II mi | 15 August  | scene 1
+c125 | real | Artemis II (KSC-01282026-Artemis II Moon Shots-3).jpg | The Moon is seen shining over the SLS (Space Launch System) and Orion spacecraft, atop the mobile launcher on January 28 | Taken on 2 | scene 1
+c126 | real | Artemis II Crew Arrives at KSC Ahead of Launch (KSC-04272026-Artemis II Crew Arr | These images show the moments shortly after the arrival of the Artemis II crew to NASA’s Kennedy Space Center on March 2 | Taken on 2 | scene 1
+c127 | real | Artemis II Launch (KSC-04012026-Artemis II Launch-2).jpg | Four astronauts aboard NASA’s Orion spacecraft atop the SLS (Space Launch System) rocket launch on the agency’s Artemis  | Taken on 1 | scene 2
+c128 | real | Sun sets on Full Artemis II Stack at Launch Pad 39B (Artemis II at the pad sunse | The sun sets behind NASA’s Space Launch System (SLS) rocket and Orion spacecraft as they stand fully assembled atop the  | Taken on 2 | scene 2
+c129 | real | Artemis II Preflight (NHQ202603300010).jpg | NASA astronauts Reid Wiseman, Artemis II commander, left, Victor Glover, Artemis II pilot, Christina Koch, Artemis II mi | Taken on 3 | scene 2
+c130 | real | Orion Capsule Integrity on display on USS John P Murtha (LPD 26) (9620008).jpg | 260413-N-IP019-2220 Vice Adm. Douglas Verissimo, commander, Naval Air Force, U.S. Pacific Fleet, center left, stands in  | Taken on 1 | scene 3
+c131 | real | European Service Module 2 Ready to Ship (jsc2022e046183).jpg | In Bremen, Germany the Airbus Space team prepares the Orion European Service Module-2 for shipment to Kennedy Space Cent | Taken on 7 | scene 3
+c132 | real | Heading Home, NPS Alumni Leading Artemis II Locked In for Return to Earth (96019 | Monterey, Calif. – Earth sets at 6:41 p.m. EDT, April 6, 2026, over the Moon’s curved limb in this photo captured by the | Taken on 6 | scene 4
+c133 | real | Lunar Flyby Observations – CSA astronaut Jeremy Hansen (art002e016171).jpg | art002e016171 (April 6, 2026) – CSA (Canadian Space Agency) astronaut and Artemis II Mission Specialist Jeremy Hansen pi | Taken on 6 | scene 4
+c134 | real | Apollo 13 crew training (S70-24009).jpg | S70-24009 (19 Jan. 1970) --- Astronaut Fred W. Haise Jr., Apollo 13 lunar module pilot, trains for his scheduled April l | Taken on 2 | scene 4
+c135 | real | Eclipse Safety First (art002e009302).jpg | art002e009302 (April 6, 2026) – The Artemis II crew – Mission Specialist Christina Koch (top left), Mission Specialist J | Taken on 6 | scene 5
+c136 | real | Artemis II Crew on Capitol Hill (NHQ202605120055).jpg | NASA astronaut Reid Wiseman, Artemis II commander, second from left, speaks during a reception alongside fellow crew mat | Taken on 1 | scene 5
+c137 | real | Artemis II Heat Shield Installation (KSC-20230622-PH-CSH01 0013).jpg | Teams install the heat shield on the Artemis II Orion spacecraft inside the high bay of the Neil Armstrong Operations an | Taken on 2 | scene 6
+c138 | real | Artemis II Heat Shield.jpg | Inside the Neil Armstrong Operations and Checkout Building high bay at NASA's Kennedy Space Center in Florida, the AVOCA | Taken on 2 | scene 6
+c139 | real | NASA Communications Team Watches Artemis II Splashdown (NHQ20260410 admin 0001). | Members of NASA’s communications team react to the successful splashdown of the Orion spacecraft during the Artemis II m | Taken on 1 | scene 6
+c140 | real | Orion EM-001 Module Separation Bolt Melting and Erosion.png | NASA Office of Inspector General Page 10. Figure 4: Orion Crew Module/Service Module Separation Bolt Melting and Erosion | 2024-05-01 | scene 8
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 51.4s)
+  0.48  Two hundred fifty two thousand seven hundred fifty six miles.
+  4.90  That is how far from Earth four astronauts were on April sixth
+  9.07  twenty twenty six when they swung around the far side of the Moon.
+  13.13  In kilometers, it is a little under four hundred seven thousand.
+  17.29  No human being had ever been that far away.
+  20.25  The mission was called Artemis two, and it was the first time
+  23.85  since nineteen seventy two that anyone had left the neighborhood of Earth.
+  28.32  The splashdown made headlines.
+  31.17  What NASA found afterward got much less attention,
+  35.36  and it matters more for what happens next.
+  38.52  Three stories tonight.
+  40.24  The flight itself.
+  41.92  The heat shield that worried engineers for three years.
+  45.84  And the next rocket on the launchboard,
+  48.16  which is not going where most people think.
+SCENE 02 (chapter card: THE FLIGHT) (length 51.4s)
+  0.58  Story one, the flight.
+  2.90  On April one at six thirty five in the evening, Florida time,
+  7.78  the space launch system rocket lifted off
+  10.82  from pad thirty nine B at the Kennedy Space Center.
+  14.73  It had been a slow road to that moment.
+  17.50  A hydrogen leak during a practice countdown cost the team February,
+  22.34  and a problem with the helium flow cost them March.
+  26.09  On board were three NASA astronauts, Commander Reid Wiseman,
+  31.05  Pilot Victor Glover, and Mission Specialist Christina Koch,
+  35.30  and one Canadian, Jeremy Hansen, on his first trip to space.
+  40.37  Neither the rocket nor the Orion capsule had ever carried people before.
+  45.92  The crew had given their capsule a name.
+  48.56  They called it Integrity.
+SCENE 03 (length 55.2s)
+  0.49  They did not head straight for the Moon.
+  3.30  For about a day, Orion stayed in a very high orbit around Earth,
+  8.57  close enough to come home if something failed.
+  11.69  The crew tested the life support, the water, and the toilet.
+  16.33  Glover flew the capsule by hand for about seventy minutes,
+  20.56  steering around the spent upper stage as if he were about to dock.
+  25.12  Then, on day two,
+  27.04  the main engine fired for five minutes and forty nine seconds,
+  31.11  and they were on their way.
+  32.86  The path they took is called a free return.
+  36.35  The Moon's gravity bends the spacecraft around and sends it back toward Earth,
+  41.58  with no big engine burn needed for the trip home.
+  44.78  Not everything was elegant.
+  46.86  On day three, urine froze in a vent line.
+  50.46  The fix was to turn the spacecraft and let the Sun melt it.
+SCENE 04 (length 53.8s)
+  0.49  April six was the day they had trained for.
+  3.78  Early that afternoon, Florida time,
+  6.73  Orion passed the distance record set by Apollo thirteen in nineteen seventy,
+  12.58  two hundred forty eight thousand six hundred fifty five miles.
+  16.85  That evening, the Moon came between the crew and home,
+  20.58  and the radio went quiet, as planned, for about forty minutes.
+  25.41  During that silence, they came within about four thousand miles of the surface,
+  30.39  roughly sixty five hundred kilometers,
+  33.00  and reached their greatest distance from Earth.
+  35.89  For half a minute,
+  37.28  all four stopped working and shared maple cookies from Canada's food package.
+  42.54  They also proposed names for two small craters.
+  46.06  One was Integrity, the other was Carroll,
+  49.11  for Wisemans wife, who died of cancer in twenty twenty.
+SCENE 05 (length 50s)
+  0.58  Then the sun went out.
+  2.66  From where Orion was,
+  4.50  the moon slid in front of the sun and stayed there for fifty seven minutes.
+  9.81  The crew could see the solar corona, several planets,
+  13.46  and the night side of the moon, faintly lit by light reflected from Earth.
+  18.34  On that dark surface, they saw tiny flashes.
+  21.98  Those were meteoroids, hitting the moon while they watched.
+  25.93  In October, NASA put the science from that day online for anyone to use.
+  31.55  More than eight hundred gigabytes, over eleven thousand images and video,
+  36.44  and eight and a half hours of the astronauts describing what they saw.
+  41.22  According to NASA, it is the first planetary science collection gathered
+  46.19  mainly by people in more than half a century.
+SCENE 06 (chapter card: THE HEAT SHIELD) (length 47.7s)
+  0.59  Story two,
+  1.93  the heat shield.
+  3.54  In twenty twenty two, an empty Orion capsule flew around the Moon and came
+  8.58  home. When engineers looked at the bottom of it, pieces of the
+  12.35  protective material had broken away in ways their models had not predicted.
+  17.14  They traced the problem to hot gas trapped inside the material,
+  20.98  which cracked it from within.
+  22.98  For Artemis two, NASA did not replace the shield.
+  26.74  It changed the path home instead, so that the capsule would spend less
+  30.98  time in the temperature range where the damage had started.
+  34.55  An independent team reviewed the plan.
+  37.22  Some former NASA engineers and astronauts criticized how much of that review was
+  41.88  blacked out in the public version,
+  43.96  and some experts still objected to flying at all.
+SCENE 07 (length 45s)
+  0.48  On April tenth, the crew found out integrity hit the top of the
+  5.15  atmosphere at more than twenty four thousand miles an hour,
+  9.14  almost forty thousand kilometers an hour.
+  12.03  Outside, the temperature passed four thousand degrees Fahrenheit,
+  16.50  about twenty two hundred Celsius.
+  18.99  Inside the cabin, it stayed in the mid seventies.
+  22.79  The capsule came down in the Pacific, southwest of San Diego,
+  27.06  at seven minutes past five in the afternoon local time.
+  31.16  NASA says it landed a little more than half a mile from the predicted point.
+  35.95  Helicopters lifted the astronauts to a Navy ship, and divers went under the
+  40.51  capsule with cameras to take the first look at the shield.
+SCENE 08 (length 45.8s)
+  0.66  Six months later, in October,
+  3.06  NASA published what it had found after the uncrewed flight.
+  7.05  Engineers had counted a hundred and three places where material had been lost after
+  12.01  Artemis two.
+  13.12  They counted nine.
+  15.12  NASA says that cracking and loss were reduced by a factor of ten,
+  19.36  and that the shield behaved the way its calculations said it would.
+  23.55  The work is not finished.
+  26.06  Samples are still being cut from the shield and scanned with X-rays in Alabama.
+  32.05  And this is NASA reviewing its own decision, not an outside verdict.
+  37.25  But the main question,
+  38.84  whether a steeper way home would protect the crew, has an answer.
+  43.32  This time it did.
+SCENE 09 (chapter card: WHAT COMES NEXT) (length 46.7s)
+  0.49  Story, three, what comes next, and here is the part that many people have missed.
+  6.25  Artemis three will not land on the Moon.
+  9.61  That was the plan for years.
+  11.62  In February, NASA changed it.
+  14.36  Artemis three is now a test flight in low Earth orbit,
+  18.10  planned for twenty twenty seven.
+  20.27  Four astronauts, Randy, Bresnik, Luca, Parmitano, Frank, Rubio,
+  25.16  and Andre, Douglas, will ride Orion up and practice docking with test
+  29.86  versions of two different Moon landers.
+  32.42  One is built by Blue Origin, the other by SpaceX.
+  36.10  Think of Apollo nine, which tried out the lunar module close to home before
+  40.58  anybody trusted it at the Moon.
+  42.58  The capsule will carry a heat shield with a changed design.
+SCENE 10 (length 49.6s)
+  0.67  The landing now belongs to Artemis, four.
+  4.02  NASA is aiming for early twenty twenty-eight.
+  7.38  Two astronauts would go down to the surface, while two stay with Orion,
+  12.17  and they would be the first people to walk on the moon since Apollo seventeen
+  16.73  in December nineteen seventy-two.
+  19.05  Which lander they use depends on how the twenty twenty-seven tests go and
+  23.63  on which company is ready.
+  25.68  That is why the April flight matters.
+  28.80  It showed that the rocket, the capsule,
+  31.68  and the heat shield can take people out there and bring them back.
+  36.30  It did not show that anyone can land.
+  39.11  Neither of the new landers has carried people yet.
+  42.31  Schedules in this program have slipped many times,
+  45.43  so treat every date from here on as a target.
+SCENE 11 (chapter card: LAUNCH BOARD) (length 39s)
+  0.48  On the board tonight, one line,
+  3.23  Artemis three,
+  4.90  short stack,
+  6.28  pad thirty nine B.
+  8.50  In December,
+  9.86  NASA said it plans to roll the next rocket to the pad
+  14.10  no earlier than December twenty eighth,
+  16.92  without a capsule on top.
+  19.38  The team will load it with super cold fuel,
+  22.42  count down to about thirty seconds and stop.
+  25.68  New fuel connections are being tested,
+  28.10  because hydrogen leaks have cost this program so much time.
+  31.98  If they hold, the clock for twenty twenty seven starts to look real.
+  36.43  This was orbit daily.
