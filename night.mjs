@@ -65,7 +65,8 @@ if (cmd === "add") {
     const s = slugs.find((s) => !state[s]);
     if (s) {
       try {
-        if (!tries[s] || stage(loadState(s), "voice") !== "done") pull(s); // a retry pulls again too, unless its paid voice is already on this PC
+        let voiced = false; try { voiced = stage(loadState(s), "voice") === "done"; } catch {}
+        if (!voiced) pull(s); // never pull over a paid voice that is only on this PC: the cloud copy is older and would mark it as not voiced
         const st = loadState(s);
         if (stage(st, "factcheck") !== "done") throw new Error("script is not fact-checked");
         if (["plan", "draft"].some((x) => stage(st, x) === "done") || (stage(st, "renders") === "done" && stage(st, "voice") === "done")) { state[s] = "done"; continue; }
