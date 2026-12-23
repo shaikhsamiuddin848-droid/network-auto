@@ -168,6 +168,12 @@ c137 | real | PXL 20231126 132543017 Sultan Shamsuddin Iltutmish Tomb Qutub Mina
 c138 | real | Konkan - Western Ghats - Scenes from India's Konkan Railway 52.JPG | Konkan - Western Ghats - Scenes from India's Konkan Railway | 2012-09-23 | scene 12
 c139 | real | Olympic rings on the Eiffel Tower 2024 (21).jpg | Olympic rings on the Eiffel Tower, Paris 2024 | 2024-07-06 | scene 2
 c140 | real | Qutub Minar or Qutb Minar or Qutab Minar 7.jpg | Qutab Minar is a rising, 73-meter-high victory tower constructed in 1193 by Qutab-ud-din Aibak soon after the destructio | 2021-10-18 | scene 6
+c144 | real | Well pulley-1-post office-yercaud-salem-India.jpg | நீர் சேந்தி. | 1899-11-30 | scene -
+c145 | real | Well pulley-2-post office-yercaud-salem-India.jpg | நீர் சேந்தி. | 1899-11-30 | scene -
+c146 | real | Manja(1).jpg | ਪੰਜਾਬ ਦੇ ਇੱਕ ਘਰ ਦਾ ਸੂਤ ਦਾ ਮੰਜਾ | 2020-09-27 | scene -
+c150 | real | Village Cot.jpg | Village Cot | scene -
+c151 | real | Prime Minister of Bharat, Shri Narendra Damodardas Modi inaugurates Chenab Bridg | PM inaugurates Chenab Bridge and visits Bridge Deck, in Jammu and Kashmir on June 06, 2025. | 2025-06-06 | scene -
+c152 | real | Prime Minister of Bharat, Shri Narendra Damodardas Modi waving the tricolour on  | PM inaugurates Chenab Bridge and visits Bridge Deck, in Jammu and Kashmir on June 06, 2025. | 2025-06-06 | scene -
 
 ========== NARRATION (start time in seconds | sentence) ==========
 SCENE 01 (length 42.4s)
