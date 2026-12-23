@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:22:38.725Z",
+ "updated": "2026-12-23T00:23:42.488Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -512,7 +512,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "todo",
-    "renders": "todo",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -526,7 +526,7 @@
    "who": "auto",
    "error": null,
    "title": "सिल्क्यारा सुरंग: 41 मज़दूर, 17 दिन और एक पाइप",
-   "updated": "2026-12-22T20:03:32.479Z",
+   "updated": "2026-12-23T00:22:36.000Z",
    "preview": null,
    "final": null
   },
@@ -1630,8 +1630,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -1642,13 +1642,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T18:46:50.817Z",
-   "stage": "factcheck",
+   "since": "2026-12-23T00:23:36.578Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T18:46:50.817Z",
+   "title": "Api Biru Kawah Ijen: Seberapa Berbahaya Sebenarnya?",
+   "updated": "2026-12-23T00:23:36.578Z",
    "preview": null,
    "final": null
   },
