@@ -95,8 +95,10 @@
    "seconds": 2256
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-23T01:04:04.676Z"
+   "status": "done",
+   "at": "2026-12-23T02:50:30.436Z",
+   "note": "every frame sheet checked by Claude, user permission 2026-12-23",
+   "error": null
   },
   "delivery": {
    "status": "todo"
@@ -133,7 +135,12 @@
    "at": "2026-12-23T00:13:10.504Z",
    "stage": "plan",
    "note": "Claude: 119 shots · 9.0 min · real 55% · AI 21% · graphics 24% (real ≥ 30% required) · 4 warnings"
+  },
+  {
+   "at": "2026-12-23T02:50:30.436Z",
+   "stage": "approve_draft",
+   "note": "every frame sheet checked by Claude, user permission 2026-12-23"
   }
  ],
- "updated": "2026-12-23T01:04:04.676Z"
+ "updated": "2026-12-23T02:50:30.437Z"
 }

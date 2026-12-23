@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:04:28.190Z",
+ "updated": "2026-12-23T03:04:34.160Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -383,18 +383,18 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
+    "approve_draft": "done",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-23T01:04:04.676Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "delivery",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Who Really Gets Your Movie Ticket Money",
-   "updated": "2026-12-23T01:04:04.676Z",
+   "updated": "2026-12-23T02:50:30.437Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-box-office-brief--how-box-office-money-is-really-split-studio-vs-c/draft-preview.mp4",
    "final": null
   },
