@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:14:24.169Z",
+ "updated": "2026-12-23T08:17:03.372Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -811,19 +811,19 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-23T07:17:27.907Z",
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-23T08:16:52.872Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "کائنات کتنی بڑی ہے؟ اور کیا اس کا کوئی کنارہ ہے؟",
-   "updated": "2026-12-23T07:17:27.908Z",
+   "updated": "2026-12-23T08:16:52.872Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-ilm-ki-duniya--how-big-is-the-universe/draft-preview.mp4",
    "final": null
   },

@@ -81,10 +81,10 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "started": "2026-12-23T05:56:03.079Z",
-   "at": "2026-12-23T07:17:27.907Z",
+   "started": "2026-12-23T07:34:30.699Z",
+   "at": "2026-12-23T08:16:52.871Z",
    "result": {
     "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-ilm-ki-duniya--how-big-is-the-universe/draft-preview.mp4",
     "realPct": 74,
@@ -92,11 +92,11 @@
     "warnings": 1,
     "summary": "142 shots · 12.4 min · real 74% · AI 0% · graphics 26% (real ≥ 33% required)"
    },
-   "seconds": 1968
+   "seconds": 2541
   },
   "approve_draft": {
-   "status": "todo",
-   "at": "2026-12-23T07:17:27.908Z",
+   "status": "waiting",
+   "at": "2026-12-23T08:16:52.872Z",
    "note": "draft sheet checked by Claude: diagrams with English labels replaced by photos"
   },
   "delivery": {
@@ -146,5 +146,5 @@
    "note": "draft sheet checked by Claude: diagrams with English labels replaced by photos"
   }
  ],
- "updated": "2026-12-23T07:17:27.908Z"
+ "updated": "2026-12-23T08:16:52.872Z"
 }
