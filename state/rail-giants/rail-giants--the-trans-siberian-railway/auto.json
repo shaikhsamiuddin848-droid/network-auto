@@ -100,13 +100,36 @@
    "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T08:03:36.379Z",
+   "at": "2026-12-23T08:17:18.555Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51282495647"
+   },
+   "seconds": 821
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/rail-giants--the-trans-siberian-railway.mp4"
+   },
+   "at": "2026-12-23T08:17:18.554Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T08:17:18.556Z",
+   "at": "2026-12-23T08:17:22.920Z",
+   "result": {
+    "descriptionChars": 1502,
+    "chapters": 8,
+    "pinnedComments": 3,
+    "thumbs": 3
+   },
+   "seconds": 3
   }
  },
  "log": [
@@ -149,7 +172,12 @@
    "at": "2026-12-23T07:32:48.664Z",
    "stage": "approve_draft",
    "note": "every frame sheet checked by Claude, user permission 2026-12-23"
+  },
+  {
+   "at": "2026-12-23T08:17:18.554Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-23T07:32:48.665Z"
+ "updated": "2026-12-23T08:17:22.920Z"
 }

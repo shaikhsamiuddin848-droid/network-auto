@@ -297,8 +297,9 @@
    "slug": "rail-giants--the-trans-siberian-railway",
    "channel": "rail-giants",
    "topic": "The Trans-Siberian Railway",
-   "status": "active",
-   "added": "2026-12-22"
+   "status": "done",
+   "added": "2026-12-22",
+   "doneAt": "2026-12-23"
   },
   {
    "slug": "islami-tareekh--arabia-before-islam",

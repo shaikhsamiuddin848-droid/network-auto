@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:17:03.372Z",
+ "updated": "2026-12-23T08:17:43.580Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1194,7 +1194,7 @@
    "slug": "rail-giants--the-trans-siberian-railway",
    "channel": "rail-giants",
    "topic": "The Trans-Siberian Railway",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -1209,19 +1209,19 @@
     "plan": "done",
     "draft": "done",
     "approve_draft": "done",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
    "since": null,
-   "stage": "delivery",
-   "stageStatus": "todo",
-   "who": "auto",
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Trans-Siberian Railway: Riding 5,772 Miles of Track",
-   "updated": "2026-12-23T07:32:48.665Z",
+   "updated": "2026-12-23T08:17:22.920Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-rail-giants--the-trans-siberian-railway/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-rail-giants--the-trans-siberian-railway/rail-giants--the-trans-siberian-railway.mp4"
   },
   {
    "slug": "islami-tareekh--arabia-before-islam",
