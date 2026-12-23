@@ -81,23 +81,23 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "started": "2026-12-22T22:50:29.508Z",
-   "at": "2026-12-22T23:52:12.385Z",
+   "started": "2026-12-23T00:07:18.645Z",
+   "at": "2026-12-23T00:28:19.026Z",
    "result": {
     "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-box-office-desi--gross-vs-net-vs-share-indian-box-office-terms/draft-preview.mp4",
     "realPct": 41,
-    "aiPct": 35,
+    "aiPct": 34,
     "warnings": 0,
-    "summary": "93 shots · 8.1 min · real 41% · AI 35% · graphics 24% (real ≥ 30% required)"
+    "summary": "93 shots · 8.1 min · real 41% · AI 34% · graphics 25% (real ≥ 30% required)"
    },
-   "seconds": 1311,
+   "seconds": 1259,
    "note": "Claude fixed faults seen in the first draft"
   },
   "approve_draft": {
-   "status": "todo",
-   "at": "2026-12-22T23:52:12.387Z",
+   "status": "waiting",
+   "at": "2026-12-23T00:28:19.027Z",
    "note": null
   },
   "delivery": {
@@ -167,5 +167,5 @@
    "note": "Claude fixed faults seen in the first draft"
   }
  ],
- "updated": "2026-12-22T23:52:12.387Z"
+ "updated": "2026-12-23T00:28:19.027Z"
 }

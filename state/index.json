@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:27:40.498Z",
+ "updated": "2026-12-23T00:28:33.941Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -85,19 +85,19 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T23:52:12.385Z",
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-23T00:28:19.027Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "300 रुपये का टिकट: ग्रॉस, नेट और शेयर का पूरा हिसाब",
-   "updated": "2026-12-22T23:52:12.387Z",
+   "updated": "2026-12-23T00:28:19.027Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-box-office-desi--gross-vs-net-vs-share-indian-box-office-terms/draft-preview.mp4",
    "final": null
   },
