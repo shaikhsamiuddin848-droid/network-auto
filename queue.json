@@ -277,8 +277,9 @@
    "slug": "mahayantra--the-chenab-rail-bridge",
    "channel": "mahayantra",
    "topic": "The Chenab rail bridge",
-   "status": "active",
-   "added": "2026-12-22"
+   "status": "done",
+   "added": "2026-12-22",
+   "doneAt": "2026-12-23"
   },
   {
    "slug": "deep-hull--titanic-the-flooding-sequence",

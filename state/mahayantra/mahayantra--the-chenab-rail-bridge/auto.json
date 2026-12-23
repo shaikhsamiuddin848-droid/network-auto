@@ -100,13 +100,36 @@
    "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T08:11:29.930Z",
+   "at": "2026-12-23T08:25:20.120Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51283944888"
+   },
+   "seconds": 829
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/mahayantra--the-chenab-rail-bridge.mp4"
+   },
+   "at": "2026-12-23T08:25:20.119Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T08:25:20.120Z",
+   "at": "2026-12-23T08:25:24.716Z",
+   "result": {
+    "descriptionChars": 1884,
+    "chapters": 7,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 3
   }
  },
  "log": [
@@ -139,7 +162,12 @@
    "at": "2026-12-23T07:32:26.411Z",
    "stage": "approve_draft",
    "note": "every frame sheet checked by Claude, user permission 2026-12-23"
+  },
+  {
+   "at": "2026-12-23T08:25:20.119Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-23T07:32:26.412Z"
+ "updated": "2026-12-23T08:25:24.716Z"
 }

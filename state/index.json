@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:25:15.287Z",
+ "updated": "2026-12-23T08:25:45.558Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1095,7 +1095,7 @@
    "slug": "mahayantra--the-chenab-rail-bridge",
    "channel": "mahayantra",
    "topic": "The Chenab rail bridge",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -1110,19 +1110,19 @@
     "plan": "done",
     "draft": "done",
     "approve_draft": "done",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
    "since": null,
-   "stage": "delivery",
-   "stageStatus": "todo",
-   "who": "auto",
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "चिनाब पुल: एफिल टावर से ऊँचा रेल पुल कैसे बना?",
-   "updated": "2026-12-23T07:32:26.412Z",
+   "updated": "2026-12-23T08:25:24.716Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-mahayantra--the-chenab-rail-bridge/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-mahayantra--the-chenab-rail-bridge/mahayantra--the-chenab-rail-bridge.mp4"
   },
   {
    "slug": "deep-hull--titanic-the-flooding-sequence",
