@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:33:02.568Z",
+ "updated": "2026-12-23T18:47:43.651Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2855,21 +2855,21 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "done",
-    "plan": "done",
+    "renders": "failed",
+    "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
+   "since": "2026-12-23T18:39:20.814Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker makes the AI stills",
    "title": "Why the Tacoma Narrows Bridge Really Collapsed",
-   "updated": "2026-12-23T18:26:14.450Z",
+   "updated": "2026-12-23T18:39:20.818Z",
    "preview": null,
    "final": null
   }

@@ -61,27 +61,31 @@
    "seconds": 901
   },
   "renders": {
-   "status": "done",
-   "error": null,
+   "status": "failed",
+   "error": "KAGGLE login is missing in the cloud: the PC worker makes the AI stills",
    "started": "2026-12-23T18:03:19.609Z",
-   "at": "2026-12-23T18:03:26.850Z",
+   "at": "2026-12-23T18:39:20.814Z",
    "result": {
     "ai": 0,
     "real": 119,
     "sheets": 6,
     "skipped": "no Kaggle login (KAGGLE_USERNAME + KAGGLE_KEY)"
    },
-   "seconds": 6
+   "seconds": 6,
+   "note": "36 AI stills on the PC, the user asked for them; plan and draft are made again after that"
   },
   "plan": {
-   "status": "done",
-   "at": "2026-12-23T18:26:14.450Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 134 shots · 12.1 min · real 87% · AI 0% · graphics 13% (real ≥ 25% required)",
+   "status": "todo",
+   "at": "2026-12-23T18:39:20.817Z",
+   "note": "again, with the AI stills",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "note": "again, with the AI stills",
+   "at": "2026-12-23T18:39:20.818Z"
   },
   "approve_draft": {
    "status": "todo"
@@ -136,7 +140,22 @@
    "at": "2026-12-23T18:26:14.450Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 134 shots · 12.1 min · real 87% · AI 0% · graphics 13% (real ≥ 25% required)"
+  },
+  {
+   "at": "2026-12-23T18:39:20.814Z",
+   "stage": "renders",
+   "note": "36 AI stills on the PC, the user asked for them; plan and draft are made again after that"
+  },
+  {
+   "at": "2026-12-23T18:39:20.817Z",
+   "stage": "plan",
+   "note": "again, with the AI stills"
+  },
+  {
+   "at": "2026-12-23T18:39:20.818Z",
+   "stage": "draft",
+   "note": "again, with the AI stills"
   }
  ],
- "updated": "2026-12-23T18:26:14.450Z"
+ "updated": "2026-12-23T18:39:20.818Z"
 }
