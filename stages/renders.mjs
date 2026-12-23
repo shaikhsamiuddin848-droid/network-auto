@@ -7,6 +7,7 @@ import { writeFileSync, existsSync, mkdirSync, readdirSync, rmSync, readFileSync
 import { spawnSync } from "node:child_process";
 import path from "node:path";
 import { ROOT, chOf, dirOf, readJson, writeJson, logTo, sleep, run, spec } from "../lib.mjs";
+import { cfStills } from "./cf-stills.mjs";
 
 const font = process.platform === "win32" ? "fontfile='C\\:/Windows/Fonts/arialbd.ttf':" : "";
 function kaggleReady() {
@@ -33,6 +34,13 @@ export default async function renders(slug) {
       const got = new Set(readdirSync(aiDir)); todo = todo.filter((r) => !got.has(`${r.name}.png`));
     }
   }
+  // first Cloudflare (seconds, about 60 free a day), Kaggle only for what is left; a few missing ones do not hold a documentary up
+  const promptOf = (r) => `${r.prompt.replace(/\s*\|\s*/g, ", ").replace(/,?\s*no text\.?$/i, "")}${SUFFIX}`;
+  const viaCloudflare = async () => { const m = new Set(await cfStills(dir, todo.map((r) => ({ name: r.name, prompt: promptOf(r) })), log)); todo = todo.filter((r) => !m.has(r.name)); };
+  if (todo.length && process.env.NA_CLOUD !== "1") {
+    await viaCloudflare();
+    if (todo.length && todo.length <= want.length * 0.15 && spec(slug).e.id !== "E5") { log(`· going on without ${todo.length}: ${todo.map((r) => r.name).join(", ")}`); todo = []; }
+  }
   // Kaggle failed twice: a video with real photos goes on without AI stills instead of standing still (a fiction channel cannot)
   const fiction = spec(slug).e.id === "E5", failed = path.join(dir, "work/renders-failed.txt");
   let skipped = null;
@@ -40,7 +48,7 @@ export default async function renders(slug) {
   if (todo.length && !kaggleReady()) { skipped = "no Kaggle login (KAGGLE_USERNAME + KAGGLE_KEY)"; log(`· ${todo.length} AI renders skipped: ${skipped}. The plan uses real photos + graphics only (a fiction channel cannot run without them).`); }
   else if (todo.length) try {
     const pf = path.join(dir, "work/renders.txt"); mkdirSync(path.dirname(pf), { recursive: true });
-    writeFileSync(pf, todo.map((r) => `${r.name} | ${r.prompt.replace(/\s*\|\s*/g, ", ").replace(/,?\s*no text\.?$/i, "")}${SUFFIX}`).join("\n") + "\n");
+    writeFileSync(pf, todo.map((r) => `${r.name} | ${promptOf(r)}`).join("\n") + "\n");
     const ks = `${chOf(slug)}/${slug}`;
     log(`→ ${todo.length} renders on Kaggle (free GPU, ~100 s each + queue)`);
     // Kaggle runs 2 GPU jobs at a time per account: when both are busy, wait for a free one (up to 9 h)
@@ -53,15 +61,17 @@ export default async function renders(slug) {
       log(out.slice(-800)); break;
     }
     const t0 = Date.now();
-    for (;;) {
+    let done = false;
+    for (let i = 1; ; i++) {
       await sleep(120000);
+      if (i % 30 === 0) { await viaCloudflare(); if (!todo.length) { done = true; log("· Cloudflare made the rest, not waiting for Kaggle any more"); break; } } // new free allowance every day at 05:00 PKT
       const st = run("node", ["scripts/kaggle.mjs", "status", ks, "images"], { allowFail: true });
       if (/complete/i.test(st)) break;
       if (/error|cancel|fail/i.test(st)) throw new Error("Kaggle run failed: " + st.trim().slice(-400) + " (log: kaggle.com → Code → your notebooks)");
       if (Date.now() - t0 > 4.5 * 3600e3) throw new Error("Kaggle run still not finished after 4.5 h: press Run again later (it picks the finished run up)");
       log(`· Kaggle: ${st.trim().split("\n").pop().slice(0, 120)} (${Math.round((Date.now() - t0) / 60000)} min)`);
     }
-    log(run("node", ["scripts/kaggle.mjs", "get", ks, "images"]).slice(-400));
+    if (!done) log(run("node", ["scripts/kaggle.mjs", "get", ks, "images"]).slice(-400));
   } catch (e) {
     if (fiction || !existsSync(failed)) { writeFileSync(failed, String(e.message).slice(0, 300)); throw e; }
     skipped = "Kaggle failed twice: " + String(e.message).slice(0, 120); log(`⚠ ${skipped}. The video goes on with real photos + graphics.`);
