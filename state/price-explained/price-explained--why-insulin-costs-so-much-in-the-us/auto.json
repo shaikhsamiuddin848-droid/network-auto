@@ -96,9 +96,10 @@
    "note": "charts-readable-on-light-page"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-23T04:09:48.004Z",
-   "note": null
+   "status": "done",
+   "at": "2026-12-23T04:41:27.657Z",
+   "note": "every frame sheet checked by Claude, user permission 2026-12-23",
+   "error": null
   },
   "delivery": {
    "status": "todo"
@@ -150,7 +151,12 @@
    "at": "2026-12-23T03:20:07.722Z",
    "stage": "draft",
    "note": "charts-readable-on-light-page"
+  },
+  {
+   "at": "2026-12-23T04:41:27.657Z",
+   "stage": "approve_draft",
+   "note": "every frame sheet checked by Claude, user permission 2026-12-23"
   }
  ],
- "updated": "2026-12-23T04:09:48.004Z"
+ "updated": "2026-12-23T04:41:27.661Z"
 }
