@@ -102,13 +102,36 @@
    "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T03:20:22.205Z",
+   "at": "2026-12-23T03:29:16.305Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51236756451"
+   },
+   "seconds": 533
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/box-office-desi--gross-vs-net-vs-share-indian-box-office-terms.mp4"
+   },
+   "at": "2026-12-23T03:29:16.305Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T03:29:16.306Z",
+   "at": "2026-12-23T03:29:31.880Z",
+   "result": {
+    "descriptionChars": 2864,
+    "chapters": 7,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 14
   }
  },
  "log": [
@@ -171,7 +194,12 @@
    "at": "2026-12-23T03:05:03.703Z",
    "stage": "approve_draft",
    "note": "every frame sheet checked by Claude, user permission 2026-12-23"
+  },
+  {
+   "at": "2026-12-23T03:29:16.305Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-23T03:05:03.704Z"
+ "updated": "2026-12-23T03:29:31.880Z"
 }

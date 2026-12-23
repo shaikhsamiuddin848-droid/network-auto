@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:28:28.126Z",
+ "updated": "2026-12-23T03:29:56.727Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -72,7 +72,7 @@
    "slug": "box-office-desi--gross-vs-net-vs-share-indian-box-office-terms",
    "channel": "box-office-desi",
    "topic": "Gross vs net vs share: Indian box office terms",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -87,19 +87,19 @@
     "plan": "done",
     "draft": "done",
     "approve_draft": "done",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
    "since": null,
-   "stage": "delivery",
-   "stageStatus": "todo",
-   "who": "auto",
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "300 रुपये का टिकट: ग्रॉस, नेट और शेयर का पूरा हिसाब",
-   "updated": "2026-12-23T03:05:03.704Z",
+   "updated": "2026-12-23T03:29:31.880Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-box-office-desi--gross-vs-net-vs-share-indian-box-office-terms/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-box-office-desi--gross-vs-net-vs-share-indian-box-office-terms/box-office-desi--gross-vs-net-vs-share-indian-box-office-terms.mp4"
   },
   {
    "slug": "real-story-behind--apollo-13-1995-the-real-1970-rescue",
