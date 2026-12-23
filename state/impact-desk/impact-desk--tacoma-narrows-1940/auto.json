@@ -33,7 +33,7 @@
   },
   "approve_script": {
    "status": "waiting",
-   "at": "2026-12-23T17:05:37.805Z"
+   "at": "2026-12-23T17:07:31.244Z"
   },
   "voice": {
    "status": "todo"
@@ -80,5 +80,5 @@
    "note": "script rewritten and checked against the sources by Claude: 2190 words"
   }
  ],
- "updated": "2026-12-23T17:05:37.806Z"
+ "updated": "2026-12-23T17:07:31.244Z"
 }
