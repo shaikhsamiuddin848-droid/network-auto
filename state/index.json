@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:27:32.576Z",
+ "updated": "2026-12-23T01:29:43.143Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2488,8 +2488,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -2500,13 +2500,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T19:13:49.372Z",
-   "stage": "factcheck",
+   "since": "2026-12-23T01:29:23.570Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T19:13:49.372Z",
+   "title": "Entrada de cine en España: la sala recibe menos de la mitad",
+   "updated": "2026-12-23T01:29:23.570Z",
    "preview": null,
    "final": null
   },
