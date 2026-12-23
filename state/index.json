@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:21:11.863Z",
+ "updated": "2026-12-23T17:05:43.633Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2851,8 +2851,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -2863,13 +2863,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-23T16:21:06.999Z",
-   "stage": "factcheck",
+   "since": "2026-12-23T17:05:37.805Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-23T16:21:06.999Z",
+   "title": "Why the Tacoma Narrows Bridge Really Collapsed",
+   "updated": "2026-12-23T17:05:37.806Z",
    "preview": null,
    "final": null
   }
