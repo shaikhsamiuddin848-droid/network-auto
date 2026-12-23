@@ -80,10 +80,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T06:01:58.539Z",
+   "at": "2026-12-23T06:38:07.737Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-mahayantra--the-chenab-rail-bridge/draft-preview.mp4",
+    "realPct": 68,
+    "aiPct": 0,
+    "warnings": 12,
+    "summary": "141 shots · 10.9 min · real 68% · AI 0% · graphics 32% (real ≥ 25% required)"
+   },
+   "seconds": 2168
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-23T06:38:07.738Z"
   },
   "delivery": {
    "status": "todo"
@@ -122,5 +134,5 @@
    "note": "Claude: 141 shots · 10.9 min · real 68% · AI 0% · graphics 32% (real ≥ 25% required) · 12 warnings"
   }
  ],
- "updated": "2026-12-23T05:49:04.119Z"
+ "updated": "2026-12-23T06:38:07.738Z"
 }
