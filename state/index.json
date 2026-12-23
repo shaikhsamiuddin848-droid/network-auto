@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:17:43.580Z",
+ "updated": "2026-12-23T08:16:43.579Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1696,8 +1696,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -1708,13 +1708,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T18:49:13.516Z",
-   "stage": "factcheck",
+   "since": "2026-12-23T08:16:08.742Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T18:49:13.516Z",
+   "title": "रूपकुंड के कंकाल: DNA ने क्या सुलझाया, क्या नहीं",
+   "updated": "2026-12-23T08:16:08.742Z",
    "preview": null,
    "final": null
   },
