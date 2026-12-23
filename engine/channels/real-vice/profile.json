@@ -1,0 +1,136 @@
+{
+  "id": "real-vice",
+  "displayName": "Real Vice",
+  "generatedBy": "projects/network-auto/old-channels.mjs",
+  "generated": "2026-12-23",
+  "note": "Only for the Start pipeline (slugs <channel>--<topic>). Hand-made videos use profile.json.",
+  "handle": "@RealVice (fallbacks in brand/channel-setup.md)",
+  "made": [
+    "GTA 6: everything to know",
+    "The real Florida behind GTA 6"
+  ],
+  "portfolioNo": 11,
+  "wave": "W0",
+  "engine": "E6 Media-Commentary",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first (English-speaking gamers worldwide second)",
+  "niche": "E0 Already running",
+  "angle": "Everything GTA 6. No leaks or datamined material; rumours are called rumours. AI stills never show a GTA character, a Rockstar design or logo: only generic Florida places, cars and streets",
+  "type": "TREND",
+  "style": "footage",
+  "description": "Completely separate channel from Sketchy Money, Decoded Planet, Impact Desk, Mega Machines and Last Light: own name, look, fonts, voice, music, folders. Never mention or link the other channels.",
+  "minMinutes": 12,
+  "targetMinutes": [
+    12,
+    15
+  ],
+  "script": {
+    "wordsRange": [
+      1844,
+      2555
+    ],
+    "wordsTarget": 2200,
+    "scenes": [
+      10,
+      16
+    ],
+    "renders": [
+      10,
+      25
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "id": "en-US-EricNeural",
+    "name": "en-US-EricNeural",
+    "speed": 1,
+    "rate": "+6%",
+    "wpm": 167,
+    "note": "the channel's own voice from profile.json"
+  },
+  "music": {
+    "folder": "music/real-vice",
+    "dbUnderVoice": -18,
+    "crossfade": 4
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "REAL FLORIDA",
+    "spine": "each part puts one confirmed fact about GTA 6 next to the real Florida, the older games or real-world systems behind it, and ends with what it means when you play",
+    "chapterWord": "DISTRICT",
+    "chapterStyle": "plate",
+    "signature": [
+      {
+        "kind": "versus",
+        "labels": [
+          "GAME",
+          "REAL FLORIDA"
+        ]
+      },
+      {
+        "kind": "checklist",
+        "labels": [
+          "WHAT WE KNOW"
+        ]
+      },
+      {
+        "kind": "stamp",
+        "labels": [
+          "CONFIRMED",
+          "RUMOR"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      3,
+      5
+    ],
+    "realMin": 25,
+    "feel": "each part puts one confirmed fact about GTA 6 next to the real Florida, the older games or real-world systems behind it, and ends with what it means when you play"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Bungee (#fff4e8 with one word in #ff2e88), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/real-vice",
+  "outputDir": "output/real-vice",
+  "publish": {
+    "tags": [
+      "GTA 6",
+      "GTA VI",
+      "Grand Theft Auto 6",
+      "GTA 6 explained",
+      "Real Vice"
+    ],
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#RealVice"
+    ],
+    "footer": "Real Vice: Everything GTA 6. Real Vice is a fan channel, not affiliated with Rockstar Games or Take-Two Interactive.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#140a24",
+      "surface": "#26123f",
+      "text": "#fff4e8",
+      "muted": "#b79fcf",
+      "accent": "#ff2e88",
+      "accent2": "#00e5d4"
+    },
+    "fonts": {
+      "title": "Bungee",
+      "text": "Space Grotesk",
+      "data": "VT323"
+    },
+    "mark": "Real Vice"
+  }
+}

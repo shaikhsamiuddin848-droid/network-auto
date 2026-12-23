@@ -1,0 +1,139 @@
+{
+  "id": "sketchy-money",
+  "displayName": "Sketchy Money",
+  "generatedBy": "projects/network-auto/old-channels.mjs",
+  "generated": "2026-12-23",
+  "note": "Only for the Start pipeline (slugs <channel>--<topic>). Hand-made videos use profile.json.",
+  "handle": null,
+  "made": [
+    "Nvidia after Jensen",
+    "The AI bubble",
+    "Anthropic's IPO",
+    "Banco Master",
+    "Enron"
+  ],
+  "portfolioNo": 10,
+  "wave": "W0",
+  "engine": "E3 Cartoon",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "E0 Already running",
+  "angle": "Cartoon money explainers. Anything unproven is reportedly or allegedly; real people are never drawn",
+  "type": "evergreen",
+  "style": "cartoon",
+  "description": "Money, power and company stories explained simply, in flat doodle-cartoon style (Crayon Capital / Paper Billions genre, our own art and narrator).",
+  "minMinutes": 12,
+  "targetMinutes": [
+    12,
+    16
+  ],
+  "script": {
+    "wordsRange": [
+      1601,
+      2366
+    ],
+    "wordsTarget": 1984,
+    "scenes": [
+      10,
+      16
+    ],
+    "renders": [
+      35,
+      65
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "id": "en-US-ChristopherNeural",
+    "name": "en-US-ChristopherNeural",
+    "speed": 1,
+    "rate": "-4%",
+    "wpm": 145,
+    "note": "the channel's own voice from profile.json"
+  },
+  "music": {
+    "folder": "music/sketchy-money",
+    "dbUnderVoice": -16,
+    "crossfade": 4
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "SKETCHBOOK",
+    "spine": "a money story explained simply with a dry smile: hook, background, the twist, the timeline, why it matters, and at the end what is confirmed and what is not proven",
+    "chapterWord": "PART",
+    "chapterStyle": "tab",
+    "signature": [
+      {
+        "kind": "counter",
+        "labels": [
+          "MONEY"
+        ]
+      },
+      {
+        "kind": "stamp",
+        "labels": [
+          "CONFIRMED",
+          "NOT PROVEN"
+        ]
+      },
+      {
+        "kind": "versus",
+        "labels": [
+          "WHAT THEY SAID",
+          "WHAT HAPPENED"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": ""
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 10,
+    "feel": "a money story explained simply with a dry smile: hook, background, the twist, the timeline, why it matters, and at the end what is confirmed and what is not proven"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Permanent Marker (#231d1a with one word in #e4a92a), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/sketchy-money",
+  "outputDir": "output/sketchy-money",
+  "publish": {
+    "tags": [
+      "sketchy money",
+      "explained simply",
+      "animated explainer",
+      "business explained",
+      "money explained",
+      "finance cartoon"
+    ],
+    "hashtags": [
+      "#SketchyMoney",
+      "#ExplainedSimply"
+    ],
+    "footer": "Sketchy Money: Cartoon money explainers. This is not financial advice; claims that are not proven are marked as reported or alleged.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#f4ecd8",
+      "surface": "#fffaf0",
+      "text": "#231d1a",
+      "muted": "#7a6c5d",
+      "accent": "#e4a92a",
+      "accent2": "#c8102e"
+    },
+    "fonts": {
+      "title": "Permanent Marker",
+      "text": "Patrick Hand",
+      "data": "Special Elite"
+    },
+    "mark": "Sketchy Money"
+  }
+}

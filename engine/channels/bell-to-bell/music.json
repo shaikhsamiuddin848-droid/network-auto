@@ -1,0 +1,54 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. For the Start pipeline; downloaded into music/bell-to-bell/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Hitman",
+   "file": "Hitman.mp3",
+   "slug": "hitman",
+   "feel": "Action, Dark, Driving, Epic, Intense",
+   "length": "00:03:21"
+  },
+  {
+   "role": "lift",
+   "title": "Exit the Premises",
+   "file": "Exit the Premises.mp3",
+   "slug": "exitthepremises",
+   "feel": "Driving, Intense",
+   "length": "00:03:30"
+  },
+  {
+   "role": "tension",
+   "title": "Killers",
+   "file": "Killers.mp3",
+   "slug": "killers",
+   "feel": "Action, Epic, Intense",
+   "length": "00:05:05"
+  },
+  {
+   "role": "low",
+   "title": "Crossing the Chasm",
+   "file": "Crossing the Chasm.mp3",
+   "slug": "crossingthechasm",
+   "feel": "Action, Dark, Driving",
+   "length": "00:03:17"
+  },
+  {
+   "role": "extra",
+   "title": "Five Armies",
+   "file": "Five Armies.mp3",
+   "slug": "fivearmies",
+   "feel": "Action, Aggressive, Dark, Driving, Epic, Intense",
+   "length": "00:02:36"
+  },
+  {
+   "role": "extra",
+   "title": "Movement Proposition",
+   "file": "Movement Proposition.mp3",
+   "slug": "movementproposition",
+   "feel": "Action, Aggressive, Driving, Epic, Grooving, Intense",
+   "length": "00:02:21"
+  }
+ ]
+}

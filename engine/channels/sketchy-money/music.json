@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. For the Start pipeline; downloaded into music/sketchy-money/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Lightless Dawn",
+   "file": "Lightless Dawn.mp3",
+   "slug": "lightlessdawn",
+   "feel": "Dark, Eerie, Mysterious, Mystical, Somber, Unnerving",
+   "length": "00:06:20"
+  },
+  {
+   "role": "lift",
+   "title": "Brain Dance",
+   "file": "Brain Dance.mp3",
+   "slug": "braindance",
+   "feel": "Grooving, Driving",
+   "length": "00:03:35"
+  },
+  {
+   "role": "tension",
+   "title": "Evening",
+   "file": "Evening.mp3",
+   "slug": "evening",
+   "feel": "Bright, Calming, Relaxed",
+   "length": "00:03:06"
+  },
+  {
+   "role": "low",
+   "title": "Journey To Ascend",
+   "file": "Journey To Ascend.mp3",
+   "slug": "journeytoascend",
+   "feel": "Driving, Grooving, Mystical",
+   "length": "00:03:39"
+  }
+ ]
+}

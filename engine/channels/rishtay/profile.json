@@ -1,0 +1,121 @@
+{
+  "id": "rishtay",
+  "displayName": "Rishtay",
+  "generatedBy": "projects/network-auto/old-channels.mjs",
+  "generated": "2026-12-23",
+  "note": "Only for the Start pipeline (slugs <channel>--<topic>). Hand-made videos use profile.json.",
+  "handle": "check availability when creating the channel",
+  "made": [
+    "Doosri Biwi"
+  ],
+  "portfolioNo": 13,
+  "wave": "W0",
+  "engine": "E5 Drama",
+  "lang": "UR",
+  "language": "Urdu — everyday Pakistani Urdu in Urdu script as spoken at home (never Roman Urdu), no heavy Persian or Arabic words, no Hindi-only words; short, punchy dialogue inside the narration; no exact measurements; one narrator tells everything, never [speaker] tags",
+  "audience": "Pakistan + Urdu/Hindi speakers worldwide (UK, Gulf, India)",
+  "niche": "E0 Already running",
+  "angle": "Urdu desi family drama",
+  "type": "evergreen",
+  "style": "ai-drama",
+  "description": "Faceless Urdu drama serial made only with free AI stills (Kaggle) + a few free AI clips, narrator + character voices, burned-in Nastaliq subtitles, classic Pakistani TV-serial warmth. Format from channels/DRAMA-FORMAT.md.",
+  "minMinutes": 10,
+  "targetMinutes": [
+    10,
+    15
+  ],
+  "script": {
+    "wordsRange": [
+      1334,
+      2219
+    ],
+    "wordsTarget": 1777,
+    "scenes": [
+      10,
+      16
+    ],
+    "renders": [
+      40,
+      70
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "id": "ur-PK-AsadNeural",
+    "name": "ur-PK-AsadNeural",
+    "speed": 1,
+    "rate": "-4%",
+    "wpm": 145,
+    "note": "the channel's own voice from profile.json"
+  },
+  "music": {
+    "folder": "music/rishtay",
+    "dbUnderVoice": -20,
+    "crossfade": 4
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "HAVELI",
+    "spine": "a calm family storyteller (dastango) tells what happened in one house; every episode turns on one secret and stops at a cliffhanger",
+    "chapterWord": "منظر",
+    "chapterStyle": "frame",
+    "signature": [
+      {
+        "kind": "stamp",
+        "labels": [
+          "راز"
+        ]
+      }
+    ],
+    "endLine": "سبسکرائب کریں",
+    "reconLabel": ""
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 0,
+    "feel": "a calm family storyteller (dastango) tells what happened in one house; every episode turns on one secret and stops at a cliffhanger"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Noto Nastaliq Urdu (#f5ead6 with one word in #d4a24c), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/rishtay",
+  "outputDir": "output/rishtay",
+  "publish": {
+    "tags": [
+      "urdu drama",
+      "pakistani drama",
+      "ai drama",
+      "family drama",
+      "urdu kahani"
+    ],
+    "hashtags": [
+      "#UrduDrama",
+      "#PakistaniDrama",
+      "#AIDrama"
+    ],
+    "footer": "Rishtay: Urdu desi family drama.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "یہ کہانی اور تمام کردار فرضی ہیں۔ تمام مناظر AI سے بنائے گئے ہیں۔ This story and all characters are fictional; all visuals are AI-generated."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#140a0c",
+      "surface": "#3a0f19",
+      "text": "#f5ead6",
+      "muted": "#c2a98a",
+      "accent": "#d4a24c",
+      "accent2": "#46b08a"
+    },
+    "fonts": {
+      "title": "Noto Nastaliq Urdu",
+      "text": "Noto Nastaliq Urdu",
+      "data": "Noto Nastaliq Urdu"
+    },
+    "mark": "Rishtay"
+  }
+}

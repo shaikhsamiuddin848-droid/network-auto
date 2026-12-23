@@ -1,0 +1,134 @@
+{
+  "id": "bell-to-bell",
+  "displayName": "Bell to Bell",
+  "generatedBy": "projects/network-auto/old-channels.mjs",
+  "generated": "2026-12-23",
+  "note": "Only for the Start pipeline (slugs <channel>--<topic>). Hand-made videos use profile.json.",
+  "handle": null,
+  "made": [
+    "Cocky fighters humbled by Naoya Inoue"
+  ],
+  "portfolioNo": 12,
+  "wave": "W0",
+  "engine": "E1 Doc-VO",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, then UK and English-speaking boxing fans worldwide",
+  "niche": "E0 Already running",
+  "angle": "Boxing fight stories. Boxing records, dates and rounds only from the sources; AI stills never show a real fighter: only empty rings, gloves, gyms, crowds from behind",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Completely separate channel from Sketchy Money, Decoded Planet, Impact Desk, Mega Machines, Last Light and Real Vice: own name, look, fonts, voice, music, folders. Never mention or link the other channels.",
+  "minMinutes": 15,
+  "targetMinutes": [
+    15,
+    20
+  ],
+  "script": {
+    "wordsRange": [
+      1973,
+      2917
+    ],
+    "wordsTarget": 2445,
+    "scenes": [
+      12,
+      20
+    ],
+    "renders": [
+      20,
+      45
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_rSLmFOTRq9g87aTxSUr6",
+    "name": "David - Deep, Cinematic, Documentary (ElevenLabs via ai33.pro)",
+    "speed": 1,
+    "wpm": 143,
+    "note": "the channel's own voice from profile.json"
+  },
+  "music": {
+    "folder": "music/bell-to-bell",
+    "dbUnderVoice": -17,
+    "crossfade": 4
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "ROUNDS",
+    "spine": "the story is told in rounds: each round is one opponent or one career stage: who he was, what was said, the fight, the finish, the aftermath",
+    "chapterWord": "ROUND",
+    "chapterStyle": "box",
+    "signature": [
+      {
+        "kind": "versus",
+        "labels": [
+          "RED CORNER",
+          "BLUE CORNER"
+        ]
+      },
+      {
+        "kind": "card",
+        "labels": [
+          "RECORD"
+        ]
+      },
+      {
+        "kind": "bars",
+        "labels": [
+          "PUNCHES",
+          "KNOCKOUTS"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      5,
+      7
+    ],
+    "realMin": 33,
+    "feel": "the story is told in rounds: each round is one opponent or one career stage: who he was, what was said, the fight, the finish, the aftermath"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Big Shoulders Display (#f5f3ee with one word in #f2b632), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/bell-to-bell",
+  "outputDir": "output/bell-to-bell",
+  "publish": {
+    "tags": [
+      "boxing",
+      "boxing documentary",
+      "boxing highlights",
+      "knockouts",
+      "Bell to Bell"
+    ],
+    "hashtags": [
+      "#Boxing",
+      "#BoxingDocumentary",
+      "#BellToBell"
+    ],
+    "footer": "Bell to Bell: Boxing fight stories.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0a0f1c",
+      "surface": "#14264a",
+      "text": "#f5f3ee",
+      "muted": "#9aa6bd",
+      "accent": "#f2b632",
+      "accent2": "#e3262f"
+    },
+    "fonts": {
+      "title": "Big Shoulders Display",
+      "text": "Barlow",
+      "data": "Barlow Condensed"
+    },
+    "mark": "Bell to Bell"
+  }
+}

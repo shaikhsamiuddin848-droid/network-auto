@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. For the Start pipeline; downloaded into music/closed-doors/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Half Mystery",
+   "file": "Half Mystery.mp3",
+   "slug": "halfmystery",
+   "feel": "Mysterious, Grooving, Driving",
+   "length": "00:07:09"
+  },
+  {
+   "role": "lift",
+   "title": "Morgana Rides",
+   "file": "Morgana Rides.mp3",
+   "slug": "morganarides",
+   "feel": "Grooving, Driving, Mysterious",
+   "length": "00:04:06"
+  },
+  {
+   "role": "tension",
+   "title": "Crypto",
+   "file": "Crypto.mp3",
+   "slug": "crypto",
+   "feel": "Dark, Eerie, Unnerving, Suspenseful",
+   "length": "00:03:24"
+  },
+  {
+   "role": "low",
+   "title": "Ossuary 2 - Turn",
+   "file": "Ossuary 2 - Turn.mp3",
+   "slug": "ossuary2turn",
+   "feel": "Dark, Relaxed, Calming, Eerie, Mysterious",
+   "length": "00:04:48"
+  }
+ ]
+}

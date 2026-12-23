@@ -1,0 +1,133 @@
+{
+  "id": "dernier-souffle",
+  "displayName": "Dernier Souffle",
+  "generatedBy": "projects/network-auto/old-channels.mjs",
+  "generated": "2026-12-23",
+  "note": "Only for the Start pipeline (slugs <channel>--<topic>). Hand-made videos use profile.json.",
+  "handle": "@DernierSouffleFR (looked free 2026-12-07; @DernierSouffle and @LeDernierSouffle are taken by tiny dormant channels with 1 video each. Back-ups: @DernierSouffleDocs, @DernierSouffleHistoires)",
+  "made": [
+    "Shackleton's Endurance"
+  ],
+  "portfolioNo": 2,
+  "wave": "W0",
+  "engine": "E2 Survival-Recon",
+  "lang": "FR",
+  "language": "French — standard French (France), clear spoken style; kilometres and metres.",
+  "audience": "France first; Belgium, Switzerland, Québec second; francophone Africa third",
+  "niche": "E0 Already running",
+  "angle": "Survival stories for France/Belgium/Swiss/Quebec",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Faceless cinematic French survival documentaries built on the Last Light pipeline (full-screen photoreal AI reconstructions + real archive photos, maps, stock), but with its own look: storm-grey grade, bone-white text, distress-flare red accents. One new story every week.",
+  "minMinutes": 16,
+  "targetMinutes": [
+    16,
+    20
+  ],
+  "script": {
+    "wordsRange": [
+      2576,
+      3570
+    ],
+    "wordsTarget": 3073,
+    "scenes": [
+      14,
+      22
+    ],
+    "renders": [
+      30,
+      55
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_tNzBzSLJ9eF9PpvcnIms",
+    "name": "Pierre - French Documentary Narrator (ElevenLabs via ai33.pro)",
+    "speed": 1,
+    "wpm": 175,
+    "note": "the channel's own voice from profile.json"
+  },
+  "music": {
+    "folder": "music/dernier-souffle",
+    "dbUnderVoice": -20,
+    "crossfade": 4
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "LES DÉCISIONS",
+    "spine": "a countdown of the survivor's decisions: each chapter is one choice, what it cost and what it saved",
+    "chapterWord": "CHAPITRE",
+    "chapterStyle": "rules",
+    "signature": [
+      {
+        "kind": "counter",
+        "labels": [
+          "JOURS",
+          "KILOMÈTRES"
+        ]
+      },
+      {
+        "kind": "checklist",
+        "labels": [
+          "LES DÉCISIONS"
+        ]
+      },
+      {
+        "kind": "card",
+        "labels": [
+          "L'ÉQUIPAGE"
+        ]
+      }
+    ],
+    "endLine": "ABONNEZ-VOUS",
+    "reconLabel": "RECONSTITUTION IA"
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 25,
+    "feel": "a countdown of the survivor's decisions: each chapter is one choice, what it cost and what it saved"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Archivo Black (#efe6d8 with one word in #e63a2e), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/dernier-souffle",
+  "outputDir": "output/dernier-souffle",
+  "publish": {
+    "tags": [
+      "histoire vraie de survie",
+      "survie",
+      "documentaire survie",
+      "histoire vraie",
+      "Dernier Souffle"
+    ],
+    "hashtags": [
+      "#Survie",
+      "#HistoireVraie",
+      "#Documentaire"
+    ],
+    "footer": "Dernier Souffle: Survival stories for France/Belgium/Swiss/Quebec.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "Certaines images sont des reconstitutions générées par IA, signalées à l'écran ; aucune personne réelle n'est générée par IA. Les faits viennent des sources ci-dessous."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0b1620",
+      "surface": "#1a2a33",
+      "text": "#efe6d8",
+      "muted": "#7f8e95",
+      "accent": "#e63a2e",
+      "accent2": "#a9b8bf"
+    },
+    "fonts": {
+      "title": "Archivo Black",
+      "text": "EB Garamond",
+      "data": "Archivo Black"
+    },
+    "mark": "Dernier Souffle"
+  }
+}

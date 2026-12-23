@@ -1,0 +1,119 @@
+{
+  "id": "closed-doors",
+  "displayName": "Closed Doors",
+  "generatedBy": "projects/network-auto/old-channels.mjs",
+  "generated": "2026-12-23",
+  "note": "Only for the Start pipeline (slugs <channel>--<topic>). Hand-made videos use profile.json.",
+  "handle": "check availability when creating the channel",
+  "made": [],
+  "portfolioNo": 14,
+  "wave": "W0",
+  "engine": "E5 Drama",
+  "lang": "EN",
+  "language": "English — simple, emotional English for non-native viewers, short sentences; desi words (Ammi, Abbu, beta, nikah, dupatta) only where natural and clear; no exact measurements; one narrator tells everything, never [speaker] tags",
+  "audience": "English-speaking South Asian diaspora (UK, US, Canada, Gulf) + global English viewers who like family-drama stories",
+  "niche": "E0 Already running",
+  "angle": "English South Asian family thriller",
+  "type": "evergreen",
+  "style": "ai-drama",
+  "description": "Faceless English drama series made only with free AI stills (Kaggle) + a few free AI clips, narrator + character voices, burned-in English subtitles, modern moody city-night look. Format from channels/DRAMA-FORMAT.md. Own stories, not translations of Rishtay.",
+  "minMinutes": 10,
+  "targetMinutes": [
+    10,
+    15
+  ],
+  "script": {
+    "wordsRange": [
+      1178,
+      1958
+    ],
+    "wordsTarget": 1568,
+    "scenes": [
+      10,
+      16
+    ],
+    "renders": [
+      40,
+      70
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "id": "en-IN-PrabhatNeural",
+    "name": "en-IN-PrabhatNeural",
+    "speed": 1,
+    "rate": "-6%",
+    "wpm": 128,
+    "note": "the channel's own voice from profile.json"
+  },
+  "music": {
+    "folder": "music/closed-doors",
+    "dbUnderVoice": -20,
+    "crossfade": 4
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "BEHIND THE DOOR",
+    "spine": "a close, slightly ominous narrator opens one door after another in a modern South Asian family; every episode ends on a door that should have stayed closed",
+    "chapterWord": "SCENE",
+    "chapterStyle": "rules",
+    "signature": [
+      {
+        "kind": "stamp",
+        "labels": [
+          "SECRET"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": ""
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 0,
+    "feel": "a close, slightly ominous narrator opens one door after another in a modern South Asian family; every episode ends on a door that should have stayed closed"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Playfair Display (#eef0f4 with one word in #e8a4a8), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/closed-doors",
+  "outputDir": "output/closed-doors",
+  "publish": {
+    "tags": [
+      "family drama",
+      "ai drama",
+      "desi drama in english",
+      "pakistani family story",
+      "betrayal story"
+    ],
+    "hashtags": [
+      "#FamilyDrama",
+      "#AIDrama",
+      "#StoryTime"
+    ],
+    "footer": "Closed Doors: English South Asian family thriller.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "This story and all characters are fictional. All visuals are AI-generated."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0d1424",
+      "surface": "#1b2540",
+      "text": "#eef0f4",
+      "muted": "#8c96aa",
+      "accent": "#e8a4a8",
+      "accent2": "#e0a050"
+    },
+    "fonts": {
+      "title": "Playfair Display",
+      "text": "Inter",
+      "data": "Inter"
+    },
+    "mark": "Closed Doors"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "decoded-planet",
+  "displayName": "Decoded Planet",
+  "generatedBy": "projects/network-auto/old-channels.mjs",
+  "generated": "2026-12-23",
+  "note": "Only for the Start pipeline (slugs <channel>--<topic>). Hand-made videos use profile.json.",
+  "handle": "@DecodedPlanet (check availability when creating the channel)",
+  "made": [
+    "Qeshm",
+    "The Taiwan Strait explained",
+    "Why Greenland matters",
+    "Aircraft carriers: America"
+  ],
+  "portfolioNo": 7,
+  "wave": "W0",
+  "engine": "E1 Doc-VO",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first (English-speaking worldwide second)",
+  "niche": "E0 Already running",
+  "angle": "Geopolitics / megaprojects / mysteries for the US. Every claim of a government, army or group is attributed",
+  "type": "trend+evergreen",
+  "style": "footage",
+  "description": "Faceless documentary explainers built from real archive/stock footage, NASA imagery, maps and AI clips. No cartoon characters, no presenter. Completely separate from the cartoon channel Sketchy Money (different name, look, voice settings and folders).",
+  "minMinutes": 12,
+  "targetMinutes": [
+    12,
+    18
+  ],
+  "script": {
+    "wordsRange": [
+      1689,
+      2809
+    ],
+    "wordsTarget": 2249,
+    "scenes": [
+      12,
+      20
+    ],
+    "renders": [
+      20,
+      45
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "id": "en-US-GuyNeural",
+    "name": "en-US-GuyNeural",
+    "speed": 1,
+    "rate": "-4%",
+    "wpm": 153,
+    "note": "the channel's own voice from profile.json"
+  },
+  "music": {
+    "folder": "music/decoded-planet",
+    "dbUnderVoice": -18,
+    "crossfade": 4
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "DECODED",
+    "spine": "one big world story decoded: the newest fact, why the place matters, how we got here, what it means for an American viewer, two or three paths ahead",
+    "chapterWord": "PART",
+    "chapterStyle": "bar",
+    "signature": [
+      {
+        "kind": "card",
+        "labels": [
+          "THE FACTS"
+        ]
+      },
+      {
+        "kind": "bars",
+        "labels": [
+          "BY THE NUMBERS"
+        ]
+      },
+      {
+        "kind": "timeline",
+        "labels": [
+          "HOW WE GOT HERE"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      5,
+      7
+    ],
+    "realMin": 33,
+    "feel": "one big world story decoded: the newest fact, why the place matters, how we got here, what it means for an American viewer, two or three paths ahead"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Oswald (#f1efe9 with one word in #e63946), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/decoded-planet",
+  "outputDir": "output/decoded-planet",
+  "publish": {
+    "tags": [
+      "Decoded Planet"
+    ],
+    "hashtags": [
+      "#DecodedPlanet"
+    ],
+    "footer": "Decoded Planet: Geopolitics / megaprojects / mysteries for the US.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0b0f14",
+      "surface": "#18212b",
+      "text": "#f1efe9",
+      "muted": "#93a0ad",
+      "accent": "#e63946",
+      "accent2": "#ffb703"
+    },
+    "fonts": {
+      "title": "Oswald",
+      "text": "Inter",
+      "data": "IBM Plex Mono"
+    },
+    "mark": "Decoded Planet"
+  }
+}

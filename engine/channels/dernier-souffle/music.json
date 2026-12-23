@@ -1,0 +1,54 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. For the Start pipeline; downloaded into music/dernier-souffle/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Anguish",
+   "file": "Anguish.mp3",
+   "slug": "anguish",
+   "feel": "Calming, Dark, Somber",
+   "length": "00:03:59"
+  },
+  {
+   "role": "lift",
+   "title": "Dark Times",
+   "file": "Dark Times.mp3",
+   "slug": "darktimes",
+   "feel": "Dark, Somber",
+   "length": "00:03:04"
+  },
+  {
+   "role": "tension",
+   "title": "Eternal Hope",
+   "file": "Eternal Hope.mp3",
+   "slug": "eternalhope",
+   "feel": "Calming, Uplifting, Relaxed",
+   "length": "00:04:44"
+  },
+  {
+   "role": "low",
+   "title": "Gathering Darkness",
+   "file": "Gathering Darkness.mp3",
+   "slug": "gatheringdarkness",
+   "feel": "Dark, Eerie, Mysterious, Unnerving",
+   "length": "00:04:25"
+  },
+  {
+   "role": "extra",
+   "title": "Heavy Heart",
+   "file": "Heavy Heart.mp3",
+   "slug": "heavyheart",
+   "feel": "Dark, Somber, Mystical",
+   "length": "00:04:57"
+  },
+  {
+   "role": "extra",
+   "title": "Interloper",
+   "file": "Interloper.mp3",
+   "slug": "interloper",
+   "feel": "Action, Dark, Eerie, Epic, Intense, Mysterious, Suspenseful, Unnerving",
+   "length": "00:04:23"
+  }
+ ]
+}

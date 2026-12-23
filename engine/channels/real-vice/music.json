@@ -1,0 +1,54 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. For the Start pipeline; downloaded into music/real-vice/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Neon Laser Horizon",
+   "file": "Neon Laser Horizon.mp3",
+   "slug": "neonlaserhorizon",
+   "feel": "Grooving, Bright, Uplifting",
+   "length": "00:02:59"
+  },
+  {
+   "role": "lift",
+   "title": "Miami Viceroy",
+   "file": "Miami Viceroy.mp3",
+   "slug": "miamiviceroy",
+   "feel": "Grooving, Relaxed",
+   "length": "00:04:28"
+  },
+  {
+   "role": "tension",
+   "title": "Ethernight Club",
+   "file": "Ethernight Club.mp3",
+   "slug": "ethernightclub",
+   "feel": "Grooving, Driving, Mysterious",
+   "length": "00:05:06"
+  },
+  {
+   "role": "low",
+   "title": "Newer Wave",
+   "file": "Newer Wave.mp3",
+   "slug": "newerwave",
+   "feel": "Grooving, Bright, Uplifting",
+   "length": "00:02:55"
+  },
+  {
+   "role": "extra",
+   "title": "Miami Nights - Extended Theme",
+   "file": "Miami Nights - Extended Theme.mp3",
+   "slug": "miaminightsextendedtheme",
+   "feel": "Grooving, Action, Driving",
+   "length": "00:03:21"
+  },
+  {
+   "role": "extra",
+   "title": "Rising Tide",
+   "file": "Rising Tide.mp3",
+   "slug": "risingtide",
+   "feel": "Mysterious, Grooving, Driving",
+   "length": "00:04:37"
+  }
+ ]
+}

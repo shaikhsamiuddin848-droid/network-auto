@@ -1,0 +1,115 @@
+{
+  "id": "mega-machines",
+  "displayName": "Mega Machines",
+  "generatedBy": "projects/network-auto/old-channels.mjs",
+  "generated": "2026-12-23",
+  "note": "Only for the Start pipeline (slugs <channel>--<topic>). Hand-made videos use profile.json.",
+  "handle": "@MegaMachines (check availability when creating the channel)",
+  "made": [
+    "The USS Gerald R. Ford"
+  ],
+  "portfolioNo": 8,
+  "wave": "W0",
+  "engine": "E4 Cinematic",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first (English-speaking worldwide second)",
+  "niche": "E0 Already running",
+  "angle": "Cinematic machines and megaprojects",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Faceless cinematic documentaries built from full-screen realistic AI renders plus real stock/archive footage, a new shot every 3–4 seconds, almost no on-screen text. Separate from Decoded Planet (no data cards, no headline cards, no maps-with-labels) and from the cartoon channel Sketchy Money.",
+  "minMinutes": 13,
+  "targetMinutes": [
+    13,
+    16
+  ],
+  "script": {
+    "wordsRange": [
+      1961,
+      2676
+    ],
+    "wordsTarget": 2319,
+    "scenes": [
+      12,
+      20
+    ],
+    "renders": [
+      40,
+      70
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "id": "en-US-BrianNeural",
+    "name": "en-US-BrianNeural",
+    "speed": 1,
+    "rate": "-4%",
+    "wpm": 164,
+    "note": "the channel's own voice from profile.json"
+  },
+  "music": {
+    "folder": "music/mega-machines",
+    "dbUnderVoice": -19,
+    "crossfade": 4
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "INSIDE THE MACHINE",
+    "spine": "a second-person walk through the machine: size, power, signature technology, a day of the crew, hidden spaces, problems and cost; numbers are spoken, hardly any text on screen",
+    "chapterWord": "",
+    "chapterStyle": "rules",
+    "signature": [
+      {
+        "kind": "num",
+        "labels": [
+          "SIZE"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      3,
+      4
+    ],
+    "realMin": 25,
+    "feel": "a second-person walk through the machine: size, power, signature technology, a day of the crew, hidden spaces, problems and cost; numbers are spoken, hardly any text on screen"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Unbounded (#f5efe4 with one word in #f7d98f), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/mega-machines",
+  "outputDir": "output/mega-machines",
+  "publish": {
+    "tags": [
+      "Mega Machines"
+    ],
+    "hashtags": [
+      "#MegaMachines"
+    ],
+    "footer": "Mega Machines: Cinematic machines and megaprojects.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0b1726",
+      "surface": "#16283d",
+      "text": "#f5efe4",
+      "muted": "#b9a98a",
+      "accent": "#f7d98f",
+      "accent2": "#c98a2e"
+    },
+    "fonts": {
+      "title": "Unbounded",
+      "text": "Manrope",
+      "data": "Manrope"
+    },
+    "mark": "Mega Machines"
+  }
+}

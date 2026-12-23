@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. For the Start pipeline; downloaded into music/last-light/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Long Note Four",
+   "file": "Long Note Four.mp3",
+   "slug": "longnotefour",
+   "feel": "Dark, Eerie, Mystical, Somber",
+   "length": "00:10:00"
+  },
+  {
+   "role": "lift",
+   "title": "Despair and Triumph",
+   "file": "Despair and Triumph.mp3",
+   "slug": "despairandtriumph",
+   "feel": "Dark, Mysterious, Somber",
+   "length": "00:04:46"
+  },
+  {
+   "role": "tension",
+   "title": "Lasting Hope",
+   "file": "Lasting Hope.mp3",
+   "slug": "lastinghope",
+   "feel": "Dark, Eerie, Mystical, Relaxed, Intense, Somber",
+   "length": "00:02:24"
+  },
+  {
+   "role": "low",
+   "title": "Heartbreaking",
+   "file": "Heartbreaking.mp3",
+   "slug": "heartbreaking",
+   "feel": "Calming, Somber",
+   "length": "00:01:36"
+  }
+ ]
+}

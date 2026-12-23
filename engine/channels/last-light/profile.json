@@ -1,0 +1,134 @@
+{
+  "id": "last-light",
+  "displayName": "Last Light",
+  "generatedBy": "projects/network-auto/old-channels.mjs",
+  "generated": "2026-12-23",
+  "note": "Only for the Start pipeline (slugs <channel>--<topic>). Hand-made videos use profile.json.",
+  "handle": "@LastLightStories (check availability when creating the channel)",
+  "made": [
+    "Shackleton's Endurance",
+    "Hugh Glass",
+    "Juliane Koepcke"
+  ],
+  "portfolioNo": 1,
+  "wave": "W0",
+  "engine": "E2 Survival-Recon",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first (English-speaking worldwide second)",
+  "niche": "E0 Already running",
+  "angle": "Castaways / lost at sea / polar / desert survival",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Faceless cinematic survival documentaries built from full-screen photoreal AI reconstructions (people, ships, camps, weather) mixed with real archive photos, maps and stock footage. Cold teal-and-ember grade, slow Ken Burns moves, a cut every 4–6 s, only a small serif date/place tag as text. Separate from Mega Machines (warm golden, no people), Decoded Planet (dark news cards), Impact Desk (paper file) and Sketchy Money (cartoon).",
+  "minMinutes": 16,
+  "targetMinutes": [
+    16,
+    20
+  ],
+  "script": {
+    "wordsRange": [
+      2282,
+      3162
+    ],
+    "wordsTarget": 2722,
+    "scenes": [
+      14,
+      22
+    ],
+    "renders": [
+      30,
+      55
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_KMLpM4tgKxYUlv81Ue0p",
+    "name": "Christian - Warm Documentary Narrator (ElevenLabs via ai33.pro)",
+    "speed": 1,
+    "wpm": 155,
+    "note": "the channel's own voice from profile.json"
+  },
+  "music": {
+    "folder": "music/last-light",
+    "dbUnderVoice": -20,
+    "crossfade": 4
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "LINEAR FILM",
+    "spine": "one ordeal told in order like a film, carried by one clear number (days, miles, people); cold, calm, close to the survivors",
+    "chapterWord": "CHAPTER",
+    "chapterStyle": "rules",
+    "signature": [
+      {
+        "kind": "counter",
+        "labels": [
+          "DAYS",
+          "MILES"
+        ]
+      },
+      {
+        "kind": "dateline",
+        "labels": [
+          "DAY"
+        ]
+      },
+      {
+        "kind": "card",
+        "labels": [
+          "THE CREW"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 25,
+    "feel": "one ordeal told in order like a film, carried by one clear number (days, miles, people); cold, calm, close to the survivors"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Anton (#dcecf2 with one word in #ff7a2f), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/last-light",
+  "outputDir": "output/last-light",
+  "publish": {
+    "tags": [
+      "true survival stories",
+      "survival documentary",
+      "survival story",
+      "Last Light"
+    ],
+    "hashtags": [
+      "#SurvivalStory",
+      "#TrueStory",
+      "#Documentary"
+    ],
+    "footer": "Last Light: Castaways / lost at sea / polar / desert survival.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0a1218",
+      "surface": "#14232c",
+      "text": "#dcecf2",
+      "muted": "#8a96a0",
+      "accent": "#ff7a2f",
+      "accent2": "#62b3c4"
+    },
+    "fonts": {
+      "title": "Anton",
+      "text": "Cormorant Garamond",
+      "data": "Anton"
+    },
+    "mark": "Last Light"
+  }
+}

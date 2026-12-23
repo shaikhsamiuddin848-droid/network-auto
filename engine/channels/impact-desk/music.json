@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. For the Start pipeline; downloaded into music/impact-desk/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Investigations",
+   "file": "Investigations.mp3",
+   "slug": "investigations",
+   "feel": "Humorous, Mysterious",
+   "length": "00:01:34"
+  },
+  {
+   "role": "lift",
+   "title": "SCP-x5x (Outer Thoughts)",
+   "file": "SCP-x5x.mp3",
+   "slug": "scpx5xouterthoughts",
+   "feel": "Dark, Mysterious, Somber",
+   "length": "00:03:36"
+  },
+  {
+   "role": "tension",
+   "title": "Mystery Bazaar",
+   "file": "Mystery Bazaar.mp3",
+   "slug": "mysterybazaar",
+   "feel": "Calming, Dark, Mysterious",
+   "length": "00:02:38"
+  },
+  {
+   "role": "low",
+   "title": "Master Disorder",
+   "file": "Master Disorder.mp3",
+   "slug": "masterdisorder",
+   "feel": "Dark, Grooving, Intense",
+   "length": "00:03:57"
+  }
+ ]
+}

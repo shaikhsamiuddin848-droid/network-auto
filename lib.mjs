@@ -24,7 +24,8 @@ export const projDir = (ch) => path.join(ROOT, "projects", ch);
 export const outDir = (ch) => path.join(ROOT, "output", ch);
 export const dirOf = (slug) => path.join(projDir(chOf(slug)), slug);
 export const OUTof = (slug) => outDir(chOf(slug));
-export const profileOf = (ch) => readJson(path.join(ROOT, "channels", ch, "profile.json"), null) || (() => { throw new Error(`channels/${ch}/profile.json missing`); })();
+// the 10 old channels: auto-profile.json (old-channels.mjs); their profile.json belongs to the hand-made videos
+export const profileOf = (ch) => readJson(path.join(ROOT, "channels", ch, "auto-profile.json"), null) || readJson(path.join(ROOT, "channels", ch, "profile.json"), null) || (() => { throw new Error(`channels/${ch}/profile.json missing`); })();
 export const rulesOf = (ch) => readFileSync(path.join(ROOT, "channels", ch, "rules.md"), "utf8").replace(/\r/g, "");
 export const engineFor = (ch) => engineOf(profileOf(ch).engine);
 // what the video needs from the channel + its engine, in one object (numbers: profile wins over the engine default)

@@ -76,6 +76,11 @@ export function engine() {
     "graphics/package.json", "graphics/hyperframes.json", "graphics/meta.json", "graphics/index.html",
     "channels/portfolio.csv", "graphics/assets/explainer/kit.js", "graphics/assets/network/nw.js", "graphics/compositions/network-brand/thumb.html"];
   for (const r of portfolio().filter((r) => r.status === "NEW")) for (const f of ["profile.json", "rules.md", "topics.md", "music.json"]) files.push(`channels/${r.id}/${f}`);
+  for (const r of portfolio()) { // the 10 old channels: their Start settings travel as profile.json
+    const a = `channels/${r.id}/auto-profile.json`; if (!existsSync(path.join(ROOT, a))) continue;
+    for (const f of ["rules.md", "topics.md", "music.json"]) files.push(`channels/${r.id}/${f}`);
+    mkdirSync(path.join(E, "channels", r.id), { recursive: true }); copyFileSync(path.join(ROOT, a), path.join(E, "channels", r.id, "profile.json"));
+  }
   for (const f of files) { const s = path.join(ROOT, f), d = path.join(E, f); if (!existsSync(s)) continue; mkdirSync(path.dirname(d), { recursive: true }); copyFileSync(s, d); }
   return E;
 }

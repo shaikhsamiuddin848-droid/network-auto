@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. For the Start pipeline; downloaded into music/decoded-planet/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Spy Glass",
+   "file": "Spy Glass.mp3",
+   "slug": "spyglass",
+   "feel": "Grooving, Mysterious",
+   "length": "00:03:47"
+  },
+  {
+   "role": "lift",
+   "title": "Burn The World Waltz",
+   "file": "Burn The World Waltz .mp3",
+   "slug": "burntheworldwaltz",
+   "feel": "Aggressive, Driving, Intense",
+   "length": "00:03:20"
+  },
+  {
+   "role": "tension",
+   "title": "Waltz Primordial",
+   "file": "Waltz Primordial .mp3",
+   "slug": "waltzprimordial",
+   "feel": "Grooving, Mysterious",
+   "length": "00:04:40"
+  },
+  {
+   "role": "low",
+   "title": "SCP-x7x (6th Floor)",
+   "file": "SCP-x7x.mp3",
+   "slug": "scpx7x6thfloor",
+   "feel": "Dark, Mysterious",
+   "length": "00:02:42"
+  }
+ ]
+}

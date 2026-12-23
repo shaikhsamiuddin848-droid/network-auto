@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. For the Start pipeline; downloaded into music/mega-machines/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Heroic Age",
+   "file": "Heroic Age.mp3",
+   "slug": "heroicage",
+   "feel": "Action, Bright, Driving, Epic",
+   "length": "00:01:37"
+  },
+  {
+   "role": "lift",
+   "title": "Crusade - Heavy Industry",
+   "file": "Crusade - Heavy Industry.mp3",
+   "slug": "crusadeheavyindustry",
+   "feel": "Driving, Epic, Somber",
+   "length": "00:09:17"
+  },
+  {
+   "role": "tension",
+   "title": "Inspired",
+   "file": "Inspired.mp3",
+   "slug": "inspired",
+   "feel": "Bright, Relaxed, Calming, Uplifting",
+   "length": "00:04:46"
+  },
+  {
+   "role": "low",
+   "title": "Volatile Reaction",
+   "file": "Volatile Reaction.mp3",
+   "slug": "volatilereaction",
+   "feel": "Action, Aggressive, Dark, Intense",
+   "length": "00:02:45"
+  }
+ ]
+}
