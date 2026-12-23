@@ -4,8 +4,10 @@
 import { ROOT, AUTO, run, bash, logTo, dirOf, readJson, setStage, chOf } from "../lib.mjs";
 import { existsSync, readdirSync } from "node:fs";
 import path from "node:path";
+import { buildScenes } from "../build-scenes.mjs";
 export default async function delivery(slug) {
   const log = logTo(slug, "delivery");
+  log(buildScenes(slug).summary); // scenes again from edit.json: the final always has the newest graphics kit
   const cfg = readJson(path.join(AUTO, "cloud/config.json"), {});
   if (cfg.renderIn === "cloud") {
     const { render, waitRender } = await import("../cloud.mjs");

@@ -20,6 +20,10 @@ import { ROOT, dirOf, readJson, chOf, spec, LANGS } from "./lib.mjs";
 
 const q = JSON.stringify;
 const BLACK = '<div style="width:1920px;height:1080px;background:#000"></div>';
+// count-up number: keeps what stands around the digits ("$35", "80%") and the thousands sign of `big` ("1,200", "960.000")
+const NUM = /\d[\d.,]*/;
+const numHtml = (n) => !n.to ? esc(n.big || "") : NUM.test(n.big || "") ? esc(n.big).replace(NUM, '<span class="num">0</span>') : '<span class="num">0</span>';
+const numSep = (n) => String(n.big || "").match(/\d([.,])\d{3}(?!\d)/)?.[1];
 const I = (js, x, y, w, at = 0.4, anim = "fade", extra = {}) => ({ js, x, y, w, at, anim, ...extra });
 const esc = (s) => String(s ?? "").replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
 const dims = (f) => { try { const [w, h] = execFileSync("ffprobe", ["-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", f]).toString().trim().split(",").map(Number); return w / h; } catch { return 1.6; } };
@@ -76,7 +80,7 @@ export function buildScenes(slug, only = []) {
       if (e.title) items.push(I(`NW.title(${q(esc(e.title))},${q(esc(e.sub || ""))},{size:96})`, 0, 330, 1920, 0.6));
     } else if (b.s === "g:timeline") items.push(I(`NW.timeline(${q((b.timeline || []).map(([a, c]) => [esc(a), esc(c)]))},{hi:${+b.hi || 0}})`, 210, 380, 1500, 0.4, "up"));
     else if (b.s === "g:quote") items.push(I(`NW.quote(${q(esc(b.quote?.text))},${q(esc(String(b.quote?.by || "")))})`, 210, 290, 1500, 0.4, "up"));
-    else if (b.s === "g:num") { const n = b.num || {}; items.push(I(`NW.num(${q(n.to ? '<span class="num">0</span>' : esc(n.big))},${q(esc(n.unit))},{note:${q(esc(n.note))}})`, 0, 330, 1920, 0.4, "up", n.to ? { count: { to: +n.to, dur: 1.4 } } : {})); }
+    else if (b.s === "g:num") { const n = b.num || {}; items.push(I(`NW.num(${q(numHtml(n))},${q(esc(n.unit))},{note:${q(esc(n.note))}})`, 0, 330, 1920, 0.4, "up", n.to ? { count: { to: +n.to, dur: 1.4, sep: numSep(n) } } : {})); }
     else if (b.s === "g:bars") { const x = b.bars || {}; items.push(I(`NW.bars(${q((x.items || []).map(([l, v, t]) => [esc(l), +v || 0, esc(t ?? v)]))},{title:${q(esc(x.title || ""))},hi:${+x.hi || 0}${x.line ? `,line:${q({ at: +x.line.at || 0, label: esc(x.line.label) })}` : ""}})`, 210, 260, 1500, 0.4, "up")); }
     else if (b.s === "g:versus") { const v = b.versus || {}; items.push(I(`NW.versus(${q({ title: esc(v.l?.title), text: esc(v.l?.text) })},${q({ title: esc(v.r?.title), text: esc(v.r?.text) })})`, 160, 300, 1600, 0.4, "up")); }
     else if (b.s === "g:checklist") { const k = b.checklist || {}; items.push(I(`NW.checklist(${q(esc(k.title || ""))},${q((k.items || []).map(([t, s]) => [esc(t), s || "ok"]))})`, 310, 220, 1300, 0.4, "up")); }
@@ -88,7 +92,7 @@ export function buildScenes(slug, only = []) {
       items.push(I(`'<div style="width:1920px;display:flex;justify-content:center">'+NW.mark({size:1})+'</div>'`, 0, 300, 1920, 0.6));
       if (!sleep) items.push(I(`'<div style="width:1920px;text-align:center;'+NW.font("mono")+'font-size:30px;letter-spacing:.3em;color:${C.acc}">${esc(S.p.format?.endLine || "SUBSCRIBE")}</div>'`, 0, 820, 1920, 1.6));
     }
-    return { fill: C.bg, overJs: "NW.page()", cam: [{ scale: 1.0 }, { scale: 1.035 }], tr: "fade", items };
+    return { fill: C.bg, overJs: "NW.page()", cam: [{ scale: 1.0 }, { scale: 1.035 }], tr: "fade", items: items.map((it) => ({ ...it, js: `NW.onPage(()=>${it.js})` })) };
   };
   const picture = (id, b, i) => {
     const s = { tr: sleep ? "fade" : "cut", items: [] };
@@ -96,7 +100,7 @@ export function buildScenes(slug, only = []) {
     else { s.img = media[id]; s.imgFilter = kind[id] === "ai" ? "saturate(.95) contrast(1.08) brightness(.94)" : "saturate(.98) contrast(1.05) brightness(.95)"; s.over = TONE; s.cam = CAMS[camI++ % CAMS.length]; if (b.pos) s.imgPos = b.pos; }
     const tagX = theme.dir === "rtl" ? 40 : null;
     if (kind[id] === "ai" && S.e.id !== "E3" && S.e.id !== "E5") s.items.push(I(`NW.recon()`, tagX ?? 1560, 40, null, 0.3));
-    else if (creditOf[id]) s.items.push(I(`NW.credit(${q(creditOf[id])})`, tagX ?? Math.max(40, 1880 - 11.5 * creditOf[id].length), 40, null, 0.4));
+    else if (creditOf[id]) s.items.push(I(tagX ? `NW.credit(${q(creditOf[id])})` : `'<div style="text-align:right">'+NW.credit(${q(creditOf[id])})+'</div>'`, tagX ?? 40, 40, tagX ? null : 1840, 0.4));
     if (sleep) return s; // sleep: pictures only
     if (b.scan) { s.items.push(I(`NW.scan(${q(media[id])},{label:${q(esc(String(b.scan === true ? "SCAN" : b.scan)))},pos:${q(b.pos || "center")}})`, 0, 0, 1920, 1.0, "wipe", { dur: 2.6, z: 5 }));
       s.items.push({ js: "NW.scanLine()", x: 0, y: 0, w: 6, at: 0.9, anim: "fade", dur: 0.1, move: { at: 1.0, to: { x: 1914 }, dur: 2.6, ease: "power2.out" }, out: 3.7, z: 6 }); }
@@ -107,9 +111,9 @@ export function buildScenes(slug, only = []) {
     if (b.stamp) { const st = typeof b.stamp === "string" ? { text: b.stamp } : b.stamp; s.items.push(I(`NW.stamp(${q(esc(st.text))},{color:${q(st.color || "acc2")}})`, theme.dir === "rtl" ? 200 : 1180, 640, null, 1.0, "pop", { z: 9 })); }
     if (b.note && !cine) s.items.push(I(`NW.note(${q(esc(b.note))},{size:32})`, theme.dir === "rtl" ? 900 : 120, 880, theme.dir === "rtl" ? 900 : null, 0.8, "up"));
     if (b.num) {
-      const n = b.num, big = n.to ? '<span class="num">0</span>' : esc(n.big || "");
+      const n = b.num, big = numHtml(n);
       s.items.push({ js: q(`<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(${theme.dir === "rtl" ? 270 : 90}deg,${hexA(ink, .82)} 0%,${hexA(ink, .5)} 40%,${hexA(ink, 0)} 66%)"></div>`), x: 0, y: 0, w: 1920, at: 0.3, anim: "fade", dur: 0.5 });
-      s.items.push(I(`NW.num(${q(big)},${q(esc(n.unit || ""))},{align:${q(theme.dir === "rtl" ? "right" : "left")},size:${String(n.big || "").length > 8 ? 150 : 200},note:${q(esc(n.note || ""))}})`, theme.dir === "rtl" ? 680 : 140, 330, 1100, 0.5, "up", n.to ? { count: { to: +n.to, dur: 1.4 } } : {}));
+      s.items.push(I(`NW.num(${q(big)},${q(esc(n.unit || ""))},{align:${q(theme.dir === "rtl" ? "right" : "left")},size:${String(n.big || "").length > 8 ? 150 : 200},note:${q(esc(n.note || ""))}})`, theme.dir === "rtl" ? 680 : 140, 330, 1100, 0.5, "up", n.to ? { count: { to: +n.to, dur: 1.4, sep: numSep(n) } } : {}));
     }
     return s;
   };

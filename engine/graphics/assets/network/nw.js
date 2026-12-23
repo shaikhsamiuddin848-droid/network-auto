@@ -17,6 +17,7 @@
      NW.versus(l, r, o)       two columns {title, text} each (FILM vs FACT, THEN vs NOW …)
      NW.checklist(title, items, o)  [[text, state ok|no|wait]]      NW.ladder(items, hi)    ranked ladder [[label, text]]
      NW.dateline(label, pos, o)  ruler with a marker                 NW.timeline(items, o)   [[year, text]]
+     NW.onPage(() => html)    the same card for a plain page (light themes: dark text)
      NW.quote(text, by)       NW.credit(text)  NW.recon(text)  NW.scan(img, o) + NW.scanLine()  NW.mark(o)  NW.gradeCSS(id)
 */
 (function () {
@@ -25,7 +26,7 @@
   const lum = (h) => { const n = parseInt(h.slice(1), 16), r = (n >> 16) & 255, g = (n >> 8) & 255, b = n & 255; return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255; };
   const light = lum(c.bg) > 0.5;
   // ink = the dark colour (photo shading, text on paper), paper = the light colour (text on photos)
-  const ink = light ? c.text : c.bg, paper = light ? c.bg : c.text;
+  let ink = light ? c.text : c.bg, paper = light ? c.bg : c.text;
   const rgba = (h, a) => { const n = parseInt(h.slice(1), 16); return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a})`; };
   const f = { title: "Georgia", text: "Arial", mono: "monospace", ...(T.f || {}) };
   const TF = `font-family:'${f.title}',Georgia,serif;`, SF = `font-family:'${f.text}',Arial,sans-serif;`, MF = `font-family:'${f.mono}',monospace;`;
@@ -35,7 +36,13 @@
   const full = (svg) => `<svg style="position:absolute;inset:0" width="1920" height="1080" viewBox="0 0 1920 1080">${svg}</svg>`;
   const ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
   const assetBase = () => { const r = document.querySelector("[data-video]"); return r ? `/assets/${r.dataset.video}/` : "/assets/"; };
-  const shadow = "text-shadow:0 4px 24px rgba(0,0,0,.75)";
+  let shadow = "text-shadow:0 4px 24px rgba(0,0,0,.75)", onPage = false;
+  // Plain graphics pages (NW.page) of a LIGHT theme: the page itself is light, so text turns dark and plates turn white.
+  // On photos nothing changes. Accents that are too pale for a light page (mint, orange) are darkened.
+  const deepen = (h) => { let n = parseInt(h.slice(1), 16), a = [(n >> 16) & 255, (n >> 8) & 255, n & 255]; const L = () => (0.2126 * a[0] + 0.7152 * a[1] + 0.0722 * a[2]) / 255; for (let i = 0; i < 12 && L() > 0.4; i++) a = a.map((v) => v * 0.9); return "#" + a.map((v) => Math.round(v).toString(16).padStart(2, "0")).join(""); };
+  NW.onPage = (fn) => { if (!light) return fn(); const keep = [ink, paper, shadow, c.acc, c.acc2];
+    [ink, paper, shadow, c.acc, c.acc2, onPage] = ["#ffffff", c.text, "", deepen(c.acc), deepen(c.acc2), true];
+    try { return fn(); } finally { [ink, paper, shadow, c.acc, c.acc2] = keep; onPage = false; } };
 
   NW.chapter = (n, title, o = {}) => {
     const word = o.word ?? T.chapter ?? "", style = o.style || T.chapterStyle || "rules", label = word ? `${word} ${rtl ? n : ROMAN[n] || n}` : String(n).padStart(2, "0");
@@ -66,7 +73,7 @@
   NW.num = (big, unit, o = {}) => `<div style="text-align:${o.align || "center"};${DIR}">
       <div style="${MF}font-weight:500;font-size:${o.size || 210}px;line-height:.95;color:${c.acc};letter-spacing:-.03em;white-space:nowrap;direction:ltr;${rtl && o.align === "left" ? "text-align:right;" : ""}${shadow}">${big}</div>
       ${unit ? `<div style="${TF}font-size:${o.unit || 52}px;color:${paper};margin-top:16px;${shadow}">${unit}</div>` : ""}
-      ${o.note ? `<div style="${SF}font-size:30px;color:${light ? c.surf : c.muted};margin-top:12px">${o.note}</div>` : ""}</div>`;
+      ${o.note ? `<div style="${SF}font-size:30px;color:${light && !onPage ? c.surf : c.muted};margin-top:12px">${o.note}</div>` : ""}</div>`;
 
   NW.note = (text, o = {}) => `<div style="display:inline-block;${DIR}${o.w ? `width:${o.w}px;` : "white-space:nowrap;"}border-${rtl ? "right" : "left"}:5px solid ${c.acc};padding:6px 22px 8px;background:linear-gradient(${rtl ? 270 : 90}deg,${rgba(ink, .82)},${rgba(ink, 0)})">
       <div style="${SF}font-weight:600;font-size:${o.size || 36}px;line-height:1.3;color:${paper};text-shadow:0 2px 10px rgba(0,0,0,.8)">${text}</div></div>`;
@@ -123,7 +130,7 @@
     return `<div style="position:relative;width:1920px;height:130px"><div style="position:absolute;left:${x0}px;top:79px;width:${w}px;height:2px;background:${paper};opacity:.75"></div>${ticks}
       ${o.left ? `<div style="position:absolute;left:${x0}px;top:98px;${MF}font-size:20px;letter-spacing:.2em;color:${c.muted}">${o.left}</div>` : ""}${o.right ? `<div style="position:absolute;right:${1920 - x0 - w}px;top:98px;${MF}font-size:20px;letter-spacing:.2em;color:${c.muted}">${o.right}</div>` : ""}
       <div style="position:absolute;left:${mx - 14}px;top:65px;width:28px;height:28px;border-radius:50%;background:${c.acc};box-shadow:0 0 22px ${c.acc}"></div>
-      <div style="position:absolute;left:${Math.min(Math.max(mx - 400, 40), 1080)}px;width:800px;top:0;text-align:center;${MF}${DIR}font-size:32px;letter-spacing:.15em;color:${paper};text-shadow:0 2px 10px #000">${label}</div></div>`; };
+      <div style="position:absolute;left:${Math.min(Math.max(mx - 400, 40), 1080)}px;width:800px;top:0;text-align:center;${MF}${DIR}font-size:32px;letter-spacing:.15em;color:${paper};${onPage ? "" : "text-shadow:0 2px 10px #000"}">${label}</div></div>`; };
 
   NW.timeline = (items, o = {}) => { const w = o.w || 1500, n = items.length, step = w / (n - 1 || 1);
     return `<div style="position:relative;width:${w}px;height:300px;direction:ltr"><div style="position:absolute;left:0;right:0;top:110px;height:3px;background:${rgba(paper, .6)}"></div>
