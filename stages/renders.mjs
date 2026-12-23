@@ -22,7 +22,17 @@ export default async function renders(slug) {
   const aiDir = path.join(dir, "footage/ai"); mkdirSync(aiDir, { recursive: true });
   const index = readJson(path.join(dir, "footage/index.json"), []);
   const have = new Set(readdirSync(aiDir).filter((f) => f.endsWith(".png")).map((f) => f.slice(0, -4)));
-  const todo = want.filter((r) => !have.has(r.name));
+  let todo = want.filter((r) => !have.has(r.name));
+  // an earlier run of this video may still wait or work on Kaggle, or be finished: pick it up instead of sending it again
+  let queued = false;
+  if (todo.length && kaggleReady()) {
+    const ks = `${chOf(slug)}/${slug}`, st = run("node", ["scripts/kaggle.mjs", "status", ks, "images"], { allowFail: true }) || "";
+    if (/status "\S*(QUEUED|RUNNING)/i.test(st)) { queued = true; log("· already on Kaggle, waiting for that run"); }
+    else if (/status "\S*COMPLETE/i.test(st)) {
+      log(run("node", ["scripts/kaggle.mjs", "get", ks, "images"], { allowFail: true }).slice(-400));
+      const got = new Set(readdirSync(aiDir)); todo = todo.filter((r) => !got.has(`${r.name}.png`));
+    }
+  }
   let skipped = null;
   if (todo.length && !kaggleReady()) { skipped = "no Kaggle login (KAGGLE_USERNAME + KAGGLE_KEY)"; log(`· ${todo.length} AI renders skipped: ${skipped}. The plan uses real photos + graphics only (a fiction channel cannot run without them).`); }
   else if (todo.length) {
@@ -31,7 +41,7 @@ export default async function renders(slug) {
     const ks = `${chOf(slug)}/${slug}`;
     log(`→ ${todo.length} renders on Kaggle (free GPU, ~100 s each + queue)`);
     // Kaggle runs 2 GPU jobs at a time per account: when both are busy, wait for a free one (up to 9 h)
-    for (let w = 0; ; w++) {
+    for (let w = 0; !queued; w++) {
       let out = "", err = null;
       try { out = run("node", ["scripts/kaggle.mjs", "images", ks, path.relative(ROOT, pf)]); } catch (e) { err = e; out = e.message; }
       if (/maximum batch gpu session|session count/i.test(out)) { if (w >= 108) throw new Error("Kaggle GPUs stayed busy for 9 h"); if (w % 6 === 0) log("· both Kaggle GPUs are busy, waiting"); await sleep(300000); continue; }
