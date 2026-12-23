@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:09:10.085Z",
+ "updated": "2026-12-23T16:21:11.863Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2837,6 +2837,39 @@
    "error": null,
    "title": "إرم ذات العماد: ثماني نظريات عن مكانها",
    "updated": "2026-12-23T04:27:48.430Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "impact-desk--tacoma-narrows-1940",
+   "channel": "impact-desk",
+   "topic": "Tacoma Narrows (1940)",
+   "status": "active",
+   "added": "2026-12-23",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-23T16:21:06.999Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-23T16:21:06.999Z",
    "preview": null,
    "final": null
   }

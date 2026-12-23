@@ -646,6 +646,14 @@
    "topic": "Iram of the Pillars (Ubar)",
    "status": "active",
    "added": "2026-12-22"
+  },
+  {
+   "slug": "impact-desk--tacoma-narrows-1940",
+   "channel": "impact-desk",
+   "topic": "Tacoma Narrows (1940)",
+   "status": "active",
+   "added": "2026-12-23",
+   "started": "2026-12-23T16:18:08.685Z"
   }
  ]
 }

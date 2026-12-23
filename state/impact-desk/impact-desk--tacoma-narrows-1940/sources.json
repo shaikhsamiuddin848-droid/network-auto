@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Tacoma Narrows Bridge (1940)",
+  "url": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Tacoma Narrows Bridge",
+  "url": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Tacoma Narrows Bridge (1950)",
+  "url": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1950)",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Tacoma Narrows Bridge history - Tubby trivia",
+  "url": "https://www.wsdot.wa.gov/TNBHistory/tubby-trivia.htm",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Tacoma Narrows Bridge history - Eyewitness accounts",
+  "url": "https://www.wsdot.wa.gov/tnbhistory/eyewitnesses.htm",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Tacoma Narrows Bridge history",
+  "url": "http://www.wsdot.wa.gov/TNBhistory/",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": ":: Tacoma Narrows Bridge Collection :::",
+  "url": "https://content.lib.washington.edu/farquharsonweb/index.html",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Tacoma Narrows Bridge tolling | WSDOT",
+  "url": "https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling",
+  "file": "web-8.md"
+ }
+]

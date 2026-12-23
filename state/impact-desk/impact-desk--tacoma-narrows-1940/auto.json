@@ -1,0 +1,63 @@
+{
+ "slug": "impact-desk--tacoma-narrows-1940",
+ "channel": "impact-desk",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T16:19:57.200Z",
+   "at": "2026-12-23T16:21:05.959Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 67
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T16:21:05.960Z",
+   "at": "2026-12-23T16:21:06.998Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-23T16:21:06.999Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-23T16:21:06.999Z"
+}

@@ -1,0 +1,818 @@
+You are the writer and fact checker for the faceless YouTube channel IMPACT DESK (English): Disaster reconstruction in 24-72 h. Causes are possible until an official report says so; nobody is blamed before an official finding; no graphic detail.
+FORMAT "CASE FILE": an engineering investigation file: what happened second by second, how the thing should have worked, where it failed, what the official report found and what changed afterwards
+TOPIC: Tacoma Narrows (1940)
+Below: the channel rules, and the RAW SOURCES (Wikipedia + the pages they cite).
+
+YOUR JOB: write the full narration of a 12–18 minute video IN ENGLISH, using ONLY facts in the RAW SOURCES.
+- 14–22 scenes. Each scene = ONE paragraph of spoken narration (75–197 words); the last scene short. TOTAL 1,656–2,754 words (the voice reads ~150 words a minute). Never pad.
+- Structure: cold open in the worst moment (no greeting) → who they were and why they were there → the chain of decisions and events in order (the channel's spine: day counter / altitude / decisions …) → the lowest point → rescue or the end → what investigators found and what changed → a quiet last line.
+- The format's spine must be audible in the narration: an engineering investigation file: what happened second by second, how the thing should have worked, where it failed, what the official report found and what changed afterwards
+- Every number, date, name and quote must be in the sources; "reported" / "according to" / "experts think" where not settled; disputed points get both sides. No invented quotes, people or details.
+- Language: English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.
+- No lists, headings, stage directions or source tags inside the narration.
+- Title: honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji; in English.
+- CHAPTERS: 4–8 chapter cards ("FILE I…"), each starting at a scene (not scene 1), with a 1–4 word name in English.
+- PHOTOS: per scene 2–4 short ENGLISH Wikimedia Commons search phrases for REAL material of what that scene says (the place, the object, archive photos, maps, documents). Never a different place posing as this one.
+- RENDERS: 30–55 AI stills (16:9) in ENGLISH prompts for what no camera could film. Never an AI image of a real or named person: survivors, victims, crew and rescuers appear ONLY in real archive photos or as anonymous silhouettes / from behind / at a distance ("no faces"). No re-enactment of a real victim's death. Respect for the dead and the families. Prompt = "<subject>, <setting>, <light>" (the pipeline adds the channel's style). Name = short-kebab-case.
+- SOURCES: the pages the video relies on, as they should appear in the YouTube description ("Title — outlet/author, year: URL"), 5–14 lines, URLs taken from the sources.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers; section names stay in English):
+<<<TITLE>>>
+the title
+<<<ALT TITLES>>>
+3 other honest titles, one per line
+<<<HOOK>>>
+two sentences for the description (no clickbait)
+<<<TAGS>>>
+10–15 YouTube search tags, comma separated
+<<<CHAPTERS>>>
+2 | CHAPTER NAME
+5 | CHAPTER NAME
+(one line per chapter: first scene number | name)
+<<<PHOTOS>>>
+1: phrase; phrase; phrase
+(one line per scene)
+<<<RENDERS>>>
+1 | short-name | prompt
+(scene number | name | prompt)
+<<<SOURCES>>>
+- Title — outlet, year: https://…
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (every scene)
+<<<FACTCHECK>>>
+- which source supports each key number/date/claim (e.g. "S3: 248 people on board"), what you changed from the draft and why, what you left out because sources disagree
+
+========== CHANNEL RULES ==========
+# Impact Desk: channel rules
+
+Separate channel. Do not reuse names, intros, voice, music or graphics from Decoded Planet, Sketchy Money or Mega Machines.
+
+## Two lanes
+- **Breaking (speed wins):** a fresh disaster with wide U.S. interest. Publish within **24 hours if possible, 72 hours at most**. 8–12 minutes (~1,400 words). The engineering view of what happened, not a news recap.
+- **Evergreen (steady views):** true survival stories and lesser-known disasters with an official report. 15–22 minutes (~2,800 words). Published on days with no breaking story.
+- Follow-ups: when the NTSB/CSB preliminary report comes out (~30 days) or the final report (12–24 months), make an "update" video. This is the second wave of views.
+
+## Structure
+- **Breaking:** 0:00 the moment of impact (no gore), with one sharp question → 0:30 what we know for sure (confirmed board) → the timeline second by second (map/path + T-minus clock) → the engineering: how this thing is supposed to work, and where it broke → 2–3 possible causes, each marked "possible", "likely" or "ruled out" with who said it → what happens next (investigation steps and dates) → close.
+- **Evergreen:** cold open at the worst moment → who the people were (no AI faces of real people) → the day it started → the turning points → how they survived / why it failed → what changed afterwards (rules, designs) → close.
+
+## Facts and respect
+- In breaking videos, every cause is **"possible" until an investigator says otherwise**. Attribute everything: "the NTSB said", "according to the FAA", "video posted by…".
+- Never name or blame a pilot, driver or worker as the cause before the official finding. Victims are named only if officials or their families made the names public, and never in a title or thumbnail.
+- No bodies, blood, graphic injuries or audio of people dying. No "shocking deaths" style titles. Keep it engineering-led: this keeps ads on (YouTube limits ads on videos that exploit recent tragedies).
+- Re-check every fact on the day the voice is made. Pin a comment with corrections if anything changes after upload.
+
+## Footage
+- Prefer official images: NTSB/CSB/Coast Guard/FAA photos (public domain, but check each photo's credit: news-agency photos inside a report are not free).
+- Our own visuals do most of the work: maps (OpenStreetMap, credited), flight/track paths, cut-away diagrams, timelines, data cards.
+- News or bystander video: only short fair-use excerpts (≤ 8 s) the user downloads, with commentary over them and the source captioned. Never whole clips, never the main visual.
+- AI clips: generic scenes only (weather, sea, a runway at night). Never a real person, never a fake "real" crash shot. Tick YouTube's "altered or synthetic content" box when realistic AI is used.
+
+## Originality (YouTube "inauthentic content" policy)
+- Every video gets its own research, script and visuals. No template videos with swapped names, no re-reading of news articles.
+- Vary the openings and visuals between videos. One strong video beats three rushed ones.
+
+## Titles and thumbnails
+- Title formulas (rotate them): "The Last 90 Seconds of …", "Why … Really Collapsed", "The Mistake That … ", "How … Survived … Days …", "What the … Report Revealed".
+- Thumbnail: one clear object (the plane, the building, the raft) + one orange marker/arrow on the point of failure + max 3 words. No victims, no fake explosions.
+
+## Description
+- Sources list from `script.md`, every credit from `footage/credits.json`, map credit "(c) OpenStreetMap contributors", and the music line from `profile.json`.
+
+
+========== RAW SOURCES ==========
+### SOURCE S1: Tacoma Narrows Bridge (1940)
+https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)
+
+Tacoma Narrows Bridge (1940)
+https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)
+
+The 1940 Tacoma Narrows Bridge, the first bridge at this location, was a suspension bridge in the U.S. state of Washington that spanned the Tacoma Narrows strait of Puget Sound between Tacoma and the Kitsap Peninsula. It opened to traffic on July 1, 1940, and dramatically collapsed into Puget Sound on November 7 of the same year. The bridge's collapse has been described as "spectacular" and in subsequent decades "has attracted the attention of engineers, physicists, and mathematicians". Throughout its short existence, it was the world's third-longest suspension bridge by main span, behind the Golden Gate Bridge and the George Washington Bridge.
+Construction began in September 1938. From the time the deck was built, it began to move vertically in windy conditions, so construction workers nicknamed the bridge "Galloping Gertie". The motion continued after the bridge opened to the public, despite several damping measures. The bridge's main span finally collapsed in 40-mile-per-hour (64 km/h) winds on the morning of November 7, 1940, as the deck oscillated in an alternating twisting motion that gradually increased in amplitude until the deck tore apart. The violent swaying and eventual collapse resulted in the death of a Cocker Spaniel named "Tubby", as well as inflicting injuries on people fleeing the disintegrating bridge or attempting to rescue the stranded dog.
+Efforts to replace the bridge were delayed by US involvement in World War II, as well as engineering and finance issues, but in 1950, a new Tacoma Narrows Bridge opened in the same location, using the original bridge's tower pedestals and cable anchorages. The portion of the bridge that fell into the water now serves as an artificial reef.
+The bridge's collapse had a lasting effect on science and engineering. In many physics textbooks, the event is presented as an example of elementary forced mechanical resonance, but it was more complicated in reality; the bridge collapsed because moderate winds produced aeroelastic flutter that was self-exciting and unbounded: for any constant sustained wind speed above about 35 mph (56 km/h), the amplitude of the (torsional) flutter oscillation would continuously increase, with a negative damping factor, i.e., a reinforcing effect, opposite to damping. The collapse boosted research into bridge aerodynamics-aeroelastics, which has influenced the designs of all later long-span bridges.
+
+
+== Design and construction ==
+
+Proposals for a bridge between Tacoma and the Kitsap Peninsula date at least to the Northern Pacific Railway's 1889 trestle proposal, but concerted efforts began in the mid-1920s. The Tacoma Chamber of Commerce began campaigning and funding studies in 1923. Several noted bridge engineers were consulted, including Joseph B. Strauss, who went on to be chief engineer of the Golden Gate Bridge, and David B. Steinman, later the designer of the Mackinac Bridge. Steinman made several Chamber-funded visits and presented a preliminary proposal in 1929, but by 1931 the Chamber had cancelled the agreement because Steinman was not working hard enough to obtain financing. At the 1938 meeting of the structural division of the American Society of Civil Engineers, during the construction of the bridge, with its designer in the audience, Steinman predicted its failure.
+In 1937, the Washington State legislature created the Washington State Toll Bridge Authority and appropriated $5,000 (equivalent to $106,000 today) to study the request by Tacoma and Pierce County for a bridge over the Narrows.
+From the start, financing of the bridge was a problem: Revenue from the proposed tolls would not be enough to cover construction costs; another expense was buying out the ferry contract from a private firm running services on the Narrows at the time. Nonetheless, there was strong support for the bridge from the United States Navy, which operated the Puget Sound Naval Shipyard in Bremerton, and from the United States Army, which ran McChord Field and Fort Lewis near Tacoma.
+Washington State engineer Clark Eldridge produced a preliminary tried-and-true conventional suspension bridge design, and the Washington State Toll Bridge Authority requested $11 million (equivalent to $233 million today) from the federal Public Works Administration (PWA). Preliminary construction plans by the Washington Department of Highways had called for a set of 25-foot-deep (7.6 m) trusses to sit beneath the roadway and stiffen it.
+
+However, "Eastern consulting engineers" — by which Eldridge meant Leon Moisseiff, the noted New York bridge engineer who served as designer and consultant engineer for the Golden Gate Bridge — petitioned the PWA and the Reconstruction Finance Corporation (RFC) to build the bridge for less. Moisseiff and Frederick Lienhard, the latter an engineer with what was then known in New York as the Port Authority, had published a paper that was probably the most important theoretical advance in the bridge engineering field of the decade.
+Their theory of elastic distribution extended the deflection theory that was originally devised by the Austrian engineer Josef Melan to horizontal bending under static wind load. They showed that the stiffness of the main cables (via the suspenders) would absorb up to one-half of the static wind pressure pushing a suspended structure laterally. This energy would then be transmitted to the anchorages and towers. Using this theory, Moisseiff argued for stiffening the bridge with a set of eight-foot-deep (2.4 m) plate girders rather than the 25-foot-deep (7.6 m) trusses proposed by the Washington State Toll Bridge Authority. This approach meant a slimmer, more elegant design, and also reduced the construction costs as compared with the Highway Department's design proposed by Eldridge. Moisseiff's design won out, inasmuch as the other proposal was considered to be too expensive. On June 23, 1938, the PWA approved nearly $6 million (equivalent to $137.2 million today) for the Tacoma Narrows Bridge. Another $1.6 million ($36.6 million today) was to be collected from tolls to cover the estimated total $8 million cost ($183.0 million today).
+Following Moisseiff's design, bridge construction began on November 23, 1938. Construction took only nineteen months, at a cost of $6.4 million ($146.4 million today), which was financed by the grant from the PWA and a loan from the RFC.
+The Tacoma Narrows Bridge, with a main span of 2,800 feet (850 m), was the third-longest suspension bridge in the world at that time, following the George Washington Bridge between New Jersey and New York City, and the Golden Gate Bridge, connecting San Francisco with Marin County to its north.
+Because planners expected fairly light traffic volumes, the bridge was designed with two lanes, and it was just 39 feet (12 m) wide. This was quite narrow, especially in comparison with its length. With only the 8-foot-deep (2.4 m) plate girders providing additional depth, the bridge's roadway section was also shallow.
+The decision to use such shallow and narrow girders proved the bridge's undoing. With such minimal girders, the deck of the bridge was insufficiently rigid and was easily moved about by winds; from the start, the bridge became infamous for its movement. A mild to moderate wind could cause alternate halves of the centre span to visibly rise and fall several feet over four- to five-second intervals. This flexibility was experienced by the builders and workmen during construction, which led some of the workers to christen the bridge "Galloping Gertie". The nickname soon stuck, and even the public (when the toll-paid traffic started) felt these motions on the day that the bridge opened on July 1, 1940.
+
+
+== Attempt to control structural vibration ==
+Since the structure experienced considerable vertical oscillations while it was still under construction, several strategies were used to reduce the motion of the bridge. They included:
+
+attachment of tie-down cables to the plate girders, which were anchored to 50-ton concrete blocks on the shore. This measure proved ineffective, as the cables snapped shortly after installation.
+addition of a pair of inclined cable stays that connected the main cables to the bridge deck at mid-span. These remained in place until the collapse but were also ineffective at reducing the oscillations.
+Finally, the structure was equipped with hydraulic buffers installed between the towers and the floor system of the deck to damp longitudinal motion of the main span. The effectiveness of the hydraulic dampers was nullified, however, because the seals of the units were damaged when the bridge was sand-blasted before being painted.
+The Washington State Toll Bridge Authority hired Frederick Burt Farquharson, an engineering professor at the University of Washington, to make wind tunnel tests and recommend solutions to reduce the oscillations of the bridge. Farquharson and his students built a 1:200-scale model of the bridge and a 1:20-scale model of a section of the deck. The first studies concluded on November 2, 1940—five days before the bridge collapse on November 7. He proposed two solutions:
+
+To drill holes in the lateral girders and along the deck so that the airflow could circulate through them (in this way reducing lift forces).
+To give a more aerodynamic shape to the transverse section of the deck by adding fairings or deflector vanes along the deck, attached to the girder fascia.
+The first option was not favored, because of its irreversible nature. The second option was the chosen one, but it was not carried out, because the bridge collapsed five days after the studies were concluded.
+
+
+== Collapse ==
+
+On November 7, 1940, at around 9:45 a.m. PST, especially strong winds caused the bridge to sway wildly from side to side. At least two vehicles were on the bridge at the time – a delivery truck driven by Ruby Jacox and Arthur Hagen, employees of Rapid Transfer Company, and a vehicle driven by Leonard Coatsworth, editor at The News Tribune. The truck tipped over due to the swaying, while the car lost control and began to slide from side to side. Jacox, Hagen, and Coatsworth exited their respective vehicles and got off of the bridge on foot. Coatsworth's daughter's dog Tubby, with only three legs, was left inside the car.
+Coatsworth later described his experience.
+
+Around me I could hear concrete cracking. I started back to the car to get the dog, but was thrown before I could reach it. The car itself began to slide from side to side on the roadway. I decided the bridge was breaking up and my only hope was to get back to shore.
+On hands and knees most of the time, I crawled 500 yards [1,500 ft; 460 m] or more to the towers ... My breath was coming in gasps; my knees were raw and bleeding, my hands bruised and swollen from gripping the concrete curb ... Towards the last, I risked rising to my feet and running a few yards at a time ... Safely back at the toll plaza, I saw the bridge in its final collapse and saw my car plunge into the Narrows.
+Traffic was stopped to prevent additional vehicles from entering the bridge. Howard Clifford, a photographer for the Tacoma News Tribune, walked onto the bridge to try to save Tubby, but was forced to turn back when the span began to break apart in the center. At approximately 11:00 a.m., the bridge collapsed into the strait.
+
+Coatsworth received $814.40 (equivalent to $18,700 today)  in reimbursement from the Washington State Toll Bridge Authority for his car and its contents, including Tubby the Cocker Spaniel.
+
+
+=== Film of collapse ===
+
+The collapse was filmed with two cameras by Barney Elliott and by Harbine Monroe, owners of The Camera Shop in Tacoma, including the unsuccessful attempt to rescue Tubby. Their footage was subsequently sold to Paramount Pictures, which duplicated it for newsreels in black-and-white and distributed it worldwide to movie theaters. The footage was also incorporated into the storyline of Episode 1 of the 1950 serial Atom Man vs. Superman. Castle Films also received distribution rights for 8 mm home video. In 1998, The Tacoma Narrows Bridge Collapse was selected for preservation in the United States National Film Registry by the Library of Congress as being culturally, historically, or aesthetically significant. This footage is still shown to engineering, architecture, and physics students as a cautionary tale.
+Elliott and Monroe's footage of the construction and collapse was shot on 16 mm Kodachrome film, but most copies in circulation are in black and white because newsreels of the day copied the film onto 35 mm black-and-white stock. There were also film-speed discrepancies between Monroe's and Elliot's footage, with Monroe filming at 24 frames per second and Elliott at 16 frames per second. As a result, most copies in circulation also show the bridge oscillating approximately 50% faster than real time, due to an assumption during conversion that the film was shot at 24 frames per second rather than the actual 16 fps.
+Another reel of film emerged in February 2019, taken by Arthur Leach from the Gig Harbor (westward) side of the bridge, and one of the few known images of the collapse from that side. Leach was a civil engineer who served as toll collector for the bridge, and is believed to have been the last person to cross the bridge to the west before its collapse, trying to prevent further crossings from that side as the bridge became unstable. Leach's footage (originally on black-and-white film but then recorded to video cassette by filming the projection) also includes Leach's commentary at the time of the collapse.
+
+
+== Inquiry ==
+
+Theodore von Kármán, the director of the Guggenheim Aeronautical Laboratory and a world-renowned aerodynamicist, was a member of the board of inquiry into the collapse. He reported that the State of Washington was unable to collect on one of the insurance policies for the bridge because its insurance agent had fraudulently pocketed the insurance premiums. The agent, Hallett R. French, who represented the Merchant's Fire Assurance Company, was charged and tried for grand larceny for withholding the premiums for $800,000 worth of insurance (equivalent to $18.4 million today). The bridge was insured by many other policies that covered 80% of the $5.2 million structure's value (equivalent to $119.5 million today). Most of these were collected without incident.
+On November 28, 1940, the U.S. Navy's Hydrographic Office reported that the remains of the bridge were located at geographical coordinates 47°16′N 122°33′W, at a depth of 180 feet (55 meters).
+
+
+=== Federal Works Agency Commission ===
+A commission formed by the Federal Works Agency studied the collapse of the bridge. The board of engineers responsible for the report were Othmar Ammann, Theodore von Kármán, and Glenn B. Woodruff. Without drawing any definitive conclusions, the commission explored three possible failure causes:
+
+Aerodynamic instability by self-induced vibrations in the structure
+Eddy formations that might be periodic
+Random effects of turbulence, that is the random fluctuations in velocity of the wind.
+
+
+=== Cause of the collapse ===
+
+The original Tacoma Narrows Bridge was the first to be built with girders of carbon steel anchored in concrete blocks; preceding designs typically had open lattice beam trusses underneath the roadbed. This bridge was the first of its type to employ plate girders (pairs of deep I-beams) to support the roadbed. With the earlier designs, any wind would pass through the truss, but in the new design, the wind would be diverted above and below the structure. Shortly after construction finished at the end of June (opened to traffic on July 1, 1940), it was discovered that the bridge would sway and buckle dangerously in relatively mild windy conditions that are common for the area, and worse during severe winds. This vibration was transverse, one-half of the central span rising while the other lowered. Drivers would see cars approaching from the other direction rise and fall, riding the violent energy wave through the bridge. However, at that time the mass of the bridge was considered sufficient to keep it structurally sound.
+The failure of the bridge occurred when a never-before-seen twisting mode occurred, from winds at 40 miles per hour (64 km/h). This is a so-called torsional vibration mode (which is different from the transverse or longitudinal vibration mode), whereby when the left side of the roadway went down, the right side would rise, and vice versa, i.e., the two halves of the bridge twisted in opposite directions, with the center line of the road remaining still (motionless). This vibration was caused by aeroelastic fluttering.
+
+ Fluttering is a physical phenomenon in which several degrees of freedom of a structure become coupled in an unstable oscillation driven by the wind. Here, unstable means that the forces and effects that cause the oscillation are not checked by forces and effects that limit the oscillation, so it does not self-limit but grows without bound. Eventually, the amplitude of the motion produced by the fluttering increased beyond the strength of a vital part, in this case the suspender cables. As several cables failed, the weight of the deck transferred to the adjacent cables, which became overloaded and broke in turn until almost all of the central deck fell into the water below the span.
+
+
+==== Resonance (due to Von Kármán vortex street) hypothesis ====
+
+The bridge's spectacular destruction is often used as an object lesson in the necessity to consider both aerodynamics and resonance effects in civil and structural engineering. Billah and Scanlan (1991) reported that, in fact, many physics textbooks (for example Resnick et al. and Tipler et al.) wrongly explain that the cause of the failure of the Tacoma Narrows bridge was externally forced mechanical resonance. Resonance is the tendency of a system to oscillate at larger amplitudes at certain frequencies, known as the system's natural frequencies. At these frequencies, even relatively small periodic driving forces can produce large amplitude vibrations, because the system stores energy. For example, a child using a swing realizes that if the pushes are properly timed, the swing can move with a very large amplitude. The driving force, in this case the child pushing the swing, exactly replenishes the energy that the system loses if its frequency equals the natural frequency of the system.
+Usually, the approach taken by those physics textbooks is to introduce a first order forced oscillator, defined by the second-order differential equation
+
+where m, c and k stand for the mass, damping coefficient and stiffness of the linear system and F and ω represent the amplitude and the angular frequency of the exciting force. The solution of such ordinary differential equation as a function of time t represents the displacement response of the system (given appropriate initial conditions). In the above system resonance happens when ω is approximately ωr=k/m, i.e., ωr is the natural (resonant) frequency of the system. The actual vibration analysis of a more complicated mechanical system — such as an airplane, a building or a bridge — is based on the linearization of the equation of motion for the system, which is a multidimensional version of equation (eq. 1). The analysis requires eigenvalue analysis and thereafter the natural frequencies of the structure are found, together with the so-called fundamental modes of the system, which are a set of independent displacements and/or rotations that specify completely the displaced or deformed position and orientation of the body or system, i.e., the bridge moves as a (linear) combination of those basic deformed positions.
+Each structure has natural frequencies. For resonance to occur, it is necessary to have also periodicity in the excitation force. The most tempting candidate of the periodicity in the wind force was assumed to be the so-called vortex shedding. This is because bluff (non-streamlined) bodies — like bridge decks — in a fluid stream produce (or "shed") wakes, whose characteristics depend on the size and shape of the body and the properties of the fluid. These wakes are accompanied by alternating low-pressure vortices on the downwind side of the body, the so-called Kármán vortex street or von Kármán vortex street. The body will in consequence try to move toward the low-pressure zone, in an oscillating movement called vortex-induced vibration. Eventually, if the frequency of vortex shedding matches the natural frequency of the structure, the structure will begin to resonate and the structure's movement can become self-sustaining.
+The frequency of the vortices in the von Kármán vortex street is called the Strouhal frequency fs, and is given by
+
+Here, U stands for the flow velocity, D is a characteristic length of the bluff body and S is the dimensionless Strouhal number, which depends on the body in question. For Reynolds numbers greater than 1000, the Strouhal number is approximately equal to 0.21. In the case of the Tacoma Narrows, D was approximately 8 feet (2.4 m) and S was 0.20.
+It was thought that the Strouhal frequency was close enough to one of the natural vibration frequencies of the bridge, i.e., 2πfs=ω, to cause resonance and therefore vortex-induced vibration.
+In the case of the Tacoma Narrows Bridge, this appears not to have been the cause of the catastrophic damage. According to Farquharson, the wind was steady at 42 miles per hour (68 km/h) and the frequency of the destructive mode was 12 cycles/minute (0.2 Hz). This frequency was neither a natural mode of the isolated structure nor the frequency of blunt-body vortex shedding of the bridge at that wind speed, which was approximately 1 Hz. It can be concluded therefore that the vortex shedding was not the cause of the bridge collapse. The event can be understood only while considering the coupled aerodynamic and structural system that requires rigorous mathematical analysis to reveal all the degrees of freedom of the particular structure and the set of design loads imposed.
+Vortex-induced vibration is a far more complex process that involves both the external wind-initiated forces and internal self-excited forces that lock on to the motion of the structure. During lock-on, the wind forces drive the structure at or near one of its natural frequencies, but as the amplitude increases this has the effect of changing the local fluid boundary conditions, so that this induces compensating, self-limiting forces, which restrict the motion to relatively benign amplitudes. This is clearly not a linear resonance phenomenon, even if the bluff body has linear behavior, since the exciting force amplitude is a nonlinear force of the structural response.
+
+
+==== Resonance vs. non-resonance explanations ====
+Billah and Scanlan state that Lee Edson in his biography of Theodore von Kármán is a source of misinformation: "The culprit in the Tacoma disaster was the Karman vortex street."
+However, the Federal Works Administration report of the investigation, of which von Kármán was part, concluded that
+
+It is very improbable that the resonance with alternating vortices plays an important role in the oscillations of suspension bridges. First, it was found that there is no sharp correlation between wind velocity and oscillation frequency such as is required in case of resonance with vortices whose frequency depends on the wind velocity. 
+A group of physicists cited "wind-driven amplification of the torsional oscillation" as distinct from resonance:
+
+Subsequent authors have rejected the resonance explanation, and their perspective is gradually spreading to the physics community. The user's guide for the current American Association of Physics Teachers (AAPT) DVD states the bridge collapse "was not a case of resonance." Bernard Feldman likewise concluded in a 2003 article for the Physics Teacher that for the torsional oscillation mode, there was "no resonance behavior in the amplitude as a function of the wind velocity."
+An important source for both the AAPT user's guide and for Feldman was a 1991 American Journal of Physics article by K. Yusuf Billah and Robert Scanlan. According to the two engineers, the failure of the bridge was related to a wind-driven amplification of the torsional oscillation that, unlike a resonance, increases monotonically with increasing wind speed. The fluid dynamics behind that amplification is complicated, but one key element, as described by physicists Daniel Green and William Unruh, is the creation of large-scale vortices above and below the roadway, or deck, of the bridge. Nowadays, bridges are constructed to be rigid and to have mechanisms that damp oscillations. Sometimes they include a slot in the middle of the deck to alleviate pressure differences above and below the road. 
+To some degree the debate is due to the lack of a commonly accepted precise definition of resonance. Billah and Scanlan provide the following definition of resonance "In general, whenever a system capable of oscillation is acted on by a periodic series of impulses having a frequency equal to or nearly equal to one of the natural frequencies of the oscillation of the system, the system is set into oscillation with a relatively large amplitude." They then state later in their paper "Could this be called a resonant phenomenon? It would appear not to contradict the qualitative definition of resonance quoted earlier, if we now identify the source of the periodic impulses as self-induced, the wind supplying the power, and the motion supplying the power-tapping mechanism. If one wishes to argue, however, that it was a case of externally forced linear resonance, the mathematical distinction ... is quite clear, self-exciting systems differing strongly enough from ordinary linear resonant ones."
+
+
+== Link to the Armistice Day blizzard ==
+
+The weather system that caused the bridge collapse went on to cause the 1940 Armistice Day Blizzard that killed 145 people in the Midwestern United States:
+
+The strong winds in the Tacoma Narrows on 7 November 1940 were related to a remarkable low-pressure system that followed a track across the country and four days later produced the Armistice Day storm, one of the greatest storms ever to strike the Great Lakes region. For example, when the storm reached Illinois, the headline on the front page of the Chicago Tribune included the words "Heaviest winds in this century smash at city."
+ 
+
+
+== Fate of the collapsed superstructure ==
+Efforts to salvage the bridge began almost immediately after its collapse and continued into May 1943. Two review boards, one appointed by the federal government and one appointed by the state of Washington, concluded that repair of the bridge was impossible, and the entire bridge would have to be dismantled and an entirely new bridge superstructure built. With steel being a valuable commodity because of the involvement of the United States in World War II, steel from the bridge cables and the suspension span was sold as scrap metal to be melted down. The salvage operation cost the state more than was returned from the sale of the material, a net loss of over $350,000 (equivalent to $5,919,000 in 2022).
+The cable anchorages, tower pedestals and most of the remaining substructure were relatively undamaged in the collapse, and were reused during construction of the replacement span that opened in 1950. The towers, which supported the main cables and road deck, suffered major damage at their bases from being deflected 12 feet (3.7 m) towards shore as a result of the collapse of the mainspan and the sagging of the sidespans. They were dismantled, and the steel sent to recyclers.
+
+
+=== Preservation of the collapsed roadway ===
+
+The underwater remains of the highway deck of the old suspension bridge act as a large artificial reef, and these are listed on the National Register of Historic Places with reference number 92001068.
+The Harbor History Museum has a display in its main gallery regarding the 1940 bridge, its collapse, and the subsequent two bridges.
+
+
+=== A lesson for history ===
+Othmar Ammann, a leading bridge designer and member of the Federal Works Agency Commission investigating the collapse of the Tacoma Narrows Bridge, wrote:
+
+...bridge engineering is not, as popularly assumed, an exact science. While ordinary structures are closely controlled by ample experience and experiments, every structure which projects into new and unexplored fields of magnitude involves new problems, for the solution of which neither theory nor practical experience can furnish an adequate guide. It is then that we must rely largely on our judgment and if as a result errors or failures occur we must accept them as a price for human progress. 
+Following the incident, engineers took extra caution to incorporate aerodynamics into their designs, and wind tunnel testing of designs was eventually made mandatory.
+The Bronx–Whitestone Bridge, which is of similar design to the 1940 Tacoma Narrows Bridge, was reinforced shortly after the collapse. Fourteen-foot-high (4.3 m) steel trusses were installed on both sides of the deck in 1943 to weigh down and stiffen the bridge in an effort to reduce oscillation. In 2003, the stiffening trusses were removed and aerodynamic fiberglass fairings were installed along both sides of the road deck.
+A key consequence was that suspension bridges reverted to a deeper and heavier truss design, including the replacement Tacoma Narrows Bridge (1950), until the development in the 1960s of box girder bridges with an airfoil shape such as the Severn Bridge, which gave the necessary stiffness together with reduced torsional forces.
+
+
+== Replacement bridge ==
+
+Because of shortages in materials and labor as a result of the involvement 
+
+### SOURCE S2: Tacoma Narrows Bridge
+https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge
+
+Tacoma Narrows Bridge
+https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge
+
+The Tacoma Narrows Bridge is a pair of twin suspension bridges that span the Tacoma Narrows strait of Puget Sound in Pierce County, Washington. The bridges connect the city of Tacoma with the Kitsap Peninsula and carry State Route 16 (known as Primary State Highway 14 until 1964) over the strait. Historically, the name "Tacoma Narrows Bridge" has applied to the original bridge, nicknamed "Galloping Gertie", which opened in July 1940 but collapsed possibly because of aeroelastic flutter four months later, as well as to the successor of that bridge, which opened in 1950 and still stands today as the westbound lanes of the present-day two-bridge complex.
+The original Tacoma Narrows Bridge opened on July 1, 1940. The original bridge received its nickname "Galloping Gertie" for the vertical movement of the deck observed by construction workers during windy conditions. While engineers and engineering professor F. B. Farquharson were hired to seek ways to stop the odd movements, months' experiments were unsuccessful. The bridge became known for its pitching deck, and collapsed into Puget Sound the morning of November 7, 1940, under high wind conditions. Engineering issues, as well as the United States' involvement in World War II, postponed plans to replace the bridge for several years; the new bridge was opened on October 14, 1950.
+By 1990, population growth and development on the Kitsap Peninsula had caused traffic on the bridge to exceed its design capacity; as a result, in 1998 Washington voters approved a measure to support building a parallel bridge. After a series of protests and court battles, construction began in 2002 and the new bridge opened to carry eastbound traffic on July 16, 2007, while the 1950 bridge was reconfigured to carry westbound traffic.
+At the time of their construction, both the 1940 and 1950 bridges were the third-longest suspension bridges in the world in terms of main span length, behind the Golden Gate Bridge and George Washington Bridge. The 1950 and 2007 bridges are as of 2017 the fifth-longest suspension bridge spans in the United States and the 43rd-longest in the world.
+Tolls were charged on the bridge for the entire four-month service life of the original span, as well as the first 15 years of the 1950 bridge. In 1965, the bridge's construction bonds plus interest were paid off, and the state ceased toll collection on the bridge. Over 40 years later, tolls were reinstated as part of the financing of the twin span, and are at present collected only from vehicles traveling eastbound.
+
+
+== Original bridge (1940) ==
+
+The desire for the construction of a bridge in this location dates back to 1889 with a Northern Pacific Railway proposal for a trestle bridge; however, it was only in the late 1920s that interest in this project was revived. In 1937, the Washington State legislature created the Washington State Toll Bridge Authority and appropriated $5,000 to study the request by Tacoma and Pierce County for a bridge over the Narrows. The bridge was designed by Leon Moisseiff and cost $6.4 million.
+
+The first Tacoma Narrows Bridge opened to traffic on July 1, 1940. Its main span collapsed into the Tacoma Narrows four months later on November 7, 1940, at 11:00 a.m. (Pacific time) possibly as a result of aeroelastic flutter caused by a 42 mph (68 km/h) wind. The bridge collapse had lasting effects on science and engineering. In many undergraduate physics texts, the event is presented as an example of elementary forced resonance, with the wind providing an external periodic frequency that matched the natural structural frequency; the cause is still debated by engineers today. A contributing factor was its solid sides which did not allow wind to pass through the bridge's deck. Thus, its design allowed the bridge to catch the wind and sway, which ultimately took it down. It was the first suspension bridge to utilize these solid I-beams as a form of support for the road deck, as other bridges would incorporate trusses in their designs in order to catch the wind. Its failure also boosted research in the field of bridge aerodynamics and aeroelastic fields which have influenced the designs of all the world's great long-span bridges built since 1940.
+There were no human deaths in the collapse of the bridge. The only fatality was a Cocker Spaniel named Tubby, who perished after he was abandoned in a car on the bridge by his owner, Leonard Coatsworth. Professor Frederick Burt Farquharson, an engineer from the University of Washington who had been involved in the design of the bridge, tried to rescue Tubby but was bitten by the terrified dog when he attempted to remove him. The collapse of the bridge was recorded on Kodachrome 16 mm film by Barney Elliott and Harbine Monroe, owners of The Camera Shop in Tacoma, and shows Farquharson leaving the bridge after trying to rescue Tubby and making observations in the middle of the bridge. The film was subsequently sold to Paramount Studios, who then duplicated the footage for newsreels in black-and-white and distributed the film worldwide to movie theaters. Castle Films also received distribution rights for 8 mm home video.
+Elliott and Monroe's original films of the construction and collapse of the bridge were shot on 16 mm Kodachrome color film, but most copies in circulation are in black and white because newsreels of the day copied the film onto 35 mm black-and-white stock. There were also film speed discrepancies between Monroe and Elliot's footage, with Monroe filming his footage in 24 fps while Elliott had filmed his footage at 16 fps. As a result, most copies in circulation also show the bridge oscillating approximately 50% faster than real time, due to an assumption during conversion that the film was shot at 24 frames per second rather than the actual 16 fps. In 1998, The Tacoma Narrows Bridge Collapse was selected for preservation in the United States National Film Registry by the Library of Congress as being "culturally, historically, or aesthetically significant". This footage is commonly shown to engineering, architecture, and physics students as a means to teach about engineering disaster.
+The dismantling of the towers and side spans — having survived the collapse of the main span, but being damaged beyond repair — began shortly after the collapse and continued into May 1943. The United States' participation in World War II, as well as engineering and finance issues, delayed plans to replace the bridge.
+
+
+== Westbound bridge (1950) ==
+
+After the infamous fall of the original bridge, Professor Farquharson was commissioned again to test new designs for the bridge at the University of Washington, the home of these models. Tests ensured the new design would have a different outcome in high wind conditions than the first and construction began on April 12, 1948, following the completion of a financing and insurance plan. A major earthquake struck the construction site on April 13, 1949, but the only damage was to a cable that fell into the water and was recovered; a fire two months later on the west tower damaged equipment and tools but did not cause permanent damage. The 502-foot (153 m) towers were complete in July 1949 and the cables for the new bridge were finished on January 16, 1950. The current westbound bridge was designed and rebuilt with open trusses, stiffening struts and openings in the roadway to let wind through. It opened on October 14, 1950, and is 5,979 feet (1822 m) long—40 feet (12 m) longer than the first bridge. The new bridge cost $18 million to construct. Local residents nicknamed the new bridge Sturdy Gertie, as the oscillations that plagued the previous design had been eliminated. This bridge and its new parallel eastbound bridge are currently the fifth-longest suspension bridges in the United States.
+When built, the westbound bridge was the third longest suspension bridge span in the world. Like other modern suspension bridges, the westbound bridge was built with steel plates that feature sharp entry edges rather than the flat plate sides used in the original Tacoma Narrows Bridge (see the suspension bridge article for an example).
+The bridge was designed to handle 60,000 vehicles a day. It carried both westbound and eastbound traffic until the eastbound bridge opened on July 15, 2007. During the Hanukkah Eve windstorm of 2006, the bridge was closed for the first time in its operating existence due to heavy winds but reopened approximately 6 hours later.
+
+
+== Eastbound bridge (2007) ==
+
+In 1998, voters in several Washington counties approved an advisory measure to create a second Narrows span. Construction of the new span, which carries eastbound traffic parallel to the current bridge, began on October 4, 2002, and was completed in July 2007. The Washington State Department of Transportation (WSDOT) signed a design-and-construction agreement with Bechtel and Kiewit Pacific Co., who then engaged in a joint venture to construct eastbound. It was estimated by WSDOT that the project would cost $849 million to complete, but ultimately finished under budget at $786 million due to not using the funds allocated to emergency scenarios.
+On July 15, 2007, the eastbound section opened to a ceremonial 5K run across the newly constructed bridge. About 10,000 people participated in the event. After the run finished, a ceremonial ribbon cutting event took place on eastbound. WSDOT estimated 40,000 people would be in attendance for the opening, but 60,000 ultimately attended. A select few Washington State government officials partook in the ribbon cutting, such as Washington State Treasurer Michael Murphy, State Representative Pat Lantz, Chief of the Washington State Patrol John Batiste, and State Speaker of the House Frank Chopp. The bridge was dedicated in honor of State Representative Ruth Fisher and State Senator Robert "Bob" Oke, a South Kitsap resident, one of the main proponents of building the second span across Puget Sound between the Kitsap Peninsula and Tacoma.
+
+The eastbound bridge has an overall length of 5,400 feet (1,646 m), and a main span of 2,799 feet (853 m), making it the fifth largest suspension bridge in the United States. In comparison, the Golden Gate bridge in San Francisco has a total length of 7,782 feet (2,372 m) m or 1.7 miles.
+WSDOT collects a toll before entering the eastbound span. Tolls currently are $4.50 for "Good to Go" account holders with in-vehicle transponders, $5.50 for cash/credit card customers, and $6.50 for those who choose Pay-By-Mail. The existing span had been free of tolls since 1965. The new bridge was the first facility to use the new Good To Go electronic toll collection system. Tolls on the bridge are expected to pay off the loans and deferred sales tax by 2033.
+
+
+
+### SOURCE S3: Tacoma Narrows Bridge (1950)
+https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1950)
+
+Tacoma Narrows Bridge (1950)
+https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1950)
+
+The 1950 Tacoma Narrows Bridge is a suspension bridge in the U.S. state of Washington that carries the westbound lanes of Washington State Route 16 (known as Primary State Highway 14 until 1964) across the Tacoma Narrows strait, between the city of Tacoma and the Kitsap Peninsula. Opened on October 14, 1950, it was built in the same location as the original Tacoma Narrows Bridge, which collapsed due to a windstorm on November 7, 1940. It is the older of the twin bridges that make up the Tacoma Narrows Bridge crossing of the Tacoma Narrows, and carried both directions of traffic across the strait until 2007. At the time of its construction, the bridge was, like its predecessor, the third-longest suspension bridge in the world in terms of main span length, behind the Golden Gate Bridge and George Washington Bridge; it is now the 46th-longest suspension bridge in the world.
+Design work on a new Tacoma Narrows Bridge began shortly after the collapse of the original bridge. However, several engineering issues, the demand on steel created by the United States' involvement in World War II, and the state of Washington's inability to find an insurer, all pushed the start of construction to April 1948. The new bridge was designed with a wider deck and taller and wider towers than its predecessor, and addressed the wind issues that led to the original bridge's collapse. It opened to the public on October 14, 1950, and carried both directions of Primary State Highway 14 for over 40 years. Tolls were charged on the bridge until 1965, when the bonds were retired 13 years ahead of schedule. “The price tag for construction -- $11.2 million -- was one-third more than the Toll Bridge Authority estimated. The final construction cost estimate, made just prior to the bond issue, reached $13,738,000.”
+By 1990, population growth and development on the Kitsap Peninsula caused vehicular traffic on the bridge to exceed its design capacity. In 1998, voters in several Washington counties approved an advisory measure to create a twin bridge to span the Tacoma Narrows. After a series of protests and court battles, construction began on the second span in 2002. The second span opened in July 2007 to carry eastbound traffic, and the 1950 bridge was reconfigured to carry westbound traffic.
+
+
+== Design ==
+The designs for the 1950 Tacoma Narrows Bridge were drawn up not long after the 1940 collapse of its predecessor, which was colloquially known as “Galloping Gertie” because of oscillations in the structure noted during its construction. In July 1941, the Washington Toll Bridge Authority appointed Charles E. Andrew (who had been involved in Gertie's design and construction as a consultant) as principal engineer and chairman of the consulting board in charge of designing a new span across the Narrows. Members of the new design board included Dr. Theodore von Kármán, Glenn Woodruff, and the firm of Sverdrup and Parcel of Chicago, Illinois. To lead the design team, Andrew picked Dexter R. Smith as lead designer and principal architect. As early as October 1941, less than a year after Gertie's collapse, the WTBA had adopted a rough design for a new span. The new design closely resembled the original design for the 1940 span drawn up by Clark Eldridge. The cost of construction on the new design was then estimated at $7 million (US$161 million in present terms).
+Since the original bridge became a major asset in the short time it was in service, the U.S. Navy lobbied heavily for a combination highway/railroad span across the Narrows to replace Gertie, and proposed a steel-cantilever-type bridge over a suspension span. However, the extra steel needed to construct such a structure across the Narrows would have added an extra $8.5 million (US$195 million in present terms) to the construction cost, ruling out any possibility of such a structure ever being built.
+Furthermore, the proposed design needed new testing. A purely mathematical solution to designing suspension spans was not possible because little was known about the forces that brought down Gertie. In light of that fact, engineers chose to design the replacement, then subject scale mockups of the design in a specially built wind tunnel constructed at the University of Washington. According to Charles Andrew, "The only way to attack the problem, was to design a bridge, then build a model of that design and subject it to wind action." The testing was performed by Professor F. B. Farquharson, who had researched Gertie's motions prior to its collapse on November 7, 1940.
+From late 1941 onward, Professor Farquharson (as well as von Karman, who did his work at the California Institute of Technology in Pasadena, California) continued to work on the new bridge design. By 1943, he was working in a specially designed wind tunnel laboratory built on the University of Washington campus in Seattle. The facility was large enough to house a scale model of the completed bridge as long as 100 feet (30 m), plus section models for further testing. After Farquharson confirmed that Gertie collapsed due to its excessive flexibility and the aerodynamic forces as a result of the flexibility in its span, testing was then done on designs drawn by Smith. All of the new designs would feature a deep open stiffening truss instead of a solid plate girder.
+Testing on the new bridge design was begun in November 1943 and continued through 1945. The studies included 200 different configurations, to wind forces hitting the span at up to plus-or-minus 45-degrees perpendicular to the deck. Then, testing was performed on a design using open strips of wind grating placed in the roadway, which added even greater stability against torsional movement. A design with bottom lateral bracing on the stiffening truss was also tested to test the resistance against lateral movement. Then, a design was tested with motion damping devices located on the deck at three locations: one at each tower (one at each end of the main span, and one on each side span at the tower), and a set of damping devices at mid-span on each main cable.  Each of these steps in the design and testing phase were performed to reduce as much lateral and torsional movement as possible.
+After $80,000 (US$1.43 million in present terms) was spent in the design and testing of the new span, the design was completed on December 5, 1945. The WTBA finalized and approved revised designs from Dexter's drawings in December in April 1946, and minor revisions continued on until September. The new span was to have a construction cost of $8.5 million (US$152 million in present terms).
+
+The final designs of the Tacoma Narrows Bridge, once finalized, were a sharp and drastic contrast from the design by Leon Moisseiff. Instead of a thin plate girder, an open-air stiffening truss with a depth of 33 feet (10 m) would form the new road deck. Newer, larger towers that rose 58 feet (18 m) higher and 21 feet (6.4 m) wider than Gertie's towers, would support the bridge's main cables, now 20+1⁄4 inches (510 mm) in diameter versus Gertie's 17+1⁄2 inches (440 mm). Newer, larger anchor blocks would support a load that weighed 1.6 times as much as the original bridge. However, some elements of Galloping Gertie were incorporated into the 1950 span. The tower pedestals were enlarged and raised 17 feet (5.2 m). On the west end stood a 450-foot (140 m) long approach viaduct with the same 8-foot (2.4 m) deep girders Gertie's main deck had. This approach viaduct used three support towers, two with thin support beams and one with the structural complexity and design of one of Gertie's main towers, each spaced 150 feet (46 m) apart. The viaduct, after a structural examination, was kept and utilized as part of the 1950 bridge's design, with an additional box strut brace added to the tower closest the shoreline (officially known as Tower No. 3 in the design plans), and widening of the upper box strut for the new bridge's deck.
+The road deck itself was seen as a major innovation in suspension bridge design. Lanes of traffic on typical suspension bridge roadways are divided by dashed paint lines, a solid strip, or a set of two strips of paint. On the 1950 span's final roadway design, the 46-foot (14 m)-wide roadway was split into four lanes of traffic, each lane being 9+5⁄8 feet (2.9 m) wide. Each lane was separated by a 3-inch (76 mm) deep, 33-inch-wide (84 cm) open air wind grate. Bordering the outside lanes was a 19-inch (480 mm) open air wind grate that supported a 5-inch (130 mm) pipe curb elevated 1-foot (0.30 m) off the roadway. These also formed the separation between the roadway, and a 3-foot (0.91 m)-wide sidewalk on both sides that was fenced in by a 4-foot-high (1.2 m) railing.
+
+
+== Construction ==
+Constructing the replacement Tacoma Narrows Bridge was delayed for nearly a decade primarily due to the demand on steel created by World War II, and the fact that the state had trouble arranging insurance for the new span. On April 30, 1947, Governor Monrad Wallgren had announced that insurance had finally been arranged. It wasn't until August 1947 that Washington finally requested bids for the construction, and by that time, the price tag for construction went from $8.5 million (US$152 million in present terms) to $11.2 million (US$161 million in present terms). On October 15, the state opened bids for the construction, with Bethlehem Pacific Steel Corporation bidding $8,263,904 (US$119 million in present terms) on construction of the superstructure, and John A. Roebling's Sons Company of San Francisco bidding $2,932,681 (US$42.3 million in present terms) for the construction of the suspension cable system.
+After several delays involving final financing, the WTBA finally offered a $14 million (US$202 million in present terms) bond that was to be repaid via tolls on the bridge, as well as Pierce County offering a $1.5 million (US$21.6 million in present terms) bond guarantee fund. On March 12, 1948, the state finally completed bond financing. And after steel became more readily available, the puzzle pieces began falling together in rapid fashion. The construction contracts were finally awarded on March 31, and April 1, and by April 9, earth moving began at the remains of Gertie's east cable anchorage.
+
+
+=== Anchorages ===
+Since the replacement span was going to be 1.6 times heavier than the bridge it replaced, as well as four lanes instead of two, modification and partial demolition was necessary to begin construction on the newer, and much more massive, cable anchorages at each end of the bridge. The center of the old anchorages were kept as cores, and a newer eyebar system set at 60 feet (18 m) apart (versus 39 feet [12 m] for the previous bridge) were constructed. They would support a much larger cable load from the original 28 million pounds (13 kt) to a much heavier 36 million pounds (16 kt), and consisted of steel eyebars 62 feet (19 m) long, with 26-inch (660 mm) diameter shoes, embedded into new concrete. Each new anchor would weigh 54,000 short tons (49,000 t) and would be embedded deep into compacted soil. Construction of the new cable anchorages was started during the summer of 1948 and continued into 1949.
+
+
+=== Tower pedestals ===
+Due to the 150-foot (46 m) water depth of the narrows, the Tower Pedestals are each the size of a 20-story office building, with an overall size of 130 by 80 by 225 feet (40 m × 24 m × 69 m), on which rest the 510-foot-tall (160 m) towers. They are designed to withstand daily 7-knot (13 km/h; 8.1 mph) currents and a twice-daily 15-foot (4.6 m) tidal swing. Each tower pedestal used 34,000 cubic yards (26,000 m3) of concrete for construction.
+The tower pedestals had creosote timber fenders, which were installed in 1948 to deflect marine debris and traffic, which were removed sometime between 1995 and 2000.
+The tower pedestals that supported Gertie's towers were found to be structurally sound and unharmed after the failure of that span, and were reused for the current bridge. The towers of the 1940 span in their short service time experienced corrosion from salt water spray at their bases, so engineers constructed new tops to the pedestals, at the same time the anchorages were being built, to allow for tower construction to begin in near unison. The new tower pedestals (called piers in the designs) were raised 17 feet (5.2 m) to prevent the corrosion issue, and were enlarged where the towers would stand to provide more structural rigidity. The east and west piers were completed in mid-December 1948.
+
+
+=== Towers ===
+The original towers for the 1940 Tacoma Narrows Bridge featured four deep, box-shaped struts (two below the roadway and two above), as well as being tapered from being 50 feet (15 m) wide at the base to 39 feet (12 m) at the top. The new towers of the replacement span were to be the same width both at the bottom and the top, and were to feature a deep X-bracing system with three 45-foot-deep (14 m) single X-brace struts below the road deck and a series of three double-X brace struts of varying depths above the roadway (top being 23 ft 5 in (7.14 m), middle being 24 ft 6 in (7.47 m), and the bottom being 26 ft 6 in (8.08 m)). Tower construction began January 1, 1949, and progressed rapidly. Work went ahead of schedule and by April 1949, the 21-short-ton (19 t) steel cable saddles were prepared for lifting. On April 13, 1949, the north cable saddle on the east tower was bolted into place on a set of shims to allow workers to rivet the top plate into place. Then, disaster struck. That morning, an earthquake measuring 7.1 rattled the Puget Sound region. The earthquake caused the towers to sway 6 feet (1.8 m) from vertical, causing the cable saddle to shear its bolts and fall off the tower. The saddle fell 510 feet (160 m) below. It missed the pedestal, and plunged straight through a barge, to a final resting spot 135 feet (41 m) below the surface of the Narrows, 75 feet (23 m) away from the pedestal. The resulting impact sank the barge, taking a compressor and numerous other tools with it. Divers soon located the cable saddle in a deep hole during a slack tide (the only time divers could operate, and slack tides only occurred at night). After a three-day delay, it was raised to the surface, repaired (the impact bent a corner on it), and reinstalled. The earthquake delayed completion of both the east and west towers on the bridge. After the earthquake's aftershocks subsided, work resumed, and by July 17 both towers were announced as being completed.
+
+
+=== Cables ===
+
+Construction of the main cables began by erecting their 10-foot (3.0 m) wide catwalks in July. On July 17, 1949, the first catwalk line was towed via tugboat across the Narrows, then lifted onto the towers.  The catwalks, consisting of 1-inch-diameter (2.5 cm) wire base cables, cyclone-wire fencing, and a 4-foot (1.2 m) center section of wood slats, were erected in 200-foot (61 m) sections. On September 15, the catwalks were completed and the spinning gear was in place. Harold Hills, a field engineer for Roebling's Sons Company, became the first man to cross the Narrows via the catwalks. On the following day, Harry Cornelius, an inspector for the WTBA became the second to cross the Narrows on the catwalks.
+To begin preparations for spinning the main cables, Roebling's Sons had set up a reeling plant on the Tacoma tidal flats. 100,000,000 feet (30,000,000 m) of galvanized steel wire, the total amount needed for both main cables, began arriving in 350 pounds (160 kg) coils. Shipped in from Trenton, New Jersey, these coils were then transferred to intermediate reels, then wound onto a final reel of steel wire that held it at uniform tension. Each 8-foot (2.4 m) diameter reel of wire weighed 9 short tons (8.2 t), and contained 36 miles (58 km) of wire.
+On October 13, the guide wires for cable operations were installed, and cable spinning operations began. Nineteen cable strands, each carrying 458 number 6-gauge steel wire comprised the main suspension cables (a total of 8,705 per cable). The first strand to be completed was a cable strand on the north cable, on October 26. Working three shifts 24 hours per day, Roebling's Sons were delayed a few times due to weather and high winds. On January 16, 1950, amidst one of the worst winters in local record, workers completed the main cables. Cable band placement and vertical suspender cable installation was complete by March 7, and deck construction began almost immediately.
+
+
+=== Stiffening truss ===
+
+Construction of the new road deck and stiffening truss of the 1950 span was conducted differently than had been done in Gertie's case. In 1940, the road deck was prefabricated in 100-foot-long (30 m) sections on the Tacoma tidal flats, then barged to the site via tugboats and hoisted into place via gantry cranes installed on the main cable. When construction of the road deck began in early March, workers installed a Chicago boom high above the roadway level, upon which prefabricated stiffening truss assemblies, each 32 by 60 feet (9.8 by 18.3 m), were hoisted into place. After the deck assemblies were hoisted into place and finished, four traveling derricks were then lifted onto the completed deck sections. After the traveling derricks (called "layleg rigs" by the crew) were assembled and readied, the deck was then assembled in a series of steps. On the new bridge, the stiffening truss featured a series of outer members called "chords" that formed the top and bottom of the stiffening truss. These were installed first, then the diagonal and vertical truss members on the sides were installed. Next, an 11-foot-deep (3.4 m) stiffening truss "floor beam" perpendicular to the length of the bridge was installed at intervals of 32 feet (9.8 m) (the distance between suspender cables; they were installed at each vertical beam member in the stiffening truss). These floor beams, each 60 feet (18 m) wide, would form the upper lateral stiffening mechanism in the deck itself. After the floor beams were installed, at alternate floor beam panel points a set of diagonal bracing struts were installed. Then, a series of lateral bracing struts were installed on the top and bottom of the road deck that connected to the outer steel chords. Next, a series of eight 18-inch-deep (46 cm) I-beam "stringers" were installed (positioned longitudinally). This was the final steelwork step involved, and the deck was soon raised 1 foot 6 inches (0.46 m) on each corner to attach the suspender cables and their "jewels" to the vertical stiffening truss members.
+Unlike Gertie, whose preassembled deck sections were first raised into place at the center of the main span and the ends of the side spans, on the new bridge the stiffening truss was erected first at each tower, and then progressed outwards. Four work crews, one on each side span and two on the main span (one each side) worked together completing each step in 64-foot (20 m) intervals (completing an average of 128 feet (39 m) of steelwork per day). The side span crews worked towards shore and the main span crews worked towards each other, and by May 1949, work was nearing completion. On May 28, ironworkers installed the closing top chord on the main span, and over the next two days workers finished closing the span up. On June 1, the steel stiffening truss of the road deck was declared complete.
+
+
+=== Final deckwork and construction ===
+Throughout the summer of 1950, as many as 200 men were involved in the final steps of completion of the 1950 Tacoma Narrows Bridge. On July 24, workers from Roebling's Sons were involved in wrapping and caulking the suspender cable bands, and the railings on the sidewalks were being completed. By August 22, the road deck was taking shape, as workers continued concrete pours for the roadway. Painting began that week, as eleven men worked the paint crew sandblasting and painting the stiffening truss. The bridge received its first coat of "Narrows Green" paint - a grayish-green hue (its predecessor had been painted the same color a decade before). By September 30, workers installed the finishing touches on the toll plazas, including installing sheetrock and plumbing. The midspan and tower hydraulic damping mechanisms were also installed, and workers began removing the catwalks, tower buttresses, and other working platforms.
+Work also progressed at the west end of the bridge, where workers modified the 450-foot-long (140 m) approach viaduct that once had been a part of the 1940 span for use in the 1950 bridge. There, workers added bracing and brackets that would widen the viaduct from 39 feet (12 m), to accommodate the widened roadway width of 48 feet (15 m).
+
+
+== Opening and tolled operation ==
+The bridge opened to toll-paid traffic on October 14, 1950. The opening day tolls were fifty cents one way per car and driver, and an additional ten cents per passenger. Thousands attended opening day ceremonies, including Governor Arthur B. Langlie. A commemorative pamphlet published by the Tacoma News Tribune was distributed, as well as scores of speeches given. After 30 months of construction, the Narrows was bridged again.
+Traffic counts following the opening day ceremonies steadily rose in the first few years, just as they had in the four months Gertie was in service. Five years after the bridge opened, the average count was 4,699 vehicles per day. By 1960, an average of 6,218 vehicles crossed, and in 1965, fifteen years after the bridge opened, the figure from 1960 was doubled. With an average of 11,267 vehicles per day, the Washington Toll Bridge Authority soon removed the tolls. In early 1965, a bill passed the state legislature removing the tolls, and on May 14, 1965, in a ceremony at the toll plaza, Governor Dan Evans signed the legislation that removed the tolls. The tolls were removed 13 years ahead of schedule after the bonds had been paid off; the accrued revenue stood at $19 million (US$254 million in present terms).
+
+
+== Traffic increases ==
+For the first few decades after its opening, traffic congestion was no issue. Off of the west end of the bridge, Highway 16 (until 1964, it was signed as Primary State Highway 14-PT) transformed to a four-lane freeway from a narrow two-lane country highway. By the late 1980s, as developers began constructing housing and shopping mall projects in Gig Harbor, Highway 16 was expanded and realigned from a meandering two-lane country road to a four-lane freeway that stretched from Tacoma to Gorst. As a result, traffic congestion grew enough to where backups began occurring. In 1980, average counts were at 38,973 vehicles per day. In 1990, the figure increased to 66,573, exceeding its designed daily capacity by 6,573. Many of the backups on the bridge occurred on the east end as workers from Tacoma headed towards their homes in Gig Harbor, and those backups would stretch as far as Interstate 5 nearly 6 miles (9.7 km) away. These backups continued to get worse, and by 2000, the average daily count of traffic on the Tacoma Narrows Bridge was 88,000. This prompted the state legislature to call an advisory vote to build a new span across the Narrows. After a series of protests, both inside and outside of the courtroom, it was made official on October 5, 2002, as groundbreaking occurred for the new bridge.
+
+
+== Lasting legacy on bridge design ==
+The failure of the 1940 Tacoma Narrows Bridge, along with the design of the 1950 Tacoma Narrows Bridge, led to a number of firsts in suspension bridge design. The 1950 bridge was the first to be designed and tested in wind tunnels, and was the first suspension bridge designed and built with hydraulic motion damping devices.
+
+
+== Maintenance, and the bridge today ==
+
+The 1950 Tacoma Narrows Bridge undergoes a rigorous maintenance schedule that is a year-long effort. Maintenance crews often perform replacement of steel parts, and inspect the steel cables and towers at night or at low traffic hours. Painting the bridge is also a drawn-out task. Working only during the summer months, it takes ten years to paint the span. The color of the bridge is officially known as "Narrows Green", a grayish-green hue that was the original color of the ill-fated 1940 span (called Chrome Green in a 1940 newspaper report on the final stages of Gertie's construction).
+The bridge has also survived several major earthquakes and severe weather events since its completion. The first earthquake occurred during construction on April 13, 1949, and knocked the north cable's 21-short-ton (19 t) steel saddle from the east tower. Another strong earthquake struck the region on April 29, 1965. In 1999 a series of moderate earthquakes struck the region, and the most recent earthquake is the 2001 Nisqually earthquake. Even though the bridge escaped damage in all of those earthquakes, the 1949 earthquake still has a lasting legacy hold on the span. As a result of the north cable saddle's plunge from the east tower, and resulting three-day stay in 135 feet of salt water, it now corrodes more than twice as fast as its counterparts. During the Hanukkah Eve windstorm of 2006, the bridge was closed for the first time in its operating existence due to heavy winds but reopened approximately 6 hours later; no damage was reported.
+On the bridge's 50th anniversary in 2000, a private firm that inspected the span concluded that "it is one of the best for its maintenance and condition" and overall, the Tacoma Narrows Bridge remains one of the best maintained spans in the nation.
+Today, the bridge serves as the westbound span over the Narrows.
+
+
+== Construction deaths ==
+As with its predecessor, construction deaths occurred while building the 1950 span. The first was on May 24, 1948.
+Robert E. Drake, who had been employed by the Woodworth Company was busy with a group of men doing cable work at the west anchorage. His death was due to the breaking of a cable on a derrick, which sent the boom directly on top of him. The second death, on April 7, 1950, was that of 36-year-old ironworker Lawrence S. Gale. His death was due to a temporary weld failure at a lower chord cross strut at panel 33. It was Gale's first day on the job building the stiffening truss work, and he had noticed a weld that didn't look right. He was going to repair the weld, when it broke. He plunged 120 feet (37 m) into the Narrows, along with 40 short tons (36 t) of steel. A memorial was held on a scow.
+On June 6, 1950, workers were installing temporary wooden timbers for the concrete trucks pouring the deck. One worker stepped out to walk on a fresh stretch of timbers, and missed. Workers recalled hearing his impact with the water below sounding like an artillery piece going off.
+A welder, Ray Bradley was working with a crew of men installing an expansion joint on July 31, 1950. That day, it was raining heavily and Ray had reached down to grab the wire lead for a welding machine. According to the Pierce County Coroner's report, he suffered a heart attack, although bridgemen believed his death was the result of electrocution.
+
+
+
+### SOURCE S4: Tacoma Narrows Bridge history - Tubby trivia
+https://www.wsdot.wa.gov/TNBHistory/tubby-trivia.htm
+
+Tacoma Narrows Bridge history - Tubby trivia
+https://www.wsdot.wa.gov/TNBHistory/tubby-trivia.htm
+
+Title: Tacoma Narrows Bridge history - Tubby trivia
+
+URL Source: https://www.wsdot.wa.gov/TNBHistory/tubby-trivia.htm
+
+Markdown Content:
+"Tubby" the dog fell into fame when Galloping Gertie collapsed on November 7, 1940. As the only victim of that great disaster, Tubby has earned a special place in the hearts of many. His death symbolizes the drama of that terrible day. All that is known about the unfortunate pooch is here. These few facts are a small but meaningful way to honor his unique place in history.
+
+**Bite costs life**  
+ Tubby crouched in the back seat of Leonard Coatsworth's car on November 7, 1940. When the car stopped because of Galloping Gertie's violent motion, Coatsworth abandoned the car. He tried to return to the car for Tubby, but couldn't. The bridge's motion had become too violent. Coatsworth's colleague, photographer Howard Clifford tried, but failed. Professor Farquharson, a dog lover, decided to try. He managed to reach the car, and opened the door to coax Tubby out. He tried to calm the sick, terrified pooch, but Tubby snapped at the friendly hand, nipping the knuckle. Farquharson gave up and staggered back to safety moments before the bridge collapsed. A photo of Farquharson appeared the next day in the Seattle Post-Intelligencer, showing his left index finger wrapped with a bandage. The photo caption read "Token of 'Gratitude.'"
+
+**Where was Tubby?**  
+ Leonard Coatsworth abandoned his car and Tubby approximately 450 feet past the East Tower and 1,895 feet (631 yards) past the Toll Plaza. 3.
+
+**3-Legged pooch**  
+ We don't know a lot about Tubby. We do know that he was a black male Cocker Spaniel and belonged to Leonard Coatsworth's daughter. Coatsworth's wife, Ethel, told a newspaper reporter in 1975 that Tubby "had three legs and was paralyzed."
+
+**Tubby's car - gone but not forgotten**  
+ Reporter Leonard Coatsworth, who lost his car and poor Tubby when Galloping Gertie collapsed, had trouble getting reimbursed for his loss. He sent in a claim, but six months passed with no news and no money. Finally, Coatsworth wrote a letter to the Washington State Toll Bridge Authority, pleading for a response. A couple weeks later, the WSTBA replied that they had never received his first request. More time passed. Finally, the WSTBA reimbursed Coatsworth $450.00 for the loss of his car. They had already paid him $364.40 for the loss of his car's "contents".
+
+**How much was Tubby worth?**  
+ The WSTBA reimbursed Coatsworth for the loss of his car's "contents," which would have included Tubby, a total of $364.40. Coatsworth received a separate check for $450.00 for the value of the car.
+
+**How far did Tubby fall?**  
+ We don't know exactly. From the roadway to the water the distance at mid-span was about 200 feet. But, the road was tilting wildly at the time of the collapse, so there is no way to give an exact figure.
+
+**The mystery of Tubby's bones**  
+ The exact location of Coatsworth's car (with Tubby's remains) is a mystery. The water depth near the East Pier where Coatsworth's car landed is about 125 feet. But, the swift tides of the Narrows quickly moved the car away from Galloping Gertie's ruins.
+
+
+### SOURCE S5: Tacoma Narrows Bridge history - Eyewitness accounts
+https://www.wsdot.wa.gov/tnbhistory/eyewitnesses.htm
+
+Tacoma Narrows Bridge history - Eyewitness accounts
+https://www.wsdot.wa.gov/tnbhistory/eyewitnesses.htm
+
+Title: Tacoma Narrows Bridge history - Eyewitness accounts
+
+URL Source: https://www.wsdot.wa.gov/tnbhistory/eyewitnesses.htm
+
+Markdown Content:
+## Eyewitness accounts of November 7, 1940
+
+The following accounts by eyewitnesses are excerpted from official reports, newspapers, plus an interview and an unpublished memoir.
+
+### What's here?
+
+*   [Clark Eldridge](https://www.wsdot.wa.gov/tnbhistory/eyewitnesses.htm#1)
+*   [F.B. "Bert" Farquharson](https://www.wsdot.wa.gov/tnbhistory/eyewitnesses.htm#2)
+*   [Winfield Brown](https://www.wsdot.wa.gov/tnbhistory/eyewitnesses.htm#3)
+*   [Leonard Coatsworth](https://www.wsdot.wa.gov/tnbhistory/eyewitnesses.htm#4)
+*   [Ruby Jacox](https://www.wsdot.wa.gov/tnbhistory/eyewitnesses.htm#5)
+*   [Howard Clifford](https://www.wsdot.wa.gov/tnbhistory/eyewitnesses.htm#6)
+
+![Image 1: Section of concrete from roadway splashes into the Narrows below Galloping Gertie WSDOT](https://www.wsdot.wa.gov/tnbhistory/img/C3-6-collapse-1st-concrete.jpg)
+Section of concrete from roadway splashes into the Narrows below Galloping Gertie WSDOT
+
+### [](https://www.wsdot.wa.gov/tnbhistory/eyewitnesses.htm)Clark Eldridge - Project Engineer, WA State Toll Bridge Authority
+
+"It was my bridge."
+
+> "I was in my office about a mile away, when word came that the bridge was in trouble. At about 10 o'clock Mr. Walter Miles called from his office to come and look at the bridge, that it was about to go.
+> 
+> 
+> "The center span was swaying wildly, it being possible first to see the entire bottom side as it swung into a semi-vertical position and then the entire roadway."
+> 
+> 
+> "I observed that all traffic had been stopped and that several people were coming off the bridge from the easterly side span. I walked to tower No. 5 and out onto the main span to about the quarter point observing conditions. The main span was rolling wildly. The deck was tipping from the horizontal to an angle approaching forty-five degrees. The entire main span appeared to be twisting about a neutral point at the center of the span in somewhat the manner of a corkscrew."
+> 
+> 
+> "At tower No. 5, I met Professor Farquharson, who had his camera set up and was taking pictures. We remained there a few minutes and then decided to return to the east anchorage warning people who were approaching to get off of the span.  
+>  "At that time, it appeared that should the wind die down, the span would perhaps come to rest and I resolved that we would immediately proceed to install a system of cables from the piers to the roadway levelin the main span to prevent any recurrence...."
+> 
+> 
+> "I was then informed that a panel of laterals in the center of the span had dropped out and a section of concrete slab had fallen. I immediately went to the south side of the view plaza. The bridge was still rolling badly. I returned to the toll plaza and from there observed the first section of steel fall out of the center. From then on successive sections towards each tower rapidly fell out."
+> 
+> 
+> In his 1986 unpublished memoir, Eldridge wrote,"I go over the Tacoma bridge frequently and always with an ache in my heart. It was my bridge."
+
+### [](https://www.wsdot.wa.gov/tnbhistory/eyewitnesses.htm)F.B. "Bert" Farquharson - Professor of Engineering, University of Washington
+
+"I thought she would be able to fight it out"
+
+> "I was the only person on the Narrows Bridge when it collapsed. When I arrived at about a quarter to ten o'clock, the bridge was moving in the familiar rippling motion we were studying and seeking to correct.
+> 
+> 
+> "About a half hour later, it started a lateral twisting motion, in addition to the vertical wave. It had never done that before.
+> 
+> 
+> "At least six lamp posts were snapped off while I watched. A few minutes later, I saw a side girder bulge out. But, though the bridge was bucking up at an angle of 45 degrees, I thought she would be able to fight it out. But, that wasn't to be.
+> 
+> 
+> "I saw the suspenders (vertical cables) snap off and a whole section caved in. The bridge dropped from under me. I fell and broke one of my cameras. The portion where I was had dropped 30 feet when the tension was released.
+> 
+> 
+> "I kneeled on the roadway and stayed to complete the picture."
+
+### [](https://www.wsdot.wa.gov/tnbhistory/eyewitnesses.htm)Winfield Brown
+
+Twenty-five year old college student Winfield Brown decided to walk onto Gertie shortly before 10 a.m. that morning."I decided I'd like to get a little fun out of it,"he later said. So, he paid the 10-cent toll and strolled onto the rolling bridge.
+
+> "After walking to the tower on the other side and back, I decided to cross again. It was swaying quite a bit. About the time I got to the center, the wind seemed to start blowing harder, all of a sudden. I was thrown flat. A car came up about that time. The driver got out, walking and crawling on the other side. We didn't have time for any conversation."
+> 
+> 
+> "Time after time I was thrown completely over the railing. When I tried to get up, I was knocked flat again. Chunks of concrete were breaking up and rolling around. The knees were torn out of my pants, and my knees were cut and torn."
+> 
+> 
+> "I don't know how long it took to get back. It seemed like a lifetime. During the worst parts, the bridge turned so far that I could see the Coast Guard boat in the water beneath."
+> 
+> 
+> "As soon as I got off the bridge, I became sick. So, I went to the home of a cousin and laid down for a while. I've been on plenty of roller coasters, but the worst was nothing compared to this."
+> 
+> 
+> "When I got back, I remembered the bridge man [toll collector] had said something about a dime each way. I mentioned it to him.
+> 
+> 
+> "He said, 'Skip it'."
+
+### [](https://www.wsdot.wa.gov/tnbhistory/eyewitnesses.htm)Leonard Coatsworth - News editor, Tacoma News Tribune
+
+> "I saw the Narrows bridge die today, and only by the grace of God, escaped dying with it. . . .
+> 
+> 
+> "I drove on the bridge and started across. In the car with me was my daughter's cocker spaniel, Tubby. The car was loaded with equipment from my beach home at Arletta.  
+>  "Just as I drove past the towers, the bridge began to sway violently from side to side. Before I realized it, the tilt became so violent that I lost control of the car. . . . I jammed on the brakes and got out, only to be thrown onto my face against the curb."
+> 
+> 
+> "Around me I could hear concrete cracking. I started back to the car to get the dog, but was thrown before I could reach it. The car itself began to slide from side to side on the roadway. I decided the bridge was breaking up and my only hope was to get back to shore."
+> 
+> 
+> "On hands and knees most of the time, I crawled 500 yards or more to the towers . . . . My breath was coming in gasps; my knees were raw and bleeding, my hands bruised and swollen from gripping the concrete curb . . . . Toward the last, I risked rising to my feet and running a few yards at a time . . . . Safely back at the toll plaza, I saw the bridge in its final collapse and saw my car plunge into the Narrows."
+> 
+> 
+> "I saw Clark Eldridge (Toll Bridge Authority engineer), his face white as paper. If I feel badly, I thought, how must he feel?"
+> 
+> 
+> "With real tragedy, disaster and blasted dreams all around me, I believe that right at this minute what appalls me most is that within a few hours I must tell my daughter that her dog is dead, when I might have saved him."
+
+### [](https://www.wsdot.wa.gov/tnbhistory/eyewitnesses.htm)Ruby Jacox
+
+> Several minutes before Leonard Coatsworth drove onto the Narrows Bridge, the next-to-last vehicle on the rolling span was a delivery truck owned by the Rapid Transfer Company. Inside were business partners Ruby Jacox and Arthur Hagen. The toll taker warned them that the bridge was "a little shaky."
+> 
+> 
+> " All of a sudden the bridge began to rock. We were afraid the truck would turn over, so we ... jumped out. We could only crawl on or hands and knees and got about 10 feet away when the truck fell over."
+> 
+> 
+> "We crawled along hanging onto the ridge of the center of the roadway. Just to keep our courage up we never stopped talking. Chunks of the concrete actually burst out of the bridge deck as it swayed, groaned and buckled. I fell dozens of times on the pavement."
+> 
+> 
+> "I was ready to give up, but he (Mr. Hagen) just dragged me along by the shoulder. One of the lampposts just did miss my head. Sometimes I was sure we'd never get off the bridge."
+> 
+> 
+> "I kept thinking that this bridge was something that couldn't break. It had been inspected by government engineers. And experts had planned it so it would stand any strain."
+> 
+> 
+> Unsung heroes came to their rescue.When the wind subsided and Gertie calmed her twisting and swaying for a short time, two workmen for the bridge's painting contractor backed their truck onto the span, hauled the weary couple aboard and drove safely to the west end. Ruby Jacox suffered painful bruises on her knees, left hip and ankles. She spent the night in a hospital recovering from "terrific nervous shock."
+
+### [](https://www.wsdot.wa.gov/tnbhistory/eyewitnesses.htm)Howard Clifford - Photographer, Tacoma News Tribune
+
+> "I was on the Narrows Bridge when it broke in the middle and...I hope that I never again go through such a nerve racking experience."
+> 
+> 
+> "The regular photographer was out on assignment. I was the back up, and they told me to grab a camera and go out there. But, they said, don't take any risks under any circumstances. I grabbed the only camera, an old Graflex, a large and cumbersome 4x5 reflex camera that you hold against your stomach and look down into the viewfinder."
+> 
+> 
+> "When I arrived, the bridge had literally run amok, bouncing and twisting like a roller coaster. Working my way up to the tower with the greatest difficulty, I shot a few more films. Suddenly, the bridge seemed to sway and lurch more than ever, and I began shooting as fast as I could."
+> 
+> 
+> Clifford decided to walk onto the center span to try to save the dog, Tubby, in Leonard Coatsworth's car.
+> 
+> 
+> "I probably wouldn't have gone out there, if it hadn't been for the dog. I liked dogs and had seen the Coatsworth's dog at a company picnic recently. Or, if I didn't have the camera, I probably wouldn't have gone out on the bridge. I got about 10 yards from the tower and stopped."
+> 
+> 
+> "Taking another squint into the camera viewfinder, I saw the span buckle and start to break in the center. I pressed the camera trigger and started to run."
+> 
+> 
+> "I tried to run up the yellow line in the center of the roadway, but found myself being bounced from one curb to the other and making no headway towards shore. I felt I could be tossed over the edge at any time. I was running in the air part of the time, because the bridge was moving faster than gravity. It dropped out from under me and then bounced back, knocking me down to my knees, banging the camera on the pavement."
+> 
+> 
+> "Behind me I heard rumblings and explosive sounds which scared the daylights out of me. Having played football during my junior high and high school days, I tucked my camera under my arm and charging low got that added ounce of energy from somewhere which enabled me to make some headway toward the bridge entrance."
+> 
+> 
+> "I was half-running, half-crawling. In a few minutes, which seemed like hours, I was up with my fellow photographer [Barney Elliott of the Camera Shop], who had got a considerable start, and we both made our way to the toll gate office, exhausted, but oh so thankful."
+> 
+> 
+> "Returning to the Tribune office, . . . within a very short time I was transmitting photos of the collapse of the Tacoma Narrows Bridge to the entire world. It was only then that I noted that my trousers were torn and my knees resembled raw hamburger. The next morning I looked even worse. I was bruised, black and blue from my hips to my feet the next day and for two weeks."
+> 
+> 
+> "I don't think anything more exciting has ever happened to me."
+
+
+### SOURCE S6: Tacoma Narrows Bridge history
+http://www.wsdot.wa.gov/TNBhistory/
+
+Tacoma Narrows Bridge history
+http://www.wsdot.wa.gov/TNBhistory/
+
+Title: Tacoma Narrows Bridge history
+
+URL Source: http://www.wsdot.wa.gov/TNBhistory/
+
+Final URL: https://www.wsdot.wa.gov/TNBhistory/
+
+Markdown Content:
+## More than a bridge
+
+Welcome to a site rich in information on the Tacoma Narrows Bridge.
+
+### What's here?
+
+*   [Where in the World is the Tacoma Narrows?](https://www.wsdot.wa.gov/TNBhistory/#1)
+*   [1940 Narrows Bridge](https://www.wsdot.wa.gov/TNBhistory/#2)
+*   [1950 Narrows Bridge (westbound)](https://www.wsdot.wa.gov/TNBhistory/#3)
+*   [2007 Narrows Bridge (eastbound)](https://www.wsdot.wa.gov/TNBhistory/#4)
+*   [Speaking of Bridges...A Note on Terminology](https://www.wsdot.wa.gov/TNBhistory/#5)
+*   [Photo and Image Credits](https://www.wsdot.wa.gov/TNBhistory/#6)
+*   [Trivia](https://www.wsdot.wa.gov/TNBhistory/#7)
+
+Note: This site was developed during the construction of the 2007 Narrows Bridge. It's been preserved for the historical value, but some of the information provided was outdated by the completion of the 2007 Bridge.
+
+### [](https://www.wsdot.wa.gov/TNBhistory/)Where in the world is the Tacoma Narrows Bridge?
+
+You'll find the "Tacoma Narrows" in western Washington State in the Pacific Northwest.
+
+![Image 1: Washington State and Tacoma Narrows Bridge location](https://www.wsdot.wa.gov/TNBhistory/img/WaStateBaseMap.gif)
+
+It's located some 8 miles west of downtown Tacoma(the seat of Pierce County government) and 40 miles south of Seattle on State Route 16. There, the blue waters of Puget Sound become a narrow channel almost a mile wide.
+
+![Image 2: Tacoma/Gig Harbor City map](https://www.wsdot.wa.gov/TNBhistory/img/TNBmapfull.gif)
+
+[](https://www.wsdot.wa.gov/TNBhistory/)![Image 3: Grand opening celebration of the 1940 Tacoma Narrows Bridge, held July 1, 1940](https://www.wsdot.wa.gov/TNBhistory/img/tacoma-narrows-bridge-grand-opening-1940.jpg)  
+Grand opening celebration of the 1940 Tacoma Narrows Bridge, held July 1, 1940
+
+### 1940 Tacoma Narrows Bridge
+
+Slender, elegant and graceful,the Tacoma Narrows Bridge stretched like a steel ribbon across Puget Sound in 1940. The third longest suspension span in the world opened on July 1st. Only four months later, the great span's short life ended in disaster. "Galloping Gertie," collapsed in a windstorm on November 7,1940.
+
+The bridge became famous as "the most dramatic failure in bridge engineering history." Now, it's also "one of the world's largest man-made reefs." The sunken remains of Galloping Gertie were placed on the National Register of Historic Places in 1992 to protect her from salvagers.
+
+### A dramatic tale of failure and success
+
+The story of the failure of the 1940 Narrows Bridge and the success of the Current Narrows Bridge is a great American saga. When Galloping Gertie splashed into Puget Sound, it created ripple effects across the nation and around the world. The event changed forever how engineers design suspension bridges. Gertie's failure led to the safer suspension spans we use today.
+
+![Image 4: Tacoma Narrows Bridge, June 14, 2008](https://www.wsdot.wa.gov/TNBhistory/img/tacoma-narrows-bridge-6-14-08.jpg)  
+Tacoma Narrows Bridge, June 14, 2008
+
+### [](https://www.wsdot.wa.gov/TNBhistory/)1950 Tacoma Narrows Bridge
+
+After 29 months of construction, a new and much safer Tacoma Narrows Bridge opened on Oct. 14, 1950. The current bridge is the 5th longest suspension bridge in the United States. Located on State Route 16 between Tacoma and Gig Harbor, the bridge is 5,979 feet in length. That's 40 feet longer than its predecessor, Galloping Gertie.
+
+Engineers designed the current bridge to carry 60,000 cars a day. But, now it handles an average of over 90,000 vehicles daily.
+
+Here's how the current Tacoma Narrows Bridge compares with other major suspension bridges in the United States.
+
+Notable modern suspension bridges in the U.S.
+| Bridge Name | Location | Length of main span (feet) | Year Completed |
+| --- | --- | --- | --- |
+| Verrazano-Narrows | Lower New York Bay | 4,260 | 1964 |
+| Golden Gate | San Francisco Bay | 4,200 | 1937 |
+| Mackinac | Mackinac Straits, Mich | 3,800 | 1957 |
+| George Washington | Hudson River, New York City | 3,500 | 1931 |
+| Tacoma Narrows (Current) | Puget Sound at Tacoma, Washington | 2,800 | 1950 |
+| Al Zampa Bridge | Carquinez Strait at Crockett, California | 2,388 | 2003 |
+| San Francisco-Oakland Bay | San Francisco Bay | 2,310 | 1936 |
+| Bronx-Whitestone | East River, New York City | 2,300 | 1939 |
+
+![Image 5: Tacoma Narrows Bridge - Aerial photo](https://www.wsdot.wa.gov/TNBhistory/img/tacoma-narrows-bridge-spans-aerial.jpg)
+
+### [](https://www.wsdot.wa.gov/TNBhistory/)2007 Tacoma Narrows Bridge
+
+In 1998 the public was asked, "Should the Tacoma Narrows Bridge be modified and a parallel bridge constructed, financed by tolls on bridge traffic and operated as a public-private partnership?" A majority of the voters answered "Yes." Work began to plan the design and construction of such a bridge. Following delays, several lawsuits and modified legislation, WSDOT signed a design-build agreement with Tacoma Narrows Constructors (a joint venture with Bechtel Infrastructure and Kiewit Construction) to not only build a new eastbound Tacoma Narrows Bridge, but also a new toll facility and plaza, 3½ miles of improvements to State Route 16, a new bridge maintenance facility, and numerous other improvements to the highway.
+
+A groundbreaking ceremony for the project was held on October 5, 2002, and roadway construction began over the week of January 20, 2003. Over the next 4½ years, TNC and WSDOT worked at a breathtaking pace to complete the project.
+
+The newest Tacoma Narrows Bridge opened to traffic in the early morning hours of July 16, 2007. The day before on July 15, 2007, 60,000 visitors joined WSDOT, elected officials and others to celebrate its completion. Nowhere else had a parallel suspension bridge been built so close to an existing suspension bridge, and it was all accomplished in the challenging tidal, windy Narrows environment. No workers lost their lives during construction of this amazing engineering feat.
+
+### [](https://www.wsdot.wa.gov/TNBhistory/)Speaking of bridges...A note on terminology
+
+The first Tacoma Narrows Bridge, completed and destroyed in 1940, earned the nickname "Galloping Gertie." We use the "Gertie" label or "1940 Narrows Bridge." The westbound bridge we drive over today was completed in 1950. We call this one the "Current Narrows Bridge." The new eastbound bridge most recently completed is referred to as the "2007 Narrows Bridge."
+
+### [](https://www.wsdot.wa.gov/TNBhistory/)Photo and image credits
+
+The photographs and other graphic images on this web site are identified below each image in a caption that also credits to the loaning institution. These images are the exclusive property of the cited institutions. For questions and permission to reproduce images, please contact the institution credited.
+
+### [](https://www.wsdot.wa.gov/TNBhistory/)Trivia
+
+#### [Weird facts](https://www.wsdot.wa.gov/TNBhistory/weird-facts.htm)
+
+The Tacoma Narrows Bridges have attracted a host of life's oddities. This special collection of "Weird Facts" offers the best of those fun and unique incidents.
+
+#### [Tubby trivia](https://www.wsdot.wa.gov/TNBhistory/tubby-trivia.htm)
+
+"Tubby" the dog fell into fame when Galloping Gertie collapsed on November 7, 1940. As the only victim of that great disaster, Tubby has earned a special place in the hearts of many.
+
+
+### SOURCE S7: :: Tacoma Narrows Bridge Collection :::
+https://content.lib.washington.edu/farquharsonweb/index.html
+
+:: Tacoma Narrows Bridge Collection :::
+https://content.lib.washington.edu/farquharsonweb/index.html
+
+Title: :: Tacoma Narrows Bridge Collection :::
+
+URL Source: https://content.lib.washington.edu/farquharsonweb/index.html
+
+Markdown Content:
+[Home](https://content.lib.washington.edu/index.html) » Tacoma Narrows Bridge Collection
+
+Known mainly for its infamous collapse in 1940, the Tacoma Narrows Bridge continues to hold a place in engineering and Pacific Northwest history. This collection contains images and text drawn from the University of Washington Special Collections Division and the Museum of History and Industry. They document the creation of the Tacoma Narrows Bridge, its collapse and subsequent studies involving its aerodynamics, and finally the construction of a second bridge spanning the Narrows.
+
+[![Image 1: Tacoma Narrows Bridge collapsing](https://content.lib.washington.edu/farquharsonweb/images/FAR017.jpg)](https://digitalcollections.lib.washington.edu/cdm4/results.php?CISOOP1=all&CISOBOX1=&CISOFIELD1=CISOSEARCHALL&CISOOP2=exact&CISOBOX2=&CISOFIELD2=CISOSEARCHALL&CISOOP3=any&CISOBOX3=FAR175%20FAR017&CISOFIELD3=CISOSEARCHALL&CISOOP4=none&CISOBOX4=&CISOFIELD4=CISOSEARCHALL&CISOROOT=/farquharson)  
+[![Image 2: Would this have saved bridge?, November 8, 1940](https://content.lib.washington.edu/farquharsonweb/images/178.jpg)](https://digitalcollections.lib.washington.edu/cdm4/results.php?CISOOP1=all&CISOBOX1=&CISOFIELD1=CISOSEARCHALL&CISOOP2=exact&CISOBOX2=&CISOFIELD2=CISOSEARCHALL&CISOOP3=any&CISOBOX3=FAR175%20FAR017&CISOFIELD3=CISOSEARCHALL&CISOOP4=none&CISOBOX4=&CISOFIELD4=CISOSEARCHALL&CISOROOT=/farquharson)
+
+About the Database
+
+The information for Tacoma Narrows Bridge Collection was researched and prepared by the UW Libraries Special Collections Division in 2001. The photographs and written materials in this database are selections from the following collections held at the UW Libraries Special Collections Division: Thomas W. Neill Photographs. Collection no. 11; University of Washington. Dept. of Civil Engineering. Photograph collection no. 290; Tacoma Narrows Bridge Photographs. Collection no. 581; University of Washington Engineering Experiment Station. Accession No. 71-3; University of Washington Engineering Experiment Station. Accession No. 71-60; Lucille McDonald Papers, Accession No. 2234-3; 979.744 Pierce County - Tacoma Narrows Bridge: Special Collections Pamphlet File. Selections were also made from the Seattle Post-Intelligencer Collection held at the Museum of History and Industry. The images and text were scanned using a Microtek ScanMaker 9600XL and saved in .jpg format. Some manipulation of the images was done to present the clearest possible digital image. The scanned images were then linked with descriptive data using CONTENTdm software.
+
+
+### SOURCE S8: Tacoma Narrows Bridge tolling | WSDOT
+https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling
+
+Tacoma Narrows Bridge tolling | WSDOT
+https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling
+
+Title: Tacoma Narrows Bridge tolling | WSDOT
+
+URL Source: https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling
+
+Markdown Content:
+[Menu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling)
+
+*   [Travel](https://wsdot.wa.gov/travel)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)
+*   [Construction & planning](https://wsdot.wa.gov/construction-planning)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-14)
+*   [Business with WSDOT](https://wsdot.wa.gov/business-wsdot)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-19)
+*   [Engineering & standards](https://wsdot.wa.gov/engineering-standards)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-32)
+*   [About](https://wsdot.wa.gov/about)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-42)
+
+[Close submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-1)[Travel](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-1)
+
+*   [Real-time travel data](https://wsdot.wa.gov/travel/travel-data)
+*   [Mountain passes](https://wsdot.wa.gov/travel/roads-bridges/mountain-passes)
+*   [Commercial vehicles](https://wsdot.wa.gov/travel/commercial-vehicles)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-3)
+*   [Roads & bridges](https://wsdot.wa.gov/travel/roads-bridges)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-4)
+*   [Ferries](https://wsdot.wa.gov/travel/washington-state-ferries)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-7)
+*   [Aviation](https://wsdot.wa.gov/travel/aviation)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-8)
+*   [Bicycling & walking](https://wsdot.wa.gov/travel/bicycling-walking)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-9)
+*   [Passenger rail](https://wsdot.wa.gov/travel/passenger-rail)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-10)
+*   [Work Zone Speed Camera Program](https://wsdot.wa.gov/travel/work-zone-speed-camera-program)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-11)
+*   [Mobile app and social media](https://wsdot.wa.gov/travel/mobile-app-and-social-media)
+*   [Operations & services](https://wsdot.wa.gov/travel/operations-services)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-12)
+*   [Traffic safety methods](https://wsdot.wa.gov/travel/traffic-safety-methods)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-13)
+*   [Printable maps](https://wsdot.wa.gov/travel/printable-maps)
+*   [Holiday weekend travel](https://wsdot.wa.gov/travel/holiday-weekend-travel)
+*   [Sign up for WSDOT travel alerts](https://wsdot.wa.gov/travel/sign-wsdot-travel-alerts)
+
+[Close submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)[Commercial vehicles](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)
+
+*   [Route & commercial vehicle restrictions](https://wsdot.wa.gov/travel/commercial-vehicles/route-commercial-vehicle-restrictions)
+*   [Commercial vehicle permits](https://wsdot.wa.gov/travel/commercial-vehicles/commercial-vehicle-permits)
+*   [Transponder & weigh station e-screening](https://wsdot.wa.gov/travel/commercial-vehicles/transponder-weigh-station-e-screening)
+*   [Maps & tools for commercial vehicles](https://wsdot.wa.gov/travel/commercial-vehicles/maps-tools-commercial-vehicles)
+
+[Close submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)[Roads & bridges](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)
+
+*   [Mountain passes](https://wsdot.wa.gov/travel/roads-bridges/mountain-passes)
+*   [Toll roads, bridges & tunnels](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-5)
+*   [Border crossings](https://wsdot.wa.gov/travel/roads-bridges/border-crossings)
+*   [Hood Canal Bridge](https://wsdot.wa.gov/travel/roads-bridges/hood-canal-bridge)
+*   [Rest Areas](https://wsdot.wa.gov/travel/roads-bridges/rest-areas)
+*   [Mountain pass closure and opening dates](https://wsdot.wa.gov/travel/roads-bridges/mountain-pass-closure-and-opening-dates)
+*   [Park and rides](https://wsdot.wa.gov/travel/roads-bridges/park-and-rides)
+*   [Interstates & state routes](https://wsdot.wa.gov/travel/roads-bridges/interstates-state-routes)
+*   [Movable bridges on state routes](https://wsdot.wa.gov/travel/roads-bridges/movable-bridges-state-routes)
+*   [HOV lanes](https://wsdot.wa.gov/travel/roads-bridges/hov-lanes)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-6)
+*   [Express lanes](https://wsdot.wa.gov/travel/roads-bridges/express-lanes)
+*   [Part-time shoulders](https://wsdot.wa.gov/travel/roads-bridges/part-time-shoulders)
+
+[Close submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-4)[Toll roads, bridges & tunnels](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-4)
+
+*   [Tolling on SR 167](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tolling-sr-167)
+
+[Close submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-4)[HOV lanes](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-4)
+
+*   [HOV policy](https://wsdot.wa.gov/travel/roads-bridges/hov-lanes/hov-policy)
+*   [HOV system map](https://wsdot.wa.gov/travel/roads-bridges/hov-lanes/hov-system-map)
+
+[Close submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)[Ferries](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)
+
+*   [Tickets](https://wsdot.wa.gov/travel/washington-state-ferries/tickets)
+*   [Schedules](https://wsdot.wa.gov/travel/washington-state-ferries/schedules)
+*   [Ferries & terminals](https://wsdot.wa.gov/travel/washington-state-ferries/ferries-terminals)
+*   [Rider information](https://wsdot.wa.gov/travel/washington-state-ferries/rider-information)
+*   [About us](https://wsdot.wa.gov/travel/washington-state-ferries/about-us)
+
+[Close submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)[Aviation](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)
+
+*   [Washington airports](https://wsdot.wa.gov/travel/aviation/washington-airports)
+*   [Aviation news & contacts](https://wsdot.wa.gov/travel/aviation/aviation-news-information-contacts)
+
+[Close submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)[Bicycling & walking](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)
+
+*   [Bicycling in Washington](https://wsdot.wa.gov/travel/bicycling-walking/bicycling-washington)
+*   [Walking & rolling in Washington](https://wsdot.wa.gov/travel/bicycling-walking/walking-rolling-washington)
+
+[Close submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)[Passenger rail](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)
+
+*   [How we manage the trains](https://wsdot.wa.gov/travel/passenger-rail/how-we-manage-trains)
+*   [Train safety](https://wsdot.wa.gov/travel/passenger-rail/train-safety)
+
+[Close submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)[Work Zone Speed Camera Program](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)
+
+*   [Pay your work zone speed camera infraction](https://wsdot.wa.gov/travel/work-zone-speed-camera-program/pay-your-work-zone-speed-camera-infraction)
+*   [Safer speeds equal safer work zones](https://wsdot.wa.gov/travel/work-zone-speed-camera-program/safer-speeds-equal-safer-work-zones)
+
+[Close submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)[Operations & services](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)
+
+*   [Active Traffic and Demand Management](https://wsdot.wa.gov/travel/operations-services/active-traffic-and-demand-management)
+*   [Avalanche control](https://wsdot.wa.gov/travel/operations-services/avalanche-control)
+*   [Incident response team](https://wsdot.wa.gov/travel/operations-services/incident-response-program)
+*   [Ramp meters](https://wsdot.wa.gov/travel/operations-services/ramp-meters)
+*   [Snow and ice plan](https://wsdot.wa.gov/travel/operations-services/snow-and-ice-plan)
+*   [Tire chain installation](https://wsdot.wa.gov/travel/operations-services/tire-chain-installation)
+*   [Traffic Management Centers (TMCs)](https://wsdot.wa.gov/travel/operations-services/traffic-management-centers-tmcs)
+*   [Traffic signals](https://wsdot.wa.gov/travel/operations-services/traffic-signals)
+
+[Close submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)[Traffic safety methods](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-2)
+
+*   [Collector-distributor](https://wsdot.wa.gov/travel/traffic-safety-methods/collector-distributor-ramps)
+*   [Diverging diamond interchange](https://wsdot.wa.gov/travel/traffic-safety-methods/diverging-diamond-interchange)
+*   [Roundabouts](https://wsdot.wa.gov/travel/traffic-safety-methods/roundabouts)
+*   [Rumble Strips](https://wsdot.wa.gov/travel/traffic-safety-methods/rumble-strips)
+*   [Striping](https://wsdot.wa.gov/travel/traffic-safety-methods/striping)
+*   [Work zone safety](https://wsdot.wa.gov/travel/traffic-safety-methods/work-zone-safety)
+
+[Close submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-1)[Construction & planning](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-1)
+
+*   [Search projects](https://wsdot.wa.gov/construction-planning/search-projects)
+*   [Search studies](https://wsdot.wa.gov/construction-planning/search-studies)
+*   [Major projects](https://wsdot.wa.gov/construction-planning/major-projects)
+*   [Statewide plans](https://wsdot.wa.gov/construction-planning/statewide-plans)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-15)
+*   [Connect with us](https://wsdot.wa.gov/construction-planning/connect-us)
+*   [Funding](https://wsdot.wa.gov/construction-planning/funding)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-16)
+*   [Preserving our roads & bridges](https://wsdot.wa.gov/construction-planning/preserving-our-roads-bridges)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-17)
+*   [Protecting the environment](https://wsdot.wa.gov/construction-planning/protecting-environment)[Open submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-18)
+*   [Complete Streets](https://wsdot.wa.gov/construction-planning/complete-streets)
+
+[Close submenu](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-14)[Statewide plans](https://wsdot.wa.gov/travel/roads-bridges/toll-roads-bridges-tunnels/tacoma-narrows-bridge-tolling#mm-14)
+
+*   [Active Transportation Plan](https://wsdot.wa.gov/construction-planning/statewide-plans/active-transportation-plan)
+*   [Aviation plans & studies](https://wsdot.wa.gov/construction-planning/statewide-plans/aviation-plans-studies)
+*   [Community Engagement Plan](https://wsdot.wa.gov/construction-planning/statewide-plans/community-engagement-plan)
+*   [Cooperative automated transportation](https://wsdot.wa.gov/construction-planning/statewide-plans/cooperative-automated-transportation)
+*   [Passenger rail plans](https://wsdot.wa.gov/construction-planning/statewide-plans/passenger-rail-plans)
+*   [Project delivery plan](https://wsdot.wa.gov/construction-planning/statewide-plans/project-delivery-plan)
+*   [Public transportation plans](https://wsdot.wa.gov/construction-planning/statewide-plans/public-transportation-plans)
+*   [Safety Rest Area Strategic Plan](https://wsdot.wa.gov/construction-planning/statewide-plans/safety-rest-area-strategic-plan)
+*   [State planning and research work program](https://wsdot.wa.go
