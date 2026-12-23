@@ -74,16 +74,16 @@
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-23T06:16:27.612Z",
+   "at": "2026-12-23T07:26:30.116Z",
    "note": "Claude: 140 shots · 12.3 min · real 87% · AI 0% · graphics 13% (real ≥ 33% required) · 1 warnings",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-23T06:25:46.205Z",
-   "at": "2026-12-23T06:58:58.752Z",
+   "at": "2026-12-23T07:26:30.124Z",
    "result": {
     "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-terra-estranha--lencois-maranhenses/draft-preview.mp4",
     "realPct": 87,
@@ -94,8 +94,9 @@
    "seconds": 1991
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-23T06:58:58.752Z"
+   "status": "todo",
+   "at": "2026-12-23T07:26:30.129Z",
+   "note": "draft sheet checked by Claude: meter values were unreadable red/green on the photo: now part of the white label; danger bar red"
   },
   "delivery": {
    "status": "todo"
@@ -127,7 +128,27 @@
    "at": "2026-12-23T06:16:27.612Z",
    "stage": "plan",
    "note": "Claude: 140 shots · 12.3 min · real 87% · AI 0% · graphics 13% (real ≥ 33% required) · 1 warnings"
+  },
+  {
+   "at": "2026-12-23T07:17:27.848Z",
+   "stage": "plan",
+   "note": "Claude: 140 shots · 12.3 min · real 87% · AI 0% · graphics 13% (real ≥ 33% required) · 1 warnings"
+  },
+  {
+   "at": "2026-12-23T07:17:27.851Z",
+   "stage": "approve_draft",
+   "note": "draft sheet checked by Claude: meter values were unreadable red/green on the photo: now part of the white label"
+  },
+  {
+   "at": "2026-12-23T07:26:30.116Z",
+   "stage": "plan",
+   "note": "Claude: 140 shots · 12.3 min · real 87% · AI 0% · graphics 13% (real ≥ 33% required) · 1 warnings"
+  },
+  {
+   "at": "2026-12-23T07:26:30.129Z",
+   "stage": "approve_draft",
+   "note": "draft sheet checked by Claude: meter values were unreadable red/green on the photo: now part of the white label; danger bar red"
   }
  ],
- "updated": "2026-12-23T06:58:58.752Z"
+ "updated": "2026-12-23T07:26:30.129Z"
 }
