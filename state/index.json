@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:19:42.866Z",
+ "updated": "2026-12-23T03:20:08.855Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -316,19 +316,19 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-23T00:50:17.823Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2026-12-23T03:20:07.722Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Why One Vial of Insulin Cost $274",
-   "updated": "2026-12-23T00:50:17.823Z",
+   "updated": "2026-12-23T03:20:07.724Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-insulin-costs-so-much-in-the-us/draft-preview.mp4",
    "final": null
   },
@@ -607,8 +607,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -619,13 +619,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T19:12:19.523Z",
-   "stage": "factcheck",
+   "since": "2026-12-23T03:19:51.332Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T19:12:19.523Z",
+   "title": "Ryugyong: The 105-Story Hotel With No Guests",
+   "updated": "2026-12-23T03:19:51.332Z",
    "preview": null,
    "final": null
   },
