@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:07:33.291Z",
+ "updated": "2026-12-23T17:27:41.542Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2852,8 +2852,8 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
-    "voice": "todo",
+    "approve_script": "done",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -2863,13 +2863,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-23T17:07:31.244Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
-   "error": null,
+   "since": "2026-12-23T17:27:37.624Z",
+   "stage": "voice",
+   "stageStatus": "failed",
+   "who": "auto",
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "Why the Tacoma Narrows Bridge Really Collapsed",
-   "updated": "2026-12-23T17:07:31.244Z",
+   "updated": "2026-12-23T17:27:37.624Z",
    "preview": null,
    "final": null
   }

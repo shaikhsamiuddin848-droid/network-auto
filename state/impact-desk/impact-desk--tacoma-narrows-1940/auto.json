@@ -32,11 +32,16 @@
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-23T17:07:31.244Z"
+   "status": "done",
+   "at": "2026-12-23T17:27:36.343Z",
+   "note": "approved online",
+   "error": null
   },
   "voice": {
-   "status": "todo"
+   "status": "failed",
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "started": "2026-12-23T17:27:36.378Z",
+   "at": "2026-12-23T17:27:37.624Z"
   },
   "photos": {
    "status": "todo"
@@ -78,7 +83,12 @@
    "at": "2026-12-23T17:05:37.806Z",
    "stage": "factcheck",
    "note": "script rewritten and checked against the sources by Claude: 2190 words"
+  },
+  {
+   "at": "2026-12-23T17:27:36.343Z",
+   "stage": "approve_script",
+   "note": "approved online"
   }
  ],
- "updated": "2026-12-23T17:07:31.244Z"
+ "updated": "2026-12-23T17:27:37.624Z"
 }
