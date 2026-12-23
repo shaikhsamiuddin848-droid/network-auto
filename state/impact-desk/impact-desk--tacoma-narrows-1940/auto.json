@@ -74,8 +74,11 @@
    "seconds": 6
   },
   "plan": {
-   "status": "waiting",
-   "at": "2026-12-23T18:03:26.851Z"
+   "status": "done",
+   "at": "2026-12-23T18:26:14.450Z",
+   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 134 shots · 12.1 min · real 87% · AI 0% · graphics 13% (real ≥ 25% required)",
+   "request": null,
+   "error": null
   },
   "draft": {
    "status": "todo"
@@ -123,7 +126,17 @@
    "at": "2026-12-23T17:46:58.552Z",
    "stage": "voice",
    "note": "scene 8 again: the recording was cut off"
+  },
+  {
+   "at": "2026-12-23T18:26:14.448Z",
+   "stage": "plan",
+   "note": "Claude: 134 shots · 12.1 min · real 87% · AI 0% · graphics 13% (real ≥ 25% required) · 28 warnings"
+  },
+  {
+   "at": "2026-12-23T18:26:14.450Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 134 shots · 12.1 min · real 87% · AI 0% · graphics 13% (real ≥ 25% required)"
   }
  ],
- "updated": "2026-12-23T18:03:26.851Z"
+ "updated": "2026-12-23T18:26:14.450Z"
 }
