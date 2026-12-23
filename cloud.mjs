@@ -256,7 +256,7 @@ export async function pcVoice(only) {
     pull(t.slug);
     setStage(t.slug, "voice", { status: "todo", error: null, note: "run on the PC (repo secret AI33_API_KEY missing)" });
     const r = spawnSync(process.execPath, [path.join(AUTO, "studio.mjs"), "run", "voice", t.slug], { cwd: ROOT, stdio: "inherit" });
-    if (r.status) { console.log(`✗ ${t.slug}: voice failed on the PC`); continue; }
+    if (r.status) { console.log(`✗ ${t.slug}: voice failed on the PC`); process.exitCode = 1; continue; }
     pushBack(t.slug, `voice ${t.slug} (PC)`);
     done.push(t.slug);
   }
@@ -380,6 +380,8 @@ export async function job(slug) {
     else if (t.status === "active") {
       // a video started from the PC or HQ has no project files in the cloud yet (no release): create its state here
       if (!existsSync(path.join(dirOf(slug), "auto.json"))) { saveState(loadState(slug)); console.log(`${slug}: new video, state created`); }
+      // one cloud run per video at a time: a step still "running" here belongs to a run that was cut off
+      if (process.env.GITHUB_ACTIONS) for (const x of STAGES) if (loadState(slug).stages[x.id]?.status === "running") setStage(slug, x.id, { status: "todo", error: null, note: "the earlier run was cut off, started again" });
       const r = spawnSync(process.execPath, [path.join(AUTO, "studio.mjs"), "next", slug], { cwd: ROOT, stdio: "inherit", env: process.env });
       if (r.status) failure = new Error("a stage failed (see the log above and the dashboard)");
     } else console.log(`${slug}: status ${t.status}, nothing to run`);

@@ -33,10 +33,12 @@ export default async function renders(slug) {
       const got = new Set(readdirSync(aiDir)); todo = todo.filter((r) => !got.has(`${r.name}.png`));
     }
   }
+  // Kaggle failed twice: a video with real photos goes on without AI stills instead of standing still (a fiction channel cannot)
+  const fiction = spec(slug).e.id === "E5", failed = path.join(dir, "work/renders-failed.txt");
   let skipped = null;
-  if (todo.length && !kaggleReady() && process.env.NA_CLOUD === "1" && spec(slug).e.id === "E5") throw new Error("KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills of a fiction channel");
+  if (todo.length && !kaggleReady() && process.env.NA_CLOUD === "1" && !existsSync(failed)) throw new Error("KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills");
   if (todo.length && !kaggleReady()) { skipped = "no Kaggle login (KAGGLE_USERNAME + KAGGLE_KEY)"; log(`· ${todo.length} AI renders skipped: ${skipped}. The plan uses real photos + graphics only (a fiction channel cannot run without them).`); }
-  else if (todo.length) {
+  else if (todo.length) try {
     const pf = path.join(dir, "work/renders.txt"); mkdirSync(path.dirname(pf), { recursive: true });
     writeFileSync(pf, todo.map((r) => `${r.name} | ${r.prompt.replace(/\s*\|\s*/g, ", ").replace(/,?\s*no text\.?$/i, "")}${SUFFIX}`).join("\n") + "\n");
     const ks = `${chOf(slug)}/${slug}`;
@@ -60,6 +62,9 @@ export default async function renders(slug) {
       log(`· Kaggle: ${st.trim().split("\n").pop().slice(0, 120)} (${Math.round((Date.now() - t0) / 60000)} min)`);
     }
     log(run("node", ["scripts/kaggle.mjs", "get", ks, "images"]).slice(-400));
+  } catch (e) {
+    if (fiction || !existsSync(failed)) { writeFileSync(failed, String(e.message).slice(0, 300)); throw e; }
+    skipped = "Kaggle failed twice: " + String(e.message).slice(0, 120); log(`⚠ ${skipped}. The video goes on with real photos + graphics.`);
   }
   // index the renders as aNN
   let k = index.filter((x) => x.kind === "ai").length;
