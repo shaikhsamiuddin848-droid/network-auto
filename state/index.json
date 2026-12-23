@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:29:29.063Z",
+ "updated": "2026-12-23T04:29:53.034Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2587,8 +2587,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -2599,13 +2599,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T19:16:30.571Z",
-   "stage": "factcheck",
+   "since": "2026-12-23T04:29:30.959Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T19:16:30.571Z",
+   "title": "The 12 Hallmarks of Aging Are Under Fire. Here's Why",
+   "updated": "2026-12-23T04:29:30.960Z",
    "preview": null,
    "final": null
   },
