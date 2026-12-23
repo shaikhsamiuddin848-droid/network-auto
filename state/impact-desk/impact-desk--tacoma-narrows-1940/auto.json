@@ -61,22 +61,22 @@
    "seconds": 901
   },
   "renders": {
-   "status": "failed",
-   "error": "KAGGLE login is missing in the cloud: the PC worker makes the AI stills",
-   "started": "2026-12-23T18:03:19.609Z",
-   "at": "2026-12-23T18:39:20.814Z",
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T21:57:05.314Z",
+   "at": "2026-12-23T21:59:47.319Z",
    "result": {
-    "ai": 0,
+    "ai": 36,
     "real": 119,
-    "sheets": 6,
-    "skipped": "no Kaggle login (KAGGLE_USERNAME + KAGGLE_KEY)"
+    "sheets": 4,
+    "skipped": null
    },
-   "seconds": 6,
-   "note": "36 AI stills on the PC, the user asked for them; plan and draft are made again after that"
+   "seconds": 162,
+   "note": "run on the PC (no Kaggle login in the cloud)"
   },
   "plan": {
-   "status": "todo",
-   "at": "2026-12-23T18:39:20.817Z",
+   "status": "waiting",
+   "at": "2026-12-23T21:59:47.321Z",
    "note": "again, with the AI stills",
    "request": null,
    "error": null
@@ -155,7 +155,12 @@
    "at": "2026-12-23T18:39:20.818Z",
    "stage": "draft",
    "note": "again, with the AI stills"
+  },
+  {
+   "at": "2026-12-23T21:57:05.175Z",
+   "stage": "renders",
+   "note": "run on the PC (no Kaggle login in the cloud)"
   }
  ],
- "updated": "2026-12-23T18:39:20.818Z"
+ "updated": "2026-12-23T21:59:47.321Z"
 }
