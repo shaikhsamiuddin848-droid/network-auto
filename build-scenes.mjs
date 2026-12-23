@@ -136,7 +136,10 @@ export function buildScenes(slug, only = []) {
       shots.push({ d, ...s });
     });
     if (chapters[n] && !sleep) {
-      const f = shots[0], out = Math.min(4.6, f.d - 0.4);
+      // the scene's own first graphic comes after the chapter card, never behind it
+      const f = shots[0], own = f.items.filter((it) => /NW\.(dateline|num|timeline|quote|bars|versus|checklist|ladder|meter|counter|title|card|stamp)\(/.test(it.js));
+      const out = own.length ? Math.max(1.8, Math.min(3.4, f.d - 2.6)) : Math.min(4.6, f.d - 0.4);
+      for (const it of own) if ((it.at || 0) < out) it.at = +(out + 0.1).toFixed(2);
       if (f.d < 5) stats.warn.push(`${n}: first shot under 5 s for the chapter card`);
       f.items.push({ js: q(`<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:${hexA(ink, .72)}"></div>`), x: 0, y: 0, w: 1920, at: 0.4, anim: "fade", dur: 0.9, out, z: 39 });
       f.items.push(I(`NW.chapter(${chapterNo[n]},${q(esc(chapters[n]))})`, 0, 380, 1920, 0.6, "fade", { dur: 1.0, out, z: 40 }));
