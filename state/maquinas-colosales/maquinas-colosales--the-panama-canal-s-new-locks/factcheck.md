@@ -12,4 +12,4 @@ Added sources read by Claude: EST = La Estrella de Panamá Nov 2026; REP = La Re
 - 1914 to 2016 = 102 years.
 - "The first ship to cross" = Cosco Shipping Panama (S4).
 
-Result: 1805 words (~12 min), 17 scenes, 8 chapters, 45 AI stills. Title: "Las nuevas esclusas de Panamá: gigantes sin una sola bomba"
+Result: 1855 words (~12 min), 17 scenes, 8 chapters, 45 AI stills. Title: "Las nuevas esclusas de Panamá: gigantes sin una sola bomba"
