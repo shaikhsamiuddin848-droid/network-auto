@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:35:04.628Z",
+ "updated": "2026-12-23T03:55:02.581Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -415,19 +415,19 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-23T01:21:35.667Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2026-12-23T03:35:33.097Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "تیری یاد: نوے دن میں بنی پاکستان کی پہلی فلم",
-   "updated": "2026-12-23T01:21:35.667Z",
+   "updated": "2026-12-23T03:35:33.099Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-lollywood-tareekh--teri-yaad-1948-pakistan-s-first-film/draft-preview.mp4",
    "final": null
   },
@@ -493,7 +493,7 @@
    "who": "auto",
    "error": null,
    "title": "Salar de Uyuni: el mar de sal que calibra satélites",
-   "updated": "2026-12-22T23:21:54.974Z",
+   "updated": "2026-12-23T03:52:12.788Z",
    "preview": null,
    "final": null
   },

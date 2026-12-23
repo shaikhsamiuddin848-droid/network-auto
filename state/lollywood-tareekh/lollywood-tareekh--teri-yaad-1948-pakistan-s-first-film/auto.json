@@ -81,10 +81,10 @@
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-23T00:34:49.777Z",
-   "at": "2026-12-23T01:21:35.666Z",
+   "at": "2026-12-23T03:35:33.097Z",
    "result": {
     "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-lollywood-tareekh--teri-yaad-1948-pakistan-s-first-film/draft-preview.mp4",
     "realPct": 53,
@@ -92,11 +92,13 @@
     "warnings": 2,
     "summary": "166 shots · 14.1 min · real 53% · AI 33% · graphics 14% (real ≥ 33% required)"
    },
-   "seconds": 2804
+   "seconds": 2804,
+   "note": "photo-with-watermark-replaced"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-23T01:21:35.667Z"
+   "status": "todo",
+   "at": "2026-12-23T03:35:33.099Z",
+   "note": null
   },
   "delivery": {
    "status": "todo"
@@ -138,7 +140,12 @@
    "at": "2026-12-23T00:15:39.397Z",
    "stage": "plan",
    "note": "Claude: 166 shots · 14.1 min · real 53% · AI 33% · graphics 14% (real ≥ 33% required) · 2 warnings"
+  },
+  {
+   "at": "2026-12-23T03:35:33.097Z",
+   "stage": "draft",
+   "note": "photo-with-watermark-replaced"
   }
  ],
- "updated": "2026-12-23T01:21:35.667Z"
+ "updated": "2026-12-23T03:35:33.099Z"
 }
