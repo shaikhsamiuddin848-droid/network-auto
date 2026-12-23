@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:47:02.750Z",
+ "updated": "2026-12-23T06:59:07.790Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1075,20 +1075,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-23T06:58:58.752Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Lençóis Maranhenses: o deserto que se enche de água",
-   "updated": "2026-12-23T06:16:27.614Z",
-   "preview": null,
+   "updated": "2026-12-23T06:58:58.752Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-terra-estranha--lencois-maranhenses/draft-preview.mp4",
    "final": null
   },
   {

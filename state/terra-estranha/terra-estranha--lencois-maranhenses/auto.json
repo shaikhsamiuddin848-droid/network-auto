@@ -80,10 +80,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T06:25:46.205Z",
+   "at": "2026-12-23T06:58:58.752Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-terra-estranha--lencois-maranhenses/draft-preview.mp4",
+    "realPct": 87,
+    "aiPct": 0,
+    "warnings": 1,
+    "summary": "140 shots · 12.3 min · real 87% · AI 0% · graphics 13% (real ≥ 33% required)"
+   },
+   "seconds": 1991
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-23T06:58:58.752Z"
   },
   "delivery": {
    "status": "todo"
@@ -117,5 +129,5 @@
    "note": "Claude: 140 shots · 12.3 min · real 87% · AI 0% · graphics 13% (real ≥ 33% required) · 1 warnings"
   }
  ],
- "updated": "2026-12-23T06:16:27.614Z"
+ "updated": "2026-12-23T06:58:58.752Z"
 }
