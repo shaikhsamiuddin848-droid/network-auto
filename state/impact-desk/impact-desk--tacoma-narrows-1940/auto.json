@@ -40,14 +40,14 @@
   "voice": {
    "status": "done",
    "error": null,
-   "started": "2026-12-23T17:38:47.925Z",
-   "at": "2026-12-23T17:45:10.130Z",
-   "note": "run on the PC (repo secret AI33_API_KEY missing)",
+   "started": "2026-12-23T17:46:58.603Z",
+   "at": "2026-12-23T17:47:03.883Z",
+   "note": "scene 8 again: the recording was cut off",
    "result": {
     "credits": 0,
-    "minutes": 11.4
+    "minutes": 12.1
    },
-   "seconds": 382
+   "seconds": 5
   },
   "photos": {
    "status": "todo"
@@ -99,7 +99,12 @@
    "at": "2026-12-23T17:38:47.863Z",
    "stage": "voice",
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
+  },
+  {
+   "at": "2026-12-23T17:46:58.552Z",
+   "stage": "voice",
+   "note": "scene 8 again: the recording was cut off"
   }
  ],
- "updated": "2026-12-23T17:45:10.130Z"
+ "updated": "2026-12-23T17:47:03.883Z"
 }
