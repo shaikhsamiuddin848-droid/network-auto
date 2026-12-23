@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:08:29.695Z",
+ "updated": "2026-12-23T01:15:09.993Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1432,8 +1432,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -1444,13 +1444,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T18:56:02.667Z",
-   "stage": "factcheck",
+   "since": "2026-12-23T01:15:04.460Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T18:56:02.667Z",
+   "title": "दंगल: असली फ़ाइनल में क्या हुआ था?",
+   "updated": "2026-12-23T01:15:04.460Z",
    "preview": null,
    "final": null
   },
