@@ -81,10 +81,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T05:55:20.327Z",
+   "at": "2026-12-23T06:41:43.664Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-ajaib-al-ard--socotra-the-alien-island/draft-preview.mp4",
+    "realPct": 79,
+    "aiPct": 0,
+    "warnings": 5,
+    "summary": "197 shots · 17.9 min · real 79% · AI 0% · graphics 21% (real ≥ 33% required)"
+   },
+   "seconds": 2782
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-23T06:41:43.664Z"
   },
   "delivery": {
    "status": "todo"
@@ -123,5 +135,5 @@
    "note": "Claude: 197 shots · 17.9 min · real 79% · AI 0% · graphics 21% (real ≥ 33% required) · 5 warnings"
   }
  ],
- "updated": "2026-12-23T05:40:20.196Z"
+ "updated": "2026-12-23T06:41:43.664Z"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:38:20.319Z",
+ "updated": "2026-12-23T06:41:57.635Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -547,20 +547,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-23T06:41:43.664Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "سقطرى: خمس عجائب في جزيرة لا تشبه الأرض",
-   "updated": "2026-12-23T05:40:20.196Z",
-   "preview": null,
+   "updated": "2026-12-23T06:41:43.664Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-ajaib-al-ard--socotra-the-alien-island/draft-preview.mp4",
    "final": null
   },
   {
