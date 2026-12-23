@@ -96,9 +96,10 @@
    "note": "photo-with-watermark-replaced"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-23T04:43:14.146Z",
-   "note": null
+   "status": "done",
+   "at": "2026-12-23T05:02:56.247Z",
+   "note": "every frame sheet checked by Claude, user permission 2026-12-23",
+   "error": null
   },
   "delivery": {
    "status": "todo"
@@ -145,7 +146,12 @@
    "at": "2026-12-23T03:35:33.097Z",
    "stage": "draft",
    "note": "photo-with-watermark-replaced"
+  },
+  {
+   "at": "2026-12-23T05:02:56.247Z",
+   "stage": "approve_draft",
+   "note": "every frame sheet checked by Claude, user permission 2026-12-23"
   }
  ],
- "updated": "2026-12-23T04:43:14.146Z"
+ "updated": "2026-12-23T05:02:56.248Z"
 }
