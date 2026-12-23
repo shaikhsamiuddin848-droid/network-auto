@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:59:07.790Z",
+ "updated": "2026-12-23T07:00:06.386Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -105,7 +105,7 @@
    "slug": "real-story-behind--apollo-13-1995-the-real-1970-rescue",
    "channel": "real-story-behind",
    "topic": "Apollo 13 (1995) — the real 1970 rescue",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -120,19 +120,19 @@
     "plan": "done",
     "draft": "done",
     "approve_draft": "done",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
    "since": null,
-   "stage": "delivery",
-   "stageStatus": "todo",
-   "who": "auto",
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Apollo 13: What the Movie Changed About the Real Rescue",
-   "updated": "2026-12-23T06:32:26.308Z",
+   "updated": "2026-12-23T06:59:46.239Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-real-story-behind--apollo-13-1995-the-real-1970-rescue/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-real-story-behind--apollo-13-1995-the-real-1970-rescue/real-story-behind--apollo-13-1995-the-real-1970-rescue.mp4"
   },
   {
    "slug": "ultimo-aliento--the-four-colombian-children-lost-40-days-in-the",
