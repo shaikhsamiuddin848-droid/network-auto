@@ -12,4 +12,4 @@ Added source read by Claude: FB = fr.wikipedia "Baie du mont Saint-Michel"; EP =
 - Left out: 709 tsunami legend (BRGM does not confirm), Louis XI cages (details disputed), number of days a year as an island (no source found).
 - Safety: the last scene tells viewers to go only with a guide and the tide table.
 
-Result: 1772 words (~12 min), 16 scenes, 7 chapters, 30 AI stills. Title: "Mont-Saint-Michel : la marée qui encercle les marcheurs"
+Result: 1812 words (~12 min), 16 scenes, 7 chapters, 30 AI stills. Title: "Mont-Saint-Michel : la marée qui encercle les marcheurs"
