@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T02:14:35.792Z",
+ "updated": "2026-12-23T02:20:52.339Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
    "slug": "black-box--tenerife-1977",
    "channel": "black-box",
    "topic": "Tenerife (1977)",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -21,19 +21,19 @@
     "plan": "done",
     "draft": "done",
     "approve_draft": "done",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
    "since": null,
-   "stage": "delivery",
-   "stageStatus": "todo",
-   "who": "auto",
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Tenerife 1977: How Two 747s Collided in the Fog",
-   "updated": "2026-12-23T01:49:38.446Z",
+   "updated": "2026-12-23T02:20:30.447Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-black-box--tenerife-1977/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-black-box--tenerife-1977/black-box--tenerife-1977.mp4"
   },
   {
    "slug": "tareekh-files--mohenjo-daro-and-harappa-who-lived-there",

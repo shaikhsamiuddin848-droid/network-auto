@@ -95,13 +95,36 @@
    "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T02:09:12.767Z",
+   "at": "2026-12-23T02:20:15.990Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51225340436"
+   },
+   "seconds": 662
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/black-box--tenerife-1977.mp4"
+   },
+   "at": "2026-12-23T02:20:15.989Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T02:20:15.991Z",
+   "at": "2026-12-23T02:20:30.447Z",
+   "result": {
+    "descriptionChars": 2152,
+    "chapters": 7,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 13
   }
  },
  "log": [
@@ -149,7 +172,12 @@
    "at": "2026-12-23T01:49:38.443Z",
    "stage": "approve_draft",
    "note": "every frame sheet checked by Claude, user permission 2026-12-23"
+  },
+  {
+   "at": "2026-12-23T02:20:15.989Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-23T01:49:38.446Z"
+ "updated": "2026-12-23T02:20:30.447Z"
 }

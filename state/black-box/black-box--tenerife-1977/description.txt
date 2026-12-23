@@ -1,0 +1,39 @@
+Tenerife 1977: How Two 747s Collided in the Fog
+
+On March 27, 1977, two Boeing 747s collided on a fog-covered runway at Los Rodeos on Tenerife, killing 583 people. This is the chain of small decisions and broken radio calls behind the deadliest accident in aviation history, and what it changed for every flight since.
+
+AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below.
+
+Chapters:
+0:00 Two Jets, One Runway
+2:31 DIVERSION
+5:16 GROUND DELAY
+7:16 INTO THE FOG
+9:17 TAKEOFF ROLL
+11:30 AFTERMATH
+13:37 FINDINGS
+
+Sources:
+- Tenerife airport disaster — Wikipedia: https://en.wikipedia.org/wiki/Tenerife_airport_disaster
+- Final Report: Collision between B747 KLM and B747 Pan Am, Los Rodeos, Tenerife, 27/03/1977 — SKYbrary: https://skybrary.aero/bookshelf/final-report-collision-between-b747-klm-and-b747-pan-am-los-rodeos-tenerife-spain-27031977
+- Tenerife 1977: The Runway Collision That Changed the Language of Aviation — AeroCorner: https://aerocorner.com/blog/tenerife-1977/
+- Collision at Los Rodeos, Tenerife — Lynn University: https://spiral.lynn.edu/studentpubs/99
+- Tenerife North–Ciudad de La Laguna Airport — Wikipedia: https://en.wikipedia.org/wiki/Tenerife_North%E2%80%93Ciudad_de_La_Laguna_Airport
+- International Tenerife Memorial March 27, 1977 — Wikipedia: https://en.wikipedia.org/wiki/International_Tenerife_Memorial_March_27,_1977
+- The Tenerife Airport Disaster — Tenerife Information Centre: http://www.tenerife-information-centre.com/tenerife-airport-disaster.html
+
+Credits:
+Music: "Stoneworld Battle", "Pleasant Porridge", "Bent and Broken", "Shamanistic" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)
+Voice: ai33.pro (ElevenLabs) "Emily".
+Photos: 42 free-licence photos from Wikimedia Commons by 29 authors (CC0, CC BY 3.0, CC BY-SA 2.0, CC BY-SA 4.0, Public domain, CC BY 2.0); full list in the pinned comment.
+AI images: 29 stills made with FLUX on Kaggle, tagged on screen. No real person is AI-generated.
+
+Black Box: Air-crash investigations.
+
+#BlackBox
+
+----- tags (YouTube Studio → Tags) -----
+Tenerife airport disaster, Tenerife 1977, KLM 4805, Pan Am 1736, Los Rodeos, deadliest plane crash, runway collision, air crash investigation, crew resource management, aviation phraseology, Boeing 747 crash, cockpit voice recorder, Clipper Victor, aviation history, Black Box
+
+----- tick in YouTube Studio -----
+Altered or synthetic content: YES (realistic AI images)
