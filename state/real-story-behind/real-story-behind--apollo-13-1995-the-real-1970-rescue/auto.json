@@ -81,10 +81,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T05:24:23.016Z",
+   "at": "2026-12-23T06:04:37.606Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-real-story-behind--apollo-13-1995-the-real-1970-rescue/draft-preview.mp4",
+    "realPct": 75,
+    "aiPct": 0,
+    "warnings": 0,
+    "summary": "161 shots · 13.8 min · real 75% · AI 0% · graphics 25% (real ≥ 33% required)"
+   },
+   "seconds": 2413
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-23T06:04:37.607Z"
   },
   "delivery": {
    "status": "todo"
@@ -123,5 +135,5 @@
    "note": "Claude: 161 shots · 13.8 min · real 75% · AI 0% · graphics 25% (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-23T05:14:03.306Z"
+ "updated": "2026-12-23T06:04:37.607Z"
 }

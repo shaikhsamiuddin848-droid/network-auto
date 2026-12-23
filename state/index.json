@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:01:13.976Z",
+ "updated": "2026-12-23T06:04:50.484Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -118,20 +118,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-23T06:04:37.607Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Apollo 13: What the Movie Changed About the Real Rescue",
-   "updated": "2026-12-23T05:14:03.306Z",
-   "preview": null,
+   "updated": "2026-12-23T06:04:37.607Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-real-story-behind--apollo-13-1995-the-real-1970-rescue/draft-preview.mp4",
    "final": null
   },
   {
