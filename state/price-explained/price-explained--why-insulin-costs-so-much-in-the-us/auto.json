@@ -81,10 +81,10 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "started": "2026-12-23T00:27:07.446Z",
-   "at": "2026-12-23T03:20:07.722Z",
+   "started": "2026-12-23T03:35:38.786Z",
+   "at": "2026-12-23T04:09:48.003Z",
    "result": {
     "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-insulin-costs-so-much-in-the-us/draft-preview.mp4",
     "realPct": 21,
@@ -92,12 +92,12 @@
     "warnings": 2,
     "summary": "113 shots · 10.1 min · real 21% · AI 49% · graphics 30% (real ≥ 10% required)"
    },
-   "seconds": 1389,
+   "seconds": 2048,
    "note": "charts-readable-on-light-page"
   },
   "approve_draft": {
-   "status": "todo",
-   "at": "2026-12-23T03:20:07.724Z",
+   "status": "waiting",
+   "at": "2026-12-23T04:09:48.004Z",
    "note": null
   },
   "delivery": {
@@ -152,5 +152,5 @@
    "note": "charts-readable-on-light-page"
   }
  ],
- "updated": "2026-12-23T03:20:07.724Z"
+ "updated": "2026-12-23T04:09:48.004Z"
 }

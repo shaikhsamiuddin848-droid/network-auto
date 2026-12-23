@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:01:42.752Z",
+ "updated": "2026-12-23T04:10:00.135Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -316,19 +316,19 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-23T03:20:07.722Z",
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-23T04:09:48.004Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Why One Vial of Insulin Cost $274",
-   "updated": "2026-12-23T03:20:07.724Z",
+   "updated": "2026-12-23T04:09:48.004Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-insulin-costs-so-much-in-the-us/draft-preview.mp4",
    "final": null
   },
