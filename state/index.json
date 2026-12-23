@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:32:03.492Z",
+ "updated": "2026-12-23T06:33:14.647Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -679,20 +679,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-23T06:32:59.853Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Kayaköy: Why 500 Stone Houses Were Left Empty",
-   "updated": "2026-12-23T05:34:18.119Z",
-   "preview": null,
+   "updated": "2026-12-23T06:32:59.853Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-abandoned-atlas--kayakoy-turkey/draft-preview.mp4",
    "final": null
   },
   {

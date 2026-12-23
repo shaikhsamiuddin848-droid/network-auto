@@ -81,10 +81,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T05:48:07.192Z",
+   "at": "2026-12-23T06:32:59.852Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-abandoned-atlas--kayakoy-turkey/draft-preview.mp4",
+    "realPct": 79,
+    "aiPct": 0,
+    "warnings": 2,
+    "summary": "135 shots · 11.6 min · real 79% · AI 0% · graphics 21% (real ≥ 33% required)"
+   },
+   "seconds": 2691
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-23T06:32:59.853Z"
   },
   "delivery": {
    "status": "todo"
@@ -123,5 +135,5 @@
    "note": "Claude: 135 shots · 11.6 min · real 79% · AI 0% · graphics 21% (real ≥ 33% required) · 2 warnings"
   }
  ],
- "updated": "2026-12-23T05:34:18.119Z"
+ "updated": "2026-12-23T06:32:59.853Z"
 }
