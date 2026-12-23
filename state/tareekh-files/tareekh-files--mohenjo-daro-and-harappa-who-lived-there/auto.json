@@ -94,13 +94,36 @@
    "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T02:50:38.286Z",
+   "at": "2026-12-23T03:03:54.337Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51232024156"
+   },
+   "seconds": 795
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/tareekh-files--mohenjo-daro-and-harappa-who-lived-there.mp4"
+   },
+   "at": "2026-12-23T03:03:54.337Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T03:03:54.338Z",
+   "at": "2026-12-23T03:03:59.389Z",
+   "result": {
+    "descriptionChars": 1960,
+    "chapters": 7,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 4
   }
  },
  "log": [
@@ -133,7 +156,12 @@
    "at": "2026-12-23T02:28:28.567Z",
    "stage": "approve_draft",
    "note": "every frame sheet checked by Claude, user permission 2026-12-23"
+  },
+  {
+   "at": "2026-12-23T03:03:54.337Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-23T02:28:28.568Z"
+ "updated": "2026-12-23T03:03:59.389Z"
 }

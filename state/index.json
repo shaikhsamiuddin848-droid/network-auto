@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:50:04.242Z",
+ "updated": "2026-12-23T03:04:28.190Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -39,7 +39,7 @@
    "slug": "tareekh-files--mohenjo-daro-and-harappa-who-lived-there",
    "channel": "tareekh-files",
    "topic": "Mohenjo-daro and Harappa: who lived there",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -54,19 +54,19 @@
     "plan": "done",
     "draft": "done",
     "approve_draft": "done",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
    "since": null,
-   "stage": "delivery",
-   "stageStatus": "todo",
-   "who": "auto",
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "موہن جو دڑو اور ہڑپہ: یہاں اصل میں کون رہتا تھا؟",
-   "updated": "2026-12-23T02:28:28.568Z",
+   "updated": "2026-12-23T03:03:59.389Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-tareekh-files--mohenjo-daro-and-harappa-who-lived-there/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-tareekh-files--mohenjo-daro-and-harappa-who-lived-there/tareekh-files--mohenjo-daro-and-harappa-who-lived-there.mp4"
   },
   {
    "slug": "box-office-desi--gross-vs-net-vs-share-indian-box-office-terms",
