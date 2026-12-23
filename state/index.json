@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:31:02.612Z",
+ "updated": "2026-12-23T01:31:22.613Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1960,8 +1960,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -1972,13 +1972,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T19:08:51.231Z",
-   "stage": "factcheck",
+   "since": "2026-12-23T01:31:17.114Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T19:08:51.231Z",
+   "title": "The Korean Wave Began in 1997 With a Family TV Drama",
+   "updated": "2026-12-23T01:31:17.114Z",
    "preview": null,
    "final": null
   },
