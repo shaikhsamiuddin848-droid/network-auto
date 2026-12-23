@@ -1,0 +1,7 @@
+# Script + fact check: secretos-de-familia--the-will-that-left-the-house-to-the-maid (Claude, 2026-12-23)
+
+- original fiction. No real people, brands or events; plot written for this channel. Puebla and Atlixco are only the setting.
+- Timeline checked: Rosaura arrived 31 years ago aged 24, is 55 now; the three babies were born a year later, Lucía and Daniel are 30; money was sent to Amparo for about 30 years; will signed 6 years ago; Beatriz has known for 25 years.
+- Look lines: Rosaura, 55-year-old Mexican woman, round kind face, black hair with grey streaks in a low bun, simple light blue dress and white apron | young Rosaura, 25-year-old Mexican woman, round kind face, long black braid, simple light blue dress | Beatriz, 62-year-old elegant Mexican woman, thin severe face, short silver hair, emerald green dress, pearl necklace | young Beatriz, 32-year-old elegant Mexican woman, thin face, dark wavy shoulder-length hair, emerald green robe | Rodrigo, 38-year-old Mexican man, square jaw, slicked-back dark hair, short beard, navy suit without tie | Lucia, 30-year-old Mexican woman, oval face, shoulder-length curly brown hair, mustard yellow blouse | Octavio, 70-year-old Mexican man, white moustache, thin white hair, brown cardigan | a 60-year-old notary, bald, round glasses, grey suit | Daniel, 30-year-old Mexican man, round face, short black hair, dark red jacket
+
+Result: 1601 words (~11 min), 14 scenes, 6 chapters, 43 AI stills. Title: "El testamento que le dejó la casa a la empleada"
