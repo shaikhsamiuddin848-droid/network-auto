@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:21:13.675Z",
+ "updated": "2026-12-23T02:21:18.058Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1828,8 +1828,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -1840,13 +1840,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T18:49:37.864Z",
-   "stage": "factcheck",
+   "since": "2026-12-23T02:21:17.291Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T18:49:37.864Z",
+   "title": "Woolly Mammoths Outlived the Great Pyramid. Then They Vanished",
+   "updated": "2026-12-23T02:21:17.291Z",
    "preview": null,
    "final": null
   },
