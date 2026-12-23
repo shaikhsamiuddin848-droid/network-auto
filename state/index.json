@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:14:45.979Z",
+ "updated": "2026-12-23T03:15:16.445Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -369,7 +369,7 @@
    "slug": "box-office-brief--how-box-office-money-is-really-split-studio-vs-c",
    "channel": "box-office-brief",
    "topic": "How box office money is really split (studio vs cinema)",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -384,19 +384,19 @@
     "plan": "done",
     "draft": "done",
     "approve_draft": "done",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
    "since": null,
-   "stage": "delivery",
-   "stageStatus": "todo",
-   "who": "auto",
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Who Really Gets Your Movie Ticket Money",
-   "updated": "2026-12-23T02:50:30.437Z",
+   "updated": "2026-12-23T03:14:43.765Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-box-office-brief--how-box-office-money-is-really-split-studio-vs-c/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-box-office-brief--how-box-office-money-is-really-split-studio-vs-c/box-office-brief--how-box-office-money-is-really-split-studio-vs-c.mp4"
   },
   {
    "slug": "lollywood-tareekh--teri-yaad-1948-pakistan-s-first-film",
