@@ -50,13 +50,32 @@
    "seconds": 5
   },
   "photos": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T17:48:17.032Z",
+   "at": "2026-12-23T18:03:19.609Z",
+   "result": {
+    "photos": 119,
+    "searched": 32
+   },
+   "seconds": 901
   },
   "renders": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T18:03:19.609Z",
+   "at": "2026-12-23T18:03:26.850Z",
+   "result": {
+    "ai": 0,
+    "real": 119,
+    "sheets": 6,
+    "skipped": "no Kaggle login (KAGGLE_USERNAME + KAGGLE_KEY)"
+   },
+   "seconds": 6
   },
   "plan": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-23T18:03:26.851Z"
   },
   "draft": {
    "status": "todo"
@@ -106,5 +125,5 @@
    "note": "scene 8 again: the recording was cut off"
   }
  ],
- "updated": "2026-12-23T17:47:03.883Z"
+ "updated": "2026-12-23T18:03:26.851Z"
 }

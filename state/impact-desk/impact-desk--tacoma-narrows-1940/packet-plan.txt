@@ -1,0 +1,338 @@
+You are the picture editor for the faceless YouTube channel IMPACT DESK (English, engine E2 Survival-Recon). Video: "Why the Tacoma Narrows Bridge Really Collapsed".
+I am attaching 6 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "CASE FILE": an engineering investigation file: what happened second by second, how the thing should have worked, where it failed, what the official report found and what changed afterwards
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): timeline (SEQUENCE OF EVENTS), checklist (REPORT FINDINGS), stamp (CONFIRMED / RULED OUT).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 25% of the running time must be REAL material (cNNN). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 4–6 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: investigations, scpx5xouterthoughts, mysterybazaar, masterdisorder.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Hayden Bridge.jpg | This photograph was taken as part of a 1990 Historic American Engineering Record survey of the Hayden Bridge spanning th | Scanned by | scene 2
+c002 | real | Mount Rainier at the Tacoma Narrows Bridge (18402622459).jpg | Mount Rainier and the westbound Tacoma Narrows Bridge, shot from the Kitsap side with a CPF. This bridge, opened in 1950 | Taken on 6 | scene 1
+c003 | real | TACOMA NARROWS BRIDGE, LOOKING WEST ACROSS TOLL PLAZA, 29 AUGUST 1940. (ELDRIDGE |  | Documentat | scene 2
+c004 | real | Tacoma Narrows Bridge from Narrows Park.jpg | On the sandy beach of Narrows Park on the Kitsap Peninsula looking northward toward the Tacoma Narrows Bridge. The body  | 2025-04-04 | scene 2
+c005 | real | Wheeling Suspension Bridge - General view of bridge from west.jpg | View of the Wheeling Suspension Bridge from the west, photographed by Jack E. Boucher in 1977 for the Historic American  | 1977-03 | scene 3
+c006 | real | Air Force Memorial (under construction) (177355827).jpg | The new Air Force Memorial rising in the sky of Arlington, Virginia just behind the Pentagon. This memorial will consist | 2006-06-29 | scene 4
+c007 | real | Millennium Bridge 2015.jpg | The Millennium Bridge, officially known as the London Millennium Footbridge, is a steel suspension bridge for pedestrian | Taken on 4 | scene 4
+c008 | real | 11-Inch Hypersonic Tunnel (9442510365).jpg | (L-57284): This view shows the 11-Inch Hypersonic Tunnel as it was first installed in the Propeller Research Tunnel Buil | Taken on 1 | scene 6
+c009 | real | Storm system weather analysis, November 7, 1940.jpg | Surface weather analysis on November 7, 1940, showing the storm system in the Pacific Northwest, near the northwest coas | 1940-11-07 | scene 7
+c010 | real | Bremerton 07757.JPG |  | scene 7
+c011 | real | Theodore von Kármán 230419-F-F3405-0003.jpg | Dr. Theodore von Kármán; Dr. Hugh Dryden, then-deputy administrator of the National Aeronautics and Space Administration | 1959-10-30 | scene 10
+c012 | real | Williams - Büste Othmar Ammann 1961 Ki 00001-01.tif | Bust of Othmar Ammann by Wheeler Williams | 1961; phot | scene 10
+c013 | real | Second Severn Crossing pano 1.jpg | The Second Severn Crossing carrying the M4 motorway across the River Severn between Severn Beach near Avonmouth in south | 2006-09-14 | scene 12
+c014 | real | Tacoma Narrows still.png | Photo of the Tacoma Narrows Bridge collapsing, 7 November 1940, filmed by Barney Elliot. https://archive.org/details/Pa2 | 1940-11-07 | scene 1
+c015 | real | TACOMA NARROWS BRIDGE, LOOKING EAST THROUGH TOLL LANES, 29 AUGUST 1940. (ELDRIDG |  | Documentat | scene 2
+c016 | real | Chelsea Street Bridge - Oblique view of east side of bascule span.jpg | 29. Oblique view of east side of bascule span. VIEW SOUTHWEST - Chelsea Street Bridge &amp; Draw Tender's House, Spannin | 1996 | scene 2
+c017 | real | Adventuress and Virginia V under Tacoma Narrows Bridge.jpg | Schooner Adventuress along side Virginia V passing under the Tacoma Narrows Bridge | 2026-05-10 | scene 2
+c018 | real | Little Hell Gate Bridge with Big Hell Gate Bridge in background. Wards Island, N | Little Hell Gate Bridge with Big Hell Gate Bridge in background. The Wards Island Wastewater Treatment Plant is seen in  | April 1977 | scene 3
+c019 | real | London Millennium Bridge Tate Modern Museum Saint Paul's Cathedral Tamise River  | Le Pont du Millenium (en anglais : Millennium Bridge) est un pont suspendu situé à Londres au Royaume-Uni. Il s'agit d'u | 2015-02-04 | scene 4
+c020 | real | Preheater in the 10-by 10-Foot Supersonic Wind Tunnel (GRC-1958-C-47803).jpg | The 10- by 10-Foot Supersonic Wind Tunnel at the NACA Lewis Flight Propulsion Laboratory was built under the Congression | Taken on 2 | scene 6
+c021 | real | Armistice Day Blizzard weather analysis, November 11, 1940.jpg | Weather map of the storm over the Midwestern United States on November 11, 1940 | 1940-11-11 | scene 7
+c022 | real | Theodore von Kármán 230419-F-F3405-0005.jpg | Dr. Theodore von Kármán addresses the crowd at the dedication of the von Kármán Gas Dynamics Facility at Arnold Air Forc | 1959-10-30 | scene 10
+c023 | real | Othmar Ammann Playground jeh.jpg | Looking east from 124th Street at Othmar Ammann Playground with Triboro ramp in background on a mostly cloudy midday. | Taken on 2 | scene 10
+c024 | real | VERTICAL OSCILLATIONS, 3-4 VIEW, 7 NOVEMBER 1940, FROM 16MM FILM SHOT PROFESSOR  |  | Documentat | scene 1
+c025 | real | Chelsea Street Bridge - View of tender's house in relationship to bascule draw s | 40. View of tender's house in relationship to bascule draw span. VIEW SOUTHEAST - Chelsea Street Bridge &amp; Draw Tende | 1996 | scene 2
+c026 | real | Large Swing Valve in the 10- by 10-Foot Supersonic Wind Tunnel (GRC-1956-C-42068 | A 24-foot diameter swing valve is seen in an open position inside the new 10- by 10-Foot Supersonic Wind Tunnel at the N | Taken on 2 | scene 6
+c027 | real | Theodore von Kármán 230419-F-F3405-0002.jpg | Dr. Theodore von Kármán looks at a painting of himself and his sister Dr. Josephine de Kármán unveiled as part of the ev | 1959-10-30 | scene 10
+c028 | real | Williams - Büste Othmar Ammann 1961 Ki 00001-01.jpg | Bust of Othmar Ammann by Wheeler Williams | 1961; phot | scene 10
+c029 | real | VERTICAL AND TORSIONAL OSCILLATIONS, 3-4 VIEW, 7 NOVEMBER 1940, FROM 16MN FILM S |  | Documentat | scene 1
+c030 | real | TACOMA NARROWS BRIDGE IN PERSPECTIVE LOOKING WEST FROM THE MILLERS ADDITION SUBD |  | 1993date Q | scene 2
+c031 | real | Old Steel Bridge, Spanning Flathead River on Steel Bridge Road, Kalispell, Flath |  | scene 2
+c032 | real | Theodore von Kármán 230419-F-F3405-0006.jpg | Dr. Theodore von Kármán, second from left, looks at a model of an Atlas missile used in the high velocity, high altitude | 1959-10-30 | scene 10
+c033 | real | Williams - Büste Othmar Ammann 1961 Ki 00001-04.tif | Record Name: Ki_00001-01 Viewer: Open Title: Büste Othmar Ammann Creator: Williams, Wheeler Dating: 1961 Range: 1-teilig | between 20 | scene 10
+c034 | real | New York - Whitestone Bridge - NARA - 68145613 (cropped more).jpg | New York - Whitestone Bridge | 11 March 1 | scene 12
+c035 | real | VERTICAL AND TORSIONAL MOTION VIEWED FROM EAST TOWER, 7 NOVEMBER 1940, FROM 16MN |  | Documentat | scene 1
+c036 | real | BRIDGE PERSPECTIVE FROM WESTERN BANK OF NARROWS LOOKING EAST - Tacoma Narrows Br |  | 1993date Q | scene 2
+c037 | real | Hastings County Archives 2017-85-06 (37203467741).jpg | Aerial view of the arches of the Norris Whitney bridge under construction between Belleville and Rossmore, Ontario, look | 1981 | scene 2
+c038 | real | Sydney ferry KOOMPARTOO and others during construction of Sydney Harbour Bridge. | Sydney ferry KOOMPARTOO and others during construction of Sydney Harbour Bridge. Bennelong Point site of Sydney Opera Ho | 1930 | scene 5
+c039 | real | Theodore von Kármán 230419-F-F3405-0008.jpg | Dr. Theodore von Kármán, left, provides his autograph during a luncheon Oct. 30, 1959, at Arnold Air Force Base, Tenn.,  | 1959-10-30 | scene 10
+c040 | real | Williams - Büste Othmar Ammann 1961 Ki 00001-06.tif | Record Name: Ki_00001-01 Viewer: Open Title: Büste Othmar Ammann Creator: Williams, Wheeler Dating: 1961 Range: 1-teilig | between 20 | scene 10
+c041 | real | New York City Sheriff conducting traffic stop on Bronx-Whitestone Bridge.jpg | Interagency vehicle enforcement operation at the Bronx-Whitestone Bridge on Monday, Jul 8, 2024. (Ray Raimundi / MTA) | 2024-07-08 | scene 12
+c042 | real | Manhattan Bridge Across East River (7237217952).jpg | The Manhattan Bridge is a suspension bridge that crosses the East River in New York City, connecting Lower Manhattan (at | 2012-05-17 | scene 1
+c043 | real | ORIGINAL UNREPLACED APPROACH FROM FIRST SUSPENSION BRIDGE - Tacoma Narrows Bridg |  | 1993date Q | scene 2
+c044 | real | Downstream side of Bridge Number 210.52, view to north showing the 1998 swing sp |  | Documentat | scene 2
+c045 | real | A construction site of a new railway bridge crossing Iijoki in Finland 1945 (JOK | A construction site of a new railway bridge to replace the one destroyed by German army during the Second World War in I | valmistusa | scene 5
+c046 | real | Theodore von Kármán 230419-F-F3405-0007.jpg | Then-Lt. Gen. Bernard A. Schriever, left, then-commander of the Air Research and Development Command; Dr. Theodore von K | 1959-10-30 | scene 10
+c047 | real | New York - Whitestone Bridge - NARA - 68145613 (cropped).jpg | New York - Whitestone Bridge | 11 March 1 | scene 12
+c048 | real | Manhattan Bridge Across East River (7237217160).jpg | The Manhattan Bridge is a suspension bridge that crosses the East River in New York City, connecting Lower Manhattan (at | 2012-05-17 | scene 1
+c049 | real | ORIGINAL UNREPLACED APPROACH FROM FIRST SUSPENSION BRIDGE - Tacoma Narrows Bridg |  | 1993date Q | scene 2
+c050 | real | View of bridge from Virginia Street Bridge, looking east. - Center Street Bridge |  | scene 2
+c051 | real | A construction site of a new railway bridge crossing Iijoki in Finland 1945 (JOK | A construction site of a new railway bridge to replace the one destroyed by German army during the Second World War in I | valmistusa | scene 5
+c052 | real | Theodore von Kármán 230419-F-F3405-0001.jpg | Dr. Theodore von Kármán, left, is joined by Air Force and NASA officials while inspecting two of the models used in the  | 1959-10-30 | scene 10
+c053 | real | St Raymonds Cemetery 2007 jeh.jpg | Saint Raymond's Cemetery in the eastern Bronx, with Bronx-Whitestone Bridge in background. Photographed during the 2007  | 26 October | scene 12
+c054 | real | Tacoma Narrows Bridge, Spanning Narrows at State Route 16, Tacoma, Pierce County |  | Documentat | scene 2
+c055 | real | Treasure Island, San Francisco, CA, USA - panoramio (2).jpg | Treasure Island, San Francisco, CA, USA | Taken on 5 | scene 2
+c056 | real | LED Lights Installed at Bronx-Whitestone Bridge (26383711714).jpg | MTA Bridges and Tunnels wraps up installation of new environmentally friendly LED lights at the Bronx-Whitestone Bridge, | 2016-05-11 | scene 12
+c057 | real | Tacoma Narrows Bridge, Spanning Narrows at State Route 16, Tacoma, Pierce County |  | Documentat | scene 2
+c058 | real | Dubbo NSW 2830, Australia - panoramio (114).jpg | Dubbo NSW 2830, Australia | Taken on 3 | scene 2
+c059 | real | Aerial shots of Brisbane and South Bank, Preparing the site for Expo 88, 1986.jp | Queensland State Archives Item ID 436368 For more information on the history of the South Bank Parklands, please see htt | 1986 | scene 5
+c060 | real | Dr. von Kármán, posed in his office chair.jpg | Dr. von Kármán, posed in his office chair | 1957-03-30 | scene 10
+c061 | real | Theodore von Kármán 230419-F-F3405-0001 (restored).jpg | Dr. Theodore von Kármán, left, is joined by Air Force and NASA officials while inspecting two of the models used in the  | 1959-10-30 | scene 10
+c062 | real | LED Lights Installed at Bronx-Whitestone Bridge (26383712024).jpg | MTA Bridges and Tunnels wraps up installation of new environmentally friendly LED lights at the Bronx-Whitestone Bridge, | 2016-05-11 | scene 12
+c063 | real | EASTERN TOWER IN ELEVATION - Tacoma Narrows Bridge, Spanning Narrows at State Ro |  | 1993date Q | scene 2
+c064 | real | View of bridge looking northwest. - Virginia Street Bridge, Spanning Truckee Riv |  | scene 2
+c065 | real | Flettner+3(~v braun).jpg | Anton Flettner shown second from left. Group photo also includes Wernher von Braun of the V-2 Rocket fame and later a pr | 1961 | scene 10
+c066 | real | East River aerial 2026.jpg | North end of the East River in New York, showing the Bronx–Whitestone and Throgs Neck Bridges in 2026 | 2026-04-17 | scene 12
+c067 | real | SAME VISTA WITH SUBDIVISION IN FOREGROUND - Tacoma Narrows Bridge, Spanning Narr |  | 1993date Q | scene 2
+c068 | real | A construction site and bridge in Nanjing (1).jpg | A construction site and bridge in Nanjing. | 30 March 2 | scene 5
+c069 | real | Whitestone Bridge.jpg | Whitestone Bridge, connecting the Bronx with Queens | 2008-05-24 | scene 12
+c070 | real | DETAIL EASTERN TOWER LOOKING UP - Tacoma Narrows Bridge, Spanning Narrows at Sta |  | 1993date Q | scene 2
+c071 | real | Chelsea Street Bridge - General view showing bridge setting.jpg | 1. General view showing bridge setting. VIEW SOUTEAST - Chelsea Street Bridge &amp; Draw Tender's House, Spanning Chelse | 1996 | scene 2
+c072 | real | GENERAL VIEW OF EASTERN APPROACH AND ROADWAY - Tacoma Narrows Bridge, Spanning N |  | 1993date Q | scene 2
+c073 | real | View of bridge and stone retaining wall, looking north. - Virginia Street Bridge |  | scene 2
+c074 | real | Theodore von Karman - GPN-2000-001500.jpg | Dr. Theodore von Karman, co-founder of the Jet Propulsion Laboratory (JPL) Pasadena, California was an aeronautical theo | 1950-01-01 | scene 10
+c075 | real | Bronx-Whitestone Bridge (7263774480).jpg | Photo: Metropolitan Transportation Authority / Patrick Cashin. | 2004-01-06 | scene 12
+c076 | real | SOUTHEAST CABLE ANCHORAGE WITH MEASURING STICK - Tacoma Narrows Bridge, Spanning |  | 1993date Q | scene 2
+c077 | real | "First Bridge" plaque. - Virginia Street Bridge, Spanning Truckee River at Virgi |  | Documentat | scene 2
+c078 | real | BRONX-WHITESTONE BRIDGE LOOKING WEST TOWARD MANHATTAN - Bronx-Whitestone Bridge, |  | 1991date Q | scene 12
+c079 | real | SOUTHEAST CABLE ANCHORAGE WITHOUT MEASURING STICK - Tacoma Narrows Bridge, Spann |  | 1993date Q | scene 2
+c080 | real | View of bridge looking north. - Virginia Street Bridge, Spanning Truckee River a |  | scene 2
+c081 | real | Dr. von Kármán, posed in his office chair (cropped).jpg | Dr. von Kármán, posed in his office chair | 1957-03-30 | scene 10
+c082 | real | BRONX-WHITESTONE BRIDGE LOOKING NORTHWEST TOWARDS THE BRONX - Bronx-Whitestone B |  | 1991date Q | scene 12
+c083 | real | CABLE SADDLE, EAST TOWER LOOKING NORTH - Tacoma Narrows Bridge, Spanning Narrows |  | 1993date Q | scene 2
+c084 | real | "Virginia Street Bridge" plaque. - Virginia Street Bridge, Spanning Truckee Rive |  | Documentat | scene 2
+c085 | real | Von Kármán Vortices Make Swirling Cloud Patterns off Canary Islands (49561706258 | These spiral cloud eddies, seen by GOES-16 (GOES East) streaming off the Canary Islands on Feb. 20, 2020, are caused by  | 2020-02-20 | scene 10
+c086 | real | BRONX-WHITESTONE BRIDGE VIEWED FROM QUEENS - Bronx-Whitestone Bridge, Spanning E |  | 1991date Q | scene 12
+c087 | real | DAMPING MECHANISM TOWER 5, LOWER STRUT - Tacoma Narrows Bridge, Spanning Narrows |  | 1993date Q | scene 2
+c088 | real | View of bridge looking southeast. - Virginia Street Bridge, Spanning Truckee Riv |  | scene 2
+c089 | real | Von Karman and JATO Team - GPN-2000-001652 (cropped).jpg | Dr. Theodore von Kármán (black coat) sketches out a plan on the wing of an airplane as his JATO engineering team looks o | 1940-01-01 | scene 10
+c090 | real | Bronx-Whitestone Bridge Vehicle Interdiction (53725678924).jpg | Interagency vehicle interdiction operation at the Bronx-Whitestone Bridge on Wednesday, May 15, 2024. TBTA, NYPD. (Marc  | 2024-05-15 | scene 12
+c091 | real | EASTERN PORTAL AND ROADWAY IN ELEVATION LOOKING NW - Tacoma Narrows Bridge, Span |  | 1993date Q | scene 2
+c092 | real | View of bridge looking southwest. - Virginia Street Bridge, Spanning Truckee Riv |  | scene 2
+c093 | real | Von Karman and JATO Team - GPN-2000-001652.jpg | Dr. Theodore von Kármán (black coat) sketches out a plan on the wing of an airplane as his JATO engineering team looks o | 1940-01-01 | scene 10
+c094 | real | Bronx-Whitestone Bridge Vehicle Interdiction (53725546618).jpg | Interagency vehicle interdiction operation at the Bronx-Whitestone Bridge on Wednesday, May 15, 2024. TBTA, NYC Sheriff. | 2024-05-15 | scene 12
+c095 | real | OVERALL VIEW OF THE ROADWAY TRUSS LOOKING EAST - Tacoma Narrows Bridge, Spanning |  | 1993date Q | scene 2
+c096 | real | View of bridge deck and west railing looking north. - Virginia Street Bridge, Sp |  | scene 2
+c097 | real | QUEENS APPROACH VIADUCT TO BRONX-WHITESTONE BRIDGE LOOKING NORTH - Bronx-Whitest |  | 1991date Q | scene 12
+c098 | real | BASE OF EASTERN TOWER (TOWER 5) LOOKING NE - Tacoma Narrows Bridge, Spanning Nar |  | 1993date Q | scene 2
+c099 | real | View of bridge and stone retaining wall, looking south. - Virginia Street Bridge |  | scene 2
+c100 | real | Bronx-Whitestone Bridge Vehicle Interdiction (53725546573).jpg | Interagency vehicle interdiction operation at the Bronx-Whitestone Bridge on Wednesday, May 15, 2024. (Marc A. Hermann / | 2024-05-15 | scene 12
+c101 | real | DETAIL ELEVATION OF DAMPING MECHANISM NEAR CAR RAIL - Tacoma Narrows Bridge, Spa |  | 1993date Q | scene 2
+c102 | real | Detail view of lamp post. - Virginia Street Bridge, Spanning Truckee River at Vi |  | Documentat | scene 2
+c103 | real | Bronx-Whitestone Bridge Vehicle Interdiction (53725678764).jpg | Interagency vehicle interdiction operation at the Bronx-Whitestone Bridge on Wednesday, May 15, 2024. NYPD. (Marc A. Her | 2024-05-15 | scene 12
+c104 | real | DAMPING MECHANISM, CENTER SPAN CAMERA HELD OUTSIDE OF RAILING - Tacoma Narrows B |  | 1993date Q | scene 2
+c105 | real | Coon Rapids River Dam - Coon Rapids, Minnesota.jpg | Photo was taken by me on 6/19/04. The photo was taken from the north side of the dam, facing south. The river is the Mis | Taken on 1 | scene 2
+c106 | real | Bronx-Whitestone Bridge Vehicle Interdiction (53725330191).jpg | Interagency vehicle interdiction operation at the Bronx-Whitestone Bridge on Wednesday, May 15, 2024. TBTA. (Marc A. Her | 2024-05-15 | scene 12
+c107 | real | "Lake's Crossing" plaque. - Virginia Street Bridge, Spanning Truckee River at Vi |  | Documentat | scene 2
+c108 | real | Bronx-Whitestone Bridge Vehicle Interdiction (53725769685).jpg | Interagency vehicle interdiction operation at the Bronx-Whitestone Bridge on Wednesday, May 15, 2024. NYPD. (Marc A. Her | 2024-05-15 | scene 12
+c109 | real | Hayden Bridge (cropped).jpg | This photograph was taken as part of a 1990 Historic American Engineering Record survey of the Hayden Bridge spanning th | Scanned by | scene 2
+c110 | real | Bronx-Whitestone Bridge Vehicle Interdiction (53725330331).jpg | Interagency vehicle interdiction operation at the Bronx-Whitestone Bridge on Wednesday, May 15, 2024. (Marc A. Hermann / | 2024-05-15 | scene 12
+c111 | real | Saltash and the bridges (17004097579).jpg | Saltash and the bridges | 2015-04-15 | scene 2
+c112 | real | Bronx-Whitestone Bridge Vehicle Interdiction (53725546558).jpg | Interagency vehicle interdiction operation at the Bronx-Whitestone Bridge on Wednesday, May 15, 2024. (Marc A. Hermann / | 2024-05-15 | scene 12
+c113 | real | New bridge span - panoramio.jpg | New rail bridge caryying tracks over Weber Street in Kitchener, Ontario, Canada. | Taken on 5 | scene 2
+c114 | real | Bronx-Whitestone Bridge Vehicle Interdiction (53724429072).jpg | Interagency vehicle interdiction operation at the Bronx-Whitestone Bridge on Wednesday, May 15, 2024. NYPD, NYC Sheriff. | 2024-05-15 | scene 12
+c115 | real | Donghai Bridge Main Span - panoramio.jpg | Donghai Bridge Main Span | 10 January | scene 2
+c116 | real | Bronx-Whitestone Bridge Vehicle Interdiction (53724429127).jpg | Interagency vehicle interdiction operation at the Bronx-Whitestone Bridge on Wednesday, May 15, 2024. NYPD. (Marc A. Her | 2024-05-15 | scene 12
+c117 | real | Detail, lally columns at northwest end of truss. View to southwest from downstre | Detail of Lally columns at northwest end of Pratt truss on the Red Bank Bridge spanning Red Bank Creek at Rawson Road, R | Documentat | scene 2
+c118 | real | Bronx-Whitestone Bridge Vehicle Interdiction (53724429112).jpg | Interagency vehicle interdiction operation at the Bronx-Whitestone Bridge on Wednesday, May 15, 2024. TBTA. (Marc A. Her | 2024-05-15 | scene 12
+c119 | real | Bronx-Whitestone Bridge Vehicle Interdiction (53725546513).jpg | Interagency vehicle interdiction operation at the Bronx-Whitestone Bridge on Wednesday, May 15, 2024. (Marc A. Hermann / | 2024-05-15 | scene 12
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 51.2s)
+  0.40  I saw the Narrows bridge die today, and only by the grace of God, escaped dying with it.
+  5.85  Those are the words of Leonard Coatsworth, a news editor from Tacoma, Washington.
+  10.80  On the morning of November 7, 1940, he had driven onto the third-longest suspension bridge in the world.
+  17.12  Minutes later he was crawling along its curb on bleeding knees, while the road beneath him tilted toward forty-five degrees.
+  24.23  The wind that morning was strong, but it was no hurricane.
+  27.80  It was blowing at around forty miles an hour.
+  30.50  And the bridge was only four months old.
+  32.85  By eleven o'clock, the middle of it was lying at the bottom of Puget Sound.
+  37.11  No person died.
+  38.52  One small dog did.
+  40.07  So how does a brand-new bridge, approved by some of the best engineers in the country, tear itself apart in a wind like that?
+  46.88  The answer most people learned in school turns out to be wrong.
+SCENE 02 (chapter card: THE CHEAPER BRIDGE) (length 57.5s)
+  0.40  The story begins with two drawings.
+  2.85  Tacoma had wanted a bridge to the Kitsap Peninsula for decades, and the Navy and the Army wanted one too.
+  9.09  Washington State engineer Clark Eldridge drew up a conventional design, stiffened by trusses twenty-five feet deep.
+  15.79  It was sturdy, and it was expensive.
+  18.21  The state asked for eleven million dollars.
+  20.76  Then a famous New York consultant offered something cheaper.
+  24.10  Leon Moisseiff had worked on the Golden Gate Bridge, and his theory said that the main cables themselves would soak up much of the sideways push of the wind.
+  32.22  So he replaced those deep trusses with solid steel plates, just eight feet deep.
+  36.92  The result was slim, elegant, and millions of dollars cheaper.
+  41.07  It also had a strange shape: a main span of twenty-eight hundred feet, on a roadway only thirty-nine feet wide.
+  48.02  At an engineers' meeting in 1938, a rival designer named David Steinman predicted that it would fail.
+  54.51  Moisseiff was sitting in the audience.
+SCENE 03 (length 51.3s)
+  0.40  The workers noticed first.
+  2.28  While they were still building the deck, it began to rise and fall in the wind, and they gave the bridge a nickname: Galloping Gertie.
+  9.51  It opened to traffic on July 1, 1940, and the public felt it that same day.
+  14.95  Even in a mild breeze, one half of the center span would climb several feet while the other half sank, and then they would trade places, every four or five seconds.
+  24.78  Drivers watched the cars coming toward them rise and drop as if they were riding a wave.
+  29.42  It sounds terrifying.
+  30.96  But at the time, engineers believed the bridge was simply too heavy to be in real danger.
+  35.86  The movement was uncomfortable, they thought, not deadly.
+  39.34  And up to that point, they had one good reason to think so.
+  42.67  However much Gertie galloped, she only ever moved up and down.
+  46.45  The road rose and fell, but it stayed level from side to side.
+SCENE 04 (chapter card: THREE FAILED FIXES) (length 53.1s)
+  0.40  Still, nobody wanted a bridge that bounced.
+  3.24  So the engineers tried three fixes.
+  5.65  First, they tied the deck down with steel cables, anchored to fifty-ton blocks of concrete on the shore.
+  12.09  The cables snapped soon after they went in.
+  14.53  Next, they added slanted stays at the middle of the span, joining the main cables to the deck.
+  20.08  Those held, but the bridge kept moving.
+  22.54  Finally, they fitted hydraulic buffers between the towers and the deck.
+  26.95  Think of them as giant shock absorbers.
+  29.33  These might have helped, except for one small mistake.
+  32.26  Before the bridge was painted, the steel was sandblasted, and that damaged the seals inside the buffers.
+  38.53  They were useless before they ever had a chance to work.
+  41.60  Three attempts, three failures.
+  43.76  What the state needed now was someone who could explain why the bridge was moving in the first place.
+  48.93  They turned to a professor at the University of Washington.
+SCENE 05 (length 48.4s)
+  0.40  His name was Frederick Burt Farquharson, but people called him Bert.
+  4.52  He and his students built two models: one of the entire bridge, at one two-hundredth of its real size, and a larger one of a single slice of the deck.
+  13.15  Then they put them in the wind and watched.
+  15.40  The problem, they could see, was the shape.
+  18.29  Those solid steel plates along each side stood up like a wall.
+  21.82  Farquharson offered two ways out.
+  24.16  The first was to drill holes through the plates, so that the air could pass straight through.
+  28.88  But once you cut holes in a bridge, you can't put the steel back.
+  32.51  The second was gentler: bolt curved panels, called fairings, along the edges, and let the wind slide around them.
+  39.51  The state chose the fairings.
+  41.45  That first round of tests finished on November 2, 1940.
+  45.50  The bridge had five days left.
+SCENE 06 (chapter card: THE FINAL MORNING) (length 52.7s)
+  0.40  Thursday, November 7.
+  2.46  A powerful storm system was passing over Washington.
+  5.80  Four days later, it would reach the Midwest as the Armistice Day blizzard, and kill 145 people.
+  12.32  In the Narrows, the wind was steady at about forty-two miles an hour.
+  16.50  Farquharson arrived at a quarter to ten with his cameras, and saw the familiar ripple he had been studying.
+  22.34  Then, about half an hour later, it changed.
+  25.37  It started a lateral twisting motion," he said.
+  28.27  It had never done that before.
+  30.38  On top of the old rise and fall, the deck began to roll.
+  33.88  As the left side of the road went down, the right side came up, and then they switched.
+  38.82  Along the yellow line in the middle, the road hardly moved at all.
+  42.71  At the edges, it was swinging toward forty-five degrees.
+  46.33  Clark Eldridge walked out to look at the bridge he had helped to build, and said that it was turning like a corkscrew.
+SCENE 07 (length 51.4s)
+  0.40  There were people out there.
+  2.01  A delivery truck had just driven on, carrying two business partners, Ruby Jacox and Arthur Hagen.
+  8.40  The toll taker had told them that the bridge was a little shaky.
+  11.87  They jumped out, and got about ten feet away before the truck fell over.
+  16.06  On hands and knees, they followed the ridge in the center of the road, while chunks of concrete burst out of the deck.
+  22.55  In a short lull, two workmen from the painting crew backed a truck onto the span and drove them to safety.
+  28.24  Behind them came Leonard Coatsworth.
+  30.44  His car was full of things from his beach house, and in the back seat was his daughter's cocker spaniel, Tubby, a dog with only three legs.
+  38.61  The tilt took the car out of his control.
+  40.80  He climbed out, was thrown against the curb, and tried to go back for the dog.
+  45.32  He couldn't reach the car.
+  47.00  So he crawled, five hundred yards or more, to the towers.
+SCENE 08 (length 47.9s)
+  0.40  But Tubby was still in the car, and two more people went out to get him.
+  4.34  Howard Clifford was a back-up photographer for the Tacoma newspaper.
+  8.22  His editors had told him not to take any risks.
+  11.17  He liked dogs, so he went anyway, and got about ten yards past the tower before he stopped.
+  16.84  Professor Farquharson got further.
+  19.11  He made it all the way to the car, and opened the door.
+  22.14  Tubby was sick and terrified.
+  24.27  When the professor reached in, the dog snapped at him and caught his knuckle.
+  28.28  Farquharson had to give up and stagger back.
+  31.03  Around him, at least six lamp posts snapped off, and he saw a steel girder bulge outward.
+  36.70  And even then, the man who understood this bridge better than anyone did not believe it was finished.
+  42.00  I thought she would be able to fight it out," he said.
+  44.55  He stayed on the bridge, and kept filming.
+SCENE 09 (length 48.6s)
+  0.40  At around eleven o'clock, the hangers began to go.
+  3.54  These are the vertical cables that hold the road up.
+  6.47  When one snapped, its load jumped to the next, and that one snapped too.
+  10.41  Clifford saw the middle buckle in his viewfinder, pressed the shutter, and ran.
+  14.92  The deck was falling away so quickly that for part of the time he was running in the air.
+  19.54  It dropped out from under him, then came back up and knocked him to his knees.
+  23.75  He tucked the camera under his arm like a football, and charged for the tollgate.
+  27.98  Farquharson was still on the bridge.
+  30.17  When the center broke loose, the part he was standing on dropped thirty feet.
+  34.52  He fell, broke one of his cameras, then knelt on the road and finished the picture.
+  39.28  From the toll plaza, Coatsworth watched section after section fall two hundred feet into the water.
+  44.92  His car went with them, and Tubby was inside.
+SCENE 10 (chapter card: THE INVESTIGATION) (length 57.4s)
+  0.40  The questions started at once.
+  2.28  The wreck was found lying 180 feet down.
+  5.21  The federal government appointed three experts to find out what had happened: Othmar Ammann, Glenn Woodruff, and Theodore von Kármán, one of the world's leading experts on moving air.
+  16.05  They looked at three possible causes.
+  18.52  The bridge might have been feeding its own vibration.
+  21.36  The wind might have been peeling off the deck in regular swirls.
+  24.76  Or it might have been random turbulence.
+  26.94  They did not name one final cause.
+  29.34  The investigation did turn up one surprise, though, and it had nothing to do with wind.
+  34.42  When the state tried to claim its insurance, one policy turned out to be worthless.
+  39.42  The agent had kept the premiums for eight hundred thousand dollars of cover, and he was charged with grand larceny.
+  45.51  As for Coatsworth, he waited months for the state to pay him 450 dollars for his car, and 364 dollars and 40 cents for everything in it.
+  55.19  That included the dog.
+SCENE 11 (length 48.1s)
+  0.40  Now for the answer you may have learned in school.
+  2.84  Many physics textbooks said that it was resonance.
+  5.63  Push a child on a swing at just the right moment, again and again, and the swing goes higher.
+  10.99  The wind, they said, pushed the bridge in time with its own natural rhythm.
+  14.92  It's a neat explanation, but the numbers don't fit.
+  18.11  At that wind speed, the swirls coming off the deck should have pushed about once every second.
+  23.13  The bridge was twisting once every five seconds.
+  26.05  So what was driving it?
+  27.40  The bridge itself.
+  28.78  As the deck twisted, it changed the way the wind flowed around it, and that new flow twisted it a little further.
+  34.87  Every swing took more energy from the wind than the last.
+  37.90  Engineers call it flutter.
+  39.59  In a steady wind above about thirty-five miles an hour, there was nothing to stop it.
+  44.24  It would simply keep growing, until something broke.
+SCENE 12 (chapter card: WHAT CHANGED) (length 49s)
+  0.40  The collapse changed the way bridges are built.
+  2.85  Until then, designers had mostly treated wind as a steady push from one side.
+  7.90  After Tacoma, they had to treat a bridge a little like an aircraft wing, as something that could catch the air and move with it.
+  14.46  In time, wind tunnel tests became mandatory.
+  17.45  Other bridges had to be looked at again.
+  19.56  In New York, the Bronx-Whitestone had been built with the same kind of shallow plates, and in 1943, steel trusses fourteen feet high were added on both sides to hold it steady.
+  30.43  For the next twenty years, suspension bridges went back to being deep and heavy.
+  34.99  Then, in the 1960s, came a cleverer idea: a hollow deck, shaped like a wing, that lets the wind slip past.
+  42.59  Britain's Severn Bridge was one of the first.
+  45.09  It was slim again, and this time, it was stable.
+SCENE 13 (length 52.4s)
+  0.40  Tacoma waited ten years for a new bridge.
+  2.99  Steel was needed for the war, and after what had happened, insurers were hard to find.
+  8.11  The wreck was cut up and sold as scrap, and the state lost more than 350,000 dollars doing it.
+  14.40  When the new design was ready, it went into the wind tunnel first.
+  18.04  The man who ran those tests was Bert Farquharson.
+  21.06  This time there were no solid plates.
+  23.35  The new deck sat on an open truss, thirty-three feet deep, so that the wind could blow straight through.
+  29.04  The towers stood fifty-eight feet taller, and the bridge weighed 1.6 times as much as the old one.
+  35.03  It had four lanes instead of two.
+  37.10  But some of Gertie was still in there: the foundations under the old towers had survived, and they were raised, enlarged, and used again.
+  45.40  The new bridge opened on October 14, 1950.
+  49.27  Local people called it Sturdy Gertie.
+SCENE 14 (length 55.4s)
+  0.40  It is still there, carrying traffic west.
+  2.95  A second bridge was built beside it in 2007, to carry traffic east.
+  7.76  And far below them both, the road that Coatsworth crawled along is still lying on the bottom of the Narrows.
+  13.70  It has become an enormous artificial reef, and since 1992 it has been protected as a historic place.
+  20.24  Clark Eldridge, whose sturdier design was turned down, drove over the new bridge often.
+  25.58  In a memoir he wrote in 1986, he said that it was always with an ache in his heart.
+  30.90  It was my bridge.
+  32.20  And Othmar Ammann, one of the three investigators, left a warning for everyone who came after.
+  37.57  Bridge engineering, he wrote, is not an exact science.
+  41.18  Whenever we build something bigger than anything before it, there will be problems that nobody has seen yet.
+  46.95  Gertie's builders were not careless people.
+  49.52  They had checked how hard the wind could push.
+  51.94  What they missed was that the bridge could push back.
