@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:32:57.974Z",
+ "updated": "2026-12-23T05:35:13.624Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -402,7 +402,7 @@
    "slug": "lollywood-tareekh--teri-yaad-1948-pakistan-s-first-film",
    "channel": "lollywood-tareekh",
    "topic": "Teri Yaad (1948): Pakistan's first film",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -417,19 +417,19 @@
     "plan": "done",
     "draft": "done",
     "approve_draft": "done",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
    "since": null,
-   "stage": "delivery",
-   "stageStatus": "todo",
-   "who": "auto",
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "تیری یاد: نوے دن میں بنی پاکستان کی پہلی فلم",
-   "updated": "2026-12-23T05:02:56.248Z",
+   "updated": "2026-12-23T05:34:51.574Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-lollywood-tareekh--teri-yaad-1948-pakistan-s-first-film/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-lollywood-tareekh--teri-yaad-1948-pakistan-s-first-film/lollywood-tareekh--teri-yaad-1948-pakistan-s-first-film.mp4"
   },
   {
    "slug": "ueberleben--the-riesending-cave-rescue-2014",
