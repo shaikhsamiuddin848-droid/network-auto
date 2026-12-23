@@ -102,13 +102,36 @@
    "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T04:57:37.165Z",
+   "at": "2026-12-23T05:07:23.022Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51251714126"
+   },
+   "seconds": 585
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/price-explained--why-insulin-costs-so-much-in-the-us.mp4"
+   },
+   "at": "2026-12-23T05:07:23.022Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T05:07:23.023Z",
+   "at": "2026-12-23T05:07:41.619Z",
+   "result": {
+    "descriptionChars": 3691,
+    "chapters": 8,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 17
   }
  },
  "log": [
@@ -156,7 +179,12 @@
    "at": "2026-12-23T04:41:27.657Z",
    "stage": "approve_draft",
    "note": "every frame sheet checked by Claude, user permission 2026-12-23"
+  },
+  {
+   "at": "2026-12-23T05:07:23.022Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-23T04:41:27.661Z"
+ "updated": "2026-12-23T05:07:41.619Z"
 }

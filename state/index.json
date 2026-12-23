@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:04:22.033Z",
+ "updated": "2026-12-23T05:08:00.863Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -303,7 +303,7 @@
    "slug": "price-explained--why-insulin-costs-so-much-in-the-us",
    "channel": "price-explained",
    "topic": "Why insulin costs so much in the US",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -318,19 +318,19 @@
     "plan": "done",
     "draft": "done",
     "approve_draft": "done",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
    "since": null,
-   "stage": "delivery",
-   "stageStatus": "todo",
-   "who": "auto",
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Why One Vial of Insulin Cost $274",
-   "updated": "2026-12-23T04:41:27.661Z",
+   "updated": "2026-12-23T05:07:41.619Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-insulin-costs-so-much-in-the-us/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-insulin-costs-so-much-in-the-us/price-explained--why-insulin-costs-so-much-in-the-us.mp4"
   },
   {
    "slug": "sleepy-history--a-quiet-night-in-ancient-rome",

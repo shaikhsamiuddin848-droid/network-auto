@@ -80,9 +80,10 @@
    "slug": "price-explained--why-insulin-costs-so-much-in-the-us",
    "channel": "price-explained",
    "topic": "Why insulin costs so much in the US",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
-   "started": "2026-12-22T14:57:21.404Z"
+   "started": "2026-12-22T14:57:21.404Z",
+   "doneAt": "2026-12-23"
   },
   {
    "slug": "sleepy-history--a-quiet-night-in-ancient-rome",
