@@ -81,10 +81,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T05:33:59.023Z",
+   "at": "2026-12-23T05:55:57.155Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-orbit-daily--artemis-ii-the-crewed-moon-flyby/draft-preview.mp4",
+    "realPct": 75,
+    "aiPct": 0,
+    "warnings": 0,
+    "summary": "111 shots · 8.9 min · real 75% · AI 0% · graphics 25% (real ≥ 30% required)"
+   },
+   "seconds": 1317
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-23T05:55:57.156Z"
   },
   "delivery": {
    "status": "todo"
@@ -123,5 +135,5 @@
    "note": "Claude: 111 shots · 8.9 min · real 75% · AI 0% · graphics 25% (real ≥ 30% required)"
   }
  ],
- "updated": "2026-12-23T05:25:15.199Z"
+ "updated": "2026-12-23T05:55:57.156Z"
 }
