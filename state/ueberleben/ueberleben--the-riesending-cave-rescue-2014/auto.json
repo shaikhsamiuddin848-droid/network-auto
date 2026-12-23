@@ -81,10 +81,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T01:58:02.487Z",
+   "at": "2026-12-23T02:48:48.748Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-ueberleben--the-riesending-cave-rescue-2014/draft-preview.mp4",
+    "realPct": 44,
+    "aiPct": 43,
+    "warnings": 1,
+    "summary": "164 shots · 15.0 min · real 44% · AI 43% · graphics 13% (real ≥ 25% required)"
+   },
+   "seconds": 3045
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-23T02:48:48.749Z"
   },
   "delivery": {
    "status": "todo"
@@ -138,5 +150,5 @@
    "note": "Claude: 164 shots · 15.0 min · real 44% · AI 43% · graphics 13% (real ≥ 25% required) · 1 warnings"
   }
  ],
- "updated": "2026-12-23T01:33:58.079Z"
+ "updated": "2026-12-23T02:48:48.749Z"
 }
