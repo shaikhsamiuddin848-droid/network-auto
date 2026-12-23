@@ -282,15 +282,16 @@ export function render(slug, quality = "delivery", only = []) {
   const rel = release(slug);
   uploadAsset(rel, tgz, "bundle.tgz");
   const scenes = only.length ? only : readdirSync(path.join(ROOT, "graphics/compositions", slug)).filter((f) => /^scene-\d\d\.html$/.test(f)).map((f) => f.slice(6, 8));
+  const started = new Date(Date.now() - 20000).toISOString(); // before the start: GitHub's created_at can be a second earlier than our clock and waitRender would then never find its run
   gh("/actions/workflows/render.yml/dispatches", { method: "POST", body: { ref: "main", inputs: { slug, quality, scenes: JSON.stringify(scenes) } } });
-  noteRelease(slug, { renderStarted: new Date().toISOString(), quality });
+  noteRelease(slug, { renderStarted: started, quality });
   console.log(`started cloud ${quality} render of ${slug} (${scenes.length} scenes)`);
 }
 export async function waitRender(slug, { maxHours = 5 } = {}) {
   const since = readJson(path.join(dirOf(slug), "work/release.json"), {}).renderStarted || new Date(Date.now() - 3600e3).toISOString();
   const t0 = Date.now();
   for (;;) {
-    const runs = gh(`/actions/workflows/render.yml/runs?per_page=10`)?.workflow_runs || [];
+    const runs = gh(`/actions/workflows/render.yml/runs?per_page=60`)?.workflow_runs || [];
     const run = runs.find((r) => r.created_at >= since.slice(0, 19) && (r.display_title || "").includes(slug));
     if (run && run.status === "completed") {
       if (run.conclusion !== "success") throw new Error(`cloud render ${run.conclusion}: ${run.html_url}`);

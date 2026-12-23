@@ -37,6 +37,13 @@ node projects/network-auto/packet.mjs build <slug> plan            # + contact s
    signature graphics (profile.format.signature), true notes, music sections from the channel's own 4 tracks, 3 thumbnails.
 3. `node projects/network-auto/packet.mjs apply <slug> plan <file>` then `node projects/network-auto/cloud.mjs push <slug>`.
 4. Look at the draft frame sheet before the user is told the draft is ready.
+   Faults found in the first drafts (2026-12-23), check for them in the plan already:
+   - `g:bars`: the text of the LONGEST bar runs off the right edge above ~8 characters ("MOST LIKELY" was cut): keep it short ("LIKELY", "$27B").
+   - `stamp`: at most ~11 characters, on a calm dark picture.
+   - AI stills: look at the picture, not its name (a "pancreas" was a liver, a "smoking ship" a car, banknotes had garbled text and a made-up face).
+   - No diagrams with labels in another language.
+5. Urdu channels: the voice transcript comes back in Hindi letters and would become the YouTube captions. Before pushing the plan run
+   `node projects/network-auto/fix-captions.mjs <slug>` (keeps the times, puts the real Urdu script back).
 
 ## After the user approves the draft
 Cloud: final render (one job per scene) → mix (-14 LUFS) → description + credits + 3 thumbnails into release na-<slug>.
