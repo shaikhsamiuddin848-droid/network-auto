@@ -149,9 +149,10 @@
    "slug": "giganten--bagger-288",
    "channel": "giganten",
    "topic": "Bagger 288",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
-   "started": "2026-12-22T14:57:21.484Z"
+   "started": "2026-12-22T14:57:21.484Z",
+   "doneAt": "2026-12-23"
   },
   {
    "slug": "unfinished--the-ryugyong-hotel",

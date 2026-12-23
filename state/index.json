@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:15:57.311Z",
+ "updated": "2026-12-23T07:28:22.292Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -567,7 +567,7 @@
    "slug": "giganten--bagger-288",
    "channel": "giganten",
    "topic": "Bagger 288",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -582,19 +582,19 @@
     "plan": "done",
     "draft": "done",
     "approve_draft": "done",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
    "since": null,
-   "stage": "delivery",
-   "stageStatus": "todo",
-   "who": "auto",
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Bagger 288: Fünf Tests für einen 13.000-Tonnen-Riesen",
-   "updated": "2026-12-23T06:59:21.135Z",
+   "updated": "2026-12-23T07:27:59.252Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-giganten--bagger-288/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-giganten--bagger-288/giganten--bagger-288.mp4"
   },
   {
    "slug": "unfinished--the-ryugyong-hotel",

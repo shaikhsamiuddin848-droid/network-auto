@@ -101,13 +101,36 @@
    "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T07:17:01.855Z",
+   "at": "2026-12-23T07:27:46.155Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51274537949"
+   },
+   "seconds": 643
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/giganten--bagger-288.mp4"
+   },
+   "at": "2026-12-23T07:27:46.154Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T07:27:46.156Z",
+   "at": "2026-12-23T07:27:59.252Z",
+   "result": {
+    "descriptionChars": 1577,
+    "chapters": 7,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 12
   }
  },
  "log": [
@@ -150,7 +173,12 @@
    "at": "2026-12-23T06:59:21.133Z",
    "stage": "approve_draft",
    "note": "every frame sheet checked by Claude, user permission 2026-12-23"
+  },
+  {
+   "at": "2026-12-23T07:27:46.154Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-23T06:59:21.135Z"
+ "updated": "2026-12-23T07:27:59.252Z"
 }
