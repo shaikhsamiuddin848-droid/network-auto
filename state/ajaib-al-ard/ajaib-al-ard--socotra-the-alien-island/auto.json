@@ -81,10 +81,10 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "started": "2026-12-23T05:55:20.327Z",
-   "at": "2026-12-23T07:17:27.956Z",
+   "started": "2026-12-23T08:17:23.336Z",
+   "at": "2026-12-23T09:07:54.742Z",
    "result": {
     "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-ajaib-al-ard--socotra-the-alien-island/draft-preview.mp4",
     "realPct": 79,
@@ -92,11 +92,11 @@
     "warnings": 5,
     "summary": "197 shots · 17.9 min · real 79% · AI 0% · graphics 21% (real ≥ 33% required)"
    },
-   "seconds": 2782
+   "seconds": 3030
   },
   "approve_draft": {
-   "status": "todo",
-   "at": "2026-12-23T07:17:27.958Z",
+   "status": "waiting",
+   "at": "2026-12-23T09:07:54.743Z",
    "note": "draft sheet checked by Claude: chapter cards no longer clash with the countdown number; Arabic units in the right order (engine fix c0a19ef)"
   },
   "delivery": {
@@ -146,5 +146,5 @@
    "note": "draft sheet checked by Claude: chapter cards no longer clash with the countdown number; Arabic units in the right order (engine fix c0a19ef)"
   }
  ],
- "updated": "2026-12-23T07:17:27.958Z"
+ "updated": "2026-12-23T09:07:54.743Z"
 }
