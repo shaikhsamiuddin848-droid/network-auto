@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:30:41.703Z",
+ "updated": "2026-12-23T04:31:41.502Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -449,18 +449,18 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
+    "approve_draft": "done",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-23T02:48:48.749Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "delivery",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Riesending: 274 Stunden verletzt in 1000 Metern Tiefe",
-   "updated": "2026-12-23T02:48:48.749Z",
+   "updated": "2026-12-23T04:31:21.703Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-ueberleben--the-riesending-cave-rescue-2014/draft-preview.mp4",
    "final": null
   },
