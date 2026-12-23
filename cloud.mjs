@@ -213,6 +213,9 @@ function pullNow(slug) {
 // the upload (minutes on a home line) does not hold the lock, only the git work does
 export const pushBack = (slug, msg) => { packProject(slug); turn(() => pushBackNow(slug, msg)); };
 function pushBackNow(slug, msg) {
+  // a finished video with a step set back to todo must run again: job() skips everything that is not active in the queue
+  const q = loadQueue(), v = q.videos.find((x) => x.slug === slug);
+  if (v?.status === "done" && Object.values(loadState(slug).stages).some((x) => x.status === "todo")) { v.status = "active"; delete v.doneAt; saveQueue(q); }
   exportState();
   git("add", "-A", "state", "queue.json", "cloud/applied.json");
   if (git("status", "--porcelain").trim()) { git("commit", "-q", "-m", `${msg} ${new Date().toISOString().slice(0, 16)}`); pushRetry(); }
