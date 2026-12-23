@@ -1,0 +1,12 @@
+# Script + fact check: raetselhafte-erde--the-ktb-deep-borehole-in-windischeschenbach (Claude, 2026-12-23)
+
+- The auto research packet was almost only about Kola, so extra KTB sources were read by Claude: de.wikipedia KTB article, GFZ press pages 2012 / 2023 / 2024, Helmholtz 2014 (all in SOURCES).
+- GFZ 2024/2012: 83 m tower, 9101 m, 12 October 1994, 1468 days, 562 days pilot hole (4003 m → "rund viertausend"), deviation < 15 m down to 7500 m, thousands of samples in the archive, hole open, cased and filled with water. Helmholtz: 71 → 17 cm, up to 280 °C, 940 bar, test lab for probes.
+- de.wikipedia KTB: 528 million DM, first German large geoscience project, 300 °C instrument limit, expected at ~12 km vs 5 km less in the Black Forest, minimum goal 8000 m / 250 °C, residents' gas fear, target cut to just over 10,000 m, ~500 round trips, string not rotating, brittle-ductile zone, about one extra year of stuck/refilled hole, Erbendorf body at ~11 km, Laurussia/Gondwana, fluids and nuclear waste storage, 75% of the 12 km hope.
+- en.wikipedia KTB (S3): Riesenhuber October 1986, graphite / dipole experiment, hydrofrac → stress from the south (African plate), fluid test = porous, Erbendorf body not reached, observatory 1996–2001, ICDP.
+- BBC (S6): Uli Harms (paraphrased, no quotes), reunification costs, vertical drilling became industry standard, Lotte Geeven recording. Kola pages (S1, S2): 1970, 1979 record, 12,262 m in 1989, 31 scientists in 1984 incl. Helmut Vidal, hell legend is invented, tower demolished.
+- GFZ 2023 (GEOREAL): 300-million-year-old mountain range / crush zone, injection in the pilot hole at almost 4 km, strongest earlier microquake magnitude 1.2, threshold about 2, two such deep wells side by side nowhere else.
+- Conflicts: bottom temperature 265 (GFZ data publication) / 275 (de.wikipedia) / up to 280 °C (Helmholtz) → said as a range. Start of the main hole 8 Sept (de.wiki) vs 6 Oct 1990 (en.wiki) → "im Herbst 1990". End date 12 vs 21 October 1994 → GFZ date used. Tower 83 m (GFZ, Helmholtz) vs 85 m (UBA) → 83. Lateral offset at the bottom (~200 vs ~300 m) left out. Wikipedia's "0.0016%" is a miscalculation, left out. Helmholtz calls it the world's deepest borehole: wrong (Kola), not used; "tiefstes Loch Deutschlands" used.
+- The sound: cause "could not be explained" is attributed to the BBC; the verdict is "offen", no mystery claim.
+
+Result: 1750 words (~12 min), 15 scenes, 7 chapters, 31 AI stills. Title: "Das 9101 Meter tiefe Loch in der Oberpfalz"

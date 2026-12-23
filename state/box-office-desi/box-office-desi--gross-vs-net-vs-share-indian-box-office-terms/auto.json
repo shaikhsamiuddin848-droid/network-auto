@@ -96,9 +96,10 @@
    "note": "Claude fixed faults seen in the first draft"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-23T00:28:19.027Z",
-   "note": null
+   "status": "done",
+   "at": "2026-12-23T03:05:03.703Z",
+   "note": "every frame sheet checked by Claude, user permission 2026-12-23",
+   "error": null
   },
   "delivery": {
    "status": "todo"
@@ -165,7 +166,12 @@
    "at": "2026-12-22T23:52:12.385Z",
    "stage": "draft",
    "note": "Claude fixed faults seen in the first draft"
+  },
+  {
+   "at": "2026-12-23T03:05:03.703Z",
+   "stage": "approve_draft",
+   "note": "every frame sheet checked by Claude, user permission 2026-12-23"
   }
  ],
- "updated": "2026-12-23T00:28:19.027Z"
+ "updated": "2026-12-23T03:05:03.704Z"
 }
