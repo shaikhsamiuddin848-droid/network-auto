@@ -1,5 +1,5 @@
 You are the picture editor for the faceless YouTube channel UEBERLEBEN (German, engine E2 Survival-Recon). Video: "Riesending: 274 Stunden verletzt in 1000 Metern Tiefe".
-I am attaching 2 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
 FORMAT "ENTSCHEIDUNG": pauses at 3 decisions - 'what would you do?' - then the real choice
 SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in German): checklist (ENTSCHEIDUNG), stamp (WAS WÜRDEST DU TUN?).
 
@@ -68,6 +68,146 @@ a37 | AI STILL | steel-grate | a massive steel grate locking a cave entrance in 
 a38 | AI STILL | waste-bags-cave | full garbage bags, old batteries and plastic packaging stacked in a cave chamber, lamp light | scene 18
 a39 | AI STILL | dripping-water | a single drop of clear water falling from a cave ceiling into a still pool, soft light | scene 18
 a40 | AI STILL | lamp-goes-in | one small headlamp glowing inside the entrance of a dark cave at dusk, quiet mountains around | scene 19
+c001 | real | View down the Korkovado shaft in the P4 cave (Mt. Kanin).jpg | The photo depicts two DZRJL cavers - Lojze Blatnik (upper right) and Matija Perne - descending down the Korkovado shaft  | 2017-08-01 | scene 1
+c002 | real | Untersberg Geiereck.jpg |  | scene 2
+c003 | real | Maria Gern mit Untersberg.jpg | Pilgrimage church Maria Gern in the near of Berchtesgaden. in the background the Untersberg | 2022-10-23 | scene 2
+c004 | real | Stöhrhaus 030704.jpg | Stöhrhaus, Untersberg, Germany | 2004-07-03 | scene 2
+c005 | real | Rockfall at a sea cave on Ilha do Cabo Frio, Arraial do Cabo, Brazil.jpg | Large rockfall with angular boulders inside a sea cave on Ilha do Cabo Frio in Arraial do Cabo, Rio de Janeiro state, Br | 2023-06-11 | scene 4
+c006 | real | 100 Jahre Bergwacht Bayern 01.jpg | Redner bei der 100-Jahre-Jubiläumsfeier der Bergwacht Bayern im Alpinen Museum in München: Joachim Hermann, bayerischer  | 2020-08-29 | scene 6
+c007 | real | PHuStBY EC135P3.jpg | EC 135 P3 police helicopter / police helicopter squadron / bavarian state police | 2016-05-21 | scene 6
+c008 | real | Untersberg-Westseite von Bischofswiesen aus.jpg | Die (Süd-)Weststeite des Untersberg von Bischofswiesen aus gesehen. | 30 Septemb | scene 6
+c009 | real | Tham Luang Cave rescue team at screening of The Rescue at Telluride Film Festiva | One of the directors of the National Geographic Documentary Film, "The Rescue", Jimmy Chin, poses for a picture with mem | 2021-09-04 | scene 7
+c010 | real | Poste pimprenelle Speleo Secours Français.jpg | Pimprenelle makes it possible to establish very high quality communications through several hundreds of meters of rock,  | 2019-08-03 | scene 7
+c011 | real | Corpo Nazionale Soccorso Alpino e Speleologico — Land Rover Defender Falcade 201 | Land Rover Defender (L316) der Bergwacht und Höhlenrettung (Corpo Nazionale Soccorso Alpino e Speleologico) | Taken on 1 | scene 7
+c012 | real | Photo Rio Martino Cave. Bivouac of speleologists from the Piedmont Speleological | Rio Martino Cave: bivouac of speleologists from the "Piedmont Speleological Group CAI-UGET Turin" during explorations th | 1957date Q | scene 8
+c013 | real | PBL Gnezdo.jpg | Underground camp Gnezdo (Nest) on the ledge in the Višnevskij cave on Chul-Bair mountain, at a depth of 1049 m. It was e | 2019-08-15 | scene 8
+c014 | real | 052 Waterfall in vertical shaft, Pohl Avenue 1 (8320904997).jpg | 052 Waterfall in vertical shaft, Pohl Avenue 1 | 2011-06-17 | scene 8
+c015 | real | South Dakota National Guard conducts rescue exercise at Jewel Cave 120119-A-CW15 | Air Force Staff Sgt. Dustin Clement, Ellsworth Air Force Base, and Army Staff Sgt. Eric Haivala, Sturgis, both members o | Taken on 1 | scene 9
+c016 | real | Jägerkaserne Strub.jpg | View to “Jägerkaserne” (Mountain Troops Barracks) main entrance. Watzmann in the background. | 2007-09-12 | scene 10
+c017 | real | Aerial image of Königssee (view from the south).jpg | Aerial image of Königssee (view from the south) | 2026-04-24 | scene 10
+c018 | real | Photo Bossea Cave. Speleologists ascending a narrow passage 1962 - Touring Club  | Bossea Cave: speleologists ascending a narrow passage. | 1962date Q | scene 11
+c019 | real | Vertical shaft (Onyx Cave, Cave City, Kentucky, USA) 2.jpg | Onyx Cave is a small, wet cave located at the southwestern end of Huckleberry Knob just west of the town of Cave City in | 2017-10-12 | scene 12
+c020 | real | Soccorso Alpino e Speleologico Piemontese, Chiavazza.jpg | Sede del Soccorso Alpino e Speleologico Piemontese a Chiavazza, frazione di Biella | 2022-11-01 | scene 12
+c021 | real | Pukaway Cave Underground Lake, Coron Island, Palawan.jpg | Pukaway Cave Underground Lake is a breathtaking tourist attraction located in Coron, Palawan, featuring a mesmerising un | 2026-02-19 | scene 14
+c022 | real | Narrow Passage Through Belum Caves.jpg | This is a photo of ASI monument number | 2017-09-03 | scene 14
+c023 | real | Solna Jama część środkowa 2025.jpg | Solna Jama cave, central part, view towards the entrance (purple light) | 2025-11-09 | scene 15
+c024 | real | First aid helicopter rescue in the French Alps 2025 (1).jpg | Secours en montagne en intervention dans le secteur de Pralognan-la-Vanoise | 2024-07-29 | scene 16
+c025 | real | Berufsgenossenschaftliche Unfallklinik Intensivtransporthubschrauber "Christoph  | Berufsgenossenschaftliche Unfallklinik Intensivtransporthubschrauber "Christoph Murnau" (Murnau) | 2026-08-01 | scene 16
+c026 | real | Nippara limestone cave entrance gate.jpg | Nippara limestone cave entrance gate | 2022-01-03 | scene 17
+c027 | real | Wolverley and Cookley - Debdale Lock And Associated Weir, And Cave - 20250103125 | Wolverley and Cookley, Debdale Lock And Associated Weir, And Cave. | 2025-01-03 | scene 17
+c028 | real | Bat cave in El Maviri Sinaloa - Mexico.jpg | Like bats out of hell, bats coming out of a cave for evening dinner in El Maviri, near Los Mochis, in the state of Sinal | 2017-09-03 | scene 18
+c029 | real | Untersberg salzburg sunset.jpg | Untersberg, Salzburg, Austria | 2020-04-14 | scene 19
+c030 | real | Untersberg Salzburg Austria.jpg | Untersberg, Salzburg, Austria | 2020-04-08 | scene 19
+c031 | real | Untersberg, Lattengebirge und Chiemgauer Alpen von Hohensalzburg (Elop).jpg | Blick von der Hohensalzburg nach Süden bis Westen mit dem Untersberg (bis 1972 m; links der 1805 m hohe Geiereck unmitte | 2017-02-19 | scene 19
+c032 | real | 20050319-3-Jeunes-Spéléologue-ACL-Igue-Saint-Sol.jpg | Three young cavers going down the 66 meters deep entrance shaft in Saint-Sol-Belcastel cave in Lacave, Lot, France. | 2005-03-19 | scene 1
+c033 | real | Untersberg (16).JPG | The Salzburg basin from the Untersberg mountain, looking north east. Salzburg Airport is seen, with a straight road runn | 26 October | scene 2
+c034 | real | Gruenstein panorama.jpg | Panorama vom Grünstein in Richtung Lattengebirge, Untersberg, Berchtesgaden, Obersalzberg, Höher Göll | 2010-07-26 | scene 2
+c035 | real | Untersberg von Friedbichl aus gesehen.jpg | Blick über Berchtesgaden von Friedbichl aus auf den Untersberg. | scene 2
+c036 | real | Outside View of the Arbaika Entrance to Voronja Cave on Arabika, 2019.jpg | View towards the Arbaika entrance of the Voronja cave (also called Krubera-Voronja) on the Arabika massif above the nort | 2019-08-24 | scene 4
+c037 | real | Inside Lava Tube 2 at Mammoth Cave - panoramio.jpg | Inside Lava Tube 2 at Mammoth Cave | Taken on 8 | scene 4
+c038 | real | Anna Biller 05.jpg | Anna Biller, Bergwachtaktive der Bergwacht München, und Kuratorin der Ausstellung "100 Jahre Bergwacht Bayern" | 2020-09-27 | scene 6
+c039 | real | PHuStBY hoist.jpg | police rescue hoist mission, bavaria/germany | 2019-10-23 | scene 6
+c040 | real | Watzmann (Bischofswiesen).jpg | Watzmann seen from Bischofswiesen | 2022-10-28 | scene 6
+c041 | real | Tham Luang Cave rescue team at screening of The Rescue at Telluride Film Festiva | U.S. Air Force Special Tactics Officer Capt. Mitch Torrel discusses his experiences during the Tham Luang cave rescue wi | 2021-09-04 | scene 7
+c042 | real | Among the Himalayas - Bivouac in Cave.png | Bivouac in Cave. | 1899date Q | scene 8
+c043 | real | Подземный лагерь в пещере имени Вишневского.jpg | Sergej Terehin prepares dinner in the Višnevskij cave, in the first underground camp at a depth of 170 m, during the SGS | 2017-08-08 | scene 8
+c044 | real | Aerial image of the summit area of Watzmann (view from the south).jpg | Aerial image of the summit area of Watzmann (view from the south) | 2026-04-24 | scene 10
+c045 | real | Narrow Passage on the back side of Cave no 29 alias The Dhumar Lena, Ellora Cave | Narrow Passage on the back side of Cave no 29 alias The Dhumar Lena, Ellora Caves, Maharashtra . The Dhumar Lena consist | 2025-01-15 | scene 11
+c046 | real | Canyon passage (Boone Avenue, Mammoth Cave, Kentucky, USA) 21.jpg | In caves, canyon passages are taller than they are wide. Boone Avenue in western Kentucky's Mammoth Cave system is a bea | 2017-10-13 | scene 11
+c047 | real | Vertical shaft (Onyx Cave, Cave City, Kentucky, USA) 1.jpg | Onyx Cave is a small, wet cave located at the southwestern end of Huckleberry Knob just west of the town of Cave City in | 2017-10-12 | scene 12
+c048 | real | Antenna on summit of Magnodeno.jpg | ponte radio del Soccorso Alpino, sulla sommità del Magnodeno | 2025-06-22 | scene 12
+c049 | real | NARROW PASSAGE,BELUM CAVES,AP - panoramio.jpg | NARROW PASSAGE,BELUM CAVES,AP | Taken on 1 | scene 14
+c050 | real | First aid helicopter rescue in the French Alps 2025 (3).jpg | Secours en montagne en intervention dans le secteur de Pralognan-la-Vanoise | 2024-07-29 | scene 16
+c051 | real | Berufsgenossenschaftliche Unfallklinik Intensivtransporthubschrauber "Christoph  | Berufsgenossenschaftliche Unfallklinik Intensivtransporthubschrauber "Christoph Murnau" (Murnau) | 2026-08-01 | scene 16
+c052 | real | Great Saltpetre Cave, entrance.jpg | Entrance gate into the Great Saltpetre Cave | 2024 | scene 17
+c053 | real | Wolverley and Cookley - Debdale Lock And Associated Weir, And Cave - 20250103125 | Wolverley and Cookley, Debdale Lock And Associated Weir, And Cave. | 2025-01-03 | scene 17
+c054 | real | Son Doong Cave DB (2)-edited.jpg | Large stalagmites in the Hang Son Doong, Vietnam. This passage is said to have the greatest cross sectional area of any  | 2016-02-29 | scene 18
+c055 | real | Sonnenuntergang Osterhorngruppe.jpg | Sonnenuntergang in der Osterhorngruppe (Österreich, Vordergrund), Blick Richtung Berchtesgadener Alpen (Bayern) | 18 Februar | scene 19
+c056 | real | Untersberg von salzburg.jpg |  | scene 19
+c057 | real | Schönau a.K. Mattes 20130803 (4).JPG | MS Untersberg der Bayerischen Seenschifffahrt | Taken on 4 | scene 19
+c058 | real | Untersberg (24).JPG | Ramblers atop the Untersberg mountain | 26 October | scene 2
+c059 | real | Blick vom Rossfeld Richtung Untersberg.JPG | Blick vom Rossfeld Richtung Untersberg in de:Berchtesgaden. | 10 April 2 | scene 2
+c060 | real | Outside View of the Kujbiševskaja Entrance to Voronja Cave on Arabika, 2019.jpg | View towards the Kujbiševskaja entrance of the Voronja cave (also called Krubera-Voronja) on the Arabika massif above th | 2019-08-22 | scene 4
+c061 | real | Anna Biller 11.jpg | Anna Biller, Bergwachtaktive der Bergwacht München, und Kuratorin der Ausstellung "100 Jahre Bergwacht Bayern" | 2020-09-27 | scene 6
+c062 | real | 2013-07-14 Bergrettung Bodenschneid 1108.JPG | Bergrettung am Bodenschneid-Gipfel der 'Christoph 1', D-HMUM. | 2013-07-14 | scene 6
+c063 | real | Germany - Bavaria air helicopter.jpg | Duitsland - Beieren air helicopter | 2012-11-06 | scene 6
+c064 | real | Zerstörungen durch die Überschwemmungen 2021 in Winkl (Bischofswiesen).jpg | Zerstörungen durch die Überschwemmungen 2021 in Winkl (Bischofswiesen) | 2021-07-18 | scene 6
+c065 | real | Dénes György plaque (Budapest-13 Borbély u 5).jpg | Commemorative plaque to Mr. György Dénes (1923–2015) Hungarian geographer, historian and speleologist, founder of the ca | Taken on 2 | scene 7
+c066 | real | Moaning Caverns California Nate Feldman underground cave staircase.jpg | Inside of Moaning Caverns near Murphys and Angels Camp in Northern California showing the staircase and natural formatio | 2010-11-01 | scene 8
+c067 | real | Aerial image of Watzmann and Königssee (view from the south).jpg | Aerial image of Watzmann and Königssee (view from the south); the Untersberg in the background | 2025-09-21 | scene 10
+c068 | real | Narrow Passage on the back side of Cave no 29 alias The Dhumar Lena, Ellora Cave | Narrow Passage on the back side of Cave no 29 alias The Dhumar Lena, Ellora Caves, Maharashtra . The Dhumar Lena consist | 2025-01-15 | scene 11
+c069 | real | Canyon passage (Skyline Caverns, Front Royal, Virginia, USA) 2 (28393169636).jpg | Canyon passage in a cave in Virginia, USA. Skyline Caverns is developed in structurally tilted carbonates (mixed dolosto | 2016-05-12 | scene 11
+c070 | real | Vertical Shaft of Wine Cave - panoramio.jpg | Vertical Shaft of Wine Cave | Taken on 9 | scene 12
+c071 | real | Stemma Corpo nazionale soccorso alpino e speleologico.jpg | Stemma del Corpo Nazionale Soccorso Alpino e Speleologico | scene 12
+c072 | real | Mountain Ridge with Višnevskij Cave Entrance.jpg | Early morning view from the south, of the Chul-Bair ridge in the Surkhandarya region, Uzbekistan, where the entrance of  | 2016-08-15 | scene 15
+c073 | real | First aid helicopter rescue in the French Alps 2025 (2).jpg | Secours en montagne en intervention dans le secteur de Pralognan-la-Vanoise | 2024-08-04 | scene 16
+c074 | real | Berufsgenossenschaftliche Unfallklinik Intensivtransporthubschrauber "Christoph  | Berufsgenossenschaftliche Unfallklinik Intensivtransporthubschrauber "Christoph Murnau" (Murnau) | 2026-08-01 | scene 16
+c075 | real | Entrance gate to premise of Cave no 15, Ellora Caves , Maharashtra, India.jpg | Entrance gate to premise of Cave no 15, Ellora Caves , Maharashtra, India The Ellora Caves are a UNESCO World Heritage S | 2025-01-13 | scene 17
+c076 | real | Wolverley and Cookley - Debdale Lock And Associated Weir, And Cave - 20250103125 | Wolverley and Cookley, Debdale Lock And Associated Weir, And Cave. | 2025-01-03 | scene 17
+c077 | real | Sonnenuntergang am Wimberg bei Adnet.jpg | Sonnenuntergang am Wimberg bei Adnet. Im Hintergrund der Untersberg. | 2014-06-30 | scene 19
+c078 | real | Heinrich Bürkel - Der Untersberg bei Salzburg - G 4969 - Lenbachhaus.jpg |  | 1863 | scene 19
+c079 | real | Panorama a Hohensalzburg teraszáról 2.JPG | Panorama a Hohensalzburg teraszáról | 2013-06-23 | scene 19
+c080 | real | 20150824 Untersberg, Berchtesgaden (01973).jpg | Untersberg, Bavarian Alps, Germany. | 2015-08-24 | scene 2
+c081 | real | Outside View of the Main Entrance to Voronja Cave on Arabika, 2019.jpg | View towards the main entrance of the Voronja cave (also called Krubera-Voronja) on the Arabika massif above the northea | 2019-08-22 | scene 4
+c082 | real | Anna Biller 12.jpg | Anna Biller, Bergwachtaktive der Bergwacht München, und Kuratorin der Ausstellung "100 Jahre Bergwacht Bayern" | 2020-09-27 | scene 6
+c083 | real | Mobiler Windsack mit Hubschrauber.JPG | Mobiler Windsack an einem Verkehrsschild in Baumgarten. Polizeihubschrauber und Feuerwehr bekämpfen einen Waldbrand im L | 2013-08-26 | scene 6
+c084 | real | Watzmann von Bischofswiesen, Öl auf Leinwand, 1968.jpg | Watzmann von Bischofswiesen, Öl auf Leinwand, 1968 | 1968 | scene 6
+c085 | real | Photo Rio Martino Cave. A speleologist from the "Piedmont Speleological Group CA | Rio Martino Cave: a speleologist from the "Piedmont Speleological Group CAI-UGET Turin" exploring with emergency equipme | 1957date Q | scene 8
+c086 | real | Aerial image of Obersee, Königssee (view from the southeast).jpg | Aerial image of Obersee, Königssee (view from the southeast) | 2026-04-24 | scene 10
+c087 | real | Narrow Passage on the back side of Cave no 29 alias The Dhumar Lena, Ellora Cave | Narrow Passage on the back side of Cave no 29 alias The Dhumar Lena, Ellora Caves, Maharashtra . The Dhumar Lena consist | 2025-01-15 | scene 11
+c088 | real | Canyon passage (Boone Avenue, Mammoth Cave, Kentucky, USA) 11 (37902610556).jpg | In caves, canyon passages are taller than they are wide. Boone Avenue in western Kentucky's Mammoth Cave system is a bea | 2010-07-30 | scene 11
+c089 | real | Vertical shaft (Wandering Willie's Spring, Main Cave, Mammoth Cave, Kentucky, US | Western Kentucky's Mammoth Cave is the longest cave system on Earth, with 412 miles known and mapped as of fall 2017. Th | 2013-01-20 | scene 12
+c090 | real | Information on antenna on summit of Magnodeno 05.jpg | informazioni sul ponte radio del Soccorso Alpino, sulla sommità del Magnodeno | 2025-06-22 | scene 12
+c091 | real | Lava River Cave Entrance - 20145428313.jpg | The entrance to Lava River Cave. The short, steep descent into the cave is rocky. A short distance past the entrance the | 2015-08-19 | scene 15
+c092 | real | First aid helicopter rescue in the French Alps 2025 (4).jpg | Secours en montagne en intervention dans le secteur de Pralognan-la-Vanoise | 2024-07-29 | scene 16
+c093 | real | Berufsgenossenschaftliche Unfallklinik Intensivtransporthubschrauber "Christoph  | Berufsgenossenschaftliche Unfallklinik Intensivtransporthubschrauber "Christoph Murnau" (Murnau) | 2026-08-01 | scene 16
+c094 | real | Entrance Gate of Kotumsar Cave.jpg | The entrance gate of Kotumsar Cave | 2012-10-07 | scene 17
+c095 | real | Wolverley and Cookley - Debdale Lock And Associated Weir, And Cave - 20250103125 | Wolverley and Cookley, Debdale Lock And Associated Weir, And Cave. | 2025-01-03 | scene 17
+c096 | real | FC Salzburg gegen Girondins Bordeaux (UEFA Youth League 17. Oktober 2017) 34.jpg | Uefa youth league match | 2017-10-17 | scene 19
+c097 | real | Salzburg (8).JPG | Untersberg cable car station | 2006-10-23 | scene 19
+c098 | real | Untersberg Stoehrhaus.jpg | Stoehrhaus: mountain hut on Untersberg | 2008-10 | scene 2
+c099 | real | Blick in den Nationalpark Berchtesgaden.jpg | View from the Berchtesgadener Hochthron southward to Watzmann and Hochkalter | 2021-10-20 | scene 2
+c100 | real | Anna Biller 10.jpg | Anna Biller, Bergwachtaktive der Bergwacht München, und Kuratorin der Ausstellung "100 Jahre Bergwacht Bayern" | 2020-09-27 | scene 6
+c101 | real | Nationalpark Berchtesgaden, Watzmannblick von Bischofswiesen.jpg | Watzmannblick | 2019-05-31 | scene 6
+c102 | real | Cave Hill National Cemetery 3.jpg | Plaque with en:Theodore O'Hara's Bivouac of the Dead in the National Cemetery at Cave Hill Cemetery in Louisville, Kentu | 6 May 2007 | scene 8
+c103 | real | Narrow Passage on the back side of Cave no 29 alias The Dhumar Lena, Ellora Cave | Narrow Passage on the back side of Cave no 29 alias The Dhumar Lena, Ellora Caves, Maharashtra . The Dhumar Lena consist | 2025-01-15 | scene 11
+c104 | real | Canyon passage (Boone Avenue, Mammoth Cave, Kentucky, USA) 4 (37902722776).jpg | In caves, canyon passages are taller than they are wide. Boone Avenue in western Kentucky's Mammoth Cave system is a bea | 2010-07-30 | scene 11
+c105 | real | Vertical shaft (Water Clock, Main Cave, Mammoth Cave, Kentucky, USA) 1 (37456386 | Western Kentucky's Mammoth Cave is the longest cave system on Earth, with 412 miles known and mapped as of fall 2017. Th | 2013-01-20 | scene 12
+c106 | real | Soccorso Alpino.jpg | Soccorso Alpino vehicle near Son Forca in Cortina d'Ampezzo, Italy. | 2019-06-17 | scene 12
+c107 | real | Lava River Cave Entrance.jpg | The entrance to Lava River Cave. The short, steep descent into the cave is rocky. Lava River Cave, 14 miles northwest of | 2015-08-19 | scene 15
+c108 | real | EC145 F-ZBQP 2025 02.jpg | First aid helicopter rescue in the French Alps 2025 | 2024-08-04 | scene 16
+c109 | real | Murnau 20130519 Mattes (76).JPG | Berufsgenossenschaftliche Unfallklinik | Taken on 1 | scene 16
+c110 | real | Wolverley and Cookley - Debdale Lock And Associated Weir, And Cave - 20250103125 | Wolverley and Cookley, Debdale Lock And Associated Weir, And Cave. | 2025-01-03 | scene 17
+c111 | real | Bat Cave Royal Ontario Musuem.jpg | Interior of the Bat Cave gallery at the Royal Ontario Museum. | 2025-06-18 | scene 18
+c112 | real | FC Liefering gegen Floridsdorfer AC 42.JPG | league match 8th round SKY Go 1. Liga (2nd league) | 2015-09-11 | scene 19
+c113 | real | Salzburg Altstadt Panorama 20240728 Blau P.jpg | View from Kapuzinerberg to Hohensalzburg Fortress and the historic center of Salzburg, federal state of Salzburg, Austri | 2024-07-28 | scene 19
+c114 | real | Untersberg Gipfel.jpg | Stoehrhaus: mountain hut on Untersberg, view to southwest | 2008-10 | scene 2
+c115 | real | 20150823 Untersberg, Nationalpark Berchtesgaden (01946).jpg | Der 1972 Meter hohe Untersberg in den Berchtesgadener Alpen. | 2015-08-23 | scene 2
+c116 | real | Anna Biller 07.jpg | Anna Biller, Bergwachtaktive der Bergwacht München, und Kuratorin der Ausstellung "100 Jahre Bergwacht Bayern" | 2020-09-27 | scene 6
+c117 | real | Flughafen München Franz Josef Strauß – Helipad.JPG | Helipad am Flughafen München Franz Josef Strauß | 2009-08 | scene 6
+c118 | real | Geotop Steinerne Agnes Nord-Westlich von Bischofswiesen im Biosphärenreservat Be | Die "Steinerne Agnes" Nord-Westlich von Bischofswiesen im Biosphärenreservat Berchtesgadener Land ist eine 10 Meter hohe | 2023-06-29 | scene 6
+c119 | real | Bat Cave North Carolina Fire and Rescue Tanker Truck.jpg | Fire engine parked outside of Bat Cave Volunteer Fire and Rescue Department in the community of Bat Cave, North Carolina | 2020-10-17 | scene 7
+c120 | real | Berchtesgaden Alps 10km.jpg | Berchtesgaden Alps | 2011-02-26 | scene 10
+c121 | real | Narrow Passage on the back side of Cave no 29 alias The Dhumar Lena, Ellora Cave | Narrow Passage on the back side of Cave no 29 alias The Dhumar Lena, Ellora Caves, Maharashtra . The Dhumar Lena consist | 2025-01-15 | scene 11
+c122 | real | Canyon passage (Boone Avenue, Mammoth Cave, Kentucky, USA) 13 (26180890379).jpg | In caves, canyon passages are taller than they are wide. Boone Avenue in western Kentucky's Mammoth Cave system is a bea | 2010-07-30 | scene 11
+c123 | real | Vertical shaft (Water Clock, Main Cave, Mammoth Cave, Kentucky, USA) 2 (38110772 | Western Kentucky's Mammoth Cave is the longest cave system on Earth, with 412 miles known and mapped as of fall 2017. Th | 2013-01-21 | scene 12
+c124 | real | ITA — Regione del Veneto — Provincia di Belluno — Alleghe — Via Lungolago (Socco | Soccorso Alpino (Toyota HiLux (AN120/AN130)) | Taken on 2 | scene 12
+c125 | real | Cave Entrance (9938955404).jpg | The main entrance of the cave. Visitors walk over the River Styx, a stream which Elijah Davidson is alleged to have used | 2005-05-11 | scene 15
+c126 | real | EC145 F-ZBQP 2025 04.jpg | First aid helicopter rescue in the French Alps 2025 | 2024-08-04 | scene 16
+c127 | real | Murnau 20130519 Mattes (78).JPG | Berufsgenossenschaftliche Unfallklinik, Intensivtransporthubschrauber "Christoph Murnau" | Taken on 1 | scene 16
+c128 | real | Pintu Masuk Destinasi Wisata Gua Gumantung.jpg | Gumantung Cave Entrance gate | 2025-06-22 | scene 17
+c129 | real | Wolverley and Cookley - Debdale Lock And Associated Weir, And Cave - 20250103130 | Wolverley and Cookley, Debdale Lock And Associated Weir, And Cave. | 2025-01-03 | scene 17
+c130 | real | Northern long-eared bat (52862623019).jpg | The northern long-eared bat typically overwinters in caves or mines and spends the remainder of the year in forested hab | Taken on 1 | scene 18
+c131 | real | FC Liefering gegen Floridsdorfer AC 43.JPG | league match 8th round SKY Go 1. Liga (2nd league) | 2015-09-11 | scene 19
+c132 | real | Untersberg.jpg | Untersberg seen from Gaisberg above Salzburg Süd, Anif, Grödig, Elsbethen and Glasenbach. The prominent double peak in t | 2010-11-14 | scene 19
+c133 | real | Festung Hohensalzburg-Untersberg mountain.jpg | View from Kapuzinerberg, Salzburg: Festung Hohensalzburg (Hohensalzburg Castle), Untersberg mountain | 2011-04-16 | scene 2
+c134 | real | 20150824 Untersberg, Berchtesgaden (01975).jpg | Untersberg, Bavarian Alps, Germany. | 2015-08-24 | scene 2
+c135 | real | Anna Biller 14.jpg | Anna Biller, Bergwachtaktive der Bergwacht München, und Kuratorin der Ausstellung "100 Jahre Bergwacht Bayern" | 2020-09-27 | scene 6
+c136 | real | Bayerische Polizei - Helikopter 5.jpg | Helicopter EC 135 of the Bavarian State Police (D-HBYD) | 2007-04-19 | scene 6
+c137 | real | Göll im Herbst.jpg | Göll massif seen from Bischofswiesen-Stanggaß | 2021-10-31 | scene 6
+c138 | real | Berchtesgaden DJI 0348 Bildgröße ändern.jpg | Kreisklinik Berchtesgaden | 2017-09-28 | scene 10
+c139 | real | 20260526 105745 HDR.jpg | Most narrow point in the passage through the cave Grotte du Trou de l'Argent in the summit area of Montage de la Baume i | 2026-05-26 | scene 11
+c140 | real | Canyon passage (Boone Avenue, Mammoth Cave, Kentucky, USA) 8 (37925191192).jpg | In caves, canyon passages are taller than they are wide. Boone Avenue in western Kentucky's Mammoth Cave system is a bea | 2010-07-30 | scene 11
 
 ========== NARRATION (start time in seconds | sentence) ==========
 SCENE 01 (length 49.7s)

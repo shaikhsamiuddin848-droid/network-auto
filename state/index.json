@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:33:03.454Z",
+ "updated": "2026-12-23T00:44:11.353Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -445,8 +445,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "done",
     "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
@@ -454,13 +454,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-23T00:43:57.359Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
    "error": null,
    "title": "Riesending: 274 Stunden verletzt in 1000 Metern Tiefe",
-   "updated": "2026-12-23T00:15:48.594Z",
+   "updated": "2026-12-23T00:43:57.359Z",
    "preview": null,
    "final": null
   },
