@@ -50,13 +50,32 @@
    "seconds": 71
   },
   "photos": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T04:35:05.337Z",
+   "at": "2026-12-23T04:50:29.612Z",
+   "result": {
+    "photos": 140,
+    "searched": 51
+   },
+   "seconds": 923
   },
   "renders": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T04:50:29.613Z",
+   "at": "2026-12-23T04:50:39.288Z",
+   "result": {
+    "ai": 0,
+    "real": 140,
+    "sheets": 7,
+    "skipped": "no Kaggle login (KAGGLE_USERNAME + KAGGLE_KEY)"
+   },
+   "seconds": 8
   },
   "plan": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-23T04:50:39.356Z"
   },
   "draft": {
    "status": "todo"
@@ -101,5 +120,5 @@
    "note": "approved by Claude with the user's permission (night of 2026-12-23)"
   }
  ],
- "updated": "2026-12-22T20:06:29.008Z"
+ "updated": "2026-12-23T04:50:39.356Z"
 }

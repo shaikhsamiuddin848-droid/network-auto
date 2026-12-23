@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:43:32.441Z",
+ "updated": "2026-12-23T04:50:48.973Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -577,22 +577,22 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
-    "plan": "todo",
+    "photos": "done",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-23T04:50:39.356Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
    "error": null,
    "title": "Bagger 288: Fünf Tests für einen 13.000-Tonnen-Riesen",
-   "updated": "2026-12-22T20:06:29.008Z",
+   "updated": "2026-12-23T04:50:39.356Z",
    "preview": null,
    "final": null
   },
