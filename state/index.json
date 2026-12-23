@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:10:00.135Z",
+ "updated": "2026-12-23T04:10:37.547Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -270,7 +270,7 @@
    "slug": "vanished--amelia-earhart",
    "channel": "vanished",
    "topic": "Amelia Earhart",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -285,19 +285,19 @@
     "plan": "done",
     "draft": "done",
     "approve_draft": "done",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
    "since": null,
-   "stage": "delivery",
-   "stageStatus": "todo",
-   "who": "auto",
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Amelia Earhart's Last Known Position",
-   "updated": "2026-12-23T02:09:03.302Z",
+   "updated": "2026-12-23T04:10:12.609Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-vanished--amelia-earhart/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-vanished--amelia-earhart/vanished--amelia-earhart.mp4"
   },
   {
    "slug": "price-explained--why-insulin-costs-so-much-in-the-us",

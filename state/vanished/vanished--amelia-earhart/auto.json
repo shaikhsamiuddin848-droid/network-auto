@@ -102,13 +102,36 @@
    "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T03:59:25.010Z",
+   "at": "2026-12-23T04:10:08.526Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51242742534"
+   },
+   "seconds": 642
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/vanished--amelia-earhart.mp4"
+   },
+   "at": "2026-12-23T04:10:08.526Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T04:10:08.527Z",
+   "at": "2026-12-23T04:10:12.609Z",
+   "result": {
+    "descriptionChars": 2163,
+    "chapters": 5,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 3
   }
  },
  "log": [
@@ -161,7 +184,12 @@
    "at": "2026-12-23T02:09:03.301Z",
    "stage": "approve_draft",
    "note": "every frame sheet checked by Claude, user permission 2026-12-23"
+  },
+  {
+   "at": "2026-12-23T04:10:08.526Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-23T02:09:03.302Z"
+ "updated": "2026-12-23T04:10:12.609Z"
 }
