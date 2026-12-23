@@ -10,4 +10,4 @@
 - What the series show: only what S2 / TheTVDB say (birth, slavery, love, betrayal); no scene of a named series is described.
 - Antarah, Abla and the others are never shown as AI faces: silhouettes, objects and places only.
 
-Result: 1875 words (~13 min), 18 scenes, 6 chapters, 34 AI stills. Title: "عنترة بن شداد: ما يثبته التاريخ وما أضافته السيرة"
+Result: 1926 words (~13 min), 18 scenes, 6 chapters, 34 AI stills. Title: "عنترة بن شداد: ما يثبته التاريخ وما أضافته السيرة"

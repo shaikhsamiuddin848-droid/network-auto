@@ -12,4 +12,4 @@
 - Added from S1/S4: the 23 October 1970 storm (200–300 dead), MV Mahajagmitra (50 lost; S1 gives 12 Nov, S4 11 Nov, so no date is said), airports under 1 m of water, 46,000 of 77,000 onshore fishermen and 9,000 boats, 11,000 wells, 75% on relief food after three months.
 - Images: no bodies, no re-enactment of deaths, survivors never shown.
 
-Result: 1976 words (~14 min), 19 scenes, 8 chapters, 39 AI stills. Title: "ভোলা ১৯৭০: যে রাতে পানি থামেনি"
+Result: 2002 words (~14 min), 19 scenes, 8 chapters, 39 AI stills. Title: "ভোলা ১৯৭০: যে রাতে পানি থামেনি"
