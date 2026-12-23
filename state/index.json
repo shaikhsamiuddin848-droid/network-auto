@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:25:47.541Z",
+ "updated": "2026-12-23T00:27:36.271Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1729,8 +1729,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -1741,13 +1741,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T18:48:49.085Z",
-   "stage": "factcheck",
+   "since": "2026-12-23T00:27:20.939Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T18:48:49.085Z",
+   "title": "سندباد کا پہلا سفر: سکون بھری رات کی کہانی",
+   "updated": "2026-12-23T00:27:20.939Z",
    "preview": null,
    "final": null
   },
