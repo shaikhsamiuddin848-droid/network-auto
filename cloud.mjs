@@ -234,6 +234,7 @@ export async function approveCloud(slug, gate, ok, note) {
 // (or, with a slug, one approved and waiting for voice) gets its voice on the PC with the root .env key,
 // then goes back to the release and the cloud pipeline continues (photos, renders → scene-plan gate).
 export async function pcVoice(only) {
+  turn(() => git("pull", "-q", "--rebase", "--autostash", "origin", "main")); // the cloud's latest state, not this PC's old copy
   const rootEnv = path.join(ROOT, ".env");
   if (!existsSync(rootEnv) || !/^AI33_API_KEY=\S+/m.test(readFileSync(rootEnv, "utf8"))) { if (only) console.log("· no AI33_API_KEY in the root .env"); return []; }
   await loadPacket();
@@ -254,6 +255,18 @@ export async function pcVoice(only) {
     done.push(t.slug);
   }
   return done;
+}
+
+// Fiction channels (E5) cannot be made from real photos: their AI stills run on the PC's Kaggle login while the cloud has none.
+export async function pcRenders(slug) {
+  await loadPacket();
+  pull(slug);
+  const s = loadState(slug).stages.renders || {};
+  if (!(s.status === "failed" && /KAGGLE login is missing/.test(s.error || ""))) return console.log(`· ${slug}: no AI stills to make on the PC`);
+  setStage(slug, "renders", { status: "todo", error: null, note: "run on the PC (no Kaggle login in the cloud)" });
+  const r = spawnSync(process.execPath, [path.join(AUTO, "studio.mjs"), "run", "renders", slug], { cwd: ROOT, stdio: "inherit" });
+  if (r.status) throw new Error("AI stills failed on the PC");
+  pushBack(slug, `renders ${slug} (PC)`);
 }
 
 // ---------------------------------------------------------------- releases (bundles, scene renders, previews, finals)
@@ -386,6 +399,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(import.met
       gh("/actions/workflows/pipeline.yml/dispatches", { method: "POST", body: { ref: "main", inputs: { slug } } }); console.log(`✓ ${slug}: started in the cloud`); }
     else if (cmd === "approve" || cmd === "reject") await approveCloud(a, b, cmd === "approve", process.argv.slice(5).join(" "));
     else if (cmd === "pc-voice") console.log("voice on the PC:", (await pcVoice(a)).join(", ") || "nothing to do");
+    else if (cmd === "pc-renders") await pcRenders(a);
+    else if (cmd === "save") packProject(a); // only upload the project files (paid voices made on this PC), start nothing
     else if (cmd === "render") render(a, b || "delivery", process.argv.slice(5));
     else if (cmd === "wait") console.log("✓", await waitRender(a));
     else if (cmd === "preview") console.log(preview(a));

@@ -34,6 +34,7 @@ export default async function renders(slug) {
     }
   }
   let skipped = null;
+  if (todo.length && !kaggleReady() && process.env.NA_CLOUD === "1" && spec(slug).e.id === "E5") throw new Error("KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills of a fiction channel");
   if (todo.length && !kaggleReady()) { skipped = "no Kaggle login (KAGGLE_USERNAME + KAGGLE_KEY)"; log(`· ${todo.length} AI renders skipped: ${skipped}. The plan uses real photos + graphics only (a fiction channel cannot run without them).`); }
   else if (todo.length) {
     const pf = path.join(dir, "work/renders.txt"); mkdirSync(path.dirname(pf), { recursive: true });
