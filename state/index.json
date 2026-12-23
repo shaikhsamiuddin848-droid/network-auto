@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:20:45.444Z",
+ "updated": "2026-12-23T03:21:45.669Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2323,8 +2323,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -2335,13 +2335,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T19:12:34.490Z",
-   "stage": "factcheck",
+   "since": "2026-12-23T03:21:40.250Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-22T19:12:34.490Z",
+   "title": "How BYD Became the World's Biggest EV Maker",
+   "updated": "2026-12-23T03:21:40.250Z",
    "preview": null,
    "final": null
   },
