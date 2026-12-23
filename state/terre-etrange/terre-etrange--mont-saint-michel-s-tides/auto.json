@@ -33,7 +33,7 @@
   },
   "approve_script": {
    "status": "waiting",
-   "at": "2026-12-23T02:31:51.834Z"
+   "at": "2026-12-23T02:32:27.477Z"
   },
   "voice": {
    "status": "todo"
@@ -75,5 +75,5 @@
    "note": "Claude: 1772 words, 16 scenes"
   }
  ],
- "updated": "2026-12-23T02:31:51.834Z"
+ "updated": "2026-12-23T02:32:27.477Z"
 }
