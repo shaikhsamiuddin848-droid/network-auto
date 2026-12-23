@@ -80,10 +80,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T06:47:39.383Z",
+   "at": "2026-12-23T07:34:24.484Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-declassified--the-jfk-files-releases-2017-2025/draft-preview.mp4",
+    "realPct": 72,
+    "aiPct": 0,
+    "warnings": 1,
+    "summary": "122 shots · 12.1 min · real 72% · AI 0% · graphics 28% (real ≥ 33% required)"
+   },
+   "seconds": 2804
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-23T07:34:24.485Z"
   },
   "delivery": {
    "status": "todo"
@@ -117,5 +129,5 @@
    "note": "Claude: 122 shots · 12.1 min · real 72% · AI 0% · graphics 28% (real ≥ 33% required) · 1 warnings"
   }
  ],
- "updated": "2026-12-23T06:19:10.314Z"
+ "updated": "2026-12-23T07:34:24.485Z"
 }

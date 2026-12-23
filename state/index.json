@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:33:36.395Z",
+ "updated": "2026-12-23T07:34:34.958Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1339,20 +1339,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-23T07:34:24.485Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "What the JFK Files Released Since 2017 Really Say",
-   "updated": "2026-12-23T06:19:10.314Z",
-   "preview": null,
+   "updated": "2026-12-23T07:34:24.485Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-declassified--the-jfk-files-releases-2017-2025/draft-preview.mp4",
    "final": null
   },
   {
