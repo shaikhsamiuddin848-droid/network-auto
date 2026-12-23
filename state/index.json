@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:04:20.282Z",
+ "updated": "2026-12-23T01:08:29.695Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -19,19 +19,19 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T23:52:12.370Z",
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-23T01:08:13.949Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Tenerife 1977: How Two 747s Collided in the Fog",
-   "updated": "2026-12-22T23:52:12.371Z",
+   "updated": "2026-12-23T01:08:13.949Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-black-box--tenerife-1977/draft-preview.mp4",
    "final": null
   },
