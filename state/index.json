@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:15:29.131Z",
+ "updated": "2026-12-24T18:38:50.858Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -248,21 +248,21 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
-    "plan": "todo",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-24T18:15:18.010Z",
-   "stage": "renders",
-   "stageStatus": "failed",
-   "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "since": "2026-12-24T18:21:33.343Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
    "title": "A Quiet Night in Ancient Rome | Calm History for Sleep",
-   "updated": "2026-12-24T18:15:18.010Z",
+   "updated": "2026-12-24T18:21:33.343Z",
    "preview": null,
    "final": null
   },
