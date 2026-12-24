@@ -63,22 +63,6 @@
     "picked": "for E3 (engine fit)",
     "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d4dba6eead304347b2139770e63ac10b/voices/Hi3DUV8jHzbYsJRTGATD/ETeI1HDr72FUuUKOxtNE.mp3"
   },
-  "lollywood-tareekh": {
-    "id": "elevenlabs_zrZlxsY1nfEVjan39rYm",
-    "name": "Elaaf - Documentary & Narrator",
-    "lang": "ur",
-    "gender": "female",
-    "picked": "for E1 (engine fit)",
-    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/72bf6c4ab77c4b559f3b16aafaf84863/voices/zrZlxsY1nfEVjan39rYm/4c965005-791a-4d19-8958-eb03246ca6cf.mp3"
-  },
-  "drama-industry": {
-    "id": "elevenlabs_vH5LP38dcYJ3CIbC2rKX",
-    "name": "Amjid - Urdu Documentary Narrator",
-    "lang": "ur",
-    "gender": "male",
-    "picked": "for E3",
-    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d48e4e1695d74bedb572f1a1e0da12ca/voices/vH5LP38dcYJ3CIbC2rKX/15498ae5-dff1-4789-ae01-6ea73ee440f6.mp3"
-  },
   "filmi-sach": {
     "id": "elevenlabs_ZpNH3wIAK47v3JiyUVa0",
     "name": "Adam - Calm Storyteller",
@@ -94,14 +78,6 @@
     "gender": "female",
     "picked": "for E8 (engine fit)",
     "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/32ae7f4a993b407691d98081e30f98c0/voices/AOgnkwxmoWwgLLrlwdMG/zTffIyyhkaWsrY18LsMr.mp3"
-  },
-  "dizi-ki-asal-tareekh": {
-    "id": "elevenlabs_CqKfHzpobL9h3GIon6ka",
-    "name": "Haris - Resonant and Soulful",
-    "lang": "ur",
-    "gender": "male",
-    "picked": "for E1 (engine fit)",
-    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/CqKfHzpobL9h3GIon6ka/03214a12-753f-4df6-85e7-f02692818de8.mp3"
   },
   "hikayat-al-aflam": {
     "id": "elevenlabs_7QPNlmYo518u6QuJ5nDI",
@@ -375,14 +351,6 @@
     "picked": "for E3 (engine fit)",
     "preview": "https://api.us.elevenlabs.io/v1/voices/nUW12wFQlNKSxLWWr57n/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIxZGQxMDU3YTcyNDc0MTk2YThjY2U5MDk0OGY4ZDAyNyIsImZpbGVuYW1lIjoiZjc5ZTM2NjEtZmJiMi00Y2IyLWIzZmYtYjEyOGRjZTcxOTlhLm1wMyIsInRpbWVzdGFtcCI6MTc5Nzk0ODAwMDAwMDAwMH0%3D"
   },
-  "hadsa-files": {
-    "id": "elevenlabs_UT6USLtoAlXHj5k4sOLY",
-    "name": "Reva - Warm Urdu Narration",
-    "lang": "ur",
-    "gender": "female",
-    "picked": "for E2 (engine fit)",
-    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/UT6USLtoAlXHj5k4sOLY/5JdIhu9pKU7Tjown3dtJ.mp3"
-  },
   "abandoned-atlas": {
     "id": "elevenlabs_uRglDFewp5c2MmI7aUxt",
     "name": "CJ - Dark and Dramatic Storyteller",
@@ -503,14 +471,6 @@
     "picked": "for E3 (engine fit)",
     "preview": "https://api.us.elevenlabs.io/v1/voices/G7H9cejL1IXb7Qrj2JIF/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJmYjFjNjMxMzA3N2Q0YWEzYjZkOTY5N2U5YmQwOTQyMyIsImZpbGVuYW1lIjoiOWM3N2IyMWYtYzljNi00MDY1LWE5NTktNTkwMTZjMTViZDU0Lm1wMyIsInRpbWVzdGFtcCI6MTc5Nzk0ODAwMDAwMDAwMH0%3D"
   },
-  "keemat-kyun": {
-    "id": "elevenlabs_2pg8v7TIQjDTP7apefCe",
-    "name": "Hassan - Friendly Urdu Male",
-    "lang": "ur",
-    "gender": "male",
-    "picked": "for E3 (engine fit)",
-    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/dde901c917c2409a84052792c922cd11/voices/2pg8v7TIQjDTP7apefCe/3e5b43ad-96dc-4ce8-9498-7448b1fd8462.mp3"
-  },
   "por-que-cuesta": {
     "id": "elevenlabs_vFfadXv092ei40kxCwlq",
     "name": "George - Spanish Friendly Narrator",
@@ -575,54 +535,6 @@
     "picked": "for E7 (engine fit)",
     "preview": "https://api.us.elevenlabs.io/v1/voices/jMPkFWIXHKLspaQZEZrx/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJiMWEwNmJiY2ViZGM0OTUxYTU4MTQ0OGVkYTAwZmFlOSIsImZpbGVuYW1lIjoiMmE4NTI5YTAtNmI5Zi00YzU4LTk4MjYtN2I3MzNiOWJkYjVhLm1wMyIsInRpbWVzdGFtcCI6MTc5Nzk0ODAwMDAwMDAwMH0%3D"
   },
-  "neend-kahaniyan": {
-    "id": "elevenlabs_xii3UtXQzEFyOzNYw7F1",
-    "name": "Khairul Bashar - Warm & Conversational",
-    "lang": "ur",
-    "gender": "male",
-    "picked": "for E7 (engine fit)",
-    "preview": "https://api.us.elevenlabs.io/v1/voices/xii3UtXQzEFyOzNYw7F1/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI3OTYzNDdmMjdkNDA0YWZkODlhMGE0ZjAxNTU4MTQ1NCIsImZpbGVuYW1lIjoiNGU3OGJlYjktMjg2Yy00ZmI1LWE2OGMtNWQzMGViOWJiOTAxLm1wMyIsInRpbWVzdGFtcCI6MTc5Nzk0ODAwMDAwMDAwMH0%3D"
-  },
-  "tareekh-files": {
-    "id": "elevenlabs_VJLzaEMetiY2qW89X7GM",
-    "name": "Naqi - Deep, Mature & Authoritative",
-    "lang": "ur",
-    "gender": "male",
-    "picked": "for E1 (engine fit)",
-    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/140f5dc772284b888c93afdc11408eee/voices/VJLzaEMetiY2qW89X7GM/f6d9b5ac-8e4d-4b40-b884-ddcfcbedb005.mp3"
-  },
-  "duniya-decoded": {
-    "id": "elevenlabs_WgrpvVuahbAodURRkpQF",
-    "name": "Poiison - Confident Urdu Narrator",
-    "lang": "ur",
-    "gender": "male",
-    "picked": "for E8 (engine fit)",
-    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3c9d687a2f174321a6c7d78160c490be/voices/WgrpvVuahbAodURRkpQF/19dd5d82-981e-404e-80ea-f4023ab0e981.mp3"
-  },
-  "ilm-ki-duniya": {
-    "id": "elevenlabs_loam69dWMuO02Rk0RG3L",
-    "name": "Qaiser Nadeem - Deep",
-    "lang": "ur",
-    "gender": "male",
-    "picked": "for E1 (engine fit)",
-    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/cc22cb3c1bbc497c8cc3fac8d52d9da6/voices/loam69dWMuO02Rk0RG3L/dbeae2ec-52d4-41cf-9f5a-f5585bdad78a.mp3"
-  },
-  "islami-tareekh": {
-    "id": "elevenlabs_m6ybhpNPDDgyT2aEYE04",
-    "name": "Danish Khan - Rich, Poetic Narrator",
-    "lang": "ur",
-    "gender": "male",
-    "picked": "for E1 (engine fit)",
-    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/514d94e9241c48e8b7905375729c436f/voices/m6ybhpNPDDgyT2aEYE04/ZcsgmwIKfqiTR7TF4KKI.mp3"
-  },
-  "boundary-line": {
-    "id": "elevenlabs_hA0RyxVmITMttngSpcOF",
-    "name": "Saira - Rich, Poetic Urdu Storyteller",
-    "lang": "ur",
-    "gender": "female",
-    "picked": "for E1 (engine fit)",
-    "preview": "https://api.us.elevenlabs.io/v1/voices/hA0RyxVmITMttngSpcOF/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiTlZEOWtIeXFVUUY5bE1reTJ4Z3QubXAzIiwidGltZXN0YW1wIjoxNzk3OTQ4MDAwMDAwMDAwfQ%3D%3D"
-  },
   "tarikh-al-hadarat": {
     "id": "elevenlabs_LNz3DVVqUbPGc36ka8wR",
     "name": "Ali - Deep & Clear Arabic Narration",
@@ -686,5 +598,101 @@
     "gender": "male",
     "picked": "for E5 (engine fit)",
     "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/282ea0c9d15b4e5b922a603993a85c65/voices/i4Vkimmf9IrZ2RdG16Rv/LBlWF4riAMOKC9g0w9Pt.mp3"
+  },
+  "golden-reels": {
+    "id": "elevenlabs_7vpHuImRrAohCnXor07P",
+    "name": "Wade - Warm Documentary Narrator",
+    "lang": "en",
+    "gender": "male",
+    "picked": "by hand (fits the format)",
+    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/2503ed3f894043c78f4f0b96a4a95dc7/voices/7vpHuImRrAohCnXor07P/lnCLiHo3n1fuQ11pzr4n.mp3"
+  },
+  "cost-per-episode": {
+    "id": "elevenlabs_IpC92csjLn4s88DtTlaT",
+    "name": "Dr J - Upbeat",
+    "lang": "en",
+    "gender": "male",
+    "picked": "for E3 (engine fit)",
+    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/74be6b541b8d4ad68ea09d47eca9f7eb/voices/IpC92csjLn4s88DtTlaT/a1dfbdbc-0ede-456e-af39-6a985bd17855.mp3"
+  },
+  "period-accurate": {
+    "id": "elevenlabs_8XoxFGcVDUidEmTAvZu7",
+    "name": "Emma - British, Elegant & Intelligent",
+    "lang": "en",
+    "gender": "female",
+    "picked": "by hand (fits the format)",
+    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/2513ff6a98e44e559d5e62e1fbad5947/voices/8XoxFGcVDUidEmTAvZu7/54c9d59c-f46e-4402-8acb-5c7dbb1d16aa.mp3"
+  },
+  "signal-failure": {
+    "id": "elevenlabs_nZ3Tme6ZhgRJ41vrOcaV",
+    "name": "JD - Clear, Articulate",
+    "lang": "en",
+    "gender": "male",
+    "picked": "by hand (fits the format)",
+    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d910435479954007ad3aabe67fdff812/voices/nZ3Tme6ZhgRJ41vrOcaV/9f4f7003-1bbc-4e1f-9814-a6413f2df92d.mp3"
+  },
+  "hidden-fees": {
+    "id": "elevenlabs_GyGumRUMznOWQQJXSOWb",
+    "name": "Luke - Calm & Friendly",
+    "lang": "en",
+    "gender": "male",
+    "picked": "for E3 (engine fit)",
+    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/dc6aa72a566d4858be5d9e5b97c69a6a/voices/GyGumRUMznOWQQJXSOWb/4370926f-257c-4bbe-9797-161691c4fd8e.mp3"
+  },
+  "sleepy-folktales": {
+    "id": "elevenlabs_M3N6yvFtYp3v8ssdeGjP",
+    "name": "Hollis - Calm British Sleep Storyteller",
+    "lang": "en",
+    "gender": "male",
+    "picked": "by hand (fits the format)",
+    "preview": "https://api.us.elevenlabs.io/v1/voices/M3N6yvFtYp3v8ssdeGjP/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI3NzdkOGQ4MjY3ODk0MmRjYmVjOTE5MDgxYTAzMDRhZCIsImZpbGVuYW1lIjoiV29kNEwxY1ZreUl4bzdERzNhdFkubXAzIiwidGltZXN0YW1wIjoxNzk3OTQ4MDAwMDAwMDAwfQ%3D%3D"
+  },
+  "fallen-empires": {
+    "id": "elevenlabs_Xssezmg7w9A4lQgFOZNj",
+    "name": "Roger - Documentary Narrator",
+    "lang": "en",
+    "gender": "male",
+    "picked": "for E1 (engine fit)",
+    "preview": "https://api.us.elevenlabs.io/v1/voices/Xssezmg7w9A4lQgFOZNj/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJhNzM2NTM4ZmEyNTk0Yzg5OTc0ZjY0MzNjODZmMDY4NiIsImZpbGVuYW1lIjoiZHBqRkR5bzVPTUNaaW1CY3gyeXAubXAzIiwidGltZXN0YW1wIjoxNzk3OTQ4MDAwMDAwMDAwfQ%3D%3D"
+  },
+  "chokepoint": {
+    "id": "elevenlabs_onwK4e9ZLuTAKqWW03F9",
+    "name": "Daniel - Steady Broadcaster",
+    "lang": "en",
+    "gender": "male",
+    "picked": "for E8 (engine fit)",
+    "preview": "https://api.us.elevenlabs.io/v1/voices/onwK4e9ZLuTAKqWW03F9/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiI3ZWVlMDIzNi0xYTcyLTRiODYtYjMwMy01ZGNhZGMwMDdiYTkubXAzIiwidGltZXN0YW1wIjoxNzk3OTQ4MDAwMDAwMDAwfQ%3D%3D"
+  },
+  "one-good-question": {
+    "id": "elevenlabs_Xb7hH8MSUJpSbSDYk0k2",
+    "name": "Alice - Clear, Engaging Educator",
+    "lang": "en",
+    "gender": "female",
+    "picked": "by hand (fits the format)",
+    "preview": "https://storage.googleapis.com/eleven-public-prod/premade/voices/Xb7hH8MSUJpSbSDYk0k2/d10f7534-11f6-41fe-a012-2de1e482d336.mp3"
+  },
+  "crescent-cities": {
+    "id": "elevenlabs_UGlqRjgePy6psjjNH0U6",
+    "name": "James - Calm",
+    "lang": "en",
+    "gender": "male",
+    "picked": "by hand (fits the format)",
+    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/05b5276f1dae4d3f99d14d8fa31c46c1/voices/UGlqRjgePy6psjjNH0U6/0e419142-8daa-46d3-a761-af97fff3b84e.mp3"
+  },
+  "boundary-line": {
+    "id": "elevenlabs_0UC8PuLKbLS5TW2gDg0T",
+    "name": "Josh - Crisp",
+    "lang": "en",
+    "gender": "male",
+    "picked": "by hand (fits the format)",
+    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f5d6a574953e49109830d33db3042b6e/voices/0UC8PuLKbLS5TW2gDg0T/4e0ef6e9-5c49-450b-9826-e1192f3cd9f0.mp3"
+  },
+  "maple-street": {
+    "id": "elevenlabs_im5axDIsx7ikheaMjLr7",
+    "name": "Toby - Storytelling",
+    "lang": "en",
+    "gender": "male",
+    "picked": "by hand (fits the format)",
+    "preview": "https://api.us.elevenlabs.io/v1/voices/im5axDIsx7ikheaMjLr7/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJhZDBjY2VkMzVjNmY0ZDEyOTVjZjIzZDIyMzQzOTQ1ZCIsImZpbGVuYW1lIjoiN2E3Y2RjOGYtYjJkYy00NmRlLWEzZGQtMTI0YWZkYTY1MmY0Lm1wMyIsInRpbWVzdGFtcCI6MTc5Nzk0ODAwMDAwMDAwMH0%3D"
   }
 }

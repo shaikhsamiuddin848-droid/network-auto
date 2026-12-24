@@ -14,9 +14,9 @@ const rows = portfolio().filter((r) => r.status === "NEW").map((r) => {
 // inside a wave: alternate languages/engines so one day is not all one language (native checks + voices spread out)
 const order = [];
 for (const w of ["W1", "W2", "W3", "W4", "W5", "W6"]) {
-  const FIRST = ["black-box", "tareekh-files"]; // the two proof videos (already at the script gate) open day 1
+  const FIRST = ["black-box", "fallen-empires"]; // the two proof videos (already at the script gate) open day 1
   const list = rows.filter((r) => r.wave === w).sort((a, b) => (FIRST.includes(b.id) ? 1 : 0) - (FIRST.includes(a.id) ? 1 : 0)), out = [];
-  while (list.length) { const last = out.at(-1); const i = list[0] && ["black-box", "tareekh-files"].includes(list[0].id) ? 0 : Math.max(0, list.findIndex((r) => !last || (r.language !== last.language && r.engine !== last.engine))); out.push(list.splice(i, 1)[0]); }
+  while (list.length) { const last = out.at(-1); const i = list[0] && ["black-box", "fallen-empires"].includes(list[0].id) ? 0 : Math.max(0, list.findIndex((r) => !last || (r.language !== last.language && r.engine !== last.engine))); out.push(list.splice(i, 1)[0]); }
   order.push(...out);
 }
 const PER_DAY = Math.ceil(rows.length / DAYS);

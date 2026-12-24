@@ -32,6 +32,8 @@ export const WRITE = {
   TR: { name: "Turkish", rules: "standard Istanbul Turkish, natural spoken style; kilometres and metres.", audience: "Turkey first, Turkish speakers in Europe second" },
   BN: { name: "Bengali", rules: "standard Bengali (Bangla) in Bengali script, natural spoken style; kilometres and metres; taka amounts as spoken.", audience: "Bangladesh first, West Bengal (India) second" },
 };
+// channels whose public is not the language's usual one
+const AUDIENCE = { "boundary-line": "cricket fans in the UK, Australia, South Asia, South Africa and the Caribbean first, American newcomers second", "crescent-cities": "English-speaking viewers worldwide who like history and travel (US, UK, Gulf, South and Southeast Asia)" };
 const MIN = (s) => { const r = String(s).match(/(\d+)\s*-\s*(\d+)/); return r ? [+r[1], +r[2]] : null; };
 
 export function profileFor(r, voice) {
@@ -45,7 +47,7 @@ export function profileFor(r, voice) {
   return {
     id: r.id, displayName: r.channel, generatedBy: GEN, generated: new Date().toISOString().slice(0, 10),
     handle: "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
-    portfolioNo: +r.no, wave: r.wave, engine: r.engine, lang: r.language, language: `${W.name} — ${W.rules}`, audience: W.audience,
+    portfolioNo: +r.no, wave: r.wave, engine: r.engine, lang: r.language, language: `${W.name} — ${W.rules}`, audience: AUDIENCE[r.id] || W.audience,
     niche: r.niche, angle: r.angle, type: r.type, style: e.id === "E3" ? "cartoon" : "footage",
     description: `${r.channel}: ${r.angle}. Faceless, voiceover only (no AI avatar or presenter). Format "${fmtName}": ${fmtSpine}.`,
     minMinutes: range[0], targetMinutes: range,
@@ -78,7 +80,7 @@ Faceless ${W.name} channel #${r.no} of the network (wave ${r.wave}), made with t
 
 ## Lane
 - **${r.angle}** (niche: ${r.niche}; ${r.type}).
-- Audience: ${W.audience}.
+- Audience: ${p.audience}.
 - If a topic is also on another channel of the SAME language, only one channel makes it (\`node projects/network-hq/hq.mjs check-topics\`).
 
 ## Format: ${p.format.name} (unique to this channel)

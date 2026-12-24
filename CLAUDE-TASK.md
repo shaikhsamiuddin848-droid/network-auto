@@ -44,6 +44,8 @@ node projects/network-auto/packet.mjs build <slug> plan            # + contact s
    - No diagrams with labels in another language.
 5. Urdu channels: the voice transcript comes back in Hindi letters and would become the YouTube captions. Before pushing the plan run
    `node projects/network-auto/fix-captions.mjs <slug>` (keeps the times, puts the real Urdu script back).
+6. Before writing the plan run `node projects/network-auto/repair-voice.mjs check <slug>` and compare years and decimals with `vo/sNN.txt`: ai33 sometimes drops
+   or changes text (Urdu and Arabic, found 2026-12-23). Repair with `repair-voice.mjs apply` first, because the cue times change.
 
 ## After the user approves the draft
 Cloud: final render (one job per scene) → mix (-14 LUFS) → description + credits + 3 thumbnails into release na-<slug>.

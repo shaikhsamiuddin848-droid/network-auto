@@ -26,13 +26,10 @@ const O = {
     sig: "versus:GAME|REAL FLORIDA; checklist:WHAT WE KNOW; stamp:CONFIRMED|RUMOR", name: "REAL FLORIDA", spine: "each part puts one confirmed fact about GTA 6 next to the real Florida, the older games or real-world systems behind it, and ends with what it means when you play" },
   "bell-to-bell": { e: "E1", min: [15, 20], wpm: 143, c: ["#0a0f1c", "#14264a", "#f5f3ee", "#9aa6bd", "#f2b632", "#e3262f"], f: ["Big Shoulders Display", "Barlow", "Barlow Condensed"], ch: ["ROUND", "box"],
     sig: "versus:RED CORNER|BLUE CORNER; card:RECORD; bars:PUNCHES|KNOCKOUTS", name: "ROUNDS", spine: "the story is told in rounds: each round is one opponent or one career stage: who he was, what was said, the fight, the finish, the aftermath" },
-  "rishtay": { e: "E5", min: [10, 15], wpm: 145, c: ["#140a0c", "#3a0f19", "#f5ead6", "#c2a98a", "#d4a24c", "#46b08a"], f: ["Noto Nastaliq Urdu", "Noto Nastaliq Urdu", "Noto Nastaliq Urdu"], ch: ["منظر", "frame"],
-    sig: "stamp:راز", name: "HAVELI", spine: "a calm family storyteller (dastango) tells what happened in one house; every episode turns on one secret and stops at a cliffhanger" },
   "closed-doors": { e: "E5", min: [10, 15], wpm: 128, c: ["#0d1424", "#1b2540", "#eef0f4", "#8c96aa", "#e8a4a8", "#e0a050"], f: ["Playfair Display", "Inter", "Inter"], ch: ["SCENE", "rules"],
     sig: "stamp:SECRET", name: "BEHIND THE DOOR", spine: "a close, slightly ominous narrator opens one door after another in a modern South Asian family; every episode ends on a door that should have stayed closed" },
 };
-const LANG = { "closed-doors": "simple, emotional English for non-native viewers, short sentences; desi words (Ammi, Abbu, beta, nikah, dupatta) only where natural and clear; no exact measurements; one narrator tells everything, never [speaker] tags",
-  "rishtay": "everyday Pakistani Urdu in Urdu script as spoken at home (never Roman Urdu), no heavy Persian or Arabic words, no Hindi-only words; short, punchy dialogue inside the narration; no exact measurements; one narrator tells everything, never [speaker] tags" };
+const LANG = { "closed-doors": "simple, emotional English for non-native viewers, short sentences; desi words (Ammi, Abbu, beta, nikah, dupatta) only where natural and clear; no exact measurements; one narrator tells everything, never [speaker] tags" };
 const EXTRA = { "sketchy-money": " This is not financial advice; claims that are not proven are marked as reported or alleged.", "real-vice": " Real Vice is a fan channel, not affiliated with Rockstar Games or Take-Two Interactive.",
   "impact-desk": " Educational reconstruction based on official reports; diagrams are illustrations, not to scale.", "decoded-planet": "", "bell-to-bell": "" };
 // what the hand-made rules need on top of the shared engine (added to the angle, so every AI step reads it)
@@ -44,7 +41,7 @@ const LIMITS = { "real-vice": "No leaks or datamined material; rumours are calle
 // topics that already have a hand-made video or project: no Start button for them on the dashboard
 const MADE = { "last-light": ["Shackleton's Endurance", "Hugh Glass", "Juliane Koepcke"], "dernier-souffle": ["Shackleton's Endurance"], "decoded-planet": ["Qeshm", "The Taiwan Strait explained", "Why Greenland matters", "Aircraft carriers: America"],
   "mega-machines": ["The USS Gerald R. Ford"], "impact-desk": ["PES refinery"], "sketchy-money": ["Nvidia after Jensen", "The AI bubble", "Anthropic's IPO", "Banco Master", "Enron"], "real-vice": ["GTA 6: everything to know", "The real Florida behind GTA 6"],
-  "bell-to-bell": ["Cocky fighters humbled by Naoya Inoue"], "rishtay": ["Doosri Biwi"] };
+  "bell-to-bell": ["Cocky fighters humbled by Naoya Inoue"] };
 
 const cat = J(path.join(import.meta.dirname, "music/incompetech.json")), used = new Set();
 for (const d of readdirSync(path.join(ROOT, "channels"))) { const f = path.join(ROOT, "channels", d, "music.json"); if (existsSync(f) && !O[d]) for (const t of J(f).tracks) used.add(norm(t.title)); }
