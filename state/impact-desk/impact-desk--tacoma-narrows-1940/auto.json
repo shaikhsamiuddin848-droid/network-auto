@@ -82,14 +82,23 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "note": "again: one title, bigger charts, 1940 film full screen",
-   "at": "2026-12-24T02:12:34.739Z"
+   "at": "2026-12-24T03:14:32.957Z",
+   "started": "2026-12-24T02:35:24.600Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-impact-desk--tacoma-narrows-1940/draft-preview.mp4",
+    "realPct": 35,
+    "aiPct": 62,
+    "warnings": 27,
+    "summary": "135 shots · 12.1 min · real 35% · AI 62% · graphics 3% (real ≥ 25% required)"
+   },
+   "seconds": 2347
   },
   "approve_draft": {
-   "status": "todo",
-   "at": "2026-12-24T02:12:34.742Z"
+   "status": "waiting",
+   "at": "2026-12-24T03:14:32.970Z"
   },
   "delivery": {
    "status": "todo"
@@ -183,5 +192,5 @@
    "note": "again: one title, bigger charts, 1940 film full screen"
   }
  ],
- "updated": "2026-12-24T02:12:34.742Z"
+ "updated": "2026-12-24T03:14:32.970Z"
 }
