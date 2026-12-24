@@ -67,9 +67,19 @@ export default async function finish(slug) {
     const img = x.kind === "ai" ? path.join(dir, "footage/ai", x.file) : path.join(dir, "footage", x.file);
     const png = tmp + ".png", out = path.join(OUT, `${slug}.thumb-${i + 1}.jpg`);
     const params = { side: th.dir === "rtl" ? "right" : "left", ...v, img: u(img), bg: th.c.bg, text: th.c.text, acc: th.c.acc, acc2: th.c.acc2, ft: th.f.title, mark: prof.displayName, dir: th.dir || "ltr" };
-    execFileSync(chrome, ["--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars", `--user-data-dir=${tmp}-profile`, "--allow-file-access-from-files", "--virtual-time-budget=8000", "--window-size=1280,720", `--screenshot=${png}`, u(path.join(ROOT, "graphics/compositions/network-brand/thumb.html")) + "?" + new URLSearchParams(params)], { stdio: "ignore" });
+    shoot(chrome, png, ["--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars", `--user-data-dir=${tmp}-profile`, "--allow-file-access-from-files", "--virtual-time-budget=8000", "--window-size=1280,720", `--screenshot=${png}`, u(path.join(ROOT, "graphics/compositions/network-brand/thumb.html")) + "?" + new URLSearchParams(params)]);
     execFileSync("ffmpeg", ["-v", "error", "-y", "-i", png, "-q:v", "2", out]);
     log(`✓ thumbnail ${i + 1}: "${v.l1 || ""} ${v.hl || ""}"`);
   });
   return { descriptionChars: body.length, chapters: chapters.length, pinnedComments: parts.length, thumbs: thumbs.length };
+}
+
+// Chrome sometimes writes the picture but never exits (this stopped a finished video for 50 minutes): 90 s per try, 3 tries
+function shoot(chrome, png, args) {
+  for (let i = 1; ; i++) {
+    rmSync(png, { force: true });
+    try { execFileSync(chrome, args, { stdio: "ignore", timeout: 90000, killSignal: "SIGKILL" }); } catch (e) { if (i >= 3 && !existsSync(png)) throw e; }
+    if (existsSync(png)) return;
+    if (i >= 3) throw new Error("Chrome made no thumbnail picture");
+  }
 }
