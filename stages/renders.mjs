@@ -95,6 +95,7 @@ export function contactSheets(slug, index) {
   rmSync(tdir, { recursive: true, force: true }); mkdirSync(tdir, { recursive: true });
   for (const f of readdirSync(cs).filter((f) => /^contact-\d+\.jpg$/.test(f))) rmSync(path.join(cs, f));
   const list = index.filter((x) => x.kind !== "junk");
+  writeJson(path.join(cs, "contact.json"), list.map((x) => x.id)); // the order on the sheets, for the free-AI plan gate
   list.forEach((x, i) => {
     const src = x.kind === "ai" ? path.join(dir, "footage/ai", x.file) : path.join(dir, "footage", x.file);
     spawnSync("ffmpeg", ["-v", "error", "-y", "-i", src, "-vf", `scale=384:216:force_original_aspect_ratio=decrease,pad=384:216:(ow-iw)/2:(oh-ih)/2:color=0x0b0c0e,drawtext=${font}text='${x.id}':x=6:y=6:fontsize=26:fontcolor=${x.kind === "ai" ? "0xc5d36a" : "white"}:box=1:boxcolor=black@0.7`, "-frames:v", "1", path.join(tdir, `t-${String(i + 1).padStart(4, "0")}.jpg`)]);
