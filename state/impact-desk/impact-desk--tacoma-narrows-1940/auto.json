@@ -97,17 +97,42 @@
    "seconds": 2347
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-24T03:14:32.970Z"
+   "status": "done",
+   "at": "2026-12-24T04:58:59.769Z",
+   "note": "approved online",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-24T04:58:59.807Z",
+   "at": "2026-12-24T05:11:01.702Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51513720114"
+   },
+   "seconds": 721
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/impact-desk--tacoma-narrows-1940.mp4"
+   },
+   "at": "2026-12-24T05:11:01.702Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-24T05:11:01.703Z",
+   "at": "2026-12-24T05:11:07.197Z",
+   "result": {
+    "descriptionChars": 2124,
+    "chapters": 6,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 4
   }
  },
  "log": [
@@ -190,7 +215,17 @@
    "at": "2026-12-24T02:12:34.739Z",
    "stage": "draft",
    "note": "again: one title, bigger charts, 1940 film full screen"
+  },
+  {
+   "at": "2026-12-24T04:58:59.769Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-24T05:11:01.702Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-24T03:14:32.970Z"
+ "updated": "2026-12-24T05:11:07.197Z"
 }

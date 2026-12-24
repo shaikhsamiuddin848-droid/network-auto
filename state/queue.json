@@ -651,9 +651,10 @@
    "slug": "impact-desk--tacoma-narrows-1940",
    "channel": "impact-desk",
    "topic": "Tacoma Narrows (1940)",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-23",
-   "started": "2026-12-23T16:18:08.685Z"
+   "started": "2026-12-23T16:18:08.685Z",
+   "doneAt": "2026-12-24"
   }
  ]
 }

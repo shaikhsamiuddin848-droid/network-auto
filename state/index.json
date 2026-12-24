@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:14:49.926Z",
+ "updated": "2026-12-24T05:11:42.439Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2844,7 +2844,7 @@
    "slug": "impact-desk--tacoma-narrows-1940",
    "channel": "impact-desk",
    "topic": "Tacoma Narrows (1940)",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-23",
    "youtube": null,
    "uploadedAt": null,
@@ -2858,20 +2858,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-24T03:14:32.970Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Why the Tacoma Narrows Bridge Really Collapsed",
-   "updated": "2026-12-24T03:14:32.970Z",
+   "updated": "2026-12-24T05:11:07.197Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-impact-desk--tacoma-narrows-1940/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-impact-desk--tacoma-narrows-1940/impact-desk--tacoma-narrows-1940.mp4"
   }
  ]
 }
