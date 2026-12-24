@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:15:20.423Z",
+ "updated": "2026-12-24T23:13:39.276Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -250,20 +250,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-24T23:13:08.895Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "A Quiet Night in Ancient Rome | Calm History for Sleep",
-   "updated": "2026-12-24T18:46:33.242Z",
-   "preview": null,
+   "updated": "2026-12-24T23:13:08.895Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-sleepy-history--a-quiet-night-in-ancient-rome/draft-preview.mp4",
    "final": null
   },
   {

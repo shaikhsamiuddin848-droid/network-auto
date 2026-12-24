@@ -82,10 +82,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-24T19:16:04.872Z",
+   "at": "2026-12-24T23:13:08.894Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-sleepy-history--a-quiet-night-in-ancient-rome/draft-preview.mp4",
+    "realPct": 63,
+    "aiPct": 37,
+    "warnings": 8,
+    "summary": "167 shots · 77.9 min · real 63% · AI 37% · graphics 0% (real ≥ 30% required)"
+   },
+   "seconds": 14223
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-24T23:13:08.895Z"
   },
   "delivery": {
    "status": "todo"
@@ -129,5 +141,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 167 shots · 77.9 min · real 63% · AI 37% · graphics 0% (real ≥ 30% required)"
   }
  ],
- "updated": "2026-12-24T18:46:33.242Z"
+ "updated": "2026-12-24T23:13:08.895Z"
 }
