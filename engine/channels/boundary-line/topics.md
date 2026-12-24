@@ -1,4 +1,4 @@
-# Boundary Line: 99 topics
+# Boundary Line: 100 topics
 
 EN. Cricket stories for the whole English-speaking cricket world, clear enough for a newcomer: the match told as a scorecard. Official clips ≤ 8 s or none; stats and graphics carry the video.
 Working list 2026-12-24: check every fact before scripting.
@@ -102,3 +102,4 @@ Working list 2026-12-24: check every fact before scripting.
 97. Cricket's lowest totals
 98. Pakistan's greatest Test wins
 99. The greatest World Cup matches ranked
+100. Cricket's strangest dismissals
