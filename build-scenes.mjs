@@ -78,12 +78,13 @@ export function buildScenes(slug, only = []) {
       const e = b.date || b.era || {};
       items.push(I(`NW.dateline(${q(esc(e.label))},${clamp01(e.pos ?? 0.5)},{left:${q(e.left || "")},right:${q(e.right || "")}})`, 0, 850, 1920, 0.5));
       if (e.title) items.push(I(`NW.title(${q(esc(e.title))},${q(esc(e.sub || ""))},{size:96})`, 0, 330, 1920, 0.6));
-    } else if (b.s === "g:timeline") items.push(I(`NW.timeline(${q((b.timeline || []).map(([a, c]) => [esc(a), esc(c)]))},{hi:${+b.hi || 0}})`, 210, 380, 1500, 0.4, "up"));
+    } else if (b.s === "g:timeline") { const z = (b.timeline || []).length <= 4 ? 1.3 : 1; items.push(I(`'<div style="zoom:${z}">'+NW.timeline(${q((b.timeline || []).map(([a, c]) => [esc(a), esc(c)]))},{hi:${+b.hi || 0},w:${Math.round(1500 / z)}})+'</div>'`, 210, z > 1 ? 400 : 380, 1500, 0.4, "up")); }
     else if (b.s === "g:quote") items.push(I(`NW.quote(${q(esc(b.quote?.text))},${q(esc(String(b.quote?.by || "")))})`, 210, 290, 1500, 0.4, "up"));
     else if (b.s === "g:num") { const n = b.num || {}; items.push(I(`NW.num(${q(numHtml(n))},${q(esc(n.unit))},{note:${q(esc(n.note))},tail:${numSep(n) === ","}})`, 0, 330, 1920, 0.4, "up", n.to ? { count: { to: +n.to, dur: 1.4, sep: numSep(n) } } : {})); }
     else if (b.s === "g:bars") { const x = b.bars || {}; items.push(I(`NW.bars(${q((x.items || []).map(([l, v, t]) => [esc(l), +v || 0, esc(t ?? v)]))},{title:${q(esc(x.title || ""))},hi:${+x.hi || 0}${x.line ? `,line:${q({ at: +x.line.at || 0, label: esc(x.line.label) })}` : ""}})`, 210, 260, 1500, 0.4, "up")); }
     else if (b.s === "g:versus") { const v = b.versus || {}; items.push(I(`NW.versus(${q({ title: esc(v.l?.title), text: esc(v.l?.text) })},${q({ title: esc(v.r?.title), text: esc(v.r?.text) })})`, 160, 300, 1600, 0.4, "up")); }
-    else if (b.s === "g:checklist") { const k = b.checklist || {}; items.push(I(`NW.checklist(${q(esc(k.title || ""))},${q((k.items || []).map(([t, s]) => [esc(t), s || "ok"]))})`, 310, 220, 1300, 0.4, "up")); }
+    else if (b.s === "g:checklist") { const k = b.checklist || {}; const h = 138 + 80 * (k.items || []).length, z = Math.max(1, Math.min(1.7, 860 / h)); // big enough to read on a phone, in the middle of the page
+      items.push(I(`'<div style="zoom:${z.toFixed(2)}">'+NW.checklist(${q(esc(k.title || ""))},${q((k.items || []).map(([t, s]) => [esc(t), s || "ok"]))},{w:${Math.round(1400 / z)}})+'</div>'`, 260, Math.max(60, Math.round((1080 - h * z) / 2)), 1400, 0.4, "up")); }
     else if (b.s === "g:ladder") { const l = b.ladder || {}; items.push(I(`NW.ladder(${q((l.items || []).map(([a, t]) => [esc(a), esc(t)]))},${+l.hi || 0})`, 300, 200, 1200, 0.4, "up")); }
     else if (b.s === "g:meter") { const m = b.meter || {}; items.push(I(`NW.meter(${q(esc(m.label))},${clamp01(m.value)},{value:${q(esc(m.text ?? Math.round(clamp01(m.value) * 100) + "%"))},kind:${q(m.kind || "bar")},danger:${!!m.danger}})`, m.kind === "dial" ? 760 : 410, m.kind === "dial" ? 330 : 440, m.kind === "dial" ? 400 : 1100, 0.4, "up")); }
     else if (b.s === "g:counter") { const k = b.counter || {}; items.push(I(`'<div style="width:1920px;text-align:center">'+NW.counter(${q(esc(k.label))},${q(esc(k.value))},{note:${q(esc(k.note || ""))},size:150})+'</div>'`, 0, 330, 1920, 0.4, "up")); }
@@ -144,7 +145,7 @@ export function buildScenes(slug, only = []) {
       f.items.push({ js: q(`<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:${hexA(ink, .72)}"></div>`), x: 0, y: 0, w: 1920, at: 0.4, anim: "fade", dur: 0.9, out, z: 39 });
       f.items.push(I(`NW.chapter(${chapterNo[n]},${q(esc(chapters[n]))})`, 0, 380, 1920, 0.6, "fade", { dur: 1.0, out, z: 40 }));
     }
-    if (n === "01") {
+    if (n === "01" && beats.at(-1).s !== "g:title") { // a plan with its own title page already shows the title
       const L = shots[shots.length - 1], tt = edit.title || splitTitle(pub.title || slug);
       L.items = L.items.filter((it) => !/NW\.(card|num|meter|counter|stamp)\(|linear-gradient\((90|270)deg/.test(it.js));
       L.items.push({ js: q(`<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:${hexA(ink, .55)}"></div>`), x: 0, y: 0, w: 1920, at: 0.3, anim: "fade", dur: 1.0, z: 39 });
