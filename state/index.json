@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:40:00.190Z",
+ "updated": "2026-12-24T19:15:20.423Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -249,20 +249,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-24T18:39:35.208Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "A Quiet Night in Ancient Rome | Calm History for Sleep",
-   "updated": "2026-12-24T18:39:35.208Z",
+   "updated": "2026-12-24T18:46:33.242Z",
    "preview": null,
    "final": null
   },
