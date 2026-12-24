@@ -38,9 +38,9 @@ export default async function finish(slug) {
   const build = (srcLines) => [
     pub.title, "", pub.hook, "", ...(disclaimer ? [disclaimer, ""] : []), `${lCh}:`, ...chapters, "",
     ...(srcLines.length ? [`${lSrc}:`, ...srcLines, ""] : []),
-    `${lCred}:`, music, `Voice: ai33.pro (ElevenLabs) "${String(prof.voice?.name || "").split(" - ")[0]}".`,
+    `${lCred}:`, music, prof.voice?.engine === "edge-tts" ? `Voice: AI voice (Microsoft "${prof.voice.id}").` : `Voice: ai33.pro (ElevenLabs) "${String(prof.voice?.name || "").split(" - ")[0]}".`,
     ...(rows.length ? [`Photos: ${rows.length} free-licence photos from Wikimedia Commons by ${authors.size} authors (${lics.join(", ")}); full list in the pinned comment.`] : []),
-    ...(usedAi.length ? [`AI images: ${usedAi.length} stills made with FLUX on Kaggle, tagged on screen.${S.e.id === "E5" ? "" : " No real person is AI-generated."}`] : []), "",
+    ...(usedAi.length ? [`AI images: ${usedAi.length} stills made with FLUX, tagged on screen.${S.e.id === "E5" ? "" : " No real person is AI-generated."}`] : []), "",
     p.footer || prof.displayName, "", (p.hashtags || []).join(" "),
   ].join("\n");
   let body = build(sources), k = sources.length;
