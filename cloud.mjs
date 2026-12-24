@@ -376,6 +376,11 @@ export async function job(slug) {
   try {
     await applyInbox(slug);
     const t = loadQueue().videos.find((x) => x.slug === slug);
+    // "done" but a step is open again (redo): it is made again: active, else the cloud would skip it
+    if (t?.status === "done" && STAGES.some((x) => loadState(slug).stages[x.id]?.status !== "done")) {
+      const q = loadQueue(), k = q.videos.find((x) => x.slug === slug);
+      k.status = t.status = "active"; delete k.doneAt; saveQueue(q);
+    }
     if (!t) console.log(`${slug} is not in the queue (yet): nothing to run`);
     else if (t.status === "active") {
       // a video started from the PC or HQ has no project files in the cloud yet (no release): create its state here
