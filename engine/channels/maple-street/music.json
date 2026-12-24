@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/maple-street/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Daybreak",
+   "file": "Daybreak.mp3",
+   "slug": "daybreak",
+   "feel": "Relaxed, Calming",
+   "length": "00:03:21"
+  },
+  {
+   "role": "lift",
+   "title": "Friday Morning",
+   "file": "Friday Morning.mp3",
+   "slug": "fridaymorning",
+   "feel": "Relaxed, Calming",
+   "length": "00:03:30"
+  },
+  {
+   "role": "tension",
+   "title": "Tenebrous Brothers Carnival - Prelude",
+   "file": "Tenebrous Brothers Carnival - Prelude.mp3",
+   "slug": "tenebrousbrotherscarnivalprelude",
+   "feel": "Eerie, Mysterious, Mystical, Unnerving",
+   "length": "00:07:15"
+  },
+  {
+   "role": "low",
+   "title": "Unnatural Situation",
+   "file": "Unnatural Situation.mp3",
+   "slug": "unnaturalsituation",
+   "feel": "Dark, Eerie, Mysterious, Unnerving",
+   "length": "00:02:38"
+  }
+ ]
+}

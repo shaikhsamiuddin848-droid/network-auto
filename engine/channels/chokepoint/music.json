@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/chokepoint/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Stringed Disco",
+   "file": "Stringed Disco.mp3",
+   "slug": "stringeddisco",
+   "feel": "Driving, Bright",
+   "length": "00:02:55"
+  },
+  {
+   "role": "lift",
+   "title": "On My Way",
+   "file": "On My Way.mp3",
+   "slug": "onmyway",
+   "feel": "Bright, Calming, Grooving",
+   "length": "00:04:13"
+  },
+  {
+   "role": "tension",
+   "title": "Cut and Run",
+   "file": "Cut and Run.mp3",
+   "slug": "cutandrun",
+   "feel": "Action, Aggressive, Driving, Intense",
+   "length": "00:03:35"
+  },
+  {
+   "role": "low",
+   "title": "Ultralounge",
+   "file": "Ultralounge.mp3",
+   "slug": "ultralounge",
+   "feel": "Grooving, Relaxed",
+   "length": "00:05:17"
+  }
+ ]
+}

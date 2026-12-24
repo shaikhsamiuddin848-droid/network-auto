@@ -5,7 +5,7 @@ Faceless Hindi channel #25 of the network (wave W4), made with the shared pipeli
 (engine **E1 Doc-VO**: voiceover documentary: real material + photoreal AI stills + the channel's signature graphics). Read `profile.json` first. Topics: `topics.md`.
 
 ## Lane
-- **Real stories behind Indian + Pakistani films** (niche: M3 Desi cinema & dramas; evergreen).
+- **Real stories behind Indian + Pakistani films** (niche: M3 Cinema & TV history; evergreen).
 - Audience: India first, Hindi speakers worldwide second.
 - If a topic is also on another channel of the SAME language, only one channel makes it (`node projects/network-hq/hq.mjs check-topics`).
 

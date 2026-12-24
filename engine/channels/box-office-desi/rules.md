@@ -5,7 +5,7 @@ Faceless Hindi channel #26 of the network (wave W1), made with the shared pipeli
 (engine **E8 Fast-News**: 24–72 h trend explainer: the news + why it matters, real photos/maps + the channel's signature scoreboard/meter; numbers on screen). Read `profile.json` first. Topics: `topics.md`.
 
 ## Lane
-- **Bollywood / Lollywood box office day by day** (niche: M3 Desi cinema & dramas; TREND).
+- **Bollywood / Lollywood box office day by day** (niche: M3 Cinema & TV history; TREND).
 - Audience: India first, Hindi speakers worldwide second.
 - If a topic is also on another channel of the SAME language, only one channel makes it (`node projects/network-hq/hq.mjs check-topics`).
 

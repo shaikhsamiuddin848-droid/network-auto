@@ -5,7 +5,7 @@ Faceless Indonesian channel #99 of the network (wave W6), made with the shared p
 (engine **E5 Drama**: AI family-drama episode told by ONE narrator voice (the channel's narrator device): AI stills of FICTIONAL characters with fixed looks, no lip-sync). Read `profile.json` first. Topics: `topics.md`.
 
 ## Lane
-- **Indonesian family drama (sinetron audience)** (niche: D16 AI drama in new languages; evergreen).
+- **Indonesian family drama (sinetron audience)** (niche: D16 AI drama; evergreen).
 - Audience: Indonesia first, Malaysia second.
 - If a topic is also on another channel of the SAME language, only one channel makes it (`node projects/network-hq/hq.mjs check-topics`).
 

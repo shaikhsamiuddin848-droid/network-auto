@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/signal-failure/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "The Voices",
+   "file": "The Voices.mp3",
+   "slug": "thevoices",
+   "feel": "Dark, Unnerving, Eerie",
+   "length": "00:04:15"
+  },
+  {
+   "role": "lift",
+   "title": "Canon In D For 8 Bit Synths",
+   "file": "Canon In D For 8 Bit Synths.mp3",
+   "slug": "canonindfor8bitsynths",
+   "feel": "Bright, Calming, Relaxed",
+   "length": "00:03:15"
+  },
+  {
+   "role": "tension",
+   "title": "Harmful or Fatal",
+   "file": "Harmful or Fatal.mp3",
+   "slug": "harmfulorfatal",
+   "feel": "Aggressive, Driving, Intense, Dark, Action",
+   "length": "00:05:31"
+  },
+  {
+   "role": "low",
+   "title": "Satiate",
+   "file": "Satiate.mp3",
+   "slug": "satiate",
+   "feel": "Dark, Intense, Relaxed, Suspenseful, Unnerving",
+   "length": "00:03:12"
+  }
+ ]
+}

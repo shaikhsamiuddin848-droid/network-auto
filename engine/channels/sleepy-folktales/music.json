@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/sleepy-folktales/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Tranquility Base",
+   "file": "Tranquility Base.mp3",
+   "slug": "tranquilitybase",
+   "feel": "Mystical, Relaxed",
+   "length": "00:18:29"
+  },
+  {
+   "role": "lift",
+   "title": "Silver Flame",
+   "file": "Silver Flame.mp3",
+   "slug": "silverflame",
+   "feel": "Calming, Grooving, Mystical",
+   "length": "00:06:36"
+  },
+  {
+   "role": "tension",
+   "title": "Light Awash",
+   "file": "Light Awash.mp3",
+   "slug": "lightawash",
+   "feel": "Bright, Uplifting, Relaxed",
+   "length": "00:29:20"
+  },
+  {
+   "role": "low",
+   "title": "Relaxing Piano Music",
+   "file": "Relaxing Piano Music.mp3",
+   "slug": "relaxingpianomusic",
+   "feel": "Relaxed, Calming",
+   "length": "00:24:54"
+  }
+ ]
+}

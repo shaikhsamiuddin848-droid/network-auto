@@ -5,7 +5,7 @@ Faceless Arabic channel #98 of the network (wave W5), made with the shared pipel
 (engine **E5 Drama**: AI family-drama episode told by ONE narrator voice (the channel's narrator device): AI stills of FICTIONAL characters with fixed looks, no lip-sync). Read `profile.json` first. Topics: `topics.md`.
 
 ## Lane
-- **Arabic Gulf family drama** (niche: D16 AI drama in new languages; evergreen).
+- **Arabic Gulf family drama** (niche: D16 AI drama; evergreen).
 - Audience: Egypt, Saudi Arabia, the Gulf and the whole Arab world.
 - If a topic is also on another channel of the SAME language, only one channel makes it (`node projects/network-hq/hq.mjs check-topics`).
 

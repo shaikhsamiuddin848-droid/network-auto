@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/one-good-question/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Ghostpocalypse - 3 Road of Trials",
+   "file": "Ghostpocalypse - 3 Road of Trials.mp3",
+   "slug": "ghostpocalypse3roadoftrials",
+   "feel": "Calming, Mysterious, Somber",
+   "length": "00:02:31"
+  },
+  {
+   "role": "lift",
+   "title": "Opium",
+   "file": "Opium.mp3",
+   "slug": "opium",
+   "feel": "Calming, Mystical, Relaxed",
+   "length": "00:06:09"
+  },
+  {
+   "role": "tension",
+   "title": "Juniper",
+   "file": "Juniper.mp3",
+   "slug": "juniper",
+   "feel": "Dark, Epic, Relaxed",
+   "length": "00:03:19"
+  },
+  {
+   "role": "low",
+   "title": "Quinn's Song: First Night",
+   "file": "Quinns Song-First Night.mp3",
+   "slug": "quinnssongfirstnight",
+   "feel": "Dark, Mysterious, Somber",
+   "length": "00:05:12"
+  }
+ ]
+}

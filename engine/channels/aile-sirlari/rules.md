@@ -5,7 +5,7 @@ Faceless Turkish channel #100 of the network (wave W6), made with the shared pip
 (engine **E5 Drama**: AI family-drama episode told by ONE narrator voice (the channel's narrator device): AI stills of FICTIONAL characters with fixed looks, no lip-sync). Read `profile.json` first. Topics: `topics.md`.
 
 ## Lane
-- **Turkish family drama** (niche: D16 AI drama in new languages; evergreen).
+- **Turkish family drama** (niche: D16 AI drama; evergreen).
 - Audience: Turkey first, Turkish speakers in Europe second.
 - If a topic is also on another channel of the SAME language, only one channel makes it (`node projects/network-hq/hq.mjs check-topics`).
 

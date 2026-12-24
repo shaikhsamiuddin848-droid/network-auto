@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/golden-reels/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Dama-May",
+   "file": "Dama-May.mp3",
+   "slug": "damamay",
+   "feel": "Mysterious, Mystical, Suspenseful, Unnerving",
+   "length": "00:05:14"
+  },
+  {
+   "role": "lift",
+   "title": "Ossuary 2 - Turn",
+   "file": "Ossuary 2 - Turn.mp3",
+   "slug": "ossuary2turn",
+   "feel": "Dark, Relaxed, Calming, Eerie, Mysterious",
+   "length": "00:04:48"
+  },
+  {
+   "role": "tension",
+   "title": "Mystery Bazaar",
+   "file": "Mystery Bazaar.mp3",
+   "slug": "mysterybazaar",
+   "feel": "Calming, Dark, Mysterious",
+   "length": "00:02:38"
+  },
+  {
+   "role": "low",
+   "title": "Rains Will Fall",
+   "file": "Rains Will Fall.mp3",
+   "slug": "rainswillfall",
+   "feel": "Calming, Somber, Uplifting",
+   "length": "00:03:42"
+  }
+ ]
+}

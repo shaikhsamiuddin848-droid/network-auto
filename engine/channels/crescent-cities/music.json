@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/crescent-cities/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Disquiet",
+   "file": "Disquiet.mp3",
+   "slug": "disquiet",
+   "feel": "Somber, Calming",
+   "length": "00:03:05"
+  },
+  {
+   "role": "lift",
+   "title": "Jesu, Joy of Man's Desiring",
+   "file": "Jesu.mp3",
+   "slug": "jesujoyofmansdesiring",
+   "feel": "Uplifting",
+   "length": "00:03:13"
+  },
+  {
+   "role": "tension",
+   "title": "Chee Zee Caves V2",
+   "file": "Chee Zee Caves V2.mp3",
+   "slug": "cheezeecavesv2",
+   "feel": "Intense, Suspenseful",
+   "length": "00:03:52"
+  },
+  {
+   "role": "low",
+   "title": "It is Lost",
+   "file": "It is Lost.mp3",
+   "slug": "itislost",
+   "feel": "Dark, Unnerving, Eerie",
+   "length": "00:02:55"
+  }
+ ]
+}

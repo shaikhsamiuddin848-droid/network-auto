@@ -1,0 +1,117 @@
+{
+  "id": "maple-street",
+  "displayName": "Maple Street",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-24",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 13,
+  "wave": "W4",
+  "engine": "E5 Drama",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "D16 AI drama",
+  "angle": "American small-town family drama",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Maple Street: American small-town family drama. Faceless, voiceover only (no AI avatar or presenter). Format \"ONE STREET\": every series lives in another house; house-number card opens and closes each episode.",
+  "minMinutes": 10,
+  "targetMinutes": [
+    10,
+    14
+  ],
+  "script": {
+    "wordsRange": [
+      1288,
+      1999
+    ],
+    "wordsTarget": 1644,
+    "scenes": [
+      10,
+      16
+    ],
+    "renders": [
+      40,
+      70
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_im5axDIsx7ikheaMjLr7",
+    "name": "Toby - Storytelling",
+    "speed": 1,
+    "wpm": 140,
+    "note": "Picked by hand (fits the format) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/maple-street",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "piano drama",
+      "suspense strings",
+      "warm family"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "ONE STREET",
+    "spine": "every series lives in another house; house-number card opens and closes each episode",
+    "chapterWord": "HOUSE",
+    "chapterStyle": "plate",
+    "signature": [
+      {
+        "kind": "stamp",
+        "labels": [
+          "TO BE CONTINUED"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": ""
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 0,
+    "feel": "every series lives in another house; house-number card opens and closes each episode"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Playfair Display SC (#fbf1e2 with one word in #d9713c), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/maple-street",
+  "outputDir": "output/maple-street",
+  "publish": {
+    "tags": [
+      "Maple Street"
+    ],
+    "hashtags": [
+      "#MapleStreet"
+    ],
+    "footer": "Maple Street: American small-town family drama.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "A fictional story. All characters are AI-generated and fictional; any resemblance to real people is coincidence."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#1b1712",
+      "surface": "#322a20",
+      "text": "#fbf1e2",
+      "muted": "#c3b196",
+      "accent": "#d9713c",
+      "accent2": "#6f9ab0"
+    },
+    "fonts": {
+      "title": "Playfair Display SC",
+      "text": "Libre Franklin",
+      "data": "Fira Mono"
+    },
+    "mark": "Maple Street",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/cost-per-episode/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Ethereal Relaxation",
+   "file": "Ethereal Relaxation.mp3",
+   "slug": "etherealrelaxation",
+   "feel": "Bright, Relaxed, Calming",
+   "length": "00:28:06"
+  },
+  {
+   "role": "lift",
+   "title": "Comin Round the Mountain",
+   "file": "Comin Round the Mountain.mp3",
+   "slug": "cominroundthemountain",
+   "feel": "Bouncy, Bright, Grooving, Uplifting",
+   "length": "00:02:54"
+  },
+  {
+   "role": "tension",
+   "title": "Firesong",
+   "file": "Firesong.mp3",
+   "slug": "firesong",
+   "feel": "Dark, Driving, Epic, Mysterious, Mystical",
+   "length": "00:03:33"
+  },
+  {
+   "role": "low",
+   "title": "Cottages",
+   "file": "Magic Scout - Cottages.mp3",
+   "slug": "cottages",
+   "feel": "Bright, Calming, Relaxed",
+   "length": "00:03:54"
+  }
+ ]
+}

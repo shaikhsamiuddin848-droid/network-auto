@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/fallen-empires/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Colorless Aura",
+   "file": "Colorless Aura.mp3",
+   "slug": "colorlessaura",
+   "feel": "Mysterious, Somber",
+   "length": "00:02:38"
+  },
+  {
+   "role": "lift",
+   "title": "Ishikari Lore",
+   "file": "Ishikari Lore.mp3",
+   "slug": "ishikarilore",
+   "feel": "Calming, Mystical, Relaxed",
+   "length": "00:02:44"
+  },
+  {
+   "role": "tension",
+   "title": "Metalmania",
+   "file": "Metalmania.mp3",
+   "slug": "metalmania",
+   "feel": "Aggressive, Driving, Intense",
+   "length": "00:03:10"
+  },
+  {
+   "role": "low",
+   "title": "Rumination",
+   "file": "Rumination.mp3",
+   "slug": "rumination",
+   "feel": "Somber, Uplifting",
+   "length": "00:02:52"
+  }
+ ]
+}

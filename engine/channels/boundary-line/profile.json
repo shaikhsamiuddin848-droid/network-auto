@@ -2,15 +2,15 @@
   "id": "boundary-line",
   "displayName": "Boundary Line",
   "generatedBy": "projects/network-auto/gen-channels.mjs",
-  "generated": "2026-12-22",
+  "generated": "2026-12-24",
   "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
   "portfolioNo": 92,
   "wave": "W2",
   "engine": "E1 Doc-VO",
-  "lang": "UR",
-  "language": "Urdu — Urdu in Urdu script (never Roman Urdu), simple spoken Pakistani Urdu (not heavy Persian/Arabic vocabulary); common English words (crash, report, engine) may stay in English in Urdu script; numbers in words or digits as they are spoken; dates like ۱۹۴۷ or 1947 read naturally; kilometres and metres.",
-  "audience": "Pakistan first, Urdu speakers worldwide (UK, Gulf, India) second",
-  "niche": "D14 Urdu documentaries",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "cricket fans in the UK, Australia, South Asia, South Africa and the Caribbean first, American newcomers second",
+  "niche": "D14 History & big questions",
   "angle": "Cricket stories + big-match context",
   "type": "trend+evergreen",
   "style": "footage",
@@ -39,11 +39,11 @@
   },
   "voice": {
     "engine": "ai33",
-    "id": "elevenlabs_hA0RyxVmITMttngSpcOF",
-    "name": "Saira - Rich, Poetic Urdu Storyteller",
+    "id": "elevenlabs_0UC8PuLKbLS5TW2gDg0T",
+    "name": "Josh - Crisp",
     "speed": 1,
     "wpm": 150,
-    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Urdu catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Picked by hand (fits the format) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
   },
   "music": {
     "folder": "music/boundary-line",
@@ -60,23 +60,23 @@
   "format": {
     "name": "SCORECARD",
     "spine": "overs = chapters, wickets = setbacks; live scoreboard",
-    "chapterWord": "اوور",
+    "chapterWord": "OVER",
     "chapterStyle": "bar",
     "signature": [
       {
         "kind": "counter",
         "labels": [
-          "اوور"
+          "OVERS"
         ]
       },
       {
         "kind": "bars",
         "labels": [
-          "اسکور کارڈ"
+          "SCORECARD"
         ]
       }
     ],
-    "endLine": "سبسکرائب کریں",
+    "endLine": "SUBSCRIBE",
     "reconLabel": "AI RECONSTRUCTION"
   },
   "look": {
@@ -87,7 +87,7 @@
     "realMin": 33,
     "feel": "overs = chapters, wickets = setbacks; live scoreboard"
   },
-  "thumbnail": "one big focal picture, 2–4 words in Noto Sans Arabic (#f5fbf4 with one word in #ffd400), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "thumbnail": "one big focal picture, 2–4 words in Graduate (#f5fbf4 with one word in #ffd400), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
   "titleFormula": "clear news headline with the key fact, ≤ 60 characters, no clickbait words, no ALL CAPS",
   "projectsDir": "projects/boundary-line",
   "outputDir": "output/boundary-line",
@@ -113,8 +113,8 @@
       "accent2": "#e63946"
     },
     "fonts": {
-      "title": "Noto Sans Arabic",
-      "text": "Noto Naskh Arabic",
+      "title": "Graduate",
+      "text": "Mulish",
       "data": "Ubuntu Mono"
     },
     "mark": "Boundary Line",

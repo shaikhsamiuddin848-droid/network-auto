@@ -1,0 +1,118 @@
+{
+  "id": "chokepoint",
+  "displayName": "Chokepoint",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-24",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 89,
+  "wave": "W1",
+  "engine": "E8 Fast-News",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "D14 History & big questions",
+  "angle": "Trade + supply-chain news explained",
+  "type": "TREND",
+  "style": "footage",
+  "description": "Chokepoint: Trade + supply-chain news explained. Faceless, voiceover only (no AI avatar or presenter). Format \"BEHIND THE HEADLINE\": headline + 3 questions (what / why / who pays).",
+  "minMinutes": 10,
+  "targetMinutes": [
+    10,
+    14
+  ],
+  "script": {
+    "wordsRange": [
+      1472,
+      2285
+    ],
+    "wordsTarget": 1879,
+    "scenes": [
+      8,
+      14
+    ],
+    "renders": [
+      10,
+      25
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_onwK4e9ZLuTAKqWW03F9",
+    "name": "Daniel - Steady Broadcaster",
+    "speed": 1,
+    "wpm": 160,
+    "note": "Picked for E8 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/chokepoint",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "news pulse",
+      "modern electronic"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "BEHIND THE HEADLINE",
+    "spine": "headline + 3 questions (what / why / who pays)",
+    "chapterWord": "QUESTION",
+    "chapterStyle": "box",
+    "signature": [
+      {
+        "kind": "checklist",
+        "labels": [
+          "WHAT",
+          "WHY",
+          "WHO PAYS"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 30,
+    "feel": "headline + 3 questions (what / why / who pays)"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Big Shoulders Stencil Text (#f2f6fb with one word in #ffd23f), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "clear news headline with the key fact, ≤ 60 characters, no clickbait words, no ALL CAPS",
+  "projectsDir": "projects/chokepoint",
+  "outputDir": "output/chokepoint",
+  "publish": {
+    "tags": [
+      "Chokepoint"
+    ],
+    "hashtags": [
+      "#Chokepoint"
+    ],
+    "footer": "Chokepoint: Trade + supply-chain news explained.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0b1220",
+      "surface": "#16223a",
+      "text": "#f2f6fb",
+      "muted": "#93a3bf",
+      "accent": "#ffd23f",
+      "accent2": "#ee4266"
+    },
+    "fonts": {
+      "title": "Big Shoulders Stencil Text",
+      "text": "IBM Plex Sans Condensed",
+      "data": "Source Code Pro"
+    },
+    "mark": "Chokepoint",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

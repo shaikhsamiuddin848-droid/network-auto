@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/hidden-fees/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Cold Sober",
+   "file": "Cold Sober.mp3",
+   "slug": "coldsober",
+   "feel": "Bright, Grooving, Relaxed",
+   "length": "00:03:21"
+  },
+  {
+   "role": "lift",
+   "title": "BossaBossa",
+   "file": "BossaBossa.mp3",
+   "slug": "bossabossa",
+   "feel": "Calming, Grooving, Bright",
+   "length": "00:02:47"
+  },
+  {
+   "role": "tension",
+   "title": "Morgana Rides",
+   "file": "Morgana Rides.mp3",
+   "slug": "morganarides",
+   "feel": "Grooving, Driving, Mysterious",
+   "length": "00:04:06"
+  },
+  {
+   "role": "low",
+   "title": "Destiny Day",
+   "file": "Destiny Day.mp3",
+   "slug": "destinyday",
+   "feel": "Bright, Mystical",
+   "length": "00:03:12"
+  }
+ ]
+}

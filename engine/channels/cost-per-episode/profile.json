@@ -1,0 +1,130 @@
+{
+  "id": "cost-per-episode",
+  "displayName": "Cost Per Episode",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-24",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 24,
+  "wave": "W3",
+  "engine": "E3 Cartoon",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "M3 Cinema & TV history",
+  "angle": "The business of TV shows: ratings / budgets / salaries",
+  "type": "evergreen",
+  "style": "cartoon",
+  "description": "Cost Per Episode: The business of TV shows: ratings / budgets / salaries. Faceless, voiceover only (no AI avatar or presenter). Format \"RATINGS METER\": ratings needle + cost-per-episode tag; show-vs-show scoreboard.",
+  "minMinutes": 10,
+  "targetMinutes": [
+    10,
+    14
+  ],
+  "script": {
+    "wordsRange": [
+      1426,
+      2213
+    ],
+    "wordsTarget": 1820,
+    "scenes": [
+      10,
+      16
+    ],
+    "renders": [
+      35,
+      65
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_IpC92csjLn4s88DtTlaT",
+    "name": "Dr J - Upbeat",
+    "speed": 1,
+    "wpm": 155,
+    "note": "Picked for E3 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/cost-per-episode",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "playful",
+      "light jazz",
+      "quirky"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "RATINGS METER",
+    "spine": "ratings needle + cost-per-episode tag; show-vs-show scoreboard",
+    "chapterWord": "EPISODE",
+    "chapterStyle": "bar",
+    "signature": [
+      {
+        "kind": "meter",
+        "labels": [
+          "RATINGS"
+        ]
+      },
+      {
+        "kind": "bars",
+        "labels": [
+          "SHOW A",
+          "SHOW B"
+        ]
+      },
+      {
+        "kind": "num",
+        "labels": [
+          "COST PER EPISODE"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": ""
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 10,
+    "feel": "ratings needle + cost-per-episode tag; show-vs-show scoreboard"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Bungee Inline (#f0f4f8 with one word in #ffb703), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/cost-per-episode",
+  "outputDir": "output/cost-per-episode",
+  "publish": {
+    "tags": [
+      "Cost Per Episode"
+    ],
+    "hashtags": [
+      "#CostPerEpisode"
+    ],
+    "footer": "Cost Per Episode: The business of TV shows: ratings / budgets / salaries.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0d1b2a",
+      "surface": "#1b263b",
+      "text": "#f0f4f8",
+      "muted": "#9fb1c6",
+      "accent": "#ffb703",
+      "accent2": "#fb5607"
+    },
+    "fonts": {
+      "title": "Bungee Inline",
+      "text": "Outfit",
+      "data": "Overpass Mono"
+    },
+    "mark": "Cost Per Episode",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

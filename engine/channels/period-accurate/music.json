@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/period-accurate/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Thunder Dreams",
+   "file": "Thunder Dreams.mp3",
+   "slug": "thunderdreams",
+   "feel": "Dark, Mysterious, Suspenseful, Unnerving",
+   "length": "00:03:50"
+  },
+  {
+   "role": "lift",
+   "title": "Journey To Ascend",
+   "file": "Journey To Ascend.mp3",
+   "slug": "journeytoascend",
+   "feel": "Driving, Grooving, Mystical",
+   "length": "00:03:39"
+  },
+  {
+   "role": "tension",
+   "title": "Yallahs",
+   "file": "Yallahs.mp3",
+   "slug": "yallahs",
+   "feel": "Dark, Grooving",
+   "length": "00:03:48"
+  },
+  {
+   "role": "low",
+   "title": "Confused State",
+   "file": "Confused State.mp3",
+   "slug": "confusedstate",
+   "feel": "Dark, Grooving, Mysterious, Unnerving",
+   "length": "00:02:54"
+  }
+ ]
+}
