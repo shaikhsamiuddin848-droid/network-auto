@@ -10,15 +10,6 @@
    "doneAt": "2026-12-23"
   },
   {
-   "slug": "tareekh-files--mohenjo-daro-and-harappa-who-lived-there",
-   "channel": "tareekh-files",
-   "topic": "Mohenjo-daro and Harappa: who lived there",
-   "status": "done",
-   "added": "2026-12-22",
-   "started": "2026-12-22T14:49:46.829Z",
-   "doneAt": "2026-12-23"
-  },
-  {
    "slug": "box-office-desi--gross-vs-net-vs-share-indian-box-office-terms",
    "channel": "box-office-desi",
    "topic": "Gross vs net vs share: Indian box office terms",
@@ -45,28 +36,12 @@
    "started": "2026-12-22T14:57:21.029Z"
   },
   {
-   "slug": "dizi-ki-asal-tareekh--ertugrul-gazi-what-history-really-knows-very-lit",
-   "channel": "dizi-ki-asal-tareekh",
-   "topic": "Ertuğrul Gazi: what history really knows (very little)",
-   "status": "active",
-   "added": "2026-12-22",
-   "started": "2026-12-22T14:57:21.155Z"
-  },
-  {
    "slug": "death-zone--everest-1996-the-storm",
    "channel": "death-zone",
    "topic": "Everest 1996: the storm",
    "status": "active",
    "added": "2026-12-22",
    "started": "2026-12-22T14:57:21.181Z"
-  },
-  {
-   "slug": "duniya-decoded--why-the-strait-of-hormuz-matters",
-   "channel": "duniya-decoded",
-   "topic": "Why the Strait of Hormuz matters",
-   "status": "active",
-   "added": "2026-12-22",
-   "started": "2026-12-22T14:57:21.370Z"
   },
   {
    "slug": "vanished--amelia-earhart",
@@ -102,14 +77,6 @@
    "added": "2026-12-22",
    "started": "2026-12-22T14:57:21.421Z",
    "doneAt": "2026-12-23"
-  },
-  {
-   "slug": "lollywood-tareekh--teri-yaad-1948-pakistan-s-first-film",
-   "channel": "lollywood-tareekh",
-   "topic": "Teri Yaad (1948): Pakistan's first film",
-   "status": "active",
-   "added": "2026-12-22",
-   "started": "2026-12-22T14:57:21.429Z"
   },
   {
    "slug": "ueberleben--the-riesending-cave-rescue-2014",
@@ -162,14 +129,6 @@
    "started": "2026-12-22T14:57:21.504Z"
   },
   {
-   "slug": "hadsa-files--pia-8303-karachi-2020",
-   "channel": "hadsa-files",
-   "topic": "PIA 8303, Karachi (2020)",
-   "status": "active",
-   "added": "2026-12-22",
-   "started": "2026-12-22T14:57:21.521Z"
-  },
-  {
    "slug": "abandoned-atlas--kayakoy-turkey",
    "channel": "abandoned-atlas",
    "topic": "Kayaköy, Turkey",
@@ -177,14 +136,6 @@
    "added": "2026-12-22",
    "started": "2026-12-22T14:57:21.652Z",
    "doneAt": "2026-12-23"
-  },
-  {
-   "slug": "keemat-kyun--why-petrol-costs-what-it-costs-in-pakistan",
-   "channel": "keemat-kyun",
-   "topic": "Why petrol costs what it costs in Pakistan",
-   "status": "active",
-   "added": "2026-12-22",
-   "started": "2026-12-22T14:57:21.660Z"
   },
   {
    "slug": "abyssal--the-challenger-deep",
@@ -204,36 +155,12 @@
    "doneAt": "2026-12-23"
   },
   {
-   "slug": "ilm-ki-duniya--how-big-is-the-universe",
-   "channel": "ilm-ki-duniya",
-   "topic": "How big is the universe?",
-   "status": "active",
-   "added": "2026-12-22",
-   "started": "2026-12-22T14:57:21.689Z"
-  },
-  {
-   "slug": "boundary-line--the-1992-world-cup-the-cornered-tigers",
-   "channel": "boundary-line",
-   "topic": "The 1992 World Cup: the cornered tigers",
-   "status": "active",
-   "added": "2026-12-22",
-   "started": "2026-12-22T14:57:21.727Z"
-  },
-  {
    "slug": "unmade--jodorowsky-s-dune",
    "channel": "unmade",
    "topic": "Jodorowsky's Dune",
    "status": "active",
    "added": "2026-12-22",
    "started": "2026-12-22T14:57:21.886Z"
-  },
-  {
-   "slug": "drama-industry--ptv-s-founding-in-1964",
-   "channel": "drama-industry",
-   "topic": "PTV's founding in 1964",
-   "status": "active",
-   "added": "2026-12-22",
-   "started": "2026-12-22T14:57:21.946Z"
   },
   {
    "slug": "streaming-wars--how-netflix-went-from-dvds-by-mail-to-streaming",
@@ -302,13 +229,6 @@
    "status": "done",
    "added": "2026-12-22",
    "doneAt": "2026-12-23"
-  },
-  {
-   "slug": "islami-tareekh--arabia-before-islam",
-   "channel": "islami-tareekh",
-   "topic": "Arabia before Islam",
-   "status": "active",
-   "added": "2026-12-22"
   },
   {
    "slug": "factory-floor--pencils",
@@ -405,13 +325,6 @@
    "slug": "rahasya-files--roopkund-s-skeletons-the-dna-answer",
    "channel": "rahasya-files",
    "topic": "Roopkund's skeletons: the DNA answer",
-   "status": "active",
-   "added": "2026-12-22"
-  },
-  {
-   "slug": "neend-kahaniyan--alif-laila-sindbad-s-first-voyage",
-   "channel": "neend-kahaniyan",
-   "topic": "Alif Laila: Sindbad's first voyage",
    "status": "active",
    "added": "2026-12-22"
   },
