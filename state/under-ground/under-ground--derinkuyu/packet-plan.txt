@@ -1,0 +1,395 @@
+You are the picture editor for the faceless YouTube channel UNDER GROUND (English, engine E1 Doc-VO). Video: "Derinkuyu: The Underground City Behind a Basement Wall".
+I am attaching 7 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "DESCENT": one vertical cross-section scrolls down; depth meter
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): counter (DEPTH), meter (DEPTH).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: overworld, kalimbarelaxationmusic, deadlyroulette, riverofio.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Cappadocia Chimneys - DWiW.jpg | Fairy Chimneys rock formation, nearby Gorëme, in Cappadocia, central Turkey. | 2011-02-02 | scene 4
+c002 | real | Derinkuyu Underground City 9843 Nevit Enhancer.jpg | Derinkuyu Underground City in Cappadocia, Turkey. Christians fled enemies and hid in these underground cities. | 2014-02-06 | scene 1
+c003 | real | Derinkuyu large room.jpg | Large room near the final exit. | 2005-11-20 | scene 1
+c004 | real | Derinkuyu chamber.jpg | Chamber in the underground town of Derinkuyu, Cappadocia, Turkey | 2012-08-07 | scene 2
+c005 | real | In putDerinkuyu,nosh abad kashan.jpg | This is a photo of a monument in Iran identified by the ID | Taken on 3 | scene 3
+c006 | real | View of Cappadocia edit1.jpg | For millions of years, the volcanoes of the Central Anatolian Plateau erupted and created wondrous landscape of Cappadoc | 25 October | scene 4
+c007 | real | Love Valley Cappadocia Turkey-DSCF0387.jpg | Love Valley Cappadocia Turkey | 2009-09-07 | scene 4
+c008 | real | Kahramanmaraş Hittite relief 033.jpg | Scan from a slide, in the museum as it was in the 1990's. | 2018-08-18 | scene 5
+c009 | real | History of Egypt, Chaldea, Syria, Babylonia and Assyria (1903) (14763169222).jpg | Identifier: cu31924091767503 (find matches) Title: History of Egypt, Chaldea, Syria, Babylonia and Assyria Year: 1903 (1 | 1903 | scene 5
+c010 | real | Rolling stone door Derinkuyu.jpg | Closing rolling stone door in the Derinkuyu Underground City - circa: 1178–1243) in Kayseri - Central Anatolia, Turkey. | 2014-04-22 | scene 8
+c011 | real | Üzümlü Kilise-Derinkuyu.jpg | Aziz Theodoros Trion Church near of the Derinkuyu Underground City | 2021-06-20 | scene 11
+c012 | real | Turkey.Göreme019.jpg | Göreme valley open air museum; Cappadocia, Turkey | 2007-04-24 | scene 12
+c013 | real | Dawkins, Bosanquet, Myres Palaikastro 1903.jpg | The archaeologists (from left) Richard M. Dawkins, R. C. Bosanquet, and ?John L. Myres, at Palaikastro in Crete, 1903 | 1903 | scene 13
+c014 | real | Greek and Armenian refugee children near Athens, 1923.jpg |  | scene 14
+c015 | real | Kaymakli underground city 9003 Nevit Enhancer.jpg | Kaymakli Underground City in Cappadocia, Turkey. Christians fled the enemies and hid in this underground cities. | 2014-02-04 | scene 15
+c016 | real | Horses at the ancient city of Goreme.jpg | Göreme National Park and the Rock Sites of Cappadocia Göreme is a town in the Cappadocia region of central Turkey. Just  | 2018-08-23 | scene 15
+c017 | real | Cappadocia (8273660945).jpg | a scenario from the top of a hill at dusk | 2011-08-29 | scene 16
+c018 | real | Derinkuyu Underground City 9831 Nevit.jpg | Derinkuyu Underground City in Cappadocia, Turkey. Christians fled the enemies and hid in this underground cities. | 2014-02-06 | scene 1
+c019 | real | Ancient classroom.jpg | In this photo on the 5th underground floor, this room is theorized to be an ancient classroom. The ceiling has been reno | 2024-07-23 | scene 1
+c020 | real | Derinkuyu door.jpg | Rolling stone door in the underground town of Derinkuyu, Cappadocia, Turkey | 2012-08-07 | scene 2
+c021 | real | Cappadocia Chimneys Wikimedia Commons.jpg | Fairy Chimneys rock formation, nearby Gorëme, in Cappadocia, central Turkey. | 2010-06-16 | scene 4
+c022 | real | Göreme cappadocia.jpg | For millions of years, the volcanoes of the Central Anatolian Plateau erupted and created wondrous landscape of Cappadoc | 26 October | scene 4
+c023 | real | Bust of Xenophon.jpg | Marble bust of Xenophon of Athens (l. 430 to c. 354 BCE), dated to 120 CE.Bibliotheca Alexandrina | 2020-02-15 | scene 5
+c024 | real | Kahramanmaraş Hittite relief 034.jpg | Scan from a slide, in the museum as it was in the 1990's. | 2018-08-18 | scene 5
+c025 | real | Roling door in Derinkuyu.JPG | Porta rolante em Derinkuyu | 2011-09-18 | scene 8
+c026 | real | The seizure of Edessa in Syria by the Byzantine army and the Arabic counterattac |  | scene 12
+c027 | real | CAPPADOCIA Göreme National Park and the Rock Sites. World Heritage List. Pasabag | This is Paşabağ which is known in English as the Valley of the Monks. Paşabağ means "Pasha’s Vineyard", a name it receiv | 2017-09-30 | scene 12
+c028 | real | Goreme Open Air Museum (163972393).jpeg | 500px provided description: The Goreme Open-Air Museum resembles a vast monastic complex composed of scores of refectory | 8 May 2015 | scene 12
+c029 | real | Dawkins Palaikastro 1903.jpg | Richard M. Dawkins at Palaikastro, cropped from a group photograph with Robert Carr Bosanquet and another, perhaps J. L. | 1903 | scene 13
+c030 | real | Cappadocia March 2006.jpg | Town of Ortahisar in Cappadocia. Cappadocia, a region in central Turkey, is known for its Göreme National Park, which wa | March 2006 | scene 4
+c031 | real | Greek and Armenian refugee children outside barracks near Athens, 1923.jpg |  | scene 14
+c032 | real | Derinkuyu 04 1992 Vandalismus an Kirchenfresken.jpg | It is not uncommon for the destruction of valuable cultural relics to occur through human activities, such as desolation | 1992-04 | scene 14
+c033 | real | Kaymaklı Underground City 11.jpg | Kaymaklı Yeraltı Şehri | 2026-11-29 | scene 15
+c034 | real | Cappadocia (8082261795).jpg | some hills and balloons at dusk | 2011-08-28 | scene 16
+c035 | real | Derinkuyu Underground City 9831 Nevit Enhancer.jpg | Ventilation well in Derinkuyu Underground City in Cappadocia, Turkey. Christians fled the enemies and hid in this underg | 2014-02-06 | scene 1
+c036 | real | CAPPADOCIA Göreme National Park and the Rock Sites. World Heritage List. Turkey. | Hot Air Ballooning Cappadocia: A must do in Cappadocia is take a balloon ride in order to see the sights from a vantage  | 2017-09-30 | scene 1
+c037 | real | Derinkuyu staircase.jpg | Staircase in the underground town of Derinkuyu, Cappadocia, Turkey | 2012-08-07 | scene 2
+c038 | real | 00 0430 Kappadokien - Tuffturm.jpg | Tuff tower that has been hollowed out for residential use. Seen in Cappadocia near the place Geröme (Turkey). The tufa t | 2007-07-22 | scene 4
+c039 | real | Valley of Love in Cappadocia.jpg | A view from the Valley of Love in Cappadocia, Turkey. | 2023-04-19 | scene 4
+c040 | real | Kahramanmaraş Hittite relief 032.jpg | Scan from a slide, in the museum as it was in the 1990's. | 2018-08-18 | scene 5
+c041 | real | Saint Theodore Church Derinkuyu Front Entrance.jpg | Turkey is a melting pot of many cultures and religions and bridge between continents. With more Greek ruins than Greece, | 2008-06-23 | scene 14
+c042 | real | Churches of Göreme.jpg | Göreme is a district of the Nevşehir Province in Turkey. After the eruption of Mount Erciyes about 2,000 years ago, ash  | 2015-03-18 | scene 14
+c043 | real | Kaymaklı Underground City large room.JPG | A large room in the Kaymaklı Underground City | 2015-05-25 | scene 15
+c044 | real | Cappadocia Evening (40760776).jpeg | 500px provided description: One of the many unique cave houses in Cappadocia, Turkey. [#turkey ,#dusk ,#cappadocia ,#kap | 20 June 20 | scene 16
+c045 | real | Derinkuyu Underground City.JPG | A typical view from inside the underground city in Derinkuyu, one of the largest underground complexes in Cappadocia. Th | 2009-08-01 | scene 1
+c046 | real | CAPPADOCIA Göreme National Park and the Rock Sites. World Heritage List. The Fai | THE FAIRY CHIMNEYS In the days before tourism local people called the strange rock cones that surrounded them kales, or  | 2017-09-29 | scene 1
+c047 | real | Cappadocia Fairy Chimneys.jpg | Cappadocia Fairy Chimneys | 2017-04-09 | scene 4
+c048 | real | Göreme Valley in Cappadocia edit1.jpg | Göreme Valley in w:Cappadocia.Cappadocia, a region in central Turkey, is known for its Göreme National Park, which was a | 2006-03 | scene 4
+c049 | real | A View from the Valley of Love, Cappadocia.jpg | A view from the Valley of Love in Cappadocia, Turkey. | 2023-04-19 | scene 4
+c050 | real | GBM Römerschatz - Rossstirn 3.jpg | Straubing ( Lower Bavaria ). Gäubodenmuseum: Roman treasure of Straubing - Shaffron ( 2nd/3rd century AD ) showing the e | 2014-04-15 | scene 5
+c051 | real | Museum of Anatolian Civilizations Hittite Large relief pithos from Boğazköy in 2 | A large relief pithos from Hatuşaş/Boğazköy. Hittite, 17th – 16 century BC. | 2011-09-18 | scene 5
+c052 | real | Saracens of Crete defeat the Byzantine army.png | The Saracens of Crete defeat a Byzantine reconquest attempt in 949 and drive the Byzantine army back to its ships | 2012-07-19 | scene 12
+c053 | real | Sikinos, church of the Episkopi ('Temple of Apollo Pythios') in 1907 (BSA 11, 19 | Facade of the church of the Episkopi, Sikinos, in 1907. The church is built into an ancient structure, traditionally ide | 1907date Q | scene 13
+c054 | real | Kaymaklı Underground City 01.jpg | Kaymaklı Yeraltı Şehri | 2026-11-29 | scene 15
+c055 | real | Goreme dusk.jpg | Dusk at Goreme, Cappadocia | 2014-04-16 | scene 16
+c056 | real | Derinkuyu underground city 70.jpg | Derinkuyu yeraltı şehri | 2026-11-29 | scene 1
+c057 | real | Cappadocia Love Fairy Chimneys.jpg | Cappadocia Love Fairy Chimneys | 2017-04-08 | scene 4
+c058 | real | View of Cappadocia edit.jpg | Cappadocia, a region in central Turkey, is known for its Göreme National Park, which was added to the UNESCO World Herit | 2006-03 | scene 4
+c059 | real | Museum of Anatolian Civilizations Hittite Large relief pithos from Boğazköy in 2 | A large relief pithos from Hatuşaş/Boğazköy. Hittite, 17th – 16 century BC. | 2012-09-08 | scene 5
+c060 | real | Arab captives are brought before Emperor Romanos III.png | Arab captives, taken after the victory of Nikephoros Karantenos over an Arab fleet, are brought before Emperor Romanos I | 2013-08-07 | scene 12
+c061 | real | Plan of the Sanctuary of Artemis Orthia in Sparta (1910).jpg | Plan of the sanctuary of Artemis Orthia in Sparta, after the excavations conducted by the British School in Athens from  | circa 1910 | scene 13
+c062 | real | Kaymaklı Underground City 13.jpg | Kaymaklı Yeraltı Şehri | 2026-11-29 | scene 15
+c063 | real | Derinkuyu underground city 67.jpg | Derinkuyu yeraltı şehri | 2026-11-29 | scene 1
+c064 | real | CAPPADOCIA.jpg | CAPPADOCIA fairy chimneys It was formed 60 million years ago. | 2021-06-10 | scene 4
+c065 | real | Hot Air Ballon over Cappadocia 2006.jpg | w:Hot air balloon over Cappadocia.w:Cappadocia, a region in central w:Turkey, is known for its Göreme National Park, whi | 2006-03 | scene 4
+c066 | real | Love Valley Cappadocia (24885453).jpeg | 500px provided description: Love Valley Cappadocia [#sunshine ,#cave ,#cappadocia ,#poeple ,#ballon ,#kapadokya] | 4 January  | scene 4
+c067 | real | ML - Brustplatte Minerva.jpg | Enns ( Upper Austria ). Museum Lauriacum: Part of a double breastplate of scale armour ( 3rd century AD ) showing the go | 2012-09-30 | scene 5
+c068 | real | Museum of Anatolian Civilizations Hittite Large relief pithos from Boğazköy in 2 | A large relief pithos from Hatuşaş/Boğazköy. Hittite, 17th – 16 century BC. | 2012-09-08 | scene 5
+c069 | real | Derinkuyu Underground City 9851 Nevit.jpg | Derinkuyu Underground City in Cappadocia, Turkey. Christians fled the enemies and hid in this underground cities. | 2014-02-06 | scene 8
+c070 | real | Madrid Skylitzes f144v - Arab ambassadors shown Hagia Sophia's liturgical vessel | Arab ambassadors to the the Byzantine court of Leo VI at Constantinople are shown the liturgical vessels of Hagia Sophia | 12th centu | scene 12
+c071 | real | Sikinos, plan of the church of the Episkopi ('Temple of Apollo Pythios') in 1907 | Plan of the church of the Episkopi, Sikinos, in 1907. The church is built into an ancient structure, traditionally ident | 1907date Q | scene 13
+c072 | real | Kaymaklı Underground City 03.jpg | Kaymaklı Yeraltı Şehri | 2026-11-29 | scene 15
+c073 | real | Derinkuyu, Underground City 98.jpg | Derinkuyu Yeraltı Şehri | 2026-11-29 | scene 1
+c074 | real | Cappadocia Turkey 2.jpg |  | scene 4
+c075 | real | 00 0815 Kappadokien, Türkei.jpg | Tufa rocks in Cappadocia, a landscape in Central Anatolia in Turkey. The region is known for its huge volcanic tuff depo | 2006-07-04 | scene 4
+c076 | real | Love Valley from hot air balloon.jpg | Love Valley from hot air balloon | 2019-05-27 | scene 4
+c077 | real | Pergamon-Museum - Bronzekopf.jpg | Pergamon Museum ( Berlin ). Exhibition "Roads of Arabia": Head of a man ( 1st century BC ), cast bronze, H. 40 cm, from  | 2012-04-05 | scene 5
+c078 | real | Museum of Anatolian Civilizations Hittite Large relief pithos from Boğazköy in 2 | A large relief pithos from Hatuşaş/Boğazköy. Hittite, 17th – 16 century BC. | 2011-09-18 | scene 5
+c079 | real | Derinkuyu Underground City 9815 Nevit.jpg | Derinkuyu Underground City in Cappadocia, Turkey. Christians fled the enemies and hid in this underground cities. | 2014-02-06 | scene 8
+c080 | real | Fighting between Byzantines and Arabs Chronikon of Ioannis Skylitzes, end of 13t | Clash between Byzantines and Arabs at the Battle of Lalakaon (863) and defeat of Amer, the emir of Malatya | 13th centu | scene 12
+c081 | real | BSA Archaeologists at Sparta 1908.jpg | British archaeologists at Sparta, 1908: Standing, from viewer's left: J. Farrell, A. M. Woodward, Guy Dickins, John Perc | 1908 | scene 13
+c082 | real | Kaymaklı Underground City 15.jpg | Kaymaklı Yeraltı Şehri | 2026-11-29 | scene 15
+c083 | real | Derinkuyu, Underground City 50.jpg | Derinkuyu Yeraltı Şehri | 2026-11-29 | scene 1
+c084 | real | Love Valley in Cappadocia (4).JPG | Vale do Amor, em Goreme, na Capadócia | 2011-09-18 | scene 4
+c085 | real | Karlsbad - Kaiserbad 4 Büste.jpg | This is a photo of a cultural monument of the Czech Republic,number: | 2019-04-05 | scene 5
+c086 | real | Museum of Anatolian Civilizations Hittite Large relief pithos from Boğazköy in 2 | A large relief pithos from Hatuşaş/Boğazköy. Hittite, 17th – 16 century BC. | 2011-09-18 | scene 5
+c087 | real | Derinkuyu Underground City 9815 Nevit Enhancer.jpg | Derinkuyu Underground City in Cappadocia, Turkey. Christians fled the enemies and hid in this underground cities. | 2014-02-06 | scene 8
+c088 | real | Kaymaklı Underground City 07.jpg | Kaymaklı Yeraltı Şehri | 2026-11-29 | scene 15
+c089 | real | Derinkuyu, Underground City 57.jpg | Derinkuyu Yeraltı Şehri | 2026-11-29 | scene 1
+c090 | real | Fairy Chimneys of Cappadocia 9.jpg | Fairy Chimneys of Cappadocia | 2011-03-12 | scene 4
+c091 | real | Cappadocia in Turkey 1.jpg | Cappadocia, a region in central Turkey, is known for its Göreme National Park, which was added to the UNESCO World Herit | 2006-03 | scene 4
+c092 | real | Love Valley in Cappadocia (3).JPG | Vale do Amor, em Goreme, na Capadócia | 2011-09-18 | scene 4
+c093 | real | Schwerin Schloss - Bibliothek 3 Goethe.jpg | Schwerin Castle ( Mecklenburg ). Library ( 19th century ) - Bust of Goethe. | 2014-07-19 | scene 5
+c094 | real | Museum of Anatolian Civilizations Hittite Large relief pithos from Boğazköy in 2 | A large relief pithos from Hatuşaş/Boğazköy. Hittite, 17th – 16 century BC. | 2014-09-03 | scene 5
+c095 | real | Derinkuyu Underground City 9817 Nevit Enhancer.jpg | Derinkuyu Underground City in Cappadocia, Turkey. Christians fled the enemies and hid in this underground cities. | 2014-02-06 | scene 8
+c096 | real | A Byzantine eunuch attacks the Arabs.jpg | A Byzantine eunuch attacks the Arabs | 2012-08-29 | scene 12
+c097 | real | A circular door at Kaymakli Underground City.jpg | A circular door at Kaymakli Underground City | 2011-03-13 | scene 15
+c098 | real | Derinkuyu, Underground City 29.jpg | Derinkuyu Yeraltı Şehri | 2026-11-29 | scene 1
+c099 | real | Fairy Chimneys of Cappadocia.jpg | Fairy Chimneys of Cappadocia | 2011-03-12 | scene 4
+c100 | real | Basalt tuff 3.JPG | basalt tuff | 2012-10-12 | scene 4
+c101 | real | Love Valley in Cappadocia (2).JPG | Vale do Amor, em Goreme, na Capadócia | 2011-09-18 | scene 4
+c102 | real | Périgueux Vesunna Museum - Iuno.jpg | Périgueux ( Dordogne ). Vesunna-Museum: Bust of godess Iuno from Périgueux. | 2017-07-22 | scene 5
+c103 | real | Museum of Anatolian Civilizations Hittite Large relief pithos from Boğazköy in 2 | A large relief pithos from Hatuşaş/Boğazköy. Hittite, 17th – 16 century BC. | 2012-09-08 | scene 5
+c104 | real | Derinkuyu Underground City 9913 Nevit.jpg | Derinkuyu Underground City in Cappadocia, Turkey. Christians fled the enemies and hid in this underground cities. | 2014-02-06 | scene 8
+c105 | real | Melitene by the Byzantines in 934 from the Chronicle of John Skylitzes.jpg | The fall of Melitene to the forces of the Byzantine general John Kourkouas in 934, from the Madrid Skylitzes manuscript. | 12th/13th  | scene 12
+c106 | real | Cappadocian Greek folk costume Estia 1.jpg | Female Cappadocian Greek folk costume displayed at the Estia Neas Smyrnis Museum. | 2024-01-02 | scene 13
+c107 | real | Kaymaklı Underground City 05.jpg | Kaymaklı Yeraltı Şehri | 2026-11-29 | scene 15
+c108 | real | Derinkuyu, Underground City 51.jpg | Derinkuyu Yeraltı Şehri | 2026-11-29 | scene 1
+c109 | real | Cappadocia Goreme hike red valley fairy chimneys 2.jpg | Cappadocia Goreme hike red valley fairy chimneys 32 | 2024-06-04 | scene 4
+c110 | real | Love Valley in Cappadocia (1).JPG | Vale do Amor, em Goreme, na Capadócia | 2011-09-18 | scene 4
+c111 | real | Gáldar - Büste Quesada.jpg | Gáldar ( Gran Canaria ). Bust of Esteban Ruiz de Quesada ( 1698-1771 ). | 2016-12-29 | scene 5
+c112 | real | Museum of Anatolian Civilizations Hittite Large relief pithos from Boğazköy in 2 | A large relief pithos from Hatuşaş/Boğazköy. Hittite, 17th – 16 century BC. | 2011-09-18 | scene 5
+c113 | real | Derinkuyu Underground City 9817 Nevit.jpg | Derinkuyu Underground City in Cappadocia, Turkey. Christians fled the enemies and hid in this underground cities. | 2014-02-06 | scene 8
+c114 | real | Byzantines driving the Arabs to flight.jpg | Byzantine cavalry driving the Arabs to flight, from the Madrid Skylites, Fol. 54v | 13th centu | scene 12
+c115 | real | Cappadocian Greek folk costumes Estia 2.jpg | Two Cappadocian Greek folk costumes displayed at the Estia Neas Smyrnis Museum. | 2024-01-02 | scene 13
+c116 | real | Kaymaklı Underground City 09.jpg | Kaymaklı Yeraltı Şehri | 2026-11-29 | scene 15
+c117 | real | Derinkuyu, Underground City 88.jpg | Derinkuyu Yeraltı Şehri | 2026-11-29 | scene 1
+c118 | real | Chimneys At Cappadocia (58997526).jpeg | 500px provided description: Chimneys At Cappadocia [#Cappadocia ,#Turkey ,#Chimney] | 9 May 2009 | scene 4
+c119 | real | Cappadocia Love Valley Гереме Долина любви 2025 13.jpg | Cappadocia Love Valley Гереме Долина любви | 2025-08-10 | scene 4
+c120 | real | Weitra - Auhofgasse 125 4.jpg | Weitra ( Lower Austria ). Auhofgasse 125: Baroque revival pharmacy ( 1900s ) - female relief bust. | 2012-05-19 | scene 5
+c121 | real | Derinkuyu Underground City 9851 Nevit Enhancer.jpg | Derinkuyu Underground City in Cappadocia, Turkey. Christians fled the enemies and hid in this underground cities. | 2014-02-06 | scene 8
+c122 | real | Skylitzes Simeon sending envoys to the Fatimids.jpg | Simeon I of Bulgaria sending envoys to the Fatimid Caliph Ubayd Allah al-Mahdi. Madrid Skylitzes | Original - | scene 12
+c123 | real | Cappadocian Greek Female Folk Costumes Benaki.jpg | Various Cappadocian Greek female folk costumes mainly from the area of Niğde including festive and bridal costumes. Temp | 2023-02-03 | scene 13
+c124 | real | Adana Ulu Camii 1909.jpg | Highly ornamented the minaret has black and white stone bands, and geometric motives, higher up muqarnas support a platf | 2006-09-15 | scene 13
+c125 | real | Water trickling through the rocks at Kaymakli Underground City 2.jpg | Water trickling through the rocks at Kaymakli Underground City | 2011-03-13 | scene 15
+c126 | real | Derinkuyu, Underground City 96.jpg | Derinkuyu Yeraltı Şehri | 2026-11-29 | scene 1
+c127 | real | Cappadocia Goreme red valley fairy chimneys badlands tele9.jpg | Cappadocia Goreme red valley fairy chimneys badlands tele9 | 2024-06-07 | scene 4
+c128 | real | Cappadocia in Turkey.jpg | Cappadocia, a region in central Turkey, is known for its Göreme National Park, which was added to the UNESCO World Herit | 2006-03 | scene 4
+c129 | real | Cappadocia Love Valley Гереме Долина любви 2025 08.jpg | Cappadocia Love Valley Гереме Долина любви | 2025-08-10 | scene 4
+c130 | real | HittiteBasRelief2Detail AnkaraMuseumAnatolianCivilization.JPG | Hittite bas relief in Ankara's Museum of Anatolian Civilization. | Taken on 3 | scene 5
+c131 | real | Derinkuyu Underground City 9913 Nevit Enhancer.jpg | Derinkuyu Underground City in Cappadocia, Turkey. Christians fled the enemies and hid in this underground cities. | 2014-02-06 | scene 8
+c132 | real | Water trickling through the rocks at Kaymakli Underground City.jpg | Water trickling through the rocks at Kaymakli Underground City | 2011-03-13 | scene 15
+c133 | real | Derinkuyu underground city 86.jpg | Derinkuyu yeraltı şehri | 2026-11-29 | scene 1
+c134 | real | Cappadocia Goreme hike red valley fairy chimneys badlands.jpg | Cappadocia Goreme hike red valley fairy chimneys badlands green | 2024-06-04 | scene 4
+c135 | real | Cappadocia Love Valley Гереме Долина любви 2025 06.jpg | Cappadocia Love Valley Гереме Долина любви | 2025-08-10 | scene 4
+c136 | real | KM - Büste Krahuletz.jpg | Eggenburg ( Lower Austria ). Krahuletz-Museum: Bust of Johann Krahuletz ( 1848-1928 ), Austrian geologist and archaeolog | 2014-08-11 | scene 5
+c137 | real | Relief of the Twelve Underworld Gods Chamber B Yazilikaya Hattusa.jpg | A rock-cut relief from Chamber B of the Hittite rock sanctuary at Yazılıkaya, located near the empire's ancient capital  | 2010-01-05 | scene 5
+c138 | real | The Arabs drive the Byzantines to flight at Azazion.jpg | The Arabs drive the Byzantines to flight at Azazion | 2012-08-29 | scene 12
+c139 | real | Kapadokyalı Yunanlılar Rumlar Cappadocia Greeks.JPG | Composite image of twelve notable Cappadocian Greeks: (top row) Elia Kazan, Vasileios Stefanidis, Pantelis Georgiadis, E | 2012-07-23 | scene 13
+c140 | real | 1909 Events Collage V 1.0.jpg | Clockwise: 1909 Monterrey hurricane Second Melillan campaign Louis Blériot / Louis Blériot's flight over the English Cha | 2023-12-08 | scene 13
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 49s)
+  0.50  A man is renovating his house in a small town in central Turkey.
+  4.90  It is nineteen sixty three.
+  7.14  He knocks through a basement wall and instead of earth, there is a room.
+  12.18  He does not know this room.
+  14.13  Behind it, there is a passage, and the passage goes down.
+  18.66  It leads to stables, kitchens, wine cellars,
+  22.58  chapels, and stone doors that close from the inside.
+  26.74  The bottom is about two hundred eighty feet,
+  29.70  or eighty five meters, below the street.
+  33.06  An entire city had been lying under the town,
+  36.66  and it had been empty for only forty years.
+  39.70  So how does a place that could hide thousands of people get forgotten?
+  45.30  To answer that, we have to go down.
+SCENE 02 (chapter card: THE BASEMENT) (length 47.7s)
+  0.59  Depth zero.
+  2.26  The town is called Derinkuyu, which means deep well.
+  6.54  It sits on a high plain in Cappadocia,
+  9.69  about four thousand three hundred seventy feet above sea level.
+  13.93  There is a second version of the discovery,
+  16.64  told to a BBC writer by a local guide.
+  19.98  In that one, the man kept losing his chickens.
+  23.91  They walked into a small gap that had opened during the work on his house,
+  28.55  and they never came back.
+  30.39  He dug after them, and found a dark tunnel.
+  33.87  Nobody can prove the chickens, and the man himself is not named.
+  38.54  But the two stories agree on the year, and on the most important part,
+  43.34  the way in was inside an ordinary home.
+SCENE 03 (length 48.3s)
+  0.49  And it was not the only one.
+  2.60  More than six hundred entrances to the underground city have since been found,
+  8.41  many of them hidden inside or beneath private houses.
+  12.39  Think about what that means on the surface.
+  15.28  You could walk down a street here and see walls, yards, and doors, and nothing else.
+  21.75  But a family could go down to its own cellar, move something aside,
+  26.31  and disappear.
+  27.74  The entrance was not a gate that an army could find and guard.
+  32.06  It was scattered through the whole town.
+  34.77  As we go down now, keep one number in mind.
+  38.69  The deepest point is about two hundred eighty feet.
+  42.44  That is roughly as far down as a twenty five story building goes up.
+SCENE 04 (chapter card: SOFT ROCK) (length 49.5s)
+  0.48  A few feet down, you touch the reason this place exists.
+  4.89  The walls are tough,
+  6.41  a rock made of volcanic ash that was pressed together over time.
+  11.45  The same material makes the famous stone cones of Cappadocia,
+  15.91  the ones people photograph from balloons.
+  18.80  It is dry,
+  20.07  and it is soft enough to work with simple tools,
+  23.35  like picks and shovels.
+  25.43  The older Greek name of the town, Malakopea,
+  28.94  may come from the word for soft.
+  31.42  According to Andrea De Giorgi,
+  33.90  a professor of classical studies at Florida State University,
+  38.13  the landscape itself invites digging.
+  41.17  And that explains how one family could make one room.
+  45.40  It does not explain who decided to keep going.
+SCENE 05 (length 54.5s)
+  0.58  Here the experts do not fully agree.
+  4.18  One idea points to the Hittites,
+  6.58  who may have cut the first levels around twelve hundred BC while under attack.
+  12.17  Hittite objects have been found inside.
+  15.21  Many accounts give the main credit to the Phrygians,
+  18.49  skilled rock carvers who lived here some centuries later.
+  22.49  Then there is a witness.
+  24.98  Around three seventy BC,
+  27.28  the Greek writer Xenophon described people in Anatolia,
+  31.20  living in houses dug under the ground, with their families,
+  35.12  their animals, and their stored food.
+  37.98  He does not name Derinkuyu, but his description sounds very much like the
+  42.48  first floors we are walking through now,
+  44.95  and those floors have been dated to about that early period.
+  49.01  After that, almost everyone who came later dug deeper.
+SCENE 06 (chapter card: THE STABLES) (length 44.6s)
+  0.48  The first level smells different in your imagination because this
+  4.54  is where the animals lived.
+  6.73  The stables were placed close to the surface,
+  9.76  and that was not laziness.
+  11.71  Cattle produce heat, smell, and gases.
+  15.52  Near the top, the bad air had a shorter way out,
+  19.43  and in winter,
+  20.63  the warm bodies worked like a layer of insulation for the people below.
+  25.44  This small decision tells you something about the whole city.
+  29.58  It was not a cave that people ran into and hoped for the best.
+  34.11  Somebody thought about a cow
+  36.29  and where it should stand and what would happen to the air.
+  40.20  People expected to stay, and they planned for it.
+SCENE 07 (length 51.3s)
+  0.49  On the second floor, the ceiling suddenly rises.
+  4.10  There is a wide room with a rounded, barrel-shaped vault.
+  8.50  Something the other underground cities of the region do not have.
+  12.57  It has been reported that this was a religious school,
+  16.17  with smaller rooms next to it for study.
+  19.14  Around it and below it is everything a town needs.
+  23.37  There are storerooms and dining rooms.
+  26.15  There are kitchens with clay ovens called tandoors,
+  29.53  a type still used in the villages above.
+  32.57  There are presses for oil and wine, and tall jars to keep it in. It
+  37.46  is thought that people here were prepared to stay underground for months at a time.
+  42.63  Not in comfort.
+  44.24  The local guide says they lived by torchlight and used sealed clay jars
+  49.28  as toilets.
+SCENE 08 (chapter card: THE STONE DOORS) (length 47s)
+  0.71  Then the passage gets narrow and on
+  3.38  one side there is a stone shaped like a giant coin.
+  7.45  It stands on its edge in a slot in the wall.
+  10.86  It weighs about half a ton.
+  13.21  Push it and it rolls across the tunnel and closes it completely.
+  18.25  It could only be moved from the inside.
+  21.20  And in the middle of some of these doors there is a small round hole.
+  25.84  Through it
+  26.86  the people inside could push a spear at whoever was standing on the other side.
+  32.69  Every floor could be closed off separately.
+  35.67  So an attacker who won one level had not won the city.
+  39.75  In front of him there was another stone and behind it another floor going down.
+SCENE 09 (length 49.6s)
+  0.49  Look at how you would have to walk here.
+  2.98  The connecting corridors are low and tight.
+  5.94  You bend your back.
+  7.46  You go one behind the other.
+  9.62  For visitors today it is uncomfortable and some feel the walls closing in.
+  15.14  For a soldier with a shield in the dark it would have been far worse.
+  20.09  He could not swing a weapon.
+  21.94  He could not walk next to a friend.
+  24.37  The people who lived here knew every turn and he did not.
+  29.45  The design even allowed the defenders to move around inside and strike
+  34.33  back if one part was broken into.
+  37.45  On the ceilings you can still see black soot from centuries
+  41.86  of torches carried by people walking exactly like this,
+  46.25  bent forward, one at a time.
+SCENE 10 (chapter card: THE WELL) (length 48.1s)
+  0.49  But a closed city has two enemies that do not need a sword,
+  4.82  bad air and thirst.
+  7.30  This may be the most impressive part of Derinkuyu.
+  10.85  More than fifty ventilation shafts bring air to the rooms.
+  15.22  The main central shaft, about ten feet by nine, passes
+  19.54  several levels and the openings of two different levels never face each other,
+  24.58  a layout that looks deliberately planned to keep air moving.
+  28.67  Another shaft goes down about one hundred eighty feet, or fifty five meters.
+  34.50  This one was a well.
+  36.10  It gave water to the town above and to the people in hiding,
+  40.50  and it could be cut off from below.
+  42.72  If the surface belonged to an enemy, the water still belonged to them.
+SCENE 11 (length 53.3s)
+  0.59  Depth about two hundred eighty feet
+  4.11  from between the third and fourth levels,
+  6.97  staircases lead down to a church cut into the rock,
+  11.21  and here we meet a strange problem:
+  14.39  nobody seems to agree on how many floors there are.
+  18.55  One source describes the church as being on the lowest level, the fifth;
+  24.17  another says there are at least eight levels.
+  27.81  The BBC reports eighteen.
+  30.51  Part of the reason may be that floors carved by hand over many centuries
+  35.82  do not sit neatly on top of each other like floors in an apartment building.
+  40.93  The depth is easier to agree on.
+  43.60  Stand here and there are eighty five meters of rock, stables,
+  48.44  kitchens, and stone doors between you and the sky.
+SCENE 12 (chapter card: THE REFUGEES) (length 50.6s)
+  0.47  So who needed this above all the Christian villagers of the
+  4.92  Byzantine Empire between about seven eighty and eleven eighty?
+  9.61  This region was a frontier in the long wars between the Byzantines
+  14.00  and Arab armies.
+  15.68  Raiders came and the villagers went down.
+  19.04  It was in these centuries that the city was greatly enlarged.
+  23.59  It is often said
+  24.87  that it could hold twenty thousand people with their animals and food.
+  29.59  Treat that number carefully.
+  31.82  It is an estimate of capacity, not a count,
+  35.10  and another account says only that it could have sheltered thousands.
+  39.73  They did not live here all the time.
+  42.13  In peaceful years they farmed and built houses above ground.
+  46.69  In dangerous years the city was waiting.
+SCENE 13 (length 48.8s)
+  0.48  What is surprising is how long this went on.
+  4.10  People used the underground cities during the Seljuk invasions of the eleventh
+  8.82  century and during Timurs campaigns in the fourteenth.
+  13.21  And this did not end in the Middle Ages.
+  15.95  Around nineteen ten, a Cambridge linguist
+  19.29  named Richard Dawkins was studying the Greek spoken in these villages.
+  23.93  He recorded something from the year before.
+  26.73  When news arrived of massacres in the city of Adana,
+  30.41  a large part of the population of a village called Axo went into its
+  34.97  underground rooms and for several nights did not dare to sleep above ground.
+  40.22  That was in nineteen o nine.
+  42.40  This was already the twentieth century.
+  45.08  And here, people still trusted the rock.
+SCENE 14 (length 53.1s)
+  0.49  In nineteen twenty three it ended, and not because the city failed.
+  5.62  After a war between Greece and Turkey,
+  8.26  the two countries agreed to a population exchange.
+  11.85  The Christian Greeks of Cappadocia,
+  14.25  whose families had known this place for many generations, had to leave for Greece.
+  19.37  They were the ones who used the tunnels and who carried the knowledge of them.
+  23.99  When they left, the knowledge left too.
+  27.52  The houses above had new lives.
+  30.16  The entrances were in cellars, behind walls, under floors.
+  35.49  Within forty years, the city had faded so completely from common
+  40.00  knowledge that one man renovating his house could be surprised by it.
+  45.47  That is how you forget a city.
+  47.75  You do not lose the place;
+  49.68  you lose the people who know the way in.
+SCENE 15 (chapter card: THE UNKNOWN) (length 51.4s)
+  0.58  Derinkuyu is not alone.
+  3.22  More than two hundred underground settlements with at least two levels have
+  8.19  been found in the area between the cities of Kayseri and Nevşehir.
+  13.61  One of them, Kaymaklı, is said to be connected to Derinkuyu
+  18.57  by a tunnel of about five miles or eight to nine kilometers.
+  23.66  In twenty fourteen, another underground city was found beneath Nevşehir,
+  29.35  and it was reported that it could be even larger.
+  32.81  So the map is still changing.
+  34.97  We do not know for certain who cut the first room.
+  38.00  We do not agree on the number of floors.
+  40.55  We do not know how many people were ever down here on the worst night,
+  44.74  and nobody can say how many cellars in this region still
+  48.48  have a wall that sounds hollow.
+SCENE 16 (length 25.4s)
+  0.49  Now go back up past the church and the well and the stone doors,
+  6.33  past the school, the wine, and the place where the animals stood.
+  11.12  The air gets warmer.
+  12.80  There is a doorway, and then daylight,
+  15.68  and then an ordinary street where people are walking home.
+  19.83  Nothing on the surface tells you what is under it.
+  22.85  That was always the point.
