@@ -82,10 +82,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T09:14:57.076Z",
+   "at": "2026-12-25T10:03:29.009Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-unmade--jodorowsky-s-dune/draft-preview.mp4",
+    "realPct": 60,
+    "aiPct": 36,
+    "warnings": 3,
+    "summary": "103 shots · 12.1 min · real 60% · AI 36% · graphics 4% (real ≥ 33% required)"
+   },
+   "seconds": 2910
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-25T10:03:29.010Z"
   },
   "delivery": {
    "status": "todo"
@@ -129,5 +141,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 103 shots · 12.1 min · real 60% · AI 36% · graphics 4% (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-25T08:55:38.332Z"
+ "updated": "2026-12-25T10:03:29.010Z"
 }

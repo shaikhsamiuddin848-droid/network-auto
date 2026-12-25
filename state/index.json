@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:55:29.752Z",
+ "updated": "2026-12-25T10:03:45.555Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -613,20 +613,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-25T10:03:29.010Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Jodorowsky's Dune: The Film That Existed Only as a Book",
-   "updated": "2026-12-25T08:55:38.332Z",
-   "preview": null,
+   "updated": "2026-12-25T10:03:29.010Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-unmade--jodorowsky-s-dune/draft-preview.mp4",
    "final": null
   },
   {
