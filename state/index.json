@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:51:49.485Z",
+ "updated": "2026-12-25T08:52:45.461Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2620,8 +2620,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -2632,13 +2632,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T08:29:41.503Z",
-   "stage": "factcheck",
+   "since": "2026-12-25T08:52:39.932Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-25T08:29:41.503Z",
+   "title": "Why the Mughal Empire Fell Apart",
+   "updated": "2026-12-25T08:52:39.932Z",
    "preview": null,
    "final": null
   },
