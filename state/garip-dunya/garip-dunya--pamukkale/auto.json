@@ -76,7 +76,7 @@
   },
   "plan": {
    "status": "waiting",
-   "at": "2026-12-25T17:13:23.757Z"
+   "at": "2026-12-25T17:19:56.789Z"
   },
   "draft": {
    "status": "todo"
@@ -121,5 +121,5 @@
    "note": "run on the PC (no Kaggle login in the cloud)"
   }
  ],
- "updated": "2026-12-25T17:13:23.757Z"
+ "updated": "2026-12-25T17:19:56.789Z"
 }
