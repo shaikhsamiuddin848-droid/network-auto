@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:19:28.736Z",
+ "updated": "2026-12-25T11:21:47.202Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1235,8 +1235,8 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
-    "voice": "todo",
+    "approve_script": "done",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -1246,13 +1246,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T23:58:53.143Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
-   "error": null,
+   "since": "2026-12-25T11:21:42.479Z",
+   "stage": "voice",
+   "stageStatus": "failed",
+   "who": "auto",
+   "error": "AI33_API_KEY is missing: add it on GitHub → network-auto → Settings → Secrets and variables → Actions → New repository secret (name AI33_API_KEY), then press Retry in Network HQ (or run `node projects/network-auto/cloud.mjs pc-voice` on the PC)",
    "title": "Pamukkale'nin Tepesindeki Cehennem Kapısı",
-   "updated": "2026-12-22T23:58:53.143Z",
+   "updated": "2026-12-25T11:21:42.479Z",
    "preview": null,
    "final": null
   },
