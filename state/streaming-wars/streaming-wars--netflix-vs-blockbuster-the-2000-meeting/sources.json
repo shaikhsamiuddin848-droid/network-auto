@@ -2,37 +2,43 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Netflix, Inc.",
-  "url": "https://en.wikipedia.org/wiki/Netflix,_Inc.",
-  "file": "wiki-en-1.txt"
+  "title": "Reed Hastings",
+  "url": "https://en.wikipedia.org/wiki/Reed_Hastings",
+  "file": "more-8.txt"
  },
  {
   "id": "S2",
-  "kind": "web",
-  "title": "Marvel TV shows to debut on Netflix",
-  "url": "https://www.bbc.co.uk/news/entertainment-arts-24864631",
-  "file": "web-2.md"
+  "kind": "wikipedia",
+  "title": "Marc Randolph",
+  "url": "https://en.wikipedia.org/wiki/Marc_Randolph",
+  "file": "more-9.txt"
  },
  {
   "id": "S3",
-  "kind": "web",
-  "title": "With Four New Adam Sandler Films, Netflix Takes Aim at Theaters",
-  "url": "https://www.nytimes.com/2014/10/02/business/media/with-four-new-adam-sandler-films-netflix-takes-aim-at-theaters.html",
-  "file": "web-3.md"
+  "kind": "wikipedia",
+  "title": "John Antioco",
+  "url": "https://en.wikipedia.org/wiki/John_Antioco",
+  "file": "more-14.txt"
  },
  {
   "id": "S4",
   "kind": "web",
-  "title": "Netflix Signs Shonda Rhimes in Counterpunch to ABC and Disney",
-  "url": "https://www.nytimes.com/2017/08/14/business/media/shonda-rhimes-netflix-deal.html",
-  "file": "web-4.md"
+  "title": "Long Before ‘Netflix and Chill,’ He Was the Netflix C.E.O.",
+  "url": "https://www.nytimes.com/2019/09/15/business/media/netflix-chief-executive-reed-hastings-marc-randolph.html",
+  "file": "web-5.md"
  },
  {
   "id": "S5",
   "kind": "web",
-  "title": "Long Before ‘Netflix and Chill,’ He Was the Netflix C.E.O.",
-  "url": "https://www.nytimes.com/2019/09/15/business/media/netflix-chief-executive-reed-hastings-marc-randolph.html",
-  "file": "web-5.md"
+  "title": "Blockbuster Could Have Bought Netflix for $50 Million, but the CEO ...",
+  "url": "https://www.inc.com/minda-zetlin/netflix-blockbuster-meeting-marc-randolph-reed-hastings-john-antioco.html",
+  "file": "more-15.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Inside Netflix's Crazy, Doomed Sales Pitch to Blockbuster",
+  "url": "https://www.vanityfair.com/news/2019/09/netflixs-crazy-doomed-meeting-with-blockbuster",
+  "file": "more-16.md"
  }
 ]

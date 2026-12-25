@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:07:20.420Z",
+ "updated": "2026-12-25T19:26:39.592Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2884,8 +2884,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -2896,13 +2896,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T18:59:09.028Z",
-   "stage": "factcheck",
+   "since": "2026-12-25T19:26:05.510Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-25T18:59:09.028Z",
+   "title": "The fifty million dollar mistake that killed Blockbuster",
+   "updated": "2026-12-25T19:26:25.028Z",
    "preview": null,
    "final": null
   },

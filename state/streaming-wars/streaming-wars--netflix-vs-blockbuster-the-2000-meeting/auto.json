@@ -17,18 +17,23 @@
    "status": "done",
    "error": null,
    "started": "2026-12-25T18:59:07.974Z",
-   "at": "2026-12-25T18:59:09.028Z",
+   "at": "2026-12-25T19:26:05.480Z",
    "result": {
     "byClaude": true
    },
-   "seconds": 0
+   "seconds": 0,
+   "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-25T18:59:09.028Z"
+   "status": "done",
+   "at": "2026-12-25T19:26:25.028Z",
+   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 1634 words · ⚠ 3 unconfirmed points, see the fact check",
+   "request": null,
+   "error": null
   },
   "approve_script": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-25T19:26:05.510Z"
   },
   "voice": {
    "status": "todo"
@@ -58,6 +63,52 @@
    "status": "todo"
   }
  },
- "log": [],
- "updated": "2026-12-25T18:59:09.028Z"
+ "log": [
+  {
+   "at": "2026-12-25T19:18:51.733Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-25T19:18:51.735Z",
+   "stage": "factcheck",
+   "note": "Claude: 1641 words, 12 scenes"
+  },
+  {
+   "at": "2026-12-25T19:19:09.257Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-25T19:19:09.259Z",
+   "stage": "factcheck",
+   "note": "Claude: 1637 words, 12 scenes"
+  },
+  {
+   "at": "2026-12-25T19:25:37.078Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-25T19:25:37.082Z",
+   "stage": "factcheck",
+   "note": "Claude: 1632 words, 12 scenes"
+  },
+  {
+   "at": "2026-12-25T19:26:05.480Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-25T19:26:05.490Z",
+   "stage": "factcheck",
+   "note": "Claude: 1634 words, 12 scenes"
+  },
+  {
+   "at": "2026-12-25T19:26:25.028Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 1634 words · ⚠ 3 unconfirmed points, see the fact check"
+  }
+ ],
+ "updated": "2026-12-25T19:26:25.028Z"
 }
