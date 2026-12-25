@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Diffuse sky radiation",
+  "url": "https://en.wikipedia.org/wiki/Diffuse_sky_radiation",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Sky blue",
+  "url": "https://en.wikipedia.org/wiki/Sky_blue",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Blue",
+  "url": "https://en.wikipedia.org/wiki/Blue",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Why is the sky blue?",
+  "url": "http://math.ucr.edu/home/baez/physics/General/BlueSky/blue_sky.html",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Blue Sky and Rayleigh Scattering",
+  "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/atmos/blusky.html",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Earth Observatory - NASA Science",
+  "url": "http://earthobservatory.nasa.gov/Newsroom/view.php?id=22098",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "The Sun Spot Archives - NASA Science",
+  "url": "https://blogs.nasa.gov/sunspot/2023/05/05/nasa-spacecraft-reveal-how-earths-tilt-causes-seasons-in-space-weather/",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Celeste color - #B2FFFF | Register of Color Names",
+  "url": "https://color-register.org/color/celeste",
+  "file": "web-8.md"
+ }
+]
