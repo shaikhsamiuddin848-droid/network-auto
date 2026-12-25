@@ -90,5 +90,15 @@
   "url": "",
   "at": "2026-12-25T05:45:43.833Z",
   "from": "network-hq"
+ },
+ {
+  "id": "c6bc391b-8cad-4f57-ad04-cdfa5f80eb7e",
+  "type": "approve",
+  "slug": "abyssal--the-challenger-deep",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-25T09:15:47.611Z",
+  "from": "network-hq"
  }
 ]
