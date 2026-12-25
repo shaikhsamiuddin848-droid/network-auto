@@ -342,8 +342,9 @@
    "slug": "under-ground--derinkuyu",
    "channel": "under-ground",
    "topic": "Derinkuyu",
-   "status": "active",
-   "added": "2026-12-22"
+   "status": "done",
+   "added": "2026-12-22",
+   "doneAt": "2026-12-25"
   },
   {
    "slug": "secretos-de-familia--the-will-that-left-the-house-to-the-maid",
