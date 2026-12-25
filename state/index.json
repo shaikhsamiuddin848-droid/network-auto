@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:51:05.747Z",
+ "updated": "2026-12-25T09:55:29.752Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -874,8 +874,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -883,13 +883,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-25T09:55:10.421Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "रूपकुंड: कंकालों वाली झील में कौन लोग थे?",
-   "updated": "2026-12-25T09:32:43.825Z",
+   "updated": "2026-12-25T09:55:10.421Z",
    "preview": null,
    "final": null
   },
