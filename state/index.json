@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:43:29.245Z",
+ "updated": "2026-12-25T08:43:35.005Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2686,8 +2686,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -2698,13 +2698,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T08:31:22.266Z",
-   "stage": "factcheck",
+   "since": "2026-12-25T08:43:29.343Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-25T08:31:22.266Z",
+   "title": "Why Concert Tickets Grow at Checkout",
+   "updated": "2026-12-25T08:43:29.343Z",
    "preview": null,
    "final": null
   },
