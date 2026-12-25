@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Akbar",
+  "url": "https://en.wikipedia.org/wiki/Akbar",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Army of the Mughal Empire",
+  "url": "https://en.wikipedia.org/wiki/Army_of_the_Mughal_Empire",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Shivaji",
+  "url": "https://en.wikipedia.org/wiki/Shivaji",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "War on Terror Partnership and Growing/Mounting/Increasing/Rising Militant Extremism in Pakistan",
+  "url": "http://pu.edu.pk/images/journal/indianStudies/PDF/12_v7_1_21.pdf",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Digital South Asia Library - Schwartzberg Atlas",
+  "url": "http://dsal.uchicago.edu/reference/schwartzberg/",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "AKBAR I",
+  "url": "https://www.iranicaonline.org/articles/akbar-i-mughal-india",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "harking back: The Empress and her two doomed pilgrim ships",
+  "url": "https://www.dawn.com/news/1617497/harking-back-the-empress-and-her-two-doomed-pilgrim-ships",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "OhioLINK ETD: De la Garza, Andrew",
+  "url": "http://rave.ohiolink.edu/etdc/view?acc_num=osu1210269616",
+  "file": "web-8.md"
+ }
+]
