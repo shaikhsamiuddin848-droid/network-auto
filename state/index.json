@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:34:23.551Z",
+ "updated": "2026-12-25T22:41:08.370Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2950,8 +2950,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -2962,13 +2962,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T22:28:11.145Z",
-   "stage": "factcheck",
+   "since": "2026-12-25T22:40:32.681Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-25T22:28:11.145Z",
+   "title": "The Climber Found Alive After Being Left for Dead on Everest",
+   "updated": "2026-12-25T22:41:02.452Z",
    "preview": null,
    "final": null
   },

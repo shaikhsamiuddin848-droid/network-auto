@@ -10,52 +10,22 @@
  {
   "id": "S2",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Lincoln Hall",
-  "url": "https://en.wikipedia.org/wiki/Lincoln_Hall",
-  "file": "wiki-en-2.txt"
+  "title": "Daniel Mazur",
+  "url": "https://en.wikipedia.org/wiki/Daniel_Mazur",
+  "file": "more-12.txt"
  },
  {
   "id": "S3",
-  "kind": "wikipedia",
-  "lang": "en",
-  "title": "2424 North Lincoln Avenue",
-  "url": "https://en.wikipedia.org/wiki/2424_North_Lincoln_Avenue",
-  "file": "wiki-en-3.txt"
+  "kind": "web",
+  "title": "Lincoln Hall, 56 - Rescued on Mount Everest - Obituary (Obit ...",
+  "url": "https://archive.nytimes.com/query.nytimes.com/gst/fullpage-9F07E6DA1F3DF935A15750C0A9649D8B63.html",
+  "file": "more-13.md"
  },
  {
   "id": "S4",
   "kind": "web",
-  "title": "BBC NEWS | World | Asia-Pacific",
-  "url": "http://news.bbc.co.uk/2/hi/asia-pacific/5019288.stm",
-  "file": "web-4.md"
- },
- {
-  "id": "S5",
-  "kind": "web",
-  "title": "VIAF",
-  "url": "https://viaf.org/viaf/30972742",
-  "file": "web-5.md"
- },
- {
-  "id": "S6",
-  "kind": "web",
-  "title": "Hall, Lincoln - KB-data - KB - KB, nationale bibliotheek",
-  "url": "http://data.bibliotheken.nl/id/thes/p073202533",
-  "file": "web-6.md"
- },
- {
-  "id": "S7",
-  "kind": "web",
-  "title": "Schubas Tavern || Lincoln Hall - Chicago, IL",
-  "url": "http://www.lh-st.com/",
-  "file": "web-7.md"
- },
- {
-  "id": "S8",
-  "kind": "web",
-  "title": "Info",
-  "url": "http://www.lh-st.com/Pages/About+LH",
-  "file": "web-8.md"
+  "title": "Climber left for dead rescued from Everest - The Guardian",
+  "url": "https://www.theguardian.com/world/2006/may/29/topstories3.mainsection",
+  "file": "more-14.md"
  }
 ]
