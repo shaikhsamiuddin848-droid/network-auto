@@ -49,10 +49,21 @@
    "seconds": 80
   },
   "photos": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T19:56:29.050Z",
+   "at": "2026-12-25T20:19:19.713Z",
+   "result": {
+    "photos": 140,
+    "searched": 42
+   },
+   "seconds": 1369
   },
   "renders": {
-   "status": "todo"
+   "status": "failed",
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "started": "2026-12-25T20:19:19.713Z",
+   "at": "2026-12-25T20:19:20.933Z"
   },
   "plan": {
    "status": "todo"
@@ -100,5 +111,5 @@
    "note": "approved by Claude with the user's permission (night of 2026-12-23)"
   }
  ],
- "updated": "2026-12-22T23:44:55.829Z"
+ "updated": "2026-12-25T20:19:20.933Z"
 }
