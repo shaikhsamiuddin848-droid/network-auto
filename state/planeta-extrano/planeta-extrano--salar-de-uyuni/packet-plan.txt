@@ -1,0 +1,421 @@
+You are the picture editor for the faceless YouTube channel PLANETA EXTRANO (Spanish, engine E1 Doc-VO). Video: "Salar de Uyuni: el mar de sal que calibra satélites".
+I am attaching 8 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "EXPEDITION": GPS title cards; route line; 'expedition day' chapters
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Spanish): card (COORDENADAS), dateline (RUTA).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Spanish):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: vulcan, partingofthewayspart1, perigrinegrandeur, lamentation.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Spanish that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Bolivian vizcacha.jpg | A vizcacha (Lagidium viscacia) in the Sur Lipez desert, Bolivia. This was taken in the same spot as Sur Lipez.jpg. | 2007-09-26 | scene 8
+c002 | real | Watching Sunset Salar de Uyuni Bolivia Luca Galuzzi 2006.jpg | Watching Sunset, Salar de Uyuni, Bolivia. When is covered with water the Salar de Uyuni reflects sun light. Here as it l | 2006-04-14 | scene 1
+c003 | real | Salar de Uyuni (Satellite picture).jpg | This massive salt lake in Bolivia is the largest on this planet. It is larger than some countries. (Salar de Uyuni) | 2018-06-30 | scene 1
+c004 | real | Hexagons, Salar de Uyuni, Bolivia (2086104060).jpg | The ridges form as the salt crystallises from the evaporating water following the rains each year. Salar de Uyuni (or Sa | 2007-08-18 | scene 1
+c005 | real | Salt Flat Uyuni.png | This is the entrance from Colchani, to the Bolivian Uyuni Salt Flats. | 2019-12-30 | scene 2
+c006 | real | Tourists and tour vehicles in Colchani.jpg | Tourists and tour vehicles in Colchani, Bolivia. | 30 Novembe | scene 2
+c007 | real | Bassins endoréiques de l'Altiplano.jpg | Carte des principaux bassins endoréiques des Andes centrales : bassin Titicaca-Poopó-Salar de Coipasa et bassin du salar | 2010-04-17 | scene 4
+c008 | real | Lithium mine at Bolivia´s Uyuni Salt Flat, on a CBERS4 MUX yesterday´s image.jpg | Lithium mine at Bolivia´s Uyuni Salt Flat, on a CBERS4 MUX yesterday´s image. That´s the highest and largest salt flat i | 2018-06-21 | scene 5
+c009 | real | Tunupa Volcano, Bolivia.jpg | Tunupa, a volcano in Bolivia. | 30 Novembe | scene 6
+c010 | real | Postcard, aymara, Bolivia.jpg | Postcard showing ethnic group aymara. Photo taken by J. N. Piérola in La Paz with surroundings. | 1930 | scene 6
+c011 | real | Isla Incahuasi Cactus Gigantes 10.jpg | Incahuasi Island Giant Cactus | 2020-07-31 | scene 7
+c012 | real | Isla Incahuasi, Salar de Uyuni, Bolivia.jpg | Salar de Uyuni | Taken on 2 | scene 7
+c013 | real | Isla del Pescado, Salar de Uyuni, Bolivia, 2016-02-04, DD 39.JPG | Giant cactus (Echinopsis atacamensis), Isla Incahuasi, Salt flat of Uyuni, Bolivia | 2016-02-04 | scene 8
+c014 | real | Sunset at Salar de Uyuni - 23421270294.jpg | Sunset at Salar de Uyuni | Taken on 1 | scene 9
+c015 | real | Sentinel-1 radar satellite ESA282276.png | Equipped with advanced radar technology, the Copernicus Sentinel-1 mission delivers continuous, all-weather, day-and-nig | 28 October | scene 10
+c016 | real | CryoSat model ESA384323.jpg | A new lifesize replica of ESA’sCryoSat ice mission has landed at Space Expo, the public visitor centre of ESA’s technica | 2017-09-27 | scene 10
+c017 | real | Global Views of ICESat-2 Data (SVS5616 - 04340).jpg | Rotating Earth visualization showing multiple ICESat-2 surface data layers together, including land elevation, ice sheet | 9 March 20 | scene 10
+c018 | real | 02-Train-Cemetery-Uyuni-nX-11.jpg | Train Cemetery, Uyuni | 2018-12-26 | scene 11
+c019 | real | CEMENTERIO DE TRENES UYUNI 2017.jpg | FCVA No.6 a Borsig Works 2-10-2 built in 1927. CEMENTERIO DE TRENES UYUNI 2017 | 2017-10-09 | scene 11
+c020 | real | Aniceto Arce. Unknown author. c. 1880s. Sucre.jpg | Portrait of Aniceto Arce, president of Bolivia from 1888 to 1892. | circa 1880 | scene 11
+c021 | real | La sal de la tierra.jpg | Salar de Uyuni Bolivia | 2017-05-23 | scene 12
+c022 | real | On and around Bolivias' Salar de Uyuni - a Salt Hotel at the foot of Volcan Tunu | on and around Bolivias' Salar de Uyuni...a Salt Hotel at the foot of Volcan Tunupa...our first night on the salt flats.. | 2015-11-16 | scene 12
+c023 | real | Luna Salada 8.jpg | Interior of the Hotel "Luna Salada" (Salt Moon), Uyuni, Antonio Quijarro, Potosí, Bolivia | 2008-11-12 | scene 12
+c024 | real | Salar de Uyuni - The jeeps sometimes break down.jpg | Salar de Uyuni | 1999-03-24 | scene 12
+c025 | real | A lithium extraction facility in Bolivia's Salar de Uyuni (iss074e0796207).jpg | iss074e0796207 (July 7, 2026) --- A lithium extraction facility in Bolivia's Salar de Uyuni, the world's largest salt fl | Taken on 7 | scene 13
+c026 | real | Lithium carbonate ER 300 mg.jpg | Lithium carbonate ER 300 mg | 2026-02-05 | scene 13
+c027 | real | James Flamingos MC.jpg | Phoenicoparrus jamesi, a group of James's Flamingos at Laguna Hedionda in Bolivia. | 2009-02-23 | scene 15
+c028 | real | Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a.jpg | Salt mounds in Salar de Uyuni, Bolivia. The Salar de Uyuni is the world's largest (12 000 km²) and highest (3 700 m) sal | 2006-04-14 | scene 1
+c029 | real | Andean flamingo (Phoenicoparrus andinus) in Bolivia 01.jpg | Reserva Nacional de Fauna Andina Eduardo Avaroa - Andean flamingo (Phoenicoparrus andinus) - Bolivia - PanAmericana 2017 | 2017-02-02 | scene 15
+c030 | real | Chilean Flamingo at Chungara Lake 02.jpg | Chilean Flamingo at Chungara Lake | 2023-12-02 | scene 15
+c031 | real | Flamingos at bolivian lagoon Hedionda at Altiplano.jpg | flamingos on the Bolivian lagoon Hedionda | 2025-07-29 | scene 15
+c032 | real | Salar de Uyuni sunset.jpg | Salar de Uyuni sunset | Taken on 1 | scene 16
+c033 | real | Fire in the sky - Salar de Uyuni.jpg | Sunset across the Salar de Uyuni in Bolivia. This is something and somewhere that you really need to see once in your li | 1999-03-23 | scene 16
+c034 | real | Salar de Uyuni sunrise.jpg | Sunrise in Salar de Uyuni, Bolivia. | 2018-09-25 | scene 16
+c035 | real | Salar de Uyuni (Satellite picture) - 2.jpg | This massive salt lake in Bolivia is the largest on this planet. It is larger than some countries. (Salar de Uyuni) | 2018-06-30 | scene 1
+c036 | real | 20170809 Bolivia 1521 Uyuni sRGB (37926739616).jpg | During the rainy season (December to March) the salt flat gets covered with a layer of water. As the water evaporates un | 9 August 2 | scene 1
+c037 | real | Pequeño poblado indígena en las inmediaciones del Salar de Uyuni zona Llica 12.j | Small indigenous town in the vicinity of the Salar de Uyuni Llica area | 2020-07-31 | scene 2
+c038 | real | Wrecks bis of two Kitson-Meyer locomotives built by Beyer Peacockr.-Uyuni,.jpg | This medium shows the protected monument with the number Cementerio de trenes in Bolivia. | 2015-05-24 | scene 2
+c039 | real | UyuniAerialView2012.jpg | Uyuni as seen from the mountains northeast of the city. | 2012-01-07 | scene 2
+c040 | real | Estação Colchani, Bolivia.jpg | Estação Colchani, Bolivia | 2007 | scene 2
+c041 | real | Lake Titicaca Modis Sensor Nov 4 2001.jpg | MODIS true-color image from November 4, 2001 showing the southern Altiplano including en:Lake Titicaca, the en:Salar de  | 2001-11-04 | scene 4
+c042 | real | Lake Coipasa in Bolivia near the border with Chile (iss073e0248069).jpg | iss073e0248069 (June 24, 2025) --- Lake Coipasa, a basin created by tectonic activity with a high salt concentration sur | Taken on 2 | scene 4
+c043 | real | Isla Incahuasi, Salar de Uyuni, Bolivia (14630608277).jpg | Salar de Uyuni (or Salar de Tunupa) is the world's largest salt flat at 10,582 square kilometers (4,086 sq mi). It is lo | 2014-04-29 | scene 5
+c044 | real | SAL - Tunupa volcano near Salar de Uyuni, Bolivia, 2013.jpg | View of the coloured slopes and eroded crater of Tunupa volcano, north of Salar de Uyuni. | 2013-08 | scene 6
+c045 | real | Volcán Tunupa & Salar de Uyuni.jpg | Volcán Tunupa y Salar de Uyuni | 2006-12-11 | scene 6
+c046 | real | National Museum of Ethnology, Osaka - Foot-plow - Aymara people in Bolivia - Col | 国立民族学博物館（大阪） 踏み鋤（ボリビア、アイラマ族、1983年収集） | 2013-11-15 | scene 6
+c047 | real | Isla Incahuasi Cactus Gigantes 07.jpg | Incahuasi Island Giant Cactus | 2020-07-31 | scene 7
+c048 | real | Isla Incahuasi Uyuni 2018.jpg | View of the Salar de Uyuni, the giant cactuses (Echinopsis atacamensis) in Incahuasi island, Daniel Campos Province, Pot | 2018-09-25 | scene 7
+c049 | real | Isla Incahuasi, Salar de Uyuni, Bolivia, 2016-02-04, DD 43.jpg | Isla Incahuasi, Salt flat of Uyuni, Bolivia | 2016-02-04 | scene 7
+c050 | real | 20170809 Bolivia 1524 Uyuni sRGB (37926737236).jpg | Incahuasi (or Inka Wasi which is ‘Inca house’ in Quechua, the language of the Incans) Island in the middle of the Uyuni  | 2017-08-09 | scene 8
+c051 | real | Viscacha in Bolivia.jpg | Viscacha in Bolivia | 2017-10-15 | scene 8
+c052 | real | Salar uyuni 200701.jpg | Salar de Uyuni. Bolivia | 2007-01 | scene 9
+c053 | real | Global Views of ICESat-2 Data (SVS5616 - 04660).jpg | Rotating Earth visualization showing ICESat-2 cloud observations appearing as colored measurement tracks along the satel | 9 March 20 | scene 10
+c054 | real | 02-Train-Cemetery-Uyuni-nX-22.jpg | Train Cemetery, Uyuni | 2018-12-26 | scene 11
+c055 | real | LocomotiveCemetaryUyuni.jpg | Locomotive Cemetary near Uyuni, Bolivia | 1996-03-14 | scene 11
+c056 | real | Aniceto Arce. Unknown author. c. 1880s. Sucre.png | Portrait of Aniceto Arce, president of Bolivia from 1888 to 1892. | circa 1880 | scene 11
+c057 | real | Vehicles in front of a salt hotel - Salar de Uyuni.jpg | Vehicles in front of a salt hotel in the Salar de Uyuni. | 30 Novembe | scene 12
+c058 | real | Hotel de Sal - 3388635202.jpg | Hotel de Sal (The Salt Hotel) on the Salar de Uyuni, Bolivia. Inside the hotel ... the dining room and living area of th | 1999-03-23 | scene 12
+c059 | real | Luna Salada 7.jpg | Interior of the Hotel "Luna Salada" (Salt Moon), Uyuni, Antonio Quijarro, Potosí, Bolivia | 2008-11-12 | scene 12
+c060 | real | Salar de Uyuni Expedition (Unsplash).jpg | Salar de Uyuni, Uyuni, Bolivia | 2017-02-24 | scene 12
+c061 | real | Salar de Uyuni - Bolívia - 40832381464.jpg | Satélite / Satellite: CBERS-4 Sensor: PAN10m Data / Date: 04-04-2018 / 04-04-2018 Bandas / Bands: R4-G3-B2 Onde / Where: | 2018-04-18 | scene 13
+c062 | real | Lithium carbonate 150 mg capsule.jpg | Lithium carbonate 150 mg capsule | 2026-02-07 | scene 13
+c063 | real | Sony NP-BG1 lithium ion battery front.jpg | Sony NP-BG1 lithium ion battery that comes with the Sony Cyber-shot DSC-W35 digital camera | 2026-01-21 | scene 13
+c064 | real | James Flamingo.jpg | Parina Chica o Flamenco de James (Phoenicoparrus jamesi)- James's Flamingo Phoenicopterus jamesi, southwestern BoliviaJa | 2006-12-12 | scene 15
+c065 | real | Flamencos andinos (Phoenicoparrus andinus), Laguna Cañapa, Bolivia, 2016-02-03,  | Andean flamingos (Phoenicoparrus andinus) in the Cañapa lake, Bolivia. The Cañapa Lake is an endorheic salt lake of a su | 2016-02-03 | scene 15
+c066 | real | Chilean Flamingo at Chungara Lake 01.jpg | Chilean Flamingo at Chungara Lake | 2023-12-02 | scene 15
+c067 | real | AndeanFlamingo.jpg | Phoenicoparrus jamesi, Parinachia, James's Flamingo, Altiplano, Bolivia | 1996-03-17 | scene 15
+c068 | real | Sky on flames in Salar de Uyuni.jpg | Sunset in el Salar de Uyuni | 2026-04-29 | scene 16
+c069 | real | Before Sunrise, Salar de Uyuni, Bolivia.jpg | Salar de Uyuni | Taken on 2 | scene 16
+c070 | real | Taiwanese Monk at the Salar of Uyuni, Bolivia.jpg | A Taiwanese Monk at the Salar of Uyuni during winter. Photo taken at sunset time. He was travelling for a few weeks in o | Taken on 1 | scene 1
+c071 | real | Salar de Uyuni (Satellite picture) - 3.jpg | This massive salt lake in Bolivia is the largest on this planet. It is larger than some countries. (Salar de Uyuni) | 2018-06-30 | scene 1
+c072 | real | 20170809 Bolivia 1581 Uyuni sRGB (26204506689).jpg | Dormant Tunupa Volcano (5,321m/17,457ft) sits on a peninsula in the northern end of the Uyuni Salt Flat (Salar de Uyuni) | 2017-08-09 | scene 1
+c073 | real | Pequeño poblado indígena en las inmediaciones del Salar de Uyuni zona Llica 05.j | Small indigenous town in the vicinity of the Salar de Uyuni Llica area | 2020-07-31 | scene 2
+c074 | real | Museo Ferrocarril - Uyuni.jpg | Museo Ferrocarril de Uyuni, Bolivia. | 1 December | scene 2
+c075 | real | Laqaya archeology site.jpg | Drone view of the upper part of the archaeological site of Laqaya near the Salar de Uyuni. The site covers about 7ha and | 29 January | scene 2
+c076 | real | Vila de Colchani, Bolivia.jpg | Vila de Colchani na Bolivia | 2007 | scene 2
+c077 | real | Salar de Uyuni 2006-10-19 satellite 250m.jpg | This MODIS Terra image from October 19, 2006, shows Salar de Uyuni, in Bolivia, in South America. Salar de Uyuni is the  | 2006-10-19 | scene 4
+c078 | real | Lapazast (ASTER).jpg | La Paz, Bolivia is the highest capital in the world, located on the Andes’ Altiplano plateau at more than 3500 meters ab | Taken on 1 | scene 4
+c079 | real | Radar image of the Salar de Uyuni, Bolivia ESA14511855.jpeg | This radar image is one of the first from the Sentinel-1A satellite, acquired on 20 April – less than three weeks after  | 9 May 2014 | scene 5
+c080 | real | SAL - Mummy in a cave near Coqueza on Tunupa volcano, Bolivia, 2013.jpg | Mummified human remains preserved in a cave near Coqueza on the slopes of Tunupa volcano. | 2013-08 | scene 6
+c081 | real | Comparison of Volcan Tunupa (Oruro), Salar de Uyuni, being hidden by Earth's cur | Comparison of Volcan Tunupa (Oruro), Salar de Uyuni, being hidden by Earth's curvature | 2023-04-14 | scene 6
+c082 | real | Ceremonial Mantle MET ks1999 47 253 det2.jpg | Aymara; Mantle; Textiles-Woven | 18th–19th  | scene 6
+c083 | real | Isla Incahuasi Cactus Gigantes 12.jpg | Incahuasi Island Giant Cactus | 2020-07-31 | scene 7
+c084 | real | On and around Bolivias' Salar de Uyuni - a short drive to, & atop the Isla Incah | on and around Bolivias' Salar de Uyuni...a short drive to, &amp; atop the Isla Incahuasi, an island in the middle of vas | 2015-11-17 | scene 7
+c085 | real | 04-Isla Incahuasi-nX-5.jpg | Isla Incahuasi, Salar de Uyuni | 2018-12-26 | scene 7
+c086 | real | Salar de Uyuni 09.jpg | Detail of a Giant cactus. Incahuasi Island. Uyuni salt flat, Daniel Campos, Potosí, Bolivia | 2008-11-11 | scene 8
+c087 | real | Vizcachas, camino al Volcán Ollagüe, Bolivia - panoramio.jpg | Vizcachas, camino al Volcán Ollagüe, Bolivia | 30 October | scene 8
+c088 | real | Sunset at Salar de Uyuni - 23431968103.jpg | Sunset at Salar de Uyuni | Taken on 1 | scene 9
+c089 | real | Luz, Nosotros y la Oscuridad.jpg | Momento exacto en donde se encuentran la luz de un hermoso día, un mar de sal y el inicio de un tormentoso día. Salar de | 2020-02-22 | scene 9
+c090 | real | Cacti on Isla de Pescados.jpg | An island in the middle of the Salar de Uyuni, Bolivia. During the rainy season it is surrounded by shallow water - duri | 1999-03-24 | scene 9
+c091 | real | Sentinel-1D satellite being lowered onto Ariane 6 launch adaptor ESA514281.jpg | The Copernicus Sentinel-1D satellite photographed as it is to be installed on the Ariane 6 launcher vehicle adapter in p | Taken on 4 | scene 10
+c092 | real | Jean-Jacques Dordain Cryosat 2.jpg | Jean-Jacques Dordain ESA Director General During Cryosat 2 Launch event | 2010-04-08 | scene 10
+c093 | real | Global Views of ICESat-2 Data (SVS5616 - white 04660).jpg | Rotating Earth visualization showing ICESat-2 cloud observations appearing as colored measurement tracks along the satel | 9 March 20 | scene 10
+c094 | real | 02-Train-Cemetery-Uyuni-nX-13.jpg | Train Cemetery, Uyuni | 2018-12-26 | scene 11
+c095 | real | James's Flamingo mating ritual.jpg | Mating Ritual: James's Flamingo Original caption: "The James's Flamingo (Phoenicoparrus jamesi), also known as the Puna  | 2007-08-19 | scene 15
+c096 | real | Aniceto Arce. Zegada, José M. c. 1888–1892. Sucre.png | Portrait of Aniceto Arce, president of Bolivia from 1888 to 1892. | circa 1888 | scene 11
+c097 | real | SalarDeUyuniSaltHouse.jpg | Salt House, Salar de Uyuni, Bolivia | 1996-03-15 | scene 12
+c098 | real | Luna Salada 6.jpg | Interior of the Hotel "Luna Salada" (Salt Moon), Uyuni, Antonio Quijarro, Potosí, Bolivia | 2008-11-12 | scene 12
+c099 | real | Lithium brine extraction in the Salar de Uyuni salt flat, Potosí, Bolivia - 3 Ja | Contains modified Copernicus Sentinel data [2023], processed by Pierre Markuse Lithium brine extraction in the Salar de  | Taken on 9 | scene 13
+c100 | real | Lithium-ion battery in Tokyo taxi.jpg | Lithium-ion battery in Tokyo taxi | 19 April 2 | scene 13
+c101 | real | Flamencos andinos (Phoenicoparrus andinus), Laguna Hedionda, Bolivia, 2016-02-03 | Puna flamingos (Phoenicoparrus jamesi) in the Laguna Hedionda, Nor Lípez Province southwestern Bolivia. | 2016-02-03 | scene 15
+c102 | real | Chilean flamingo, Natural History Museum, London.jpg | Chilean flamingo, Natural History Museum, London | 2026-05-13 | scene 15
+c103 | real | Crossing the high altiplano…Chivay -Juliaca-Puno, Peru…Laguna Lagunillas area…An | crossing the high altiplano…Chivay -Juliaca-Puno, Peru…Laguna Lagunillas area…Andean flamingos | 2012-11-24 | scene 15
+c104 | real | Before Sunrise at the Salar of Uyuni, Bolivia.jpg | Moments before the sunrise on a (very) cold morning at the Salar of Uyuni. | 2014-06-14 | scene 16
+c105 | real | Reflection on the Salar de Uyuni, bolivia.jpg | Toyota Land Cruiser at the Salar de Uyuni, Bolivia. During the winter, the Salar de Uyuni is mostly dry but a small patc | 2014-06-14 | scene 1
+c106 | real | Pequeño poblado indígena en las inmediaciones del Salar de Uyuni zona Llica 16.j | Small indigenous town in the vicinity of the Salar de Uyuni Llica area | 2020-07-31 | scene 2
+c107 | real | 288. Uyuni (22).JPG | Pintada alusiva a la Nacionalización del Gas en una calle de Uyuni (Bolivia) | Enero 07 | scene 2
+c108 | real | Lago Titicaca y Salar de Uyuni (Perú-Bolivia) (NASA Terra-Modis) (4996896566).jp | High in the Andes Mountains of South America, Lake Titicaca straddles Peru (upper left) and Bolivia. This MODIS true-col | 2010-09-16 | scene 4
+c109 | real | Sunset over Western South America.jpg | The terminator is visible in this panoramic view across central South America, looking towards the north-east. An astron | 2011-04-12 | scene 4
+c110 | real | Radar image of the Salar de Uyuni, Bolivia ESA14511855.tiff | This radar image is one of the first from the Sentinel-1A satellite, acquired on 20 April – less than three weeks after  | 9 May 2014 | scene 5
+c111 | real | SAL - Coqueza village at the foot of Tunupa, Bolivia, 2013.jpg | View of Coqueza village at the foot of Tunupa volcano, north of Salar de Uyuni. | 2013-08 | scene 6
+c112 | real | Comparison of Volcan Tunupa (Oruro), Salar de Uyuni, being hidden by Earth's cur | Comparison of Volcan Tunupa (Oruro), Salar de Uyuni, being hidden by Earth's curvature | 2023-04-15 | scene 6
+c113 | real | Danseur dans une Tobas, danse traditionnelle aymara de Bolivie.jpg | Dancer on Tobas in show Origenes.- Sucre, Bolivia. Tobas, a traditional Aymara dance from Bolivia, performed during reli | 2008-08-01 | scene 6
+c114 | real | Isla Incahuasi.png | Flora y asientos de sal de la Isla Incahuasi en el Salar de Uyuni durante la tarde | 1969-12-31 | scene 7
+c115 | real | Isla Incahuasi 2018.jpg | View of the Salar de Uyuni, the surrounding mountains and giant cactuses (Echinopsis atacamensis) in Incahuasi island, D | 2018-09-25 | scene 7
+c116 | real | 04-Isla Incahuasi-nX-6.jpg | Isla Incahuasi, Salar de Uyuni | 2018-12-26 | scene 7
+c117 | real | Salar de Uyuni 07.jpg | Giant cactuses at the Incahuasi Island. Uyuni salt flat, Daniel Campos, Potosí, Bolivia | 2008-11-11 | scene 8
+c118 | real | Bolivian viscacha.jpg | Reserva Nacional de Fauna Andina Eduardo Abaroa | 2025-07-29 | scene 8
+c119 | real | Reflection on the Salar de Uyuni, bolivia cropped.jpg | During the winter, the Salar de Uyuni is mostly dry but a small patch close to the city of Uyuni remains covered with wa | 2014-06-14 | scene 9
+c120 | real | Kiruna station (23882677736).jpg | ESA's Kiruna station supports CryoSat, Integral, the Swarm trio and Sentinel 1A. It is located at Salmijärvi, 38 km east | Taken on 2 | scene 10
+c121 | real | Lithium ion battery.jpg |  | scene 13
+c122 | real | 02-Train-Cemetery-Uyuni-nX-2.jpg | Train Cemetery, Uyuni | 2018-12-26 | scene 11
+c123 | real | Cementerio de trenes, Uyuni. Bolivia - panoramio.jpg | Cementerio de trenes, Uyuni. Bolivia | 5 November | scene 11
+c124 | real | Rurrenabaque Calle Aniceto Arce.JPG | Rurrenabaque Calle Aniceto Arce | 2014-12-05 | scene 11
+c125 | real | Salar de Uyuni - 3388715868.jpg | Salar de Uyuni, Bolivia. I stayed a night at the Salt Hotel. | 1999-03-24 | scene 12
+c126 | real | Luna Salada 1.jpg | Interior of the Hotel "Luna Salada" (Salt Moon), Uyuni, Antonio Quijarro, Potosí, Bolivia | 2008-11-12 | scene 12
+c127 | real | Nissan jeep uyuni salt flat (Unsplash).jpg | Uyuni, Bolivia | 2016-07-19 | scene 12
+c128 | real | Salar de Uyuni salt flat, Potosí, Bolivia - 3 January 2023 (52616752834).jpg | Contains modified Copernicus Sentinel data [2023], processed by Pierre Markuse Salar de Uyuni salt flat, Potosí, Bolivia | Taken on 9 | scene 13
+c129 | real | James's flamingo (Phoenicoparrus jamesi) 06.jpg | Reserva Nacional de Fauna Andina Eduardo Avaroa, laguna colorada - James's Flamingos (Phoenicoparrus jamesi) - PanAmeric | 2017-02-02 | scene 15
+c130 | real | Andean Flamingos Laguna Colorada Bolivia Luca Galuzzi 2006.jpg | Andean Flamingos (Phoenicopterus andinus), Laguna Colorada, Bolivia. | 2006-04-14 | scene 15
+c131 | real | Chilean flamingo at the Hoenderdaell animal park in Anna Paulowna 6.jpg | Among the animals that can be seen at the Hoenderdaell animal park in Anna Paulowna, The Netherlands | 2022-09-30 | scene 15
+c132 | real | Crossing the high altiplano…Chivay -Juliaca-Puno, Peru…Laguna Lagunillas area…Al | crossing the high altiplano…Chivay -Juliaca-Puno, Peru…Laguna Lagunillas area…Alpacas/Cilean Flamingos | 2012-11-24 | scene 15
+c133 | real | Sunset chasers.jpg | Chasing the sunset in el Salar de Uyuni | 2026-04-29 | scene 16
+c134 | real | Diego fotografiando en el salar de Uyuni, Bolivia.jpg | .mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;c | 2016-02-04 | scene 16
+c135 | real | Salar de Uyuni, Bolivia, 2016-02-04, DD 16-18 HDR.JPG | Reflections in the Uyuni salt flat during sunrise, Daniel Campos Province, Potosí Department, southwestern Bolivia, not  | 2016-02-04 | scene 1
+c136 | real | Water in Uyuni Salt Pan (MODIS 2022-02-22).jpg | Sitting in the high Altiplano of Bolivia, the Salar de Uyuni is the largest salt flat (playa) on Earth. Covering an expa | Taken on 1 | scene 1
+c137 | real | Pequeño poblado indígena en las inmediaciones del Salar de Uyuni zona Llica 15.j | Small indigenous town in the vicinity of the Salar de Uyuni Llica area | 2020-07-31 | scene 2
+c138 | real | Tourists at Uyuni train cemetery.jpg | Tourists at the train cemetery in Uyuni, Bolivia. | 30 Novembe | scene 2
+c139 | real | Dust storms in Bolivia and Argentia (MODIS 2015-12-03).jpg | In late November 2015, NASA's Terra satellite passed over southern Bolivia and northern Argentina as strong winds blew d | Taken on 2 | scene 4
+c140 | real | Lake Poopó in Bolivia's Andean Plateau (iss073e0248066).jpg | iss073e0248066 (June 24, 2025) --- Lake Poopó, a large saline lake at an altitude of about 12,100 feet in Bolivia's Ande | Taken on 2 | scene 4
+v01 | VIDEO CLIP 10s, real | VIDEO CLIP: Salar de Uyuni Bolivia.webm | viaggio in un luogo unico e magico | scene 1
+v02 | VIDEO CLIP 9.33s, real | VIDEO CLIP: Gravity waves forced by mountains and convection near the Bolivian A | Gravity waves forced by mountains and convection near the Bolivian Altiplano | scene 4
+v03 | VIDEO CLIP 6.57s, real | VIDEO CLIP: Sentinel-6B GSE Arrival at Astrotech, VSFB (KSC-20250917-MH-USF01-00 | Packed in shipping containers, elements of the Sentinel-6B spacecraft, a collaboration between NASA, ESA (European Space | scene 10
+v04 | VIDEO CLIP 5.5s, real | VIDEO CLIP: Sentinel-6B GSE and Spacecraft Arrival at Bldg 836, VSFB (KSC-202508 | Packed in shipping containers, the Sentinel-6B spacecraft, a collaboration between NASA, ESA (European Space Agency), EU | scene 10
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial view of the Uyuni salt flat Video | Aerial view of the cracked Salar de Uyuni salt flat in Bolivia beneath a blue sky. salt flat, salt, Salar de Uyuni, Boli | scene 2
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Bolivia salt lagoon aerial Video | Aerial view of a bright salt lagoon and rugged shore on Bolivia’s Salar de Uyuni. Salar de Uyuni, Bolivia, salt flat, sa | scene 5
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Salar de Uyuni Salt Flat Landscape Video | Aerial view of the vast cracked salt flats of Salar de Uyuni, Bolivia, beneath a clear blue sky. salt flat, Salar de Uyu | scene 9
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Tenerife coastal mountain trail video | Sunlit hiking trail overlooks a coastal village and Atlantic cliffs on Tenerife. Tenerife, Spain, Canary Islands, mounta | scene 7
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sea turtle swimming underwater Video | A sea turtle swims above a rocky seabed in the clear waters of Curaçao. turtle, ocean, underwater, snorkeling, marine-li | scene 8
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 39.2s)
+  0.48  Desde el espacio parece un error en el mapa.
+  2.98  Una mancha blanca y brillante en medio de los Andes.
+  6.17  Cubre diez mil quinientos ochenta y dos kilómetros cuadrados.
+  9.78  Y en toda esa superficie,
+  11.68  el terreno sube o baja menos de un metro.
+  14.56  Es el Salar de Uyuni, en Bolivia.
+  17.03  El desierto de sal más grande del planeta.
+  20.07  Es tan plano y tan blanco,
+  21.83  que las agencias espaciales lo usan para comprobar si sus satélites miden bien.
+  26.46  Pero esta llanura no siempre fue blanca, ni siempre estuvo seca.
+  30.53  Debajo de la sal, hay un líquido que medio mundo quiere.
+  34.13  ¿Qué pasó aquí?
+  35.25  Para averiguarlo hay que cruzarlo, día por día.
+SCENE 02 (chapter card: LA PUERTA DE SAL) (length 48.4s)
+  0.58  Día uno de la expedición.
+  2.39  Coordenadas: veinte grados sur, sesenta y siete grados oeste, aproximadamente.
+  7.60  Estamos en el suroeste de Bolivia, en el departamento de Potosí,
+  11.38  a unos tres mil seiscientos cincuenta metros sobre el nivel del mar.
+  15.09  La puerta de entrada es una ciudad que también se llama Uyuni.
+  18.61  Nació en mil ochocientos noventa como un puesto de comercio
+  22.02  y en el censo de dos mil doce tenía casi treinta mil habitantes.
+  26.16  Su nombre viene de la aimara
+  28.16  y significa algo así como el lugar que tiene un corral.
+  31.99  Es curioso porque lo que empieza a pocos kilómetros es justo lo contrario:
+  36.95  un espacio sin cercas, sin árboles y casi sin sombra.
+  41.26  Aquí las noches son frías todo el año
+  44.23  y la temperatura puede bajar a nueve grados bajo cero.
+SCENE 03 (length 44.8s)
+  0.49  Antes de entrar, la ruta se detiene en el borde, en Colchani.
+  4.42  Aquí la sal no es paisaje, es trabajo.
+  7.37  Todos los mineros que extraen sal del salar
+  10.08  pertenecen a la cooperativa de este pueblo.
+  12.64  Rompen la superficie, la juntan y la venden.
+  15.92  Al año se sacan alrededor de veinticinco mil toneladas.
+  19.59  Parece mucho hasta que se compara con lo que queda.
+  22.46  Se calcula que el salar guarda diez mil millones de toneladas.
+  26.38  A este ritmo,
+  27.34  y es una cuenta nuestra, harían falta cuatrocientos mil años para vaciarlo.
+  32.29  En dos mil ocho, la BBC habló aquí con un activista de la zona, Francisco Quisbert.
+  38.28  Contó que sus abuelos vivían de la sal
+  40.68  y que llegaban desde los valles en caravanas de llamas.
+SCENE 04 (chapter card: EL LAGO PERDIDO) (length 51.2s)
+  0.58  Día dos, rumbo oeste, hacia el centro de la nada blanca.
+  5.38  Y aquí conviene imaginar algo difícil:
+  8.10  que todo esto estaba bajo el agua.
+  10.26  Hace decenas de miles de años, esta parte del altiplano era un lago gigantesco,
+  15.41  conocido como lago Minchin.
+  17.45  Después vino otro, el lago Tauca.
+  20.11  Según una de las reconstrucciones,
+  22.25  sus aguas empezaron a subir hace unos dieciocho mil quinientos años.
+  26.65  En su punto más alto llegó a cubrir, según el estudio que se consulte,
+  31.07  entre cuarenta y ocho mil y ochenta mil kilómetros cuadrados.
+  35.05  Era tan pesado que hundió ligeramente el suelo bajo su propio peso.
+  39.92  Las fechas exactas todavía se discuten.
+  42.97  Lo que nadie discute es el final.
+  45.66  El clima cambió, llegó menos lluvia y el lago empezó a desaparecer.
+SCENE 05 (length 48s)
+  0.48  Un lago sin salida al mar funciona como una olla al fuego.
+  4.15  El agua se va,
+  5.37  pero lo que llevaba disuelto se queda.
+  7.85  Al secarse,
+  9.13  aquellos lagos dejaron dos grandes desiertos de sal:
+  12.18  el de Coipasa y, mucho mayor, el de Uyuni.
+  15.92  Por eso caminar aquí engaña.
+  17.77  Parece suelo firme, y en gran parte lo es.
+  20.93  La costra puede tener desde unos centímetros
+  23.43  hasta varios metros de espesor.
+  25.59  Pero debajo hay salmuera,
+  27.59  un líquido saturado de sal,
+  29.59  y más abajo, barro del antiguo lago, y otra vez sal.
+  33.58  Las perforaciones encontraron unas once capas,
+  36.78  hasta una profundidad de alrededor de ciento veinte metros.
+  40.53  En otras palabras, el lago no se fue del todo.
+  43.97  Sigue ahí,
+  45.01  escondido bajo una tapa blanca.
+SCENE 06 (length 47.5s)
+  0.48  Los geólogos hablan de evaporación.
+  3.06  La tradición aymara cuenta otra cosa.
+  5.62  Al norte del salar se levanta el volcán Tunupa,
+  8.59  y una leyenda dice que las montañas de alrededor eran gigantes.
+  13.05  Tunupa se casó con Kusku, pero Kusku huyó con Kusina.
+  17.29  Tunupa lloró mientras amamantaba a su hijo,
+  20.03  y sus lágrimas se mezclaron con la leche.
+  22.74  Así nació el salar.
+  24.25  En los Andes, Tunupa es también el nombre de una divinidad muy antigua,
+  28.93  asociada a los volcanes y al rayo,
+  31.37  y a veces se cuenta como un dios y no como una mujer.
+  34.81  Por eso mucha gente de la zona dice que el nombre correcto no es salar de Uyuni, sino
+  39.60  salar de Tunupa.
+  40.85  Dos explicaciones para el mismo lugar.
+  43.28  Una mide sales, la otra explica una tristeza.
+SCENE 07 (chapter card: LA ISLA) (length 52s)
+  0.58  Día tres.
+  1.86  Punto de ruta:
+  3.28  isla Incahuasi, en Quechua, la casa del Inca.
+  7.28  Queda a unos cien kilómetros de la ciudad de Uyuni,
+  10.38  más o menos en el centro del salar.
+  12.65  Y sí, es una isla.
+  14.90  Solo que el mar que la rodea es de sal.
+  17.67  En realidad es la cima
+  19.05  de un antiguo volcán que quedó sumergido en la época de los grandes lagos.
+  23.51  Tiene unas veinticinco hectáreas,
+  25.71  laderas de roca oscura y cientos de cactus gigantes.
+  29.83  Algunos de más de diez metros.
+  31.90  Crecen alrededor de un centímetro al año.
+  34.70  Haz la cuenta.
+  35.82  Un cactus de diez metros puede llevar cerca de mil años de pie,
+  40.05  mirando el mismo horizonte blanco.
+  42.29  Muchos viajeros la llaman isla del pescado,
+  45.09  pero es un error común.
+  46.69  La verdadera isla del pescado es su vecina, a veintidós kilómetros.
+SCENE 08 (length 47.4s)
+  0.49  Ahora mira el suelo de la isla.
+  2.71  Entre los cactus hay unas formas extrañas,
+  5.81  redondeadas y frágiles, que parecen coral.
+  9.30  Coral en los Andes a más de tres mil seiscientos metros?
+  13.74  No exactamente.
+  15.24  Las construyeron algas y microbios en las orillas del antiguo lago,
+  19.39  cuando esta ladera estaba bajo el agua. Los científicos han seguido
+  23.29  estructuras como estas a lo largo de unos trescientos kilómetros en la región.
+  27.87  Algunas con forma de hongo o de cúpula.
+  30.65  Son, probablemente, la prueba más fácil de tocar de que aquí hubo un lago enorme.
+  36.41  Hoy, entre esas rocas vive otro habitante inesperado, la vizcacha.
+  41.29  Un animal parecido a un conejo,
+  43.28  que vive en colonias en medio de un desierto de sal.
+SCENE 09 (chapter card: EL ESPEJO) (length 46.2s)
+  0.58  Día cuatro.
+  1.83  Si la expedición llega en enero, el salar es otro lugar.
+  5.73  Durante casi todo el año apenas llueve, unos milímetros al mes.
+  10.07  Pero en enero pueden caer ochenta.
+  12.34  El agua no tiene hacia dónde correr, porque no hay pendiente.
+  15.89  Entonces se queda muy quieta en una capa delgada sobre la sal, y la llanura se
+  20.90  convierte en un espejo de unos ciento veintinueve kilómetros de lado a lado.
+  25.38  El cielo aparece también abajo, y el horizonte desaparece.
+  29.71  A veces, al este se levantan enormes nubes de tormenta tropical,
+  34.19  que se detienen antes de llegar al otro extremo.
+  37.20  Cerca de la frontera con Chile,
+  39.21  el aire ya es el del desierto de Atacama.
+  41.95  El salar es la línea donde dos climas se encuentran.
+SCENE 10 (length 47.6s)
+  0.49  Esa superficie perfecta no solo sirve para tomar fotos. Imagina que construyes
+  5.46  un satélite capaz de medir el hielo de los polos o el nivel del mar.
+  9.53  Una vez en órbita, ¿cómo sabes que mide bien?
+  12.37  Necesitas un lugar en la Tierra que conozcas con mucha precisión,
+  16.26  grande, plano, brillante y con el cielo despejado.
+  20.42  Eso es Uyuni.
+  21.77  Se calcula que es unas cinco veces mejor para esta tarea
+  25.30  que la superficie del océano.
+  27.14  La NASA midió aquí el terreno con GPS en dos mil dos
+  31.06  para ajustar sus altímetros láser.
+  33.42  La Agencia Espacial Europea
+  35.39  lo ha usado para sus satélites CryoSat y Sentinel.
+  39.22  Así que, cuando lees cuánto hielo ha perdido un glaciar,
+  42.75  una parte de esa confianza puede venir de una llanura de sal en Bolivia.
+SCENE 11 (chapter card: HIERRO Y SAL) (length 50.8s)
+  0.58  Día cinco.
+  1.83  Regreso hacia el este.
+  3.54  A unos tres kilómetros de la ciudad de Uyuni,
+  6.49  la ruta termina entre locomotoras muertas.
+  9.52  Es el cementerio de trenes.
+  11.46  A finales del siglo diecinueve,
+  13.70  ingenieros británicos construyeron aquí un ferrocarril
+  17.22  para llevar minerales hasta los puertos del Pacífico.
+  20.50  El presidente Aniceto Arce lo apoyaba,
+  23.19  convencido de que Bolivia prosperaría con buen transporte.
+  26.90  Muchos indígenas de la zona lo veían de otra manera,
+  30.29  como una invasión de sus vidas, y la obra sufrió interrupciones y sabotajes.
+  35.43  Las vías se terminaron en mil ochocientos noventa y dos.
+  38.74  Medio siglo después, en los años cuarenta,
+  41.61  la minería se hundió,
+  43.13  en parte porque los minerales se agotaban.
+  45.74  Los trenes dejaron de ser necesarios, y nadie se los llevó.
+SCENE 12 (length 46.3s)
+  0.49  El Salar recibe cientos de miles de visitantes al año y también
+  4.14  ha pagado un precio por eso. En los años noventa se construyó en plena llanura un
+  8.74  hotel hecho casi por completo de bloques de sal, paredes, techo y muebles.
+  13.70  Fue un éxito, pero estaba en medio de un desierto, sin desagües.
+  17.86  La basura y los residuos se acumularon,
+  20.18  la contaminación fue grave y en dos mil dos hubo que desmontarlo.
+  24.74  Años después se levantó otro con el mismo nombre,
+  27.86  Palacio de Sal, en el borde y con un sistema sanitario distinto.
+  32.34  Hay un peligro menos visible.
+  34.22  Dónde no hay caminos ni señales es fácil correr demasiado.
+  37.88  Se han registrado al menos dieciséis accidentes graves,
+  41.15  con más de treinta muertos.
+  42.88  La llanura perfecta también perdona poco.
+SCENE 13 (chapter card: EL METAL BLANCO) (length 49s)
+  0.42  Queda la pregunta del principio.
+  2.39  El líquido bajo la sal.
+  4.02  Esa salmuera contiene litio,
+  5.94  el metal de las baterías de los teléfonos y de los autos eléctricos.
+  9.91  Según estimaciones de dos mil veinticuatro,
+  12.42  Bolivia tiene unos veintitrés millones de toneladas, más de una quinta parte
+  16.96  de los recursos conocidos del mundo, y la mayoría está aquí.
+  21.15  Parece una fortuna segura.
+  22.96  No lo es.
+  24.15  El litio de Uyuni viene mezclado con otras sales.
+  27.53  La altura y las lluvias complican la evaporación,
+  30.91  y separarlo es más difícil que en otros lugares.
+  34.10  En dos mil ocho,
+  35.22  el gobierno prometió que esta vez la riqueza se quedaría en el país.
+  39.45  El entonces ministro de minería lo dijo a la BBC con claridad.
+  43.52  No querían repetir la historia de exportar materia prima y seguir siendo pobres.
+SCENE 14 (length 46.9s)
+  0.49  En aquel plan,
+  1.54  Bolivia iba a fabricar baterías y hasta autos eléctricos en dos mil quince.
+  5.84  No ocurrió. La empresa estatal del litio informó de quinientas cuarenta
+  10.01  toneladas producidas en dos mil veintiuno.
+  12.56  Para dos mil veinticinco se habla de unas tres mil quinientas.
+  15.98  Todavía muy lejos de países vecinos.
+  18.49  Hubo una alianza con una empresa alemana,
+  21.05  disuelta en dos mil diecinueve en medio de protestas.
+  24.40  Hubo acuerdos con compañías de China y de Rusia,
+  27.38  que quedaron atrapados entre el Congreso y los tribunales.
+  30.72  Y en la región hay dudas que no son nuevas.
+  33.43  Quién gana, quién pierde y qué pasa con el agua.
+  36.63  En una tierra donde gran parte del agua subterránea es muy antigua y
+  40.63  casi no se renueva.
+  42.07  El salar guarda una fortuna.
+  44.16  Aún no está claro para quién.
+SCENE 15 (length 36.1s)
+  0.49  Mientras los humanos discuten, hay otros que llegan puntuales.
+  4.57  Cada noviembre,
+  5.85  tres especies de flamencos vienen a criar a esta zona.
+  9.34  El chileno, el andino y el de James, el más raro.
+  13.36  Se alimentan de lo poco que resiste en el agua salada,
+  16.72  como pequeños crustáceos.
+  18.71  En el salar y sus alrededores se han contado unas ochenta especies de aves más.
+  24.07  Es un buen recordatorio.
+  25.77  Llamamos vacío a este lugar porque nosotros no vemos nada.
+  29.74  Pero hay vida en las orillas, historia en las rocas y un lago dormido bajo los pies.
+SCENE 16 (length 20.2s)
+  0.47  Fin de la ruta.
+  1.70  Cae el sol y por unos minutos la sal deja de ser blanca.
+  5.90  Hace miles de años aquí se movían olas.
+  8.95  Hoy un satélite pasa por encima,
+  11.74  toma esta llanura como punto de referencia y sigue su camino.
+  15.65  El lago se fue, pero el mundo todavía lo usa para medirse.
