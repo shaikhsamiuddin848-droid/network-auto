@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Baghdad",
+  "url": "https://en.wikipedia.org/wiki/Baghdad",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Abbasid Caliphate",
+  "url": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Siege of Baghdad",
+  "url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Baghdad (Iraq)",
+  "url": "https://catalog.archives.gov/id/10044322",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Al-Qushla: Iraq’s oasis of free expression",
+  "url": "http://www.aljazeera.com/news/middleeast/2014/12/al-qushla-iraq-oasis-free-expression-201412287593144958.html",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "When Baghdad was centre of the scientific world",
+  "url": "https://www.theguardian.com/books/2010/sep/26/baghdad-centre-of-scientific-world",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "In Heart of Iraq, a Plan to Revive the Pulse of a Central Artery",
+  "url": "https://www.nytimes.com/2009/12/30/world/middleeast/30baghdad.html",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "'Sushi' children defy Sunni-Shia divide",
+  "url": "https://www.bbc.com/news/world-middle-east-36528536",
+  "file": "web-8.md"
+ }
+]
