@@ -82,10 +82,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T08:53:46.082Z",
+   "at": "2026-12-25T09:23:13.559Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-streaming-wars--how-netflix-went-from-dvds-by-mail-to-streaming/draft-preview.mp4",
+    "realPct": 43,
+    "aiPct": 45,
+    "warnings": 51,
+    "summary": "151 shots · 8.7 min · real 43% · AI 45% · graphics 12% (real ≥ 30% required)"
+   },
+   "seconds": 1766
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-25T09:23:13.560Z"
   },
   "delivery": {
    "status": "todo"
@@ -129,5 +141,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 151 shots · 8.7 min · real 43% · AI 45% · graphics 12% (real ≥ 30% required)"
   }
  ],
- "updated": "2026-12-25T08:38:07.867Z"
+ "updated": "2026-12-25T09:23:13.560Z"
 }
