@@ -329,5 +329,15 @@
   "url": "",
   "at": "2026-12-25T21:40:43.775Z",
   "from": "network-hq"
+ },
+ {
+  "id": "de30c7a8-75ce-4a6e-9ed9-0ee88f837e5b",
+  "type": "approve",
+  "slug": "alaat-amlaqa--neom-s-the-line",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-25T21:55:43.646Z",
+  "from": "network-hq"
  }
 ]
