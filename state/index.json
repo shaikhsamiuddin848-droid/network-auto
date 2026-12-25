@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:10:49.513Z",
+ "updated": "2026-12-25T22:11:36.510Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1140,20 +1140,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T20:57:41.280Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Why Anime Studios Rarely Profit From Their Own Hits",
-   "updated": "2026-12-25T20:57:41.280Z",
+   "updated": "2026-12-25T22:04:13.284Z",
    "preview": null,
    "final": null
   },
