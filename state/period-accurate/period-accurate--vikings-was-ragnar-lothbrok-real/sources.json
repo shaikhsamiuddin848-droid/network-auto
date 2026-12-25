@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Vikings",
+  "url": "https://en.wikipedia.org/wiki/Vikings",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Minnesota Vikings",
+  "url": "https://en.wikipedia.org/wiki/Minnesota_Vikings",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Vikings (TV series)",
+  "url": "https://en.wikipedia.org/wiki/Vikings_(TV_series)",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Kinder, Gentler Vikings? Not According to Their Slaves",
+  "url": "https://www.nationalgeographic.com/news/2015/12/151228-vikings-slaves-thralls-norse-scandinavia-archaeology/",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "BBC - History - Ancient History in depth: Viking Money",
+  "url": "https://www.bbc.co.uk/history/ancient/vikings/money_01.shtml",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "BBC - History - Ancient History in depth: The Viking Revival",
+  "url": "https://www.bbc.co.uk/history/ancient/vikings/revival_01.shtml",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "BBC - History - Ancient History in depth: How do we know about the Vikings?",
+  "url": "https://www.bbc.co.uk/history/ancient/vikings/evidence_01.shtml",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Vikings Franchise Timeline",
+  "url": "https://www.vikings.com/team/legends/timeline",
+  "file": "web-8.md"
+ }
+]
