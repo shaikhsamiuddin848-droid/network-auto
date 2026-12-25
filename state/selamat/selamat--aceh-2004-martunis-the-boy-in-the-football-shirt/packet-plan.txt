@@ -1,0 +1,457 @@
+You are the picture editor for the faceless YouTube channel SELAMAT (Indonesian, engine E2 Survival-Recon). Video: "Martunis: Tiga Minggu Sendirian Setelah Tsunami Aceh".
+I am attaching 7 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "RESCUE MAP": told from the rescuers' side; search grid fills square by square
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Indonesian): scan (AREA PENCARIAN), counter (HARI).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 25% of the running time must be REAL material (cNNN). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 4–6 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Indonesian):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: distanttension, organicmeditationstwo, ghostpocalypse2thecall, hiddenpast.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Indonesian that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | US Navy 050110-N-1229B-165 An aerial view of Banda Aceh Airport on the island of | Banda Aceh, Sumatra, Indonesia (Jan. 10, 2005) – An aerial view of Banda Aceh Airport on the island of Sumatra, Indonesi | Taken on 1 | scene 1
+c002 | real | KRI Banda Aceh (593) - Handing Over Cermony.jpg | PT PAL handed over a warship KRI Banda Aceh (593) to the Ministry of Defense of the Republic of Indonesia, at Surabaya,  | 2011-03-21 | scene 2
+c003 | real | Tampak depan gedung birokrat Universitas Syiah Kuala; 2014.jpg | A view in front of the administration building of Syiah Kuala University, Banda Aceh, Aceh, Indonesia. | 2014-05-15 | scene 2
+c004 | real | Plate setting Sunda megathrust.png | Detailed map in English showing the tectonic plates with their movement vectors, with label added for Sunda megathrust.  | 2009-11-06 | scene 3
+c005 | real | US Navy 050127-N-0057P-268 Trucks line up near a recently reconstructed bridge t | Banda Aceh, Sumatra, Indonesia (Jan. 27, 2005) - Trucks line up near a recently reconstructed bridge to cross near Banda | Taken on 2 | scene 4
+c006 | real | Tsunami 2004 aftermath. Aceh, Indonesia, 2005. Photo- AusAID (10730863873).jpg | Tsunami 2004 aftermath. Leupung, Aceh, Indonesia, 2005. Photo: AusAID | 2005-01-01 | scene 4
+c007 | real | US Navy 050114-N-6817C-261 Young children of Banda Aceh, Sumatra, play on the on | Indonesia (Jan. 14, 2005) - Young children of Banda Aceh, Sumatra, play on the only piece that remains of their home whe | 2005-01-14 | scene 5
+c008 | real | Peta Kuala Simpang, Sungai Tamiang, Aceh.png | Peta lama kota Kuala Simpang, Sungai Tamiang, Aceh | 1915 | scene 5
+c009 | real | Jirat Syiah Kuala.JPG | Makam Syaikh Abdurrauf al-Fansuri alias Syiah Kuala | 2014-04-28 | scene 6
+c010 | real | Coast of Banda Aceh 2-12-05 050212-N-1450G-241.jpg | Banda Aceh, Sumatra, Indonesia (Feb. 12, 2005) - The Military Sealift Command (MSC) hospital ship USNS Mercy (T-AH 19) c | 2005-02-12 | scene 6
+c011 | real | Java and her neighbours; a traveller's notes in Java Celebes, the Moluccas and S | Identifier: javaherneighbour00walc (find matches) Title: Java and her neighbours; a traveller's notes in Java Celebes, t | 1914 | scene 6
+c012 | real | Hutan Mangrove 2.jpg | Hutan bakau atau disebut juga hutan mangrove adalah hutan yang tumbuh di air payau,dan dipengaruhi oleh pasang-surut air | 2020-05-11 | scene 7
+c013 | real | Instant noodle with boiled egg and spinach.jpg | A bowl of instant noodles with boiled eggs and spinach, served in a coffeehouse in Jakarta, Indonesia | 2025-06-09 | scene 7
+c014 | real | US Navy 050107-N-0057P-038 An SH-60B Seahawk helicopter waits to be loaded with  | Banda Aceh, Sumatra, Indonesia (Jan. 7, 2005) - An SH-60B Seahawk helicopter, assigned to the "Saberhawks" of Helicopter | Taken on 7 | scene 8
+c015 | real | US Navy 050101-N-6817C-070 Helicopters depart USS Abraham Lincoln (CVN 72) en ro | Indian Ocean (Jan. 1, 2005) – Seahawk helicopters assigned to Helicopter Anti-Submarine Squadron Two (HS-2) “Golden Falc | 2005-01-01 | scene 8
+c016 | real | US Navy 050123-N-8801B-460 An aerial view of a refugee camp in the city of Saban | Sabang, Pulau We Island, Indonesia (Jan. 23, 2005) - An aerial view of a refugee camp in the city of Sabang on Pulau We  | 2005-01-23 | scene 9
+c017 | real | US Navy 050105-N-6020P-120 Florida Governor Jeb Bush speaks to members of the in | Aceh, Sumatra, Indonesia (Jan. 5, 2005) – Florida Governor Jeb Bush speaks to members of the international press about t | Taken on 5 | scene 9
+c018 | real | 060724-N-9076B-067 (July 24, 2006)US Navy (USN) Sailors from Naval Mobile Constr | The original finding aid described this photograph as: Base: Banda Aceh Country: Indonesia (IND) Scene Camera Operator:  | 24 July 20 | scene 11
+c019 | real | Kristen Bauer hosts a reception to reflect on life in Aceh after the 2004 Indian | United States Deputy Chief of Mission Kristen Bauer hosts a reception to commemorate those who lost their lives, recogni | 2014-12-10 | scene 12
+c020 | real | IOM Builds Homes for Refugees in Cot Paya - Banda Aceh (10705393835).jpg | Workers construct homes for tsunami refugees in Cot Paya, on the outskirts of Banda Aceh. Indonesia 2005. Photo: IOM | 2005-06-25 | scene 12
+c021 | real | Luiz Felipe Scolari.jpeg | O treinador da selecção nacional de Portugal e ex-futebolista brasileiro Luiz Felipe Scolari. | 2003-08-31 | scene 13
+c022 | real | Estadio Da Luz Portugal.jpg | Imagen del exterior del Estadio Da Luz | 2025-10-04 | scene 13
+c023 | real | Rambu Ie Beuna Aceh.JPG | Rambu arah evakuasi tsunami dalam dua bahasa, bahasa Aceh dan bahasa Indonesia | 2010-12-18 | scene 15
+c024 | real | KITLV - 4902 - Lambert & Co., G.R. - Singapore - A teukoe (aristocrat) of the we | A teukoe (teuku, aristocrat) of the west coast of Aceh with his bride and a kris (dagger). | circa 1880 | scene 16
+c025 | real | Masjid Baiturrahim Ulee Lheue.jpg | Baiturrahim Mosque (mosque in Banda Aceh) | 19 Februar | scene 16
+c026 | real | US Navy 050106-N-9593M-133 An aerial view of the village of BanTuan, south of Ba | BanTuan, Sumatra, Indonesia (Jan. 6, 2005) - An aerial view of the village of BanTuan, south of Banda Aceh in Sumatra, I | Taken on 6 | scene 1
+c027 | real | Tibang, Syiah Kuala, Banda Aceh City, Aceh, Indonesia - panoramio.jpg | Tibang, Syiah Kuala, Banda Aceh City, Aceh, Indonesia | Taken on 6 | scene 2
+c028 | real | KEC. SIMEULUE TIMUR.png | Batas-batas wilayah desa dan jalan di kec. Simeulue Timur | 2025-06-01 | scene 3
+c029 | real | US Navy 050107-N-9293K-142 An air crewman looks down at damage caused by the Tsu | Banda Aceh, Sumatra, Indonesia (Jan. 7, 2005) - An air crewman looks down at damage caused by the Tsunami on the Island  | 2005-01-07 | scene 4
+c030 | real | US Navy 050117-N-9951E-004 A house lies nearly on its side in the region of Gleb | Region of Glebruk, Sumatra, Indonesia (Jan. 17, 2005) - A house lies nearly on its side in the region of Glebruk, one of | 2005-01-17 | scene 5
+c031 | real | Hutan Mangrove Kota Langsa.jpg | Hutan mangrove di Kota Langsa, Provinsi Aceh, Indonesia. | 2025-03-31 | scene 7
+c032 | real | Noodles seller.jpg | This is an image with the theme "Farm to Plate" from: | 2025-05-01 | scene 7
+c033 | real | US Navy 050107-N-0057P-016 An SH-60B Seahawk helicopter lands at an airfield nea | Banda Aceh, Sumatra, Indonesia (Jan. 7, 2005) - An SH-60B Seahawk helicopter, assigned to the "Saberhawks" of Helicopter | Taken on 7 | scene 8
+c034 | real | US Navy 050101-N-6817C-006 Helicopters depart USS Abraham Lincoln (CVN 72) en ro | Indian Ocean (Jan. 1, 2005) – Seahawk helicopters assigned to Helicopter Anti-Submarine Squadron Two (HS-2) “Golden Falc | 2005-01-01 | scene 8
+c035 | real | US Navy (USN) personnel assist an Indonesian patient returning via a USN helicop | The original finding aid described this photograph as: Base: Banda Aceh State: Sumatra Country: Indonesia (IDN) Scene Ca | 11 Februar | scene 9
+c036 | real | US Navy (USN) Commander (CDR) Karen McDonald (center), Assistant Director of Nur | The original finding aid described this photograph as: Base: Banda Aceh State: Sumatra Country: Indonesia (IDN) Scene Ca | 2 March 20 | scene 11
+c037 | real | New housing following 2004 tsunami. Aceh, Indonesia, 2005. Photo- AusAID (107099 | New housing following 2004 tsunami. Aceh, Indonesia, 2005. Photo: AusAID | 2005-10-11 | scene 12
+c038 | real | IOM Builds Homes for Refugees in Cot Paya - Banda Aceh (10705465304).jpg | Workers construct homes for tsunami refugees in Cot Paya, on the outskirts of Banda Aceh. Indonesia 2005. Photo: IOM | 2005-06-25 | scene 12
+c039 | real | Training Brazilian national team before the match against Croatia at the FIFA Wo | Brazil national team training for 1 day before the start of the first game of the 2014 World Cup qualifier against Croat | 2014-06-11 | scene 13
+c040 | real | Estadio Da Luz Benfica.jpg | Imagén del interior del Estadio Da Luz desde el fondo. | 2025-10-04 | scene 13
+c041 | real | Museum tsunami aceh.jpg | Museum tsunami aceh | 2023-07-02 | scene 15
+c042 | real | KITLV - 89955 - Lambert & Co. - A teukoe (knight) of the west coast of Aceh with | A teukoe (knight) of the west coast of Aceh with his bride. | circa 1880 | scene 16
+c043 | real | Meuseujid Bayturrahim Ulèë Lheuë.JPG | Mesjid Baiturrahim Ulèë Lheuë | 2010-06-14 | scene 16
+c044 | real | US Navy 050102-N-9593M-040 A village near the coast of Sumatra lays in ruin afte | Indian Ocean (Jan. 2, 2005) – A village near the coast of Sumatra lies in ruins after the Tsunami that struck South East | Taken on 2 | scene 1
+c045 | real | US Navy 050119-N-2560Y-298 Aerial view of Banda Aceh, Sumatra, three weeks after | Indonesia (Jan. 19, 2005) - Aerial view of Banda Aceh, Sumatra, three weeks after a Tsunami devastated the coastal regio | Taken on 1 | scene 1
+c046 | real | Indian Ocean Earthquake2004.png |  | scene 3
+c047 | real | Lhoknga beach, Aceh 20140912 113920.jpg | Lhoknga beach in Aceh Lhok Nga beach sits at the west tip of Sumatra Island. This beach is in Lhoknga town not far from  | 2014-09-12 | scene 4
+c048 | real | Pasar Peunayong, Banda Aceh.jpg | Peunayong wet market, Banda Aceh | 2011-04-24 | scene 5
+c049 | real | Banjir Kanal Krueng Aceh yang berakhir di Samudra Hindia; 2013.jpg | Dukun Santet Krueng Jreu Aceh. | 2013-05-29 | scene 5
+c050 | real | Hutan mangrove.jpg | Mangrove forest in Gosong Telaga, North Singkil District, Aceh Singkil Regency, Aceh | 2020-05-11 | scene 7
+c051 | real | Samyang Noodles.jpg | This is an image with the theme "Farm to Plate" from: | 2023-09-06 | scene 7
+c052 | real | US Navy 050111-N-9079D-167 An SH-60F Seahawk helicopter heads to Sultan Iskandar | Indian Ocean (Jan. 11, 2005) – An SH-60F Seahawk helicopter, assigned to the “Golden Falcons” of Helicopter Anti-Submari | 2005-01-11 | scene 8
+c053 | real | US Navy 050101-N-6817C-028 Helicopters depart USS Abraham Lincoln (CVN 72) en ro | Indian Ocean (Jan. 1, 2005) – Seahawk helicopters assigned to Helicopter Anti-Submarine Squadron Two (HS-2) “Golden Falc | 2005-01-01 | scene 8
+c054 | real | US Navy 050105-N-6020P-115 Secretary of State Colin Powell speaks to members of  | Aceh, Sumatra, Indonesia (Jan. 5, 2005) – Secretary of State Colin Powell speaks to members of the international press a | Taken on 5 | scene 9
+c055 | real | 060728-N-3714J-080 (July 28, 2006)US Navy (USN) Builder 3rd Class (BU3) Russell  | The original finding aid described this photograph as: Base: Banda Aceh Country: Indonesia (IND) Scene Camera Operator:  | 28 July 20 | scene 11
+c056 | real | US Navy 050301-N-8629M-498 Flyers with information about missing persons line th | Banda Aceh, Sumatra, Indonesia (Mar. 1, 2005) - Flyers with information about missing persons line the walls outside Ten | Taken on 1 | scene 12
+c057 | real | IOM Builds Homes for Refugees in Cot Paya - Banda Aceh (10705477756).jpg | Workers construct homes for tsunami refugees in Cot Paya, on the outskirts of Banda Aceh. Indonesia 2005. Photo: IOM | 2005-06-25 | scene 12
+c058 | real | Pengecatan Museum Tsunami.jpg | Pekerjaan melakukan pengecatan Museum Tsunami di Banda Aceh, Aceh pada 20 September 2021. | 2021-09-20 | scene 15
+c059 | real | Gecarc laland 080701-0416 sim.JPG | Gecarcoidea humei. Simeulue Island, Aceh, Indonesia. | 2008-07-01 | scene 15
+c060 | real | School children playing at a USAID funded school that is locate at a site along  | USAID/danumurthi mahendra | 2008-03-13 | scene 16
+c061 | real | Coast of Banda Aceh 2-12-05 050212-N-1450G-012.jpg | Banda Aceh, Sumatra, Indonesia (Feb. 12, 2005) - Six weeks after the tsunami hit Banda Aceh on the island of Sumatra, In | 2005-02-12 | scene 1
+c062 | real | US Navy 050106-N-4166B-313 An aerial view of two ships that were washed ashore a | Aceh, Sumatra, Indonesia (Jan. 6, 2005) – An aerial view of two ships that were washed ashore at the waterfront of an in | 2005-01-06 | scene 1
+c063 | real | Tibang, Syiah Kuala, Banda Aceh City, Aceh, Indonesia - panoramio (4).jpg | Tibang, Syiah Kuala, Banda Aceh City, Aceh, Indonesia | Taken on 6 | scene 2
+c064 | real | US Navy 050125-N-9712C-001 Construction Electrician 2nd Class Jon Nelson checks  | Banda Aceh, Sumatra, Indonesia (Jan. 25, 2005) - Construction Electrician 2nd Class Jon Nelson checks corroded wires and | 2005-01-25 | scene 4
+c065 | real | Krueng Aceh.jpg | Aceh River in Peunayông, Banda Aceh | 7 August 2 | scene 5
+c066 | real | Krueng Cut river, Banda Aceh; February 2020.jpg | Krueng Cut river, Banda Aceh. | 2020-02-16 | scene 5
+c067 | real | Mangrove forest reforestation.jpg | Two peoples of Kampong Jawa Banda Aceh, was planting mangrove saplings on vacant land on the seaside, mangrove forest pr | 2015-02-24 | scene 7
+c068 | real | HK food 營多撈麵 IndoMie Instant noodle seasoning sauce October 2022 Px3 02.jpg | HK zh:營多撈麵 IndoMie Instant noodle in October 2022 | 2022-10-31 | scene 7
+c069 | real | US Navy 050112-N-6074Y-135 An MH-60S Knighthawk helicopter idles on a provincial | Island of Sumatra, Indonesia (Jan. 12, 2005) - An MH-60S Knighthawk helicopter, assigned to the "Gunbearers" of Helicopt | Taken on 1 | scene 8
+c070 | real | US Navy 050101-N-6817C-084 Helicopters depart USS Abraham Lincoln (CVN 72) en ro | Indian Ocean (Jan. 1, 2005) – Seahawk helicopters assigned to Helicopter Anti-Submarine Squadron Two (HS-2) “Golden Falc | 2005-01-01 | scene 8
+c071 | real | Deputy Secretary of Defense Paul Wolfowitz shakes hands and talks with sailors h | Deputy Secretary of Defense Paul Wolfowitz shakes hands and talks with sailors handling relief supplies at Banda Aceh, I | Taken on 1 | scene 9
+c072 | real | 060726-N-3931M-037 (July 26, 2006)US Navy (USN) Builder 3rd Class (BU3) Russell  | The original finding aid described this photograph as: Base: Banda Aceh Country: Indonesia (IND) Scene Camera Operator:  | 26 July 20 | scene 11
+c073 | real | New housing following 2004 tsunami. Aceh, Indonesia, 2005. Photo- AusAID (107096 | New housing following 2004 tsunami. Aceh, Indonesia, 2005. Photo: AusAID | 2005-10-11 | scene 12
+c074 | real | IOM Manufacturing Facility for Homes - Banda Aceh (10705664233).jpg | Workers at the Lambaro factory finish concrete slabs which will be used in the construction of new homes for tsunami ref | 2005-05-16 | scene 12
+c075 | real | Aceh Tsunami Museum site visit; February 2020 (04).jpg | Aceh Tsunami Museum site visit, to take photos of its interior and museum objects. | 2020-02-10 | scene 15
+c076 | real | Gecarc laland 080701-0419 sim.JPG | Gecarcoidea humei, ca. 10cm CW. Simeulue Island, Aceh, Indonesia. | 2008-07-01 | scene 15
+c077 | real | Map of the coast of Atjeh from ca. 1602.jpg | Map of the coast of Atjeh in Sumatra, by Reijer Cornelisz, ca. 1603 | 1602 | scene 16
+c078 | real | Banda Aceh following the 2004 Indian Ocean Tsunami. Indonesia 2005. Photo- AusAI | Banda Aceh following the 2004 Indian Ocean Tsunami. Indonesia 2005. Photo: AusAID | 2005-04-11 | scene 1
+c079 | real | US Navy 050101-N-1229B-261 Aerial view of devastation surrounding the city of Ba | Banda Aceh, Sumatra, Indonesia (Jan. 1, 2005) - Aerial view of devastation surrounding the city of Banda Aceh, viewed fr | Taken on 1 | scene 1
+c080 | real | Illiza Saaduddin Djamal Walikota Banda Aceh 2025.png | Foto Resmi Wali Kota Banda Aceh 2025-2030 | 2025-02-14 | scene 2
+c081 | real | Tibang, Syiah Kuala, Banda Aceh City, Aceh, Indonesia - panoramio (3).jpg | Tibang, Syiah Kuala, Banda Aceh City, Aceh, Indonesia | Taken on 6 | scene 2
+c082 | real | KITLV - 82486 - Lambert Co., G.R. - Singapore - Aceh River seen from the Peunaju | Aceh River seen from the Peunajung bridge at Banda Aceh (Kotaraja) against the backdrop of the Great Mosque. | 1896date Q | scene 5
+c083 | real | HK food 營多撈麵 IndoMie Instant noodle seasoning sauce October 2022 Px3 01.jpg | HK zh:營多撈麵 IndoMie Instant noodle in October 2022 | 2022-10-31 | scene 7
+c084 | real | US Navy 050119-N-2560Y-320 Near Banda Aceh, local children help unload humanitar | Sumatra, Indonesia (Jan. 19, 2005) - Near Banda Aceh, local children help unload humanitarian relief supplies from helic | Taken on 1 | scene 8
+c085 | real | US Navy 050108-N-6736W-005 Chief Electrician's Mate Conrad Capindo, assigned to  | Banda Aceh, Sumatra, Indonesia (Jan. 8, 2005) – Chief Electrician’s Mate Conrad Capindo, assigned to USS Abraham Lincoln | 2005-01-08 | scene 8
+c086 | real | US Navy 050124-N-0499M-031 An Australian Army Soldier organizes crates of relief | Banda Aceh, Sumatra, Indonesia (Jan. 24, 2005) - An Australian Army Soldier organizes crates of relief supplies at Sulta | 2005-01-24 | scene 9
+c087 | real | US Navy (USN) Captain (CAPT) Conrad B. Divis (right), Commander, Maritime Pre-po | The original finding aid described this photograph as: Base: Banda Aceh State: Sumatra Country: Indonesia (IDN) Scene Ca | 16 March 2 | scene 11
+c088 | real | IOM Manufacturing Facility for Homes - Banda Aceh (10705659933).jpg | An IOM worker prepares the molds for concrete slabs which will be used in the construction of new homes for tsunami refu | 2005-05-14 | scene 12
+c089 | real | CR&TW Thumbs Up.JPG | Mangrove Care Forum Bali Ambassador | 2013-03-09 | scene 14
+c090 | real | Aceh Tsunami Museum site visit; February 2020 (03).jpg | Aceh Tsunami Museum site visit, to take photos of its interior and museum objects. | 2020-02-10 | scene 15
+c091 | real | Approaching storm at Lasikin Beach.jpg | The picture was taken in a late afternoon at Lasikin Beach on Simeulue Island, Aceh Province, Indonesia | 2005-06-19 | scene 15
+c092 | real | US Navy 050106-N-4166B-024 An aerial view of Tsunami-stricken Aceh, Sumatra, Ind | Jan. 6, 2005 - An aerial view of Tsunami-stricken Aceh, Sumatra, Indonesia. Helicopters assigned to Carrier Air Wing Two | 2005-01-06 | scene 1
+c093 | real | Tibang, Syiah Kuala, Banda Aceh City, Aceh, Indonesia - panoramio (7).jpg | Tibang, Syiah Kuala, Banda Aceh City, Aceh, Indonesia | Taken on 6 | scene 2
+c094 | real | Krok Kruëng Acèh.jpg | Pengerukan Krueng Aceh | 2014-07-17 | scene 5
+c095 | real | Twilight Silhouettes of Wild Grass - Aceh.jpg | "A beautiful sunset captured over a tranquil lake surrounded by mangrove trees in rural Indonesia." | 2025-05-26 | scene 7
+c096 | real | HK food 營多撈麵 IndoMie Instant noodle 麵餅 base October 2022 Px3 02.jpg | HK zh:營多撈麵 IndoMie Instant noodle in October 2022 | 2022-10-31 | scene 7
+c097 | real | US Navy 050112-N-3823K-110 U.S. Navy Sailors carry relief supplies to an Austral | Banda Aceh, Sumatra, Indonesia (Jan. 12, 2005) - U.S. Navy Sailors carry relief supplies to an Australian Army UH-1 Iroq | Taken on 1 | scene 8
+c098 | real | US Navy 050102-N-9293K-157 Seahawk helicopters depart USS Abraham Lincoln (CVN 7 | Indian Ocean (Jan. 2, 2005) – Seahawk helicopters, assigned to the “Golden Falcons” of Helicopter Anti-Submarine Squadro | 2005-01-02 | scene 8
+c099 | real | US Navy 050112-N-3823K-001 Two Naval Flight Officers discuss plans concerning mo | Banda Aceh, Sumatra, Indonesia (Jan. 12, 2005) - Two Naval Flight Officers, assigned to the “Lancers” of Electronic Atta | 2005-01-12 | scene 9
+c100 | real | IOM Manufacturing Facility for Homes - Banda Aceh (10705410825).jpg | Workers construct a second building at the Lambaro factory, where concrete slabs are manufactured for the construction o | 2005-06-25 | scene 12
+c101 | real | Aceh Tsunami Museum site visit; February 2020 (34).jpg | Aceh Tsunami Museum site visit, to take photos of its interior and museum objects. | 2020-02-10 | scene 15
+c102 | real | AMH-5139-NA Map of the North coast of Sumatra and Poeloe Weij.jpg | Title in the Leupe catalogue (National Archives): Kaart van de Noordkust van Sumatra, tusschen de Bocht van Interduniz e | between 16 | scene 16
+c103 | real | US Navy 050101-N-1229B-269 An aerial view of Banda Ache from an SH-60F Seahawk a | Sumatra, Indonesia (Jan. 1, 2005) - An aerial view of Banda Ache from an SH-60F Seahawk assigned to Helicopter Anti-Subm | Taken on 1 | scene 1
+c104 | real | Tibang, Syiah Kuala, Banda Aceh City, Aceh, Indonesia - panoramio (5).jpg | Tibang, Syiah Kuala, Banda Aceh City, Aceh, Indonesia | Taken on 6 | scene 2
+c105 | real | The Gesture of Aceh Corner 01.jpg | a group of children presented Saman Dance to guests who were visitting their hometown where is far away from the capital | 2019-01-03 | scene 5
+c106 | real | HK food 營多撈麵 IndoMie Instant noodle 麵餅 base October 2022 Px3 06.jpg | HK zh:營多撈麵 IndoMie Instant noodle in October 2022 | 2022-10-31 | scene 7
+c107 | real | US Navy 050104-N-6074Y-016 A Landing Signals Enlisted (LSE) Sailor launches a SH | Indian Ocean (Jan. 4, 2005) – A Landing Signals Enlisted (LSE) Sailor launches a SH-60F Seahawk helicopter, assigned to  | Taken on 4 | scene 8
+c108 | real | US Navy 050107-N-0057P-335 The Nimitz-class aircraft carrier USS Abraham Lincoln | Indian Ocean (Jan. 7, 2005) - The Nimitz-class aircraft carrier USS Abraham Lincoln (CVN 72) off the coast of Banda Aceh | Taken on 7 | scene 8
+c109 | real | US Navy 050104-N-9293K-436 Indonesian children wait for food and humanitarian re | Aceh, Sumatra, Indonesia (Jan. 4, 2005) - Indonesian children wait for food and humanitarian relief at Sultan Iskandar M | 2005-01-04 | scene 9
+c110 | real | IOM workers construct homes for tsunami refugees (10705481844).jpg | IOM workers fit together the concrete slabs for new homes that will house tsunami refugees. This construction project is | 2005-05-13 | scene 12
+c111 | real | Estadio da luz.jpg | stadio dall'alto | 2010-07-29 | scene 13
+c112 | real | Aceh Tsunami Museum site visit; February 2020 (09).jpg | Aceh Tsunami Museum site visit, to take photos of its interior and museum objects. | 2020-02-10 | scene 15
+c113 | real | US Navy 050114-N-4166B-017 An Indonesian Woman searches through debris in the ra | Banda Aceh, Sumatra, Indonesia (Jan. 14, 2004) - An Indonesian Woman searches through debris in the rain, where her hous | 2004-01-14 | scene 1
+c114 | real | US Navy 050101-N-1229B-243 An aerial view of the countryside south of Banda Ache | Sumatra, Indonesia (Jan. 1, 2005) - An aerial view of the countryside south of Banda Ache, Sumatra, viewed from an SH-60 | Taken on 1 | scene 1
+c115 | real | Hkbp Banda Aceh Distrik X.jpg | Gereja ini berlokasi di Jl. Pelangi No.9 Kampung Mulia, Kec. Kuta Alam, Kota Banda Aceh | 2026-01-11 | scene 2
+c116 | real | Tibang, Syiah Kuala, Banda Aceh City, Aceh, Indonesia - panoramio (1).jpg | Tibang, Syiah Kuala, Banda Aceh City, Aceh, Indonesia | Taken on 6 | scene 2
+c117 | real | The Gesture of Aceh Corner 02.jpg | a group of children presented Saman Dance to guests who were visitting their hometown where is far away from the capital | 2019-01-03 | scene 5
+c118 | real | HK food 營多撈麵 IndoMie Instant noodle 麵餅 base October 2022 Px3 01.jpg | HK zh:營多撈麵 IndoMie Instant noodle in October 2022 | 2022-10-31 | scene 7
+c119 | real | US Navy 050109-N-4166B-200 The Nimitz-class aircraft carrier USS Abraham Lincoln | Indian Ocean (Jan. 9, 2005) – The Nimitz-class aircraft carrier USS Abraham Lincoln (CVN 72) underway in the Indian Ocea | 2005-01-09 | scene 8
+c120 | real | US Navy 050104-N-9293K-343 Indonesian citizens wait for food and humanitarian re | Aceh, Sumatra, Indonesia (Jan. 4, 2005) - Indonesian citizens wait for food and humanitarian relief at Sultan Iskandar M | 2005-01-04 | scene 9
+c121 | real | IOM workers construct homes for tsunami refugees (10705485104).jpg | IOM workers transport the concrete slabs for new homes that will house tsunami refugees. This construction project is lo | 2005-05-13 | scene 12
+c122 | real | Felipão cropped.jpg | Felipão, Brazilian Football Coach | 2014 | scene 13
+c123 | real | Estadio da Luz 2012.jpg | Benfica's Estádio da Luz in Lisbon, Portugal | 2012-08-25 | scene 13
+c124 | real | Aceh Tsunami Museum site visit; February 2020 (42).jpg | Aceh Tsunami Museum site visit, to take photos of its interior and museum objects. | 2020-02-10 | scene 15
+c125 | real | US Navy 050101-N-1229B-245 An aerial view of the countryside south of Banda Ache | Sumatra, Indonesia (Jan. 1, 2005) - An aerial view of the countryside south of Banda Ache, Sumatra, viewed from an SH-60 | Taken on 1 | scene 1
+c126 | real | KruëngAcèh.JPG | Aceh River | 2009 | scene 5
+c127 | real | HK food 營多撈麵 IndoMie Instant noodle 麵餅 base October 2022 Px3 03.jpg | HK zh:營多撈麵 IndoMie Instant noodle in October 2022 | 2022-10-31 | scene 7
+c128 | real | US Navy 050101-N-6074Y-042 Crew members plot the ships course for USS Abraham Li | Indian Ocean (Jan. 1, 2005) - Quartermaster Seaman Apprentice Derek J. Scott of Detroit Lakes, Minn., left, and Quarterm | Taken on 1 | scene 8
+c129 | real | Idea1 (10704170504).jpg | IOM workers stake out the foundation and fit together the concrete slabs for new homes that will house tsunami refugees. | 2005-05-13 | scene 12
+c130 | real | Salvascolary.jpg | סלבה ברזילאי וסקולרי מאמן נבחרת ברזיל 2002 | Taken in 2 | scene 13
+c131 | real | Estadio del Benfica.jpg | Imagen del Estadio de Luz por dentro | 2025-10-04 | scene 13
+c132 | real | Aceh Tsunami Museum site visit; February 2020 (35).jpg | Aceh Tsunami Museum site visit, to take photos of its interior and museum objects. | 2020-02-10 | scene 15
+c133 | real | US Navy 050101-N-1229B-257 An aerial view of the countryside south of Banda Ache | Sumatra, Indonesia (Jan. 1, 2005) - An aerial view of the countryside south of Banda Ache, Sumatra, viewed from an SH-60 | Taken on 1 | scene 1
+c134 | real | Tibang, Syiah Kuala, Banda Aceh City, Aceh, Indonesia - panoramio (2).jpg | Tibang, Syiah Kuala, Banda Aceh City, Aceh, Indonesia | Taken on 6 | scene 2
+c135 | real | HK food 營多撈麵 IndoMie Instant noodle 麵餅 cooked food with seasoning sauce October  | HK zh:營多撈麵 IndoMie Instant noodle in October 2022 | 2022-10-31 | scene 7
+c136 | real | US Navy 050103-N-9951E-001 The Nimitz-class aircraft carrier USS Abraham Lincoln | Indian Ocean (Jan. 3, 2005) - The Nimitz-class aircraft carrier USS Abraham Lincoln steams off the coast of Aceh, Sumatr | 2005-01-03 | scene 8
+c137 | real | Aceh Tsunami Museum site visit; February 2020 (38).jpg | Aceh Tsunami Museum site visit, to take photos of its interior and museum objects. | 2020-02-10 | scene 15
+c138 | real | US Navy 050101-N-1229B-253 An aerial view of the countryside south of Banda Ache | Sumatra, Indonesia (Jan. 1, 2005) - An aerial view of the countryside south of Banda Ache, Sumatra, viewed from an SH-60 | Taken on 1 | scene 1
+c139 | real | Tibang, Syiah Kuala, Banda Aceh City, Aceh, Indonesia - panoramio (6).jpg | Tibang, Syiah Kuala, Banda Aceh City, Aceh, Indonesia | Taken on 6 | scene 2
+c140 | real | HK food 營多撈麵 IndoMie Instant noodle 麵餅 cooked food with seasoning sauce October  | HK zh:營多撈麵 IndoMie Instant noodle in October 2022 | 2022-10-31 | scene 7
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 56.7s)
+  0.46  Pertengahan Januari dua ribu lima,
+  2.98  Pantai di pinggir Banda Aceh sudah bukan pantai lagi.
+  6.89  Yang ada hanya lumpur, kayu patah,
+  10.18  dan sisa rumah yang tidak bisa dikenali.
+  13.21  Sudah hampir tiga minggu sejak air laut datang,
+  17.05  harapan untuk menemukan orang yang masih hidup hampir habis.
+  21.21  Lalu, di antara puing itu, ada yang bergerak.
+  25.28  Seorang anak kecil, berjalan sendirian.
+  28.95  Tubuhnya kurus, kulitnya penuh luka,
+  31.83  dan ia kelihatan bingung yang paling mencolok justru bajunya.
+  36.47  Kaos merah tim nasional Portugal dengan nama Rui Costa di punggungnya.
+  41.66  Umurnya tujuh tahun, namanya Martunis.
+  45.42  Bagaimana seorang anak bisa hidup selama itu sendirian
+  49.25  di tempat seperti ini? Dan kenapa sampai
+  51.75  hari ini kisahnya masih diceritakan dengan beberapa versi yang berbeda?
+SCENE 02 (chapter card: MINGGU PAGI) (length 65s)
+  0.48  Kita mundur ke hari Minggu pagi, dua puluh enam Desember dua ribu empat.
+  5.96  Martunis tinggal di Tibang.
+  8.26  Sebuah kampung di kecamatan Syiah Kuala, Banda Aceh.
+  12.90  Ini daerah pesisir.
+  14.74  Dan ayahnya, Sarbini, bekerja di tambak.
+  19.36  Martunis waktu itu masih kelas tiga SD.
+  23.21  Di rumah ada ibunya, Salwa,
+  26.10  kakaknya Nurul Ala yang berumur dua belas tahun,
+  29.54  dan adiknya Annisa yang baru dua tahun.
+  32.62  Seperti banyak anak lain di hari libur, rencananya cuma satu, main bola.
+  38.42  Ia sudah memakai kaus ke sayangannya.
+  41.21  Kaus Portugal yang dibeli di kota.
+  44.33  Bukan kaus asli.
+  46.33  Hanya ti ruan yang harganya murah.
+  48.81  Beberapa bulan sebelumnya, Portugal baru saja menjadi tuan rumah Piala Eropa.
+  54.33  Dan kaus seperti itu sedang populer di mana mana.
+  58.10  Tidak ada yang menyangka bahwa kaus murah itu nanti akan dikenal di seluruh dunia.
+SCENE 03 (length 70.3s)
+  0.50  Pukul tujuh lima puluh delapan pagi dasar laut di sebelah barat Aceh pecah.
+  5.78  Pusat gempa nya sekitar seratus enam puluh kilometer dari pesisir di utara
+  10.74  Pulau Simeulue.
+  12.26  Kekuatannya di atas magnitude dua sembilan,
+  15.54  salah satu gempa terbesar yang pernah tercatat.
+  18.42  Patahannya memanjang lebih dari seribu dua ratus kilometer dan prosesnya
+  23.21  berlangsung paling sedikit sepuluh menit.
+  25.95  Dasar laut terangkat beberapa meter dan air dalam jumlah yang luar biasa
+  30.89  besar ikut terdorong.
+  32.73  Di laut dalam, gelombang seperti ini hampir tidak terlihat,
+  36.82  tetapi kecepatannya bisa mencapai lima ratus sampai seribu kilometer per jam.
+  41.85  Baru ketika mendekati pantai yang dangkal,
+  44.50  ia melambat dan airnya naik menjadi dinding.
+  48.22  Di Samudra, Hindia, waktu itu belum ada sistem peringatan tsunami.
+  53.37  Tidak ada sirene, tidak ada pesan.
+  56.79  Di beberapa tempat di Aceh, laut justru surut jauh dan orang-orang turun
+  61.93  ke pantai mengambil ikan yang terdampar.
+  65.29  Padahal, waktu yang tersisa tinggal sekitar dua puluh menit.
+SCENE 04 (chapter card: AIR DATANG) (length 61.7s)
+  0.51  Tentang apa yang terjadi berikutnya, ada dua cerita.
+  4.34  Yang pertama datang dari Martunis sendiri,
+  6.90  ketika ia diwawancarai CNN Indonesia sepuluh tahun kemudian.
+  11.38  Katanya, ia sedang main bola di belakang rumah bersama delapan temannya.
+  16.42  Setelah gempa, ibunya berteriak, menyeruhnya memanggil ayah ditambak.
+  22.03  Ia berlari ke sana.
+  23.94  Tetapi sebelum ia sampai kembali ke rumah,
+  26.74  air sudah memenuhi jalan dan teman-temannya berlarian.
+  30.82  Versi kedua ditulis beberapa media lain.
+  33.94  Di versi itu, Martunis bersama ibu, kakak,
+  37.48  dan adiknya naik mobil pickup milik tetangga untuk menyelamatkan diri.
+  43.06  Mobil itu digulung ombak dan tenggelam.
+  46.42  Ia sempat memegang legan adiknya, tetapi pegangan itu terlepas.
+  51.40  Kita tidak bisa memastikan versi mana yang paling tepat,
+  55.06  yang sama di kedua cerita hanya akhirnya, air memisahkan Martunis dari keluarganya.
+SCENE 05 (length 81.7s)
+  0.50  Air yang masuk ke Banda Aceh bukan air laut yang biru.
+  5.06  Saksi di kota menceritakan tiga gelombang besar.
+  8.34  Yang pertama naik perlahan, hanya sampai ke dasar bangunan.
+  12.81  Beberapa menit kemudian, laut tiba-tiba surut.
+  16.33  Lalu datang dua gelombang berikutnya.
+  18.81  Tinggi, curam, dan hitam.
+  21.93  Ada yang menyebutnya raksasa hitam.
+  24.41  Ada yang menyebutnya gunung.
+  26.57  Di kawasan Ulee, hee tingginya sekitar dua belas meter.
+  30.73  Di beberapa bagian kota,
+  32.80  air masuk sampai tiga atau empat kilometer ke daratan.
+  36.88  Di tengah arus itu, Martunis mencari apa saja yang bisa dipegang.
+  42.08  Menurut ceritanya sendiri, yang pertama lewat adalah sebuah kursi sekolah.
+  47.52  Kursi itu terlepas.
+  49.28  Lalu sebuah kasur muncul dari belakang dan ia mengapung di atasnya.
+  54.39  Sampai kasur itu tenggelam juga.
+  56.87  Setelah itu, ia tersangkut di sebuah pohon.
+  60.56  Ia inget terbawa melewati kawasan Peunayong di tengah kota.
+  65.11  Tubuhnya sudah kelelahan dan akhirnya ia pasrah.
+  69.04  Ia tidak sadar lagi ketika ombak membawanya pergi.
+  72.55  Hari pertama belum selesai.
+  74.63  Dan di petai yang nanti dipegang para pencari,
+  77.44  ia hanya satu titik yang tidak diketahui siapa pun.
+SCENE 06 (chapter card: SENDIRIAN) (length 57.3s)
+  0.42  Ketika ia membuka mata, hari sudah subuh.
+  4.02  Senin, dua puluh tujuh Desember, Air sudah pergi.
+  7.94  Martunis terbaring di atas sebuah sofa di dekat makam Syiah Kuala,
+  12.83  ulama besar Aceh yang namanya dipakai untuk kecamatan itu.
+  17.12  Daerah di sekitarnya adalah rawa-rawa di tepi laut.
+  21.20  Ia melihat ke sekeliling dan tidak menemukan satu orang pun yang hidup.
+  26.08  Hanya jenazah di banyak tempat.
+  28.66  Ia ingin pergi, tetapi tidak bisa karena jalannya sudah putus.
+  33.76  Coba bayangkan, dari ketinggian seorang anak tujuh tahun,
+  37.99  tidak ada rumah yang bisa dijadikan patokan,
+  41.18  tidak ada jalan yang mengarah pulang,
+  43.84  tidak ada suara yang ia kenal.
+  46.35  Kampungnya sebenarnya tidak jauh,
+  48.71  masih di kecamatan yang sama,
+  50.79  tetapi setelah tsunami,
+  52.79  jarak yang dekat pun bisa menjadi tempat yang tidak terjangkau.
+SCENE 07 (length 63.6s)
+  0.58  Hari kedua, hari kelima, hari kesepuluh.
+  4.98  Bagaimana ia bertahan?
+  7.05  Jawabannya sederhana.
+  8.81  Dan justru itu yang membuatnya berat untuk didengar.
+  12.33  Laut yang menghancurkan rumah- rumah juga membawa isinya.
+  16.24  Di antara puing, Martunis menemukan bungkus mie instan yang hanyut.
+  21.37  Ia memakannya mentah.
+  23.28  Untuk minum, ia mengambil sisa air dari botol bekas dan menurut laporan lain,
+  29.19  juga air dari genangan.
+  31.33  Siang hari panas matahari langsung menaik kulitnya.
+  34.95  Sampai kulit itu mulai mengelupas.
+  37.42  Di dadanya ada luka karena paku.
+  40.65  Malam hari ia sendirian di antara orang-orang yang sudah meninggal.
+  45.42  Ketika ditanya apa yang ia pikirkan selama itu, jawabannya pendek.
+  50.62  Ia memikirkan ibunya, adiknya, kakaknya, dan ayahnya.
+  56.29  Dan selama itu, ia masih memakai kaos Portugal yang ia pakai sejak Minggu pagi.
+SCENE 08 (chapter card: PETA PENCARIAN) (length 79.2s)
+  0.58  Sekarang kita lihat dari sisi yang lain.
+  3.30  Dari sisi orang yang mencari.
+  5.46  Bayangkan, peta pesisir Aceh yang dibagi menjadi kota-kota kecil.
+  10.34  Setiap kota harus didatangi.
+  12.74  Tetapi dari mana harus mulai?
+  15.06  Survei dari helikopter memperlihatkan permukiman yang hilang seluruhnya.
+  20.02  Dengan kerusakan sampai beberapa kilometer ke dalam.
+  23.79  Di Banda Aceh,
+  25.14  di daerah yang menghadap laut, hampir semua bangunan tersapu bersih.
+  29.86  Di pantai Barat, kota seperti Calang dan Meulaboh ikut hancur.
+  34.33  Di Meulaboh, air masuk sampai kira- kira lima kilometer ke daratan.
+  38.97  Di beberapa tempat, yang masih berdiri hanya masjid.
+  42.78  Sungai Aceh bahkan mengalir berbalik arah.
+  45.93  Dan membawa puing serta korban dari
+  48.27  kampung-kampung pesisir sampai empat puluh kilometer ke hulu.
+  52.74  Artinya,
+  53.85  orang yang hilang di satu kota bisa ditemukan di kota lain yang sangat jauh.
+  59.53  Satu kota di chorek, lalu masih ada ratusan kota lain.
+  63.69  Dan di setiap kota, para petugas
+  65.86  dan relawan lebih sering menemukan yang meninggal daripada yang hidup.
+  70.33  Salah satu kota itu adalah rawa di dekat makam Syiah Kuala.
+  75.13  Selama berhari-hari, kota itu tetap kosong.
+SCENE 09 (length 73.4s)
+  0.54  Ada satu hal lagi yang membuat pencarian di Aceh berbeda.
+  4.47  Ketika tsunami datang, daerah ini sedang berada dalam konflik.
+  9.05  Sejak seribu sembilan ratus tujuh puluh enam,
+  11.66  Gerakan Aceh Merdeka berperang dengan pemerintahan Indonesia,
+  15.58  dan sebelum bencana,
+  17.20  akses untuk wartawan dan pekerja bantuan dibatasi.
+  20.86  Setelah tsunami, pembatasan itu dibuka supaya bantuan internasional bisa masuk.
+  26.23  Pada dua puluh delapan Desember, dua hari setelah bencana,
+  30.56  GAM mengumumkan gencatan senjata.
+  33.20  Maka datanglah tim medis,
+  35.11  lembaga kemanusiaan, dan juga kru televisi dari banyak negara.
+  39.98  Secara keseluruhan, sumbangan dunia untuk negara-negara yang
+  43.69  terkena tsunami mencapai lebih dari empat belas miliar dolar.
+  48.15  Uang sebanyak itu tidak bisa mengembalikan orang yang hilang,
+  52.06  tetapi bisa mengirim dokter, tenda, dan air bersih.
+  56.78  Dan tanpa pintu yang terbuka itu, orang- orang yang nanti membawa Martunis ke rumah
+  61.76  sakit mungkin tidak pernah berada di sana.
+  65.01  Delapan bulan kemudian, pada lima Agustus dua ribu lima,
+  69.41  perjanjian damai ditandatangani di Helsinki.
+SCENE 10 (chapter card: DITEMUKAN) (length 68.2s)
+  0.58  Lalu sampaikan kita di hari itu.
+  2.90  Laporan di Indonesia menyebut tanggal lima belas Januari dua ribu lima.
+  7.06  Hampir semua orang mengenal angka dua puluh satu hari, tetapi sebuah
+  11.22  laporan yang terbit pada bulan yang sama menulis sembilan belas hari,
+  15.53  dan media lain menulis dua puluh hari.
+  18.41  Kalau kita hitung sendiri, dari dua puluh enam Desember sampai lima belas Januari
+  24.41  ada dua puluh hari atau dua puluh satu kalau hari pertama ikut dihitung.
+  29.61  Siapa yang menemukannya juga diceritakan berbeda.
+  33.53  Menurut Martunis, seorang warga Syiah Kuala yang pertama kali menemukannya,
+  38.65  lalu membawanya kepada wartawan asing yang sedang meliput.
+  42.56  Laporan media asing mengatakan bahwa crew televisi Inggris,
+  46.82  Sky News, yang melihatnya berjalan sendirian di antara puing.
+  51.52  Mungkin kedua cerita itu bertemu di tempat yang sama,
+  55.04  hanya dilihat dari sisi yang berbeda.
+  57.68  Yang pasti, hari itu satu kotak di peta akhirnya terisi.
+  62.00  Bukan dengan nama orang yang meninggal,
+  64.24  tetapi dengan nama seorang anak yang masih hidup.
+SCENE 11 (length 52.4s)
+  0.47  Martunis dibawa ke kantor lembaga Save the Children
+  4.02  dan kemudian dirawat di rumah sakit.
+  6.58  Ia sangat lemah dan kekurangan cairan, jadi ia harus di infus.
+  11.37  Tubuhnya penuh bekas gigitan.
+  13.61  Seorang anggota tim Save the Children mengatakan,
+  16.73  seandainya ia ditemukan sehari lebih lambat, ia mungkin tidak akan selamat.
+  21.76  Satu hari.
+  22.88  Di kantor itu ia diwawancarai oleh Sky News, masih dengan kaos yang sama.
+  28.33  Gambarnya menyebar ke seluruh Eropa dalam waktu singkat.
+  32.31  Di Portugal, foto anak itu muncul di banyak media sepanjang minggu tersebut.
+  37.67  Dan sebuah surat kabar di sana menulis bahwa ia telah mencuri
+  41.51  hati seluruh negeri.
+  43.59  Di ujung dunia yang lain, di tengah bencana yang begitu besar,
+  47.90  ada seorang anak kecil yang memakai warna tim nasional mereka.
+SCENE 12 (length 58.8s)
+  0.50  Berita itu juga sampai kepada orang yang paling penting.
+  4.19  Ayahnya, Sarbini,
+  6.09  ternyata selamat.
+  7.69  Mereka bertemu kembali,
+  9.45  dan media waktu itu menulis bahwa neneknya juga ada di sana.
+  13.92  Tetapi keluarga itu tidak pernah lengkap lagi.
+  17.15  Ibunya, kakaknya, dan adiknya
+  20.47  tidak pernah pulang.
+  22.07  Kehilangan seperti ini terjadi di sepanjang pesisir Aceh.
+  26.47  Perkiraan untuk Indonesia
+  28.55  adalah sekitar seratus tujuh puluh ribu orang meninggal atau hilang,
+  32.86  dan sekitar setengah juta orang kehilangan tempat tinggal.
+  36.94  Kita mengenal nama Martunis karena sebuah kaos dan sebuah kamera.
+  41.57  Ada begitu banyak anak lain yang kisahnya tidak pernah direkam.
+  45.41  Karena itu, kisah ini tidak bisa diceritakan hanya sebagai keajaiban.
+  50.28  Di dalamnya, ada juga tiga nama yang harus tetap disebut.
+  54.44  Salwa, Nurul Ala, dan Annisa.
+SCENE 13 (chapter card: SETELAHNYA) (length 70.7s)
+  0.43  Pelatih Portugal waktu itu, Luiz, Felipe, Scolari, menghubungi wartawan Sky,
+  5.66  News untuk menanyakan keadaan anak itu.
+  8.51  Ia mengatakan bahwa setelah melihat gambarnya di televisi,
+  12.42  mereka harus segera berbuat sesuatu.
+  15.14  Menurut Scolari, keteguhan Martunis adalah contoh bagi semua orang,
+  19.94  termasuk bagi para pemainnya sendiri.
+  22.98  Federasi Sepak Bola Portugal memberikan
+  25.94  sekitar empat puluh ribu euro untuk membangun kembali rumah keluarganya.
+  31.14  Pada Juni dua ribu lima, Martunis,
+  34.34  ayahnya, dan seorang dokter yang mendampinginya terbang ke Portugal.
+  39.46  Anak yang beberapa bulan sebelumnya makan mimen tah di rawa itu,
+  43.62  sekarang berdiri di samping pemain pemain yang dulu hanya ia lihat di televisi.
+  48.90  Cristiano Ronaldo juga datang ke Aceh pada tahun yang sama,
+  52.82  dan menurut laporan media, ikut membantu biaya sekolahnya.
+  57.30  Sejak itu, banyak media menyebut Martunis sebagai anak angkat Ronaldo.
+  62.58  Tetapi, setelah semua kamera pergi,
+  65.15  ia tetap pulang ke Tibang, ke kampung yang harus dibangun lagi dari awal.
+SCENE 14 (length 60.2s)
+  0.48  Mimpinya tidak berubah.
+  2.35  Ia ingin menjadi pemain sepak bola.
+  4.98  Pada tahun dua ribu lima belas, ketika ia sudah remaja,
+  9.15  akademi Sporting di Lisbon, klub tempat Ronaldo memulai karirnya,
+  14.02  menerima Martunis untuk berlatih.
+  16.51  Ia bilang itu seperti mimpi yang jadi kenyataan.
+  20.07  Tetapi hidup tidak selalu mengikuti naskah yang rapi.
+  23.62  Pada tahun dua ribu enam belas, lututnya cedera dalam sebuah pertandingan amal.
+  28.82  Dan ia berhenti bermain.
+  30.82  Ia mencoba masuk ke polisi, tetapi tidak lolos.
+  34.59  Sekarang ia dikenal sebagai pembuat video di internet.
+  38.20  Seorang wartawan yang datang ke rumahnya pada tahun dua ribu empat belas menulis
+  43.15  bahwa tidak mudah membuatnya tersenyum.
+  45.95  Setiap Desember, para wartawan datang lagi dan meminta cerita yang sama.
+  51.71  Bagi kita, itu kisah sepuluh atau dua puluh tahun yang lalu.
+  56.03  Bagi dia, itu hari terakhir bersama ibunya.
+SCENE 15 (length 73.5s)
+  0.58  Apa yang berubah sejak saat itu?
+  3.14  Sistem peringatan tsunami di bangun karena sebelum dua ribu empat memang tidak ada,
+  8.66  tetapi teknologi saja tidak cukup.
+  11.30  Pada Juni dua ribu tujuh, sirene di Aceh berbunyi karena kerusakan teknis.
+  16.84  Ribuan orang lari ke takutan, jalan macet,
+  20.26  dan warga yang trauma akhirnya memutus aliran listriknya.
+  24.90  Waktu itu, sistem tersebut juga baru menjangkal sebagian garis pantai.
+  30.02  Pada tahun dua ribu sembilan, pemerintah membuka museum tsunami di Aceh dengan
+  35.06  foto, kisah, dan simulasi gempa supaya orang tidak lupa.
+  40.10  Dan ada satu pelajaran yang jauh lebih tua.
+  43.06  Di Pulau Simeulue, yang paling dekat dengan pusat gempa, orang tua sudah lama
+  48.02  menceritakan tsunami tahun seribu sembilan ratus tujuh kepada anak-anaknya.
+  52.90  Pesannya sederhana:
+  54.42  kalau tanah berguncang keras, jangan tunggu, lari ke bukit.
+  59.06  Pada pagi itu, warga pulau tersebut lari ke bukit sebelum air datang.
+  64.18  Cerita lama itu diyakini ikut menyelamatkan mereka.
+  68.10  Mungkin itulah alasan terbaik untuk terus menceritakan kisah seperti ini.
+SCENE 16 (length 32.1s)
+  0.45  Sepuluh tahun setelah tsunami,
+  2.66  seorang fotografer mengambil gambar di kamar Martunis.
+  6.25  Di dindingnya tergantung kaus Portugal yang ia pakai waktu itu.
+  10.33  Kaus seorang anak tujuh tahun.
+  12.48  Bukan kaus asli dan harganya dulu tidak seberapa.
+  16.36  Tetapi kaus itulah yang dilihat orang ketika mereka hampir berhenti berharap.
+  21.27  Hari itu, wartawan yang datang bertanya, apa rencananya berikutnya?
+  26.54  Jawabannya tidak panjang.
+  28.46  Terus berlatih.
+  29.82  Terus berusaha.
