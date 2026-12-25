@@ -120,5 +120,15 @@
   "url": "",
   "at": "2026-12-25T10:05:44.135Z",
   "from": "network-hq"
+ },
+ {
+  "id": "62ebdad2-4623-422b-a842-99bc1487a034",
+  "type": "approve",
+  "slug": "alaat-amlaqa--neom-s-the-line",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-25T10:50:43.647Z",
+  "from": "network-hq"
  }
 ]
