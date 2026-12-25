@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:59:14.567Z",
+ "updated": "2026-12-25T19:00:38.982Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -151,20 +151,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-25T19:00:13.615Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Everest 1996: How One Storm Killed Eight Climbers",
-   "updated": "2026-12-25T18:01:04.633Z",
-   "preview": null,
+   "updated": "2026-12-25T19:00:13.615Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-death-zone--everest-1996-the-storm/draft-preview.mp4",
    "final": null
   },
   {
