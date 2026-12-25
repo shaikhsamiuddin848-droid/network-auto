@@ -424,5 +424,15 @@
   "topic": "Kaymaklı",
   "at": "2026-12-25T23:15:43.905Z",
   "from": "network-hq"
+ },
+ {
+  "id": "e120ce0d-16c8-4dce-a7e9-c46e20bed05d",
+  "type": "approve",
+  "slug": "cine-real--diarios-de-motocicleta-che-s-real-journey",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-25T23:20:44.583Z",
+  "from": "network-hq"
  }
 ]
