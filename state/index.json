@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:54:29.582Z",
+ "updated": "2026-12-25T18:58:18.189Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1404,20 +1404,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T17:26:39.775Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Derinkuyu: The Underground City Behind a Basement Wall",
-   "updated": "2026-12-25T17:26:39.775Z",
+   "updated": "2026-12-25T18:48:09.252Z",
    "preview": null,
    "final": null
   },
