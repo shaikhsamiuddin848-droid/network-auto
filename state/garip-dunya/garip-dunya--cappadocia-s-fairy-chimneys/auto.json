@@ -1,0 +1,63 @@
+{
+ "slug": "garip-dunya--cappadocia-s-fairy-chimneys",
+ "channel": "garip-dunya",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T22:31:17.180Z",
+   "at": "2026-12-25T22:34:18.254Z",
+   "result": {
+    "sources": 9,
+    "facts": false
+   },
+   "seconds": 179
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T22:34:18.255Z",
+   "at": "2026-12-25T22:34:19.374Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-25T22:34:19.375Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-25T22:34:19.375Z"
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:32:07.968Z",
+ "updated": "2026-12-25T22:34:23.551Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2969,6 +2969,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-25T22:28:11.145Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "garip-dunya--cappadocia-s-fairy-chimneys",
+   "channel": "garip-dunya",
+   "topic": "Cappadocia's fairy chimneys",
+   "status": "active",
+   "added": "2026-12-25",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-25T22:34:19.375Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-25T22:34:19.375Z",
    "preview": null,
    "final": null
   }
