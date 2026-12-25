@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:48:10.300Z",
+ "updated": "2026-12-25T18:54:29.582Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -633,7 +633,7 @@
    "slug": "streaming-wars--how-netflix-went-from-dvds-by-mail-to-streaming",
    "channel": "streaming-wars",
    "topic": "How Netflix went from DVDs by mail to streaming",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -647,20 +647,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-25T09:23:13.560Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "How Netflix Went From DVDs by Mail to 325 Million Members",
-   "updated": "2026-12-25T09:23:13.560Z",
+   "updated": "2026-12-25T18:53:55.724Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-streaming-wars--how-netflix-went-from-dvds-by-mail-to-streaming/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-streaming-wars--how-netflix-went-from-dvds-by-mail-to-streaming/streaming-wars--how-netflix-went-from-dvds-by-mail-to-streaming.mp4"
   },
   {
    "slug": "hikayat-al-aflam--the-message-1976-how-it-was-made-in-morocco-and",

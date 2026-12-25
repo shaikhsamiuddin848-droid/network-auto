@@ -167,9 +167,10 @@
    "slug": "streaming-wars--how-netflix-went-from-dvds-by-mail-to-streaming",
    "channel": "streaming-wars",
    "topic": "How Netflix went from DVDs by mail to streaming",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
-   "started": "2026-12-22T14:57:22.069Z"
+   "started": "2026-12-22T14:57:22.069Z",
+   "doneAt": "2026-12-25"
   },
   {
    "slug": "hikayat-al-aflam--the-message-1976-how-it-was-made-in-morocco-and",
