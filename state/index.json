@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:16:15.206Z",
+ "updated": "2026-12-25T22:17:12.420Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -976,20 +976,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-25T22:16:35.922Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "A Day as a Roman Legionary, From Dawn to Night Watch",
-   "updated": "2026-12-25T20:59:38.635Z",
-   "preview": null,
+   "updated": "2026-12-25T22:16:35.922Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-ordinary-ancients--a-day-as-a-roman-legionary/draft-preview.mp4",
    "final": null
   },
   {
