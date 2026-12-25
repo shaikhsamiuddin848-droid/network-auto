@@ -62,10 +62,10 @@
   },
   "renders": {
    "status": "failed",
-   "error": "node scripts/kaggle.mjs images planeta-extrano/planeta-extrano--salar-de-uyuni failed: file:///C:/Users/USER/Downloads/AI%20Video/scripts/lib.mjs:113\r\n      code === 0 ? resolve() : reject(new Error(`${path.basename(cmd)} exited with code ${code}\\n${err.slice(-3000)}`)),\r\n                                      ^\r\n\r\nError: python exited with code 1\r\n\r\n    at ChildProcess.<anonymous> (file:///C:/Users/USER/Downloads/AI%20Video/scripts/lib.mjs:113:39)\r\n    at ChildProcess.emit (node:events:514:20)\r\n    at maybeClose (node:internal/child_process:1156:16)\r\n    at ChildProcess._handle.onexit (node:internal/child_process:334:5)\r\n\r\nNode.js v26.13.0\r\n",
-   "started": "2026-12-25T20:28:15.302Z",
-   "at": "2026-12-25T20:30:07.594Z",
-   "note": "run on the PC (no Kaggle login in the cloud)"
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "started": "2026-12-25T20:33:52.456Z",
+   "at": "2026-12-25T20:33:53.615Z",
+   "note": "the earlier run was cut off, started again"
   },
   "plan": {
    "status": "todo"
@@ -116,12 +116,7 @@
    "at": "2026-12-25T20:01:18.652Z",
    "stage": "renders",
    "note": "the earlier run was cut off, started again"
-  },
-  {
-   "at": "2026-12-25T20:28:15.158Z",
-   "stage": "renders",
-   "note": "run on the PC (no Kaggle login in the cloud)"
   }
  ],
- "updated": "2026-12-25T20:30:07.594Z"
+ "updated": "2026-12-25T20:33:53.615Z"
 }
