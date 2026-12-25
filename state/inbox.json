@@ -396,5 +396,15 @@
   "url": "",
   "at": "2026-12-25T22:55:43.835Z",
   "from": "network-hq"
+ },
+ {
+  "id": "cbb311bf-8258-4d5f-af31-af70265e6724",
+  "type": "approve",
+  "slug": "under-ground--derinkuyu",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-25T22:55:46.540Z",
+  "from": "network-hq"
  }
 ]
