@@ -444,5 +444,15 @@
   "url": "",
   "at": "2026-12-25T23:20:47.798Z",
   "from": "network-hq"
+ },
+ {
+  "id": "6047dd3c-b933-4f0f-9691-7127fe6b499b",
+  "type": "approve",
+  "slug": "bumi-aneh--kawah-ijen-s-blue-fire",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-25T23:45:43.808Z",
+  "from": "network-hq"
  }
 ]
