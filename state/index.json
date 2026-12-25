@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:53:08.491Z",
+ "updated": "2026-12-25T11:53:24.677Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1205,7 +1205,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -1213,13 +1213,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T10:58:32.729Z",
+   "since": "2026-12-25T11:53:05.701Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Martunis: Tiga Minggu Sendirian Setelah Tsunami Aceh",
-   "updated": "2026-12-25T10:58:32.729Z",
+   "updated": "2026-12-25T11:53:05.701Z",
    "preview": null,
    "final": null
   },
