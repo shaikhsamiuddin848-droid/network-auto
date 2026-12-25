@@ -228,5 +228,14 @@
   "url": "",
   "at": "2026-12-25T18:50:44.537Z",
   "from": "network-hq"
+ },
+ {
+  "id": "a53ef87e-a18a-49db-95e5-63e0dda156b1",
+  "type": "start",
+  "slug": "streaming-wars--netflix-vs-blockbuster-the-2000-meeting",
+  "channel": "streaming-wars",
+  "topic": "Netflix vs Blockbuster: the 2000 meeting",
+  "at": "2026-12-25T18:55:44.380Z",
+  "from": "network-hq"
  }
 ]
