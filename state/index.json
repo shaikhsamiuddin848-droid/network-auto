@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:53:53.902Z",
+ "updated": "2026-12-25T19:57:55.243Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -940,8 +940,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -949,13 +949,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-25T19:57:47.072Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "How a Pencil Is Made, From Tree to Your Hand",
-   "updated": "2026-12-22T22:27:26.074Z",
+   "updated": "2026-12-25T19:57:47.072Z",
    "preview": null,
    "final": null
   },
