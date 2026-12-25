@@ -82,10 +82,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T20:33:22.735Z",
+   "at": "2026-12-25T21:21:49.615Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-al-najat--yemenia-626-2009-bahia-bakari-13-hours-in-the-se/draft-preview.mp4",
+    "realPct": 60,
+    "aiPct": 32,
+    "warnings": 6,
+    "summary": "167 shots · 16.7 min · real 60% · AI 32% · graphics 8% (real ≥ 25% required)"
+   },
+   "seconds": 2905
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-25T21:21:49.615Z"
   },
   "delivery": {
    "status": "todo"
@@ -129,5 +141,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 167 shots · 16.7 min · real 60% · AI 32% · graphics 8% (real ≥ 25% required)"
   }
  ],
- "updated": "2026-12-25T20:04:53.732Z"
+ "updated": "2026-12-25T21:21:49.615Z"
 }

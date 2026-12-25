@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:20:52.095Z",
+ "updated": "2026-12-25T21:22:24.637Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -712,20 +712,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-25T21:21:49.615Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "بهية بكاري: الناجية الوحيدة من اليمنية 626",
-   "updated": "2026-12-25T20:04:53.732Z",
-   "preview": null,
+   "updated": "2026-12-25T21:21:49.615Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-al-najat--yemenia-626-2009-bahia-bakari-13-hours-in-the-se/draft-preview.mp4",
    "final": null
   },
   {
