@@ -39,9 +39,10 @@
    "slug": "death-zone--everest-1996-the-storm",
    "channel": "death-zone",
    "topic": "Everest 1996: the storm",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
-   "started": "2026-12-22T14:57:21.181Z"
+   "started": "2026-12-22T14:57:21.181Z",
+   "doneAt": "2026-12-25"
   },
   {
    "slug": "vanished--amelia-earhart",

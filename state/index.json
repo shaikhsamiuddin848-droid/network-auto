@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:17:12.420Z",
+ "updated": "2026-12-25T22:23:08.913Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -138,7 +138,7 @@
    "slug": "death-zone--everest-1996-the-storm",
    "channel": "death-zone",
    "topic": "Everest 1996: the storm",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -152,20 +152,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-25T19:00:13.615Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Everest 1996: How One Storm Killed Eight Climbers",
-   "updated": "2026-12-25T19:00:13.615Z",
+   "updated": "2026-12-25T22:22:37.850Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-death-zone--everest-1996-the-storm/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-death-zone--everest-1996-the-storm/death-zone--everest-1996-the-storm.mp4"
   },
   {
    "slug": "vanished--amelia-earhart",
