@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:54:50.796Z",
+ "updated": "2026-12-25T18:09:48.430Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -150,20 +150,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T17:37:35.794Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Everest 1996: How One Storm Killed Eight Climbers",
-   "updated": "2026-12-25T17:37:35.794Z",
+   "updated": "2026-12-25T18:01:04.633Z",
    "preview": null,
    "final": null
   },
