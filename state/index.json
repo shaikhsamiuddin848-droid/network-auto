@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:02:12.002Z",
+ "updated": "2026-12-25T19:04:40.726Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -864,7 +864,7 @@
    "slug": "ajab-duniya--roopkund-the-skeleton-lake",
    "channel": "ajab-duniya",
    "topic": "Roopkund: the skeleton lake",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -878,20 +878,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-25T11:19:12.934Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "रूपकुंड: कंकालों वाली झील में कौन लोग थे?",
-   "updated": "2026-12-25T11:19:12.934Z",
+   "updated": "2026-12-25T19:04:16.077Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-ajab-duniya--roopkund-the-skeleton-lake/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-ajab-duniya--roopkund-the-skeleton-lake/ajab-duniya--roopkund-the-skeleton-lake.mp4"
   },
   {
    "slug": "rail-giants--the-trans-siberian-railway",

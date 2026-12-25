@@ -96,17 +96,42 @@
    "seconds": 1786
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-25T11:19:12.934Z"
+   "status": "done",
+   "at": "2026-12-25T18:52:21.982Z",
+   "note": "approved online: automatic approval",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T18:52:22.015Z",
+   "at": "2026-12-25T19:04:11.658Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51832225323"
+   },
+   "seconds": 708
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/ajab-duniya--roopkund-the-skeleton-lake.mp4"
+   },
+   "at": "2026-12-25T19:04:11.657Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T19:04:11.659Z",
+   "at": "2026-12-25T19:04:16.077Z",
+   "result": {
+    "descriptionChars": 1798,
+    "chapters": 7,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 3
   }
  },
  "log": [
@@ -154,7 +179,17 @@
    "at": "2026-12-25T10:30:09.757Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 105 shots · 11.1 min · real 74% · AI 26% · graphics 0% (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-25T18:52:21.982Z",
+   "stage": "approve_draft",
+   "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-25T19:04:11.657Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-25T11:19:12.934Z"
+ "updated": "2026-12-25T19:04:16.077Z"
 }
