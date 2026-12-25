@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:26:53.153Z",
+ "updated": "2026-12-25T08:27:00.966Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2639,6 +2639,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-25T08:26:51.672Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "golden-reels--how-lahore-built-a-film-city-after-1947",
+   "channel": "golden-reels",
+   "topic": "How Lahore built a film city after 1947",
+   "status": "active",
+   "added": "2026-12-25",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "todo",
+    "script": "todo",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": null,
+   "stage": "research",
+   "stageStatus": "todo",
+   "who": "auto",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-25T08:26:59.036Z",
    "preview": null,
    "final": null
   }
