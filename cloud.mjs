@@ -333,7 +333,8 @@ export async function waitRender(slug, { maxHours = 5 } = {}) {
 
 // ---------------------------------------------------------------- GitHub Actions job (pipeline.yml): one video, PC off
 function packProject(slug) {
-  const parts = [`projects/${chOf(slug)}/${slug}`, `graphics/compositions/${slug}`, `graphics/assets/${slug}`].filter((p) => existsSync(path.join(ROOT, p)));
+  const all = [`projects/${chOf(slug)}/${slug}`, `graphics/compositions/${slug}`, `graphics/assets/${slug}`].filter((p) => existsSync(path.join(ROOT, p)));
+  const parts = process.env.NA_CLOUD === "1" ? all : all.slice(0, 1); // from the PC (slow upload) only the project: draft, delivery and finish copy the pictures into graphics/ again (buildScenes)
   if (!parts.length) return;
   const tgz = path.join(ROOT, `project-${slug}.tgz`);
   execFileSync("tar", ["-czf", path.basename(tgz), "--exclude=work/draft/*.mp4", "--exclude=work/delivery", "--exclude=work/bundle", "--exclude=*.tgz", "--exclude=work/kaggle-*", "--exclude=work/photos/t", ...parts], { cwd: ROOT, stdio: "inherit" });
