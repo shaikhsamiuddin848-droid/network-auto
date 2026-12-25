@@ -7,6 +7,7 @@
 import { readFileSync, writeFileSync, existsSync, readdirSync, mkdirSync } from "node:fs";
 import path from "node:path";
 import { ROOT, dirOf, readJson, writeJson, setStage, loadState, rel, topicOf, words, spec, rulesOf, LANGS } from "./lib.mjs";
+import { useClips, clipRule } from "./stages/clips-core.mjs";
 import { GRAPHICS } from "./build-scenes.mjs";
 import { tracksOf } from "./stages/music-bed.mjs";
 
@@ -170,7 +171,7 @@ YOUR JOB: choose the picture for every sentence and return the edit plan.
 Rules:
 - At least ${S.realMin}% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
 - A cut every ${S.shot[0]}–${S.shot[1]} seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most ${e.id === "E7" ? 2 : 3} times.
-${index.some((x) => x.clip && x.kind !== "junk") ? `- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person or event it does not show.\n` : ""}- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+${clipRule(index)}${index.some((x) => x.clip && x.kind !== "junk") ? { E3: "- This is a CARTOON channel: a clip is a short real-life break, at most one per scene and never two in a row; the drawings stay the look of the video.\n", E5: "- This is a DRAMA: clips are only establishing shots (street, rain, house) at the start of a scene or between two scenes; never where a character acts or is described.\n", E7: "- SLEEP: a clip may stand 18-29 s, only calm ones (water, sky, forest, candle), never busy or loud pictures.\n" }[S.e.id] || "" : ""}- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
 ${e.id === "E7" ? "- SLEEP: no text on screen at all after the title: only pictures, g:title once at the start and g:end at the very end. Slow, calm, no dramatic images." : `- Extras on a picture (all TRUE, from the script; text in ${LANGS[S.lang]?.name}):
   "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
   "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
@@ -207,17 +208,6 @@ export function buildPacket(slug, gate) {
   return { text, images, chars: text.length };
 }
 
-// clips the planner left out: each takes the place of a plain picture in the scene it was searched for (stock clips only where the planner put them)
-export function useClips(scenes, plan, index) {
-  const used = new Set(Object.values(scenes).flat().map((b) => b.s)), isClip = new Set(index.filter((x) => x.clip).map((x) => x.id)); let n = 0;
-  for (const x of index.filter((x) => x.clip && !x.stock && x.kind !== "junk" && !used.has(x.id))) {
-    const k = String(x.scene).padStart(2, "0"), beats = scenes[k]; if (!beats || !plan[k]) continue;
-    const len = (i) => (beats[i + 1]?.t ?? plan[k].sceneSeconds) - beats[i].t;
-    const i = beats.findIndex((b, i) => !b.s.startsWith("g:") && !isClip.has(b.s) && !isClip.has(beats[i - 1]?.s) && !isClip.has(beats[i + 1]?.s) && Object.keys(b).every((q) => ["t", "s", "pos"].includes(q)) && len(i) >= 2.5 && len(i) + 0.45 <= x.dur);
-    if (i >= 0) { beats[i] = { t: beats[i].t, s: x.id }; n++; }
-  }
-  return n;
-}
 async function applyPlan(slug, ans) {
   const S = spec(slug), d = dirOf(slug);
   const m = ans.match(/```(?:json)?\s*([\s\S]*?)```/) || [null, ans.slice(ans.indexOf("{"), ans.lastIndexOf("}") + 1)];
@@ -242,7 +232,7 @@ async function applyPlan(slug, ans) {
   if (errs.length) throw new Error("Claude's plan was not used: " + errs.slice(0, 8).join("; ") + (errs.length > 8 ? ` (+${errs.length - 8} more)` : ""));
   for (const x of index) if (x.kind !== "ai" && j.kinds?.[x.id]) x.kind = j.kinds[x.id] === "junk" ? "junk" : "real";
   writeJson(path.join(d, "footage/index.json"), index);
-  const moved = useClips(j.scenes, plan, index);
+  const moved = (["E3", "E5", "E7"].includes(S.e.id) ? 0 : useClips(j.scenes, plan, index));
   const pub = readJson(path.join(d, "publish.json"), {});
   writeJson(path.join(d, "edit.json"), { scenes: j.scenes, music: j.music || [], thumbs: (j.thumbs || []).filter((t) => ids.has(t.img)).slice(0, 3), title: j.title || null, by: "Claude", titleText: pub.title });
   const { buildScenes } = await import("./build-scenes.mjs");
