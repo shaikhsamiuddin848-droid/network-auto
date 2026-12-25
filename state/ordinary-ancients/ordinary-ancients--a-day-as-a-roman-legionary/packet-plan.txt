@@ -1,0 +1,479 @@
+You are the picture editor for the faceless YouTube channel ORDINARY ANCIENTS (English, engine E1 Doc-VO). Video: "A Day as a Roman Legionary, From Dawn to Night Watch".
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "SECOND-PERSON DAY": 'You wake up in Rome, 79 AD' hour by hour
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): counter (HOUR).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: musicforfuneralhomepart11, devonshirewaltzallegretto, sardana, hardboiled.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Naghsh-e rostam, Irán, 2016-09-24, DD 12.jpg | Relief of triumph of Shapur I over Valerian at Naqsh-e Rostam (ca. 241–272 AD), located 3 km north of Persepolis. It is  | 2016-09-24 | scene 1
+c002 | real | Roman Legionary Reenactor, Butser Roman Villa.jpg | Reconstruction. 4th Century CE. [1] | 2026-07-18 | scene 1
+c003 | real | Saalburg Main Gate (Porta Praetoria).jpg | The Porta Praetoria (Main Gate) of the Saalburg Roman fort | 2005 | scene 1
+c004 | real | Caerleon-Roman Prysg Field Barracks.JPG | Prysg Field Barracks, Caerleon | 2010-05-14 | scene 2
+c005 | real | Tombstone of Gaius Mannius Secundas Roman legionary.jpg | Shrewsbury Museum contains the Wroxeter Treasures in an excellent display about the history of Viroconia - the fourth la | 2025-09-12 | scene 3
+c006 | real | Roman military diploma- 90 - judaea.jpg | דיפלומה צבאית רומית משנת 90 לספירה מהפרובינקיה יהודה בזמן שלטונו של הנציב טיטוס פומפוניוס באסוס. הדיפלומה שייכת לחייל בי | 2013-03 | scene 3
+c007 | real | Lorica segmentata remains and recreation.jpg | Remains and recreation of lorica segmentata, from the Corbridge Hoard. Displayed in the museum of the Corbridge Roman Si | 7 August 2 | scene 4
+c008 | real | Caligula2026.png | Caligae (Latin; sg.: caliga) are heavy-soled hobnailed military sandal-boots that were worn as standard issue by Roman l | 2026-04-11 | scene 4
+c009 | real | Speculum Romanae Magnificentiae- Roman Soldiers Fortifying their Camp, from Traj | Print; Prints | 16th centu | scene 5
+c010 | real | Tombstone of a Roman Centurion, 70-175 AD (43219337111).jpg | Israel Museum, Jerusalem, Israel. Complete indexed photo collection at WorldHistoryPics.com | 2018-07-05 | scene 5
+c011 | real | Gladius in hand.jpg |  | scene 6
+c012 | real | Tree hadrian's wall.jpg | A tree on Hadrian's Wall (Sycamore Gap) in Northumberland, UK. This is the tree from the Robin Hood 1991 movie. | 2005-07-04 | scene 7
+c013 | real | Rotary Hand Quern Grinding Stone Istanbul Archaeology Museums.jpg | An ancient Roman or Byzantine period rotary hand quern (grinding millstone) featuring an upper stone with carved radial  | 2010-01-10 | scene 8
+c014 | real | A loaf of carbonized bread (51358291690).jpg | A loaf of carbonized bread Roman, Herculaneum, House of the Deer, AD 79 Museo Archeologico Nazionale di Napoli MANN 8459 | 2021-07-29 | scene 8
+c015 | real | Roman amphora strap end (FindID 718342).jpg | An incomplete copper alloy late Roman amphora-shaped military strap-end. Both the upper end (broken above flanking pelta | between 35 | scene 8
+c016 | real | Trajan's Column (48423852912).jpg | Ancient Rome Historic Center, Rome, Italy. Complete indexed photo collection at WorldHistoryPics.com. | 2019-07-31 | scene 9
+c017 | real | ML - Kreuzhaue.jpg | Enns ( Upper Austria ). Museum Lauriacum: Pickaxe ( 3rd/4th century ) of an ancient Roman military engineering unit. | 2012-09-30 | scene 10
+c018 | real | Roman relief showing Pan riding a mule.jpg | Roman relief showing Pan riding a mule | 2023-09-28 | scene 10
+c019 | real | Burnswark Hill aerial view from the east.jpg | The Iron Age hillfort on the summit of Burnswark Hill, Dumfriesshire, seen from the east. A large quadrilateral Roman as | 2020-06-25 | scene 11
+c020 | real | Chesters Roman Fort plan of fort and environs.jpg | Plan of Chesters Roman Fort and environs. From The official guide-book published by HMSO, full text is available at the  | 1960-12-31 | scene 11
+c021 | real | Plan of the City of Rome. Part 3 with the Santa Maria Maggiore, the Pantheon and | Print; Prints | 1645date Q | scene 12
+c022 | real | Vindolanda.jpg | Vindolanda was a Roman auxiliary fort located at Chesterholm, just south of Hadrian's Wall in northern England, near the | 2007-05-02 | scene 13
+c023 | real | Musée GR de Saint-Romain-en-Gal 27 07 2011 13 Des et jetons.jpg | Dés et jetons en os, époque romaine. Musée gallo-romain de Saint-Romain-en-Gal-Vienne. | scene 13
+c024 | real | Lord of the Rings Adventure Board Game.jpg | Board, tokens and other game accessories for a board game based upon the fantasy novel "The Lord of the Rings" by J. R.  | 2013-06-09 | scene 13
+c025 | real | Graeco-Roman surgical instruments. Wellcome L0012385.jpg | Graeco-Roman surgical instruments; the large obstetric dilator on right is a replica. Wellcome Images Keywords: surgery, | scene 14
+c026 | real | Chesters Bathhouse latrines.jpg | Ruins of Bath house at Chesters Roman Fort, along Hadrian's Wall. | 2007-10-27 | scene 14
+c027 | real | Hospital view of Housesteads Roman Fort.jpg | Housesteads Roman Fort (human settlement in United Kingdom) | Taken on 1 | scene 14
+c028 | real | Roman watchtower, Bad Hönningen, reconstruction.JPG | Reconstruction of a roman watchtower along the Rhine in Bad Hönningen | 2011-05-16 | scene 15
+c029 | real | Kastell saalburg haupttor ds 04 2004.jpg | Germany / near Bad Homburg: Kastell Saalburg (reconstructed Roman fort) | 2004-04 | scene 15
+c030 | real | Caerleon-Roman Fortress Walls.JPG | Caerleon Roman Fortress Walls | 2010-05-12 | scene 16
+c031 | real | USAG Poland's AER Grand Opening (9546818).jpg | Command Sgt. Major Alejandro Roman, garrison senior advisor with U.S. Army Garrison Poland helps cut the cake with Army  | Taken on 2 | scene 1
+c032 | real | Caerleon Roman Fortress 20171016 Prysg Field Barracks.jpg | Roman Fortress Barracks, Caerleon, Wales, United Kingdom. | 2017-10-16 | scene 2
+c033 | real | Tombstone legionary Aquincum IMG 0841.jpg | Ancient roman Tombstone, from Aquincum (Hungary), 1st-2nd Century AD. CIL III 014349,10 is the inscription on the right  | 2015-09-05 | scene 3
+c034 | real | Bronze military diploma MET DP105606.jpg | Roman; Military diploma; Bronzes | ca. A.D. 1 | scene 3
+c035 | real | Caligae from side.jpg |  | scene 4
+c036 | real | A phallus carved on a flagstone near the ceremonial well in the headquarters (pr | A phallus carved on a flagstone near the ceremonial well in the headquarters (principia), Chesters Roman Fort (Cilurnum) | 2017-07-03 | scene 5
+c037 | real | Tombstone of a Centurion from Ludgate Hill in the Museum of London.jpg | A third century CE tombstone of a Roman Army centurion found at Ludgate Hill, City of London in 1669. On display in the  | 2018-12-03 | scene 5
+c038 | real | Roman gladius-transparent.png | Roman gladius, type Pompeji (Although common in modern replicas of the gladius, there is no evidence for actual Roman sw | 2014-12-01 | scene 6
+c039 | real | Roman pilum (FindID 824697).jpg | An iron ballista bolt dating to the Roman period. The bolt possesses a circular-section stem which is socketed at one en | ROMAN | scene 6
+c040 | real | Hadrian's Wall on Housesteads Crags - 06.jpg | Haydon (Northumberland, England, UK) - Hadrian's Wall near Housesteads | 2026-07-16 | scene 7
+c041 | real | Roman, Quern stone (FindID 832043).jpg | An incomplete Roman puddingstone beehive quern stone, dating to the period AD 1-150 There are a few types of Puddingston | between 1  | scene 8
+c042 | real | Trajan's Column (48423691951).jpg | Ancient Rome Historic Center, Rome, Italy. Complete indexed photo collection at WorldHistoryPics.com. | 2019-07-31 | scene 9
+c043 | real | Mermoreous Relief of Pan on the Back of an Ithyphallic Mule (49345512907).jpg | Pan riding on an ithyphallic mule, ancient marble relief, Roman copy of an original from the Hellenistic period. Naples, | 2019-10-12 | scene 10
+c044 | real | Trajan's Column - NMR - panel 006 A.jpg |  | Taken on 2 | scene 12
+c045 | real | Roman, denarius of Domitian (FindID 218441).jpg | A denarius of Domitian Rev: Wreath on curule chair [TRP IX] IMP [X]V COS VIII (?P)P | between 69 | scene 12
+c046 | real | 20220427 162844 Arkeologi Museoa of Bilbao.jpg | Cartel explicativo de una tablilla escrita romana procedente del campamento romano de Vindolanda en la exposición tempor | 2022-04-27 | scene 13
+c047 | real | Helmstadt-Bargen - Bargen - St. Peter und Paul - Decke (1).jpg | Helmstadt-Bargen, Germany, district Bargen: ceiling of the Roman Catholic Saint Peter and Paul Church, built in 1904 in  | Taken on 5 | scene 13
+c048 | real | Roman ceramic gaming board (FindID 87575).jpg | A fragment of a ceramic gaming board, probably Roman in date. It measures 139mm by 90mm. The gaming board has been made  | between 43 | scene 13
+c049 | real | Greek and Roman surgical instruments Wellcome M0000356.jpg | Greek and Roman surgical instruments from the Wellcome Historical Medical Museum Wellcome Images Keywords: Surgical Inst | scene 14
+c050 | real | Housesteads Roman Fort (latrine block).jpg | Housesteads fort, section of Wall and vallum between the field boundary west of milecastle 36 and the field boundary wes | 2010-05-23 | scene 14
+c051 | real | Chesters Bathhouse 6.jpg | Ruins of Bath house at Chesters Roman Fort, along Hadrian's Wall. | 2007-10-27 | scene 14
+c052 | real | The Hospital (valetudinarium), Housesteads Roman Fort (Vercovicium) (43848579024 | The Hospital (valetudinarium), Housesteads Roman Fort (Vercovicium) | 2017-07-03 | scene 14
+c053 | real | Limeswachturm Dasbacher Höhe Idstein.jpg | Roman watchtower reconstruction, Idstein, Germany | 2018-04-30 | scene 15
+c054 | real | Reconstruction drawing of Saalburg Roman Fort (34710668676).jpg | Reconstruction drawing of Saalburg Roman Fort | 17 May 201 | scene 15
+c055 | real | Lamp MET DP105627.jpg | Roman; Lamp; Terracottas | 7th centur | scene 15
+c056 | real | Caerleon Roman Fortress Baths 20171016 model.jpg | Roman Fortress Baths, Caerleon, Wales, United Kingdom. Model. | 2017-10-16 | scene 16
+c057 | real | Wells 0706 054.jpg | Legio III Cyrenaica of New England (United States) in a 1st century A.D. portrayal of a legion. | 2006-07-16 | scene 1
+c058 | real | Barracks at Caerleon (9295).jpg | Barracks at Caerleon | 2013-06-22 | scene 2
+c059 | real | Tombstone of a legionary.jpg |  | Last decad | scene 3
+c060 | real | Bronze military diploma MET DP105607.jpg | Roman; Military diploma; Bronzes | ca. A.D. 1 | scene 3
+c061 | real | Lorica segmentata corbridgeA.png | Römische Lorica Segmentata Typ Corbridge A. | 2018-04-30 | scene 4
+c062 | real | 20220427 175802 Arkeologi Museoa of Bilbao.jpg | Suelas de Caligae romanas con tachuelas de hierro conservadas halladas en el yacimiento altoimperial de Forua, Arkeologi | 2022-04-27 | scene 4
+c063 | real | Roman footwear, shoe or sandal (inner sole, profile and outer sole). (FindID 590 | Roman (c. AD 43 to c. 409) leather shoe or boot sole with iron hobnails: The sole of the shoe or boot is comprised of a  | between 43 | scene 4
+c064 | real | A phallus carved on a flagstone near the ceremonial well in the headquarters (pr | A phallus carved on a flagstone near the ceremonial well in the headquarters (principia), Chesters Roman Fort (Cilurnum) | 2017-07-03 | scene 5
+c065 | real | Tombstone of centurion Titus Flavius Magnus in Aquincum IMG 0842 no 62.jpg | Ancient roman Tombstone, from Aquincum (Hungary), 1st-2nd Century AD. | 2015-09-05 | scene 5
+c066 | real | GLO-3955E5 Roman pilum head (FindID 573838).jpg | Roman iron Pilum this has a long thin shaft, 120 mm long 19mm diameter, this may have had a circular of even rough hexag | between 10 | scene 6
+c067 | real | 2018-06-07 Sycamore Gap Tree (Acer pseudoplatanus), next to Hadrian’s Wall UK.jp | The Sycamore Gap Tree or “Robin Hood Tree” is a sycamore tree (Acer pseudoplatanus) standing next to Hadrian's Wall near | 2018-06-07 | scene 7
+c068 | real | Roman, Quern Stone (FindID 832043).jpg | An incomplete Roman puddingstone beehive quern stone, dating to the period AD 1-150 There are a few types of Puddingston | between 1  | scene 8
+c069 | real | Trajan's Column (48423694386).jpg | Ancient Rome Historic Center, Rome, Italy. Complete indexed photo collection at WorldHistoryPics.com. | 2019-07-31 | scene 9
+c070 | real | Trajan's Column - NMR - panel 090 A.jpg |  | Taken on 4 | scene 12
+c071 | real | Roman denarius of Domitian (FindID 542957).jpg | A silver Roman denarius of Domitian, c.92 AD. Reverse: IMP XXI COS XVI CENS P P P, Minerva advancing right brandishing a | between 69 | scene 12
+c072 | real | Sep11 Woman of the Day.png | Claudia Severa screenshot from en:wiki etc | 2017-08-17 | scene 13
+c073 | real | Barcelona - Plaça de la Sagrada Família - Passion Façade - View NE on Equestrian | Barcelona - Plaça de la Sagrada Família - Passion Façade - View NE on Equestrian Roman Soldier with Spear &amp; Roman So | 2009-10-06 | scene 13
+c074 | real | Die Erotik der Antike in Kleinkunst und Keramik by Gaston Vorberg - Plate no. 11 | This is a photo from the book "Die Erotik der Antike in Kleinkunst und Keramik". This title translated into english is " | 2024-04-11 | scene 13
+c075 | real | Greek and Roman surgical instruments, Museum object Wellcome M0000362.jpg | Greek and Roman surgical instruments from the Wellcome Historical Medical Museum Wellcome Images Keywords: Surgical Inst | scene 14
+c076 | real | The Latrines, Housesteads Roman Fort (Vercovicium) (43848569414).jpg | The Latrines, Housesteads Roman Fort (Vercovicium) | 2017-07-03 | scene 14
+c077 | real | Chesters Bathhouse 4.jpg | Ruins of Bath house at Chesters Roman Fort, along Hadrian's Wall. | 2007-10-27 | scene 14
+c078 | real | Mainhardt Limes WP9 64 2013.JPG | Reconstructed tower at the Limes place 9/64, Mainhardt (Baden-Wurtemberg) | 2013-07-02 | scene 15
+c079 | real | Saalburg Roman Fort, Limes Germanicus, Germania (Germany) (33896884424).jpg | Saalburg Roman Fort, Limes Germanicus, Germania (Germany) | 2017-05-16 | scene 15
+c080 | real | 2014-01-26 Roman Oil Lamp with Erotic Motiv 09 anagoria.JPG | Roman Oil Lamp with Erotic Motiv; 1st-3rd century AD Altes Museum Native name Altes Museum Parent institution Staatliche | 2014-01-26 | scene 15
+c081 | real | Caerleon Roman Fortress Baths 20171016 apodyterium.jpg | Roman Fortress Baths, Caerleon, Wales, United Kingdom. Apodyterium. | 2017-10-16 | scene 16
+c082 | real | 1st century legionaries.jpg | Roman re-enactors portraying 1st-century AD legionaries of Legio III Cyrenaica on the march. | scene 1
+c083 | real | Barracks at Caerleon (9293).jpg | Barracks at Caerleon | 2013-06-22 | scene 2
+c084 | real | Tombstone legionary Aquincum IMG 0839 no 58.jpg | Ancient roman Tombstone, from Aquincum (Hungary), 1st-2nd Century AD. | 2015-09-05 | scene 3
+c085 | real | Fragment of a bronze military diploma MET DP105610.jpg | Roman; Military diploma fragment; Bronzes | A.D. 113/1 | scene 3
+c086 | real | Caligae (13330724863).jpg | Museo Arqueológico de Bilbao | 2013-02-13 | scene 4
+c087 | real | Loculus on Trajans column cast at Mainz.jpg |  | scene 5
+c088 | real | The Headquarter Building (principia), Housesteads Roman Fort (Vercovicium) (4451 | The Headquarter Building (principia), Housesteads Roman Fort (Vercovicium) | 2017-07-03 | scene 5
+c089 | real | Tombstone of a Centurion from Ludgate Hill in the Museum of London (Detail).jpg | A third century CE tombstone of a Roman Army centurion found at Ludgate Hill, City of London in 1669. On display in the  | 2018-12-03 | scene 5
+c090 | real | Ordnance Survey Map of Hadrian's Wall, Published 1972.jpg | OS Map of Hadrian's Wall, in Northern England, at a scale of 1:31,680 or two inches to one mile | 1972-12-31 | scene 7
+c091 | real | Iron Age to Roman stone beehive quern (FindID 103228).jpg | Complete rounded upper stone of a beehive quern. The hopper is a straight-sided funnel leading to a long narrow feed pip | between 20 | scene 8
+c092 | real | Trajan's Column (48423855552).jpg | Ancient Rome Historic Center, Rome, Italy. Complete indexed photo collection at WorldHistoryPics.com. | 2019-07-31 | scene 9
+c093 | real | Kirkbride Roman Fort Plan.png | THE TRAJANIC FORT AT KIRKBRIDE, Excavation-Plan 1976, 1977 and 1978. | 2018-02-18 | scene 11
+c094 | real | Trajan's Column - NMR - panel 014 A.jpg |  | Taken on 2 | scene 12
+c095 | real | Roman denarius of Domitian (FindID 132196).jpg | Roman Denarius Domitian, 81-96 AD | between 69 | scene 12
+c096 | real | 9BFE00 -roman lead die (FindID 103936).jpg | Roman lead dice. A cube measuring 12x12x12mm, with one to six impressed dots on each face. | between 1  | scene 13
+c097 | real | Die Erotik der Antike in Kleinkunst und Keramik by Gaston Vorberg - Plate no. 11 | This is a photo from the book "Die Erotik der Antike in Kleinkunst und Keramik". This title translated into english is " | 2022-11-11 | scene 13
+c098 | real | 1018585 Housesteads Roman Fort, Latrine Simonburn 20240525 0461.jpg | Simonburn: Housesteads Roman Fort, Latrine | 2024-05-25 | scene 14
+c099 | real | Chesters Bathhouse 5.jpg | Ruins of Bath house at Chesters Roman Fort, along Hadrian's Wall. | 2007-10-27 | scene 14
+c100 | real | Housesteads Roman Fort 2014 12.jpg | View from the hospital to the praetoritum (Commandant's House) at Housesteads roman fort on Hadrian's Wall. | 2014-05-18 | scene 14
+c101 | real | RomanTowerSayn.jpg | Reconstruction of Roman watch tower on the Limes near Sayn | 2015-09 | scene 15
+c102 | real | Saalburg Roman Fort, Limes Germanicus, Germania (Germany) (33896851374).jpg | Saalburg Roman Fort, Limes Germanicus, Germania (Germany) | 2017-05-16 | scene 15
+c103 | real | Terracotta oil lamp MET DP233.jpg | Roman; Terracottas; Lamp | 2nd centur | scene 15
+c104 | real | Caerleon Roman Fortress Baths 20171016 frigidarium.jpg | Roman Fortress Baths, Caerleon, Wales, United Kingdom. Frigidarium. | 2017-10-16 | scene 16
+c105 | real | Split - City wall - Roman soldiers.JPG | Actors impersonating Roman legionaries; Split, Croatia | 2015-05-11 | scene 1
+c106 | real | Louvre-Lens copie de la colone Trajane.JPG | Relief of the Trajan column (copy), where we see the members of the military medical service of the Roman army (capsarii | 2018-01-05 | scene 1
+c107 | real | Barracks at Caerleon (9297).jpg | Barracks at Caerleon | 2013-06-22 | scene 2
+c108 | real | Bronze military diploma MET DP105605.jpg | Roman; Military diploma; Bronzes | ca. A.D. 1 | scene 3
+c109 | real | Lorica segmentata.JPG | Modern recostruction of lorica segmentata by LEGIO XXX ULPIA TRAIANA VICTRIX ONLUS | 2007-04-22 | scene 4
+c110 | real | Caligae print.jpg | Print of a caliga in a wet tile from the kilms of the Tenth Legion in Berg en Dal near Nijmegen. Collection Museum het V | scene 4
+c111 | real | Loculus on Trajans column cast at Mainz (detail).jpg |  | scene 5
+c112 | real | Chesters Roman fort headquarters.jpg | Ruins of headquarters building at Chesters Roman Fort, along Hadrian's Wall. There is a well visible. | 2007-10-27 | scene 5
+c113 | real | Mainz sword.jpg | Roman sword from Germany | 2019-12-01 | scene 6
+c114 | real | Replica of a Roman pilum at Athens War Museum on November 22, 2022.jpg | Replica of a Roman javelin (pilum), 1st cent. A.D. (?) Athens War Museum. Made and donated by the architect Dimitrios A. | 2022-11-22 | scene 6
+c115 | real | Ordnance Survey Map of Hadrian's Wall, Published 1964.jpg | OS Map of Hadrian's Wall, in Northern England, at a scale of 1:31,680 or two inches to one mile | 1964-12-31 | scene 7
+c116 | real | Roman quern (FindID 612321).jpg | 2 fragments of grit stone, probably re-used quern stone. The pieces are irregularly shaped; just fragments. It is a grey | between 43 | scene 8
+c117 | real | Trajan's Column (48423706381).jpg | Ancient Rome Historic Center, Rome, Italy. Complete indexed photo collection at WorldHistoryPics.com. | 2019-07-31 | scene 9
+c118 | real | Page 367 (The golden days of the early English church, Vol 1, 1917).png | Ground plan of the Roman Fort at Ythanceaster, with St. Peter-at-Wall. | 1917 | scene 11
+c119 | real | Trajan's Column - NMR - panel 090 B.jpg |  | Taken on 4 | scene 12
+c120 | real | Roman denarius of Domitian (FindID 141113).jpg | Silver denarius of Domitian, 88-89 AD. | between 69 | scene 12
+c121 | real | 20220427 162916 Arkeologi Museoa of Bilbao.jpg | Explanatory poster of a Roman written tablet from the Roman camp of Vindolanda in the temporary exhibition The Wall of H | 2022-04-27 | scene 13
+c122 | real | LANCUM-1779E3, Possibly piece of Roman gaming board (FindID 228414).jpg | Large fragment of possible Roman gaming board made from baked clay, dating from c. AD43-410. The fragment is about 15mm  | between 43 | scene 13
+c123 | real | 6 Roman surgical instruments Wellcome L0009950.jpg | 6 Roman surgical instruments: A)Rreplica of Roman bronze scalpel, from Silchester. B) Osteotome C) Scalpel or knife. Bro | scene 14
+c124 | real | The public Latrines, Housesteads Roman Fort (Vercovicium) (43848567594).jpg | The public Latrines, Housesteads Roman Fort (Vercovicium) | 2017-07-03 | scene 14
+c125 | real | Chesters Bathhouse 1.jpg | Ruins of Bath house at Chesters Roman Fort, along Hadrian's Wall. | 2007-10-27 | scene 14
+c126 | real | Housesteads Roman Fort 2014 22.jpg | Hospital at Housesteads Roman Fort on Hadrian's Wall. | 2014-05-18 | scene 14
+c127 | real | Romeinse wachttoren fort vechten netherlands.jpg | Reproduction of a Roman Watchtower near 'Fort Vechten' (Roman name: Fectio) in Utrecht, the Netherlands. | 2005-11-01 | scene 15
+c128 | real | Saalburg Roman Fort, Limes Germanicus, Germania (Germany) (34699351486).jpg | Saalburg Roman Fort, Limes Germanicus, Germania (Germany) | 2017-05-16 | scene 15
+c129 | real | Terracotta oil lamp MET DP229.jpg | Roman, Cypriot; Terracottas; Lamp | ca. A.D. 7 | scene 15
+c130 | real | Caerleon Roman Fortress 20171016 Prysg Field Barracks - circular oven bases, ram | Roman Fortress Barracks, Caerleon, Wales, United Kingdom. Circular oven bases near the rampart, a tower en on the right  | 2017-10-16 | scene 16
+c131 | real | Legionaris romans Barcino Oriens.jpg | Roman Legionaries of Cohors I, at Barcino Oriens | 2014-06-01 | scene 1
+c132 | real | D473-birème romaine-Liv2-ch10.png | A Roman naval bireme depicted in a relief from the Temple of Fortuna Primigenia in Praeneste, which was built c. 120 BC. | 1876 | scene 1
+c133 | real | Barracks at Caerleon (9307).jpg | Barracks at Caerleon | 2013-06-22 | scene 2
+c134 | real | Bronze military diploma MET DP105604.jpg | Roman; Military diploma; Bronzes | ca. A.D. 1 | scene 3
+c135 | real | KMM - Lorica segmentata.jpg | Celtic Museum Manching ( Bavaria ). Reconstruction of an ancient Roman lorica segmentata, Corbridge type 'A'. | 2013-02-16 | scene 4
+c136 | real | Bottom of a statue of a Roman soldier, he wears a military tunic and caligae, th | Bottom of a statue of a Roman soldier, he wears a military tunic and caligae, the typical footwear worn by Roman soldier | 2014-02-08 | scene 4
+c137 | real | Roman footwear, shoe or sandal (inner sole close-up). (FindID 590470).jpg | Roman (c. AD 43 to c. 409) leather shoe or boot sole with iron hobnails: The sole of the shoe or boot is comprised of a  | between 43 | scene 4
+c138 | real | Metopa Columna lui Traian Constructie drum.jpg |  | scene 5
+c139 | real | The reconstructed Principia, the headquarters building of the Roman garrison and | The reconstructed Principia, the headquarters building of the Roman garrison and the camp's most important building, Saa | 2017-05-16 | scene 5
+c140 | real | 02024 Two-edged sword from Czelin.jpg | MNS/A/22051/1 Originally longer, it was deliberately shortened, and its hilt was then shaped to resemble shorter Roman g | 2021-08-16 | scene 6
+v01 | VIDEO CLIP 10s, real | VIDEO CLIP: Templeborough Roman Fort visualised 3D flythrough - Rotherham.webm | A 3D visualisation of the Roman fort at Templeborough near Rotherham, UK. Detailed description 0:00 - 0:10 - The first s | scene 1
+v02 | VIDEO CLIP 10s, real | VIDEO CLIP: Hadrianswall und Limes.webm | The Roman Empire sets its limits. The Hadrian's Wall in Britain and the 550 km long Limes in Germania are imposing secur | scene 7
+v03 | VIDEO CLIP 10s, real | VIDEO CLIP: Hadrianswall und Limes - redub NL.webm | The Roman Empire sets its limits. The Hadrian's Wall in Britain and the 550 km long Limes in Germania are imposing secur | scene 7
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Colosseum in Rome at dusk Video | Aerial view of the illuminated Colosseum in Rome at dusk. Colosseum, Rome, Italy, ancient, Roman, amphitheater, landmark | scene 8
+v05 | VIDEO CLIP 7s, STOCK | VIDEO CLIP: Opening an old leather book Video | Hands open an old leather book on a wooden table in warm light. book, paper, old, pages, antique, vintage, wood, retro,  | scene 9
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Bariatric stomach surgery Video | 3D animation showing bariatric stomach surgery and the digestive system. stomach, esophagus, digestive system, bariatric | scene 14
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Historic Reculver church ruins Video | Historic church ruins with twin towers at Reculver beneath a blue sky in Kent, England. Reculver, England, Kent, church  | scene 16
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial view of Masada fortress Video | Aerial view of the ancient Masada fortress and desert cliffs in Israel. masada, israel, roman, jewish, history, revolt,  | scene 11
+v09 | VIDEO CLIP 6s, STOCK | VIDEO CLIP: Player moves a chess piece Video | A player's hand moves a chess piece across the board during a game. chess, strategy, board game, chessboard, pieces, thi | scene 13
+a01 | AI STILL | sentry-on-wall-night | a lone Roman sentry as a tiny silhouette on a timber fort wall above dark hills, moonlight and mist | scene 1
+a02 | AI STILL | wooden-clubs-mud | several rough wooden clubs lying in wet mud beside hobnailed boot prints, gray cold light | scene 1
+a03 | AI STILL | barrack-room-dawn | a small dim Roman barrack room with simple wooden bunks, straw mattresses and a low hearth, first blue light through a s | scene 2
+a04 | AI STILL | curved-horn-dawn | a large curved bronze horn hanging on a timber post, cold sunrise behind a fort wall | scene 2
+a05 | AI STILL | fortress-valley-aerial | a rectangular Roman fortress with straight streets and rows of long barracks in a green valley, high aerial view, early  | scene 3
+a06 | AI STILL | recruit-road | one distant traveler walking toward a stone fort gate on a straight road, seen from behind, overcast light | scene 3
+a07 | AI STILL | armor-room-pegs | segmented iron armor, a helmet and a curved red shield hanging in a narrow storage room, thin window light | scene 4
+a08 | AI STILL | hobnail-sole | the hobnailed sole of an ancient leather sandal boot on a wooden bench, close view, warm low light | scene 4
+a09 | AI STILL | parade-lines-backs | rows of Roman soldiers seen from behind at a great distance on a gravel parade ground, low morning sun, no faces | scene 5
+a10 | AI STILL | wooden-swords-rack | heavy wooden training swords and wicker shields leaning on a wooden post in a muddy yard, morning light | scene 6
+a11 | AI STILL | training-posts-yard | a line of tall wooden practice posts in an empty training field, deep marks in the wood, fog | scene 6
+a12 | AI STILL | wall-repair-tools | iron pickaxes, a wicker basket and cut stones beside a half repaired fort wall, soft daylight | scene 7
+a13 | AI STILL | fort-workshop-forge | a glowing forge with iron tools and nails in a dark Roman workshop, sparks, no people | scene 7
+a14 | AI STILL | hand-mill-grain | a round stone hand mill with wheat grains and fresh flour on a wooden table, warm window light | scene 8
+a15 | AI STILL | soldiers-meal-table | dark bread, white cheese, lentils and a clay cup on a rough wooden table, midday light | scene 8
+a16 | AI STILL | burning-camp-dawn | an abandoned timber camp burning at dawn on an empty plain, long smoke column, seen from far away | scene 9
+a17 | AI STILL | column-far-road | a very long marching column as tiny shapes on a straight road through open hills, dust, morning light | scene 9
+a18 | AI STILL | pack-load-ground | a Roman marching load laid out on grass: a saw, a basket, a pickaxe, an axe, a leather strap and a sack, overcast light | scene 10
+a19 | AI STILL | mule-tent-roll | a pack mule carrying a rolled leather tent and a small millstone, standing on a muddy track, soft light | scene 10
+a20 | AI STILL | trench-rampart-stakes | a fresh ditch and an earth rampart topped with sharpened wooden stakes, evening light, no people | scene 11
+a21 | AI STILL | tent-city-dusk | rows of leather tents in perfect straight lines inside a square earth wall, high aerial view, dusk, small fires | scene 11
+a22 | AI STILL | barley-bowl | a wooden bowl of plain barley grain on a bare table, hard gray light | scene 12
+a23 | AI STILL | silver-coins-ledger | a small heap of worn silver coins beside a thin wooden writing tablet, candlelight | scene 12
+a24 | AI STILL | letter-lamp-table | a thin postcard-sized wooden leaf tablet, a reed pen and an oil lamp on a small table, night, warm light | scene 13
+a25 | AI STILL | dice-board-evening | bone dice on a scratched stone game board near a hearth, dark barrack room, warm glow | scene 13
+a26 | AI STILL | latrine-channel | a long stone bench over a running water channel in an empty Roman latrine, cool daylight | scene 14
+a27 | AI STILL | hospital-corridor | a long quiet corridor in a Roman fort hospital with open doors to small rooms, soft light | scene 14
+a28 | AI STILL | torch-gate-night | a closed timber fort gate between two towers at night, one torch burning, light rain | scene 15
+a29 | AI STILL | veteran-farm-distance | a small farmhouse and plowed field with one tiny figure far away, golden evening light | scene 16
+a30 | AI STILL | empty-barrack-foundations | low stone foundations of ruined Roman barracks in green grass at sunset, long shadows | scene 16
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 42s)
+  0.47  It is the middle of the night and you are standing on a wall. You are cold,
+  4.99  you are tired, and you are not allowed to leave.
+  8.09  If you walk away from this post, the punishment is
+  11.20  death, and the men who carry it out will be soldiers from your own camp.
+  15.58  They will use clubs.
+  17.18  Yet battle is not what fills most of your life.
+  20.23  You are more likely to spend today with a shovel, a hammer,
+  23.83  or a writing tablet than with an enemy in front of you.
+  27.58  You are a Roman legionary, one of about five thousand in your legion.
+  32.61  You have signed up for twenty five years.
+  35.56  So what does a single one of those days feel like,
+  38.60  from the first horn to the last watch?
+SCENE 02 (chapter card: FIRST LIGHT) (length 56.2s)
+  0.49  You wake up in a Roman fortress in Britain around the year one hundred.
+  5.14  It is dawn and what wakes you is a horn,
+  8.42  a brass tube about eleven feet or three and a half meters long,
+  13.22  bent around the player's body into a wide letter C.
+  16.98  You are lying on a straw mattress on a simple wooden bed.
+  20.61  This is the cold north,
+  22.18  so the barracks are solid buildings and there is a fireplace.
+  26.01  You share the space with seven other men,
+  28.57  one room for sleeping and one probably for gear.
+  32.81  The Romans call this group a contubernium, which means tenting together.
+  37.85  You sleep beside these men, eat with them, train with them, and fight next to them.
+  43.43  You can be rewarded together and you can be punished together.
+  47.61  Ten groups like yours make a century,
+  50.69  which in spite of its name usually has eighty soldiers in it.
+SCENE 03 (length 54.9s)
+  0.47  How did you end up in this bed?
+  2.42  You are a Roman citizen and most likely you volunteered.
+  6.18  You did not need to own property because the state supplies the equipment.
+  10.42  The army even goes looking for men with useful trades like smiths,
+  14.74  carpenters, and butchers.
+  17.21  You were probably not born in Italy. By about this time there
+  20.80  are four or five legionaries from the provinces for every one from Italy.
+  25.18  Your first months were hard.
+  27.26  New recruits drill twice a day and they learn to swim and to set up a camp.
+  32.43  That stage can last up to six months.
+  35.28  Then come the long years.
+  37.37  Under the emperor Augustus, the term of service was fixed at twenty five,
+  42.25  although the last five are supposed to be lighter.
+  45.16  At the end there is a reward, a piece of land or a payment in cash.
+  49.85  It is a long way off.
+  51.53  For now, you need to find your boots.
+SCENE 04 (length 56.1s)
+  0.49  They are called caligae, and they are something between a sandal and a boot.
+  5.22  The upper is cut from a single piece of cowhide or oxhide,
+  9.13  and the sole is studded with iron nails.
+  11.69  They grip well on earth, on polished stone, they can kill you.
+  16.01  The historian Josephus
+  17.77  describes a centurion who slipped on the marble floor of the temple in Jerusalem,
+  22.80  in the middle of an attack,
+  24.46  and died there.
+  25.84  In a British winter,
+  27.28  you may need woven socks, or raw wool stuffed inside.
+  31.60  You pull on your tunic,
+  33.21  and yes,
+  34.32  there is probably underwear.
+  36.24  A letter found at another fort in northern Britain confirms
+  39.75  that Roman soldiers wore it.
+  41.83  Then comes the armor, perhaps the famous kind made of iron bands,
+  46.39  then the helmet, the belt, the dagger, and the short sword.
+  50.63  It all has to be clean.
+  52.62  In a moment, somebody is going to look.
+SCENE 05 (chapter card: MORNING) (length 54.7s)
+  0.49  That somebody is your centurion.
+  2.77  He commands your century.
+  4.58  He runs your daily life.
+  6.34  And even the lowest ranking centurion earns about ten times what you do.
+  10.97  He inspects your weapons and armor and gives the orders for the day.
+  15.40  Josephus, who fought against the Romans and later wrote about them,
+  19.85  was struck by how neat this was.
+  22.17  In the morning, he says, the soldiers go to their centurions to salute them.
+  26.88  The centurions go to the tribunes and the officers go to the general.
+  31.28  Then it all flows back down again.
+  33.67  The general gives out a watchword, a secret password,
+  37.11  and it is passed along until it reaches men like you.
+  40.31  Remember it.
+  41.43  Tonight, in the dark, it will matter.
+  44.48  Nothing here is left to chance.
+  46.54  According to Josephus, nobody even sits down to eat,
+  50.31  goes to sleep, or gets up without a signal from the trumpets.
+SCENE 06 (length 55.8s)
+  0.48  Now you train.
+  1.78  As a recruit, you were not trusted with a real sword.
+  5.05  You were given a wooden one and a shield to match,
+  8.17  made twice as heavy as the ones used in battle.
+  11.05  The idea was simple.
+  12.65  After that, the real thing would feel light.
+  15.76  Today it is marching, drills, and strength work.
+  19.63  Maybe throwing the javelin as well.
+  22.06  The javelin is a clever weapon.
+  24.23  If it sticks in an enemy's shield,
+  26.47  its thin neck can bend, and the shield becomes useless.
+  30.47  Then you close in,
+  31.83  punch with the iron center of your own shield, and stab with the short sword.
+  36.82  Josephus writes that the soldiers trained every day as hard as if it were wartime.
+  42.29  He said it would not be wrong to call their exercises unbloody battles,
+  46.94  and their battles bloody exercises. There is a way out of the hardest drill though,
+  52.70  if you know how to do something useful.
+SCENE 07 (length 58.8s)
+  0.48  Because the legion is not only an army,
+  3.06  it is also a building company, a police force, and an office.
+  8.16  Some of your friends are immune, soldiers with a special skill,
+  12.33  such as carpenters, engineers, medics, and weapons instructors.
+  17.77  They are excused from some of the heavy work,
+  20.56  they are paid better, and they still fight when they are needed.
+  24.31  The rest of you get what is left.
+  26.31  You repair the wall, you sharpen weapons,
+  29.27  you work on a road, you stand guard at the gate.
+  32.94  Lists and letters from a fort called Vindolanda in northern Britain show
+  38.14  men working as shoemakers, plasterers, builders, and the keeper of the bathhouse.
+  44.45  Those men were auxiliaries,
+  46.37  not legionaries, but the chores would have been familiar.
+  50.12  About twenty years from now, legions will build something much larger near there.
+  55.16  It will be called Hadrians Wall.
+SCENE 08 (chapter card: MIDDAY) (length 54.2s)
+  0.81  Around midday, you stop to eat lunch.
+  3.56  Is mostly wheat,
+  5.07  in fact, wheat makes up about sixty to seventy percent of your rations,
+  9.39  and you eat it as bread or as porridge.
+  12.03  Around it, there are beans or lentils,
+  14.50  some cheese, olive oil, salt, and now and then salted pork.
+  19.62  Fruit is not part of the official ration, so if you want it,
+  23.39  you have to find it or buy it.
+  25.46  To drink, there is wine or something rougher,
+  28.74  a mix of water and wine vinegar called posca.
+  32.50  It was a drink for soldiers and poor people,
+  35.22  although generals sometimes drank it in public to show they were one of you.
+  39.70  Your group has its own small mill to grind its grain.
+  43.38  Scientists can check this menu in a very direct way.
+  46.90  They have analyzed the sewage from Roman army toilets, and it points the same way:
+  52.19  mostly grain.
+SCENE 09 (chapter card: THE MARCH) (length 54.2s)
+  0.50  But some mornings are different.
+  2.42  On campaign, there is no wall to repair and no warm room.
+  7.45  Josephus described what happened when a legion moved, and he counted the signals.
+  12.66  At the first trumpet, nobody lies still.
+  15.70  The tents come down.
+  17.52  At the second, the baggage goes on to the mules, and everyone stands ready,
+  22.26  like runners at a starting line.
+  24.36  Then the soldiers set fire to their own camp.
+  27.25  They can easily build another one,
+  29.31  and they do not want the enemy to use this one.
+  32.00  The third trumpet is for anybody who is still slow.
+  35.36  A crier stands at the general's right hand and asks three times whether they
+  40.06  are ready for war.
+  41.46  Three times they shout back, we are ready.
+  44.35  Often, he says, almost before the question is finished,
+  47.94  with their right hands in the air.
+  49.94  And then, he says, they march out without noise.
+SCENE 10 (length 58.1s)
+  0.48  What are you carrying?
+  2.03  Josephus gives a list,
+  3.78  and it sounds less like a warrior than like a construction worker.
+  7.82  Besides your weapons, there is a saw, a basket, a pickaxe,
+  12.81  an axe, a leather strap, and a hook, plus food for three days.
+  18.49  Modern lists go further, with cooking equipment, a water skin,
+  23.13  two wooden stakes, and as much as fourteen days of food.
+  27.35  The sources do not agree on that last number,
+  30.09  and it probably depended on the trip.
+  32.46  The heaviest things, like the leather tent and the millstone,
+  36.32  go on a mule that belongs to your group.
+  38.88  One or two servants or slaves walk with it and make sure you have water.
+  43.84  It is easy to forget them, because the ancient writers mostly do.
+  48.08  Keep up with the column.
+  49.76  Men who lag behind on a long march can be beaten with clubs,
+  53.78  and when the marching finally stops, the work begins.
+SCENE 11 (length 53.6s)
+  0.50  In enemy country, Josephus says,
+  3.14  the Romans do not fight until they have built a wall around their camp.
+  7.85  So you put down your pack and you dig.
+  10.37  If the ground is uneven, you level it.
+  13.28  The earth from the ditch is thrown inward to make a bank,
+  16.98  and the stakes you carried go on top.
+  19.84  If the danger calls for it, the ditch is four cubits deep and just as wide,
+  24.79  which is roughly six feet or almost two meters.
+  28.38  Inside, there are straight streets,
+  30.63  four gates, and tents in rows, with the commander in the middle.
+  34.86  It has a marketplace and an area for craftsmen.
+  38.16  Josephus said it looked like a city built all at once.
+  41.73  In theory, every camp follows the same plan.
+  44.68  In practice, archaeologists have found that each one was adjusted
+  48.52  to the ground it stood on.
+  50.12  Tomorrow morning, you may burn it down.
+SCENE 12 (length 54.9s)
+  0.48  Why do you put up with it?
+  2.05  Partly, fear.
+  3.78  The punishment for a sentry who abandons his post,
+  6.97  or for a man who steals from his comrades, is called fustuarium.
+  11.53  He is clubbed to death.
+  13.17  For smaller failures, you might be demoted,
+  16.22  made to spend the night outside the walls, or fed barley instead of wheat.
+  21.12  Worst of all is decimation,
+  23.82  when a whole unit is punished for cowardice, and one man in ten is killed.
+  29.29  That was very rare.
+  31.02  But fear is only half of it.
+  33.58  You are paid, and paid regularly.
+  36.85  For a long time it was two hundred twenty five silver denarii
+  40.37  a year, and not long ago the emperor Domitian raised it to three hundred.
+  44.68  There may be bonuses from the emperor, and there may be loot.
+  48.04  The man who carries your century's standard also keeps the accounts,
+  51.80  so he knows exactly how much you have.
+SCENE 13 (chapter card: EVENING) (length 55.6s)
+  0.49  Evening. Back in the fortress, the main meal is bigger than lunch,
+  5.01  and after it, there is finally some time that belongs to you.
+  8.90  Men repair their gear, play dice and board games,
+  12.66  tell stories, sing, or pray.
+  15.78  Some write letters.
+  17.22  At Vindolanda, more than seventeen hundred thin wooden tablets have been found,
+  22.34  many about the size of a postcard, with the ink still on them.
+  26.42  In one, an officer asks for orders for the next day, and adds a polite request.
+  32.11  His men have run out of beer.
+  34.18  Please send more.
+  35.54  Perhaps you are writing to a woman. If so, there is a problem.
+  39.55  Soldiers are not legally allowed to marry,
+  42.02  and that will not change for about another hundred years. Many have families anyway.
+  47.14  They live just outside the gate, in a village of shops, taverns,
+  51.62  and houses that has grown up beside the fortress.
+SCENE 14 (length 45.7s)
+  0.49  If you are hurt or sick, you are luckier than most people of your time.
+  5.14  A permanent fortress has its own hospital,
+  8.01  with doctors who operate on the wounded and keep the sick apart from the healthy,
+  12.79  so that disease does not spread as easily.
+  15.48  There is a bathhouse, fresh water is piped in,
+  18.89  and the sewage is carried away downstream.
+  21.92  The toilets are a long bench of seats above a channel of running water.
+  26.14  Engineers planned all of this, because dirty water destroyed many ancient armies.
+  31.52  If you are too badly injured to go on, there is a medical discharge,
+  35.59  with some of your taxes forgiven.
+  37.59  But most men are not sent home. Most men finish their dinner, put their things in
+  42.39  order, and look at the list for tonight.
+SCENE 15 (chapter card: NIGHT WATCH) (length 52.7s)
+  0.47  And tonight your name is on it.
+  2.82  The gates are closed.
+  4.33  The watchword has been handed out by the officer in charge of the guard,
+  8.42  whose title, tesserarius, is a rank all its own, with half again your pay.
+  14.47  The horn that woke you this morning now marks the watches of the night.
+  18.89  You climb the wall, you walk, you stop, you listen.
+  22.71  Below you, the streets run straight into the dark, and thousands of men are asleep.
+  28.30  There is a story about how much people trusted that sound.
+  31.85  A Roman general was once surrounded by an enemy army.
+  35.45  He slipped away in the night and left a single horn player behind,
+  39.67  who went on blowing the watches until morning,
+  42.32  as if the whole camp were still there.
+  44.72  As long as the horn sounds, everyone believes that somebody is awake.
+  49.35  Tonight, that somebody is you.
+SCENE 16 (length 40.5s)
+  0.58  No ancient writer left us a full diary of a day like this one.
+  4.42  What we have are pieces from different places and different centuries.
+  8.81  There is Josephus, who admired the
+  11.05  army and also wanted to discourage people from rebelling against it.
+  15.13  There are the ruins of the forts, and a few letters that survived in the ground.
+  19.84  What an ordinary soldier thought about at night, we mostly have to guess.
+  24.64  But the forts themselves are still easy to find.
+  27.84  Many of the villages outside the gates grew into towns, and in England,
+  32.55  names that end in Chester or Caster, like Winchester and Lancaster,
+  37.35  still carry the Roman word for a camp.
+SCENE 17 (length 21.4s)
+  0.48  Twenty-five years
+  1.54  is more than nine thousand mornings. If you live through them all, there will
+  5.94  be a piece of land with your name on it, and no one to tell you when to sleep.
+  10.50  But that is not today.
+  12.14  The sky is turning gray over the wall.
+  15.05  You have not left your post.
+  16.97  And somewhere behind you, a man is lifting the horn.

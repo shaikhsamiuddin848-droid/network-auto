@@ -1,0 +1,545 @@
+You are the picture editor for the faceless YouTube channel AL NAJAT (Arabic, engine E2 Survival-Recon). Video: "بهية بكاري: الناجية الوحيدة من اليمنية 626".
+I am attaching 10 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "SURVIVOR'S VOICE": first person (narrated, disclosed); silhouettes only
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Arabic): quote (بصوت الناجي), counter (اليوم).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 25% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 4–6 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Arabic):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: tenebrousbrotherscarnivalactone, porchswingdaysslower, icanfeelitcoming, witchhunt.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Arabic that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Global tropical cyclone tracks-edit2.jpg | This map shows the tracks of all Tropical cyclones which formed worldwide from 1985 to 2005. The points show the locatio | 2006-08-05 | scene 6
+c002 | real | Life boat no 3 from MV SKAUBRYN in Indian Ocean at night.jpg | The Norwegian liner SKAUBRYN was the only vessel lost at sea during the era of post-war migration to Australia, when it  | 1958-03-14 | scene 1
+c003 | real | Mitsamiouli beach 4.jpg | Sandy beach north of Mitsamiouli, Grande Comore, Comoros | 2019-07-05 | scene 1
+c004 | real | Panorama in Paris Charles de Gaulle Airport - Terminal 2A Annex.jpg | Panorama in Paris Charles de Gaulle Airport - Terminal 2A Annex, Roissy-en-France, France. | 2022-08-01 | scene 2
+c005 | real | Banques d’enregistrements 2024 du Terminal 1 de l’Aéroport Marseille Provence.jp | Check-in desks in the brand new Terminal 1, project « cœur d’aéroport » | 2023-06-29 | scene 2
+c006 | real | Vieux-port de Marseille.jpg | Boats moored in the Old Port of Marseille (France). | 2025-10-11 | scene 2
+c007 | real | CCTV frame of the Sanaa Airport strike.jpg | CCTV still of the Israeli airstrike on the Sanaa Airport tower | 2024-12-26 | scene 3
+c008 | real | Yemenia - Yemen Airways Airbus A310-324 7O-ADJ (24810712645).jpg | Frankfurt am Main (Rhein-Main AB) (FRA / EDDF / FRF) Germany 4.2007 | 2007-04-07 | scene 3
+c009 | real | ISS036-E-9008 - View of Comoros.jpg | View of Comoros taken during ISS Expedition 36. | 2013-06-18 | scene 6
+c010 | real | Moroni harbour (2).jpg | Moroni harbour, Grande Comore | 2008-07-02 | scene 8
+c011 | real | Indian Ocean sunrise.jpg | Sunrise by the Indian Ocean | 2022-06-11 | scene 9
+c012 | real | Bundesratsjet Dassault Falcon 900 (2025).jpg | At Bern Airport, the Federal Council jet Dassault Falcon 900 of the Swiss Air Force (T-785) is parked after landing. It  | 2025-08-07 | scene 11
+c013 | real | SIAE 2019, Le Bourget (SIAE0847).jpg | Embraer KC-390 on final approach to Le Bourget airport after a flying display at Paris Air Show 2019 | 2020-09-18 | scene 11
+c014 | real | NH 74847 Beautemps-Beaupré.tif | BEAUTEMPS-BEAUPRE (French Aviso, 1872-1910) | between 18 | scene 12
+c015 | real | 2021-02 Amsterdam Island - Nivose's helicopter 15.jpg | The AS565-SA Panther helicopter from the French frigate Nivôse on Amsterdam Island during a resuply operation of the sci | 2021-02-11 | scene 12
+c016 | real | CURV-21.jpg | CURV-21 — remotely operated underwater vehicle of the United States Navy | 2021-03-22 | scene 12
+c017 | real | BEAHQLeBourget8.JPG | Building 153, the head office of the Bureau d'Enquêtes et d'Analyses pour la Sécurité de l'Aviation Civile - 200 rue de  | scene 13
+c018 | real | Pont des Arts, Paris.jpg | Panorama of Paris, featuring the Pont des Arts (bridge of arts) and just behind, the pont Neuf (new bridge) and the île  | 2010-04-18 | scene 14
+c019 | real | Tribunal du Commerce Paris-DSC 0832w.jpg | Tribunal de Commerce, Paris (facade detail) | 2013-07-24 | scene 14
+c020 | real | Marseille city hall and Rue de la Mairie from Quai du Port, 2015.jpg | Marseille city hall and Rue de la Mairie from Quai du Port, 2015 | 2015-05-21 | scene 14
+c021 | real | Bertrand 2026-12-07 1936z.png | Cyclone betrand showing a clear eye at night over the indian ocean | 2026-12-07 | scene 1
+c022 | real | Grande Comore shores.jpg | Black volcanic shores of Grande Comore, Comoros | 2019-07-07 | scene 1
+c023 | real | Mitsamiouli beach 1.jpg | Sandy beach north of Mitsamiouli, Grande Comore, Comoros | 2019-07-05 | scene 1
+c024 | real | Panorama in Paris Charles de Gaulle Airport - Terminal 2A Annex 2.jpg | Panorama in Paris Charles de Gaulle Airport - Terminal 2A Annex, Roissy-en-France, France. | 2022-08-01 | scene 2
+c025 | real | Boeing 737-800 Royal Air Maroc RAM Marseille Provence airport-photo Bertrand SOU | View of a Boeing 737-800 operated by Royal Air Maroc - RAM, flying from Casablanca to Marseille, arriving at Marseille P | 5 November | scene 2
+c026 | real | View of Marseille from Notre-Dame de la Garde 4.jpg | Marseille old port seen from Notre-Dame de la Garde. | 2024-07-11 | scene 2
+c027 | real | 7O-ADJ A310-324 Yemenia MAN 27JAN02 (7096975983).jpg |  | 2012-04-20 | scene 3
+c028 | real | Old harbour Moroni Comoros.jpg | Old harbour in Moroni, Comoros | 2019-07-06 | scene 4
+c029 | real | Waves of Luputhana 11.jpg | waves crashing into the rocky coastline terraces of Luputhana - taken during a photography workshop in South Africa in 2 | 2023-03-03 | scene 6
+c030 | real | ISS036-E-9007 - View of Comoros.jpg | View of Comoros taken during ISS Expedition 36. | 2013-06-18 | scene 6
+c031 | real | Moroni-Harbour.jpg | Harbour at Moroni | 2008-07-03 | scene 8
+c032 | real | Sunrise at Indian Ocean.jpg | Sunrise by the Indian Ocean | 2022-06-11 | scene 9
+c033 | real | Paris-Le- Bourget-Airport-runways.jpg | Piste de l'aéroport de Paris-le Bourget avec A380 au roulage et avion atterrissant et à l'atterrissage | 2019-06-22 | scene 11
+c034 | real | Hôpital Armand-Trousseau, 26 avenue du Docteur-Arnold-Netter et rue Lasson, 12èm | Auteur(s): Atget, Eugène (Jean Eugène Auguste Atget, dit) (Libourne, 12–02–1857 - Paris, 04–08–1927), photographe Autre  | Entre 1885 | scene 11
+c035 | real | Vue aérienne sur le Beautemps-Beaupré à Marseille le 17 février 2022.jpg | Vue aérienne sur le Beautemps-Beaupré à Marseille le 17 février 2022 | 2022-02-17 | scene 12
+c036 | real | 2021-02 Amsterdam Island - Nivose's helicopter 10.jpg | The AS565-SA Panther helicopter from the French frigate Nivôse on Amsterdam Island during a resuply operation of the sci | 2021-02-11 | scene 12
+c037 | real | CSA Czech Airlines Airbus A310-300.jpg | CSA Czech Airlines Airbus A310-300 (in the classic 1990s–2007 red, white, and blue cheatline livery with ČSA billboard t | 2006-03-05 | scene 13
+c038 | real | Paris Allégorie Justice bourse 2012.jpg | The consular justice, (1851) allegory by Francisque-Joseph Duret (1804-1865), before French stock-exchange, place de la  | 2012-10-23 | scene 14
+c039 | real | Tribunal de Commerce, Paris 140320 2.jpg | The Tribunal de Commerce in Paris | 2014-03-20 | scene 14
+c040 | real | Grande Comore nature 2.jpg | Landscapes of Grande Comore, west shore, Comoros | 2019-07-07 | scene 1
+c041 | real | Mitsamiouli beach 3.jpg | Sandy beach north of Mitsamiouli, Grande Comore, Comoros | 2019-07-05 | scene 1
+c042 | real | Panorama in Paris Charles de Gaulle Airport - Terminal 2A Annex 3.jpg | Panorama in Paris Charles de Gaulle Airport - Terminal 2A Annex, Roissy-en-France, France. | 2022-08-01 | scene 2
+c043 | real | Airbus British airways A319-100 de la série G-DBCx-Marseille-Provence airport-ph | A British Airways Airbus A319-100 of the G-DBCx series, fitted with IAE V2500 engines, on the apron of Marseille Provenc | 5 November | scene 2
+c044 | real | 316cw - Yemenia Airbus A310, 7O-ADJ@CDG,6.9.2004 - Flickr - Aero Icarus.jpg | 316cw - Yemenia Airbus A310; 7O-ADJ@CDG;6.9.2004 | 2004-09-06 | scene 3
+c045 | real | Sanaa at night.jpg | Old Sanaa | 2021-09-29 | scene 3
+c046 | real | ST-DG-Moroni.jpg | Daniel Goldberg et Stéphane Troussel à l'aéroport Prince Said Ibrahim de Moroni. | 2010-10-02 | scene 4
+c047 | real | Moroni beach.jpg | Itsandra beach, the city beach of Moroni, Grande Comore, Comoros | 2019-07-07 | scene 4
+c048 | real | Yemenia A310 (2662030772).jpg | Myrtle Avenue,Heathrow,July 2008 | 2008-07-12 | scene 5
+c049 | real | Ialy Traverses the Western Indian Ocean (CIRA 2024-05-22).png | This multi-day imagery shows the lifetime of Tropical Cyclone Ialy as it meandered in the western Indian Ocean. Ialy has | Taken on 2 | scene 6
+c050 | real | ISS036-E-9006 - View of Comoros.jpg | View of Comoros taken during ISS Expedition 36. | 2013-06-18 | scene 6
+c051 | real | Healthy flat plate of branched coral growing over other corals off Le Galawa Bea | Healthy flat plate of branched coral growing over other corals off Le Galawa Beach in Comoros. | 2008-11-21 | scene 9
+c052 | real | Sunrise at the Indian Ocean.jpg | Sunrise by the ocean | 2022-06-11 | scene 9
+c053 | real | Le Bourget Airport.jpg | Paris LBG from a flight landing at CDG | 2026-01-24 | scene 11
+c054 | real | Façade du pavillon d'Aligre, hôpital Armand-Trousseau, 26 avenue du Docteur-Arno | Auteur(s): Barry, Jean (en 1913), photographe Autre titre: Hopital Trousseau Façade du pavillon d'Aligre / Juin 1899 (Ti | En 06–1899 | scene 11
+c055 | real | 2021-02 Amsterdam Island - Nivose's helicopter 02.jpg | The AS565-SA Panther helicopter from the French frigate Nivôse on Amsterdam Island during a resuply operation of the sci | 2021-02-11 | scene 12
+c056 | real | La salle des pas-perdus a l'ancien Palais de Justice (The antechamber of the Pal | Print; Prints | 1855date Q | scene 14
+c057 | real | 2007 Marseille Town Hall By Night.JPG | Marseille city hall (old-port side) by night. | 2007-12-20 | scene 14
+c058 | real | 11th MEU Marines, Sailors Participate In A Bingo Night (10105508).jpg | U.S. Marines with the 11th Marine Expeditionary Unit and Sailors assigned to Wasp-class amphibious assault ship USS Boxe | Taken on 2 | scene 1
+c059 | real | Shores in Mitsamiouli.jpg | Shores and beach in Mitsamiouli, Grande Comore, Comoros | 2019-07-05 | scene 1
+c060 | real | Palm trees at Mitsamiouli beach.jpg | Palm trees grove at Mitsamiouli beach, Grande Comore, Comoros | 2019-07-05 | scene 1
+c061 | real | Panorama in Paris Charles de Gaulle Airport - Terminal 2A Walkway Window.jpg | Panorama in Paris Charles de Gaulle Airport - Terminal 2A Walkway Window, Roissy-en-France, France. | 2022-08-01 | scene 2
+c062 | real | Marseille Provence airport seen from Chapelle Notre-Dame-de-Vie de Vitrolles.jpg | Marseille Provence airport seen from Chapelle Notre-Dame-de-Vie de Vitrolles | 2024-04-24 | scene 2
+c063 | real | Marseille OldPort.jpg | Marseille - Old Port at night | 2023-07-14 | scene 2
+c064 | real | Street, Sanaá, Yemen - Flickr - Rod Waddington.jpg | Street, Sanaá, Yemen | Taken on 2 | scene 3
+c065 | real | Moroni sunset.jpg | Sunset in Moroni, Comoros | 2019-07-06 | scene 4
+c066 | real | 11ck - Royal Aviation Airbus A310-304; C-GRYV@FLL;30.01.1998 (8296755116).jpg | First flight: May 25, 1987...(c/n 440) 28/08/1987 CAAC B-2305 01/05/1988 China Eastern Airlines B-2305 01/12/1994 Air Af | 1998-01-30 | scene 5
+c067 | real | 189hb - Yemenia - Yemen Airways Airbus A310-325ET, F-OHPR@LHR,02.10.2002 - Flick | 189hb - Yemenia - Yemen Airways Airbus A310-325ET; F-OHPR@LHR;02.10.2002 | 2010-09-22 | scene 5
+c068 | real | Princetown (AU), Port Campbell National Park, Twelve Apostles -- 2019 -- 0969.jp | Twelve Apostles at Port Campbell National Park, Princetown, Victoria, AustraliaPort Campbell National Park is located on | Taken on 1 | scene 6
+c069 | real | ISS036-E-9005 - View of Comoros.jpg | View of Comoros taken during ISS Expedition 36. | 2013-06-18 | scene 6
+c070 | real | Flickr - Woodlouse - Old Friday Mosque and harbour, Moroni.jpg | Harbour in front of the Old Friday Mosque, Moroni (Ancienne Mosquee du Vendredi) (kanzu, kofia, chiromani) | 2008-07-02 | scene 8
+c071 | real | An orbital sunrise (iss071e001425).jpg | iss071e001425 (April 7, 2024) -- Orbital sunrise begins illuminating Earth's atmosphere as the Expedition 71 crew aboard | Taken on 7 | scene 9
+c072 | real | Airbus A380 Le Bourget 2005.jpg | Airbus A380 sur la piste de l'aéroport du Bourget lors du Salon du Bourget 2005. | 2005 | scene 11
+c073 | real | Portail de la Chapelle, hôpital Armand-Trousseau, 26 avenue du Docteur-Arnold-Ne | Auteur(s): Barry, Jean (en 1913), photographe Autre titre: Hopital Trousseau Portail de la Chapelle / Juin 1899 (Titre a | En 06–1899 | scene 11
+c074 | real | Beautemps-Beaupré à Marseille face à la Major.jpg | The Beautemps-Beaupré moored at the quay in Marseille on 17/02/2022 | 2022-02-17 | scene 12
+c075 | real | 2021-02 Amsterdam Island - Nivose's helicopter 01.jpg | The AS565-SA Panther helicopter from the French frigate Nivôse on Amsterdam Island during a resuply operation of the sci | 2021-02-11 | scene 12
+c076 | real | United Airlines Flight 93 flight data recorder 2.jpg | The flight data recorder found at the scene in Somerset County, Pennsylvania, where Flight 93 crashed | 2001 | scene 12
+c077 | real | Air Transat Airbus A310-308 C-GLAT.jpg | Air Transat Airbus A310-308 C-GLAT landing in Toronto | 30 August  | scene 13
+c078 | real | Paul Louis Delance - Esquisse pour la salle d'audience du tribunal de commerce d |  | 1891 | scene 14
+c079 | real | City Hall @ Marseille (8260165540).jpg | City Hall @ Marseille | 2012-12-09 | scene 14
+c080 | real | 11th MEU Marines, Sailors Participate In A Bingo Night (10105506).jpg | U.S. Marines with the 11th Marine Expeditionary Unit and Sailors assigned to Wasp-class amphibious assault ship USS Boxe | Taken on 2 | scene 1
+c081 | real | Shores Moroni.jpg | Shores in Moroni, Grande Comore, Comoros at sunset | 2019-07-06 | scene 1
+c082 | real | Coconut trees at Mitsamiouli beach Comoros 2.jpg | Coconut trees at Mitsamiouli beach, Grande Comore, Comoros | 2019-07-05 | scene 1
+c083 | real | Panorama in Paris Charles de Gaulle Airport - Terminal 2A Walkway Window 2.jpg | Panorama in Paris Charles de Gaulle Airport - Terminal 2A Walkway Window, Roissy-en-France, France. | 2022-08-01 | scene 2
+c084 | real | FRANKFURT JULY 2005 YEMENIA AIRBUS A330 7O-ADP (49291670633).jpg | FRANKFURT JULY 2005 YEMENIA AIRBUS A330 7O-ADP | 2019-12-29 | scene 2
+c085 | real | Marseille le vieux port.jpg | Marseilles, Provence (Occitania), Old Port with at the back the basilica Notre-Dame de la Garde, April 1, 2023 | 2023-04-01 | scene 2
+c086 | real | 316cv - Yemenia Airbus A310, 7O-ADJ@CDG,6.9.2004 - Flickr - Aero Icarus.jpg | Unfortunately this aircraft crashed into the sea off the Comoros Islands operating IY626 from SAH to HAH on June 30, 200 | 2004-09-06 | scene 3
+c087 | real | Old City Of Sanaa (95129511).jpeg | 500px provided description: Old City Of Sanaa [#city ,#cityscape ,#ancient ,#Yemen] | 28 October | scene 3
+c088 | real | CJTF-HOA Executes Exercise to Comoros, Demonstrating Theater Reach and Integrate | Comorian military members tour the MV22-B Osprey in Moroni, Comoros, Jan. 23, 2026. The Combined Joint Task Force-Horn o | Taken on 2 | scene 4
+c089 | real | 11ci - Royal Aviation Airbus A310-304; C-GRYV@FLL;30.01.1998 (6328186907).jpg | First flight: May 25, 1987...(c/n 440) 28/08/1987 CAAC B-2305 01/05/1988 China Eastern Airlines B-2305 01/12/1994 Air Af | 1998-01-30 | scene 5
+c090 | real | 290by - Yemenia - Yemen Airways Airbus A310-325ET, F-OHPS@FRA,24.04.2004 - Flick | 290by - Yemenia - Yemen Airways Airbus A310-325ET; F-OHPS@FRA;24.04.2004 | 2004-04-24 | scene 5
+c091 | real | Princetown (AU), Port Campbell National Park, Twelve Apostles -- 2019 -- 0930.jp | Twelve Apostles at Port Campbell National Park, Princetown, Victoria, AustraliaPort Campbell National Park is located on | Taken on 1 | scene 6
+c092 | real | Mosque in Moroni, Comoros (3922246919).jpg | Mosque in Moroni, Comoros (Ancienne Mosquee du Vendredi in Moroni, Grande Comore) | 2008-05-22 | scene 8
+c093 | real | Kids At Indian Ocean Beach Mombasa At Sunrise.jpg | This is an image with the theme "Africa on the Move or Transport" from: Kenya | 2020-02-18 | scene 9
+c094 | real | FRENCH AIR FORCE FALCON 900 2 F-RAFP (2893200996).jpg | FRENCH AIR FORCE FALCON 900 2/F-RAFP | 2008-01-24 | scene 11
+c095 | real | Paris–Le Bourget Airport.jpg | Paris–Le Bourget Airport | 2023-09-08 | scene 11
+c096 | real | Hôpital Trousseau, rue de Charenton, 12ème arrondissement, Paris, PH34389.jpg | Auteur(s): Godefroy, Henri Emile Cimarosa (Paris, 07–08–1837 - 19–09–1913), photographe Autre titre: Hôpital Trousseau,  | En 1902 | scene 11
+c097 | real | 2015 Madeira Samsung (49).jpg | Portugal ▷ Madeira ▷ Funchal ▷ harbor Beautemps-Beaupré | Taken on 1 | scene 12
+c098 | real | 2021-02 Amsterdam Island - Nivose's helicopter 09.jpg | The AS565-SA Panther helicopter from the French frigate Nivôse on Amsterdam Island during a resuply operation of the sci | 2021-02-11 | scene 12
+c099 | real | United Airlines Flight 93 flight data recorder.jpg | The flight data recorder found at the scene in Somerset County, Pennsylvania, where Flight 93 crashed | 2001 | scene 12
+c100 | real | S2-ADK Airbus A310-324 Biman Bangladesh Airlines Landing (8864070951).jpg | S2-ADK Airbus A310-324 Biman Bangladesh Airlines Landing at Hazrat Shahjalal International Airport Dhaka DAC / VGHS | 2012-11-01 | scene 13
+c101 | real | Paul Louis Delance - Esquisse pour la salle d'audience du tribunal de commerce d |  | 1890 | scene 14
+c102 | real | Marseille - Hôtel de ville de Marseille - 2025-10-08 08-41-34 001.jpg | This picture was uploaded via app "Wiki Loves Monuments France". | 2019-02-04 | scene 14
+c103 | real | Iss065e061117.jpg | iss065e061117 (May 21, 2021) --- A starry night sky and an atmospheric glow blanket the Earth during an orbital night pe | Taken on 2 | scene 1
+c104 | real | Mitsamiouli beach 2.jpg | Sandy beach north of Mitsamiouli, Grande Comore, Comoros | 2019-07-05 | scene 1
+c105 | real | Panorama in Paris Charles de Gaulle Airport - Terminal 2A Walkway Window 4.jpg | Panorama in Paris Charles de Gaulle Airport - Terminal 2A Walkway Window, Roissy-en-France, France. | 2022-08-01 | scene 2
+c106 | real | Yemenia Airbus A330-243; 7O-ADP@CDG;10.07.2011 605cs (5939227041).jpg | Yemenia Airbus A330-243; 7O-ADP@CDG;10.07.2011/605cs | 2011-07-10 | scene 2
+c107 | real | Vieux-Port Marseille.jpg | Old port (Vieux-Port) in Marseille in the south of France. Image taken near the Vieux-Port Metro station on Quai des Bel | 2022-10-09 | scene 2
+c108 | real | LONDON HEATHROW APRIL 2002 YEMENIA AIRBUS A310 F-OHPS (15958644734).jpg | LONDON HEATHROW APRIL 2002 YEMENIA AIRBUS A310 F-OHPS | 2015-02-19 | scene 3
+c109 | real | Old Sanaa, Yemen (10732756906).jpg | مدينة صنعاء القديمة | 2013-11-08 | scene 3
+c110 | real | Moroni street 3.jpg | A street in Moroni, Comoros | 2019-07-05 | scene 4
+c111 | real | 11dy - Royal Aviation Airbus A310-304; C-GRYV@FLL;30.01.1998 (8295713595).jpg | First flight: May 25, 1987...(c/n 440) 28/08/1987 CAAC B-2305 01/05/1988 China Eastern Airlines B-2305 01/12/1994 Air Af | 1998-01-30 | scene 5
+c112 | real | 238cc - Yemenia - Yemen Airways Airbus A310-325ET, F-OHPS@LHR,24.05.2003 - Flick | 238cc - Yemenia - Yemen Airways Airbus A310-325ET; F-OHPS@LHR;24.05.2003 | 2003-05-24 | scene 5
+c113 | real | Sea waves on the Indian Ocean.jpg | This is an image with the theme "Climate &amp; Weather in Africa" from: Kenya | 2023-03-22 | scene 6
+c114 | real | Iss071e092499.jpg | iss071e092499 (May 19, 2024) --- The first rays of an orbital sunrise penetrate Earth's atmosphere revealing the cloud t | Taken on 1 | scene 9
+c115 | real | Dassault Falcon 900 (3094343685).jpg | F-RAFQ Falcon 900 French Air Force pulling on RS1. | 2008-12-08 | scene 11
+c116 | real | Airbus A380 taking off from Paris-Le-Bourget Airport.jpg | Aibus A380 décollant de l'aéroport de Paris-Le Bourget, 2019 | 2019-06-22 | scene 11
+c117 | real | Façade intérieure des bâtiments, hôpital Armand-Trousseau, 26 avenue du Docteur- | Auteur(s): Barry, Jean (en 1913), photographe Autre titre: Hopital Trousseau Façade intérieure des bâtiments / Juin 1899 | En 06–1899 | scene 11
+c118 | real | 2015 Madeira Samsung (51).jpg | Portugal &gt; Funchal A758 Beautemps-Beaupré | 2015-09-12 | scene 12
+c119 | real | 2021-02 Amsterdam Island - Nivose's helicopter 04.jpg | The AS565-SA Panther helicopter from the French frigate Nivôse on Amsterdam Island during a resuply operation of the sci | 2021-02-11 | scene 12
+c120 | real | S2-ADK Airbus A310-324 Biman Bangladesh Airlines Landing (8864676842).jpg | S2-ADK Airbus A310-324 Biman Bangladesh Airlines Landing at Hazrat Shahjalal International Airport Dhaka DAC / VGHS | 2012-11-01 | scene 13
+c121 | real | Le Palais de justice de Paris avant 1292.jpg | Le Palais de justice de Paris avant 1292 | 1922 | scene 14
+c122 | real | Registro del Tribunal de Comercio, París, Francia, 2022-10-29, DD 136.jpg | Tribunal de Commerce, Paris, France | 2022-10-29 | scene 14
+c123 | real | ISS006-E-47598 - View of the Indian Ocean.jpg | View of the Indian Ocean taken during ISS Expedition 6. | 2003-04-20 | scene 1
+c124 | real | Grande Comore shores 2.jpg | Shores of Grande Comore, Comoros | 2019-07-07 | scene 1
+c125 | real | Palm trees near Mitsamiouli beach 2.jpg | Palm trees grove and cattle near Mitsamiouli beach, Grande Comore, Comoros | 2019-07-05 | scene 1
+c126 | real | Panorama in Paris Charles de Gaulle Airport - Terminal 2A Walkway Window 5.jpg | Panorama in Paris Charles de Gaulle Airport - Terminal 2A Walkway Window, Roissy-en-France, France. | 2022-08-01 | scene 2
+c127 | real | Yemenia Airbus A330-243; 7O-ADP@CDG;10.07.2011 605an (5939747714).jpg | Yemenia Airbus A330-243; 7O-ADP@CDG;10.07.2011/605an | 2011-07-10 | scene 2
+c128 | real | The old Port (Vieux Port) of Marseille.jpg | The old Port of Marseille (Vieux Port) representing the heart of the city, with multiple different sized fishing boats a | 2019-03-18 | scene 2
+c129 | real | 316cv - Yemenia Airbus A310, 7O-ADJ@CDG,6.9.2004 - Flickr - Aero Icarus (1).jpg | Unfortunately this aircraft crashed into the sea off the Comoros Islands operating IY626 from SAH to HAH on June 30, 200 | 2004-09-06 | scene 3
+c130 | real | Old City Market, Sanaa (10035332343).jpg | Yemen | 2013-10-01 | scene 3
+c131 | real | Moroni street 1.jpg | A street in Moroni, Comoros | 2019-07-05 | scene 4
+c132 | real | Das Cockpit des Parabelfliegers - 50375105997.jpg | Wie entstehen Planeten? Welchen Einfluss hat die Schwerkraft auf Werkstoffe? Wie reagiert der menschliche Körper auf Sch | 2020-09-23 | scene 5
+c133 | real | 307bc - Yemenia - Yemen Airways Airbus A310-325ET, F-OHPR@FRA,10.07.2004 - Flick | 307bc - Yemenia - Yemen Airways Airbus A310-325ET; F-OHPR@FRA;10.07.2004 | 2004-07-10 | scene 5
+c134 | real | Sailors wave to the Indian Navy frigate INS Shivalik (F 47) in the Indian Ocean. | INDIAN OCEAN (July 21, 2020) Sailors on board the Arleigh Burke-class guided-missile destroyer USS Sterett (DDG 104) wav | 2020-03-08 | scene 6
+c135 | real | US Navy 090503-N-8283S-083 INDIAN OCEAN (May 3, 2009) The Amphibious assault shi | INDIAN OCEAN (May 3, 2009) The Amphibious assault ship USS Boxer (LHD 4) is underway in the Indian Ocean at sunrise. Box | 2009-05-03 | scene 9
+c136 | real | Hôpital Trousseau (pavillon d'Aligre), PH81903.jpg | Auteur(s): Barry, Jean (en 1913), photographe Datation en siècle: 19e-20e siècle Type(s) d'objet(s): Photographie, Arts  | Unknown | scene 11
+c137 | real | Batiment-Lion-Forge-Pontaniou2.jpg | Prison de Pontaniou - Bâtiment aux Lions - Ancienne forge de l'arsenal - Plateau des Capucins - Cale sèche depuis le tél | 2019-12-01 | scene 12
+c138 | real | 2021-02 Amsterdam Island - Nivose's helicopter 11.jpg | The AS565-SA Panther helicopter from the French frigate Nivôse on Amsterdam Island during a resuply operation of the sci | 2021-02-11 | scene 12
+c139 | real | Investigator Robert Swaim with the flight data recorder (15978107931).jpg | NTSB Investigator Robert Swaim recovers the flight data recorder at the scene of the December 8, 2014 airplane crash in  | Taken on 8 | scene 12
+c140 | real | Carbonate rock Mona Passage 15 April 2015.png | The National Oceanic and Atmospheric Administration remotely operated underwater vehicle Deep Discoverer encounters a la | 15 April 2 | scene 12
+v01 | VIDEO CLIP 10s, real | VIDEO CLIP: Aeropuerto Charles de Gaulle - Terminal 2F.webm | Video of Terminal 2F main platform at Charles de Gaulle Airport | scene 2
+v02 | VIDEO CLIP 7.27s, real | VIDEO CLIP: Sanaa Airport tower strike.webm | CCTV footage of the Israeli strike on the Sanaa International Airport | scene 3
+v03 | VIDEO CLIP 9.2s, real | VIDEO CLIP: Ialy Traverses the Western Indian Ocean (CIRA 2024-05-22 - nolabels) | This multi-day imagery shows the lifetime of Tropical Cyclone Ialy as it meandered in the western Indian Ocean. Ialy has | scene 6
+v04 | VIDEO CLIP 9.2s, real | VIDEO CLIP: Ialy Traverses the Western Indian Ocean (CIRA 2024-05-22 - labels).w | This multi-day imagery shows the lifetime of Tropical Cyclone Ialy as it meandered in the western Indian Ocean. Ialy has | scene 6
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Waves and Rocky Coast at Indian Beach Video | Aerial view of waves breaking along the rocky shore of Indian Beach, Oregon. aerial, ocean, rock, Oregon, Indian Beach,  | scene 1
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Travelers walking through a sunlit airport terminal Video | Travelers with luggage walk through a sunlit airport terminal overlooking aircraft. airport, travel, passenger, aircraft | scene 4
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Golden waves washing ashore Video | Golden sunlight reflects on gentle waves washing over a sandy beach. sea, wave, golden, sand, sunrise, ocean, water, sur | scene 7
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Ship on a calm sea at sunset Video | A ship rests on a calm sea at sunset, filmed from a drone. ship, vessel, sea, boat, ocean, water, port, transport, sunse | scene 8
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Wooden fishing boats on the coast Video | Aerial view of wooden fishing boats on a sandy coast at low tide. beach, coastline, ocean, sea, wave, sand, fishing boat | scene 9
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Passenger jet landing Video | Passenger jet landing on a snowy airport runway at sunset. landing, jet, plane, aircraft, flight, airport, travel, aviat | scene 13
+a01 | AI STILL | black-ocean-debris | a jagged piece of white aircraft panel floating alone on a black rough ocean at night, faint moonless light, no people | scene 1
+a02 | AI STILL | oil-on-water | a dark slick of fuel shining on black waves at night, close to the surface, no people | scene 1
+a03 | AI STILL | far-island-dark | the faint black outline of a volcanic island far across a dark sea at night | scene 1
+a04 | AI STILL | summer-suitcases | two travel suitcases with colorful gift bags in an airport hall, bright summer morning light, no people | scene 2
+a05 | AI STILL | wedding-fabrics | folded bright East African wedding fabrics and gold jewelry boxes in an open suitcase, warm light | scene 2
+a06 | AI STILL | marseille-dawn-plane | a white airliner without markings on an airport apron beside the Mediterranean at sunrise, no people | scene 2
+a07 | AI STILL | sanaa-tower-houses | tall old brown houses with white decorated windows in a mountain city at dusk, warm lights | scene 3
+a08 | AI STILL | night-gate-seats | rows of empty airport seats at a night gate with a dark plane outside the window | scene 3
+a09 | AI STILL | window-seat-night | an empty aircraft window seat with a folded blanket, dark sky outside, soft cabin light | scene 3
+a10 | AI STILL | volcano-island-night | a dark volcanic island with few scattered lights beside a black ocean, seen from the air at night | scene 4
+a11 | AI STILL | wind-palms | palm trees bending in a strong night wind beside a dark coastal runway, no people | scene 4
+a12 | AI STILL | unlit-lamp-hill | a small unlit approach beacon on a dark grassy hill above the sea, cloudy night | scene 4
+a13 | AI STILL | lights-low-sea | the small lights of a distant airliner very low above a black sea, seen from far away | scene 5
+a14 | AI STILL | altitude-knob | round control knobs on an old airliner panel in dim amber light, no readable text, no people | scene 5
+a15 | AI STILL | seatbelt-sign | a glowing seat belt symbol above dark empty cabin seats, no people | scene 5
+a16 | AI STILL | wreck-panel-closeup | a torn white aircraft panel with bent metal edges rocking on dark water, close view, no people | scene 6
+a17 | AI STILL | wave-crest-night | a tall black wave crest with gray foam at night, heavy sea, no people | scene 6
+a18 | AI STILL | silent-water | a wide empty dark sea after a storm, faint gray clouds, no people | scene 6
+a19 | AI STILL | stars-gap-clouds | a small gap in night clouds showing a few stars above a black ocean | scene 7
+a20 | AI STILL | salt-metal | sea salt and water drops on scratched white metal, cold first light, close view | scene 7
+a21 | AI STILL | harbor-night-boats | wooden boats and a small ferry leaving a dark island harbor at night, lanterns on the pier, empty pier | scene 8
+a22 | AI STILL | tower-window-glow | a small airport control tower with one lit window beside a dark sea, night | scene 8
+a23 | AI STILL | searchlight-waves | a boat searchlight sweeping across dark rough waves, seen from behind the light, no people | scene 8
+a24 | AI STILL | first-light-ocean | pale first sunlight on a rough open ocean, tiny pieces of debris far apart, no people | scene 9
+a25 | AI STILL | ship-on-horizon | a very small ship on the far horizon of a rough gray sea, morning haze | scene 9
+a26 | AI STILL | small-plane-search | a small propeller plane without markings searching low above a gray sea in the morning | scene 9
+a27 | AI STILL | passenger-ship-near | an old small white ferry rolling in rough blue sea, morning light, empty deck, no name | scene 10
+a28 | AI STILL | life-ring-water | an orange life ring floating on high blue waves, bright morning light, no people | scene 10
+a29 | AI STILL | blanket-hot-cup | a dry folded wool blanket and a steaming metal cup on a ship bench, warm light | scene 10
+a30 | AI STILL | hospital-room-window | a quiet hospital room with an empty bed and a large window, soft Paris morning light | scene 11
+a31 | AI STILL | small-jet-night | a small white government jet without markings landing at dusk, wet runway | scene 11
+a32 | AI STILL | empty-chair-family-table | a set dinner table with one empty chair, evening light, no people | scene 11
+a33 | AI STILL | deep-sea-robot | an underwater robot with bright lamps above a rocky seabed in black deep water | scene 12
+a34 | AI STILL | recorder-on-seabed | an orange flight recorder box lying on a dark rocky seabed, light beam through floating particles | scene 12
+a35 | AI STILL | survey-ship | a white survey ship without markings on a calm blue tropical sea, distant island | scene 12
+a36 | AI STILL | warning-lights-row | a row of glowing amber and red warning lights on a dark aircraft panel, blurred, no readable text | scene 13
+a37 | AI STILL | training-file-empty | an open paper folder with missing pages on a wooden desk, side light, no readable text | scene 13
+a38 | AI STILL | courtroom-empty | an empty modern courtroom with wooden benches and a microphone, soft daylight, no people | scene 14
+a39 | AI STILL | silent-march-far | a huge silent crowd as tiny distant figures filling an old port street, from far above, no faces, white clothes | scene 14
+a40 | AI STILL | memorial-wall-sea | a low stone memorial wall with blank plaques beside the sea at sunset, no people | scene 15
+a41 | AI STILL | calm-sea-evening | a calm open ocean in soft orange evening light, no people, no ships | scene 15
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 55.1s)
+  0.48  الليل في المحيط الهندي بلا قمر،
+  3.14  الأمواج عالية،
+  4.58  وطعم الوقود يحرق الحلق،
+  6.74  وسط هذا السواد،
+  8.17  تتمسك طفلة في الثانية عشرة من عمرها بقطعة من حطام طائرة،
+  13.53  لا ترتدي سترة نجاة،
+  15.70  وهي بالكاد تعرف السباحة،
+  17.93  قبل دقائق كانت تجلس في المقعد رقم ثلاثة وعشرين
+  22.21  خلف أمها مباشرة،
+  24.32  الآن لا ترى أحدا،
+  25.84  لكنها تسمع،
+  27.28  وستقول لاحقا للمحققين جملة قصيرة،
+  30.65  سمعت أناسا يصرخون لكنني لم أرهم،
+  33.75  لأن الليل كان مظلمًا،
+  35.75  ثم تخفت الأصوات واحد بعد آخر،
+  38.63  حتى لا يبقى إلا صوت البحر،
+  41.03  اسمها بهية بكاري،
+  42.95  ما سنرويه هنا يعتمد على ما قالته هي للمحققين وما كتبته في مذكراتها،
+  49.12  وعلى تقارير التحقيق،
+  51.02  وحيث تختلف المصادر، سنقول ذلك.
+SCENE 02 (chapter card: رحلة الصيف) (length 68.6s)
+  0.50  بدأت الرحلة في الصباح تحت شمس الصيف في باريس،
+  4.11  إنه التاسع والعشرون من يونيو عام ألفين وتسعة،
+  7.81  وقد حان وقت العطلة المدرسية في فرنسا،
+  11.05  بهيَّة هي الكبرى بين أربعة إخوة،
+  13.88  ولدت قرب باريس لأب يعمل حارسا وعامل نظافة،
+  18.11  وأم ترعى البيت،
+  19.78  وكلاهما من قرية في جزر القمر،
+  22.69  بقي الأب مع الصغار،
+  24.58  وسافرت بهيَّة مع أمها عزيزة إلى الجزيرة التي جاءت منها العائلة،
+  29.62  لم تكونا وحدهما في ذلك،
+  31.86  فقد كانت الطائرة ممتلئة بعائلات قمرية تعيش في فرنسا،
+  36.82  وتعود كل صيف لزيارة الأهل،
+  39.30  وكان الموسم أيضا موسم الأعراس الكبيرة في الجزر،
+  43.03  وكان كثير من الركاب ذاهبين لحضورها،
+  46.25  غادرت الطائرة الأولى باريس قبل التاسعة صباحا،
+  50.02  ثم توقفت في مرسيليا حيث صعد ركاب آخرون،
+  54.10  من المدينتين معا جاء أكثر من مئة مسافر،
+  57.62  وكان كثيرون يختارون هذا الطريق الطويل لأن تذكرته أرخص بكثير من غيره،
+  63.61  ثم واصلت الطائرة رحلتها إلى صنعاء عاصمة اليمن.
+SCENE 03 (length 72s)
+  0.47  في صنعاء، انتقل المسافرون إلى طائرة أخرى
+  3.78  من طراز إيرباص ثلاث مئة وعشرة،
+  6.68  عمرها تسعة عشر عاما.
+  9.22  وهنا تبدأ نقطة ستثير غضبا كبيرا فيما بعد.
+  13.11  فقد فحصت السلطات الفرنسية هذه الطائرة نفسها قبل عامين،
+  18.34  ووجدت فيها عيوبا كثيرة،
+  20.58  ولم تعد الطائرة إلى فرنسا منذ ذلك الحين.
+  24.13  أما المسؤولون اليمنيون فقالوا إنها خضعت لفحص شامل،
+  28.26  وإنها مطابقة للمعايير الدولية.
+  30.74  تأخر الإقلاع نحو أربعة وعشرين دقيقة بسبب عطل في وحدة الطاقة المساعدة.
+  36.58  ثم ارتفعت الطائرة في ليل اليمن،
+  39.15  وعلى متنها مئة واثنان وأربعون راكبا،
+  42.74  وطاقم من أحد عشر شخصا،
+  44.98  مئة وثلاثة وخمسون إنسانا.
+  47.67  كان القائد يعرف وجهته جيدا، فقد سبق له أن طار إلى مرون خمسة وعشرين مرة،
+  54.18  وطار إليها مساعده ثلاثة عشر مرة.
+  57.46  صارت الرحلة بهدوء ساعات طويلة،
+  60.50  وقالت بهيئة للمحققين إنها لم تلاحظ في الطريق شيئا غريبا.
+  65.45  جلست أمها أمامها في الصف الثاني والعشرين،
+  69.09  ولم يبق على الوصول إلا القليل.
+SCENE 04 (chapter card: الاقتراب) (length 68.8s)
+  0.50  بعد الواحدة ليلاً، اقتربت الطائرة من جزيرة القمر الكبرى.
+  5.14  الهبوط هناك معروف بصعوبته،
+  7.69  فالمدرج يمتد على حافة المحيط
+  10.89  وفوق الجزيرة بركان كرتالي
+  13.53  الذي يربك حركة الهواء.
+  15.69  كانت الخطة أن تهبط الطائرة في خط مستقيم
+  19.44  من الجهة التي يعمل فيها نظام الهبوط الآلي، لكن الريح اشتدت
+  24.48  وجاءت من الجنوب
+  25.78  ووصلت هباتها إلى نحو خمسة وستين كيلومتراً في الساعة،
+  30.15  فقرر الطاقم أن يستخدم الجهة الأخرى من المدرج،
+  33.93  وهي جهة لا يوجد فيها هذا النظام،
+  36.65  ومعنى ذلك أن تدور الطائرة حول المطار في الظلام
+  40.66  ويعتمد الطيران على النظر.
+  43.00  سأل الطاقم عن أضواء بداية المدرج،
+  45.90  فأجاب المراقب بأنها غير مضاءة.
+  48.85  لم يكن في السماء قمر ولم تكن على الساحل أضواء كثيرة،
+  53.45  ولم يكن في المطار رادار يتابع الاقتراب.
+  56.61  كل شيء كان يعتمد على ما يراه رجلان من نافذة.
+  60.59  وفي المقصورة جاء الإعلان المعتاد عن الهبوط،
+  64.44  ربطت بهية حزامها كما طلبت المضيفة.
+SCENE 05 (length 72.3s)
+  0.51  دارت الطائرة فوق البحر،
+  2.59  والريح تدفعها من الخلف،
+  4.82  ويقول التحقيق إن الطاقم تجاوز في الظلام
+  8.18  النقطة التي كان عليه أن ينعطف عندها نحو المدرج.
+  11.98  وفي الدقائق التالية،
+  13.69  نزلت الطائرة أكثر مما ينبغي،
+  16.41  الحد الأدنى المسموح به في تلك المرحلة،
+  19.29  نحو ثلاثمائة وسبعين مترا.
+  21.93  أما هي، فوصلت إلى قرابة خمسين مترا فقط فوق سطح البحر،
+  26.41  انطلقت في قمرة القيادة إنذارات متكررة:
+  30.09  الارتفاع منخفض،
+  31.46  ارفع الطائرة.
+  32.78  حاولت الطيران الصعود،
+  34.65  لكن السرعة كانت تنخفض،
+  36.93  اهتزت الطائرة ومالت يمينا ويسارا،
+  40.32  ثم فقد الجناحان قوة الرفع،
+  42.80  من مقاعدها شعرت بهية بارتجاج قوي وحرارة تحركها،
+  48.29  ثم قالت للمحققين: سقطت الطائرة في الماء،
+  52.17  ولا أعرف كيف وجدت نفسي هناك.
+  54.80  كان ذلك قرابة الثانية إلا عشر دقائق صباحا،
+  58.88  على بعد كيلومترات قليلة من الشاطئ،
+  61.93  ومن برج المطار،
+  63.27  رأى المراقب موجة دائرية يضيئها لون وردي أو أحمر،
+  68.15  نادى الطائرة أربع مرات، لم يجبه أحد.
+SCENE 06 (chapter card: في الماء) (length 62.7s)
+  0.47  لم تفهم بهية ما حدث.
+  2.48  ظنت أنها سقطت وحدها من الطائرة
+  5.30  لأنها ضغطت جبينها على النافذة بقوة.
+  8.74  وتخيلت كما كتبت لاحقا أن أمها هبطت بسلام
+  13.62  وأنها ستوبخها لأنها لم تربط الحزام.
+  17.06  إنه تفكير طفلة تحاول أن تجد سببا بسيطا لشيء لا يمكن تصوره.
+  22.65  كانت عظمة التراكوات مكسورة
+  25.21  وكذلك الحوض وكان الوقود يطفو حولها على سطح الماء.
+  30.09  تذكرت طعمه مختلطا بالملح وكيف أحرق حلقها ورئتيها ومعدتها.
+  35.84  لم يكن لديها وقت لتأخذ سترة النجاة
+  39.12  لكن يدها وجدت شيئا صلبا.
+  41.53  قالت وجدت قطعة من الطائرة لأطفو عليها
+  45.53  جملة واحدة قالتها من غير أي زينة.
+  48.81  لم تصف حجمها ولا لونها.
+  51.05  لم تقل إنها كانت شجاعة.
+  53.21  قالت فقط إنها وجدت شيئا يطفو فتمسكت به.
+  57.69  ولولا تلك القطعة لما كان هناك من يروي هذه القصة.
+SCENE 07 (length 60.5s)
+  0.49  ثم جاء الجزء الذي لا يستطيع أي تقرير أن يصفه.
+  4.34  الانتظار ساعة ثم ساعة أخرى.
+  7.75  لا طعام ولا ماء للشرب.
+  10.10  البحر هائج والموج يرفع قطعة الحطام ثم يهوي بها.
+  14.50  في البداية كانت هناك أصوات في الظلام.
+  17.54  قالت بهية إنها سمعت آخرين بعد السقوط.
+  21.46  وهذا يعني أن بعض الركاب ربما نجوا من لحظة الاصطدام نفسها.
+  26.08  ثم صمتت الأصوات.
+  28.02  وهذه من أكثر النقاط إيلاماً في القصة كلها.
+  31.30  لأن تقرير التحقيق سيشير لاحقاً إلى أن الجزيرة لم
+  35.09  تكن تملك فريقاً للبحث والإنقاذ البحري.
+  38.27  وأن ذلك ربما أثر في فرص من بقوا أحياء.
+  41.82  أما الطفلة فظلت متمسكة بما بين يديها.
+  45.70  كانت الجزيرة على بعد كيلومترات قليلة.
+  48.83  وكان هناك من بدأ يبحث عنها.
+  51.38  لكن لا شيء من ذلك كان يُرى من بين الأمواج.
+  54.98  ومرت الليلة كلها على هذه الحال.
+  57.78  حتى تغير لون السماء.
+SCENE 08 (length 67.7s)
+  0.58  على اليابسة، لم يكن أحد نائما في المطار.
+  3.78  بعد أن انقطع الاتصال،
+  5.64  أطلق المراقب حالة الطوارئ،
+  7.88  ووصل الخبر في ربع ساعة إلى المسؤولين وإلى الدول المجاورة.
+  12.25  لكن من سيخرج إلى البحر؟
+  14.46  لم تكن لدى جزر القمر سفنا إنقاذ خاصة بها،
+  18.26  لذلك أمر الرئيس بأن تشارك كل السفن،
+  21.42  حتى سفن المدنيين.
+  23.42  خرجت القوارب من ميناء موروني قبل الفجر،
+  26.96  ومعها سفينة ركاب صغيرة اسمها سي ماكوم،
+  30.72  تعمل عادة بين جزر القمر ومدغشقر.
+  34.07  لم يكن بحارتها رجال إنقاذ،
+  36.72  كانوا بحارة يعرفون هذا البحر.
+  39.33  خرجوا في ريح قوية وموج عال،
+  42.22  يبحثون عن أي أثر للطائرة.
+  44.83  وفي الجو، أقلعت طائرة محلية لتستطلع المنطقة،
+  49.04  وعلى شاطئ غالوا،
+  50.95  قرب بلدة ميتساميولي، أقيمت نقطة طبية لاستقبال الناجين.
+  55.99  جهزت النقطة بالوسائل الطبية
+  58.71  على أمل أن يصل كثيرون.
+  60.78  وفي المطار، تجمع الأهالي الذين جاؤوا لاستقبال أحبائهم،
+  64.96  ولم يجدوا من يخبرهم بشيء.
+SCENE 09 (chapter card: الصباح) (length 49.2s)
+  0.50  طلع الصباح ورأت بهية أخيرا ما حولها.
+  4.02  ماء في كل اتجاه،
+  5.69  لم يكن بقربها أحد.
+  7.53  أدركت أنها وحدها في لحظة ما رأت سفينة بعيدة في الأفق،
+  12.57  لكن السفينة كانت أبعد من أن تراها.
+  15.58  ابتعدت وبقي البحر،
+  17.62  وعلى الجانب الآخر من الموج كانت القوارب تقترب من غير أن تعرف
+  22.71  قرابة التاسعة إلا ثلثا، عثرت على أول الحطام
+  26.72  وعلى أغراض تخص الركاب.
+  29.07  وفي التاسعة اتصل برج المراقبة
+  32.10  ووجه القوارب إلى مكان آخر
+  34.78  بعد أن لمحت الطائرة المحلية من الجو حطاما وجثثا
+  39.33  غيرت سيما كوم اتجاهها.
+  41.83  وعندما وصلت نظر البحارة إلى الماء،
+  45.25  فرأوا بين القطع الطافية شخصا يتحرك.
+SCENE 10 (length 63.9s)
+  0.66  القول إليها طوق نجاة،
+  2.65  لكن الموج كان أقوى،
+  4.50  وكانت هي أضعف من أن تمسك به.
+  6.99  ويروي أحد البحارة،
+  8.66  إبراهيم عبد الله،
+  10.13  أن الطفلة تركت قطعة الحطام حين رأت السفينة تقترب،
+  14.26  ثم جاءت موجة كبيرة فانقلبتها،
+  17.11  واختفت عن الأنظار.
+  18.66  في تلك اللحظة قفز بحار اسمه ماتورافي سليمان ليبونا إلى الماء،
+  23.45  وصل إليها،
+  24.49  وأعطاها ما تطفو به،
+  26.25  ثم سحب الاثنان إلى السفينة،
+  28.49  لفوها ببطانيات جافة،
+  30.66  وأعطوها شرابا ساخنا.
+  32.81  كم بقيتا في البحر، تختلف المصادر،
+  35.77  بعضها يقول ثلاثة عشر ساعة،
+  38.42  وبعضها اثنتي عشرة،
+  40.49  أما الروايات الأكثر تفصيلا فتقول نحو تسع ساعات،
+  44.65  وصلت السفينة إلى موروني في المساء،
+  47.53  ونقلت الطفلة إلى المستشفى،
+  49.85  واستمر البحث أياما وأسابيع،
+  52.49  شارك فيه نحو ألف ومئتي شخص،
+  55.37  وسفن من فرنسا وإيطاليا ومدغشقر،
+  58.49  وطائرة أمريكية،
+  60.17  لكنهم لم يعثروا على أي ناجٍ آخر.
+SCENE 11 (chapter card: باريس) (length 75.9s)
+  0.49  في اليوم التالي، عادتها طائرة حكومية فرنسية إلى باريس،
+  5.14  كان والدها قاسم في انتظارها.
+  7.93  وصف الوزير الذي رافقها نجاتها بأنها معجزة حقيقية،
+  12.41  وكتبت الصحف في العالم كله عن الطفلة المعجزة.
+  16.01  لكن داخل المستشفى، كانت هناك طفلة لا تعرف بعد كل الحقيقة.
+  20.89  كتبت لاحقا أنها لم تفهم إلا هناك أن الطائرة تحطمت،
+  25.45  وأنها الوحيدة التي بقيت.
+  27.92  وهناك أيضا، عرفت أن أمها ماتت،
+  30.73  خضعت لعملية جراحية
+  33.20  وخرجت بعد ثلاثة أسابيع.
+  35.61  وفي مسجد باريس الكبير،
+  37.71  اجتمع المئات من أبناء الجالية للصلاة على أرواح الضحايا.
+  42.37  وفي جزر القمر،
+  43.83  أعلن الحداد شهرا كاملا،
+  46.26  وأجلت الأعراس التي كان كثير من الركاب قادمين من أجلها.
+  51.10  وألغي العرض العسكري في عيد الاستقلال.
+  54.16  وبعد أيام، حملت طائرة خاصة نحو
+  56.94  مئة وثمانين من أقارب الضحايا من باريس ومرسيليا إلى موروني.
+  61.72  جاؤوا في الطريق نفسه الذي سلكه أحباؤهم
+  65.18  ليقفوا أمام البحر.
+  67.08  وكرم الرئيس البحارة الذي قفز، وقال له: "أنقذت
+  71.25  حياة إنسان آخر، وأنت تخاطر بحياتك".
+SCENE 12 (chapter card: ماذا حدث؟) (length 75.6s)
+  0.50  بقي السؤال:
+  1.94  لماذا سقطت الطائرة؟
+  3.78  كانت الإجابة في قاع المحيط
+  6.18  على عمق نحو ألف ومئتي متر.
+  8.65  لم يكن أحد قد رسم خريطة لذلك القاع من قبل،
+  12.50  فجاءت سفينة أبحاث فرنسية ورسمتها،
+  16.10  وبعدها نزل روبوت تحت الماء.
+  18.36  وفي أواخر أغسطس رفع مسجلا الرحلة،
+  21.86  ثم رفعت جثامين عشرات الضحايا.
+  24.82  وحتى نهاية سبتمبر كان قد عثر على تسعين من الضحايا،
+  29.18  ولم يعثر على الباقيين.
+  31.22  وحملت الطيارات بعض الحطام وبعض الضحايا بعيدا جدا
+  35.28  حتى سواحل تنزانيا
+  37.46  على بعد مئات الكيلومترات.
+  39.72  أما التحقيق فتحول إلى خلاف طويل بين الدول.
+  43.46  تحدثت جهات يمنية عن احتمال أن صاروخا أصاب الطائرة،
+  48.27  لكن التسجيل الصوتي لم يكشف صوت انفجار
+  51.55  ولم يظهر دليل على ذلك.
+  53.71  وانتقدت فرنسا بطء التحقيق،
+  56.03  وكانت جزر القمر هي المسؤولة عنه رسميا.
+  59.47  وفي هذه الأثناء، في نوفمبر،
+  61.60  دفن الضحايا الذين عرفت هوياتهم في مراسم حضرها نحو ألفين وخمسمائة شخص،
+  67.72  وانتظرت العائلات أربع سنوات قبل أن يصدر التقرير النهائي
+  72.17  في يونيو عام ألفين وثلاثة عشر.
+SCENE 13 (length 77.5s)
+  0.50  قال التقرير إن السبب هو تصرف غير مناسب من الطاقم أدى إلى انهيار قوة الرفع،
+  6.90  ولم تخرج الطائرة منه.
+  9.02  وفي التفاصيل شيء صغير ومخيف
+  12.02  على لوحة القيادة، مفتاحان متجاوران،
+  15.14  واحد للاتجاه وواحد للارتفاع،
+  18.74  ويرجح المحققون أن أحد الطيارين أراد تغيير الاتجاه
+  23.14  فأدار المفتاح الآخر،
+  25.38  وضبط الارتفاع المطلوب على الصفر.
+  27.97  فهم نظام الطائرة الأمر كما هو،
+  30.63  فخفض قوة المحركين،
+  33.01  ولم ينتبه أحد إلى أن السرعة تهبط.
+  36.34  وعندما أعادت الطائرة قوة المحركين تلقائيا،
+  40.18  ارتفعت مقدمتها أكثر.
+  42.50  كان الحل أن تخفض المقدمة،
+  44.74  لكن الطيارين استمرا في رفعها،
+  47.46  وربما كان السبب،
+  49.06  كما يقول التقرير،
+  50.67  خوفهما من البحر القريب جدا تحتهما.
+  54.07  كان الطاقم منشغلا بالمناورة والرياح والإنذارات،
+  57.84  لكن التقرير لم يتوقف عند قمرة القيادة.
+  61.14  فملف القائد لم يكن فيه ما يثبت التدريب الخاص المطلوب لهذا المطار،
+  66.29  ولم يعقد قبل الاقتراب اجتماع يشرح المناورة.
+  69.95  وقالت السلطات اليمنية إن برامج التدريب كانت جيدة
+  74.50  ومطابقة لمعايير القطاع.
+SCENE 14 (chapter card: المحكمة) (length 88.4s)
+  0.50  في مرسيليا، حيث تعيش أكبر جالية في فرنسا،
+  4.18  سار الآلاف في صمت من الميناء إلى مبنى البلدية،
+  7.94  وكثير منهم بالملابس القمرية التقليدية.
+  11.15  وبعد أسابيع، وقف جمهور ملعب فيلودروم دقيقة
+  14.82  صمت قبل مباراة لفريق المدينة.
+  17.46  كانوا يقولون إنهم اشتكوا لسنوات من حال الطائرات على هذا الخط.
+  22.26  وفي باريس،
+  23.46  وصف أحد الأقارب تلك الطائرات أمام الكاميرات بأنها توابيت.
+  28.34  وتوقفت رحلات الشركة من فرنسا إلى موروني،
+  31.90  ثم بدأ خلاف طويل آخر حول التعويضات.
+  35.44  ففي عام ألفين وخمسة عشر،
+  37.88  أمر القضاء الفرنسي بدفع نحو ثلاثين مليون يورو لمئات الأقارب،
+  42.98  لكن عائلات كثيرة قالت بعد أشهر إنها لم تستلم شيئا.
+  48.19  أما القضية الجنائية،
+  49.85  فقد احتاجت طريقة إليها ثلاثة عشر عاما.
+  53.21  في مايو عام ألفين واثنين وعشرين،
+  55.82  بدأت في باريس محاكمة شركة الطيران بتهمة القتل غير العمد،
+  60.44  وانضم إلى القضية مئات من أقارب الضحايا.
+  63.85  لم يحضر ممثل الشركة
+  65.87  بسبب الحرب في اليمن، وأصرت الشركة على أنها غير مسؤولة.
+  70.54  أما بهية، فحضرت وقد أصبحت شابة،
+  73.87  وتكلمت أمام القضاة.
+  75.71  أدانت المحكمة الشركة وحكمت عليها بأقصى غرامة،
+  79.79  واستأنفت الشركة الحكم،
+  81.87  لكن محكمة الاستئناف أيدت الإدانة وأضافت إليها عقوبة تكميلية.
+SCENE 15 (length 42.5s)
+  0.50  قرب ميتشاميولي عند الساحل الذي سقطت أمامه الطائرة
+  4.89  يقف جدار من حجر عليه مئة واثنان وخمسون اسما
+  9.56  افتتح في الذكرى الثانية للكارثة.
+  12.42  وفي كل عام تقام مراسم التذكر هنا وفي فرنسا.
+  16.88  وفي عام ألفين وتسعة عشر
+  19.20  أعلنت السلطات أن المطار صار لديه أخيرا فريق إنقاذ.
+  23.86  وفي عام ألفين وعشرين
+  25.91  قالت بهية إن جسدها بخير
+  28.55  لكن ألم فقدان أمها يرافقها كل يوم.
+  32.14  حين طلب منها أن تروي ما حدث لم تتحدث عن البطولة
+  36.62  تحدثت عن أصوات سمعتها في الظلام ولم تستطع أن ترى أصحابها.

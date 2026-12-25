@@ -1,0 +1,495 @@
+You are the picture editor for the faceless YouTube channel DEEP HULL (English, engine E2 Survival-Recon). Video: "Titanic: How the Water Moved, Minute by Minute".
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "TILT": ship cross-section tilts and floods compartment by compartment
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): meter (LIST° / WATER), counter (MINUTES AFTER IMPACT).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 25% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 4–6 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: canonindmajor, concentration, thewhipextendedversion, lithium.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Titanic wreck bow.jpg | View of the bow of the RMS Titanic photographed in June 2004 by the ROV Hercules during an expedition returning to the s | 2004-06 | scene 1
+c002 | real | Titanic Memorial Belfast.jpg | Image of the Titanic Memorial, grounds of City Hall, Belfast Credit: A Peter Clarke image | 11 August  | scene 16
+c003 | real | Titanic The Artifact Exhibition Boston Boiler Room 2025 March 28.jpg | Reconstruction of Titanic's boilers in Titanic: The Artifact Exhibition Boston | 2025-03-28 | scene 1
+c004 | real | LuxuriesVersusLifeboatsPuckMagazine1912.jpg | Title: Luxuries versus lifeboats / Kep. Abstract/medium: 1 photomechanical print : offset, color. | 1912 | scene 1
+c005 | real | RMS Titanic Musician's Memorial - Southampton.jpg |  | scene 2
+c006 | real | Olympic arrives for repairs in Belfast, October 1911 - Titanic still under const | The Titanic under construction in Belfast, with her sister ship Olympic in the background arriving for repairs after her | 1911-10-04 | scene 2
+c007 | real | Titanic Boat Deck plan with lifeboats.png | Plan of the Boat Deck of the RMS Titanic showing location of lifeboats | 1912 | scene 3
+c008 | real | Titanic side plan annotated English.png | Side plan of the RMS Titanic (annotated English version) | 1911-05-26 | scene 5
+c009 | real | Olympic and Titanic Squash Court Artistic Conception.jpg | Contemporary illustration of the squash court aboard the sister ships Titanic and Olympic. This room was very popular on | between ci | scene 6
+c010 | real | Olympic's boilers.jpg | Photo of Olympic's boilers, fully assembled and ready to be installed in the ship. | between 19 | scene 7
+c011 | real | Titanic-lifeboat-colorized.jpg | last lifeboat successfully launched from the Titanic | 1912-04-15 | scene 8
+c012 | real | Titanic's first class gymnasium.jpg | The first class gymnasium and the only one onboard Titanic. | 1912-03 | scene 8
+c013 | real | Titanic - Bote plegable A.jpg | El bote plegable A del Titanic. Fue encontrado por tripulantes del RMS Oceanic el 13 de mayo de 1912, a 200 millas del l | 1912-05-13 | scene 9
+c014 | real | SS Californian arriving in port.jpg | The Leyland liner Californian in port | 1907-05-10 | scene 11
+c015 | real | RMS Carpathia.jpg | Photo of RMS Carpathia | Unknown da | scene 11
+c016 | real | Titanic The Artifact Exhibition Boston Third Class Cabin 2025 March 28.jpg | Reconstruction of Titanic's third-class cabin in Titanic: The Artifact Exhibition Boston | 2025-03-28 | scene 12
+c017 | real | Titanic sinking, painting by Willy Stöwer.jpg |  | 1912date Q | scene 13
+c018 | real | RostronandBrown.jpg | Titanic survivor, Margaret Brown and Carpathia Captain Arthur Rostron, after awarding him for the rescue of the Titanic | 1912-04-20 | scene 14
+c019 | real | Titanic's lifeboats in New York.jpg | Titanic's Lifeboats at The White Star Lines Pier 54 in NYC after Sinking | 1912-04 | scene 14
+c020 | real | RMS Atlantic.jpg | The Steam-ship "Atlantic," Wrecked on Mars Head on the Morning of April 1, 1873, a wood engraving published in Harper's  | Original:  | scene 15
+c021 | real | Detached rusticles hires.jpg | Detached rusticles below starboard side anchor indicating that the rusticles pass through a cycle of growth, maturation  | 2003 | scene 15
+c022 | real | Dr Robert Ballard - Titanic Drawing Office - Belfast 31st Octobe (24130072651).j | 31st October 2011 Credit - Photograph by Declan Roughan Mobile 079 769 059 85 Email d.roughan@btinternet.com Dr Robert B | 2011-10-31 | scene 15
+c023 | real | Titanic Engineers' Memorial, Southampton in Dec 2022 03.jpg | Titanic Engineers' Memorial, Southampton in Dec 2022 | 2022-12-10 | scene 16
+c024 | real | U.S. Coast Guard International Ice Patrol drifting buoy deployment, North Atlant | Petty Officer 2nd Class John Tchorz and Petty Officer 2nd Class Austin Krohne, stationed at U.S. Coast Guard Air Station | 2022-04-22 | scene 16
+c025 | real | Southampton-TitanicEngineersMemorial.jpg |  | scene 2
+c026 | real | RMS Titanic ready for launch, 1911.jpg | The Titanic ready for launch. The ship was constructed on Queen's Island, now known as the Titanic Quarter, in Belfast H | Taken in M | scene 2
+c027 | real | Titanic Iceberg 1912.jpg | The Iceberg that Sunk Titanic | 1912-04-12 | scene 4
+c028 | real | Titanic Bridge and Crow's Nest.jpg | RMS Titanic's bridge and crow nest. | 1912-04-10 | scene 4
+c029 | real | Smith Titanic bridge.jpg | Captain Edward John Smith at the Titanic bridge on the morning of April 10th, 1912 | 1912-04-10 | scene 6
+c030 | real | Olympic Squash Court.png | The first class squash court of Titanic's sister ship, the RMS Olympic. This is the only known picture of this room take | circa 1914 | scene 6
+c031 | real | Jack Phillips' grave, Farncombe, Surrey, United Kingdom.jpg | This is the grave of the Phillips family, and includes a memorial to John George (Jack) Phillips, Senior Wireless Operat | 14 October | scene 10
+c032 | real | RMS Carpathia drawing.png | Dibujo del RMS Carpathia. | 2017 | scene 11
+c033 | real | Stöwer Titanic.jpg | Titanic Sinking, engraving by Willy Stöwer. | 1912date Q | scene 13
+c034 | real | Survivors of TITANIC on CARPATHIA.png | Survivors of TITANIC on CARPATHIA. Photo related to the disaster of the RMS TITANIC, which struck an iceberg in April 19 | 1912-04 | scene 14
+c035 | real | Dr. Ballard visit 2023 (52975414962).jpg | Robert Ballard, underwater explorer, at the launch of the Titanic Belfast Reimagined galleries 31 March 2023 | 2023-03-30 | scene 15
+c036 | real | Titanic Memorial Belfast 2014 005.jpg | Titanic Memorial, Belfast | 2014-09-06 | scene 16
+c037 | real | Titanic Engineers' Memorial, Southampton in Dec 2022 02.jpg | Titanic Engineers' Memorial, Southampton in Dec 2022 | 2022-12-10 | scene 16
+c038 | real | RMS Titanic 3.jpg | RMS Titanic departing Southampton on April 10, 1912. | 10 April 1 | scene 1
+c039 | real | Titanic.jpg | Titanic at the docks of Southampton. | 1912-04-10 | scene 2
+c040 | real | Luxuries versus lifeboats - Kep. LCCN2011649145.jpg | Title: Luxuries versus lifeboats / Kep. Abstract/medium: 1 photomechanical print : offset, color. | 1912 | scene 6
+c041 | real | Titanic side plan with lifeboats.png | Side plan of the RMS Titanic showing location of lifeboats | 2012-03-12 | scene 8
+c042 | real | Olympic's 1st Class Grand Staircase Boat Deck Level.jpg | A view of the Grand Staircase with the crystal dome and the clock. Photograph taken at the boat deck level of the Olympi | 1911 | scene 8
+c043 | real | Lifeboat 6 RMS Titanic.jpg | Uncropped version of Lifeboat 6 | Taken on 1 | scene 9
+c044 | real | Goodwinfamily.jpg | The Goodwin Family | circa 1910 | scene 12
+c045 | real | Titanic survivors on way to rescue ship Carpathia.tif | Titanic survivors on way to rescue ship Carpathia. Group of people in a lifeboat. | scene 14
+c046 | real | Cunard pier New York awating Carpathia 1912.jpg | Photo of the Cunard Line's Pier 54 in New York City. The pier had been cleared to await the arrival of the Carpathia wit | 1912 | scene 14
+c047 | real | Captain Smith's bathroom.jpg | A view of the bathtub in Capt. Smith's bathroom. Rusticles are observed growing over most of the pipes and fixtures in t | 2004-06 | scene 15
+c048 | real | Dr. Ballard visit 2023 (52975414947).jpg | Robert Ballard, underwater explorer, at the launch of the Titanic Belfast Reimagined galleries 31 March 2023 | 2023-03-30 | scene 15
+c049 | real | Titanic Memorial Belfast 2014 017.jpg | Titanic Memorial, Belfast | 2014-09-06 | scene 16
+c050 | real | Titanic Engineers' Memorial, Southampton in Dec 2022 01.jpg | Titanic Engineers' Memorial, Southampton in Dec 2022 | 2022-12-10 | scene 16
+c051 | real | USCGC Evergreen with iceberg.png | USCGC Evergreen with iceberg during the 1965 International Ice Patrol | 1965-06-30 | scene 16
+c052 | real | RMS Titanic 3 (cropped to ship).jpg | RMS Titanic departing Southampton on April 10, 1912. | 10 April 1 | scene 1
+c053 | real | Titanic earlier Southampton.png | Titanic earlier Southampton, April 1912 | 1912-04-04 | scene 2
+c054 | real | Titanic A-Deck plain.png |  | scene 3
+c055 | real | Officers of the RMS Olympic, 1911.jpg | Officers of RMS Olympic, often misidentified as those of RMS Titanic. Picture includes Captain Edward Smith, William Mur | 1911 | scene 6
+c056 | real | Carpathia - Titanic lifeboats.jpg | Lifeboats from the RMS Titanic are uploaded to the RMS Carpathia in the hours after the sinking. | 1912-04-18 | scene 8
+c057 | real | Capt. Arthur H. Rostron, R.D., R.N.R.jpg | Capt. Arthur H. Rostron, R.D., R.N.R, while serving as master of the Cunard liner RMS Carpathia in 1912 | 1912-04 | scene 11
+c058 | real | Titanic sinking Wikivoyage feature banner.jpg |  | 1912date Q | scene 13
+c059 | real | Titanic survivors on way to rescue ship Carpathia.png | Titanic survivors on way to rescue ship Carpathia. Group of people in a lifeboat. | 1912-04 | scene 14
+c060 | real | Telegram from Ralph Pulitzer to Carlos Hurd, Carpathia, New York, April 18, 1912 | Regarding delivery of his full report to the tug Dazeline. | scene 14
+c061 | real | Dr. Ballard visit 2023 (52976014921).jpg | Robert Ballard, underwater explorer, at the launch of the Titanic Belfast Reimagined galleries 31 March 2023 | 2023-03-30 | scene 15
+c062 | real | Titanic Memorial Belfast 2014 001.jpg | Titanic Memorial, Belfast | 2014-09-06 | scene 16
+c063 | real | Titanic-Engineers-Memorial-Southampton-September-2024.jpg | Titanic Engineers' Memorial in East Park in Southampton, photographed in September 2024 | 2024-09-10 | scene 16
+c064 | real | INTERNATIONAL ICE PATROL DVIDS1078489.jpg | ST. JOHNS, NEWFOUNDLAND (April 13, 2006)--A Coast Guard C-130 from Air Station Elizabeth City, N.C., sits ready for an I | Taken on 1 | scene 16
+c065 | real | Titanic in Southampton.jpg | Titanic at the docks of Southampton. | 1912-04-10 | scene 2
+c066 | real | Titanic A-Deck english.png |  | scene 3
+c067 | real | Titanic model lifeboats.jpg | Arrangement of lifeboats on Titanic, as seen on a large-scale model of the ship | 2007-01-14 | scene 8
+c068 | real | Titanic portside second class boat deck.jpg | Titanic's portside boat deck of Second Class promenade | 1912-04-11 | scene 8
+c069 | real | Titanic's Marconi appartus.jpg | A replica of the radio room on the ocean liner RMS Titanic which hit an iceberg and sank on its maiden voyage 15 April 1 | 2009-02-12 | scene 10
+c070 | real | Titanic & Olympic 2nd Class Library.jpg | Contemporary illustration, created by White Star Line for advertise the Second Class facilities aboard the new largest s | between ci | scene 12
+c071 | real | Titanic survivors on the Carpathia, 1912.jpg | Group of survivors of the Titanic disaster aboard the Carpathia after being rescued. | circa 1912 | scene 14
+c072 | real | Titanic Engineers' Memorial, Southampton.jpg | RMS Titanic Engineers Memorial, Southampton. | 2011-05-24 | scene 16
+c073 | real | Dr. Ballard visit 2023 (52976160199).jpg | Robert Ballard, underwater explorer, at the launch of the Titanic Belfast Reimagined galleries 31 March 2023 | 2023-03-30 | scene 15
+c074 | real | Titanic Memorial Belfast 2014 007.jpg | Titanic Memorial, Belfast | 2014-09-06 | scene 16
+c075 | real | Titanic Engineers Memorial Southampton.jpg | Titanic Engineers' Memorial, Southampton | 2012-03-31 | scene 16
+c076 | real | RMS Titanic Sailing off the shores of the Isle of Wight.jpg | RMS Titanic passing the Isle of Wight along Southampton Water (near the Isle of Wight) on April 10, 1912, shortly after  | 1912-04-10 | scene 1
+c077 | real | Olympic & Titanic cutaway diagram.png | Cutaway diagram of White Star new liners Olympic and Titanic, midships | between ci | scene 8
+c078 | real | Carpathia Malta.jpg | The RMS Carpathia at Grand Harbour, Malta (NOT Halifax), with Bighi hospital in the background. | 1912 | scene 11
+c079 | real | Olympic and Titanic 3rd Class Advertisement.jpg | Postcard launched by the White Star Line for promotion the quality of the Third Class facilities aboard the new largest  | between ci | scene 12
+c080 | real | Survivors from TITANIC aboard rescue ship, unidentified group on deck.jpg | Survivors from TITANIC aboard rescue ship, unidentified group on deck | April 1912 | scene 14
+c081 | real | Dr. Ballard visit 2023 (52976382870).jpg | Robert Ballard, underwater explorer, at the launch of the Titanic Belfast Reimagined galleries 31 March 2023 | 2023-03-30 | scene 15
+c082 | real | Titanic Memorial Belfast 2014 004.jpg | Titanic Memorial, Belfast | 2014-09-06 | scene 16
+c083 | real | Coast Guard International Ice Patrol DVIDS1102138.jpg | LABRADOR SEA, CANADA - Coast Guard Lt. Cmdr. Monty Nijjar, attached to Coast Guard Air Station Elizabeth City, looks out | 2011-04-07 | scene 16
+c084 | real | Letter from Katherine Hurd to her mother, April 18, 1912.jpg | Regarding the sinking of the Titanic and the boarding of survivors on the Carpathia. States, "At that time, we had taken | 1912-04-18 | scene 3
+c085 | real | Officers and Crew of RMS Olympic, 1911.jpg | Officers and Crew of RMS Olympic. Photographed are also future Titanic crewmembers: Captain Edward Smith, Chief Officer  | 1911 | scene 6
+c086 | real | One of the Titanic lifeboats as seen from a rescuing liner.png | One of the Titanic lifeboats as seen from a rescuing liner. | 1912-04-15 | scene 8
+c087 | real | Harold Bride being carried up ramp cph.3b31920.jpg | Harold Sydney Bride, radio operator on the RMS Titanic, with feet bandaged, being carried up the ramp of a ship | copyrighte | scene 10
+c088 | real | Contemporary Drawing of Olympic & Titanic 3rd Class Dining Room.jpg | An illustration in colour, launched by White Star Line for advertise the Third Class facilities on board the new largest | between ci | scene 12
+c089 | real | Dr. Ballard visit 2023 (52976160114).jpg | Robert Ballard, underwater explorer, at the launch of the Titanic Belfast Reimagined galleries 31 March 2023 | 2023-03-30 | scene 15
+c090 | real | Titanic Memorial Belfast 2014 002.jpg | Titanic Memorial, Belfast | 2014-09-06 | scene 16
+c091 | real | Titanic Engineers Memorial Southampton 2016.JPG | Photo of the Titanic Engineers Memorial in Southampton | sculpture  | scene 16
+c092 | real | USCG International Ice Patrol C-130.jpg | A Coast Guard C-130 aircraft overflies an iceberg during patrol in the Arctic Ocean. | 1999-02-08 | scene 16
+c093 | real | HMS Repulse, RMS Titanic, HMS Powerful.jpg | A photo of HMS Repulse (1892), RMS Titanic, and HMS Powerful (1895) in Southampton | 4-10-1912 | scene 1
+c094 | real | Titanic lifeboats on boat deck plan.jpg | Planos en castellano de la distribución de los botes salvavidas en la cubierta de botes del RMS Titanic | 2020-11-04 | scene 3
+c095 | real | Captain Edward Smith of the ill-fated Titanic.jpg | Captain Edward Smith of the ill-fated Titanic Identifier: wrecksinkingofti00ever (find matches) Title: Wreck and sinking | 1912 | scene 6
+c096 | real | Olympic and Titanic Side Plan 1911.png | Side plan of White Star Line sister ships Olympic &amp; Titanic | 1911-05-26 | scene 8
+c097 | real | Contemporary Drawing of Titanic and Olympic 3rd Class Smoke Room.jpg | Contemporary illustration launched by White Star Line for advertise the Third Class facilities on board the new largest  | between ci | scene 12
+c098 | real | Survivors of TITANIC aboard CARPATHIA LCCN2001704332.jpg | Title: Survivors of TITANIC aboard CARPATHIA Abstract/medium: 1 photographic print. | 1912 | scene 14
+c099 | real | Dr. Ballard visit 2023 (52976383110).jpg | Robert Ballard, underwater explorer, at the launch of the Titanic Belfast Reimagined galleries 31 March 2023 | 2023-03-30 | scene 15
+c100 | real | Titanic Memorial Belfast 2014 003.jpg | Titanic Memorial, Belfast | 2014-09-06 | scene 16
+c101 | real | Inscription on Titanic Engineers' Memorial, Southampton.jpg | RMS Titanic Engineers Memorial, Southampton. The Inscription reads " Greater Love hath no man than this. That a man lay  | 2011-05-24 | scene 16
+c102 | real | Coast Guard International Ice Patrol DVIDS1102140.jpg | ST JOHNS, NEWFOUNDLAND - Crew members aboard an HC-130J from Elizabeth City Air Station wait to be towed into a hanger a | 2011-04-10 | scene 16
+c103 | real | RMS Titanic sea trials April 2, 1912.jpg | The Titanic beginning a day of sea trials | 1912-04-02 | scene 1
+c104 | real | Titanic in color.png | Colorized photograph of the RMS Titanic preparing to depart from Southampton to go to pick up passengers at Cherbourg, b | 10 April 1 | scene 2
+c105 | real | Titanic A-Deck french.png | Une version française de Image:Titanic A-Deck english.png. | 2007-02-24 | scene 3
+c106 | real | Wireless Operators Bride & Cottam 1912.jpg | Wireless operators Harold Bride (left) and Harold Cottam (right) after the sinking of the Titanic | 1912-04-27 | scene 10
+c107 | real | Period Illustration of Olympic and Titanic 3rd Class General Room.jpg | White Star Line's drawing, launched for advertise the Third Class facilities on board the new largest steamers in the Wo | between ci | scene 12
+c108 | real | Survivors of TITANIC on CARPATHIA (03).tif | Survivors of TITANIC on CARPATHIA. Photo related to the disaster of the RMS TITANIC, which struck an iceberg in April 19 | 1912-04 | scene 14
+c109 | real | Dr. Ballard visit 2023 (52976382440).jpg | Robert Ballard, underwater explorer, at the launch of the Titanic Belfast Reimagined galleries 31 March 2023 | 2023-05-30 | scene 15
+c110 | real | Titanic Memorial Belfast 2014 012.jpg | Titanic Memorial, Belfast | 2014-09-06 | scene 16
+c111 | real | Statue on Titanic Engineers' Memorial, Southampton.jpg | Statue of Winged Goddess Nike on the Titanic Engineers' Memorial, Southampton | 2011-05-24 | scene 16
+c112 | real | Coast Guard International Ice Patrol DVIDS1102139.jpg | LABRADOR SEA, CANADA - Petty Officer 2nd Class Scott Baumgartner, on board a Coast Guard HC-130J from Elizabeth City Air | 2011-04-09 | scene 16
+c113 | real | Harold Bride, surviving wireless operator of the TITANIC, with feet bandaged, be | Title: Harold Bride, surviving wireless operator of the TITANIC, with feet bandaged, being carried up ramp of ship Abstr | 1912 | scene 10
+c114 | real | RMS Carpathia Medal.jpg | One of 320 Carpathia medals, struck in gold, silver and bronze and awarded to the officers and crews of the RMS Carpathi | 2012-10-03 | scene 11
+c115 | real | Survivors of TITANIC aboard CARPATHIA LCCN2001704332.tif | Title: Survivors of TITANIC aboard CARPATHIA Abstract/medium: 1 photographic print. | 1912 | scene 14
+c116 | real | Dr. Ballard visit 2023 (52976159839).jpg | Robert Ballard, underwater explorer, at the launch of the Titanic Belfast Reimagined galleries 31 March 2023 | 2023-03-30 | scene 15
+c117 | real | Titanic Memorial Belfast 2014 013.jpg | Titanic Memorial, Belfast | 2014-09-06 | scene 16
+c118 | real | International Ice Patrol centennial commemoration 130426-G-OD937-796.jpg | MYSTIC, Conn. – Rear Adm. Daniel Abel, Commander, First Coast Guard District, right, addresses friends, family, shipmate | Taken on 2 | scene 16
+c119 | real | Olympic and Titanic.jpg | March 6, 1912: Titanic (right) had to be moved out of the drydock so her sister Olympic (left), which had lost a propell | 6 March 19 | scene 1
+c120 | real | Titanic coming out Southampton.jpg | Titanic leaving Southampton harbour | 1912-04-10 | scene 2
+c121 | real | Harold Bride, surviving wireless operator of the TITANIC, with feet bandaged, be | Title: Harold Bride, surviving wireless operator of the TITANIC, with feet bandaged, being carried up ramp of ship Abstr | 1912 | scene 10
+c122 | real | The SS Californian en route to America.jpg | The SS Californian en route to America Lot number: 26779/lot/64/ The Marine Sale 6 Oct 2021 | 20th centu | scene 11
+c123 | real | Dr. Ballard visit 2023 (52976464273).jpg | Robert Ballard, underwater explorer, at the launch of the Titanic Belfast Reimagined galleries 31 March 2023 | 2023-03-30 | scene 15
+c124 | real | Titanic Memorial Belfast 2014 016.jpg | Titanic Memorial, Belfast | 2014-09-06 | scene 16
+c125 | real | Titanic Engineers Memorial 2017.JPG | Photo of Titanic Engineers' Memorial | 2017-07 | scene 16
+c126 | real | International Ice Patrol conducts iceberg reconnaissance 150210-G-VV362-002.jpg | A Coast Guard International Ice Patrol team conducts initial ice patrols for the 2015 ice season on Feb. 10, 2015. The I | Taken on 1 | scene 16
+c127 | real | Chief Purser McElroy and Captain Edward Smith, RMS Titanic, 11 April 1912.jpg | Chief Purser Hugh McElroy and Captain Edward Smith photographed on the boat deck of RMS Titanic, 11 April 1912 | 1912-04-11 | scene 1
+c128 | real | Captain E. J. Smith, the commander of the Titanic.jpg | Captain E. J. Smith, the commander of the Titanic Identifier: wrecksinkingofti00ever (find matches) Title: Wreck and sin | 1912 | scene 6
+c129 | real | RMS Carpathia Medal cropped and retouched.jpg | One of 320 Carpathia medals, struck in gold, silver and bronze and awarded to the officers and crews of the RMS Carpathi | 2012-10-03 | scene 11
+c130 | real | Dr. Ballard visit 2023 (52976464463).jpg | Robert Ballard, underwater explorer, at the launch of the Titanic Belfast Reimagined galleries 31 March 2023 | 2023-03-30 | scene 15
+c131 | real | Titanic Memorial Belfast 2014 010.jpg | Titanic Memorial, Belfast | 2014-09-06 | scene 16
+c132 | real | Titanic Memorial Southamton (England) 2008.JPG | Engineering Officers of the Titanic Memorial, Southampton, Hampshire, England | scene 16
+c133 | real | International Ice Patrol deploys for Titanic commemoration 120402-G-DN217-069.jp | U.S. Coast Guard Lt. Erin Christensen (from left), Petty Officer 2nd Class Tom Withers, Petty Officer 2nd Class Will Mor | 2012-04-11 | scene 16
+c134 | real | Titanic leaving Southampton.png | The Titanic leaving Southampton | 1912-04-10 | scene 2
+c135 | real | Dr. Ballard visit 2023 (52976160189).jpg | Robert Ballard, underwater explorer, at the launch of the Titanic Belfast Reimagined galleries 31 March 2023 | 2023-03-30 | scene 15
+c136 | real | Titanic Memorial Belfast 2014 011.jpg | Titanic Memorial, Belfast | 2014-09-06 | scene 16
+c137 | real | Memorial Titanic (1).JPG | Mémorial dédié aux mécaniciens du Titanic à East Park à Southampton. « To the memory of the engineer officers of the R.M | Taken on 4 | scene 16
+c138 | real | Ice Patrol DVIDS1115815.jpg | ST. JOHN'S, Newfoundland, Canada - Petty Officer 2nd Class Rob Hooper (left) and Petty Officer 2nd Class Todd Cook, both | Taken on 2 | scene 16
+c139 | real | RMS-Carpathia.jpg | The Cunard Line's RMS Carpathia, which rescued the survivors of the RMS Titanic's sinking | Unknown da | scene 11
+c140 | real | Dr. Ballard visit 2023 (52976464298).jpg | Robert Ballard, underwater explorer, at the launch of the Titanic Belfast Reimagined galleries 31 March 2023 | 2023-03-30 | scene 15
+v01 | VIDEO CLIP 9s, STOCK | VIDEO CLIP: Belfast shipyard cranes and waterfront Video | View of Belfast's waterfront, with shipyard cranes and modern buildings beneath a cloudy sky. Belfast, Northern Ireland, | scene 2
+v02 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Rook nests in a bare tree video | Rook nests fill the bare branches of a tree beneath the winter sky. crow, rook, bird, nest, rookery, tree, bare tree, br | scene 4
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Open sea from a cruise ship deck Video | View from a cruise ship deck across the open sea, with foamy waves trailing alongside. cruise ship, ship deck, ocean, se | scene 8
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Winding mountain road in the Scottish Highlands Video | Aerial view of a winding road through autumn mountains in the Scottish Highlands. scotland, nature, landscape, mountains | scene 12
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Modern glass tower in Bonn Video | Modern glass tower in Bonn reflects the cloudy sky. glass-building, office-tower, skyscraper, architecture, modern, faca | scene 7
+a01 | AI STILL | water-jet-boiler-room | a violent jet of icy seawater bursting through a riveted steel wall into a dark 1912 boiler room, glowing furnace doors | scene 1
+a02 | AI STILL | calm-lit-liner | a huge four-funnel 1912 ocean liner standing still on a glassy black sea, all windows lit, starry sky | scene 1
+a03 | AI STILL | liner-cutaway | a cutaway side view of a 1912 four-funnel liner showing sixteen compartments along the hull, blueprint style light | scene 2
+a04 | AI STILL | bulkhead-corridor | a dark steel bulkhead wall with a vertical watertight door half lowered, 1912 ship, dim lamp light | scene 2
+a05 | AI STILL | ice-cube-tray | a metal ice cube tray tilting as water spills from one section into the next, dark table, side light | scene 3
+a06 | AI STILL | bulkhead-tops | a cutaway of ship compartments with open tops below a deck, water level rising in the first one, cold light | scene 3
+a07 | AI STILL | iceberg-starlight | a dark iceberg barely visible on a mirror-calm black sea under stars, no moon | scene 4
+a08 | AI STILL | ice-on-deck | broken chunks of ice scattered on the wooden foredeck of a 1912 liner at night, lamp light | scene 4
+a09 | AI STILL | underwater-ice-spur | an underwater spur of ice scraping along a riveted steel hull, deep blue darkness | scene 4
+a10 | AI STILL | popped-rivets | close view of steel hull plates with popped rivets and a narrow gap letting water in, dark | scene 5
+a11 | AI STILL | thin-gash-line | a long line of narrow gaps along a black ship hull below the waterline, underwater view | scene 5
+a12 | AI STILL | mail-room-flooded | canvas mail sacks floating in a flooded 1912 ship storage room, swinging lamp, no people | scene 6
+a13 | AI STILL | squash-court-water | dark seawater covering the floor of a small indoor court with wooden walls, dim electric light | scene 6
+a14 | AI STILL | furnaces-steam | rows of coal furnaces in a 1912 boiler room with dense white steam and water on the floor, orange glow | scene 7
+a15 | AI STILL | funnel-steam-night | white steam roaring from the tall funnel pipes of an ocean liner at night, stars behind | scene 7
+a16 | AI STILL | lifeboat-davits | empty wooden lifeboats hanging from davits along the lit deck of a 1912 liner at night | scene 8
+a17 | AI STILL | gentle-tilt-corridor | a carpeted 1912 ship corridor with a very slight tilt, warm lamps, no people | scene 8
+a18 | AI STILL | green-foam-wave | a wave of green foaming seawater bursting through a collapsed steel bunker door into a boiler room | scene 9
+a19 | AI STILL | small-boat-leaving | a small wooden lifeboat on black calm water with the lit side of a giant ship towering above, far away | scene 9
+a20 | AI STILL | wireless-spark | a 1912 wireless room with brass Morse key and blue electric spark, desk lamp, no people | scene 10
+a21 | AI STILL | generator-hall | steam-driven electric generators running in a 1912 ship engine room, warm light, no people | scene 10
+a22 | AI STILL | white-rocket | a single white distress rocket bursting above a lit ocean liner on a calm black sea, seen from far away | scene 11
+a23 | AI STILL | bow-low-water | the bow of a 1912 liner almost level with the calm sea, deck lights reflecting in the water | scene 11
+a24 | AI STILL | stairs-water-rising | seawater climbing a white-painted ship stairwell step by step, electric lights still on | scene 12
+a25 | AI STILL | long-lower-corridor | a long narrow lower-deck passageway on a 1912 ship with water running along the floor, bare bulbs | scene 12
+a26 | AI STILL | propellers-in-air | three huge bronze propellers and a rudder lifted out of the sea at night, starlight | scene 13
+a27 | AI STILL | funnel-falling | a tall ship funnel collapsing into black water at night, cables snapping, spray | scene 13
+a28 | AI STILL | empty-sea-stars | an empty calm black ocean under dense stars, thin mist on the water, floating deck chair | scene 14
+a29 | AI STILL | rescue-ship-dawn | a single-funnel steamer among distant icebergs at pale dawn, small boats near it, far away | scene 14
+a30 | AI STILL | concave-boiler | a large ship boiler with its end pushed inward, resting in the dark on the seabed, rust, narrow light beam | scene 15
+a31 | AI STILL | open-valve-seabed | a round bronze steam valve resting on rusted deck plating in the deep sea, narrow light beam | scene 15
+a32 | AI STILL | sheet-of-paper-steel | a single blank sheet of paper lying on a riveted black steel plate, soft window light | scene 16
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 59.2s)
+  0.58  Minutes after impact zero in boiler room six near the
+  5.46  bottom of the largest ship in the world, a jet of freezing seawater
+  10.26  bursts through the starboard side and hits two men standing by the furnaces.
+  15.79  One is an engineer, the other a leading stoker.
+  20.08  A few seconds later,
+  21.30  the watertight door begins to come down and they get out just before it closes.
+  26.58  Far above them, most of the passengers feel a slight shudder or nothing at all.
+  32.24  The ship is brightly lit,
+  34.19  upright and gliding on a sea as smooth as glass.
+  38.40  She has two hours and forty minutes left.
+  41.52  The strange part is the size of the wound.
+  44.42  All the openings in her hull added together came
+  47.57  to roughly twelve square feet.
+  49.80  How does a hole no bigger than a door sink a ship nearly nine hundred feet long?
+  55.26  To answer that, we have to follow the water.
+SCENE 02 (chapter card: SIXTEEN BOXES) (length 62.6s)
+  0.58  Start with the ship herself.
+  2.71  The Titanic was eight hundred and eighty two feet long,
+  6.26  and on April tenth, nineteen twelve, she had left Southampton on her first voyage,
+  11.69  bound for New York, with two thousand,
+  14.47  two hundred and seven people on board.
+  17.00  Below the waterline,
+  18.32  her hull was divided from front to back into sixteen compartments,
+  22.72  separated by fifteen steel walls called bulkheads.
+  26.47  In the engine and boiler rooms, those walls had heavy doors that an officer
+  30.79  on the bridge could drop with a single switch.
+  33.50  They took about thirty seconds to close.
+  35.98  If nobody touched the switch, a float would do it when the water rose.
+  40.54  The idea was simple.
+  42.37  If the sea got into one box, you closed the box.
+  46.29  It was one of the features that helped give the ship a reputation as unsinkable.
+  51.24  A few years earlier, her captain, Edward Smith, had said in an interview
+  56.92  that he could not imagine any condition that would cause a modern ship to founder.
+SCENE 03 (length 59.4s)
+  0.47  The system had a limit,
+  2.43  and the builders knew it.
+  4.51  The ship was designed to float with any two of the boxes flooded.
+  9.13  With certain combinations, she could survive three,
+  12.47  or even the first four.
+  14.65  Five was too many.
+  16.40  The reason was at the top of the walls.
+  19.31  The bulkheads rose well above the normal waterline,
+  22.96  about one deck above it.
+  24.85  But they were not sealed at the top.
+  27.33  As long as the ship stayed level,
+  29.69  that did not matter,
+  31.35  because the sea could never climb that high.
+  34.23  But if enough of the front boxes filled,
+  36.94  their weight would pull the bow down,
+  39.42  and then the water would reach the top of a wall,
+  42.38  and run over into the next box.
+  44.82  That box would fill,
+  46.46  and pull the bow lower, and the water would run over again.
+  50.37  Picture an ice cube tray under a tap, slowly being tilted.
+  55.17  Everything that happens from here on is that tray.
+SCENE 04 (chapter card: SIX SECONDS) (length 62.1s)
+  0.66  Eleven thirty nine at night, April fourteenth.
+  4.37  There is no moon and no waves to break against the ice and give it away.
+  9.35  The ship is making about twenty five miles an hour.
+  12.65  She has received seven warnings of ice,
+  15.37  but keeping speed in clear weather was normal practice at the time.
+  19.52  In the crow's nest, Frederick Fleet sees a dark shape,
+  23.53  rings the bell three times, and telephones the bridge:
+  27.34  "Iceberg right ahead."
+  29.69  The officer in command, William Murdoch, orders a hard turn.
+  34.48  The steering gear can take up to thirty seconds to swing the tiller over.
+  39.36  It is nearly enough.
+  41.28  The bow comes round and the ship misses a head on collision, but under water
+  46.62  a spur of ice reaches out from the berg and it scrapes along the starboard side
+  51.60  for about six seconds.
+  53.42  Lumps of ice fall onto the deck.
+  55.90  One survivor said
+  57.44  it felt as though the ship had gone over about a thousand marbles.
+SCENE 05 (length 67.6s)
+  0.46  For most of a century, people pictured a giant gash, three hundred feet long.
+  6.15  It was never there.
+  7.74  At the British inquiry in nineteen twelve, a naval architect from the shipyard,
+  12.89  Edward Wilding, worked backward from how fast the ship had filled,
+  17.35  and calculated that the openings must add up to somewhere about twelve square feet.
+  22.44  He believed it was not one continuous rip.
+  25.85  Decades later,
+  27.21  ultrasound surveys of the wreck,
+  29.52  found very nearly what he had described.
+  32.48  Six narrow openings, twelve to thirteen square feet in all,
+  36.48  about ten feet above the bottom of the ship.
+  39.36  The longest ran for about thirty nine feet,
+  42.48  following the line of the hull plates,
+  44.71  which suggests that rivets along the seams had popped, and let the plates part.
+  49.83  A computer simulation published in twenty twenty five came to a similar picture.
+  55.43  A line of small punctures, some about the size of a sheet of paper.
+  60.04  The problem was not how big they were, it was how far they stretched.
+  64.38  They touched six compartments.
+SCENE 06 (chapter card: THE COUNT) (length 59.6s)
+  0.58  Minutes after impact,
+  2.32  ten.
+  3.38  Water is entering at an estimated seven tons every second.
+  7.78  That is fifteen times faster than the ship can pump it out.
+  11.61  It goes to the front first,
+  13.64  the forepeak tank at the very tip of the bow,
+  16.60  then the three cargo holds,
+  18.78  then boiler room six,
+  20.75  and through a smaller opening into boiler room five.
+  24.62  The ship leans five degrees to starboard, and dips two degrees at the bow.
+  30.12  An officer sent below finds mail sacks floating,
+  33.59  while the postal clerks are still at work around them.
+  36.77  The captain calls for Thomas, Andrews,
+  39.42  one of the ship's architects, who is on board to observe her first voyage.
+  44.38  The two of them go down and read the ship like a gauge.
+  48.13  The holds are flooded.
+  49.89  The mail room is flooded.
+  51.87  The squash court is flooded.
+  53.97  In boiler room six, the water is already fourteen feet deep.
+SCENE 07 (length 59.4s)
+  0.75  Andrews knows the tray.
+  2.66  He tells the captain that the first five compartments are open to the sea,
+  7.06  and that this means the ship is lost.
+  9.70  He gives her no more than about two hours.
+  12.69  The numbers were on his side.
+  15.05  All the pumps on board, working together,
+  17.85  could move seventeen hundred tons of water in an hour.
+  21.58  Within forty five minutes of the collision,
+  24.44  at least thirteen and a half thousand tons had come in.
+  28.97  Down in the boiler rooms meanwhile,
+  31.39  there was another danger.
+  33.25  The boilers were full of hot high pressure steam,
+  36.59  and the men feared they could explode if the cold sea reached them.
+  40.64  So the stokers were ordered to bring down the fires and let the steam go,
+  46.00  up the pipes along the funnels and into the night.
+  49.60  They finished the job waist deep in freezing water.
+  53.11  On the boat deck, the roar was so loud that the officers had to use hand signals.
+SCENE 08 (chapter card: THE QUIET HOUR) (length 55.7s)
+  0.74  Minutes after impact, twenty five,
+  3.62  the captain orders the lifeboats uncovered.
+  6.54  The distress calls begin at about forty minutes.
+  10.01  The crew starts to load the boats and runs into a problem no one had planned for:
+  15.53  people will not get in.
+  17.41  The deck is nearly level,
+  19.52  the lights are on, the ocean is black and very cold,
+  23.60  and it is a drop of sixty feet or more.
+  26.55  On the foredeck,
+  27.85  some passengers have been kicking lumps of ice around like a football.
+  32.31  In the lounge, the ship's band is playing lively tunes.
+  36.63  Nobody had been told plainly that the ship was sinking.
+  40.13  "We are safer here than in that little boat,"
+  43.02  said the millionaire John Jacob Astor.
+  45.57  When the first lifeboat was lowered, sixty five minutes after the collision,
+  50.29  it had room for sixty five people.
+  52.84  It carried about twenty eight.
+SCENE 09 (length 52.2s)
+  0.48  In the same minutes, far below them,
+  2.90  the water takes another box. Boiler, Room five had only been opened a little,
+  7.63  and the crew had been winning there, or at least not losing.
+  11.28  The engineers had set up extra pumps and even raised some of
+  14.92  the watertight doors again to bring them forward.
+  17.88  Then, about sixty five minutes after impact, a bunker door gave way,
+  23.09  the one holding back the flooded room next to it.
+  26.30  The leading stoker, Frederick Barrett,
+  28.98  the same man who had been hit by that first jet of water,
+  32.41  saw what he called a wave of green foam come tearing through.
+  37.09  He reached a ladder and climbed.
+  39.50  He had now escaped two boiler rooms in one night.
+  43.13  Above, many passengers were still not sure that the ship was sinking at all.
+  47.93  She was settling slowly on a nearly even keel.
+SCENE 10 (length 62.8s)
+  0.48  This is the cruelest part of the sequence.
+  3.26  In the first hour, the bow went down by about four and a half degrees.
+  8.26  In the second hour,
+  9.69  it barely moved,
+  11.23  only to about five.
+  13.09  Even the lean changed.
+  14.92  The ship had tilted to starboard at first,
+  17.74  because the water was running along a passage on that side.
+  21.42  When the passage filled, she straightened up.
+  24.41  To anyone on deck, it could look as though she was recovering.
+  28.36  For many of those on board,
+  30.09  it gave a false hope that she might float until help arrived.
+  34.32  And far aft, Chief Engineer Joseph Bell
+  38.02  and his men stayed with the boilers and generators that were still dry.
+  43.43  They kept the pumps running and the wireless and the lights.
+  47.45  The evidence about their last minutes is mixed.
+  50.96  One witness saw a group of engineers on deck at the end, after the boats had gone.
+  56.55  But of the thirty five engineers and electricians on the ship,
+  60.40  not one survived.
+SCENE 11 (chapter card: THE SLOPE) (length 59.6s)
+  0.90  Minutes after impact, one hundred
+  3.69  in boiler room four, water starts to come up through the metal plates of the floor.
+  9.02  It may mean that the ice had opened the bottom of the ship as well.
+  13.02  The pumps cannot hold it, and the men are ordered out on deck.
+  17.60  White rockets are going up, one every few minutes,
+  21.39  from a ship stopped in the ice some miles away, the Californian.
+  25.63  Two men watch them and cannot decide what they mean.
+  29.48  Her only radio operator had gone to bed ten minutes before the collision.
+  34.12  The nearest ship that has answered and can get through, the Carpathia,
+  38.54  is fifty eight miles away, more than three hours at her speed
+  43.67  from the Titanic.
+  44.93  The messages grow shorter:
+  47.20  engine room getting flooded; ten minutes later,
+  50.71  engine room full up to boilers.
+  53.38  That was the last clear signal anyone received.
+  56.57  The power was starting to fail.
+SCENE 12 (length 59.5s)
+  0.48  The water had been climbing through the lower decks for more than an hour before
+  4.50  many people there understood.
+  6.48  The cabins of third class lay at the far ends of the ship,
+  10.05  the furthest of all from the boats.
+  12.29  The way up was long and confusing.
+  14.82  Many passengers could not read or speak English,
+  17.84  and at least one gate on the route was locked until passengers broke it.
+  21.74  A survivor named Carl Jansson had gone back to his cabin for his things.
+  26.95  He had time to take his watch and coat before the sea came in with enormous force
+  32.03  and drove him out,
+  33.37  without shoes.
+  34.77  By now, the last boats were leaving,
+  37.38  fuller than the first, with the ship leaning to port.
+  40.86  The final one to be launched successfully went at two oh five,
+  45.06  one hundred and forty five minutes after impact.
+  48.38  Around fifteen hundred people were still on board. There were places in the
+  52.75  boats for eleven hundred and seventy eight,
+  55.31  and hundreds of those places had been rowed away empty.
+SCENE 13 (chapter card: THE BREAK) (length 55.1s)
+  0.58  Minutes after impact, one hundred and fifty five,
+  4.46  the sea finds the deck hatches
+  6.80  and pours down into parts of the ship that had still been dry.
+  10.74  The tray tips.
+  12.23  The angle, which had taken two hours to reach ten degrees,
+  16.54  now grows by the second.
+  18.71  A wave runs up the boat deck.
+  20.97  The first funnel tears loose and falls.
+  23.93  A passenger named Jack Thayer remembered a rumbling roar,
+  28.25  like standing under a steel railway bridge while an express train passes overhead.
+  34.01  The stern rises and the propellers come out of the water.
+  38.01  Those still on board feel the whole structure shudder under the strain.
+  42.17  At or just below the surface, the hull breaks
+  45.59  between the second and third funnels.
+  48.16  At two twenty in the morning,
+  50.10  one hundred and sixty minutes after the ice, the Titanic is gone.
+SCENE 14 (length 55.9s)
+  0.48  In the end,
+  1.57  at least thirty five thousand tons of water had entered her,
+  5.42  and she weighed nearly twice what she had weighed at dinner.
+  8.90  Most of the people left in the sea did not drown,
+  11.89  they died of cold within minutes.
+  14.51  Only about forty were picked up by the boats nearby.
+  18.05  The Carpathia arrived about an hour and a half later and took aboard the survivors,
+  23.46  seven hundred and twelve by one count, seven hundred and six by another.
+  28.10  The youngest was a baby of two months,
+  30.66  Millvina Dean,
+  31.91  put into lifeboat ten with her mother and brother.
+  34.98  Her father, who had felt the crunch of the ice and told them to dress and go up,
+  40.25  stayed behind.
+  41.70  She lived to be ninety seven and was the last survivor of all.
+  46.25  At first, the news was the opposite.
+  49.08  For a few hours,
+  50.41  the shipping line in New York was still saying that everyone had been saved.
+SCENE 15 (chapter card: THE EVIDENCE) (length 59.3s)
+  0.58  Fourteen survivors testified that the ship had broken in two.
+  4.50  The official inquiries did not accept it.
+  7.30  They were proved right seventy three years later,
+  10.26  when a French and American expedition found the wreck,
+  13.53  about twelve and a half thousand feet down,
+  16.18  in two pieces roughly two thousand feet apart.
+  19.44  The two halves tell the story of the water.
+  22.29  The bow, which had filled slowly, sank smoothly and still sits upright.
+  28.01  The stern went down with air trapped inside,
+  31.21  was torn apart by the pressure and landed as a heap of metal.
+  35.60  In twenty twenty five, researchers studying a complete digital scan of
+  40.13  the wreck looked into the boiler room at the place where the ship split.
+  44.72  Some of the boilers there have ends that are pushed inward,
+  48.39  a sign that they were still hot and working when the sea reached them.
+  52.47  And on the stern lies a steam valve.
+  54.88  It is open.
+  56.16  Someone was still feeding the generators.
+SCENE 16 (length 35.5s)
+  0.48  Afterward, the rules changed.
+  3.02  In nineteen fourteen,
+  4.74  came the first international convention for the safety of life at sea,
+  9.63  and its successors still govern ships today.
+  13.08  The walls inside the Titanic were tall, but not tall enough.
+  17.93  The water went over the top.
+  20.09  The difference between sinking and not sinking,
+  23.22  one naval architect said of the new simulation,
+  26.32  came down to holes about the size of a piece of paper,
+  29.77  six of them in a line,
+  31.79  and a sea that was in no hurry at all.
