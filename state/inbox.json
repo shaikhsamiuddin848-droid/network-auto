@@ -188,5 +188,15 @@
   "url": "",
   "at": "2026-12-25T11:55:43.508Z",
   "from": "network-hq"
+ },
+ {
+  "id": "8c136ddf-d75a-4f46-89b0-169d98387cbd",
+  "type": "approve",
+  "slug": "streaming-wars--how-netflix-went-from-dvds-by-mail-to-streaming",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-25T18:35:43.922Z",
+  "from": "network-hq"
  }
 ]
