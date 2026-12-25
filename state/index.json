@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:25:22.911Z",
+ "updated": "2026-12-25T23:27:21.870Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2127,7 +2127,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -2137,13 +2137,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T23:21:19.870Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "AI33_API_KEY is missing: add it on GitHub → network-auto → Settings → Secrets and variables → Actions → New repository secret (name AI33_API_KEY), then press Retry in Network HQ (or run `node projects/network-auto/cloud.mjs pc-voice` on the PC)",
+   "error": null,
    "title": "Entrada de cine en España: la sala recibe menos de la mitad",
-   "updated": "2026-12-25T23:21:19.870Z",
+   "updated": "2026-12-25T23:26:52.188Z",
    "preview": null,
    "final": null
   },
