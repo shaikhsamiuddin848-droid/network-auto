@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:14:16.718Z",
+ "updated": "2026-12-25T09:16:27.975Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -542,8 +542,8 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
-    "voice": "todo",
+    "approve_script": "done",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -553,13 +553,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T21:24:51.008Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
-   "error": null,
+   "since": "2026-12-25T09:16:23.344Z",
+   "stage": "voice",
+   "stageStatus": "failed",
+   "who": "auto",
+   "error": "AI33_API_KEY is missing: add it on GitHub → network-auto → Settings → Secrets and variables → Actions → New repository secret (name AI33_API_KEY), then press Retry in Network HQ (or run `node projects/network-auto/cloud.mjs pc-voice` on the PC)",
    "title": "Challenger Deep: A Dive to the Bottom of the Ocean",
-   "updated": "2026-12-22T21:24:51.008Z",
+   "updated": "2026-12-25T09:16:23.344Z",
    "preview": null,
    "final": null
   },

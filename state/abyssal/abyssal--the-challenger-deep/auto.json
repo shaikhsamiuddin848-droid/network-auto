@@ -33,11 +33,16 @@
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-22T21:24:51.008Z"
+   "status": "done",
+   "at": "2026-12-25T09:16:21.849Z",
+   "note": "approved online: automatic approval",
+   "error": null
   },
   "voice": {
-   "status": "todo"
+   "status": "failed",
+   "error": "AI33_API_KEY is missing: add it on GitHub → network-auto → Settings → Secrets and variables → Actions → New repository secret (name AI33_API_KEY), then press Retry in Network HQ (or run `node projects/network-auto/cloud.mjs pc-voice` on the PC)",
+   "started": "2026-12-25T09:16:21.885Z",
+   "at": "2026-12-25T09:16:23.344Z"
   },
   "photos": {
    "status": "todo"
@@ -84,7 +89,12 @@
    "at": "2026-12-22T21:23:58.213Z",
    "stage": "factcheck",
    "note": "Claude: 2463 words, 16 scenes"
+  },
+  {
+   "at": "2026-12-25T09:16:21.849Z",
+   "stage": "approve_script",
+   "note": "approved online: automatic approval"
   }
  ],
- "updated": "2026-12-22T21:24:51.008Z"
+ "updated": "2026-12-25T09:16:23.344Z"
 }
