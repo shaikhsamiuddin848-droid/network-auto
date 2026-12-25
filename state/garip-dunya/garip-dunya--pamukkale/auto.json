@@ -76,8 +76,8 @@
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-25T18:14:06.691Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 129 shots · 13.7 min · real 97% · AI 0% · graphics 3% (real ≥ 33% required)",
+   "at": "2026-12-25T18:33:23.345Z",
+   "note": "Claude: 129 shots · 13.7 min · real 97% · AI 0% · graphics 3% · 6 video clips (real ≥ 33% required) · 8 warnings",
    "request": null,
    "error": null
   },
@@ -132,7 +132,12 @@
    "at": "2026-12-25T18:14:06.691Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 129 shots · 13.7 min · real 97% · AI 0% · graphics 3% (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-25T18:33:23.345Z",
+   "stage": "plan",
+   "note": "Claude: 129 shots · 13.7 min · real 97% · AI 0% · graphics 3% · 6 video clips (real ≥ 33% required) · 8 warnings"
   }
  ],
- "updated": "2026-12-25T18:14:06.691Z"
+ "updated": "2026-12-25T18:33:23.347Z"
 }
