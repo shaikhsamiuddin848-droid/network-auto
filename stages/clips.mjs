@@ -16,6 +16,9 @@ export const keyWords = (s) => String(s).toLowerCase().normalize("NFD").replace(
 export const shares = (query, text, need = 1) => { const t = " " + keyWords(text).join(" ") + " ", k = [...new Set(keyWords(query))]; return k.length > 0 && k.filter((w) => t.includes(" " + w.replace(/s$/, ""))).length >= Math.min(need, k.length); };
 const NOT = /interview|lecture|speech|talk\b|conference|press briefing|webinar|podcast|tutorial|animation|animated|render|simulation|timeline|slideshow|trailer|vertical|logo|explained|how to|evolution\.|minecraft|game/i;
 
+// two stock clips with the same subject words look the same on screen
+export const look = (c) => keyWords(c.title).filter((w) => w !== "stock").sort().slice(0, 4).join(" ") || c.ref;
+
 const env = () => { const f = path.join(ROOT, ".env"), e = existsSync(f) ? Object.fromEntries(readFileSync(f, "utf8").split(/\r?\n/).filter((l) => /^\w+=/.test(l)).map((l) => [l.slice(0, l.indexOf("=")), l.slice(l.indexOf("=") + 1).trim().replace(/^["']|["']$/g, "")])) : {}; return { px: process.env.PEXELS_API_KEY || e.PEXELS_API_KEY, pb: process.env.PIXABAY_API_KEY || e.PIXABAY_API_KEY }; };
 const get = async (u, headers = {}) => { const r = await fetch(u, { headers, signal: AbortSignal.timeout(30000) }); if (!r.ok) throw new Error(`${r.status} from ${new URL(u).host}`); return r.json(); }; // the address holds the key: never print it
 
@@ -81,7 +84,7 @@ export async function clips(slug, index, log) {
   const outline = readJson(path.join(dir, "research/outline.json"), { scenes: [] }), cf = path.join(foot, "credits.json"), credits = readJson(cf, []).filter((c) => !c.clip) /* leftovers of a run that was cut off */, k = env(), t0 = Date.now(), used = new Set(), t = topicOf(slug) || {};
   let n = 0, stock = 0;
   const add = (c, scene, query) => {
-    const id = `v${String(n + 1).padStart(2, "0")}`, name = `${id}-${c.title.replace(/\.[^.]+$/, "").replace(/[^\w]+/g, "-").slice(0, 30).toLowerCase()}`; used.add(c.ref);
+    const id = `v${String(n + 1).padStart(2, "0")}`, name = `${id}-${c.title.replace(/\.[^.]+$/, "").replace(/[^\w]+/g, "-").slice(0, 30).toLowerCase()}`; used.add(c.ref); used.add(look(c));
     let dur; try { dur = makeClip(c, path.join(foot, name)); } catch (x) { log(`· clip "${c.title.slice(0, 50)}": ${String(x.message).slice(0, 60)}`); return false; }
     n++; if (c.stock) stock++;
     index.push({ id, file: `${name}.jpg`, clip: `${name}.mp4`, dur, ...(c.stock ? { stock: true } : {}), title: `VIDEO CLIP: ${c.title}`.slice(0, 140), desc: c.desc.slice(0, 240), w: 1920, h: 1080, query, scene, kind: "real" });
@@ -93,7 +96,7 @@ export async function clips(slug, index, log) {
   let real = []; try { real = commonsClips(Q.slice(0, 24), log); } catch (x) { log("· Commons clips: " + String(x.message).slice(0, 80)); } // the real thing first
   for (const c of real) { if (n >= MAX || !timeLeft()) break; if (room(c.scene) && add(c, c.scene, c.query)) per[c.scene] = (per[c.scene] || 0) + 1; }
   for (const [q, s] of Q) { if (n >= MAX || stock >= MAX_STOCK || !timeLeft() || !(k.px || k.pb)) break; if ((per[s] || 0) >= 1) continue;
-    const c = (await stockClips(q, k, log)).filter((x) => !used.has(x.ref));
+    const c = (await stockClips(q, k, log)).filter((x) => !used.has(x.ref) && !used.has(look(x)));
     for (const x of c.slice(0, 2)) if (add(x, s, q)) { per[s] = (per[s] || 0) + 1; break; } }
   writeJson(mark, { at: new Date().toISOString(), clips: n, stock, stockSearched: !!(k.px || k.pb) });
   log(`video clips: ${n} (${n - stock} from Wikimedia Commons, ${stock} stock) in ${Math.round((Date.now() - t0) / 1000)} s`);
