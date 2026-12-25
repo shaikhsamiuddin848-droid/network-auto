@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:22:24.637Z",
+ "updated": "2026-12-25T21:33:19.760Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -348,20 +348,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T21:05:59.294Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Salar de Uyuni: el mar de sal que calibra satélites",
-   "updated": "2026-12-25T21:05:59.294Z",
+   "updated": "2026-12-25T21:25:12.472Z",
    "preview": null,
    "final": null
   },
