@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:26:25.162Z",
+ "updated": "2026-12-25T08:26:42.615Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2540,6 +2540,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-25T08:26:23.406Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "cost-per-episode--what-one-episode-of-a-tv-drama-really-costs",
+   "channel": "cost-per-episode",
+   "topic": "What one episode of a TV drama really costs",
+   "status": "active",
+   "added": "2026-12-25",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "todo",
+    "script": "todo",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": null,
+   "stage": "research",
+   "stageStatus": "todo",
+   "who": "auto",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-25T08:26:40.969Z",
    "preview": null,
    "final": null
   }
