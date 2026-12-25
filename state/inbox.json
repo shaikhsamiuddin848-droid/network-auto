@@ -454,5 +454,15 @@
   "url": "",
   "at": "2026-12-25T23:45:43.808Z",
   "from": "network-hq"
+ },
+ {
+  "id": "75dde47f-3268-4785-bae7-957ed77eba0a",
+  "type": "approve",
+  "slug": "filmi-sach--dangal-the-phogat-sisters",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-25T23:45:46.791Z",
+  "from": "network-hq"
  }
 ]
