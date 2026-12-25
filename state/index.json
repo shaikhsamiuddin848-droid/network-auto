@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:37:41.963Z",
+ "updated": "2026-12-25T17:39:14.989Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -116,21 +116,21 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
-    "plan": "todo",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T17:03:54.973Z",
-   "stage": "renders",
-   "stageStatus": "failed",
-   "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "since": "2026-12-25T17:37:31.153Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
    "title": "Cuatro niños, cuarenta días solos en la selva de Colombia",
-   "updated": "2026-12-25T17:03:54.973Z",
+   "updated": "2026-12-25T17:37:31.153Z",
    "preview": null,
    "final": null
   },
