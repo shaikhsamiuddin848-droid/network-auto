@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:33:45.602Z",
+ "updated": "2026-12-25T09:51:05.747Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -544,8 +544,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -553,13 +553,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-25T09:50:58.576Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Challenger Deep: A Dive to the Bottom of the Ocean",
-   "updated": "2026-12-25T09:22:41.572Z",
+   "updated": "2026-12-25T09:50:58.576Z",
    "preview": null,
    "final": null
   },
