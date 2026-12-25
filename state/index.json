@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:27:40.306Z",
+ "updated": "2026-12-25T08:27:45.627Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2771,6 +2771,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-25T08:27:38.769Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "period-accurate--vikings-was-ragnar-lothbrok-real",
+   "channel": "period-accurate",
+   "topic": "Vikings: was Ragnar Lothbrok real?",
+   "status": "active",
+   "added": "2026-12-25",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "todo",
+    "script": "todo",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": null,
+   "stage": "research",
+   "stageStatus": "todo",
+   "who": "auto",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-25T08:27:44.106Z",
    "preview": null,
    "final": null
   }
