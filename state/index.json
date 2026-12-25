@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:44:28.034Z",
+ "updated": "2026-12-25T19:52:57.277Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -118,20 +118,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-25T19:52:34.587Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Cuatro niños, cuarenta días solos en la selva de Colombia",
-   "updated": "2026-12-25T18:29:57.631Z",
-   "preview": null,
+   "updated": "2026-12-25T19:52:34.587Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-ultimo-aliento--the-four-colombian-children-lost-40-days-in-the/draft-preview.mp4",
    "final": null
   },
   {
