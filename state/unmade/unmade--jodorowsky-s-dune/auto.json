@@ -61,13 +61,22 @@
    "seconds": 1684
   },
   "renders": {
-   "status": "failed",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
-   "started": "2026-12-24T23:44:19.916Z",
-   "at": "2026-12-24T23:44:20.942Z"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T08:19:02.048Z",
+   "at": "2026-12-25T08:20:54.096Z",
+   "note": "run on the PC (no Kaggle login in the cloud)",
+   "result": {
+    "ai": 29,
+    "real": 140,
+    "sheets": 9,
+    "skipped": null
+   },
+   "seconds": 112
   },
   "plan": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-25T08:20:54.098Z"
   },
   "draft": {
    "status": "todo"
@@ -100,7 +109,12 @@
    "at": "2026-12-22T20:14:52.450Z",
    "stage": "approve_script",
    "note": "approved by Claude with the user's permission (night of 2026-12-23)"
+  },
+  {
+   "at": "2026-12-25T08:19:01.925Z",
+   "stage": "renders",
+   "note": "run on the PC (no Kaggle login in the cloud)"
   }
  ],
- "updated": "2026-12-24T23:44:20.942Z"
+ "updated": "2026-12-25T08:20:54.098Z"
 }
