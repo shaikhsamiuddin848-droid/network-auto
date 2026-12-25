@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:18:41.395Z",
+ "updated": "2026-12-25T12:27:22.427Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1402,8 +1402,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -1411,13 +1411,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-25T12:27:13.976Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Derinkuyu: The Underground City Behind a Basement Wall",
-   "updated": "2026-12-25T11:56:11.401Z",
+   "updated": "2026-12-25T12:27:13.976Z",
    "preview": null,
    "final": null
   },
