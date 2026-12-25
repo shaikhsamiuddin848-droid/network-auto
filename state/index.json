@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:41:12.120Z",
+ "updated": "2026-12-25T22:41:25.557Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -379,8 +379,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "running",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -388,13 +388,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-25T22:41:17.513Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "सिल्क्यारा सुरंग: 41 मज़दूर, 17 दिन और एक पाइप",
-   "updated": "2026-12-23T07:49:54.278Z",
+   "updated": "2026-12-25T22:41:17.513Z",
    "preview": null,
    "final": null
   },
