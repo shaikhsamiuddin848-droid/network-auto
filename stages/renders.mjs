@@ -44,8 +44,14 @@ export default async function renders(slug) {
   // Kaggle failed twice: a video with real photos goes on without AI stills instead of standing still (a fiction channel cannot)
   const fiction = spec(slug).e.id === "E5", failed = path.join(dir, "work/renders-failed.txt");
   let skipped = null;
+  // the free GPUs can stand still for hours: a video with enough real photos waits 3 h in all (counted over restarts), then goes on without the missing stills
+  const waitFile = path.join(dir, "work/renders-wait.txt"), real = index.filter((x) => x.kind !== "ai" && x.kind !== "junk").length;
+  if (todo.length && !existsSync(waitFile)) { mkdirSync(path.dirname(waitFile), { recursive: true }); writeFileSync(waitFile, new Date().toISOString()); }
+  const late = () => !fiction && real >= 60 && Date.now() - (Date.parse(readFileSync(waitFile, "utf8")) || Date.now()) > 3 * 3600e3;
+  const goOn = () => { skipped = `no free GPU for 3 h, ${todo.length} AI stills left out`; log(`· ${skipped}: the video goes on with ${real} real photos + graphics`); };
   if (todo.length && !kaggleReady() && process.env.NA_CLOUD === "1" && !existsSync(failed)) throw new Error("KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills");
   if (todo.length && !kaggleReady()) { skipped = "no Kaggle login (KAGGLE_USERNAME + KAGGLE_KEY)"; log(`· ${todo.length} AI renders skipped: ${skipped}. The plan uses real photos + graphics only (a fiction channel cannot run without them).`); }
+  else if (todo.length && late()) goOn();
   else if (todo.length) try {
     const pf = path.join(dir, "work/renders.txt"); mkdirSync(path.dirname(pf), { recursive: true });
     writeFileSync(pf, todo.map((r) => `${r.name} | ${promptOf(r)}`).join("\n") + "\n");
@@ -53,6 +59,7 @@ export default async function renders(slug) {
     log(`→ ${todo.length} renders on Kaggle (free GPU, ~100 s each + queue)`);
     // Kaggle runs 2 GPU jobs at a time per account: when both are busy, wait for a free one (up to 9 h)
     for (let w = 0; !queued; w++) {
+      if (w && late()) { goOn(); break; }
       let out = "", err = null;
       try { out = run("node", ["scripts/kaggle.mjs", "images", ks, path.relative(ROOT, pf)]); } catch (e) { err = e; out = e.message; }
       if (/maximum batch gpu session|session count/i.test(out)) { if (w >= 108) throw new Error("Kaggle GPUs stayed busy for 9 h"); if (w % 6 === 0) log("· both Kaggle GPUs are busy, waiting"); await sleep(300000); continue; }
@@ -61,14 +68,15 @@ export default async function renders(slug) {
       log(out.slice(-800)); break;
     }
     const t0 = Date.now();
-    let done = false;
-    for (let i = 1; ; i++) {
+    let done = !!skipped;
+    for (let i = 1; !done; i++) {
       await sleep(120000);
       if (i % 30 === 0) { await viaCloudflare(); if (!todo.length) { done = true; log("· Cloudflare made the rest, not waiting for Kaggle any more"); break; } } // new free allowance every day at 05:00 PKT
       const st = run("node", ["scripts/kaggle.mjs", "status", ks, "images"], { allowFail: true });
       if (/complete/i.test(st)) break;
-      if (/error|cancel|fail/i.test(st)) throw new Error("Kaggle run failed: " + st.trim().slice(-400) + " (log: kaggle.com → Code → your notebooks)");
+      if (/status "\S*(ERROR|CANCEL)/i.test(st)) throw new Error("Kaggle run failed: " + st.trim().slice(-400) + " (log: kaggle.com → Code → your notebooks)");
       if (Date.now() - t0 > 4.5 * 3600e3) throw new Error("Kaggle run still not finished after 4.5 h: press Run again later (it picks the finished run up)");
+      if (late() && !/status "\S*RUNNING/i.test(st)) { goOn(); done = true; break; }
       log(`· Kaggle: ${st.trim().split("\n").pop().slice(0, 120)} (${Math.round((Date.now() - t0) / 60000)} min)`);
     }
     if (!done) log(run("node", ["scripts/kaggle.mjs", "get", ks, "images"]).slice(-400));
