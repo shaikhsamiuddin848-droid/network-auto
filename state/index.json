@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:57:55.243Z",
+ "updated": "2026-12-25T20:01:13.626Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1138,8 +1138,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -1147,13 +1147,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-25T20:00:54.182Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Why Anime Studios Rarely Profit From Their Own Hits",
-   "updated": "2026-12-22T23:42:31.887Z",
+   "updated": "2026-12-25T20:00:54.182Z",
    "preview": null,
    "final": null
   },
