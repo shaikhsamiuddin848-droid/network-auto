@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:34:07.342Z",
+ "updated": "2026-12-25T20:34:28.840Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -949,13 +949,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T20:25:20.584Z",
+   "since": "2026-12-25T20:34:09.918Z",
    "stage": "renders",
    "stageStatus": "failed",
    "who": "auto",
-   "error": "node scripts/kaggle.mjs images factory-floor/factory-floor--pencils failed: file:///C:/Users/USER/Downloads/AI%20Video/scripts/lib.mjs:113\r\n      code === 0 ? resolve() : reject(new Error(`${path.basename(cmd)} exited with code ${code}\\n${err.slice(-3000)}`)),\r\n                                      ",
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "How a Pencil Is Made, From Tree to Your Hand",
-   "updated": "2026-12-25T20:25:20.584Z",
+   "updated": "2026-12-25T20:34:09.918Z",
    "preview": null,
    "final": null
   },
