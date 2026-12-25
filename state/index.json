@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:36:37.591Z",
+ "updated": "2026-12-25T21:50:42.675Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -844,20 +844,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-25T21:50:09.304Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Titanic: How the Water Moved, Minute by Minute",
-   "updated": "2026-12-25T20:39:25.453Z",
-   "preview": null,
+   "updated": "2026-12-25T21:50:09.304Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-deep-hull--titanic-the-flooding-sequence/draft-preview.mp4",
    "final": null
   },
   {

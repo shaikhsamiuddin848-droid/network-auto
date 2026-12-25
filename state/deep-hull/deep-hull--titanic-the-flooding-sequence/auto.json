@@ -82,10 +82,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T20:55:52.049Z",
+   "at": "2026-12-25T21:50:09.303Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-deep-hull--titanic-the-flooding-sequence/draft-preview.mp4",
+    "realPct": 62,
+    "aiPct": 35,
+    "warnings": 6,
+    "summary": "158 shots · 15.4 min · real 62% · AI 35% · graphics 0% · stock 3% · 5 video clips · 21 mood shots (real ≥ 25% required)"
+   },
+   "seconds": 3256
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-25T21:50:09.304Z"
   },
   "delivery": {
    "status": "todo"
@@ -129,5 +141,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 158 shots · 15.4 min · real 62% · AI 35% · graphics 0% · stock 3% · 5 video clips (real ≥ 25% required)"
   }
  ],
- "updated": "2026-12-25T20:39:25.453Z"
+ "updated": "2026-12-25T21:50:09.304Z"
 }
