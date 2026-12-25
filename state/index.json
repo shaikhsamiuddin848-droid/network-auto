@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:58:40.418Z",
+ "updated": "2026-12-25T22:03:37.404Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1194,7 +1194,7 @@
    "slug": "selamat--aceh-2004-martunis-the-boy-in-the-football-shirt",
    "channel": "selamat",
    "topic": "Aceh 2004: Martunis, the boy in the football shirt",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -1208,20 +1208,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-25T18:31:29.906Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Martunis: Tiga Minggu Sendirian Setelah Tsunami Aceh",
-   "updated": "2026-12-25T18:31:29.906Z",
+   "updated": "2026-12-25T22:03:02.085Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-selamat--aceh-2004-martunis-the-boy-in-the-football-shirt/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-selamat--aceh-2004-martunis-the-boy-in-the-football-shirt/selamat--aceh-2004-martunis-the-boy-in-the-football-shirt.mp4"
   },
   {
    "slug": "garip-dunya--pamukkale",
