@@ -1,0 +1,38 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Netflix, Inc.",
+  "url": "https://en.wikipedia.org/wiki/Netflix,_Inc.",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "web",
+  "title": "Marvel TV shows to debut on Netflix",
+  "url": "https://www.bbc.co.uk/news/entertainment-arts-24864631",
+  "file": "web-2.md"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "With Four New Adam Sandler Films, Netflix Takes Aim at Theaters",
+  "url": "https://www.nytimes.com/2014/10/02/business/media/with-four-new-adam-sandler-films-netflix-takes-aim-at-theaters.html",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Netflix Signs Shonda Rhimes in Counterpunch to ABC and Disney",
+  "url": "https://www.nytimes.com/2017/08/14/business/media/shonda-rhimes-netflix-deal.html",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Long Before ‘Netflix and Chill,’ He Was the Netflix C.E.O.",
+  "url": "https://www.nytimes.com/2019/09/15/business/media/netflix-chief-executive-reed-hastings-marc-randolph.html",
+  "file": "web-5.md"
+ }
+]

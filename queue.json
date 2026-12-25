@@ -647,6 +647,14 @@
    "topic": "Sindbad's first voyage",
    "status": "active",
    "added": "2026-12-25"
+  },
+  {
+   "slug": "streaming-wars--netflix-vs-blockbuster-the-2000-meeting",
+   "channel": "streaming-wars",
+   "topic": "Netflix vs Blockbuster: the 2000 meeting",
+   "status": "active",
+   "added": "2026-12-25",
+   "started": "2026-12-25T18:55:44.380Z"
   }
  ]
 }
