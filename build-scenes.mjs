@@ -17,6 +17,7 @@ import { writeFileSync, mkdirSync, existsSync, copyFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import path from "node:path";
 import { ROOT, dirOf, readJson, chOf, spec, LANGS } from "./lib.mjs";
+import { moodShots } from "./stages/moods-core.mjs";
 
 const q = JSON.stringify;
 const BLACK = '<div style="width:1920px;height:1080px;background:#000"></div>';
@@ -69,7 +70,7 @@ export function buildScenes(slug, only = []) {
   const BASE = `/assets/${slug}/`;
   const framed = (id) => { const r = aspect[id] || 1, W = 1600, H = 880; const w = Math.round(Math.min(W, H * r)), h = Math.round(w / r);
     return `<div style="position:absolute;left:${(1920 - w) / 2}px;top:${(1080 - h) / 2 - 6}px;width:${w}px;height:${h}px;outline:2px solid ${hexA(C.text, .7)};outline-offset:10px;box-shadow:0 30px 80px rgba(0,0,0,.8);background:url(${BASE}${media[id]}) center/contain no-repeat #111"></div>`; };
-  const stats = { real: 0, ai: 0, g: 0, stock: 0, clips: 0, warn: [], used: new Set(), uses: {} };
+  const stats = { real: 0, ai: 0, g: 0, stock: 0, clips: 0, moods: 0, warn: [], used: new Set(), uses: {} };
   let camI = 0, cardNo = 0;
   const clamp01 = (v) => Math.max(0, Math.min(1, +v || 0));
 
@@ -142,6 +143,7 @@ export function buildScenes(slug, only = []) {
       }
       shots.push({ d, ...s });
     });
+    if (!sleep) stats.moods += moodShots(shots, beats);
     if (chapters[n] && !sleep) {
       // the scene's own first graphic comes after the chapter card, never behind it
       const f = shots[0], own = f.items.filter((it) => /NW\.(dateline|num|timeline|quote|bars|versus|checklist|ladder|meter|counter|title|card|stamp)\(/.test(it.js));
@@ -206,7 +208,7 @@ ${shots.map(shotJs).join(",\n")}
   const all = stats.real + stats.ai + stats.g + stats.stock || 1;
   const realPct = Math.round((100 * stats.real) / all), aiPct = Math.round((100 * stats.ai) / all), stockPct = Math.round((100 * stats.stock) / all), gPct = 100 - realPct - aiPct - stockPct;
   const shotsN = keys.reduce((a, n) => a + (edit.scenes[n] || []).length, 0), mins = (keys.reduce((a, n) => a + plan[n].sceneSeconds, 0) / 60).toFixed(1);
-  const summary = `${shotsN} shots · ${mins} min · real ${realPct}% · AI ${aiPct}% · graphics ${gPct}%${stockPct ? ` · stock ${stockPct}%` : ""}${stats.clips ? ` · ${stats.clips} video clips` : ""} (real ≥ ${S.realMin}% required)`;
+  const summary = `${shotsN} shots · ${mins} min · real ${realPct}% · AI ${aiPct}% · graphics ${gPct}%${stockPct ? ` · stock ${stockPct}%` : ""}${stats.clips ? ` · ${stats.clips} video clips` : ""}${stats.moods ? ` · ${stats.moods} mood shots` : ""} (real ≥ ${S.realMin}% required)`;
   writeFileSync(path.join(proj, "work/build-scenes.txt"), [summary, ...lines, ...stats.warn.map((w) => "⚠ " + w)].join("\n") + "\n");
   return { summary, lines, warn: [...new Set(stats.warn)], realPct, aiPct, used: [...stats.used], clips: stats.clips, realMin: S.realMin };
 }

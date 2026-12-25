@@ -3,7 +3,15 @@
 import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, writeFileSync, statSync } from "node:fs";
 import path from "node:path";
-import { ROOT, chOf, dirOf, readJson, profileOf, curl } from "../lib.mjs";
+import { ROOT, chOf, spec, dirOf, readJson, profileOf, curl } from "../lib.mjs";
+import { moodSound } from "./moods-core.mjs";
+// the music + the sound effects of the story's moods (work/fx-bed.mp3, picked up by scripts/mix-explainer.mjs); a fault in the effects never stops a video
+export function musicBed(slug) {
+  const bed = plainBed(slug), proj = dirOf(slug), outline = readJson(path.join(proj, "research/outline.json"), {});
+  try { const r = moodSound({ proj, plan: readJson(path.join(proj, "vo/plan.json")), edit: readJson(path.join(proj, "edit.json"), {}), chapters: outline.chapters || {}, bed, sleep: spec(slug).e.id === "E7", cartoon: spec(slug).e.id === "E3" }); if (r) console.log(`sound: ${r.cues} effects, ${r.music} music moves`); }
+  catch (e) { console.log("· sound effects skipped: " + String(e.message).slice(0, 200)); }
+  return bed;
+}
 export const musicSet = (ch) => readJson(path.join(ROOT, "channels", ch, "music.json"), { tracks: [] }).tracks;
 export const musicDir = (ch) => path.join(ROOT, "music", ch);
 export const tracksOf = (ch) => musicSet(ch).map((t) => t.slug);
@@ -15,7 +23,7 @@ export function fetchTracks(ch) {
     writeFileSync(f, curl("https://incompetech.com/music/royalty-free/mp3-royaltyfree/" + encodeURIComponent(t.file), { binary: true, tries: 4, timeout: 300 }));
   }
 }
-export function musicBed(slug) {
+function plainBed(slug) {
   const ch = chOf(slug), proj = dirOf(slug), plan = readJson(path.join(proj, "vo/plan.json")), edit = readJson(path.join(proj, "edit.json"), {});
   const outline = readJson(path.join(proj, "research/outline.json"), {}), set = tracksOf(ch), dir = musicDir(ch);
   if (set.length) fetchTracks(ch);
