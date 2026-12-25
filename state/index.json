@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:32:06.241Z",
+ "updated": "2026-12-25T20:34:02.206Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1444,13 +1444,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T20:30:10.705Z",
+   "since": "2026-12-25T20:33:56.898Z",
    "stage": "renders",
    "stageStatus": "failed",
    "who": "auto",
-   "error": "node scripts/kaggle.mjs images secretos-de-familia/secretos-de-familia--the-will-that-left-the-house-to-the-maid failed: file:///C:/Users/USER/Downloads/AI%20Video/scripts/lib.mjs:113\r\n      code === 0 ? resolve() : reject(new Error(`${path.basename(cmd)} exited with code ${code}\\n${err.slice(-3000)",
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "El testamento que le dejó la casa a la empleada",
-   "updated": "2026-12-25T20:30:10.705Z",
+   "updated": "2026-12-25T20:33:56.898Z",
    "preview": null,
    "final": null
   },
