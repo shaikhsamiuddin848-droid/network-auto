@@ -1,0 +1,63 @@
+{
+ "slug": "under-ground--kaymakl",
+ "channel": "under-ground",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T23:16:17.169Z",
+   "at": "2026-12-25T23:18:21.741Z",
+   "result": {
+    "sources": 6,
+    "facts": false
+   },
+   "seconds": 123
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T23:18:21.742Z",
+   "at": "2026-12-25T23:18:22.896Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-25T23:18:22.897Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-25T23:18:22.897Z"
+}

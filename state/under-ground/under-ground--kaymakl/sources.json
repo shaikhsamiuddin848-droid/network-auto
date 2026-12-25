@@ -1,0 +1,46 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Kaymaklı Monastery",
+  "url": "https://en.wikipedia.org/wiki/Kaymakl%C4%B1_Monastery",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Kaymakli underground city",
+  "url": "https://en.wikipedia.org/wiki/Kaymakli_underground_city",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "Kaymaklı Manastırı by Dick Osseman",
+  "url": "https://pbase.com/dosseman/kaymakli",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "GeoHack - Kaymaklı Monastery",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=Kaymakl%C4%B1_Monastery&params=40.981944_N_39.744833_E_",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Cappadocia",
+  "url": "http://www.great-adventures.com/destinations/turkey/cappadocia.html",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "GeoHack - Kaymakli underground city",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=Kaymakli_underground_city&params=38_27_56_N_34_45_02_E_region:TR_type:city_source:dewiki",
+  "file": "web-6.md"
+ }
+]
