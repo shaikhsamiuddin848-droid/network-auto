@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:34:02.206Z",
+ "updated": "2026-12-25T20:34:03.570Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1147,13 +1147,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T20:20:42.841Z",
+   "since": "2026-12-25T20:33:53.790Z",
    "stage": "renders",
    "stageStatus": "failed",
    "who": "auto",
-   "error": "node scripts/kaggle.mjs images studio-ink/studio-ink--how-an-anime-production-committee-works failed: file:///C:/Users/USER/Downloads/AI%20Video/scripts/lib.mjs:113\r\n      code === 0 ? resolve() : reject(new Error(`${path.basename(cmd)} exited with code ${code}\\n${err.slice(-3000)}`)),\r\n            ",
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Why Anime Studios Rarely Profit From Their Own Hits",
-   "updated": "2026-12-25T20:20:42.841Z",
+   "updated": "2026-12-25T20:33:53.790Z",
    "preview": null,
    "final": null
   },
