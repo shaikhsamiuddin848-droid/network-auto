@@ -1,0 +1,368 @@
+You are the picture editor for the faceless YouTube channel BUILT BIG (English, engine E4 Cinematic). Video: "How the Burj Khalifa Was Built, From 0 to 100 Percent".
+I am attaching 7 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "PROGRESS REPORT": % complete bar; satellite before/after
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): meter (% COMPLETE), scan (SATELLITE BEFORE / AFTER).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 25% of the running time must be REAL material (cNNN). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 3–4 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:counter, g:meter, g:bars, g:ladder, g:checklist, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: rynostheme, airshipserenity, voltaic, airprelude.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Burj Khalifa Night View 01.jpg | Burj Khalifa is the tallest building in the world. | 2017-11-07 | scene 1
+c002 | real | Dubai Marina - Sheikh-Zayed-Road - ا مرسى دبي - شارع الشيخ زايد - panoramio.jpg | Aerial view looking south along the Sheikh Zayed Road with the Dubai Metro Red Line to the left near Dubai Marina, Dubai | Taken on 2 | scene 2
+c003 | real | Burjdubaifeb2107.jpg | 21 March 2007. | 21 March 2 | scene 3
+c004 | real | Comparisonfinal001fx7.png | Comparison of Burj Dubai floorplans with other supertall skyscrapers. | 2007/2010 | scene 4
+c005 | real | Hymenocallis sp. flower 2.jpg | Hymenocallis sp. flower | 2007-05-21 | scene 4
+c006 | real | Burj Khalifa Lake from above (15881343984).jpg | Burj Khalifa Lake from above | 2015-01-31 | scene 4
+c007 | real | John Hancock Center Observatory, Chicago, Illinois (11004228245).jpg | The John Hancock Center, at 875 North Michigan Avenue in the Streeterville area of Chicago, Illinois, United States, is  | 2013-11-22 | scene 5
+c008 | real | Putzmeister concrete pump.JPEG | A Putzmeister concrete pump in Germany in 1985. A view of the Berlin Airlift Memorial under construction in Frankfurt Ma | 1985-04-01 | scene 6
+c009 | real | Taipei Taiwan Taipei-101-Tower-01.jpg | Taipei, Taiwan: Taipei 101 tower at sunset | Taken on 2 | scene 8
+c010 | real | CN Tower, Toronto, Canada (Unsplash DJ kOgH5u0o).jpg | CN Tower, Toronto, Canada. | Taken on 2 | scene 8
+c011 | real | Burj Dubai Tower 04-Jan-2008.jpg | Burj Dubai Tower taken from airplane 04-Jan-2008 | 2008-01-04 | scene 9
+c012 | real | Sears Tower, Wacker Drive and Jackson Boulevard, Chicago, IL.jpg | Built in 1970-1974, this Modern International-style skyscraper was designed by Skidmore, Owings and Merrill and Fazlur R | 2024-06-14 | scene 10
+c013 | real | Dubai constr workers.jpg |  | scene 12
+c014 | real | PIIGS Mk 4 map.png | I modified a copy of the map 'File:Commonwealth games 1998 medal winners.PNG' by Commons user Roke. It replaces my map ' | 4 June 201 | scene 12
+c015 | real | A cat with peaceful sleep.jpg | A Little Sleepy Cat 😻 catslover #sleepycat #dubai | 2023-05-04 | scene 12
+c016 | real | View from Burj Khalifa 148th floor Observation Deck, Dubai.jpg | View from Burj Khalifa 148th floor Observation Deck, Dubai | 2018-06-01 | scene 13
+c017 | real | Downtown Dubai - Dubai - United Arab Emirates - panoramio (22).jpg | Downtown Dubai - Dubai - United Arab Emirates | Taken on 1 | scene 13
+c018 | real | Jeddah Tower, Saudi Arabia (2025-07-16-19-47-42 UMBRA-10).tiff | Jeddah Tower, Saudi Arabia (2025-07-16-19-47-42_UMBRA-10) | Taken on 1 | scene 14
+c019 | real | BurjDubaidawn.JPG | A small comparison of the Burj Khalifa (far right) and other buildings at dusk. | 2008-06-28 | scene 15
+c020 | real | Burj Khalifa from the sea, Dubai.jpg | View of the Burj Khalifa from a ferry at sea, Dubai, UAE. | 2019-11-15 | scene 15
+c021 | real | Burj Khalifa Night View 03.jpg | Burj Khalifa is the tallest building in the world. | 2017-11-08 | scene 1
+c022 | real | Burj Dubai as of Dec 2005 (91870260).jpg | Burj Dubai as of Dec 2005 | 2005-12-30 | scene 2
+c023 | real | Trump Tower (4754715904).jpg | Known locally as the Trump Tower, the Trump International Hotel and Tower is a skyscraper condo-hotel in downtown Chicag | 2010-06-20 | scene 4
+c024 | real | Hymenocallis littoralis Flower.jpg | Hymenocallis littoralis | 2024-09-18 | scene 4
+c025 | real | View of Dubai from above.jpg | The clouds above Dubai at approximately 2,500 feet. Photo taken by William Lautman. | 2021-03-20 | scene 4
+c026 | real | John Hancock Center, Chicago, Illinois (11004226575) (closeup1).jpg | The John Hancock Center, at 875 North Michigan Avenue in the Streeterville area of Chicago, Illinois, United States, is  | 2013-11-22 | scene 5
+c027 | real | Sunset of Dubai Terrace.jpg | This image was taken in Dubai! | Taken on 2 | scene 5
+c028 | real | Putzmeister M43 Concrete Pump Truck 03.jpg | Putzmeister M43 | 2022-03-09 | scene 6
+c029 | real | 1 taipei sunrise panorama dxr edit pangen 141215 1.jpg | Taipei sunrise panorama. This image was stiched in Hugin using panini general projection. | 2014-12-15 | scene 8
+c030 | real | Toronto - ON - CN Tower bei Nacht2.jpg | Illuminated CN Tower in Toronto at night. | 2009-05-07 | scene 8
+c031 | real | KVLY-TV Mast Tower Tight.jpg | KVLY-TV Mast Tower from ground | 2009-02-28 | scene 9
+c032 | real | Basement Konstantynow Radio Mast17092015.JPG | Basement of former Konstantynow Radio Mast Camera location52° 21′ 54.9″ N, 19° 48′ 09.09″ E View this and other nearby i | 2015-09-17 | scene 9
+c033 | real | Burj Dubai (2890378382).jpg | - Camera phone upload powered by &lt;a href="http://www.shozu.com/?utm_source=upload&amp;utm_medium=graphic&amp;utm_camp | 2008-09-26 | scene 9
+c034 | real | Sears Tower, Wacker Drive and Jackson Boulevard, Chicago, IL - 54189881174.jpg | Built in 1970-1974, this Modern International-style skyscraper was designed by Skidmore, Owings and Merrill and Fazlur R | 2024-06-14 | scene 10
+c035 | real | Entrance to the Burj Al Arab.jpg | Entrance to the Burj Al Arab with a security checkpoint in Dubai, United Arab Emirates. Vehicles reach the Burj Al Arab  | 2009-09-23 | scene 10
+c036 | real | An illustration on how to board the bus in Doha.jpg | An illustration for workers on how to board the bus at the construction site of Dubai Towers on the Doha Corniche in 201 | 2014-04-09 | scene 12
+c037 | real | Al-Rashed Labour Camp (9123735515).jpg | 2nd Industrial City, Dammam, Saudi Arabia | 2013-06-23 | scene 12
+c038 | real | View from Burj Khalifa 148th floor Observation Deck, Dubai, United Arab Emirates | View from Burj Khalifa 148th floor Observation Deck, Dubai, United Arab Emirates | 2018-06-01 | scene 13
+c039 | real | Dubai from the air EY.jpg | A view of downtown Dubai from an Emirates Airline flight | Taken on 1 | scene 13
+c040 | real | Jeddah Tower in May 2025 after construction resumes.jpg | Jeddah Tower in sight, after construction resumes | 2025-05-06 | scene 14
+c041 | real | Jeddah Tower, Saudi Arabia (2025-11-12-08-17-02 UMBRA-09).tiff | Jeddah Tower, Saudi Arabia (2025-11-12-08-17-02_UMBRA-09) | Taken on 1 | scene 14
+c042 | real | KT Building Progress 07-Jun-2015 02.jpg | The Kingdom Tower being built in northern Jeddah, Saudi Arabia. Building progress as of 07-Jun-2015 (23 Floors). Picture | 2015-06-07 | scene 14
+c043 | real | Burj Khalifa from a ferry, Dubai.jpg | View of the Burj Khalifa from a ferry at sea, Dubai, UAE. | 2019-11-15 | scene 15
+c044 | real | Burj Khalifa Night View 04.jpg | Burj Khalifa is the tallest building in the world. | 2017-11-08 | scene 1
+c045 | real | Trump International Hotel and Tower, Chicago, Illinois (11004331734).jpg | The Trump International Hotel and Tower, also known as Trump Tower Chicago and Trump Tower, is a skyscraper condo-hotel  | 2013-11-22 | scene 4
+c046 | real | Hymenocallis flowers.jpg | Hymenocallis flowers in puducherry | 2019-08-30 | scene 4
+c047 | real | ISS-59 World Islands, Palm Jumeirah and Palm Jebel Ali, Dubai.jpg | The artificial islands off the coast of Dubai in the United Arab Emirates are known as (from left) The World Islands, Pa | Taken on 2 | scene 4
+c048 | real | Todd, John Hancock Center Observatory, Chicago, Illinois (11004284065).jpg | The John Hancock Center, at 875 North Michigan Avenue in the Streeterville area of Chicago, Illinois, United States, is  | 2013-11-22 | scene 5
+c049 | real | SkyTerrace, CN Tower, Toronto, Ontario (21814005076).jpg | The CN Tower (French: Tour CN) is a 553.33 m-high (1,815.4 ft) concrete communications and observation tower in downtown | Taken on 2 | scene 5
+c050 | real | Putzmeister M43 Concrete Pump Truck 02.jpg | Putzmeister M43 | 2022-03-09 | scene 6
+c051 | real | Burj Dubai (1292322393).jpg | Under construction | 2007-08-24 | scene 7
+c052 | real | Taipei 101 2009 amk.jpg | Taipei 101 as seen from Sun Yat-sen Memorial Hall in Taipei, Taiwan. | Taken on 2 | scene 8
+c053 | real | Toronto - ON - Schaft des CN Tower.jpg | Tyndall effect at CN Tower, Toronto | Taken on 8 | scene 8
+c054 | real | KVLY-TV mast.jpg | Full view of the KVLY-TV mast | 2018-05-06 | scene 9
+c055 | real | Guy Anchor Konstantynow Radio Mast17092015.JPG | Concrete block used for fixing a guy wire of former Konstantynow Radio Mast Camera location52° 22′ 07.82″ N, 19° 48′ 09. | 2015-09-17 | scene 9
+c056 | real | Sears Tower, Wacker Drive and Jackson Boulevard, Chicago, IL - 54189600986.jpg | Built in 1970-1974, this Modern International-style skyscraper was designed by Skidmore, Owings and Merrill and Fazlur R | 2024-06-14 | scene 10
+c057 | real | Migrant Worker.jpg | Migrant workers working on a building in Bur Dubai, UAE. | 2023-05-21 | scene 12
+c058 | real | Toronto - ON - Toronto Harbourfront7.jpg | The CN Tower and the Toronto Harbour viewed from the Toronto City Centre Airport. | 2008-09-10 | scene 8
+c059 | real | At The Top Burj Khalifa Dubai (157940823).jpeg | 500px provided description: View from the observation deck at the top of Burj Khalifa, Dubai, UAE [#people ,#Dubai ,#UAE | 19 Decembe | scene 13
+c060 | real | Jeddah Tower, Saudi Arabia (2025-06-17-20-15-46 UMBRA-09).tiff | Jeddah Tower, Saudi Arabia (2025-06-17-20-15-46_UMBRA-09) | Taken on 1 | scene 14
+c061 | real | Dubai skyline 2015 (crop).jpg | Skyline of Downtown Dubai with Burj Khalifa from a Helicopter (crop of File:Dubai skyline 2015.jpg) | 2015-05-27 | scene 15
+c062 | real | Burj Khalifa Night View 02.jpg | Burj Khalifa is the tallest building in the world. | 2017-11-08 | scene 1
+c063 | real | Lascar International Commerce Centre under construction (4563684473).jpg | International Commerce Centre is a 118 story, 484 m (1,587.9 ft.) skyscraper under construction in West Kowloon, Hong Ko | 2010-04-29 | scene 2
+c064 | real | Trump International Hotel and Tower Along Chicago River, Chicago, Illinois (9179 | The Trump International Hotel and Tower, also known as Trump Tower Chicago and Trump Tower, is a skyscraper condo-hotel  | 2013-06-27 | scene 4
+c065 | real | Hymenocallis flowers-02.jpg | Hymenocallis flowers of puducherry | 2019-08-30 | scene 4
+c066 | real | DUBAI 2012 BLICK VOM BURJ KHALIFA - VIEW FROM BURJ KHALIFA - 828 Meter - panoram | DUBAI 2012 BLICK VOM BURJ KHALIFA - VIEW FROM BURJ KHALIFA - 828 Meter | 25 January | scene 4
+c067 | real | SkyTerrace, CN Tower, Toronto, Ontario (21653427709).jpg | The CN Tower (French: Tour CN) is a 553.33 m-high (1,815.4 ft) concrete communications and observation tower in downtown | Taken on 2 | scene 5
+c068 | real | Putzmeister M43 Concrete Pump Truck 01.jpg | Putzmeister M43 | 2022-03-09 | scene 6
+c069 | real | Camels-burj-dubai-2 (428481848).jpg | Burj Dubai (the tallest building in the world) under construction in Dubai, with camels racing at the Nad Al Sheba track | 2007-03-20 | scene 7
+c070 | real | KVLY-TV Mast Tower Wide.jpg | KVLY-TV mast | 2009-02-28 | scene 9
+c071 | real | Helix Building Konstantynow Radio Mast17092015.JPG | Helix building of former Konstantynow Radio Mast, situated close to it Camera location52° 21′ 54.96″ N, 19° 48′ 09.41″ E | 2015-09-17 | scene 9
+c072 | real | Sears Tower, Wacker Drive and Jackson Boulevard, Chicago, IL - 54188693267.jpg | Built in 1970-1974, this Modern International-style skyscraper was designed by Skidmore, Owings and Merrill and Fazlur R | 2023-11-14 | scene 10
+c073 | real | A beach in Dubai.jpg | View of a beach in the Dubai Marina area, Dubai, United Arab Emirates. | 2009-09-21 | scene 10
+c074 | real | Burj Khalifa 148-Dubai,UAE-Andres Larin.jpg | Observation Deck | 2023-03-02 | scene 13
+c075 | real | Jeddah Tower, Saudi Arabia (2025-09-10-19-50-40 UMBRA-09).tiff | Jeddah Tower, Saudi Arabia (2025-09-10-19-50-40_UMBRA-09) | Taken on 1 | scene 14
+c076 | real | KT Building Progress 10-JAN-2015 02.png | The Kingdom Tower being built in northern Jeddah, Saudi Arabia. Building progress as of 10-JAN-2015 (12 Floors) Picture  | 2015-01-10 | scene 14
+c077 | real | Skyline of Dubai.png | This illustation is part of the Images from UAE in Lens Competition | 2024-01-05 | scene 15
+c078 | real | Burj Khalifa and surrounding buildings during sunset.jpg | Burj Khalifa during a sunset. Idk just found this cool | 2023-08-27 | scene 1
+c079 | real | Lascar Star Ferry and west Kowloon. The International Commerce Centre under cons | International Commerce Centre is a 118 story, 484 m (1,587.9 ft.) skyscraper under construction in West Kowloon, Hong Ko | 2008-11-23 | scene 2
+c080 | real | Trump International Hotel and Tower, Chicago, Illinois (42675300414).jpg | The Trump International Hotel and Tower, also known as Trump Tower Chicago and Trump Tower, is a skyscraper condo-hotel  | 2018-07-13 | scene 4
+c081 | real | Hymenocallis tridentata - Patrick Jackson - 34258342.jpeg | Hymenocallis tridentata in flower in [[:en:Florida|Florida]] | 2019-03-29 | scene 4
+c082 | real | View from Burj Khalifa - panoramio.jpg | View from Burj Khalifa | Taken on 2 | scene 4
+c083 | real | Ken, John Hancock Center Observatory, Chicago, Illinois (11004314335).jpg | The John Hancock Center, at 875 North Michigan Avenue in the Streeterville area of Chicago, Illinois, United States, is  | 2013-11-22 | scene 5
+c084 | real | SkyTerrace, CN Tower, Toronto, Ontario (21219230703).jpg | The CN Tower (French: Tour CN) is a 553.33 m-high (1,815.4 ft) concrete communications and observation tower in downtown | Taken on 2 | scene 5
+c085 | real | Czechowice-Dziedzice Putzmeister pump.jpg | maszyna firmy Putzmeister przy torowisku w Czechowicach-Dziedzicach, najpewniej przy linii kolejowej nr 93 | 2020-05-19 | scene 6
+c086 | real | Burj-dubai (428447945).jpg | Burj Dubai, the world's tallest building, under construction. | 2007-03-20 | scene 7
+c087 | real | 122 - Toronto - Septembre 2009.jpg | Panorama of Toronto. | Taken on 1 | scene 8
+c088 | real | Base of KVLY-TV mast.jpg | Looking up at the KVLY-TV mast from its base | 2018-05-06 | scene 9
+c089 | real | RCN Konstantynow Directional Radio Tower17092015.JPG | Radio relay tower of RCN Konstantynow Camera location52° 22′ 15.01″ N, 19° 48′ 20.92″ E View this and other nearby image | 2015-09-17 | scene 9
+c090 | real | Atrium, Sears Tower, Wacker Drive and Jackson Boulevard, Chicago, IL - 541898654 | Built in 1970-1974, this Modern International-style skyscraper was designed by Skidmore, Owings and Merrill and Fazlur R | 2024-09-24 | scene 10
+c091 | real | Dubai Marina and skyline from Le Royal Méridien Beach Resort and Spa at night.jp | Nightime view towards the Burj Al Arab from a tower room of Le Royal Méridien Beach Resort and Spa, Dubai Marina, Dubai, | 2009-09-21 | scene 10
+c092 | real | At The Top Burj Khalifa 140515-2195-jikatu (14194915602).jpg | The tower was designed by Skidmore, Owings and Merrill, who also designed the Willis Tower (formerly the Sears Tower) in | Taken on 1 | scene 13
+c093 | real | Jeddah Tower August 2019 S.Nitzold.jpg | Bei meinem Besuch in Jeddah am 16.08.2019 aufgenommen | 2019-08-16 | scene 14
+c094 | real | Jeddah Tower, Saudi Arabia (2025-03-23-18-12-32 UMBRA-05).tiff | Jeddah Tower, Saudi Arabia (2025-03-23-18-12-32_UMBRA-05) | Taken on 2 | scene 14
+c095 | real | KT Building Progress 10-JAN-2015 03.png | The Kingdom Tower being built in northern Jeddah, Saudi Arabia. Building progress as of 10-JAN-2015 (12 Floors) Picture  | 2015-01-10 | scene 14
+c096 | real | Dubai skyline 2010 (censored Burj Khalifa).jpg | The skyline of Dubai as of December 2010. Burj Khalifa is censored due to the freedom of panorama in the United Arab Emi | 2010-12-30 | scene 15
+c097 | real | Burj Khalifa lake (8718465860).jpg | Burj Khalifa lake | 2013-05-07 | scene 1
+c098 | real | Chicago (ILL) Near North Side, Trump International Hotel and Tower, 2009. 423 mt | &lt;a href="http://en.wikipedia.org/wiki/Trump_International_Hotel_and_Tower_(Chicago)" rel="nofollow"&gt;en.wikipedia.o | 2010-06-09 | scene 2
+c099 | real | Trump International Hotel and Tower from Willis Tower Skydeck, Chicago, Illinois | The Trump International Hotel and Tower, also known as Trump Tower Chicago and Trump Tower, is a skyscraper condo-hotel  | 2013-06-27 | scene 4
+c100 | real | View from Burj Khalifa - panoramio (4).jpg | View from Burj Khalifa | 21 August  | scene 4
+c101 | real | SkyTerrace, CN Tower, Toronto, Ontario (21814156456).jpg | The CN Tower (French: Tour CN) is a 553.33 m-high (1,815.4 ft) concrete communications and observation tower in downtown | Taken on 2 | scene 5
+c102 | real | Burj Dubai 20071204.jpg | Burj Dubai on 2007-12-04 | 2007-12-04 | scene 7
+c103 | real | Minzhao taipei 101.png | The Taipei 101 as seen from Minzhao, Da'an District, Taipei City, Taiwan. | May 21, 20 | scene 8
+c104 | real | Photo Sphere of KVLY-TV mast.jpg | 360° Photo sphere of KVLY-TV mast | 2018-05-06 | scene 9
+c105 | real | Hole Fixing Grounded Tube of Konstantynow Radio Mast7092015.JPG | Hole used for fixing the grounded centre tube of Konstantynow Radio Mast, in which the cables for power supply of the ai | 2015-09-17 | scene 9
+c106 | real | Atrium, Sears Tower, Wacker Drive and Jackson Boulevard, Chicago, IL - 541900260 | Built in 1970-1974, this Modern International-style skyscraper was designed by Skidmore, Owings and Merrill and Fazlur R | 2024-09-24 | scene 10
+c107 | real | Dubai Marina and skyline from Le Royal Méridien Beach Resort and Spa 3.jpg | View towards the Burj Al Arab from a tower room of Le Royal Méridien Beach Resort and Spa, Dubai Marina, Dubai, United A | 2009-09-21 | scene 10
+c108 | real | Jeddah Tower in its 88th floor.jpg | Jeddah Tower in its 88th floor | 2026-02-05 | scene 14
+c109 | real | Jeddah Tower, Saudi Arabia (2025-02-17-18-38-40 UMBRA-05).tiff | Jeddah Tower, Saudi Arabia (2025-02-17-18-38-40_UMBRA-05) | Taken on 1 | scene 14
+c110 | real | Dubai Skyline mit Burj Khalifa (18241030269).jpg | Dubai Skyline mit Burj Khalifa | 2015-05-27 | scene 15
+c111 | real | 99 stories of Burj Dubai (372206311).jpg | 99 stories of Burj Dubai | 2007-01-06 | scene 1
+c112 | real | Burj Dubai 2008-11-29-3.jpg | 2008-11-29 | 2008-11-29 | scene 1
+c113 | real | Chicago (ILL) Willis Tower ( Ex. SEARS Tower ) 1974, N-E side " the loop " (4800 | &lt;a href="http://www.trumpchicago.com/" rel="nofollow"&gt;www.trumpchicago.com/&lt;/a&gt; Le Trump International Hotel | 2010-06-09 | scene 2
+c114 | real | North view from Burj Khalifa - panoramio.jpg | North view from Burj Khalifa | Taken on 1 | scene 4
+c115 | real | Todd, John Hancock Center Observatory, Chicago, Illinois (11004472574).jpg | The John Hancock Center, at 875 North Michigan Avenue in the Streeterville area of Chicago, Illinois, United States, is  | 2013-11-22 | scene 5
+c116 | real | SkyTerrace, CN Tower, Toronto, Ontario (21652278898).jpg | The CN Tower (French: Tour CN) is a 553.33 m-high (1,815.4 ft) concrete communications and observation tower in downtown | Taken on 2 | scene 5
+c117 | real | Burj Dubai at sunset (1292322427).jpg | Burj Dubai at sunset | 2007-08-24 | scene 7
+c118 | real | CN Tower from Puente de Luz, Toronto, Ontario, 2025-08-25 01.jpg | CN Tower from Puente de Luz, Toronto, Ontario, 2025-08-25; assembled from 55 images | 2025-08-25 | scene 8
+c119 | real | RCN Konstantynow Radio Relay Tower 17092015 1.JPG | Radio relay tower of RCN Konstantynow Camera location52° 22′ 16.59″ N, 19° 48′ 35.52″ E View this and other nearby image | 2015-09-17 | scene 9
+c120 | real | Atrium, Sears Tower, Wacker Drive and Jackson Boulevard, Chicago, IL - 541898649 | Built in 1970-1974, this Modern International-style skyscraper was designed by Skidmore, Owings and Merrill and Fazlur R | 2024-09-24 | scene 10
+c121 | real | Dubai Marina and skyline from Le Royal Méridien Beach Resort and Spa.jpg | View towards the Dubai Marina from a tower room of Le Royal Méridien Beach Resort and Spa, Dubai, United Arab Emirates. | 2009-09-21 | scene 10
+c122 | real | At The Top Burj Khalifa 140515-2201-jikatu (14197443875).jpg | The tower was designed by Skidmore, Owings and Merrill, who also designed the Willis Tower (formerly the Sears Tower) in | Taken on 1 | scene 13
+c123 | real | Jeddah Tower in its 100th floor on 4th of May, 2026.jpg | Jeddah Tower viewed from a distance | 2026-05-04 | scene 14
+c124 | real | Jeddah Tower, Saudi Arabia (2025-08-25-20-01-59 UMBRA-08).tiff | Jeddah Tower, Saudi Arabia (2025-08-25-20-01-59_UMBRA-08) | Taken on 2 | scene 14
+c125 | real | Dubai Skyline mit Burj Khalifa (cropped).jpg | Skyline of Downtown Dubai with Burj Khalifa from a Helicopter (crop of File:Dubai skyline 2015.jpg) | 2015-05-27 | scene 15
+c126 | real | Burj (1061734369).jpg | Burj Dubai, the world's tallest building, at night. Still under construction. | 2007-08-08 | scene 1
+c127 | real | Chicago (ILL) Willis Tower ( Ex. SEARS Tower ) 1974, N-E side " the loop " + not | John Hancock Center gratte-ciel situé au 875 N. Michigan Ave. Il atteint 344 mètres de hauteur (100 étages) et fut dessi | 2010-06-09 | scene 2
+c128 | real | Chicago (ILL) downtown, S.Wasbash Ave. " Trump hotel & tower " 2009 (4826613454) | &lt;a href="https://www.youtube.com/watch?v=ppZRpD36ocg&amp;hd=1" rel="nofollow"&gt;www.youtube.com/watch?v=ppZRpD36ocg& | 2010-06-09 | scene 4
+c129 | real | Beach Spider Lily Flower.jpg | The image features a Beach Spider Lily (Hymenocallis littoralis) flower. This plant, also known as the Peruvian Daffodil | 2025-11-16 | scene 4
+c130 | real | View from Burj Khalifa - panoramio (1).jpg | View from Burj Khalifa | Taken on 2 | scene 4
+c131 | real | John Hancock Center, Chicago, Illinois (11004387754).jpg | The John Hancock Center, at 875 North Michigan Avenue in the Streeterville area of Chicago, Illinois, United States, is  | 2013-11-22 | scene 5
+c132 | real | SkyTerrace, CN Tower, Toronto, Ontario (21652421598).jpg | The CN Tower (French: Tour CN) is a 553.33 m-high (1,815.4 ft) concrete communications and observation tower in downtown | Taken on 2 | scene 5
+c133 | real | Burj-dubai-2 (428447954).jpg | Burj Dubai, the world's tallest building, under construction. | 2007-03-20 | scene 7
+c134 | real | Sunset Toronto Skyline Panorama Crop from Snake Island.jpg | Picture of the Toronto skyline at sunset taken from the Snake Islands of the Toronto Islands. This is a crop of a larger | 2018-11-24 | scene 8
+c135 | real | Podium, Sears Tower, Wacker Drive and Jackson Boulevard, Chicago, IL - 541898808 | Built in 1970-1974, this Modern International-style skyscraper was designed by Skidmore, Owings and Merrill and Fazlur R | 2024-08-10 | scene 10
+c136 | real | Dubai Marina and Skyline from Le Royal Méridien Beach Resort and Spa.jpg | View towards the Dubai Marina from a tower room of Le Royal Méridien Beach Resort and Spa, Dubai, United Arab Emirates. | 2009-09-21 | scene 10
+c137 | real | At The Top Burj Khalifa 140515-2203-jikatu (14217591903).jpg | The tower was designed by Skidmore, Owings and Merrill, who also designed the Willis Tower (formerly the Sears Tower) in | Taken on 1 | scene 13
+c138 | real | Jeddah Tower, Saudi Arabia (2025-06-10-08-33-52 UMBRA-09).tiff | Jeddah Tower, Saudi Arabia (2025-06-10-08-33-52_UMBRA-09) | Taken on 1 | scene 14
+c139 | real | Dubai Skyline and Burj Khalifa - 25072008.jpg | Dubai skyline in fog. | 2008-07-25 | scene 15
+c140 | real | Dubai skyline unsplash.jpg | ​迪拜夜晚天际线 | 2016-04-30 | scene 1
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 38.4s)
+  0.48  You are standing beside a steel pipe in Dubai in the spring of two thousand eight.
+  5.54  Put your hand near it.
+  7.22  Inside, wet concrete is being shoved straight up the side of a tower.
+  11.84  The pump is on the ground.
+  13.54  The other end of the pipe is on the one hundred fifty sixth floor,
+  17.15  almost two thousand feet, or six hundred six meters, above you.
+  21.79  No one has ever pushed concrete that high on a building,
+  25.02  and the tower above your head is still not finished.
+  28.27  Nobody outside the project has been told how tall it will be.
+  31.94  Right now, the progress bar for
+  33.90  the tallest structure on Earth stands at roughly three quarters.
+SCENE 02 (chapter card: GROUND ZERO PERCENT) (length 40.9s)
+  0.58  Go back to zero.
+  2.12  In January two thousand four, this is flat desert near a highway interchange.
+  7.29  From above, there is almost nothing to see.
+  10.22  The plan is to turn it into a new downtown, with thirty thousand homes,
+  14.89  nine hotels, a mall, a lake, and one tower in the middle, to make the world look.
+  21.08  Dubais government wanted an economy that leaned less on oil and more on
+  25.51  tourism and services, and officials
+  27.76  said a building like this would bring recognition and investment after it.
+  32.35  Excavation starts that month.
+  34.54  A month later, the piling rigs arrive.
+  37.50  Progress in height, zero percent.
+SCENE 03 (length 43s)
+  0.48  The first problem is under your boots.
+  3.06  In two thousand three, engineers drilled thirty three test holes,
+  7.46  some of them four hundred sixty feet, or one hundred forty meters, deep.
+  12.19  They were looking for strong rock.
+  14.25  They found weak to very weak sandstone and siltstone,
+  17.84  all the way down.
+  19.18  So the tower cannot simply sit on hard bedrock.
+  22.35  One hundred ninety two concrete piles,
+  25.07  each about five feet wide,
+  27.07  and one hundred forty one feet long, are sunk into that soft rock.
+  31.62  The salty groundwater attacks steel,
+  34.26  so an electrical protection system goes in under the concrete to fight corrosion.
+  38.97  All of it has to carry about half a million tons.
+SCENE 04 (chapter card: THE SHAPE) (length 44.4s)
+  0.58  Now look down on the site from the air.
+  3.12  Where there was blank sand, there is a shape like a Y.
+  6.90  Three wings, one center.
+  9.25  The builders compare it to a desert flower with open petals,
+  13.05  but the shape is also doing a job.
+  15.38  The central core holds the elevators.
+  17.94  Each wing leans on that core and props it up against the other two.
+  22.21  Engineers call it a buttressed core.
+  24.89  Push the tower from any side and some part of it is already braced.
+  29.53  The same shape also makes good use of the space for apartments and hotel rooms.
+  34.24  The structural engineer, Bill Baker,
+  36.97  later told the BBC that the team wasn't sure how high it could go.
+  41.45  He called it a kind of exploration.
+SCENE 05 (length 47.8s)
+  0.47  Climb higher and the main enemy changes.
+  3.54  It is no longer the weight, it is the wind.
+  6.63  When air flows around a tall building, it peels away in swirls,
+  11.17  and those swirls can make a tower shake.
+  13.85  So this tower never lets the wind settle into one rhythm.
+  17.49  As it rises, it steps back twenty seven times, in a spiral,
+  22.15  and at every step its outline is different.
+  24.88  Those setbacks are arranged to keep the swirling air from building up vibration.
+  29.51  It still moves.
+  31.19  At the very top, the finished tower sways about five feet,
+  34.95  or one and a half meters.
+  36.90  During construction,
+  38.39  the chairman of the developer said,
+  40.45  it was hit by lightning twice,
+  42.61  by strong winds, and by the shaking from an earthquake across the water in Iran.
+SCENE 06 (chapter card: NIGHT CONCRETE) (length 46.5s)
+  0.58  Then there is the heat. Summer temperatures around the Gulf can reach
+  4.91  one hundred twenty two degrees Fahrenheit, fifty degrees Celsius.
+  9.37  In that heat, concrete can set too fast,
+  12.65  and concrete that sets too fast can crack.
+  15.68  In a tower this heavy, a serious crack could put the whole project at risk.
+  20.72  So in summer, the crews stop fighting the sun.
+  23.87  They wait for it to go down.
+  25.83  Ice is added to the mix,
+  27.59  and the pouring happens at night, when the air is cooler and more humid.
+  31.98  Picture it, a desert construction site, in the dark, shoveling ice into concrete.
+  37.90  By the end,
+  39.10  this tower will use three hundred thirty thousand cubic meters of it,
+  43.26  more than eleven million cubic feet.
+SCENE 07 (length 37s)
+  0.48  The structure begins to rise in March two thousand five.
+  4.28  In June two thousand six, it reaches level fifty.
+  7.81  A new super high pressure pump was created just for this job.
+  11.60  In May two thousand seven, it lifts concrete to
+  14.29  the one hundred thirtieth floor and breaks the record set at Taipei one oh one.
+  19.11  A year later, it reaches the one hundred fifty sixth.
+  22.85  That is the pipe you were standing next to.
+  25.41  Above that level, the builders switch materials.
+  28.69  The rest of the tower is lighter steel,
+  31.16  raised by three cranes,
+  32.98  each able to lift twenty five metric tons.
+SCENE 08 (chapter card: PASSING EVERYONE) (length 39.8s)
+  0.58  Now watch the progress bar,
+  2.51  because something strange happens.
+  4.74  On July twenty first, two thousand seven, the unfinished tower passes
+  9.46  Taipei one oh one, the tallest building in the world at the time,
+  13.61  at one thousand six hundred seventy one feet.
+  16.59  Measured against its final height, it is only about sixty one percent done.
+  21.59  On September twelfth, at one thousand eight hundred twenty two feet,
+  25.75  it passes the CN tower in Toronto,
+  28.57  and becomes the tallest freestanding structure on Earth.
+  32.00  That is about sixty seven percent.
+  34.37  Everyone it was racing is already below it,
+  36.88  and a third of the climb is still ahead.
+SCENE 09 (length 37.7s)
+  0.48  In April two thousand eight, it passes a television mast in North Dakota and
+  5.39  becomes the tallest human- made structure standing.
+  8.58  About seventy-six percent
+  10.58  in September, at two thousand two hundred fifty-seven feet,
+  14.46  it goes above the height of the old record holder, a radio mast in Poland,
+  19.23  and becomes the tallest thing people have ever built.
+  22.32  Eighty-three percent and still the developer will not say where it ends.
+  26.98  In June, the company admits only that the tower is above two thousand eighty-seven
+  31.94  feet and that the final number will stay private until the building is complete.
+SCENE 10 (chapter card: ONE HUNDRED PERCENT) (length 45.4s)
+  0.49  On January seventeenth, two thousand nine, the bar reaches the end.
+  5.46  The tower tops out at two thousand seven hundred twenty two feet,
+  9.62  just under eight hundred thirty meters, a little more than half a mile.
+  13.94  The last stretch is a spire made of more than four thousand metric tons of steel.
+  19.29  Meanwhile, the skin is closing around the frame,
+  22.58  more than twenty six thousand reflective glass panels,
+  26.05  made to handle desert sun and strong wind.
+  29.05  A typical panel weighs about eight hundred pounds.
+  31.94  On October first, the exterior is declared complete,
+  35.75  and the record from the spring before,
+  38.02  concrete pumped to nearly two thousand feet,
+  40.74  is already inside the walls, where no visitor will ever see it.
+SCENE 11 (length 47.8s)
+  0.58  January fourth, two thousand ten.
+  3.10  Ten thousand fireworks,
+  4.94  about six thousand guests,
+  6.90  and a screen that finally shows the height.
+  9.78  Much of the inside is still unfinished.
+  12.23  Then the real test begins,
+  14.33  which is daily life.
+  16.01  Fifty-seven elevators.
+  17.84  The longest ride climbs one thousand six hundred fifty-four feet.
+  21.93  About two hundred fifty thousand gallons of water a day.
+  25.42  When the outside gets dirty,
+  27.29  it takes thirty-six workers three to four months to clean it.
+  31.11  And one month after opening, the tower fails a small test in public.
+  35.83  An elevator stops between floors with visitors inside for forty-five minutes.
+  41.23  Rescuers lower a ladder into the shaft.
+  44.11  The observation deck closes for two months.
+SCENE 12 (chapter card: THE COST) (length 45.3s)
+  0.74  A progress report should also count the people.
+  3.75  In the summer of two thousand eight, about
+  6.17  seven thousand five hundred skilled workers were on this site,
+  9.73  most of them migrants from South Asia.
+  12.41  Press reports in two thousand six said a
+  14.99  skilled carpenter earned four British pounds and thirty four pence a day.
+  19.36  A BBC investigation and a Human Rights Watch report described poor housing,
+  25.03  long hours, and low pay.
+  27.37  That March, about two thousand five hundred workers protested,
+  31.58  and it turned into a riot.
+  33.75  Officially, one construction death was reported.
+  37.30  Human Rights Watch says injuries
+  39.25  and deaths in the country were poorly documented,
+  42.21  so that number comes with a question mark.
+SCENE 13 (length 47.4s)
+  0.49  The name changed too.
+  2.14  During construction, this was Burj Dubai.
+  5.06  But the financial crisis hit in the middle of the job, and Dubai was deep in debt.
+  10.26  A month before the opening, neighboring Abu Dhabi gave it ten billion dollars.
+  15.29  At the ceremony, the tower was renamed after Abu Dhabi's ruler, Sheikh Khalifa.
+  20.95  Ten months later,
+  22.26  eight hundred twenty five of its nine hundred apartments were reported empty.
+  26.83  By late two thousand twelve,
+  28.67  the developers said about eighty percent were occupied.
+  31.94  And one part of the tower was never meant to be lived in.
+  35.42  About twenty nine percent of the height, most of its spire, cannot be used.
+  40.84  Without the spire,
+  42.19  the tower would be about one thousand nine hundred nineteen feet tall.
+SCENE 14 (chapter card: THE NEXT ONE) (length 48s)
+  0.47  Now open a new report.
+  2.34  On the Red Sea coast of Saudi Arabia, another three winged tower is going up.
+  7.61  The Jeddah Tower comes from the same architect, Adrian Smith,
+  11.85  and uses a refined version of the same buttressed core.
+  15.36  It is planned to reach at least three thousand two hundred eighty feet,
+  19.36  one full kilometer.
+  20.96  In two thousand eighteen,
+  22.63  about one third built, it stopped, and for years, almost nothing moved.
+  27.67  Work officially restarted in January two thousand twenty five.
+  31.74  In early December two thousand twenty six,
+  34.30  it was reported above five hundred meters, at one hundred twenty five floors.
+  38.93  That is roughly half its planned height.
+  41.45  Completion is expected in two thousand twenty eight,
+  44.37  though earlier dates for this tower have slipped before.
+SCENE 15 (length 15.6s)
+  0.48  Until then, the bar in Dubai still marks the limit.
+  4.37  Weak rock below, moving air above, and in between,
+  8.74  a half mile of concrete and steel that was poured in the dark,
+  12.96  one cold load at a time.
