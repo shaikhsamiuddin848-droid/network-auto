@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:23:52.611Z",
+ "updated": "2026-12-25T09:26:33.801Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -872,8 +872,8 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
-    "voice": "todo",
+    "approve_script": "done",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -883,13 +883,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T21:37:06.458Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
-   "error": null,
+   "since": "2026-12-25T09:26:27.572Z",
+   "stage": "voice",
+   "stageStatus": "failed",
+   "who": "auto",
+   "error": "AI33_API_KEY is missing: add it on GitHub → network-auto → Settings → Secrets and variables → Actions → New repository secret (name AI33_API_KEY), then press Retry in Network HQ (or run `node projects/network-auto/cloud.mjs pc-voice` on the PC)",
    "title": "रूपकुंड: कंकालों वाली झील में कौन लोग थे?",
-   "updated": "2026-12-22T21:37:06.459Z",
+   "updated": "2026-12-25T09:26:27.572Z",
    "preview": null,
    "final": null
   },
