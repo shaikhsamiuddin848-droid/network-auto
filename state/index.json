@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:27:25.136Z",
+ "updated": "2026-12-25T23:32:42.301Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3049,8 +3049,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3061,13 +3061,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T23:18:22.897Z",
-   "stage": "factcheck",
+   "since": "2026-12-25T23:32:05.320Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-25T23:18:22.897Z",
+   "title": "The Secret Industrial City Hidden Under Kaymaklı",
+   "updated": "2026-12-25T23:32:36.758Z",
    "preview": null,
    "final": null
   }
