@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:33:25.382Z",
+ "updated": "2026-12-25T21:36:37.591Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1326,7 +1326,7 @@
    "slug": "built-big--burj-khalifa",
    "channel": "built-big",
    "topic": "Burj Khalifa",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -1340,20 +1340,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-25T18:11:20.952Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "How the Burj Khalifa Was Built, From 0 to 100 Percent",
-   "updated": "2026-12-25T18:11:20.952Z",
+   "updated": "2026-12-25T21:36:18.962Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-built-big--burj-khalifa/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-built-big--burj-khalifa/built-big--burj-khalifa.mp4"
   },
   {
    "slug": "rahasya-files--roopkund-s-skeletons-the-dna-answer",
