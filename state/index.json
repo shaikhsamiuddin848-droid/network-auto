@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:18:26.518Z",
+ "updated": "2026-12-25T23:18:43.794Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3016,8 +3016,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3028,13 +3028,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T23:11:53.442Z",
-   "stage": "factcheck",
+   "since": "2026-12-25T23:18:30.305Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-25T23:11:53.442Z",
+   "title": "La tragedia del Chapecoense: el vuelo que se quedó sin aire",
+   "updated": "2026-12-25T23:18:37.974Z",
    "preview": null,
    "final": null
   },
