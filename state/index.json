@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:11:15.039Z",
+ "updated": "2026-12-25T10:14:05.119Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1203,7 +1203,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "running",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -1213,13 +1213,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T10:08:31.307Z",
-   "stage": "voice",
-   "stageStatus": "running",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
    "error": null,
    "title": "Martunis: Tiga Minggu Sendirian Setelah Tsunami Aceh",
-   "updated": "2026-12-25T10:08:31.307Z",
+   "updated": "2026-12-25T10:12:54.732Z",
    "preview": null,
    "final": null
   },
