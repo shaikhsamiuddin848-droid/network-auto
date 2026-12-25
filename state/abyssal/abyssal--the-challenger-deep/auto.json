@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T10:26:44.554Z",
+   "at": "2026-12-25T11:17:14.184Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-abyssal--the-challenger-deep/draft-preview.mp4",
+    "realPct": 65,
+    "aiPct": 31,
+    "warnings": 3,
+    "summary": "141 shots · 14.8 min · real 65% · AI 31% · graphics 4% (real ≥ 33% required)"
+   },
+   "seconds": 3028
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-25T11:17:14.184Z"
   },
   "delivery": {
    "status": "todo"
@@ -145,5 +157,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 141 shots · 14.8 min · real 65% · AI 31% · graphics 4% (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-25T10:09:43.084Z"
+ "updated": "2026-12-25T11:17:14.184Z"
 }

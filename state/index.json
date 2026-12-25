@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:58:14.505Z",
+ "updated": "2026-12-25T11:17:30.823Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -547,20 +547,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-25T11:17:14.184Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Challenger Deep: A Dive to the Bottom of the Ocean",
-   "updated": "2026-12-25T10:09:43.084Z",
-   "preview": null,
+   "updated": "2026-12-25T11:17:14.184Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-abyssal--the-challenger-deep/draft-preview.mp4",
    "final": null
   },
   {
