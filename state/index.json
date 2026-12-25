@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:28:15.764Z",
+ "updated": "2026-12-25T22:30:21.462Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1227,7 +1227,7 @@
    "slug": "garip-dunya--pamukkale",
    "channel": "garip-dunya",
    "topic": "Pamukkale",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -1241,20 +1241,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-25T19:07:07.970Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Pamukkale'nin Tepesindeki Cehennem Kapısı",
-   "updated": "2026-12-25T19:07:07.970Z",
+   "updated": "2026-12-25T22:29:49.048Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-garip-dunya--pamukkale/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-garip-dunya--pamukkale/garip-dunya--pamukkale.mp4"
   },
   {
    "slug": "alaat-amlaqa--neom-s-the-line",

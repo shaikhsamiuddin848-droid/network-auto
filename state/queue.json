@@ -303,8 +303,9 @@
    "slug": "garip-dunya--pamukkale",
    "channel": "garip-dunya",
    "topic": "Pamukkale",
-   "status": "active",
-   "added": "2026-12-22"
+   "status": "done",
+   "added": "2026-12-22",
+   "doneAt": "2026-12-25"
   },
   {
    "slug": "alaat-amlaqa--neom-s-the-line",
