@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:45:40.742Z",
+ "updated": "2026-12-25T08:47:00.663Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2587,8 +2587,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -2599,13 +2599,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T08:28:22.223Z",
-   "stage": "factcheck",
+   "since": "2026-12-25T08:46:54.980Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-25T08:28:22.223Z",
+   "title": "Baghdad: The Perfect Circle That Vanished",
+   "updated": "2026-12-25T08:46:54.980Z",
    "preview": null,
    "final": null
   },
