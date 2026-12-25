@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Quintinshill rail disaster",
+  "url": "https://en.wikipedia.org/wiki/Quintinshill_rail_disaster",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "1915",
+  "url": "https://en.wikipedia.org/wiki/1915",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Gretna Green",
+  "url": "https://en.wikipedia.org/wiki/Gretna_Green",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "BBC ON THIS DAY | 8",
+  "url": "http://news.bbc.co.uk/onthisday/hi/dates/stories/october/8/newsid_3075000/3075197.stm",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "'The express hit us and then I lost consciousness'",
+  "url": "https://www.theguardian.com/world/2001/may/18/transport.uk",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Quintinshill: train disaster mercy killings 'probable'",
+  "url": "https://www.bbc.co.uk/news/uk-scotland-south-scotland-32710602",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Memorial for child victims of UK's worst rail crash",
+  "url": "https://www.bbc.co.uk/news/uk-scotland-south-scotland-13919102",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Quintinshill rail disaster centenary marked by services",
+  "url": "https://www.bbc.co.uk/news/uk-scotland-south-scotland-32784764",
+  "file": "web-8.md"
+ }
+]
