@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:44:14.675Z",
+ "updated": "2026-12-25T08:45:02.181Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2521,8 +2521,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -2533,13 +2533,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T08:28:53.113Z",
-   "stage": "factcheck",
+   "since": "2026-12-25T08:44:55.725Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-25T08:28:53.113Z",
+   "title": "Why One Dutch Company Makes Every Top Chip Machine",
+   "updated": "2026-12-25T08:44:55.725Z",
    "preview": null,
    "final": null
   },
