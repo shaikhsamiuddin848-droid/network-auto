@@ -1,0 +1,39 @@
+Challenger Deep: A Dive to the Bottom of the Ocean
+
+In January 1960, two men settled onto the deepest known point of the ocean floor and reported that something was already there, looking back. This is one long descent into the Challenger Deep, past every milestone on the way down, to the question that is still open at the bottom: how deep is it really?
+
+AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below.
+
+Chapters:
+0:00 Something Was Already There
+0:55 THE SURFACE
+2:45 THE FIRST SOUNDING
+4:36 THE LONG FALL
+6:19 THE CRUSHING DARK
+8:16 THE BOTTOM
+11:25 HOW DEEP IS DEEP
+
+Sources:
+- Challenger Deep — Wikipedia: https://en.wikipedia.org/wiki/Challenger_Deep
+- Deepsea Challenger — Wikipedia: https://en.wikipedia.org/wiki/Deepsea_Challenger
+- List of people who descended to Challenger Deep — Wikipedia: https://en.wikipedia.org/wiki/List_of_people_who_descended_to_Challenger_Deep
+- Oceans' deepest depth re-measured — BBC News, 2011: https://www.bbc.co.uk/news/science-environment-15845550
+- Nereus deep sea sub 'implodes' 10km-down — BBC News, 2014: https://www.bbc.com/news/science-environment-27374326
+- Mariana Trench: Deepest-ever sub dive finds plastic bag — BBC News, 2019: https://www.bbc.co.uk/news/science-environment-48230157
+- Race to the bottom of the ocean: Cameron — BBC News, 2012: https://www.bbc.co.uk/news/science-environment-17013038
+
+Credits:
+Music: "Anamalie", "Symbiosis", "Dragon and Toast", "Penumbra" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)
+Voice: ai33.pro (ElevenLabs) "Divesh Sareen".
+Photos: 62 free-licence photos from Wikimedia Commons by 41 authors (Public domain, CC BY 4.0, CC BY-SA 4.0, CC BY 2.0, CC0, CC BY-SA 3.0); full list in the pinned comment.
+AI images: 31 stills made with FLUX, tagged on screen. No real person is AI-generated.
+
+Abyssal: Deep ocean only.
+
+#Abyssal
+
+----- tags (YouTube Studio → Tags) -----
+Challenger Deep, Mariana Trench, deepest point in the ocean, bathyscaphe Trieste, Jacques Piccard, Don Walsh, Deepsea Challenger, James Cameron dive, Victor Vescovo, Limiting Factor submersible, hadal zone, deep sea exploration, ocean documentary, HMS Challenger, Abyssal
+
+----- tick in YouTube Studio -----
+Altered or synthetic content: YES (realistic AI images)

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:00:38.982Z",
+ "updated": "2026-12-25T19:02:12.002Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -534,7 +534,7 @@
    "slug": "abyssal--the-challenger-deep",
    "channel": "abyssal",
    "topic": "The Challenger Deep",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -548,20 +548,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-25T11:17:14.184Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Challenger Deep: A Dive to the Bottom of the Ocean",
-   "updated": "2026-12-25T11:17:14.184Z",
+   "updated": "2026-12-25T19:01:47.387Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-abyssal--the-challenger-deep/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-abyssal--the-challenger-deep/abyssal--the-challenger-deep.mp4"
   },
   {
    "slug": "orbit-daily--artemis-ii-the-crewed-moon-flyby",

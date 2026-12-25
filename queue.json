@@ -141,9 +141,10 @@
    "slug": "abyssal--the-challenger-deep",
    "channel": "abyssal",
    "topic": "The Challenger Deep",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
-   "started": "2026-12-22T14:57:21.672Z"
+   "started": "2026-12-22T14:57:21.672Z",
+   "doneAt": "2026-12-25"
   },
   {
    "slug": "orbit-daily--artemis-ii-the-crewed-moon-flyby",
