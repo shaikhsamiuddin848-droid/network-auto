@@ -82,10 +82,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T17:39:56.066Z",
+   "at": "2026-12-25T18:11:20.951Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-built-big--burj-khalifa/draft-preview.mp4",
+    "realPct": 92,
+    "aiPct": 0,
+    "warnings": 42,
+    "summary": "174 shots · 10.4 min · real 92% · AI 0% · graphics 8% (real ≥ 25% required)"
+   },
+   "seconds": 1884
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-25T18:11:20.952Z"
   },
   "delivery": {
    "status": "todo"
@@ -134,5 +146,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 174 shots · 10.4 min · real 92% · AI 0% · graphics 8% (real ≥ 25% required)"
   }
  ],
- "updated": "2026-12-25T17:29:52.545Z"
+ "updated": "2026-12-25T18:11:20.952Z"
 }

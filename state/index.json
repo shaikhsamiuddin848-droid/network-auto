@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:09:52.450Z",
+ "updated": "2026-12-25T18:11:30.227Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1339,20 +1339,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-25T18:11:20.952Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "How the Burj Khalifa Was Built, From 0 to 100 Percent",
-   "updated": "2026-12-25T17:29:52.545Z",
-   "preview": null,
+   "updated": "2026-12-25T18:11:20.952Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-built-big--burj-khalifa/draft-preview.mp4",
    "final": null
   },
   {
