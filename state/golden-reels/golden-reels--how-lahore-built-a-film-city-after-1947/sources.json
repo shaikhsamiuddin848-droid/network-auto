@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Lahore",
+  "url": "https://en.wikipedia.org/wiki/Lahore",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Government College, Lahore",
+  "url": "https://en.wikipedia.org/wiki/Government_College,_Lahore",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Saadat Hasan Manto",
+  "url": "https://en.wikipedia.org/wiki/Saadat_Hasan_Manto",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Lahore's only functional Hindu temple: Persecution amidst lights",
+  "url": "https://www.dawn.com/news/1141505",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Institute of Punjabi and Cultural Studies-Oriental Learning:University of the Punjab",
+  "url": "http://pu.edu.pk/home/department/32/Department-of-Punjabi",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "MUHARRAM: WALKING THE MOURNERS’ PATH",
+  "url": "https://www.dawn.com/news/1504130",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Lei Ordinária",
+  "url": "http://mail.camara.rj.gov.br/APL/Legislativos/contlei.nsf/66ff1c35b8d68ddd032578690069dda8/22079af2dbb477688325807600636fa4?OpenDocument",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Lahore owes Hindu philanthropist Ganga Ram more than it would care to admit",
+  "url": "https://www.dawn.com/news/1403799",
+  "file": "web-8.md"
+ }
+]
