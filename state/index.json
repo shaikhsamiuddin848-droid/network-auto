@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:13:50.227Z",
+ "updated": "2026-12-25T17:13:47.245Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1238,21 +1238,21 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
-    "plan": "todo",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T17:03:43.802Z",
-   "stage": "renders",
-   "stageStatus": "failed",
-   "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "since": "2026-12-25T17:13:23.757Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
    "title": "Pamukkale'nin Tepesindeki Cehennem Kapısı",
-   "updated": "2026-12-25T17:03:43.802Z",
+   "updated": "2026-12-25T17:13:23.757Z",
    "preview": null,
    "final": null
   },

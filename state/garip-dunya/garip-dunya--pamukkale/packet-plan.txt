@@ -1,0 +1,424 @@
+You are the picture editor for the faceless YouTube channel GARIP DUNYA (Turkish, engine E1 Doc-VO). Video: "Pamukkale'nin Tepesindeki Cehennem Kapısı".
+I am attaching 7 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "COMPASS": needle swings to the next place; bearing + distance from Istanbul
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Turkish): card (İSTANBUL'DAN UZAKLIK), counter (KM).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Turkish):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: maryceleste, droneind, invariance, mandown.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Turkish that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Ruïne van het Ploutonion te Hiërapolis, RP-F-2001-7-440-12.jpg | IdentificatieTitel(s): Ruïne van het Ploutonion te HiërapolisObjecttype: foto bladzijde Objectnummer: RP-F-2001-7-440-12 | ca. 1859 - | scene 1
+c002 | real | Close up of the patterns in Pamukkale's travertine shelves.jpg | This is not an aerial view, it is a close up of the patterns in Pemukkale's travertine shelves.. Pamukkale is one the UN | 2008-11-30 | scene 1
+c003 | real | Pamukkale.jpg | Panoramic view of Pamukkale, Turkey | scene 2
+c004 | real | Istanbul Bosphorus Cruises.jpg | Istanbul Bosphorus tours, attended by millions of tourists every year, are unique in the world. The Bosphorus fascinates | 2021-08-27 | scene 2
+c005 | real | Pamukkale Travertines.jpg | Beautiful travertines of Pamukkale during winter | 2018-03-07 | scene 3
+c006 | real | Pamukkale 2 4 Commons.jpg | Travertine hot spring formations at Pamukkale, Hieropolis, Turkey | 2011-05-21 | scene 4
+c007 | real | Kırmızı Su (Red Spring), Karahayıt, Turkey, March 2024 11.jpg | The Kırmızı Su, or Red Spring, Karahayıt, Denizli Province, Turkey. | 2024-03-29 | scene 4
+c008 | real | Hierapolis ruins detail.JPG | Detail from the ruins of the ancient city of Hierapolis (Pamukkale) in Turkey. | 2013-05-08 | scene 5
+c009 | real | Hierapolis Frontinus Gate.jpg | Hierapolis Frontinus street and north gate view from inside | 2019-04-19 | scene 5
+c010 | real | Hierapolis theatre scaenae frons details 4931.jpg | One of pictures of the sculptural reliefs, displaying mythological subjects, on the scaenae frons, that one can now see  | 2011-03-17 | scene 5
+c011 | real | Hierapolis Necropolis.jpg | Necropolis in Hierapolis | 2019-04-19 | scene 6
+c012 | real | Hierapolis Archaeological Museum 10.jpg | Hierapolis Archaeological Museum, Denizli, 2026 | 2026-03-04 | scene 6
+c013 | real | Hierapolis Temple nymphaeum 5079.jpg | Built to a U-shaped plan with two wings enclosing the large basin. The lower part is built of more regularly shaped trav | 2011-03-17 | scene 7
+c014 | real | Super close up of Catochrysops strabo (Fabricius, 1793) - Forget-me-not (Female) | Super close up of Catochrysops strabo (Fabricius, 1793) - Forget-me-not (Female). This specimen belongs to sub species C | 2024-01-26 | scene 8
+c015 | real | Musée Louvre-Lens Mythra dieu du soleil.JPG | Relief representing Mithra, Iranian god of the Sun, sacrificing the bull | 2017-12-06 | scene 8
+c016 | real | Hierapolis, the excavation site.jpg | Hierapolis, the excavation site | 2004-01 | scene 9
+c017 | real | Hierapolis Large building on main road 5062.jpg | A large building along the main street (Frontinus Street). A notice explains it was part of a Roman Baths complex, that  | 2011-03-17 | scene 10
+c018 | real | Laodicea Central-Agora 20240929 094532.jpg | Central Agora in Laodicea on the Lycus | 2024-09-29 | scene 10
+c019 | real | Cleopatra Antique pool (15688240214).jpg | SO here it is, the Cleopatra Pool. Also called the Antique Pool, the water in here is supposed to have curative properti | 2014-11-01 | scene 11
+c020 | real | Hierapolis Antik Havuz.jpg | Hierapolis Antique Pool, Denizli, Turkey | 2018-07-31 | scene 11
+c021 | real | Агама стеліон DSC 0719.jpg | Agama in the martyrium of Saint Philip | 2025-09-10 | scene 12
+c022 | real | The Martyrium of St. Philip, a church with an octagonal core built in the 5th ce | The Martyrium of St. Philip, a church with an octagonal core built in the 5th century AD on the summit of the hill, Hier | 2015-04-03 | scene 12
+c023 | real | Russian tourists in Pamukkale.jpg | Russian tourists in Pamukkale | 2017-05-07 | scene 13
+c024 | real | It was an awsome sight (16284586876).jpg | The travertines and the calcium terraces were an awesome sight. And here is another harsh reminder- a dry pool in the fo | 2014-11-01 | scene 13
+c025 | real | Mammoth Hot Springs (78970).jpg | Mammoth Hot Springs in Yellowstone National Park - upper terrace by the New Blue Spring | 2026-07-17 | scene 14
+c026 | real | Badab-e Surt Panorama.jpg | Badab-e Surt, Mazandaran, Iran | 2010-09-11 | scene 14
+c027 | real | Kaklık Cave.jpg | Inside of Kaklık Cave in Denizli | 2024-07-24 | scene 14
+c028 | real | Pamukkale sunset 1.jpg | Pamukkale sunset | Taken on 2 | scene 15
+c029 | real | Pamukkale tarasy wapienne baseny.jpg | Pamukkale is one of the places in the world to visit in your life. Hot spring waters form pools of different sizes, deco | 2016-09-11 | scene 15
+c030 | real | The travertine terraces of Pamukkale 4.jpg | The travertine terraces of Pamukkale | 2011-03-11 | scene 1
+c031 | real | Pamukkale-2.jpg | Panoramic view of Pamukkale, Turkey | 2012-10-03 | scene 2
+c032 | real | Hilton Istanbul Bosphorus.jpg | Hilton İstanbul, Şişli, Türkiye. | 2015-09-17 | scene 2
+c033 | real | Pamukkale Travertines - 2014.10 - panoramio.jpg | Pamukkale Travertines - 2014.10 | Taken on 8 | scene 3
+c034 | real | Pamukkale 4 Commons.jpg | Travertine hot spring formations at Pamukkale, Hieropolis, Turkey | 2011-05-21 | scene 4
+c035 | real | Kırmızı Su (Red Spring), Karahayıt, Turkey, March 2024 05.jpg | The Kırmızı Su, or Red Spring, Karahayıt, Denizli Province, Turkey. | 2024-03-29 | scene 4
+c036 | real | Hierapolis ruins, Turkey - panoramio.jpg | Hierapolis ruins, Turkey | Taken on 2 | scene 5
+c037 | real | Frontinus Gate - Hierapolis, Pamukkale, Denizli Province, Turkey - October 6, 20 | Frontinus Gate - Hierapolis, Pamukkale, Denizli Province, Turkey | 2025-10-06 | scene 5
+c038 | real | Hierapolis theatre scaenae frons details 4934.jpg | One of pictures of the sculptural reliefs, displaying mythological subjects, on the scaenae frons, that one can now see  | 2011-03-17 | scene 5
+c039 | real | Hierapolis necropolis 036.jpg | Since 1992 a lot has been excavated, restored and explained on notices for the visitor. | 2017-03-25 | scene 6
+c040 | real | Hierapolis Basilica Baths 5005.jpg | The Basilica Bath, beginning of 3rd century AD, changed into a church in approximately the 6th century AD. It had stucco | 2011-03-17 | scene 6
+c041 | real | Hierapolis Archaeological Museum 31.jpg | Hierapolis Archaeological Museum, Denizli, 2026 | 2026-03-04 | scene 6
+c042 | real | Hierapolis Temple nymphaeum 5077b.jpg | A suggestion of what the now barren area may have looked like. Built to a U-shaped plan with two wings enclosing the lar | 2011-03-17 | scene 7
+c043 | real | Relief with a sacrifice scene - a bull is led to a four-horned altar, limestone  |  | between 30 | scene 8
+c044 | real | Hierapolis, landscape beyond the excavation site-1.jpg | Hierapolis, landscape beyond the excavation site | 2004-01 | scene 9
+c045 | real | Hierapolis Large building on main road 5060.jpg | A large building along the main street (Frontinus Street). A notice explains it was part of a Roman Baths complex, that  | 2011-03-17 | scene 10
+c046 | real | Inside The Church of Laodicea.jpg | Inside The Church of Laodikeia, Laodicea on the Lycus, Denizli, Turkey | 2020-03-08 | scene 10
+c047 | real | Clear, turquoise waters of another pool close to Cleopatra pool (16310627095).jp | The clear, fairy tale like turquoise waters of another pool right next to the Cleopatra Pool in the thermal springs area | 2014-11-01 | scene 11
+c048 | real | Hierapolis Antique Pool and Statue of Denizli rooster.jpg | Hierapolis'teki antik havuz girişi ve Denizli horozu heykeli. | 2015-05-18 | scene 11
+c049 | real | Агама стеліон DSC 0723.jpg | Agama in the martyrium of Saint Philip | 2025-09-10 | scene 12
+c050 | real | The Martyrium of St. Philip, a church with an octagonal core built in the 5th ce | The Martyrium of St. Philip, a church with an octagonal core built in the 5th century AD on the summit of the hill, Hier | 2015-04-03 | scene 12
+c051 | real | Mammoth Hot Springs (78729p).jpg | Mammoth Hot Springs in Yellowstone National Park - lower terraces, with Devil's Thumb on the right | 2026-07-17 | scene 14
+c052 | real | Badab e Surt, Mazanderan.jpg | Badab e Surt, located 7 kilometers west of the village of Orost in Mazanderan, Iran. | 2010-09-11 | scene 14
+c053 | real | Kaklık Mağarası Köprü.jpg | The bridge inside the Kaklık Cave | 2024-07-24 | scene 14
+c054 | real | Pamukkale sunset 2018 (2).jpg | Pamukkale | Taken on 2 | scene 15
+c055 | real | Giovanni Battista Borra - View of the Valley of Hierapolis (now Pamukkale) - B19 |  | 1750 | scene 15
+c056 | real | Plutonion in Hierapolis 7.jpg | Plutonion in Hierapolis | 2025-09-10 | scene 1
+c057 | real | Pamukkale panorama 2.jpg | Limestone terraces of Pamukkale, Turkey | 2009-07-26 | scene 2
+c058 | real | Bosphorus night view from Kiz Kulesi Istanbul 2024.jpg | Night view of the Bosphorus from Kız Kulesi (Maiden's Tower), Istanbul, looking towards the Asian shore. City lights and | 2024-09-03 | scene 2
+c059 | real | Lake of Pamukkale seen from the travertines 2.jpg | Lake of Pamukkale seen from the travertines | 2011-03-11 | scene 3
+c060 | real | Walking on the travertines (16122883508).jpg | Calcite-laden waters from hot springs, emerging from a cliff almost 200 metres high overlooking the plain, have created  | 2014-11-01 | scene 4
+c061 | real | Kırmızı Su (Red Spring), Karahayıt, Turkey, March 2024 10.jpg | The Kırmızı Su, or Red Spring, Karahayıt, Denizli Province, Turkey. | 2024-03-29 | scene 4
+c062 | real | Hierapolis Frontinus Street.jpg | Hierapolis Frontinus Street and North Gate | 2019-04-19 | scene 5
+c063 | real | Hierapolis theatre scaenae frons details 025.jpg | One of pictures of the sculptural reliefs, displaying mythological subjects, on the scaenae frons, that one can now see  | 2017-03-25 | scene 5
+c064 | real | Hierapolis necropolis 037.jpg | Since 1992 a lot has been excavated, restored and explained on notices for the visitor. | 2017-03-25 | scene 6
+c065 | real | Hierapolis Basilica Baths 5033.jpg | The Basilica Bath, beginning of 3rd century AD, changed into a church in approximately the 6th century AD. It had stucco | 2011-03-17 | scene 6
+c066 | real | Hierapolis Archaeological Museum 17.jpg | Hierapolis Archaeological Museum, Denizli, 2026 | 2026-03-04 | scene 6
+c067 | real | Hierapolis Temple nymphaeum 5078.jpg | Built to a U-shaped plan with two wings enclosing the large basin. The lower part is built of more regularly shaped trav | 2011-03-17 | scene 7
+c068 | real | Strabo.jpg | Geographer Strabo. | 1584 | scene 8
+c069 | real | Relief with a sacrifice scene - a bull is led to a four-horned altar, limestone  |  | between 30 | scene 8
+c070 | real | Hierapolis, landscape beyond the excavation site-2.jpg | Hierapolis, landscape beyond the excavation site | 2004-01 | scene 9
+c071 | real | A partly collapsed ruin near the parking lot (15688053304).jpg | We are now in the parking lot at the other end of the Pamukkale Hierapolis where I could not help but gawk at this colla | 2014-11-01 | scene 10
+c072 | real | Laodicea Central-Agora 20240929 094502.jpg | Central Agora in Laodicea on the Lycus | 2024-09-29 | scene 10
+c073 | real | Cleopatra's Swimming pool - panoramio (1).jpg | Cleopatra's Swimming pool | Taken on 1 | scene 11
+c074 | real | Агама стеліон DSC 0716.jpg | Agama in the martyrium of Saint Philip | 2025-09-10 | scene 12
+c075 | real | The Martyrium of St. Philip, a church with an octagonal core built in the 5th ce | The Martyrium of St. Philip, a church with an octagonal core built in the 5th century AD on the summit of the hill, Hier | 2015-04-03 | scene 12
+c076 | real | Some tourists walk quite a distance on the travertines (16284595756).jpg | Some tourists walk quite far into the travertines, as the groups in the far distance would show. The water has been burs | 2014-11-01 | scene 13
+c077 | real | Orange Spring Mound at Mammoth Hot Springs.jpg | Dead trees at Orange Spring Mound at Mammoth Hot Springs, Yellowstone National Park. Bacteria and algae create the strea | 2008-06-22 | scene 14
+c078 | real | Badab-e Surt Samaee.jpg | Badab-e Surt, Mazandaran, Iran | 2010-09-11 | scene 14
+c079 | real | Kaklık Mağarası İçeriden Dışarısı.jpg | Kaklık Mağarası'nın içerisinden dışarıya görüntüsü | 2024-07-24 | scene 14
+c080 | real | Pamukkale sunset2.jpg | Pamukkale | Taken on 2 | scene 15
+c081 | real | Travertine terraces - Pamukkale, Denizli Province, Turkey - October 6, 2025.jpg | Travertine terraces - Pamukkale, Denizli Province, Turkey | 2025-10-06 | scene 1
+c082 | real | Plutonion in Hierapolis 13.jpg | Plutonion in Hierapolis | 2025-09-10 | scene 1
+c083 | real | Pamukkale Panorama.jpg | Pamukkale Panoraması | 03.06.2007 | scene 2
+c084 | real | The travertines from a distance- the people look like ants! (16124352159).jpg | Back to my earlier vantage point away from the tourists area, I loved this step like formation of the thermal pools. Sci | 2014-11-01 | scene 4
+c085 | real | Kırmızı Su (Red Spring), Karahayıt, Turkey, March 2024 02.jpg | The Kırmızı Su, or Red Spring, Karahayıt, Denizli Province, Turkey. | 2024-03-29 | scene 4
+c086 | real | Кам'янка DSC 07361.jpg | Northern wheatear at the ruins of Hierapolis | 2025-09-10 | scene 5
+c087 | real | Tomorrow and Yesterday.jpg | My son was so happy and running around in front of The monumental entrance called 'Frontinus Gate' to the Roman city wit | 2020-09-09 | scene 5
+c088 | real | Hierapolis theatre scaenae frons details 4926.jpg | One of pictures of the sculptural reliefs, displaying mythological subjects, on the scaenae frons, that one can now see  | 2011-03-17 | scene 5
+c089 | real | Hierapolis Northern Necropolis 5007.jpg | One of some pictures taken in the area north of the Frontinus Gate, where a huge necropolis has many fine tombs and lots | 2011-03-17 | scene 6
+c090 | real | Hierapolis Basilica Baths 5004.jpg | The Basilica Bath, beginning of 3rd century AD, changed into a church in approximately the 6th century AD. It had stucco | 2011-03-17 | scene 6
+c091 | real | Hierapolis Archaeological Museum 39.jpg | Hierapolis Archaeological Museum, Denizli, 2026 | 2026-03-04 | scene 6
+c092 | real | Hierapolis Temple nymphaeum 5075.jpg | Built to a U-shaped plan with two wings enclosing the large basin. The lower part is built of more regularly shaped trav | 2011-03-17 | scene 7
+c093 | real | Catochrysops strabo strabo – Forget-me-not female1.jpg | Catochrysops strabo strabo – Forget-me-not female butterfly upperside at Satara, Maharashtra, India | 2010-12-25 | scene 8
+c094 | real | Relief with a sacrifice scene - a bull is led to a four-horned altar, limestone  |  | between 30 | scene 8
+c095 | real | Hierapolis Tomb of Saint Philip before complete excavation 4958.jpg | In an article this spot is identified as "Amid the remains of a fourth- or fifth-century church at Hierapolis, one of th | 2011-03-17 | scene 9
+c096 | real | Laodicea Central-Agora 20240929 094832.jpg | Central Agora in Laodicea on the Lycus | 2024-09-29 | scene 10
+c097 | real | There is a separate fee to swim in this pool (15688236854).jpg | I didn't zoom in on the bathing tourists in the Cleopatra Pool to protect their privacy, hence this long shot. The water | 2014-11-01 | scene 11
+c098 | real | Агама стеліон DSC 0726.jpg | Agama in the martyrium of Saint Philip | 2025-09-10 | scene 12
+c099 | real | The Martyrium of St. Philip, a church with an octagonal core built in the 5th ce | The Martyrium of St. Philip, a church with an octagonal core built in the 5th century AD on the summit of the hill, Hier | 2015-04-03 | scene 12
+c100 | real | View from the end of the boardwalk (16308793341).jpg | A few parting shots of the travertines and calcium terraces: tourists on the open area over the travertines. A boardwalk | 2014-11-01 | scene 13
+c101 | real | Mammoth Hot Springs, Pulpit Terraces MET DP204492.jpg | Photograph; Photographs | circa 1883 | scene 14
+c102 | real | Badab Sort springs - panoramio (2).jpg | Badab Sort springs | Taken on 1 | scene 14
+c103 | real | Kaklık Cave, Turkey, March 2024 07.jpg | The interior of Kaklık Cave, Turkey. | 2024-03-30 | scene 14
+c104 | real | Pamukkale Traventines, Turkey.jpg | Pamukkale Traventines at Sunset, Denizli, Turkey | 2022-08-27 | scene 15
+c105 | real | Beautiful step-like formation of calcium pools (16123139980).jpg | I consider this one of my best photographs in this album. This is the beautiful step-like formation (terraces) of therma | 2014-11-01 | scene 15
+c106 | real | Travertine terraces - Pamukkale, Denizli Province, Turkey - October 6, 2025 01.j | Travertine terraces - Pamukkale, Denizli Province, Turkey | 2025-10-06 | scene 1
+c107 | real | Plutonion in Hierapolis 9.jpg | Plutonion in Hierapolis | 2025-09-10 | scene 1
+c108 | real | Pamukkale panorama.jpg | Limestone terraces and the village of Pamukkale, Turkey | 2009-07-26 | scene 2
+c109 | real | 10.02.26 Afyonkarahisar Ali Çetinkaya DE24415.jpg | DE24415 seen at Afyonkarahisar Ali Çetinkaya on 10 February 2026. The loco was swapped over here whilst working train 72 | Taken on 1 | scene 2
+c110 | real | Bosphorus Bridge 20241031.jpg | Bosphorus Bridge in Istanbul, Turkey, viewed from the Bosphorus strait. | 2024-10-31 | scene 2
+c111 | real | Denizli - Pamukkale Travertines.jpg | Pamukkale travertines are natural structures formed without human touch. For this reason, travertines are called "Natura | 2023-04-28 | scene 3
+c112 | real | Turkey-2645 (2217122240) (2).jpg | Pamukkale It is one of the most interesting places in the world, justly famous not only for the beauty of its unique geo | 2005-10-16 | scene 4
+c113 | real | Kırmızı Su (Red Spring), Karahayıt, Turkey, March 2024 07.jpg | The Kırmızı Su, or Red Spring, Karahayıt, Denizli Province, Turkey. | 2024-03-29 | scene 4
+c114 | real | Дивина та каперси DSC 0740.jpg | Mullein and capers at the ruins of Hierapolis | 2025-09-10 | scene 5
+c115 | real | Hierapolis Haritası (Map of Hierapolis).jpg | Map of Hierapolis 1. North Necropolis of Hierapolis 2. Basilica Bath 3. Suburban Theatre of Hierapolis 4. Frontinus Gate | 2017-07-26 | scene 5
+c116 | real | Hierapolis theatre scaenae frons details 026.jpg | One of pictures of the sculptural reliefs, displaying mythological subjects, on the scaenae frons, that one can now see  | 2017-03-25 | scene 5
+c117 | real | Hierapolis necropolis scanned slide 035.jpg | One of some pictures taken in the area north of the Frontinus Gate, where a huge necropolis has many fine tombs and lots | 2017-03-25 | scene 6
+c118 | real | Hierapolis Basilica Baths 5006.jpg | The Basilica Bath, beginning of 3rd century AD, changed into a church in approximately the 6th century AD. It had stucco | 2011-03-17 | scene 6
+c119 | real | Hierapolis Archaeological Museum 02.jpg | Hierapolis Archaeological Museum, Denizli, 2026 | 2026-03-04 | scene 6
+c120 | real | Hierapolis Antik Kenti - Denizli, Türkiye 36.jpg | A structure at 37.93233311067816, 29.121362760199958 which is 300 meters from the agora. It is not the temple of Apollo  | 2018-06-03 | scene 7
+c121 | real | Close wing basking position of Catochrysops strabo (Fabricius, 1793) - Forget-me | Closewing position of Catochrysops strabo strabo (Fabricius, 1793) | 2019-03-04 | scene 8
+c122 | real | 0 Relief représentant Mithra - Louvre-Lens (2).JPG | Marble relief of a Mithraic tauroctony scene from the Capitol, Rome, Italie, of the Roman cult figure of Mithras sacrifi | scene 8
+c123 | real | Archaeology dig at Hierapolis 03.jpg | Archaeology dig at Hierapolis. | 2013-09-01 | scene 9
+c124 | real | Laodicea North-Agora Central-Propylon 20240929 094213.jpg | Central Propylon from the Syria Street to the North Agora in Laodicea on the Lycus | 2024-09-29 | scene 10
+c125 | real | Turkey (68737759).jpeg | 500px provided description: Cleopatra's Pool [#water ,#travel ,#blue ,#light ,#buildings ,#istanbul ,#turkey ,#outdoor , | 27 January | scene 11
+c126 | real | Tomb of Philip the Apostle Hierapolis.jpg | Francesco D’Andria found this first-century Roman tomb that he believes once held the remains of the Philip the Apostle. | 2019-04-19 | scene 12
+c127 | real | The Martyrium of St. Philip, a church with an octagonal core built in the 5th ce | The Martyrium of St. Philip, a church with an octagonal core built in the 5th century AD on the summit of the hill, Hier | 2015-04-03 | scene 12
+c128 | real | The people appear like ants on the cliff face! (16123149000).jpg | One of the unfortunately completely dry pools in the foreground. Note the scores of tourists at the far end, walking on  | 2014-11-01 | scene 13
+c129 | real | Mammoth Hot Springs terrace YNP1.jpg | Terrace at Mammoth Hot Springs, Yellowstone National Park, Wyoming, USA | 2010-09-17 | scene 14
+c130 | real | Kaklık Cave, Turkey, March 2024 09.jpg | The interior of Kaklık Cave, Turkey. | 2024-03-30 | scene 14
+c131 | real | Pamukkale sunset.jpg | Sunset over the travertine pools of Pamukkale | 2014 | scene 15
+c132 | real | Dead trees at Mammoth Hot Springs.jpg | Mammoth Hot Springs terraces. Hot water is the creative force of the terraces.Even though Mammoth Hot Springs lie north  | 2008 | scene 14
+c133 | real | Travertine terraces - Pamukkale, Denizli Province, Turkey - October 6, 2025 02.j | Travertine terraces - Pamukkale, Denizli Province, Turkey | 2025-10-06 | scene 1
+c134 | real | Plutonion in Hierapolis 3.jpg | Plutonion in Hierapolis | 2025-09-10 | scene 1
+c135 | real | Pamukkale Panorama-Noframe.jpg | pamukkale | 2009-09-09 | scene 2
+c136 | real | New Mosque, Istanbul, from Bosphorus.jpg | New Mosque (Yeni Camii) in Istanbul, Turkey. View from the Bosphorus. | 2014-05-06 | scene 2
+c137 | real | South Entrance of Pamukkale Travertines - 2014.10 - panoramio.jpg | South Entrance of Pamukkale Travertines - 2014.10 | Taken on 8 | scene 3
+c138 | real | Turkey-2642 (2217121860) (2).jpg | Pamukkale is one of the most interesting places in the world, justly famous not only for the entrancing beauty of its un | 2005-10-16 | scene 4
+c139 | real | Kırmızı Su (Red Spring), Karahayıt, Turkey, March 2024 09.jpg | The Kırmızı Su, or Red Spring, Karahayıt, Denizli Province, Turkey. | 2024-03-29 | scene 4
+c140 | real | Hierapolis Frontinus Gate 5038.jpg | One of some pictures of a gate, dedicated to Emperor Domitian, built by Julius Frontinus (84-86 AD ), proconsul of Asia  | 2011-03-17 | scene 5
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 46.9s)
+  0.58  Küçük, taştan bir kemer.
+  2.66  İlk bakışta hiçbir özelliği yok.
+  4.82  İki bin on üç yılında Alman bir biyolog bu kemerin önünde durduğunda yerde fareler,
+  10.17  serçeler, karatavuklar ve böcekler gördü.
+  13.21  Hepsi ölüydü.
+  14.49  Etrafta ne bir yırtıcı vardı ne de zehirli bir bitki.
+  18.17  Hayvanlar sadece buraya yaklaşmış ve nefes almıştı.
+  21.99  Antik çağda insanlar bu kapıya bir isim vermişti.
+  25.04  Cehennem Kapısı.
+  26.64  Şimdi birkaç yüz metre öteye bakın.
+  28.89  Bembeyaz teraslar, turkuaz havuzlar, çıplak ayakla yürüyen insanlar.
+  33.83  Burası Pamukkale.
+  35.19  Türkiyenin en çok ziyaret edilen doğal alanlarından biri.
+  38.55  Ölümcül bir kapının hemen yanı başında.
+  41.03  Peki aynı tepe nasıl hem şifa dağıttı hem de öldürdü?
+  44.95  Pusulayı çıkaralım.
+SCENE 02 (chapter card: GÜNEYE) (length 61.8s)
+  0.49  İstanbulda durun ve pusulanın iğnesini neredeyse tam güneye çevirin.
+  4.98  Kuş uçuşu yaklaşık üç yüz kırk kilometre sonra Denizliye varırsınız.
+  9.86  Şehrin merkezinden yirmi kilometre kadar kuzeyde Menderes havzasına
+  14.18  bakan bir yamaç göreceksiniz.
+  16.33  Uzaktan bakınca kar yağmış sanırsınız.
+  19.29  Oysa yazın burada sıcaklık otuz beş dereceyi bulur.
+  23.02  O beyazlık kar değil, taş.
+  25.45  Yaklaşık iki bin yedi yüz metre uzunluğunda,
+  28.26  altı yüz metre genişliğinde ve yüz altmış metre yüksekliğinde bir kaya kütlesi.
+  33.42  Yüz altmış metre, aşağı yukarı elli katlı bir binanın yüksekliği demek.
+  38.25  Üstelik bu kaya bir dağdan kopup gelmedi.
+  41.52  Burada olduğu yerde damla damla büyüdü.
+  45.04  Bu yolculukta pusulanın iğnesi birkaç kez yer değiştirecek.
+  49.20  Önce beyaz yamaça, sonra tepedeki kayıp şehre,
+  52.64  oradan cehennem kapısına ve en sonunda ayaklarımızın altına dönecek.
+  57.04  Her durakta aynı soruyu soracağız.
+  59.44  Bu yeri böyle yapan ne?
+SCENE 03 (chapter card: BEYAZ KAYA) (length 57.4s)
+  0.58  İğne şimdi yamacın kendisini gösteriyor.
+  3.14  Yaklaştıkça neden bu adı aldığını anlıyorsunuz.
+  6.10  Yüzey kabarık, dalgalı ve bembeyaz, sanki biri tepeye tonlarca pamuk yığmış.
+  11.69  Bu taşın adı traverten.
+  13.37  Basamak basamak inen havuzların bazıları bir metreden alçak,
+  17.45  bazılarının kenarı ise altı metreye kadar çıkıyor.
+  21.31  Kenarlardan aşağı dönmüş şelaleler sarkıyor.
+  24.34  BBC'nin aktardığına göre bu oluşum yaklaşık dört yüz bin yılda ortaya çıktı.
+  29.60  Dört yüz bin yıl.
+  30.88  Yani bu tepenin ilk katmanları oluşurken ortada ne bir şehir vardı ne de bir yazı.
+  36.66  Dünyada başka traverten alanları da var.
+  39.27  Ama BBC buradakileri en büyükleri olarak tanıtıyor.
+  42.55  UNESCO ise bu manzarayı anlatırken taş ormanlardan,
+  46.79  taşlaşmış şelalelerden ve gerçek dışı bir görünümden söz ediyor.
+  51.02  Ve işin güzel tarafı, tepe henüz bitmiş değil.
+  54.22  Su aktığı sürece büyümeye devam ediyor.
+SCENE 04 (length 70.7s)
+  0.48  Peki, su nasıl taşa dönüşür?
+  2.82  Tarif, şaşırtıcı derecede basit.
+  5.22  Bölgede on yedi sıcak su kaynağı var.
+  7.77  Sıcaklıkları, otuz beş dereceden yüz dereceye kadar değişiyor.
+  11.85  Su yerin altında ilerlerken,
+  13.85  kireç taşını çözüyor ve kalsiyum karbonatla dolup taşıyor.
+  17.85  Yeryüzüne çıktığında, içindeki karbondioksit gazı uçup gidiyor.
+  22.49  Tıpkı kapağını açtığınız bir gazoz gibi.
+  25.28  Gaz gidince su, taşıdığı minerali artık tutamıyor ve onu yavaşça geride bırakıyor.
+  30.96  İlk başta bu, yumuşak bir jel.
+  33.44  Parmağınızla iz bırakabilirsiniz.
+  35.59  Zamanla sertleşiyor ve bembeyaz kayaya dönüşüyor.
+  39.19  Kaynaktan çıkan su,
+  40.63  terasların başına kadar yaklaşık üç yüz yirmi metre yol alıyor.
+  44.71  Asıl işini ise yamacın kenarında yapıyor.
+  47.27  Orada yayılıyor, inceliyor, gazını bırakıyor ve her geçişinde,
+  52.14  arkasında çok ince bir kat daha taş bırakıyor.
+  55.18  Bir ressamın,
+  56.30  aynı duvarı, binlerce yıl boyunca, her gün beyaza boyadığını düşünün.
+  61.10  Bu tarihteki karbondioksiti, aklınızda tutun.
+  64.45  Çünkü biraz sonra, tepenin üstünde, aynı gaz, bambaşka bir rol oynayacak.
+SCENE 05 (chapter card: KUTSAL ŞEHİR) (length 73s)
+  0.58  İğne yukarıyı gösteriyor.
+  2.50  Ziyaretçilerin çoğu havuzlarda fotoğraf çekip geri döner.
+  6.02  Oysa beyaz kayanın tam tepesinde koca bir antik kent var.
+  9.71  Hierapolis.
+  10.82  Yani kutsal şehir.
+  12.34  Bergama kralları tarafından Milattan önce ikinci yüzyılda kuruldu.
+  16.42  Kaynaklar yüzyılın başı mı, sonu mu olduğu konusunda anlaşamıyor.
+  20.66  Ama neden burada kurulduğu konusunda pek şüphe yok.
+  23.66  Arkeolog Sarah Yeomansa göre başlıca nedenlerden biri sıcak sulardı.
+  28.81  Milattan önce yüz otuz üçte kent Romaya geçti.
+  32.47  İkinci ve üçüncü yüzyıllarda en parlak dönemini yaşadı.
+  36.57  İmparatorluğun dört bir yanından insanlar buraya şifa aramaya geliyordu.
+  41.21  Hamamlar, tapınaklar, sütunlu bir cadde
+  44.49  ve bugün hâlâ gösterilere ev sahipliği yapan bir tiyatro.
+  48.40  Çoğu da tepenin kendi taşından yapılmıştı.
+  51.21  Yani şehir üzerinde durduğu kayanın devamı gibiydi.
+  55.05  Akşam güneşinde o duvarlar hâlâ altın rengine dönüyor.
+  59.30  Tiyatronun kabartmalarında ise bir
+  61.60  tören alayı ve tanrıça Artemise sunulan bir kurban görülüyor.
+  65.92  Burada şifa ile din, birbirinden ayrı şeyler değildi.
+  69.68  Suya girmek de bir ibadetin parçasıydı.
+SCENE 06 (length 46.1s)
+  0.47  Pusulayı kentin kuzeyine çevirin.
+  3.06  Burada iki kilometreden uzun bir alana yayılan taş mezarlar başlıyor.
+  7.62  UNESCO bu mezarlığı Yunan ve Roma
+  10.02  döneminin ölü gömme geleneklerini gösteren geniş bir panorama olarak tanımlıyor.
+  14.97  Bir şifa kentinin bu kadar büyük bir mezarlığa sahip olması insanı
+  19.14  düşündürüyor.
+  20.41  Belki de buraya gelenlerin bir kısmı iyileşme umuduyla gelmişti
+  24.09  ve bir daha geri dönemedi.
+  25.77  Bunu kesin olarak bilemiyoruz.
+  27.61  Bildiğimiz şey, suyun yalnızca hastalar için kullanılmadığı.
+  31.45  Sıcak kaynaklarda yün temizleniyordu ve kurutuluyordu.
+  34.97  Mineralli su kanallarla köylere ve tarlalara taşınıyordu.
+  39.29  Yani bu şehirde herkesin hayatı bir şekilde aynı suya bağlıydı.
+  43.52  Tanrılara ayrılan köşe bile.
+SCENE 07 (chapter card: CEHENNEM KAPISI) (length 59.1s)
+  0.58  İğne şimdi kentin kalbinde, Apollon tapınağının yakınında titriyor.
+  5.30  Burada, Ploutonion denen kutsal bir alan vardı.
+  8.89  Yeraltı tanrısı Plutona adanmıştı.
+  11.45  İnanışa göre, kapının ardında yeraltı dünyası başlıyordu.
+  15.37  İçeriden gelen zehirli nefeste, kapıyı bekleyen üç başlı köpeğe, Kerberosa aitti.
+  21.92  İnsanlar uzak yerlerden gelip rahiplere para ödüyor.
+  25.44  Onlar da Tanrı adına kurban sunuyordu.
+  28.08  Seyirciler taş basamaklara oturup olanları izliyordu.
+  31.59  Rahip yanına bir koyun ya da bir boğa alıyor, kapıya doğru ilerliyordu.
+  36.15  Hayvan birkaç adım sonra yere yığılyordu.
+  38.79  Ne bir bıçak vardı, ne de bir yara.
+  41.51  Rahip ise, sanki hiçbir şey olmamış gibi yürüyerek dışarı çıkıyordu.
+  46.54  Basamaklarda oturan biri için, bunun tek bir açıklaması olabilirdi.
+  50.62  Tanrı hayvanı almış, hizmetkarına dokunmamıştı.
+  53.82  O kalabalığın içinde siz olsaydınız, başka bir şey düşünebilir miydiniz?
+SCENE 08 (length 45.9s)
+  0.52  Bunu bize masal kitapları anlatmıyor.
+  3.06  Romalı yazar, yaşlı Plinius ve coğrafyacı Strabon gibi isimler yazdı.
+  8.27  Strabon olanı kendi gözüyle denemişti.
+  11.14  İçeriye birkaç
+  12.10  serçe attığını ve kuşların hemen son nefeslerini verip düştüğünü anlatır.
+  16.73  Yüzyıllar boyunca bu satırları okuyanların aklında aynı soru vardı.
+  20.73  Abartı mıydı?
+  22.01  Bir göz bacılık mıydı?
+  23.71  Dördüncü yüzyılda bölgede Hristiyanlık güçlenince kapı taşlarla dolduruldu.
+  28.89  Cehennem kapısı gözden kayboldu ve geriye yalnızca yazılar kaldı.
+  33.29  Ta ki modern kazılar taşların altındaki alanı yeniden ortaya çıkaran a kadar.
+  38.49  Bugün orada sığ ve berrak bir su var.
+  40.97  O kadar sakin görünüyor ki ölümle ilgisi olduğuna inanmak zor.
+SCENE 09 (length 69.8s)
+  0.58  iki bin on üçte volkanik gazları inceleyen biyolog Hardy Pfanz
+  4.26  yanında bir ölçüm cihazıyla geldi.
+  6.82  Cevabı neredeyse hemen buldu.
+  8.98  Kapının çevresinde karbondioksit vardı.
+  11.62  Hem de yüzde seksen'e varan bir yoğunlukta.
+  14.49  Soluduğumuz havada bu oran yüzde bir'in yirmi bir'inden az.
+  18.74  Pfanza göre yüzde onluk bir yoğunluk bile birkaç dakikada öldürebilir.
+  23.53  Peki rahipler nasıl hayatta kalıyordu?
+  26.25  Ertesi yıl geri döndü ve günün farklı saatlerinde ölçüm yaptı.
+  30.73  Karbondioksit havadan ağırdı.
+  32.89  Gündüz güneş onu dağıtıyordu.
+  34.96  Serin gecelerde ise zeminde görünmez bir göl gibi birikiyordu.
+  39.36  Burnu yere yakın olan hayvanlar bu gölün içinde boğuluyordu.
+  43.13  Ayakta duran rahibin başı ise gölün üstünde kalıyordu.
+  47.28  Peki rahipler bunu biliyor muydu?
+  49.52  Yeomans bunun kesin olarak söylenemeyeceğini düşünüyor.
+  52.96  Bazıları hayatta kalmasını tanrının lütfuna bağlamış olabilir.
+  57.20  Bazıları ise bunun gözlemlenebilen hatta bir ölçüde tahmin edilebilen doğal
+  62.31  bir olay olduğunu fark etmiş olabilir.
+  64.63  Kesin olan tek şey bu gösterinin kente çok para kazandırdığı.
+SCENE 10 (chapter card: FAY HATTI) (length 63.7s)
+  0.58  Şimdi, iğneyi aşağıya, ayaklarınızın altına çevirin.
+  4.58  Bütün hikâyenin başladığı yer orası.
+  7.15  Hierapolis, otuz beş kilometre uzunluğunda aktif bir fay hattının üzerine kurulmuş.
+  12.82  Yer kabuğundaki çatlaklardan hem mineralli sıcak su hem de öldürücü gaz yükseliyor.
+  18.66  Bu çatlaklardan biri doğrudan kent merkezinin altından geçip
+  23.06  Ploutoniona ulaşıyor.
+  24.84  Yani beyaz teraslar ile cehennem kapısı aynı çatlakan iki ayrı yüzü.
+  30.74  Ama fayın bir bedeli vardı.
+  32.80  Kent milattan sonra on yedide ve altmışta depremlerle yıkıldı,
+  37.69  sonra yeniden kuruldu.
+  39.42  Daha sonraki yüzyıllarda sarsıntılar sürdü.
+  42.45  Bin üç yüz elli dört'teki şiddetli depremin ardından
+  45.55  şehir büyük ölçüde yıkıldı ve halkı buradan ayrıldı.
+  49.37  Belki de tapınağın yeri tesadüf değildi.
+  52.17  Yeomansa göre insanlar yeraltı dünyasına en çok benzeyen yeri aramış
+  57.05  ve onu bu gaz çatlaklarının üstünde bulmuştu.
+  59.85  Şehri vareden şey sonunda onu bitirmişti.
+SCENE 11 (length 48.6s)
+  0.66  Depremlerin geride bıraktığı en garip yer bugün insanların mayoyla girdiği
+  5.21  bir havuz.
+  6.27  Sarsıntılar ve sıcak kaynaklar eski kent merkezinin çevresinde küçük bir
+  11.13  göl oluşturdu.
+  12.40  Roma döneminden kalma mermer sütunlar da suyun içinde kaldı.
+  16.48  Buraya Kleopatra havuzu deniyor.
+  19.03  Kraliçenin burada yüzüldüğü sık sık anlatılır ama bunu bir efsane
+  22.89  olarak dinlemek de fayda var.
+  25.01  Gerçek olan şu binlerce turist iki bin yıllık mermerlerin arasında yüzebiliyor.
+  30.70  UNESCO bu durumdan endişeli.
+  32.69  Kalabalığın suda biyolojik kirliliğe ve antik mermerlerde sürekli aşınmaya yol
+  37.42  açtığını belirtiyor.
+  38.92  Bu yüzden yetkililer bir izleme sistemi kurmayı planlıyor.
+  42.84  Bir yere duyulan hayranlık bazen o yere zarar veren şeyin ta kendisi olabiliyor.
+SCENE 12 (length 47.9s)
+  0.50  Havuzdan çıkıp iğneyi bir kez daha kuzeye, şehir surlarının dışına çevirelim.
+  5.46  Uzun bir merdivenin sonunda garip bir plansizi bekliyor.
+  9.62  Ortada sekiz köşeli bir salon, çevresinde şapeller ve üçgen odalar,
+  14.18  hepsini saran kare bir yapı.
+  16.26  Burası beşinci yüzyılda Aziz Filipusun anısına yapıldı.
+  20.10  Hristiyan geleneğine göre Filipus,
+  22.74  milattan sonra seksen yılında bu şehirde öldürüldü.
+  26.50  Yani Plutonun kapısının taşlarla doldurulduğu yer,
+  29.78  birkaç kuşak içinde bambaşka bir inancın hac merkezine dönüştü.
+  34.58  Roma hamamları kiliseye çevrildi.
+  36.90  Tapınakların yerini yeni yapılar aldı.
+  39.30  Tanrılar değişti, törenler değişti.
+  42.26  Ama insanlar aynı tepeye, aynı sıcak suyun başına gelmeyi hiç bırakmadı.
+SCENE 13 (chapter card: SUYU KORUMAK) (length 64.9s)
+  0.50  Aynı sorun beyaz teraslar için de geçerli.
+  3.62  Pamukkaleye yılda iki milyondan fazla insan geliyor.
+  7.30  Eskiden sit alanının içinde oteller vardı ve travertenlerin bir bölümünden
+  11.73  araba yolu geçiyordu.
+  13.30  Bölge bin dokuz yüz seksen sekizde UNESCO Dünya Mirası listesine girdi.
+  18.26  Zamanla oteller kaldırıldı, yol kapatıldı, özel araçların alana girişi yasaklandı.
+  24.24  Bugün su bir musluk gibi yönetiliyor.
+  27.06  Bazı bölümlere su veriliyor, bazıları dinlenmeye bırakılıyor.
+  30.98  Çünkü beyazın sırrı tazelik.
+  33.06  Üzerinden su akan taş yeni bir kalsiyum karbonat tabakasıyla kaplanıp parlıyor.
+  38.33  Suyu kesilen taş ise zamanla o parlaklığını kaybediyor.
+  42.41  Bu yüzden gittiğinizde bazı havuzları kuru görürseniz şaşırmayın.
+  46.65  Büyük ihtimalle bu bir ihmal değil, bir nöbet değişimi.
+  50.25  İtalyan arkeologlar da bin dokuz yüz elli yediden beri tepedeki şehirde çalışıyor.
+  55.93  Yıkılan sütunları kendi parçalarıyla yeniden ayağa kaldırıyorlar.
+  60.17  Aşağıda beyaz taş korunuyor, yukarıda eski taş onarılıyor.
+SCENE 14 (length 43.3s)
+  0.50  Pusulayı bir an için bütün dünyaya çevirelim.
+  3.30  Pamukkalenin akrabaları var.
+  5.22  Amerikada Yellowstonedaki Mammoth kaynakları.
+  8.34  Çinde Huanglongun renkli havuzları.
+  10.90  İranda Badab-ı Surtun taş basamakları.
+  13.70  Yeni, Zelandanın Pembe ve Beyaz terasları da bu aileden sayılıyor.
+  17.70  Hepsinde benzer bir tarif çalışıyor.
+  20.01  Sıcak su, çözünmüş mineral ve sabır.
+  22.98  Hatta çok uzağa gitmeye gerek yok.
+  25.61  Yine Denizlide, Kaklık Mağarasının içinde yeraltında küçük bir pamuk kalesi saklı.
+  31.45  Ama BBC'ye göre bunların en büyüğü bu tepe.
+  34.97  Üstelik hiçbirinin tepesinde koca bir
+  37.61  antik kent ve o kentin ortasında cehenneme açıldığına inanılan bir kapı yok.
+SCENE 15 (length 25.3s)
+  0.54  Cehennem kapısı bugün örülmüş durumda.
+  2.98  Çevresine bir yürüyüş yolu yapıldı.
+  5.21  Böylece içeriye güvenli bir mesafeden bakabiliyorsunuz.
+  8.81  Rahipler gitti.
+  10.09  Tanrıların adı unutuldu.
+  11.84  Şehir sustu.
+  13.12  Ama yerin altındaki çatlak hâlâ açık.
+  15.84  Bir ucundan can alan bir nefes yükseliyor.
+  18.47  Öteki ucundan bembeyaz bir tepe büyüyor.
+  21.19  Pusulanın iğnesi burada duruyor.
+  23.19  Su ise durmuyor.
