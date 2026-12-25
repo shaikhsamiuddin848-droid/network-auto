@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:27:48.088Z",
+ "updated": "2026-12-25T19:32:14.978Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2917,8 +2917,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -2929,13 +2929,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T19:06:55.079Z",
-   "stage": "factcheck",
+   "since": "2026-12-25T19:32:00.047Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-25T19:06:55.079Z",
+   "title": "लोनार झील: महाराष्ट्र में गिरा अंतरिक्ष का टुकड़ा",
+   "updated": "2026-12-25T19:32:09.677Z",
    "preview": null,
    "final": null
   }
