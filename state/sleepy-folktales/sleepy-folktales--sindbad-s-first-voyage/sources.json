@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Sinbad the Sailor",
+  "url": "https://en.wikipedia.org/wiki/Sinbad_the_Sailor",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "The 7th Voyage of Sinbad",
+  "url": "https://en.wikipedia.org/wiki/The_7th_Voyage_of_Sinbad",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Alif Laila",
+  "url": "https://en.wikipedia.org/wiki/Alif_Laila",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "The Sinbad retrotransposon from the genome of the human blood fluke, Schistosoma mansoni, and the distribution of related Pao-like elements",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC554778",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "VIAF",
+  "url": "https://viaf.org/viaf/197741366",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "The 7th Voyage of Sinbad | Rotten Tomatoes",
+  "url": "https://www.rottentomatoes.com/m/seventh_voyage_of_sinbad",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "BnF Catalogue général",
+  "url": "https://catalogue.bnf.fr/ark:/12148/cb146627817",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Sagar Pictures | Leading Media House",
+  "url": "http://www.sagarpictures.com/",
+  "file": "web-8.md"
+ }
+]
