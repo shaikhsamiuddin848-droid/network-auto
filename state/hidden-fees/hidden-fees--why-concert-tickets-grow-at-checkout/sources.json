@@ -1,0 +1,26 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Online shopping",
+  "url": "https://en.wikipedia.org/wiki/Online_shopping",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Houston",
+  "url": "https://en.wikipedia.org/wiki/Houston",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Convenience store",
+  "url": "https://en.wikipedia.org/wiki/Convenience_store",
+  "file": "wiki-en-3.txt"
+ }
+]
