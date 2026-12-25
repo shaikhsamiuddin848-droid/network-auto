@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:48:39.015Z",
+ "updated": "2026-12-25T08:49:03.080Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2554,8 +2554,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -2566,13 +2566,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T08:30:21.194Z",
-   "stage": "factcheck",
+   "since": "2026-12-25T08:48:57.578Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-25T08:30:21.194Z",
+   "title": "What One Episode of a TV Drama Really Costs",
+   "updated": "2026-12-25T08:48:57.578Z",
    "preview": null,
    "final": null
   },
