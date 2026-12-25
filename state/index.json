@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:03:37.404Z",
+ "updated": "2026-12-25T22:09:19.493Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1260,7 +1260,7 @@
    "slug": "alaat-amlaqa--neom-s-the-line",
    "channel": "alaat-amlaqa",
    "topic": "NEOM's The Line",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -1274,20 +1274,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-25T18:41:05.455Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "ذا لاين: ماذا بقي من مدينة المئة والسبعين كيلومترًا؟",
-   "updated": "2026-12-25T18:41:05.455Z",
+   "updated": "2026-12-25T22:08:47.434Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-alaat-amlaqa--neom-s-the-line/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-alaat-amlaqa--neom-s-the-line/alaat-amlaqa--neom-s-the-line.mp4"
   },
   {
    "slug": "bumi-aneh--kawah-ijen-s-blue-fire",
