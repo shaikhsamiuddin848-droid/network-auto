@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:23:08.913Z",
+ "updated": "2026-12-25T22:28:15.764Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2936,6 +2936,39 @@
    "error": null,
    "title": "लोनार झील: महाराष्ट्र में गिरा अंतरिक्ष का टुकड़ा",
    "updated": "2026-12-25T19:33:22.051Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "death-zone--lincoln-hall-left-for-dead-on-everest-2006",
+   "channel": "death-zone",
+   "topic": "Lincoln Hall: left for dead on Everest (2006)",
+   "status": "active",
+   "added": "2026-12-25",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-25T22:28:11.145Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-25T22:28:11.145Z",
    "preview": null,
    "final": null
   }

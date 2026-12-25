@@ -1,0 +1,63 @@
+{
+ "slug": "death-zone--lincoln-hall-left-for-dead-on-everest-2006",
+ "channel": "death-zone",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T22:26:22.533Z",
+   "at": "2026-12-25T22:28:10.086Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 106
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T22:28:10.086Z",
+   "at": "2026-12-25T22:28:11.144Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-25T22:28:11.145Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-25T22:28:11.145Z"
+}

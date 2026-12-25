@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Lincoln Hall (climber)",
+  "url": "https://en.wikipedia.org/wiki/Lincoln_Hall_(climber)",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Lincoln Hall",
+  "url": "https://en.wikipedia.org/wiki/Lincoln_Hall",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "2424 North Lincoln Avenue",
+  "url": "https://en.wikipedia.org/wiki/2424_North_Lincoln_Avenue",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "BBC NEWS | World | Asia-Pacific",
+  "url": "http://news.bbc.co.uk/2/hi/asia-pacific/5019288.stm",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "VIAF",
+  "url": "https://viaf.org/viaf/30972742",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Hall, Lincoln - KB-data - KB - KB, nationale bibliotheek",
+  "url": "http://data.bibliotheken.nl/id/thes/p073202533",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Schubas Tavern || Lincoln Hall - Chicago, IL",
+  "url": "http://www.lh-st.com/",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Info",
+  "url": "http://www.lh-st.com/Pages/About+LH",
+  "file": "web-8.md"
+ }
+]
