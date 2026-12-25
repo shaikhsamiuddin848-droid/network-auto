@@ -150,5 +150,15 @@
   "url": "",
   "at": "2026-12-25T11:20:46.113Z",
   "from": "network-hq"
+ },
+ {
+  "id": "47dd5913-ddd1-4cb9-ad15-6e3c9689f350",
+  "type": "approve",
+  "slug": "under-ground--derinkuyu",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-25T11:45:43.581Z",
+  "from": "network-hq"
  }
 ]
