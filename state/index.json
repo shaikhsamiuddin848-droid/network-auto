@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:51:37.185Z",
+ "updated": "2026-12-25T10:58:14.505Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1269,7 +1269,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -1279,13 +1279,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T10:51:31.879Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "AI33_API_KEY is missing: add it on GitHub → network-auto → Settings → Secrets and variables → Actions → New repository secret (name AI33_API_KEY), then press Retry in Network HQ (or run `node projects/network-auto/cloud.mjs pc-voice` on the PC)",
+   "error": null,
    "title": "ذا لاين: ماذا بقي من مدينة المئة والسبعين كيلومترًا؟",
-   "updated": "2026-12-25T10:51:31.879Z",
+   "updated": "2026-12-25T10:57:30.725Z",
    "preview": null,
    "final": null
   },
