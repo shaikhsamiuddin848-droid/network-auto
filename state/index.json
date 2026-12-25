@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:37:36.186Z",
+ "updated": "2026-12-25T19:43:59.743Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -973,8 +973,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -982,13 +982,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-25T19:43:41.167Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "A Day as a Roman Legionary, From Dawn to Night Watch",
-   "updated": "2026-12-22T22:26:07.432Z",
+   "updated": "2026-12-25T19:43:41.167Z",
    "preview": null,
    "final": null
   },
