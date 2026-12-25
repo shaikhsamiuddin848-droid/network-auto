@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:17:30.823Z",
+ "updated": "2026-12-25T11:18:21.448Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1270,8 +1270,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -1279,13 +1279,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-25T11:18:12.828Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "ذا لاين: ماذا بقي من مدينة المئة والسبعين كيلومترًا؟",
-   "updated": "2026-12-25T10:57:30.725Z",
+   "updated": "2026-12-25T11:18:12.828Z",
    "preview": null,
    "final": null
   },
