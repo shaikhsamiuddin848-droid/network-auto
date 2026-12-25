@@ -82,10 +82,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T22:02:40.105Z",
+   "at": "2026-12-25T22:31:53.019Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-scene-breakdown--the-rotating-hallway-fight-in-inception/draft-preview.mp4",
+    "realPct": 86,
+    "aiPct": 0,
+    "warnings": 37,
+    "summary": "181 shots · 10.4 min · real 86% · AI 0% · graphics 4% · stock 10% · 20 video clips · 13 mood shots (real ≥ 25% required)"
+   },
+   "seconds": 1752
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-25T22:31:53.020Z"
   },
   "delivery": {
    "status": "todo"
@@ -139,5 +151,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 181 shots · 10.4 min · real 86% · AI 0% · graphics 4% · stock 10% · 20 video clips (real ≥ 25% required)"
   }
  ],
- "updated": "2026-12-25T21:51:43.486Z"
+ "updated": "2026-12-25T22:31:53.020Z"
 }
