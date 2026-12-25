@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:53:31.826Z",
+ "updated": "2026-12-25T08:55:22.262Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2851,8 +2851,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -2863,13 +2863,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T08:32:03.999Z",
-   "stage": "factcheck",
+   "since": "2026-12-25T08:55:16.013Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-25T08:32:03.999Z",
+   "title": "Sindbad's First Voyage: A Calm Bedtime Story",
+   "updated": "2026-12-25T08:55:16.013Z",
    "preview": null,
    "final": null
   }
