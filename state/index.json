@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:11:40.793Z",
+ "updated": "2026-12-25T22:16:15.206Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -943,20 +943,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-25T22:15:48.427Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "How a Pencil Is Made, From Tree to Your Hand",
-   "updated": "2026-12-25T21:14:22.680Z",
-   "preview": null,
+   "updated": "2026-12-25T22:15:48.427Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-factory-floor--pencils/draft-preview.mp4",
    "final": null
   },
   {
