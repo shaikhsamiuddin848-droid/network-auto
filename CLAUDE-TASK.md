@@ -20,7 +20,7 @@ than 3 hours (another session is on it). Delete the lock when the gate is pushed
 node projects/network-auto/packet.mjs build <slug> factcheck      # → projects/<channel>/<slug>/work/packet-factcheck.txt
 ```
 1. Read the packet: channel rules, engine shape, the free-AI draft (if any) and the RAW sources. Write the answer in the packet's
-   format, IN THE CHANNEL'S LANGUAGE (Urdu in Urdu script, Hindi in Devanagari, Arabic in Arabic script ...; never Roman Urdu),
+   format, IN THE CHANNEL'S LANGUAGE (Hindi in Devanagari, Arabic in Arabic script ...),
    words + scenes inside the channel range, 4–8 chapters, per-scene Commons search phrases (English), AI still prompts (English,
    never a real or named person; E5 drama: fictional characters with fixed look lines), sources with URLs, FACTCHECK notes.
 2. Save as `projects/<channel>/<slug>/work/answer-factcheck.txt`, then
@@ -45,7 +45,7 @@ node projects/network-auto/packet.mjs build <slug> plan            # + contact s
 5. Urdu channels: the voice transcript comes back in Hindi letters and would become the YouTube captions. Before pushing the plan run
    `node projects/network-auto/fix-captions.mjs <slug>` (keeps the times, puts the real Urdu script back).
 6. Before writing the plan run `node projects/network-auto/repair-voice.mjs check <slug>` and compare years and decimals with `vo/sNN.txt`: ai33 sometimes drops
-   or changes text (Urdu and Arabic, found 2026-12-23). Repair with `repair-voice.mjs apply` first, because the cue times change.
+   or changes text (Arabic, found 2026-12-23). Repair with `repair-voice.mjs apply` first, because the cue times change.
 
 ## After the user approves the draft
 Cloud: final render (one job per scene) → mix (-14 LUFS) → description + credits + 3 thumbnails into release na-<slug>.

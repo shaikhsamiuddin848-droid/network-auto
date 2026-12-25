@@ -10,7 +10,7 @@ import { buildScenes, themeOf } from "../build-scenes.mjs";
 import { musicSet } from "./music-bed.mjs";
 
 const L = { // chapters, sources, credits, music, photos, AI line
-  EN: ["Chapters", "Sources", "Credits"], UR: ["ابواب", "ذرائع", "کریڈٹس"], HI: ["अध्याय", "स्रोत", "क्रेडिट"], AR: ["الفصول", "المصادر", "الاعتمادات"],
+  EN: ["Chapters", "Sources", "Credits"], HI: ["अध्याय", "स्रोत", "क्रेडिट"], AR: ["الفصول", "المصادر", "الاعتمادات"],
   ES: ["Capítulos", "Fuentes", "Créditos"], DE: ["Kapitel", "Quellen", "Credits"], FR: ["Chapitres", "Sources", "Crédits"], ID: ["Bab", "Sumber", "Kredit"],
   "PT-BR": ["Capítulos", "Fontes", "Créditos"], TR: ["Bölümler", "Kaynaklar", "Emeği geçenler"], BN: ["অধ্যায়", "সূত্র", "ক্রেডিট"],
 };

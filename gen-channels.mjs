@@ -21,7 +21,6 @@ export function portfolio() {
 // language → writing rules for the script (Claude writes in this language; a native reviewer is still advised before launch)
 export const WRITE = {
   EN: { name: "English", rules: "American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.", audience: "United States first, English-speaking worldwide second" },
-  UR: { name: "Urdu", rules: "Urdu in Urdu script (never Roman Urdu), simple spoken Pakistani Urdu (not heavy Persian/Arabic vocabulary); common English words (crash, report, engine) may stay in English in Urdu script; numbers in words or digits as they are spoken; dates like ۱۹۴۷ or 1947 read naturally; kilometres and metres.", audience: "Pakistan first, Urdu speakers worldwide (UK, Gulf, India) second" },
   HI: { name: "Hindi", rules: "Hindi in Devanagari, everyday spoken Hindustani (not Sanskritised); common English words may stay; kilometres and metres; rupee amounts in lakh/crore.", audience: "India first, Hindi speakers worldwide second" },
   AR: { name: "Arabic", rules: "Modern Standard Arabic (فصحى) kept simple and spoken-sounding; kilometres and metres; Hijri dates only next to Gregorian ones.", audience: "Egypt, Saudi Arabia, the Gulf and the whole Arab world" },
   ES: { name: "Spanish", rules: "neutral Latin-American Spanish (understood in Mexico, Colombia, Argentina and Spain); kilometres and metres; numbers as they are read aloud.", audience: "Mexico + Latin America first, Spain second, US Hispanics third" },

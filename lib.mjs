@@ -127,7 +127,7 @@ export function wikiApi(params, wiki = "en", { get = curl, wait = pause } = {}) 
 }
 // portfolio language → Wikipedia edition / Google News edition
 export const LANGS = {
-  EN: { wiki: "en", news: ["en-US", "US", "US:en"], name: "English" }, UR: { wiki: "ur", news: ["en-PK", "PK", "PK:en"], name: "Urdu", rtl: true },
+  EN: { wiki: "en", news: ["en-US", "US", "US:en"], name: "English" },
   HI: { wiki: "hi", news: ["hi-IN", "IN", "IN:hi"], name: "Hindi" }, AR: { wiki: "ar", news: ["ar", "EG", "EG:ar"], name: "Arabic", rtl: true },
   ES: { wiki: "es", news: ["es-419", "MX", "MX:es-419"], name: "Spanish" }, DE: { wiki: "de", news: ["de", "DE", "DE:de"], name: "German" },
   FR: { wiki: "fr", news: ["fr", "FR", "FR:fr"], name: "French" }, ID: { wiki: "id", news: ["id", "ID", "ID:id"], name: "Indonesian" },

@@ -48,7 +48,7 @@ md += `## Only YOU can do these\n1. **Create each YouTube channel** (name = the 
   + `3. **Approve every draft** (watch the draft preview / frame sheet) — this starts the final render.\n`
   + `4. **Upload** the final video (mp4 + srt + description + thumbnail from the release / HQ) to YouTube, tick "altered or synthetic content" when the description says so, then press "uploaded" in HQ with the link.\n`
   + `5. **Once:** sign in to GitHub in Chrome so Claude can create the repo \`network-auto\` + its token, then add the repo secrets on GitHub → network-auto → Settings → Secrets → Actions: **AI33_API_KEY** (voice; until then the PC makes the voice with \`cloud.mjs pc-voice\`), **KAGGLE_USERNAME** + **KAGGLE_KEY** (AI stills), optional **GEMINI_API_KEY** / **GROQ_API_KEY** (free script drafts). Claude never pastes keys into GitHub.\n`
-  + `6. **Non-English channels:** before a channel goes public, a native speaker checks its first 3 scripts + subtitles (UR/HI/AR/ES/DE/FR/ID/PT-BR/TR/BN). The AI voice test lines are in \`projects/network-auto/voices/test/\`.\n`
+  + `6. **Non-English channels:** before a channel goes public, a native speaker checks its first 3 scripts + subtitles (HI/AR/ES/DE/FR/ID/PT-BR/TR/BN). The AI voice test lines are in \`projects/network-auto/voices/test/\`.\n`
   + `7. **Top up ai33 credits** before the day marked ⚠ above.\n`;
 writeFileSync(path.join(import.meta.dirname, "LAUNCH-PLAN.md"), md);
 console.log(`LAUNCH-PLAN.md: ${order.length} channels over ${day} days, ${cum} credits (over budget at video ${over})`);
