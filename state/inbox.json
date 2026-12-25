@@ -130,5 +130,15 @@
   "url": "",
   "at": "2026-12-25T10:50:43.647Z",
   "from": "network-hq"
+ },
+ {
+  "id": "1360835b-232e-42cd-84c4-5f8456adae23",
+  "type": "approve",
+  "slug": "garip-dunya--pamukkale",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-25T11:20:43.588Z",
+  "from": "network-hq"
  }
 ]
