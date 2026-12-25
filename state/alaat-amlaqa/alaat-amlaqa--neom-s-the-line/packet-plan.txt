@@ -1,0 +1,401 @@
+You are the picture editor for the faceless YouTube channel ALAAT AMLAQA (Arabic, engine E4 Cinematic). Video: "ذا لاين: ماذا بقي من مدينة المئة والسبعين كيلومترًا؟".
+I am attaching 7 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "NUMBERS-FIRST": every scene opens on a giant Arabic numeral
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Arabic): num (رقم), counter (الرقم).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 25% of the running time must be REAL material (cNNN). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 3–4 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Arabic):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:counter, g:meter, g:bars, g:ladder, g:checklist, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: habanera, overture, adventuresinadventureland, scpx4xmindleech.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Arabic that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Riyadh Skyline.jpg | Riyadh Skyline is growing. Dated February 2018 | 2018-02-08 | scene 12
+c002 | real | The Great Arch Saudi Arabia.jpg | The Great Arch in the Hizma Desert Tabuk Province | 2023-12-16 | scene 1
+c003 | real | ISS035-E-007148 Nile - Sinai - Dead Sea - Wide Angle View.jpg | (left -) Egypt and the river Nile, northerly: the mediterranean sea, northerly again: parts of south Greece, Armenia, Tu | 2013-03-20 | scene 1
+c004 | real | Camp fire in tabuk.jpg | Camp fire in Sharma sea (Tabuk/Saudi Arabia) | 2020-10-02 | scene 1
+c005 | real | ISS031-E-30419 - View of Saudi Arabia - Straits of Tiran - Tiran Island - Sanafi | View of Saudi Arabia taken during ISS Expedition 31. Straits of Tiran, Tiran Island, mountains, Sanafir Island, Sindalah | 2012-05-11 | scene 2
+c006 | real | ISS024-E-9010 - View of Saudi Arabia - Tabuk City - Umm Tinah - t'ws al'rqant -  | View of Saudi Arabia taken during ISS Expedition 24. | 2010-07-20 | scene 2
+c007 | real | Abraj al bait closeup.jpg | Abraj al bait closeup | 2015-02-20 | scene 3
+c008 | real | Jeddah Tower August 2019 S.Nitzold.jpg | Bei meinem Besuch in Jeddah am 16.08.2019 aufgenommen | 2019-08-16 | scene 3
+c009 | real | Aerial view of the port of Manila, 2019.jpg | An aerial view of the port of Manila in September 2019. | 2019-09 | scene 4
+c010 | real | Hong Kong street 01.jpg | Kowloon Walled City Park, Hong Kong | 2013-08-06 | scene 4
+c011 | real | ISS030-E-5363 - View of Saudi Arabia - Tabuk City - Tabuk Province (cropped).jpg | View of Saudi Arabia taken during ISS Expedition 30. | 2011-11-26 | scene 4
+c012 | real | Line scan photo of CR400AF ZES206400 dllu.jpg | Line scan photo of cab end of a China Railway CR400AF high speed train. This train was captured in Guangzhou near Guangz | 2024-09-19 | scene 5
+c013 | real | Backhoe loader during Operation Desert Storm.JPEG | LCPL A.W. Chatman of the 2nd Combat Engineer Battalion operates the backhoe at the rear of a small emplacement excavator | 1991-02-01 | scene 6
+c014 | real | Woltman 50PR pile driving rig.jpg | Woltman rig with 7 ton hammer driving piles in Washington DC | 2016-10-28 | scene 7
+c015 | real | Concrete plant, Ahrenshagen-Daskow (P1090282).jpg | Concrete plant in Ahrenshagen-Daskow | 2020-11-08 | scene 7
+c016 | real | Estatua de Arturo Soria en Ciudad Lineal, Madrid 03.jpg | Estatua de Arturo Soria | 2016-06-12 | scene 8
+c017 | real | Arcosanti - panoramio (edit).jpg | Arcosanti | Taken on 2 | scene 8
+c018 | real | Yogyakarta Train Station Crowd.jpg | Commuter Line (KRL) congestion at Yogyakarta Tugu Station during the school holiday season (01/25). | 2025-01-11 | scene 9
+c019 | real | Black Diamond Steel Works, Mill No. 4.png | Mill No. 4, Black Diamond Steel Works, Pittsburgh | 1901-10 | scene 10
+c020 | real | Auda, head chief of Howeitat tribe, 55 yrs. old, comes to offer allegiance ... L | Title: Auda, head chief of Howeitat tribe, 55 yrs. old, comes to offer allegiance ... Abstract/medium: 1 photograph : ge | 1917 | scene 11
+c021 | real | Public Investment Fund Tower 20260128 1.jpg | Public Investment Fund Tower in Riad | 2026-01-28 | scene 12
+c022 | real | King Abdullah Financial District (116).jpg | Parkings King Abdullah Financial District | 2022-10-28 | scene 12
+c023 | real | KAFD 4.jpg | King Abdullah Financial District, KAFD, Riyadh, Saudi Arabia | 2025-02-08 | scene 13
+c024 | real | ISS064-E-6299 - View of Earth.jpg | View of Earth taken during ISS Expedition 64. Red Sea coral islands. | 2020-11-26 | scene 14
+c025 | real | Saudi Arabian missile corvette Tabuk (618) underway during Operation Desert Shie | A starboard view of the Saudi Arabian missile corvette Tabuk (618) underway during Operation Desert Shield. | 1 April 19 | scene 15
+c026 | real | Gulf of Suez and Gulf of Aqaba (MODIS 2018-10-17).jpg | On October 15, 2018, the Moderate Resolution Imaging Spectroradiometer (MODIS) on board NASA’s Aqua satellite acquired a | Taken on 1 | scene 15
+c027 | real | The Gulf of Aqaba and Gulf of Suez (iss071e183804).jpg | iss071e183804 (June 14, 2024) -- At the northern end of the Red Sea, the Gulf of Aqaba (left) and Gulf of Suez (right) a | Taken on 1 | scene 1
+c028 | real | ISS040-E-139116 - View of Saudi Arabia.jpg | View of Saudi Arabia taken during ISS Expedition 40. | 2014-09-06 | scene 1
+c029 | real | ISS056-E-55720 - View of Saudi Arabia - coast of Tabuk Province - Red Sea - sand | View of Earth taken during ISS Expedition 56. coast of Tabuk Province, Red Sea, sand, storm (?), waves and coral reef st | 2018-06-29 | scene 2
+c030 | real | Desert of tabuk.jpg | Tabuk (Arabic: تَبُوْك Tabūk), also spelled Tabouk, is the capital city of the Tabuk Region in northwestern Saudi Arabia | 2021-03-12 | scene 2
+c031 | real | Burj Khalifa en miniature.jpg | Burj Khalifa en miniature à Kisangani | 2026-11-19 | scene 3
+c032 | real | Abraj al bait Clock 1.jpg | Abraj al bait Clock 1 | 2015-02-20 | scene 3
+c033 | real | Jeddah Tower in its 88th floor.jpg | Jeddah Tower in its 88th floor | 2026-02-05 | scene 3
+c034 | real | Roxas blvd. - along Manila Bay; aerial shot from Legaspi Towers.jpg | Top view of Roxas Boulevard (with Manila Bay) in Ermita and Malate, Manila as of June 2015. | Taken on 2 | scene 4
+c035 | real | ISS067-E-153836 - View of Saudi Arabia - Tabuk City - wady albqar - wadi yryn (c | View of Saudi Arabia taken during ISS Expedition 67. Tabuk, Saudi Arabia, neighbourhoods, roads, airport, agricultural i | 2022-06-25 | scene 4
+c036 | real | Railway tunnel construction in Salo 1958 (JOKAVN4A1I44-2).tif | The construction of Finland's second longest railway tunnel in Salo 17.9.1958. | julkaisuai | scene 5
+c037 | real | 2012 Eurotunnel tunnel boring machine 02.JPG | Tunnel boring machine for the Eurotunnel, erected as a monument in Coquelles in the west of Calais on a traffic roundabo | 2012 | scene 5
+c038 | real | Early Construction Access Roads (Mats in Foreground Are For Dragline and Pile Dr | Collection: Ingalls Shipyard West Bank Expansion Collection Call number: PI/SF/IND/1986.0017 System ID: 105283 Catalog l | 1968-03-21 | scene 7
+c039 | real | Concrete plant, Ahrenshagen-Daskow (P1090302).jpg | Concrete plant in Plummendorf, Ahrenshagen-Daskow | 2020-11-08 | scene 7
+c040 | real | Ciudad Lineal, Estatua dedicada a Arturo Soria, Madrid, España, 2015.JPG | Estatua dedicada a Arturo Soria. | 2015-10-24 | scene 8
+c041 | real | Arcosanti - panoramio (bearb Sp).jpg | Arcosanti | Taken on 2 | scene 8
+c042 | real | Façade of the Hôtel de Chavannes, Paris (recto); Plan of a Circular Room (verso) | Drawing; Drawings | 18th centu | scene 9
+c043 | real | 202506 戴斗笠的拾荒婦人推著一堆回收的推車.jpg | A waste-picker woman of wearing asian straw hat was pushed a cart loaded with recyclables then walking at the undergroun | 2025-06-04 | scene 9
+c044 | real | Glenbrook steel mill 2026 PA01.jpg | Glenbrook steel mill viewed from an Air NZ flight from Auckland to Wellington on 1 May 2026 | 2026-05-01 | scene 10
+c045 | real | Auda, head chief of Howeitat tribe, 55 yrs. old, comes to offer allegiance ... L | Title: Auda, head chief of Howeitat tribe, 55 yrs. old, comes to offer allegiance ... Abstract/medium: 1 photograph : ge | 1917 | scene 11
+c046 | real | Riyadh skyline.jpg | A picture of the the Riyadh skyline, taken from the Diplomatic Quarter | 2022-04-20 | scene 12
+c047 | real | Public Investment Fund Tower 20260128 2.jpg | Public Investment Fund Tower in Riad | 2026-01-28 | scene 12
+c048 | real | King Abdullah Financial District (122).jpg | King Abdullah Financial District | 2022-10-28 | scene 12
+c049 | real | KAFD 21.jpg | King Abdullah Financial District, KAFD, Riyadh, Saudi Arabia | 2025-04-15 | scene 13
+c050 | real | ISS064-E-6296 - View of Saudi Arabia.jpg | View of Saudi Arabia taken during ISS Expedition 64. | 2020-11-26 | scene 14
+c051 | real | ISS061-E-75149 - View of Egypt.jpg | View of Egypt taken during ISS Expedition 61. | 2019-12-10 | scene 15
+c052 | real | ISS030-E-5351 - View of Saudi Arabia.jpg | View of Saudi Arabia taken during ISS Expedition 30. | 2011-11-26 | scene 1
+c053 | real | The Gulfs of Suez and Aqaba (iss071e413541).jpg | iss071e413541 (Aug. 1, 2024) -- The Gulf of Suez (left) and Gulf of Aqaba (right) flow into the Red Sea as the Internati | Taken on 1 | scene 1
+c054 | real | ISS055-E-111917 - View of Saudi Arabia - Tabuk City at night - Duba City - Neom  | View of Saudi Arabia taken during ISS Expedition 55. | 2018-06-02 | scene 2
+c055 | real | Dubai, View from Burj Khalifa, 2018.jpg | Blick von Burj Khalifa, 2018, Dubai, UAE | 2018-03-01 | scene 3
+c056 | real | Abraj Al Bait Tower.jpg | Abraj Al Bait Tower | 2017-01-15 | scene 3
+c057 | real | Jeddah Tower in its 100th floor on 4th of May, 2026.jpg | Jeddah Tower viewed from a distance | 2026-05-04 | scene 3
+c058 | real | Aerial view of Bonifacio Global City, Taguig, Metro Manila 2026-11-30.jpg | Aerial photograph of Bonifacio Global City (BGC) in Taguig, Metro Manila, Philippines, taken shortly after departure fro | 2026-11-30 | scene 4
+c059 | real | Checkerboard Hill from Kowloon Walled City Park (2023).jpg | Checkerboard Hill from Kowloon Walled City Park (2023). On the left Mei Yan House | 16 Februar | scene 4
+c060 | real | Tabuk, isabela city basilan.jpg | a view from where you cam find the famous pastil tabuk | 2026-11-02 | scene 4
+c061 | real | Railway tunnel construction in Salo 1958 (JOKAVN4A1I44-4).tif | The construction of Finland's second longest railway tunnel in Salo 17.9.1958. | scene 5
+c062 | real | 2012 Eurotunnel tunnel boring machine 01.JPG | Tunnel boring machine for the Eurotunnel, erected as a monument in Coquelles in the west of Calais on a traffic roundabo | 2012 | scene 5
+c063 | real | 081111-Pile-driver.jpeg | pile driving | 2008-11-09 | scene 7
+c064 | real | Inline Blending Concrete Batch Plant.jpg | This is a precision inline blending concrete plant installed in Texas in 2018. The four bin aggregate blending unit simu | 2018-08-14 | scene 7
+c065 | real | Residencia Infantil Manzanares (VILLA RUBIN RESIDENCIA EN CIUDAD LINEAL DE D. AR | Residencia Infantil Manzanares (VILLA RUBIN RESIDENCIA EN CIUDAD LINEAL DE D. ARTURO SORIA ) | Taken on 5 | scene 8
+c066 | real | Crowd Watches Evacuation of Greater Bandung Commuter Train and Turangga after Bo | Crowd in the field, watches the evacuation process | 2024-01-05 | scene 9
+c067 | real | Glenbrook steel mill 2026 PA02.jpg | Glenbrook steel mill viewed from an Air NZ flight from Auckland to Wellington on 1 May 2026 | 2026-05-01 | scene 10
+c068 | real | Kowloon Walled City - 1989 Aerial.jpg | An aerial photo of the Kowloon Walled City taken in 1989. The new park which was laid out at the site of the former Sai  | 1989 | scene 4
+c069 | real | PIF Tower Riyadh 2024.jpeg | Public Investment Fund Tower in Riyadh, 2024. | 2024-09-23 | scene 12
+c070 | real | King Abdullah Financial District (117).jpg | King Abdullah Financial District | 2022-10-28 | scene 12
+c071 | real | KAFD 59.jpg | King Abdullah Financial District, KAFD, Riyadh, Saudi Arabia | 2025-04-15 | scene 13
+c072 | real | ISS031-E-30422 - View of Earth.jpg | View of Earth taken during ISS Expedition 31. Gulf of Aqaba, Tiran island, Sharm el-Sheikh. Neom coast, islands of Red S | 2012-05-11 | scene 14
+c073 | real | ISS062-E-124798 - View of Earth.jpg | View of Earth taken during ISS Expedition 62. Gulf of Aqaba. | 2020-04-04 | scene 15
+c074 | real | ISS036-E-48652 - View of Saudi Arabia.jpg | View of Saudi Arabia taken during ISS Expedition 36. | 2013-09-10 | scene 1
+c075 | real | ISS036-E-48658 - View of Saudi Arabia.jpg | View of Saudi Arabia taken during ISS Expedition 36. | 2013-09-10 | scene 1
+c076 | real | The Line city location.jpg | The Line, planned futuristic city in Neom, Saudi Arabia, to be developed over a 170 km long line, for 1 million people | 2021-01-15 | scene 2
+c077 | real | View from burj khalifa.jpg | View from burj khalifa | 2015-02-11 | scene 3
+c078 | real | Abraj al bait Clock 2.jpg | Abraj al bait Clock | 2015-02-20 | scene 3
+c079 | real | Aerial view of Manila Port's International Container terminal.jpg | Aerial view of Manila Port's International Container terminal in Tondo, Manila as of June 2015. Shot from the 31st floor | 2015-06-15 | scene 4
+c080 | real | Kowloon Walled City Park in October 2025.jpg | Kowloon Walled City Park | 2025-10-25 | scene 4
+c081 | real | Tabuk City Downtown Area, Kalinga, Nov 2026 (5).jpg | Tabuk City Downtown Area, Kalinga, Nov 2026 (5) | 2026-11-17 | scene 4
+c082 | real | USA-2M Universal pile driving unit during the "Armiya 2021" exhibition.jpg | USA-2M Universal pile driving unit during the "Armiya 2021" exhibition. | 2021-08-26 | scene 7
+c083 | real | 20250727 161106 Goldsun concrete plant Taiping branch.jpg | Goldsun concrete plant Taiping branch | 2025-07-27 | scene 7
+c084 | real | The Cafe at Arcosanti.jpg | This cafe's dining area offers a spectacular view from its round windows and a balcony. It's located 2 stories below the | Taken on 1 | scene 8
+c085 | real | 7th century Sankaracharya temple, Gopagiri Srinagar, Jammu & Kashmir.jpg | Location of this monument: Object location34° 04′ 44″ N, 74° 50′ 37″ E View this and other nearby images on: OpenStreetM | 2022-02-11 | scene 9
+c086 | real | DSC02328 Vordernbergerstraße Leoben at the Steel Mill, 2023-08.jpg | The Leoben Vordernbergerstraße next to the voestalpine steel mill. On the left the occupational medicine building of voe | 2023-08-21 | scene 10
+c087 | real | King Abdullah Financial District (KAFD), Riyadh, Saudi Arabia, 2026.jpg | The Full Moon Illuminates the Riyadh Skyline Behind a City Tower, 2026 | 11 June 20 | scene 12
+c088 | real | King Abdullah Financial District (120).jpg | King Abdullah Financial District | 2022-10-28 | scene 12
+c089 | real | KAFD 19.jpg | King Abdullah Financial District, KAFD, Riyadh, Saudi Arabia | 2025-04-15 | scene 13
+c090 | real | ISS006-E-48937 - View of Egypt.jpg | View of Egypt taken during ISS Expedition 6. | 2003-04-21 | scene 15
+c091 | real | ISS036-E-48657 - View of Saudi Arabia.jpg | View of Saudi Arabia taken during ISS Expedition 36. | 2013-09-10 | scene 1
+c092 | real | ISS074-E-834662 - View of Saudi Arabia.jpg | View of Saudi Arabia taken during ISS Expedition 74. | Taken on 2 | scene 1
+c093 | real | ISS074-E-834665 - View of Saudi Arabia - wady s'da - Jabal Rawa - wadi alrwa - r | View of Saudi Arabia taken during ISS Expedition 74. wady s'da, mountain Jabal Rawa, wadi alrwa, road 8784 Tabuk-Neom, v | Taken on 2 | scene 2
+c094 | real | Front view from Burj Khalifa Metro Station.jpg | Picture taken from roundabout near Burj Khalifa / Dubai Mall Metro Station | 2024-08-06 | scene 3
+c095 | real | Abraj al bait Clock 4.jpg | Abraj al bait Clock | 2015-02-20 | scene 3
+c096 | real | Jeddah Tower in its 90th floor.jpg | Jeddah Tower in its 90th floor at night time | 2026-02-14 | scene 3
+c097 | real | Baha sa Luneta aerial view.jpg | An aerial view of the Baha sa Luneta protest at Rizal Park, Manila, on September 21, 2025, 10:45 a.m. (PST, UTC+8). | 2025-09-21 | scene 4
+c098 | real | Tabuk City Downtown Area, Kalinga, Nov 2026 (2).jpg | Tabuk City Downtown Area, Kalinga, Nov 2026 (2) | 2026-11-16 | scene 4
+c099 | real | Southern end of the 945m Liên Chiểu Tunnel No 14 (Hầm Đường sắt Liên Chiểu-Số 14 | The southern end of the 945m Liên Chiểu Tunnel/Tunnel No 14 (Hầm Đường sắt Liên Chiểu/Số 14), km 774+201-km 775+146 on t | between 19 | scene 5
+c100 | real | Metro Manila Subway TBM Replica (MRT3 Ayala, Dec24,2024) D.jpg | 3D replica of a tunnel boring machine of the Metro Manila Subway. Found in Ayala MRT3 station | 2024-12-24 | scene 5
+c101 | real | USA-2M Universal pile driving unit during the "Armiya 2020" exhibition.jpg | USA-2M Universal pile driving unit during the "Armiya 2020" exhibition. | 2020-08-29 | scene 7
+c102 | real | Arturo Soria 320.JPG | Edificio en Arturo Soria 320, Madrid. | 2015-08-07 | scene 8
+c103 | real | Arcosanti wikivoyage banner.png | View of Arcosanti from the southeast, showing buildings from Crafts III on the far left to the guestrooms in the right f | 2017-06-07 | scene 8
+c104 | real | 10th century Shiva temple, Masaon Madhya Pradesh.jpg | Location of this monument: Object location24° 30′ 46.52″ N, 81° 25′ 19.11″ E View this and other nearby images on: OpenS | 2021-05-08 | scene 9
+c105 | real | EVRAZ Rocky Mountain Steel Mill.jpg | Aerial view of the EVRAZ Rocky Mountain Steel Mill (formerly the CF&amp;I steelworks) in Pueblo, Colorado. The mill was  | 2026-03-21 | scene 10
+c106 | real | King Abdullah Financial District (119).jpg | King Abdullah Financial District | 2022-10-28 | scene 12
+c107 | real | KAFD 22.jpg | King Abdullah Financial District, KAFD, Riyadh, Saudi Arabia | 2025-04-15 | scene 13
+c108 | real | ISS048-E-71361 - View of Earth.jpg | View of Egypt taken during ISS Expedition 48. Sinai Peninsula, wadis. | 2016-09-03 | scene 15
+c109 | real | Learning shooting1.JPEG | US Marine Corps (USMC) First Lieutenant (1LT) Lee, India (I) Company (Co), 3rd Battalion (BN), 4th Marine Regiment (7th  | 2004-06-11 | scene 1
+c110 | real | Gulf of Aqaba - Gulf von Akaba.jpg | Here you can see that the Gulf of Aqaba was actually generated by a tectonic fracture zone. It extends north into the De | 2018-06-29 | scene 1
+c111 | real | ISS031-E-30419 - View of Earth.jpg | View of Earth taken during ISS Expedition 31. Straits of Tiran, Neom coast (Saudi Arabia), islands in Red Sea. | 2012-05-11 | scene 2
+c112 | real | Burj Khalifa Night View 01.jpg | Burj Khalifa is the tallest building in the world. | 2017-11-07 | scene 3
+c113 | real | Abraj Al Bait Towers.jpg | Abraj Al Bait Towers | 2016-02-03 | scene 3
+c114 | real | Jeddah Tower, after passing 100th floor.jpg | A view of Jeddah Tower from a distance | 2026-05-03 | scene 3
+c115 | real | Aerial view of Manila's city center area (Padre Burgos area) in Ermita, Manila.j | Aerial view of Manila's city center area (Padre Burgos area) in Ermita, Manila as of June 2015. Seen on the photo are Me | Taken on 2 | scene 4
+c116 | real | Tabuk City Integrated Transport Terminal, Kalinga, Nov 2026.jpg | Tabuk City Integrated Transport Terminal, Kalinga, Nov 2026 | 2026-11-17 | scene 4
+c117 | real | Metro Manila Subway TBM Replica (MRT3 Ayala, Dec24,2024) C.jpg | 3D replica of a tunnel boring machine of the Metro Manila Subway. Found in Ayala MRT3 station | 2024-12-24 | scene 5
+c118 | real | Arturo Soria 316.JPG | Edificio en Arturo Soria 316, Madrid. | 2015-08-07 | scene 8
+c119 | real | Riyadh North Skyline .jpg | Riyadh North Skyline dipcting famous landmarks like Kingdom tower, Majdoul Tower and KAFD (King Abdullah Financial Distr | 2016-11-15 | scene 12
+c120 | real | King Abdullah Financial District 20230411 114859.jpg | King Abdullah Financial District | 2023-04-11 | scene 12
+c121 | real | KAFD 45.jpg | King Abdullah Financial District, KAFD, Riyadh, Saudi Arabia | 2025-04-15 | scene 13
+c122 | real | ISS061-E-13603 - View of Saudi Arabia.jpg | View of Saudi Arabia taken during ISS Expedition 61. | 2019-10-25 | scene 14
+c123 | real | ISS061-E-13553 Aqaba and Eilat.jpg | NASA photo Aqaba and Eilat | 2019-10-25 | scene 15
+c124 | real | Learning shooting2.JPEG | US Marine Corps (USMC) First Lieutenant (1LT) Lee, India (I) Company (Co), 3rd Battalion (BN), 4th Marine Regiment (7th  | Taken on 1 | scene 1
+c125 | real | ISS074-E-834662 - View of Saudi Arabia - Red Sea - Sindalah coral islands - Neom | View of Saudi Arabia taken during ISS Expedition 74. Red Sea, Sindalah coral islands, island Sindalah Marina, Neom Resid | Taken on 2 | scene 1
+c126 | real | View of DIFC from At The Top Burj Khalifa.jpg | View of DIFC from At The Top Burj Khalifa | 2014-11-03 | scene 3
+c127 | real | Abraj al bait closeup 3.jpg | Abraj al bait closeup | 2015-05-08 | scene 3
+c128 | real | Jeddah Tower in May 2025 after construction resumes.jpg | Jeddah Tower in sight, after construction resumes | 2025-05-06 | scene 3
+c129 | real | Manila American Cemetery aerial view.jpg | This is a photo of a cultural heritage property in the Philippines with ID | 2019-10-23 | scene 4
+c130 | real | Kowloon Walled City Park Overview 201807.jpg | Kowloon Walled City Park | 2018-07-27 | scene 4
+c131 | real | Tabuk City Downtown Area, Kalinga, Nov 2026 (4).jpg | Tabuk City Downtown Area, Kalinga, Nov 2026 (4) | 2026-11-17 | scene 4
+c132 | real | Kammon tunnel construction work.jpg | Construction work of Kammon railway tunnel. | before 194 | scene 5
+c133 | real | Metro Manila Subway TBM Replica (MRT3 Ayala, Dec24,2024) G.jpg | 3D replica of a tunnel boring machine of the Metro Manila Subway. Found in Ayala MRT3 station | 2024-12-24 | scene 5
+c134 | real | Arturo Soria 330.JPG | Edificio en Arturo Soria 330, Madrid. | 2015-08-07 | scene 8
+c135 | real | Prickly pear cactus fruit rinsed and drying in a colander that is inside of a me | prickly pear cactus fruit rinsed and drying in a colander that is inside of a metal bowl. In Arcosanti, Arizona. | 2026-09-06 | scene 8
+c136 | real | Puddlers at Mill No. 2, Park Steel Works.png | Puddlers at Mill No. 2, Park Steel Works | 1901-10 | scene 10
+c137 | real | KAFD 3.jpg | King Abdullah Financial District, KAFD, Riyadh, Saudi Arabia | 2025-02-08 | scene 12
+c138 | real | KAFD 48.jpg | King Abdullah Financial District, KAFD, Riyadh, Saudi Arabia | 2025-04-15 | scene 13
+c139 | real | ISS064-E-6293 - View of Earth.jpg | View of Earth taken during ISS Expedition 64. Red Sea islands. | 2020-11-26 | scene 14
+c140 | real | ISS031-E-30413 - View of Earth.jpg | View of Earth taken during ISS Expedition 31. Gulf of Aqaba, Straits of Tiran, Red Sea, Tiran Island, coral reefs, bays, | 2012-05-11 | scene 15
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 57.7s)
+  0.49  تسعون مليون متر مكعب.
+  3.18  هذه كمية الرمل والصخر التي أزحت من هنا حتى
+  8.01  فبراير من عام ألفين وأربعة وعشرين.
+  11.94  أنت تقف الآن عند حافة الحفرة
+  14.97  في شمال غرب السعودية قرب البحر الأحمر.
+  19.28  الحافة مستقيمة كأنها رسمت بمسطرة.
+  23.26  تنظر إلى اليمين فلا ترى نهاية،
+  26.40  وتنظر إلى اليسار فلا ترى نهاية.
+  29.67  في الأسفل كان يفترض أن ترتفع مدينة كاملة
+  34.45  بلا سيارات وبلا شوارع داخل مبنى واحد
+  38.95  اسمه ذا لاين أي الخط.
+  42.39  لكن بحلول نهاية ألفين وخمسة وعشرين
+  46.46  ذكرت التقارير أن العمل قد توقف.
+  49.80  فماذا كانت الخطة؟
+  51.82  وماذا بقي منها؟
+  53.42  سنجيب بالأرقام رقما بعد رقم.
+SCENE 02 (length 54.4s)
+  0.58  مئة وسبعون كيلومترا،
+  2.91  هذا طول المدينة
+  4.64  كما أعلنت في العاشر من يناير عام ألفين وواحد وعشرين.
+  10.17  تخيل أنك تقود سيارتك على طريق سريع بسرعة مئة كيلومتر في الساعة،
+  17.20  ستحتاج إلى ساعة واثنتين وأربعين دقيقة حتى
+  21.68  تصل من أول المبنى إلى آخره.
+  24.63  الخط يبدأ قرب البحر الأحمر
+  27.14  ويمتد عبر الصحراء والجبال نحو مدينة تبوك،
+  31.67  وهو جزء من مشروع أكبر اسمه نيوم.
+  35.58  أعلن عنه عام ألفين وسبعة عشر ضمن رؤية السعودية ألفين وثلاثين،
+  42.30  وهي خطة لتنويع الاقتصاد بعيدا عن النفط.
+  46.45  ولي العهد الأمير محمد بن سلمان هو صاحب
+  50.13  الفكرة ورئيس مجلس إدارة المشروع.
+SCENE 03 (chapter card: التصميم) (length 60.4s)
+  0.58  خمسمائة متر، هذا هو الارتفاع،
+  4.34  أما العرض فمئة متر فقط.
+  7.12  ضع الرقمين معًا وستفهم غرابة الشكل.
+  11.14  جداران هائلان من الزجاج العاكس يقفان متقابلين،
+  16.34  وبينهما فراغ مفتوح للحدائق والممرات.
+  20.37  لو بني فعلًا، لكان ثالث أعلى مبنى في السعودية بعد
+  24.90  برج الساعة في مكة وبرج جدة، ومن أعلى المباني في العالم.
+  30.34  لكن الأبراج الشاهقة ترتفع من نقطة واحدة،
+  34.66  أما هذا فجدار يمتد إلى الأفق.
+  37.79  وأنت تمشي بجانبه لن ترى مبنى،
+  41.10  بل سترى السماء والصحراء منعكستين عليك.
+  45.05  هكذا، على الأقل، بدت الصورة في الأفلام الدعائية.
+  49.62  وقد لاحظ أحد المعماريين
+  52.11  أن تلك الصور لا تشبه الرسوم المعمارية المعتادة،
+  56.24  بل تشبه عمل مصمم ألعاب الفيديو.
+SCENE 04 (length 55.5s)
+  0.49  تسعة ملايين إنسان،
+  2.92  هذا عدد السكان المخطط له،
+  5.64  أي نحو ربع سكان السعودية في عام ألفين واثنين وعشرين،
+  10.90  وكلهم على مساحة ضيقة جداً.
+  14.42  الكثافة المتوقعة مئتان وستون ألف شخص في كل كيلومتر مربع،
+  20.35  أي ستة أضعاف كثافة مانيلا،
+  23.54  التي كانت الأعلى في العالم عام ألفين وعشرين.
+  27.70  كيف يعيش الناس هكذا؟
+  30.34  الفكرة هي الطبقات،
+  32.34  فوق مستوى للمشاة،
+  34.82  تحته طبقة للخدمات والبنية التحتية،
+  38.74  وتحتها طبقة للنقل،
+  41.22  وكل ما تحتاجه في يومك،
+  43.51  من مدرسة ومتجر وعيادة،
+  46.18  على بعد خمس دقائق سيراً على الأقدام،
+  50.03  والطاقة كلها من مصادر متجددة،
+  53.34  هذا هو الوعد.
+SCENE 05 (length 54.2s)
+  0.66  عشرون دقيقة.
+  2.34  هذا هو الزمن الذي وعدت به الخطة للسفر من أول المدينة إلى آخرها،
+  9.22  وحتى يتحقق ذلك،
+  11.44  تحتاج إلى قطار تحت الأرض يسير بسرعة خمسمئة وعشرة كيلومترات في الساعة.
+  18.58  قف لحظة عند هذا الرقم.
+  21.22  القطار يجب أن يصل إلى هذه السرعة، ثم يتوقف،
+  25.94  ثم ينطلق من جديد.
+  28.10  فكل محطة إضافية تعني وقتا أطول،
+  32.02  وحتى عام ألفين وثلاثة وعشرين كانت قد حفرت
+  36.50  أنفاقا قصيرة فقط لبداية الخط،
+  39.85  بينما كان القطار نفسه في مرحلة النموذج الأولي.
+  44.36  ويرى منتقدون أن جزءا من الوعود، خصوصا في الطاقة والنقل،
+  49.64  اعتمد على تقنيات لم تكن موجودة بعد.
+SCENE 06 (chapter card: الحفر) (length 59.9s)
+  0.58  مليون متر مكعب في الأسبوع.
+  3.54  الآن ننزل إلى الموقع.
+  5.56  بدأت أعمال الحفر في أكتوبر ألفين وواحد وعشرين،
+  9.95  وبعد عام كانت تمتد على طول المشروع.
+  13.33  لكن القلب كان في مكان واحد اسمه المارينا المخفية.
+  18.00  ميناء داخلي بعيد عن الشاطئ،
+  21.12  مع قناة تمر تحت المدينة
+  23.67  واسعة بما يكفي لسفن الركاب الكبيرة.
+  27.36  أنت الآن في قاع الحفرة.
+  29.57  حولك صفوف من الحفارات،
+  32.54  وشاحنات لا تنتهي،
+  34.63  وغبار لا يهدأ.
+  36.70  وكل أسبوع يخرج من هذه الحفرة مليون متر مكعب جديد.
+  42.45  كان هذا من أكبر مواقع البناء في العالم.
+  46.05  والحي الأول وحده كان مخططا لأكثر من مئتي ألف ساكن،
+  51.24  مع مدارس ومحطات إطفاء وفنادق،
+  54.61  ولأكثر من مئة وأربعين ألف عامل يشاركون في بنائه.
+SCENE 07 (length 55.4s)
+  0.58  ستون و تدن في يوم واحد.
+  3.44  مبنى بهذا الارتفاع يحتاج إلى أن يمسك الأرض بقوة.
+  8.25  ولهذا، تُغرس أعمدة خرسانية عميقة تسمى الأوتاد.
+  14.25  بحلول مارس ألفين وثلاثة وعشرين،
+  17.88  كان أكثر من أربعة آلاف وخمسمئة وتَد
+  22.00  قد غُرِس في وحدة واحدة فقط من وحدات المدينة.
+  26.81  وخصص للمشروع مصنع خرسانة
+  29.91  بنحو سبعمئة مليون ريال
+  32.31  قادر على إنتاج عشرين ألف متر مكعب في اليوم.
+  36.87  وهناك خصم آخر تحت قدميك، الماء.
+  40.46  فالموقع قريب من البحر ولا بد من ضخ المياه باستمرار
+  45.18  حتى يبقى قاع الحفرة جافاً.
+  47.99  ووصفت التقارير عمليات الضخ والأوتاد هناك
+  52.29  بأنها من الأكبر في العالم.
+SCENE 08 (chapter card: الأسئلة الصعبة) (length 59.4s)
+  0.59  عام ألف وثمان مئة واثنين وثمانين،
+  4.66  قد تظن أن فكرة المدينة الخطية جديدة،
+  8.39  لكنها تعود إلى القرن التاسع عشر.
+  11.75  في ذلك العام، تخيل المخطط الإسباني ارتورو
+  15.93  سوريا مدينة تمتد على جانبي خط ترام،
+  20.24  نفذ جزءا من فكرته في حي من أحياء مدريد،
+  24.81  ثم توقف المشروع لقلة الدعم.
+  27.94  وفي الستينيات من القرن العشرين،
+  30.57  رسمت مجموعة إيطالية اسمها سوبر ستوديو كتلة
+  34.72  بيضاء لا تنتهي تلتف حول الأرض كلها،
+  38.72  لكنها رسمتها سخريا،
+  40.98  نقدا للعمارة الضخمة، لا خطة للبناء.
+  45.04  وفي عام ألف وتسعمئة وخمسة وستين،
+  48.59  ظهر اقتراح لمدينة خطية في نيوجيرسي،
+  52.39  ولم يبنى هو أيضا.
+  54.08  للخط إذن تاريخ طويل، ومعظمه بقي على الورق.
+SCENE 09 (length 56s)
+  0.58  سبعة وخمسون كيلومتراً.
+  3.20  هذا متوسط المسافة بين شخصين في مدينة على شكل خط،
+  8.57  بحسب باحثين في فيينا.
+  11.21  الآن خذ المساحة نفسها واجعلها دائرة.
+  15.12  ينخفض المتوسط إلى أقل من ثلاثة كيلومترات.
+  19.92  الباحثون يقولون
+  21.78  إن الخط هو الشكل الذي يبعد الناس عن بعضهم إلى أقصى حد ممكن.
+  27.19  ففي المدينة الخطية
+  29.19  لا يستطيع الساكن أن يصل سيراً إلا إلى واحد فاصل اثنين في المئة من السكان.
+  36.22  أما في الدائرة فإلى أربعة وعشرين في المئة.
+  40.13  وهناك مشكلة ثانية:
+  42.29  إذا تعطل القطار في نقطة واحدة، تعطلت المدينة كلها.
+  47.73  في الدائرة تجد طريقاً آخر،
+  50.76  ويمكنك أن تمشي أو تركب دراجة بدلاً انتظار القطار.
+SCENE 10 (length 56.5s)
+  0.58  مليار وثمانمائة مليون طن من ثاني أكسيد الكربون.
+  6.27  هذه هي البصمة التي قدرها الأستاذ فيليب أولدفيلد من جامعة نيو ساوث ويلز
+  12.98  فقط لصنع الزجاج والفولاذ والخرسانة.
+  16.74  وحجته بسيطة:
+  18.50  لا يمكنك أن تبني مبنى بارتفاع خمسمئة متر من مواد منخفضة الكربون.
+  25.29  ثم فكّر في الطيور.
+  27.22  جدار من المرايا بطول مئة وسبعين كيلومترا
+  31.46  يعكس السماء أمامها، وهي في موسم الهجرة.
+  35.86  وفكر في الحيوانات التي تعبر الصحراء وفي الريح.
+  40.34  فمعمرون حذروا من أن الفراغ بين الجدارين قد
+  44.58  يحول الهواء إلى تيار غير مريح.
+  48.11  المشروع قدم كمدينة صديقة للبيئة،
+  51.63  لكن منتقديه رأوا في شكله نفسه عبئا عليها.
+SCENE 11 (chapter card: الناس) (length 58.9s)
+  0.58  ستة آلاف شخص،
+  2.45  هذا عدد من نقلوا من أرضهم بحسب الحكومة السعودية.
+  7.38  ومنظمة القسط الحقوقية تقول إن العدد أكبر،
+  11.27  بينما تصل تقديرات أخرى إلى عشرين ألفا،
+  15.15  معظمهم من قبيلة الحويطات
+  17.85  التي عاشت في هذه المنطقة أجيالا.
+  20.95  في أبريل الفين وعشرين،
+  23.18  نشر عبد الرحيم الحويطي مقاطع يرفض فيها إخلاء بيته،
+  28.32  ثم قتل برصاص قوات الأمن.
+  31.12  تقول السلطات إنه أطلق النار أولا،
+  34.71  وتقول منظمات حقوقية والأمم المتحدة
+  38.55  إنه قتل لأنه رفض الرحيل،
+  41.91  وتقول السلطات أيضاً إنها عرضت تعويضات على من انتقلوا.
+  47.26  وقالت ناشطة من القبيلة لهيئة الإذاعة البريطانية إنهم ليسوا ضد بناء يوم،
+  53.98  لكنهم لا يريدون أن يطردوا بالقوة من أرض آبائهم.
+SCENE 12 (chapter card: التكلفة) (length 54.8s)
+  0.58  ثمانية تريليونات وثمانمائة مليار دولار.
+  4.90  في عام ألفين واثنين وعشرين،
+  7.66  قال ولي العهد
+  9.29  إن المرحلة الأولى ستكلف نحو ثلاثمائة وعشرين مليار دولار.
+  14.73  لكن صحيفة وال ستريت جورنال
+  17.29  كشفت عن مسودة عرض داخلي من عام ألفين وثلاثة وعشرين،
+  22.57  تقدر التكلفة الكاملة
+  24.69  بأكثر من خمسة وعشرين مرة من ميزانية الدولة السنوية.
+  30.08  وتحدثت الصحيفة أيضا عن مراجعة داخلية وجدت،
+  35.44  بحسب وصفها،
+  36.95  أدلة على تلاعب متعمد من بعض المديرين.
+  41.35  وردت متحدثة باسم نيوم بأن الصحيفة أساءت تفسير الأرقام،
+  47.61  وفي الأثناء كانت نحو خمسين مليار دولار قد أنفقت،
+  52.62  بحسب التقارير.
+SCENE 13 (length 59.8s)
+  0.66  السادس عشر من سبتمبر عام ألفين وخمسة وعشرين.
+  5.20  في هذا اليوم، بحسب المصادر،
+  8.10  علق صندوق الاستثمارات العامة العمل في المشروع حتى إشعار آخر.
+  14.10  وقبل ذلك بعام، كانت التقارير قد قالت إن ما سيكتمل بحلول
+  19.62  ألفين وثلاثين هو نحو اثنين فاصل أربعة كيلومتر فقط،
+  24.88  بعد أن كان الهدف المعلن خمسة كيلومترات.
+  28.98  ونفى مسؤولون سعوديون ذلك حينها،
+  32.50  وقالوا إن حجم المشروع لم يتغير.
+  35.61  وفي أبريل ألفين وستة وعشرين، قال محافظ الصندوق ياسر
+  40.57  الرميان إن ذا لاين ليس ضروريا قبل عام ألفين وثلاثين.
+  46.01  ثم ذكرت رويترز أن ملعبا يوم المخطط لكأس
+  50.75  العالم ألفين وأربعة وثلاثين قد جمد،
+  55.09  لكن الرميان نفى أن يكون أي مشروع قد ألغي.
+SCENE 14 (chapter card: ماذا بعد) (length 62.9s)
+  0.58  ثمانمائة متر،
+  2.42  بحسب تقرير وول ستريت جورنال،
+  5.14  أصبح الهدف قبل التوقف هو إكمال أول نصف ميل من المدينة،
+  10.43  أي نحو ثمانمائة متر في عام ألفين وأربعة وثلاثين.
+  16.14  قارن هذا بمئة وسبعين كيلومترا،
+  19.52  وستجد أن النسبة أقل من نصف في المئة.
+  23.28  فهل انتهت القصة؟
+  25.12  لا أحد يستطيع أن يجزم.
+  27.76  بحسب تصريحات الصندوق، المشروع مؤجل وليس ملغى.
+  32.79  ومهندسة إنشاءات تحدثت إلى هيئة الإذاعة البريطانية،
+  37.83  قالت إن كل شيء تقريبا يمكن بناؤه،
+  41.35  لكنه يحتاج إلى رؤية وإلى حاجة حقيقية.
+  45.74  وهناك من يحب الفكرة نفسها.
+  48.46  معماري هولندي قال إنه يود أن يعيش في مكان كهذا،
+  53.26  لكنه وجد الشكل رتيباً.
+  55.82  الرؤية كانت موجودة منذ اليوم الأول،
+  58.95  والسؤال الذي بقي معلقاً هو الثاني.
+SCENE 15 (length 24.3s)
+  0.58  خط واحد.
+  2.13  هذا ما بقي على الأرض،
+  4.41  أثر طويل ومستقيم في الرمل.
+  7.53  ربما تعود الآلات إليه يوما،
+  10.56  وربما تعيده الريح إلى الصحراء ببطء.
+  14.00  وعِدَ هذا المكان بتسعة ملايين إنسان،
+  17.67  واليوم إذا وقفت عند الحافة وأصغيت، فلن تسمع إلا الهواء.
