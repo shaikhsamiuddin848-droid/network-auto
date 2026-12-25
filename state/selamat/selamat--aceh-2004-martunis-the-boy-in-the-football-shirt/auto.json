@@ -82,10 +82,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T17:14:47.299Z",
+   "at": "2026-12-25T18:31:29.905Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-selamat--aceh-2004-martunis-the-boy-in-the-football-shirt/draft-preview.mp4",
+    "realPct": 99,
+    "aiPct": 0,
+    "warnings": 48,
+    "summary": "226 shots · 17.1 min · real 99% · AI 0% · graphics 1% (real ≥ 25% required)"
+   },
+   "seconds": 4601
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-25T18:31:29.906Z"
   },
   "delivery": {
    "status": "todo"
@@ -144,5 +156,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 226 shots · 17.1 min · real 99% · AI 0% · graphics 1% (real ≥ 25% required)"
   }
  ],
- "updated": "2026-12-25T17:05:16.278Z"
+ "updated": "2026-12-25T18:31:29.906Z"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:29:27.051Z",
+ "updated": "2026-12-25T18:31:42.768Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1207,20 +1207,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-25T18:31:29.906Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Martunis: Tiga Minggu Sendirian Setelah Tsunami Aceh",
-   "updated": "2026-12-25T17:05:16.278Z",
-   "preview": null,
+   "updated": "2026-12-25T18:31:29.906Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-selamat--aceh-2004-martunis-the-boy-in-the-football-shirt/draft-preview.mp4",
    "final": null
   },
   {
