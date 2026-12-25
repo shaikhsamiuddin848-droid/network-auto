@@ -82,10 +82,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T17:55:27.647Z",
+   "at": "2026-12-25T18:41:05.454Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-alaat-amlaqa--neom-s-the-line/draft-preview.mp4",
+    "realPct": 75,
+    "aiPct": 0,
+    "warnings": 60,
+    "summary": "146 shots · 13.8 min · real 75% · AI 0% · graphics 25% (real ≥ 25% required)"
+   },
+   "seconds": 2737
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-25T18:41:05.455Z"
   },
   "delivery": {
    "status": "todo"
@@ -134,5 +146,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 146 shots · 13.8 min · real 75% · AI 0% · graphics 25% (real ≥ 25% required)"
   }
  ],
- "updated": "2026-12-25T17:45:28.080Z"
+ "updated": "2026-12-25T18:41:05.455Z"
 }
