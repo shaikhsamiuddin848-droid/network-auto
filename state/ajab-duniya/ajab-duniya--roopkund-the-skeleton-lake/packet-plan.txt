@@ -1,0 +1,411 @@
+You are the picture editor for the faceless YouTube channel AJAB DUNIYA (Hindi, engine E1 Doc-VO). Video: "रूपकुंड: कंकालों वाली झील में कौन लोग थे?".
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "POSTCARD": each place flips in as a postcard with a danger stamp
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Hindi): card (पोस्टकार्ड), stamp (ख़तरा), meter (ख़तरा).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Hindi):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: oneslymove, jellyfishinspace, shinytechii, bluefeather.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Hindi that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Panorama of Himalayas from Ranikhet, Uttarakhand, India.jpg | Photograph taken from Ranikhet, Almora, Uttarakhand, India. Showing, from left to right: Nanda Ghunti (6,309 metres (20, | 14 Decembe | scene 2
+c002 | real | Mysterious Skeleton Roopkund Lake Trek route-3.jpg | Mysterious Skeleton Roopkund Lake Trek route-3 Daniel Romanson, Roopkund Lake trel, CC0 (no licence) | 0011-11-11 | scene 1
+c003 | real | RoopKund trek, Uttrakhand.jpg | 10 Days Trekking Expedition in Uttrakhand at Height of 14600 ft. | 2017-05-18 | scene 3
+c004 | real | A day in the life of a tribal 05.jpg | A tribal woman is winnowing near Lohajung, Uttarakhand. The major tribes of Uttarakhand include the Bhotias or Shaukas,  | 2009-06-06 | scene 3
+c005 | real | The folk characters of Latu and Lati during the mask dance festival in lata vill | the mask dance festival is orɡanized annually in the villaɡe of lata in Indian Himalayas. the photo shows the folk chara | 2016-04-14 | scene 4
+c006 | real | Chausinghya Khadu at Nanda Badi Jat or Nanda Raj Jat 2026.jpg | The Chausinghya Khadu, a sacred four-horned ram, is regarded as Goddess Nanda’s divine messenger and the guide of the Na | 2026-09-22 | scene 5
+c007 | real | Nanda Devi Temple, Almora.jpg | Nanda Devi Temple, Almora, Uttarakhand, India | 2024-02-07 | scene 5
+c008 | real | Bedni kund.jpg | There is a small lake named Vaitarani (Bedini Kund), situated amidst the meadow. The rich flora of the area includes 'Br | 2016-06-14 | scene 5
+c009 | real | Garur Uttarakhand.jpg | Garur view from Taxi Stand | 24 Novembe | scene 6
+c010 | real | Oxford College students in cooking laboratory 1919 (3191548812).jpg | Persistent URL: digital.lib.muohio.edu/u?/snyder,583 Subject (TGM): Cookery; Home economics; Women's education; Classroo | 2015-03 | scene 8
+c011 | real | Greece MODIS Terra Satellite Image 19 Aug 2004.jpg |  | scene 10
+c012 | real | 1581 map of the Eastern Mediterranean by Heinrich Bünting.jpg | 1581 map of the Eastern Mediterranean by Heinrich Bünting | 1581 | scene 10
+c013 | real | Trishul,Himalayas-5.jpg | Beautiful step farming fields captured during trekking heading towards roopkund | 2013-10-07 | scene 12
+c014 | real | Tourist mule trek in the Garhwal mountains of Uttarakhand..jpg | Seafarer/Blogger/Traveller Rudolph.A.Furtado on a 10 Km mule trek from Pulna to Ghangaria in the State of Uttarakhand in | Sunday(3/7 | scene 12
+c015 | real | Brahma Kamal Saussurea obvallata by Vedant Kasambe 01.jpg | Brahma Kamal Saussurea obvallata by Vedant Kasambe | 2016-09-15 | scene 13
+c016 | real | Trishul Preak before Sunset.jpg | Trisul Peak Before Sunset from Chaukhamba Lodge at Kausani , Uttarakhand | 2009-04-09 | scene 14
+c017 | real | Mysterious Skeleton Roopkund Lake Trek route-9.jpg | Mysterious Skeleton Roopkund Lake Trek route-9 Daniel Romanson, Roopkund Lake Trek, cc0 (no licence) | 0011-11-11 | scene 1
+c018 | real | Himalayas route.jpg | Major way to famous Roopkund Trek | 2024-08-31 | scene 1
+c019 | real | Sunset at Himalayas 1 Trisul - 17.17 PM -.jpg | Sunset events on the Trisul peak on Himalayas at Nandadevi - Panchachulli range, within the time span of 17.15 hours to  | 2013-11-13 | scene 2
+c020 | real | Sunrise over the Nanda Devi Biosphere 06.jpg | Early morning sunlight falls on the Nanda Ghunti which is part of the boundary wall around the Nanda Devi National Park | 2024-01-09 | scene 2
+c021 | real | Nanda Badi Jat-Raj Jat 2026 at Bedni Bugyal..jpg | Large number of devotees at Bedni Bugyal during Nanda Badi Jat 2026. | 2026-09-22 | scene 3
+c022 | real | Collection of Kheeda Jadi or Caterpillar fungus.jpg | Local tribals are collecting caterpillar fungus high above the Roopkund trek route at altitudes exceeding 2500 meters. I | 2009-06-03 | scene 3
+c023 | real | A day in the life of a tribal 07.jpg | A pair of tribal boys transport forest goods near Lohajung, Uttarakhand. The major tribes of Uttarakhand include the Bho | 2009-06-01 | scene 3
+c024 | real | Nanda Devi Temple of Almora.jpg | The Temple of Nanda Devi in Almora which is one of the most revered goddesses of Uttarakhand | 2023-08-27 | scene 5
+c025 | real | Baijnath (Garur) Temple.png | Baijnath Temple, Garur ( Bageshwar) | 2025-12-06 | scene 6
+c026 | real | TRISHUL PEAK FROM BEDINI.jpg | Bedini Bugyal is a Himalayan Alpine meadow, situated at an elevation of 3,354 metres (11,004 ft) in the Chamoli district | 2016-06-15 | scene 6
+c027 | real | Clouds after the storm, 7th Brigade Park Chermside DSCF4765.jpg | As with all of Queensland, 7th Brigade Park, Chermside, experiences summer Thunderstorms. These are usually of short dur | 2008-12-30 | scene 7
+c028 | real | Crete Landscape R04.jpg | Crete (Greece): landscape in the neighbourhood of Lentas (municipality of Gortyna) | 2010-05-24 | scene 10
+c029 | real | 17th century map of the Eastern Mediterranean by Stefano Scolari.jpg | 17th century map of the Eastern Mediterranean by Stefano Scolari | 17th centu | scene 10
+c030 | real | Trishul, Himalayas-9.jpg | Beautiful clouds captured during trekking heading towards roopkund | 2013-10-08 | scene 12
+c031 | real | Mules in Gangotri road Uttarakhand WTK20150913-DSC 3944.jpg | The image was taken in the project WTK 2015 on the way from Haridwar to Uttarkashi | 2015-09-13 | scene 12
+c032 | real | Brahma Kamal Saussurea obvallata by Vedant Kasambe 02.jpg | Brahma Kamal Saussurea obvallata by Vedant Kasambe | 2016-09-15 | scene 13
+c033 | real | Time lapse shot of Trishul peak.jpg | Trishul (English Translation: Trident) is a 7,120 meter high mountain peak in Uttarakhand state of India. | 2021-11-25 | scene 14
+c034 | real | Mysterious Skeleton Roopkund Lake Trek route-8.jpg | Mysterious Skeleton Roopkund Lake Trek route-8 Daniel Romanson, Roopkund Lake Trek, cc0 (no licence) | 0011-11-11 | scene 1
+c035 | real | Roopkund trail - panoramio.jpg | Roopkund trail | Taken on 1 | scene 1
+c036 | real | Sunset at Himalayas 2 Trisul - 17.20 PM -.jpg | Sunset events on the Trisul peak on Himalayas at Nandadevi - Panchachulli range, within the time span of 17.15 hours to  | 2013-11-13 | scene 2
+c037 | real | Panorama of Himalayas from Ranikhet.jpg | Photograph taken from Ranikhet, Almora, Uttarakhand, India. | 2019-12-01 | scene 2
+c038 | real | Brahma Kamal.jpg | Photographed during the 'RoopKund Trek' on our way to Baguabasa from Kailuvinayak in August 2014 | 2014-09-09 | scene 3
+c039 | real | Lohajung from a distance - panoramio.jpg | lohajung from a distance | Taken on 1 | scene 3
+c040 | real | Sunrise over the Nanda Devi Biosphere 04.jpg | Sunrises from behind the Nanda Devi which is part of the boundary wall around the Nanda Devi National Park | 2013-10-17 | scene 4
+c041 | real | Nanda Devi temple -Almora-Uttarakhand -DSC 0001.jpg | An old temple of Nanda Devi built-in kumaoni architecture. The temple is dedicated to the goddess of Chand Dynasty, Nand | 2019-05-11 | scene 5
+c042 | real | Garur Market.jpg | Garur Uttarakhand | 24 Novembe | scene 6
+c043 | real | SUNSET IN BEDINI.jpg | Bedini Bugyal is a Himalayan Alpine meadow, situated at an elevation of 3,354 metres (11,004 ft) in the Chamoli district | 2016-06-16 | scene 6
+c044 | real | Approaching storm cell 7th Brigade Park Chermside P1430818.jpg | As with all of Queensland, 7th Brigade Park, Chermside, experiences summer Thunderstorms. These are usually of short dur | 2016-03-22 | scene 7
+c045 | real | Crete Landscape R05.jpg | Crete (Greece): landscape in the neighbourhood of Lentas (municipality of Gortyna) | 2010-05-24 | scene 10
+c046 | real | Ca. 1570 map of the Eastern Mediterranean.jpg | ca. 1570 map of the Eastern Mediterranean | circa 1570 | scene 10
+c047 | real | Trishul, Himalays-3.jpg | Beautiful stone art captured during trekking heading towards Roopkund | 2013-10-08 | scene 12
+c048 | real | Mules are waiting at a transit point on the Kedarnath trek route.jpg | This picture shows mules (locally known as khachchars) standing in a waiting area along the Kilometres trek route to the | 2025-10-19 | scene 12
+c049 | real | Brahma Kamal Saussurea obvallata by Vedant Kasambe 03.jpg | Brahma Kamal Saussurea obvallata by Vedant Kasambe | 2016-09-15 | scene 13
+c050 | real | Panorama showing Alpenglow on Himalayan Peaks.jpg | Panorama showing Alpenglow on Himalayan Peaks. Photographed from Nata Dol, Uttarakhand. | 2019-12-22 | scene 14
+c051 | real | Mysterious Skeleton Roopkund Lake Trek route-11.jpg | Mysterious Skeleton Roopkund Lake Trek route-11 Daniel Romanson, Roopkund Lake Trek, cc0 (no licence) | 0011-11-11 | scene 1
+c052 | real | Sunset at Himalayas 4 Trisul - 17.27 PM -.jpg | Sunset events on the Trisul peak on Himalayas at Nandadevi - Panchachulli range, within the time span of 17.15 hours to  | 2013-11-13 | scene 2
+c053 | real | Nanda Devi and Trishul from Kartik Swami.jpg | Nanda Devi and Trishul from Kartik Swami | 2014-12-07 | scene 2
+c054 | real | P 20170505 121809.jpg | ali bugyal on roopkund trek | 2017-05-05 | scene 3
+c055 | real | A day in the life of a tribal 04.jpg | A candid photo of children near Lohajung village captures the essence of Uttarakhand's major tribes: the Bhotias or Shau | 2009-06-06 | scene 3
+c056 | real | Sunrise over the Nanda Devi Biosphere 01.jpg | Sunrises from behind the Nanda Devi which is part of the boundary wall around the Nanda Devi National Park | 2013-10-17 | scene 4
+c057 | real | Nanda Devi temple -Almora-Uttarakhand -DSC 0003.jpg | Nanda Devi temple, Dharanaula, Almora | 2019-05-11 | scene 5
+c058 | real | EVENING AT BEDINI.jpg | Bedini Bugyal is a Himalayan Alpine meadow, situated at an elevation of 3,354 metres (11,004 ft) in the Chamoli district | 1899-11-30 | scene 6
+c059 | real | Storm super cell approaching 7th Brigade Park Chermside P1080434.jpg | As with all of Queensland, 7th Brigade Park, Chermside, experiences summer Thunderstorms. These are usually of short dur | 2014-11-27 | scene 7
+c060 | real | Oxford - High Street - Magdalen College, Daubeny laboratory (nowadays student lo | Oxford - High Street - Magdalen College, Daubeny laboratory (nowadays student lodgings) - View SSE on Danby Gateway 1633 | 2011-06-18 | scene 8
+c061 | real | CCMB Hyderabad India.jpg | CCMB, Hyderabad | 2016-08-15 | scene 9
+c062 | real | Crete Landscape R09.jpg | Crete (Greece): landscape in the neighbourhood of Lentas (municipality of Gortyna) | 2010-05-25 | scene 10
+c063 | real | 1669 map of the Mediterranean Sea, Eastern part, by Pieter Goos.tif | 1669 map of the Mediterranean Sea, Eastern part, by Pieter Goos | 1669 | scene 10
+c064 | real | Ghangharia to Hemkund Sahib Mule transport.jpg | Pack mules at the "Security Checkpost" beginning the steep inclined stairway trek from Ghangaria(10,0006 ft)to Hemkund S | Monday(4/7 | scene 12
+c065 | real | Mysterious Skeleton Roopkund Lake Trek route4.jpg | Mysterious Skeleton Roopkund Lake Trek route-4 Daniel Romanson, Roopkund Lake trel, CC0 (no licence) | 0011-11-11 | scene 1
+c066 | real | Roopkund Hiking Path.jpg | Roopkund Hiking Path in Chamoli district, Uttarakhand, India. Acres and acres of green meadow scooped out of the mountai | 2016-06-17 | scene 1
+c067 | real | Sunset at Himalayas 3 Trisul - 17.24 PM -.jpg | Sunset events on the Trisul peak on Himalayas at Nandadevi - Panchachulli range, within the time span of 17.15 hours to  | 2013-11-13 | scene 2
+c068 | real | Nanda Ghunti Lohajung.jpg | First rays on Nanda Ghunti | 2019-12-29 | scene 2
+c069 | real | P 20170505 110729.jpg | on way to ali bugyal on roopkund trek | 2017-05-05 | scene 3
+c070 | real | Sunrise over the Nanda Devi Biosphere 03.jpg | Sunrises from behind the Nanda Devi which is part of the boundary wall around the Nanda Devi National Park | 2013-10-17 | scene 4
+c071 | real | Nanda Devi Raj Jat.png | Nanda Devi is a Holy pilgrimage and One of the longest pilgrimage in Uttrakhand. | 9-02-2021 | scene 5
+c072 | real | Nanda Devi temple -Almora-Uttarakhand -DSC 0002.jpg | The temple is encircled by the wooden roof of the crown made of stone. The stone on the temple's wall is carved with the | 2019-05-11 | scene 5
+c073 | real | Storm clouds, 7th Brigade Park, Chermside DSCF4136.jpg | As with all of Queensland, 7th Brigade Park, Chermside, experiences summer Thunderstorms. These are usually of short dur | 2008-12-11 | scene 7
+c074 | real | Crete Landscape R12.jpg | Crete (Greece): landscape in the neighbourhood of Lentas (municipality of Gortyna) | 2010-05-25 | scene 10
+c075 | real | 1657 map of the Mediterranean Sea, Eastern Part, by Jan Jansson.tif | 1657 map of the Mediterranean Sea, Eastern Part, by Jan Jansson | 1657 | scene 10
+c076 | real | Mule On The Way.jpg | Location :Seematra, Govind Wildlife Sanctuary and Park Occasion : Trek | 2016-06-07 | scene 12
+c077 | real | Brahma Kamal flower Epiphyllum oxypetalum.jpg | This is a brahma kamal (Saussurea obvallata) flower in bloom - it blooms at night and withers before daybreak | 2015-08-16 | scene 13
+c078 | real | Trishul,Himalayas.jpg | Beautiful view after sunset captured during trekking heading towards Roopkund | 2013-10-08 | scene 14
+c079 | real | Mysterious Skeleton Roopkund Lake Trek route-5.jpg | Mysterious Skeleton Roopkund Lake Trek route-5 Daniel Romanson, Roopkund Lake Trek, cc0 (no licence) | 0011-11-11 | scene 1
+c080 | real | Sunset at Himalayas 5 Trisul - 17.29 PM -.jpg | Sunset events on the Trisul peak on Himalayas at Nandadevi - Panchachulli range, within the time span of 17.15 hours to  | 2013-11-13 | scene 2
+c081 | real | Nanda Ghunti.jpg | Nanda Ghunti | 2017-12-23 | scene 2
+c082 | real | Trishul.jpg | Trishul peak as seen from Bedni Bugyal, Chamoli, Uttaranchal in May 2007 at 6 30 AM. | 31 May 200 | scene 3
+c083 | real | P 20170505 120137.jpg | ali bugyal on roopkund trek | 2017-05-05 | scene 3
+c084 | real | Sunrise over the Nanda Devi Biosphere 02.jpg | Sunrises from behind the Nanda Devi which is part of the boundary wall around the Nanda Devi National Park | 2013-10-17 | scene 4
+c085 | real | Nanda Devi - Hidden Summit, Uttarakhand India 2013.jpg | Uttarakhand (Hindi: उत्तराखण्ड, Sanskrit:उत्तराखण्डराज्यम्), formerly Uttaranchal, is a state in the northern part ofInd | 2013-11-13 | scene 5
+c086 | real | Approaching storm, 7th Brigade Park, Chermside DSCF4125.jpg | As with all of Queensland, 7th Brigade Park, Chermside, experiences summer Thunderstorms. These are usually of short dur | 2008-12-11 | scene 7
+c087 | real | Carmen Sánchez Cañizares.jpg | Carmen Sánchez Cañizares in a laboratory at the University of Oxford | 2019 | scene 8
+c088 | real | Crete Landscape R06.jpg | Crete (Greece): landscape in the neighbourhood of Lentas (municipality of Gortyna) | 2010-05-24 | scene 10
+c089 | real | 1375 Atlas Catalan, Eastern Mediterranean 01.jpg | Old map of the Eastern Mediterranean by Abraham Cresques. Valenciano Atlas, 1375 | 1375 | scene 10
+c090 | real | Kedarnath shrine.jpg | Kedarnath shrine is a Hindu temple dedicated to lord Shiva. It is on the Garhwal Himalayan range near the Mandakini rive | 2016-06-04 | scene 12
+c091 | real | Bud of a brahma kamal (Epiphyllum oxypetalum) flower.jpg | This is the bud of a brahma kamal (Saussurea obvallata) flower | 2015-08-14 | scene 13
+c092 | real | Trishul, Himalayas-7.jpg | Beautiful sunset view captured during trekking heading towards roopkund | 2013-10-08 | scene 14
+c093 | real | Mysterious Skeleton Roopkund Lake Trek route-7.jpg | Mysterious Skeleton Roopkund Lake Trek route-7 Daniel Romanson, Roopkund Lake Trek, cc0 (no licence) | 0011-11-11 | scene 1
+c094 | real | Trisul peak panorama.jpg | Sunset at Trisul (a group of three himalayan mountain peaks) as seen from garud valley in bageshwar district in uttarakh | 2016-02-15 | scene 2
+c095 | real | Nanda Ghunti Lohajung 2.jpg | Sunset on Nanda Ghunti from Lohajung | 2021-10-16 | scene 2
+c096 | real | Way to Ali bugyal from Bedni bugyal - panoramio.jpg | Way to Ali bugyal from Bedni bugyal | Taken on 4 | scene 3
+c097 | real | P 20170505 113700.jpg | jungle before ali bugyal on roopkund trek | 2017-05-05 | scene 3
+c098 | real | Sunrise over the Nanda Devi Biosphere 05.jpg | Sunrises from behind the Nanda Devi which is part of the boundary wall around the Nanda Devi National Park | 2013-10-17 | scene 4
+c099 | real | Temple Of Maa Nanda at Homkund..jpg | Homkund, where the Nanda Devi Badi Jat / Nanda Devi Raj Jat pilgrimage concludes. | 2026-09-22 | scene 5
+c100 | real | Women Performing Dhuska Dance in Nanda Devi Temple, Munsiyari.jpg | On the occasion of Nanda- Ashtami women perform the Dhuska dance in front of the Nanda Devi Temple, Munsiyari, District  | 2024-09-11 | scene 5
+c101 | real | Approaching storm cell 7th Brigade Park Chermside P1430806.jpg | As with all of Queensland, 7th Brigade Park, Chermside, experiences summer Thunderstorms. These are usually of short dur | 2016-03-22 | scene 7
+c102 | real | Denys Wilkinson Building, University of Oxford - Banbury Road.jpg | The Denys Wilkinson Building, formerly known as the Nuclear Physics Laboratory, part of the University of Oxford's Physi | 2008-04-26 | scene 8
+c103 | real | Crete Landscape R02.jpg | Landscape near Vori (Crete, Greece) | 2009-06-15 | scene 10
+c104 | real | Map of the Sea People invasions in the Aegean Sea and Eastern Mediterranean at t | Map of the Sea People invasions in the Aegean Sea and Eastern Mediterranean at the end of the Late Bronze Age | 2019-05-11 | scene 10
+c105 | real | Pony's Shelter .jpg | Pony's Shelter near to kedarnath ji temple. | 2018-05-28 | scene 12
+c106 | real | Brahma kamal at Valley of flowers national park, India.jpg | Brahma kamal at Valley of flowers national park, India. | 2022-08-17 | scene 13
+c107 | real | Mysterious Skeleton Roopkund Lake Trek route-6.jpg | Mysterious Skeleton Roopkund Lake Trek route-6 Daniel Romanson, Roopkund Lake Trek, cc0 (no licence) | 0011-11-11 | scene 1
+c108 | real | A Roopkund dawn - panoramio.jpg | A Roopkund dawn | Taken on 2 | scene 1
+c109 | real | Trisul peak from bedni bugyal.jpg | Trisul peak from Bedni Bugyal | 2021-10-21 | scene 2
+c110 | real | Dronagiri and Nanda Ghunti.jpg | Dronagiri (Left) and Nanda Ghunti (Right) | 2017-12-23 | scene 2
+c111 | real | Chowkhamba from Bedni Bugyal - panoramio.jpg | Chowkhamba from Bedni Bugyal | Taken on 1 | scene 3
+c112 | real | P 20170505 091757 HDR.jpg | jungle above Didna Village on roopkund trek | 2017-05-05 | scene 3
+c113 | real | Maa Naina Devi Temple, Mallital, Nainital, Uttarakhand, India.jpg | A well known Shakti Peeths of Hindu religion, Naina Devi Temple is sacred place of great devotion in Nainital. Goddess N | 2021-09-13 | scene 5
+c114 | real | Storm clouds, 7th Brigade Park, Chermside DSCF5185.jpg | As with all of Queensland, 7th Brigade Park, Chermside, experiences summer Thunderstorms. These are usually of short dur | 2009-02-19 | scene 7
+c115 | real | Oxford - Rose Lane - View ESE on Entrance to Magdalen College, Daubeny laborator | Oxford - Rose Lane - View ESE on Entrance to Magdalen College, Daubeny laboratory 1733 by William Townesend, Refaced 182 | 2011-06-18 | scene 8
+c116 | real | Crete Landscape R14.jpg | Crete (Greece): landscape in the neighbourhood of Lentas (municipality of Gortyna) | 2010-05-25 | scene 10
+c117 | real | Map of the Central and Eastern Mediterranean Sea, showing Aeneas' journeys.jpg | Map of the Central and Eastern Mediterranean Sea, showing Aeneas' journeys | 1608 | scene 10
+c118 | real | Mystic BrahmaKamal 2.jpg | Rare exotic Brahmakamal spotted on way to Hemkund Sahib | 2015-08-06 | scene 13
+c119 | real | Mysterious Skeleton Roopkund Lake Trek route-10.jpg | Mysterious Skeleton Roopkund Lake Trek route-10 Daniel Romanson, Roopkund Lake Trek, cc0 (no licence) | 0011-11-11 | scene 1
+c120 | real | Greeted by the sunrays,Roopkund trail - panoramio.jpg | greeted by the sunrays,Roopkund trail | Taken on 1 | scene 1
+c121 | real | Sunset at Himalayas 6 Panchachulli - 17.20 PM -.jpg | Sunset events on the Trisul peak on Himalayas at Nandadevi - Panchachulli range, within the time span of 17.15 hours to  | 2013-11-13 | scene 2
+c122 | real | Interval.jpg | This image captured at Bedini Bugyal en route Roopkund trek, Uttarakhand, India. In the background Nanda Ghunti (left) a | 2014-09-23 | scene 2
+c123 | real | Bedni bugyal - panoramio.jpg | bedni bugyal | Taken on 1 | scene 3
+c124 | real | Mt Choukhamba.jpg | Mount Choukhamba as seenfrom Bedini Bugyal en route Roopkund trek, Uttarakhand, India | 2014-09-23 | scene 3
+c125 | real | Maa Naina Devi Temple, Nainital, Uttarakhand, India.jpg | A well known Shakti Peeths of Hindu religion, Naina Devi Temple is sacred place of great devotion in Nainital. Goddess N | 2021-09-13 | scene 5
+c126 | real | Storm clouds, 7th Brigade Park, Chermside DSCF5195.jpg | As with all of Queensland, 7th Brigade Park, Chermside, experiences summer Thunderstorms. These are usually of short dur | 2009-02-19 | scene 7
+c127 | real | CSIR platinum jubliee science exibition.jpg | CSIR,CCMB. దేశ పురోగతి అనేది అక్కడి పరిశోధన సంస్థల పైన ఆధారపడుతుంది.ఆయా సంస్థల ఆవిష్కరణల ఫలితాల వలనే సహజవనరుల వినియోగం మ | 9 January  | scene 9
+c128 | real | Crete Landscape R07.jpg | Crete (Greece): landscape in the neighbourhood of Lentas (municipality of Gortyna) | 2010-05-24 | scene 10
+c129 | real | 1695 Dutch map of the Eastern Mediterranean showing the travels of St. Paul.jpg | 1695 Dutch map of the Eastern Mediterranean showing the travels of St. Paul | 1695 | scene 10
+c130 | real | Saussurea obvallata (DC.) Sch. Bip. (7851509462).jpg | Asteraceae (aster, daisy, or sunflower family) » Saussurea obvallata (DC.) Sch. Bip. so-SUR-ree-a -- named for Nicolas-T | 2012-08-03 | scene 13
+c131 | real | Mysterious Skeleton Roopkund Lake Trek route-1.jpg | Mysterious Skeleton Roopkund Lake Trek route-1 Daniel Romanson, Roopkund Lake trel, CC0 (no licence) | 2011-11-11 | scene 1
+c132 | real | Mount Rudranath.jpg | View from rudranath peak, as you can see peaks of mount trisul and several other high peaks of himalayas | 2025-06-02 | scene 2
+c133 | real | Mesmerised.jpg | A traveller looks mesmerised seeing the beauty of Nanda Ghunti Peak, Uttarakhand, India | 2014-09-25 | scene 2
+c134 | real | Bedni bugyal - panoramio (1).jpg | Bedni bugyal | Taken on 1 | scene 3
+c135 | real | Mount Choukhamba.jpg | Mount Choukhamba as seen en route Roopkund trek, Uttarakhand, India | 2014-09-22 | scene 3
+c136 | real | SDRF Uttarakhand search & rescue course at Auli, Nanda Devi Institute of Adventu | SDRF Uttarakhand S&amp;R training at AULI, Nanda Devi Institute of Adventure Sports and Outdoor Education (NDI ). Simila | 2015-02-13 | scene 4
+c137 | real | Lohaghat, Uttarakhand, India Himalayan Range November 2013.jpg | Taken at Lohaghat , Uttarakhand , India Uttarakhand (Hindi: उत्तराखण्ड, Sanskrit:उत्तराखण्डराज्यम्), formerly Uttarancha | 2013-11-11 | scene 5
+c138 | real | Clouds after the storm, 7th Brigade Park Chermside DSCF4711.jpg | As with all of Queensland, 7th Brigade Park, Chermside, experiences summer Thunderstorms. These are usually of short dur | 2008-12-30 | scene 7
+c139 | real | Crete Landscape R13.jpg | Crete (Greece): landscape in the neighbourhood of Lentas (municipality of Gortyna) | 2010-05-25 | scene 10
+c140 | real | Eastern Mediterranean and West Asia (regional map).png | Map (regional) of the Eastern Mediterranean and Western Asia (EM/WA). The EM/WA regions are shown in green, with lines i | 2026-01-31 | scene 10
+a01 | AI STILL | small-lake-snow | a very small green glacial lake in a bowl of rock and snow high in the Himalayas, thin morning light | scene 1
+a02 | AI STILL | postcard-blank | an old travel postcard with worn edges and a red ink stamp mark lying on a wooden table, no readable text | scene 1
+a03 | AI STILL | rock-bowl-aerial | a tiny round lake at the foot of huge snowy Himalayan peaks, high aerial view, cold blue light | scene 2
+a04 | AI STILL | lake-under-ice | clear shallow water under thin broken ice with dark stones at the bottom, close view | scene 2
+a05 | AI STILL | meadow-trail | a narrow footpath across a vast green alpine meadow toward snowy mountains, soft morning light | scene 3
+a06 | AI STILL | steep-snow-path | a steep icy path climbing through rocks and snow, clouds below, harsh light | scene 3
+a07 | AI STILL | melting-snow-stones | melting snow uncovering old pale bones and wooden pieces between stones, respectful wide view, soft light | scene 4
+a08 | AI STILL | leather-slipper-ice | an ancient worn leather slipper lying on wet stones beside melting ice, close view | scene 4
+a09 | AI STILL | royal-procession-far | a tiny line of travelers with umbrellas and torches on a mountain ridge, silhouettes from very far away, no faces, dusk | scene 5
+a10 | AI STILL | dark-cloud-peaks | a huge dark storm cloud closing over snowy Himalayan peaks, last sunlight | scene 5
+a11 | AI STILL | snow-covered-lake | a mountain bowl completely buried in deep fresh snow, no lake visible, grey light | scene 6
+a12 | AI STILL | magazine-1962 | a 1960s magazine open on a wooden desk with a mountain photograph, reading lamp, no readable text | scene 6
+a13 | AI STILL | hail-impact | large hailstones hitting bare rocks high in the mountains, motion blur, dark sky | scene 7
+a14 | AI STILL | hailstones-ground | big round hailstones covering a stony mountain slope, cold light after a storm | scene 7
+a15 | AI STILL | lab-bone-sample | a small bone fragment in a glass dish under a laboratory lamp, clean white light | scene 8
+a16 | AI STILL | dna-tubes | rows of small plastic sample tubes in a blue-lit laboratory rack, close view | scene 9
+a17 | AI STILL | three-threads | three threads of different color crossing on dark cloth, macro, soft light | scene 9
+a18 | AI STILL | mediterranean-harbor-1800 | a small eastern Mediterranean harbor with sailing ships around 1800, warm evening light, no people | scene 10
+a19 | AI STILL | thousand-year-clock | two hourglasses standing far apart on a stone ledge, snow falling between them, dramatic light | scene 10
+a20 | AI STILL | empty-ridge-night | a lonely Himalayan ridge at night with a single small campfire far away, stars above | scene 11
+a21 | AI STILL | mule-track-loads | empty saddlebags and ropes on a stone wall beside a mountain mule track, morning light | scene 12
+a22 | AI STILL | bare-lake-shore | an empty stony lake shore with only a few pale fragments left, overcast light | scene 12
+a23 | AI STILL | flowers-meadow-mist | pale mountain flowers in a misty high meadow, tiny stone shrine far behind, dawn | scene 13
+a24 | AI STILL | lake-freezing-dusk | a small mountain lake freezing over at dusk, first stars, deep blue light | scene 14
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 48.7s)
+  0.58  सोचिए,
+  1.62  आपके हाथ में एक पुराना पोस्टकार्ड है.
+  4.38  तस्वीर में हिमालय की एक छोटी सी झील है,
+  7.46  चारों तरफ बर्फ और चट्टानें.
+  9.65  देखने में सुंदर,
+  11.06  अब ज़रा ध्यान से देखिए.
+  13.00  झील के किनारे जो सफेद टुकड़े पड़े हैं,
+  15.69  वे पत्थर नहीं हैं,
+  17.21  वे इंसानों की हड्डियाँ हैं.
+  19.19  एक या दो लोगों की नहीं,
+  21.13  सैकड़ों लोगों की.
+  22.54  यहाँ कोई गाँव नहीं है,
+  24.33  कोई किला नहीं,
+  25.61  कोई युद्ध का मैदान नहीं.
+  27.61  तो इतने लोग पाँच हज़ार मीटर की ऊँचाई पर क्या कर रहे थे?
+  31.61  और जब वैज्ञानिकों ने इनका DNA देखा,
+  34.33  तो एक ऐसा जवाब मिला,
+  36.15  जिसकी किसी ने उम्मीद नहीं की थी.
+  38.55  इनमें से कुछ लोगों के पुरखे भारत के थे ही नहीं.
+  41.76  पोस्टकार्ड के कोने पर एक लाल मुहर लगी है,
+  44.64  खतरा. चलिए, इसे पलटकर देखते हैं.
+SCENE 02 (chapter card: झील) (length 49.2s)
+  0.42  पहला पोस्टकार्ड झील का है। नाम है रूप कुंड,
+  4.21  जिला चमोली,
+  5.44  उत्तराखंड। ऊँचाई पाँच हज़ार मीटर से कुछ ज़्यादा।
+  10.08  एक तरफ़ त्रिशूल पर्वत खड़ा है,
+  12.41  सात हज़ार एक सौ बीस मीटर ऊँचा,
+  15.12  और दूसरी तरफ़ नंदा घुन्टी। इनके बीच चट्टानों के एक कटोरे में
+  20.15  यह झील बैठी है। नाम जितना बड़ा है,
+  23.27  झील उतनी ही छोटी है। इसकी चौड़ाई मुश्किल से चालीस मीटर है
+  27.99  और गहराई करीब तीन मीटर,
+  30.07  यानी आप दो मिनट में इसका चक्कर लगा लें। अगर सांस सात दे।
+  34.39  साल के ज़्यादातर महीने यह बर्फ के नीचे दबी रहती है।
+  38.06  बर्फ पिघलती है तो कुछ हफ़्तों के लिए पानी साफ़ दिखता है और तब
+  42.61  पानी के नीचे वे दिखाई देते हैं। इसीलिए इसका दूसरा नाम है
+  47.17  कंकाल झील।
+SCENE 03 (length 50.2s)
+  0.58  दूसरा पोस्टकार्ड रास्ते का है। गाड़ी लोहाजंग तक जाती है
+  4.82  और वहाँ से वान या दीदना गाँव तक। उसके आगे सिर्फ पैर। पहले घना जंगल आता है,
+  11.05  फिर पेड़ खत्म हो जाते हैं और सामने खुलता है बेदनी बुग्याल।
+  15.26  फूलों से भरा घास का एक विशाल मैदान।
+  18.02  यहाँ से त्रिशूल और नंदा घुंटी साफ दिखते हैं।
+  21.02  यह रास्ते का नरम हिस्सा है। इसके बाद पत्थर,
+  24.38  बर्फ और पतली हवा।
+  26.17  भगवा बासा से झील तक की आखिरी चढ़ाई सबसे मुश्किल मानी जाती है।
+  30.97  आने जाने में आमतौर पर पाँच दिन लगते हैं
+  33.85  और सबसे अच्छा समय है सितंबर के बीच से अक्टूबर तक। आज के जूते,
+  39.10  आज के टेंट और मौसम की खबर के साथ भी यह आसान नहीं है।
+  43.44  अब इसी रास्ते को चमड़े की चप्पल में सोचिए,
+  46.24  क्योंकि वहाँ हड्डियों के साथ चमड़े की चप्पलें भी मिली हैं।
+SCENE 04 (chapter card: रेंजर की खोज) (length 48.9s)
+  0.47  तीसरा पोस्टकार्ड साल उन्नीस सौ बयालीस का है.
+  3.75  दूसरा विश्व युद्ध चल रहा है और भारत पर अंग्रेजों का राज है.
+  8.11  हरिकिशन मधवाल नाम के एक वन रेंजर इस झील तक पहुँचते हैं
+  12.19  और ये कंकाल एक बार फिर दुनिया के सामने आते हैं.
+  15.40  अंग्रेज अफसरों को जो पहला डर हुआ,
+  17.74  वह अपने समय का डर था.
+  19.59  कहीं ये जापानी सैनिक तो नहीं जो छुपकर हिमालय के रास्ते घुस रहे थे?
+  24.37  जाँच हुई और यह डर जल्दी खत्म हो गया.
+  27.91  हड्डियाँ बहुत पुरानी थीं.
+  29.98  इनके साथ लकड़ी की चीज़ें मिलीं,
+  32.26  लोहे के भाले की नोकें,
+  34.08  चमड़े की चप्पलें और अंगूठियाँ.
+  36.90  ठंड इतनी थी कि साल दो हज़ार तीन में
+  40.02  जब एक टीम कुछ कंकाल निकाल कर लाई तो उनमें से कुछ पर मांस तक बचा हुआ था.
+  45.47  जापानी नहीं थे तो फिर कौन थे?
+SCENE 05 (chapter card: राजा की कथा) (length 50s)
+  0.48  चौथा पोस्टकार्ड एक कहानी है।
+  2.83  यहाँ के लोगों के लिए नंदा देवी सिर्फ एक पहाड़ नहीं,
+  6.46  इस इलाके की देवी है। हर बारह साल में उनकी एक बड़ी यात्रा निकलती है।
+  11.53  नंदा देवी राजजात और वह इसी झील के पास से गुजरती है।
+  15.85  लोक कथा कहती है कि बहुत पहले कन्नौज के राजा जसधवल
+  19.51  इसी यात्रा पर निकले थे। साथ में उनकी गर्भवती रानी थी।
+  23.74  नौकर चाकर थे और नाचने गाने वालों की टोली भी।
+  27.28  पवित्र रास्ते पर जश्न हुआ,
+  29.43  मर्यादा टूटी और देवी नाराज़ हो गई।
+  32.55  फिर आसमान से बड़े बड़े ओले बरसे
+  35.04  और रूपकुंड के पास पूरा काफिला वहीं रह गया। यह कथा है
+  39.50  सबूत नहीं,
+  40.61  लेकिन इसे याद रखिए क्योंकि कुछ साल बाद वैज्ञानिकों ने खोपड़ियों को देखा
+  45.74  और उन्हें इस कथा की एक बात बहुत जानी पहचानी लगी।
+SCENE 06 (length 51.6s)
+  0.49  लेकिन उससे पहले एक नाकाम सफर। साल उन्नीस सौ बासठ में
+  5.57  स्वामी प्रणवानंद ने एक पत्रिका में रूपकुंड पर लेख लिखा।
+  9.85  उन्होंने बताया कि उन्हें झील के पास पांच सौ से ज्यादा लोगों के अवशेष मिले हैं।
+  14.85  लेख पढ़कर बंगाल के कुछ नौजवानों ने ठान लिया कि यह राज वही खोलेंगे।
+  19.89  स्वामी जी ने पहले उन्हें रोका। कहा, जगह खतरनाक है।
+  24.08  वे नहीं माने। अगले साल दो अक्टूबर को
+  27.83  वे रूपकुंड पहुंच गए। और वहाँ कुछ नहीं था। न झील,
+  32.32  न हड्डियाँ। सब कुछ लगभग बीस फुट ताजी बर्फ के नीचे था।
+  37.10  रास्ते में उन्होंने वाण गाँव में राजा वाला लोकगीत भी ढूँढा था
+  40.94  और उन्हें ऐसा कोई नहीं मिला जो उसे गा सके।
+  44.29  टीम के एक सदस्य तो इस नतीजे पर पहुँचे कि कथा सच्ची नहीं है।
+  48.64  झील ने उन्हें खाली हाथ लौटा दिया।
+SCENE 07 (chapter card: ओलों का सुराग) (length 49.8s)
+  0.47  पाँचवां पोस्टकार्ड प्रयोगशाला से आया है। कुछ खोपड़ियों पर चोट के निशान थे।
+  5.63  अजीब बात यह थी कि चोट सामने से या बगल से नहीं,
+  9.02  ऊपर से आई लगती थी,
+  10.70  जैसे किसी गोल चीज से। तलवार ऐसा निशान नहीं छोड़ती।
+  14.82  साल दो हज़ार चार में भारत और यूरोप के वैज्ञानिकों की एक टीम वहाँ गई
+  19.21  और उसके बाद एक जवाब सामने आया। ओले,
+  22.34  क्रिकेट की गेंद जितने बड़े ओले,
+  24.59  खुला पहाड़,
+  25.85  सिर छुपाने की कोई जगह नहीं और आसमान से गिरते बर्फ के गोले।
+  30.64  ऑक्सफोर्ड में हड्डियों की उम्र जांची गई
+  33.29  तो तारीख निकली करीब आठ सौ पचास ईसवी।
+  36.59  सब कुछ जुड़ता हुआ लगा। एक समूह,
+  39.54  एक दिन,
+  40.49  एक तूफान और लोग कथा भी तो यही कह रही थी।
+  44.17  कई साल तक यही रूपकुंड का जवाब माना गया। लगा कि मामला बंद हो गया।
+SCENE 08 (length 46.9s)
+  0.42  पर इस जवाब में एक दरार थी.
+  2.82  जिन हड्डियों की बारीकी से जांच हुई,
+  5.21  उनमें ऐसी ताज़ा चोट जो मौत के समय लगी हो और कभी भरी न हो,
+  10.22  सिर्फ तीन लोगों में साफ मिली.
+  12.40  रिपोर्ट लिखने वालों ने खुद कहा कि ओले एक संभावना है,
+  16.56  लेकिन वजह कुछ और भी हो सकती है.
+  19.03  दूसरी मुश्किल यह जगह खुद थी.
+  21.47  यहाँ चट्टानें खिसकती रहती हैं और यात्री और ट्रैकर हड्डियों को उठाते,
+  26.55  हिलाते और साथ ले जाते रहे हैं.
+  29.34  यानी कोई नहीं कह सकता कि कौन कहाँ गिरा था.
+  32.62  एक और बात थी.
+  34.06  कुछ लोगों का कद बहुत लंबा और शरीर बहुत मज़बूत था
+  37.73  और कुछ का छोटा और पतला.
+  39.81  क्या ये सच में एक ही काफिले के लोग थे?
+  42.52  इसका जवाब हड्डी के बाहर नहीं,
+  44.68  हड्डी के अंदर था.
+SCENE 09 (chapter card: DNA का जवाब) (length 47.3s)
+  0.41  छठा पोस्टकार्ड सबसे नया है.
+  2.83  वैज्ञानिकों की एक बड़ी टीम ने रूपकुंड के अड़तीस लोगों की हड्डियों से DNA निकाला.
+  7.60  पहले पुराने अंदाजों की जांच,
+  10.10  क्या यह कोई फौज थी?
+  11.70  अड़तीस में से तेइस मर्द थे और पंद्रह औरतें.
+  14.80  फौज का हिसाब ऐसा नहीं होता.
+  16.82  क्या ये परिवार थे?
+  18.37  एक भी जोड़ी आपस में रिश्तेदार नहीं निकली.
+  21.05  क्या कोई महामारी फैली थी?
+  22.97  किसी बीमारी के कीटाणु का निशान नहीं मिला.
+  25.89  हालांकि वैज्ञानिकों ने साफ कहा कि न मिलने का मतलब यह नहीं
+  30.18  कि बीमारी थी ही नहीं.
+  31.93  फिर आया असली नतीजा.
+  33.85  ये अड़तीस लोग एक समूह नहीं थे.
+  36.25  ये तीन अलग अलग समूह थे.
+  38.33  पहले समूह में तेइस लोग थे
+  40.41  और उनका DNA आज के भारत और आसपास के लोगों जैसा था.
+  44.38  यहाँ तक किसी को हैरानी नहीं हुई.
+SCENE 10 (length 48.2s)
+  0.41  हैरानी सातवें पोस्टकार्ड पर है, क्योंकि उस पर हिमालय की नहीं,
+  4.57  समुद्र की तस्वीर है। दूसरे समूह के चौदह लोगों का DNA सबसे ज़्यादा जिनसे मिला,
+  10.41  वे आज यूनान और उसके द्वीप क्रीट में रहते हैं। पूर्वी भूमध्य सागर के लोग,
+  15.52  हिमालय की एक झील में और तीसरे समूह में था सिर्फ एक इंसान,
+  20.28  जिसका रिश्ता दक्षिण पूर्व एशिया से निकला। अब सबसे बड़ा झटका,
+  24.78  ये सब एक साथ नहीं मरे थे।
+  27.06  भारतीय समूह की हड्डियाँ सातवीं से दसवीं सदी के बीच की हैं। यूनान
+  31.42  जैसे DNA वाले लोग और वह अकेला इंसान,
+  34.44  इन दोनों की तारीख सत्रहवीं से बीसवीं सदी के बीच निकली,
+  37.89  यानी मोटे तौर पर सन अठारह सौ के आसपास।
+  41.24  दोनों के बीच लगभग एक हज़ार साल का फासला,
+  44.29  एक झील और उसमें एक से ज़्यादा हाथ से।
+SCENE 11 (length 53s)
+  0.42  तो एक तूफान वाली कहानी टूट गई।
+  3.12  पुराने समूह के लोग भी शायद एक ही दिन नहीं मरे,
+  6.42  क्योंकि उनमें से कुछ की तारीखें आपस में मेल नहीं खाती।
+  10.26  हो सकता है कि अलग अलग समय पर अलग अलग लोग
+  13.47  इसी रास्ते पर फंसे हों। यह रास्ता नंदा देवी की यात्रा का रास्ता है,
+  18.41  इसलिए कुछ लोग तीर्थ यात्री रहे हों,
+  20.93  यह मुमकिन लगता है। पर बाद वाले समूह का क्या?
+  24.73  सन अठारह सौ के आस पास भूमध्य सागर के इलाके के चौदह लोग,
+  29.68  जो आपस में रिश्तेदार नहीं थे,
+  31.87  यहाँ क्यों आए?
+  33.20  वे व्यापारी थे,
+  34.80  यात्री थे या कुछ और?
+  37.36  यहाँ से तिब्बत जाने वाले किसी व्यापारिक रास्ते का सबूत नहीं मिलता।
+  42.00  जिन स्रोतों को हमने पढ़ा,
+  43.91  उनमें से किसी के पास इसका पक्का जवाब नहीं है।
+  47.19  वैज्ञानिकों ने एक पुराना सवाल सुलझाया और बदले में एक नया सवाल दे दिया।
+SCENE 12 (chapter card: गायब होती हड्डियाँ) (length 44.6s)
+  0.49  और जवाब ढूँढ़ने का समय कम हो रहा है।
+  3.35  आठवां पोस्टकार्ड सबसे उदास है।
+  6.02  साल दो हज़ार पाँच में एक अखबार ने लिखा
+  8.82  कि रूपकुंड के कंकाल लगातार कम हो रहे हैं
+  12.10  और अगर कुछ नहीं किया गया तो ये पूरी तरह गायब हो सकते हैं।
+  16.34  इन्हें कोई बर्फ नहीं ले जा रही,
+  18.56  इन्हें लोग ले जा रहे हैं। जिले के अधिकारी ने बताया था
+  22.50  कि सैलानी, ट्रैकर और उत्सुक लोग हड्डियाँ खच्चरों पर लाद कर ले जाते हैं
+  27.45  और कहा था कि इस जगह की हिफाजत ज़रूरी है। ज़रा सोचिए,
+  31.71  हर हड्डी किसी इंसान की आखिरी निशानी है
+  34.65  और हर हड्डी में वह जानकारी है जो शायद और कहीं नहीं बची।
+  38.58  एक यादगार के लिए उठाया गया टुकड़ा किसी की कहानी हमेशा के लिए मिटा सकता है।
+SCENE 13 (length 51s)
+  0.36  वापसी में रास्ता फिर बेदनी बुगियाल से गुजरता है।
+  3.96  यहाँ एक छोटा कुंड है। नंदा देवी का पुराना मंदिर है
+  8.07  और लोग यहाँ अपने पुरखों को याद करते हैं।
+  11.30  स्थानीय मान्यता है कि इन ऊँचे मैदानों में शोर नहीं करना चाहिए,
+  15.64  फूल नहीं तोड़ने चाहिए,
+  17.55  बाँसुरी नहीं बजानी चाहिए
+  19.70  क्योंकि यह देवताओं का घर है। विज्ञान यह नहीं मानता
+  23.62  कि शोर न करने से तूफान रुक जाता है,
+  26.46  लेकिन इस नियम के पीछे एक समझदारी है। यह जगह नाज़ुक है
+  31.21  और यहाँ इंसान मेहमान है।
+  33.55  साल दो हज़ार अठारह में
+  35.45  उत्तराखंड के हाई कोर्ट ने भी बुगियालों में रात रुकने पर रोक लगाई ताकि ये मैदान बचे रहें।
+  41.69  पुरानी मान्यता और नया कानून दोनों एक ही बात कह रहे थे:
+  46.11  आइए, देखिए और जैसा मिला था वैसा छोड़ जाइए।
+SCENE 14 (length 28.3s)
+  0.48  आखिरी पोस्टकार्ड वही है जिससे हमने शुरू किया था.
+  4.33  छोटी सी झील,
+  5.70  बर्फ और सफ़ेद टुकड़े.
+  8.08  अब हम जानते हैं कि ये एक राजा का काफ़िला नहीं,
+  11.22  कम से कम दो अलग ज़मानों के लोग हैं जिनके बीच हज़ार साल हैं.
+  15.66  दोनों अलग दुनिया के थे,
+  17.44  बस एक ही झील पर दोनों का सफ़र ख़त्म हुआ.
+  20.27  सर्दी आएगी, झील जम जाएगी और पोस्टकार्ड फिर सफ़ेद हो जाएगा.
+  24.83  उस पर भेजने वाले का नाम आज भी नहीं लिखा है.

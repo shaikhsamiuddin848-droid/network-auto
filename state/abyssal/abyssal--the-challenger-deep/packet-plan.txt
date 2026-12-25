@@ -1,0 +1,500 @@
+You are the picture editor for the faceless YouTube channel ABYSSAL (English, engine E1 Doc-VO). Video: "Challenger Deep: A Dive to the Bottom of the Ocean".
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "DIVE": one submersible descent; depth/pressure/light gauges
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): counter (DEPTH / PRESSURE), meter (LIGHT).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: anamalie, symbiosis, dragonandtoast, penumbra.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Deepwater Horizon oil spill - May 24, 2010.jpg | Description from NASA (source): "NASA's Terra Satellites Sees Spill on May 24 Sunlight illuminated the lingering oil sli | 2010-05-24 | scene 16
+c002 | real | Titanic wreck bow.jpg | View of the bow of the RMS Titanic photographed in June 2004 by the ROV Hercules during an expedition returning to the s | 2004-06 | scene 7
+c003 | real | 330-ps-9873--428-gx-usn-10446612 15357890721 o.jpg | 330-PS-9873 (428-GX-USN 10446612): U.S. Navy Bathyscaphe Trieste (1958-1963). Just before her record dive to the bottom  | 2014-09-24 | scene 1
+c004 | real | Mariana Trench Map 1907.jpg | Otto Krummel's map of the Mariana Trench. In: "Handbuch der Ozeanographie", 1907. | 1907 | scene 2
+c005 | real | GEBCO 2019 bathymetry Challenger Deep and Sirena Deep.jpg | GEBCO 2019 bathymetry of the Challenger Deep and the Sirena Deep. (a) Mariana Trench multibeam bathymetry data gridded a | 2021-05-18 | scene 2
+c006 | real | World elevation map.png | This is an height map of the planet earth at approximately 1.8km per pixel (at the equator). It uses an Equirectangular  | 2023-07-28 | scene 3
+c007 | real | Seamounts and Abyssal Hills Mapped From Space (154078 - seamounts swot 2024 2160 | There are better maps of the Moon’s surface than of the bottom of Earth’s ocean. Researchers have been working for decad | 1 April 20 | scene 3
+c008 | real | Challenger H2017 82 2.jpg | Drawn by Royal Navy sub-lieutenant navigator Swire on the HMS Challenger during the scientific voyage of 1872-1876. His  | 1874-02-16 | scene 4
+c009 | real | Echo Sounding USN.jpg | 010406-N-0000X-002 File Photo -- An illustration depicting the underwater mapping capability of USNS Bowditch (T-AGS 62) | scene 5
+c010 | real | Rolex Deepsea Sea-Dweller 116660 Blue Dial 'James Cameron'.jpg | Rolex Deepsea Sea-Dweller 116660 Blue Dial. Notice the relatively large distance bwtween the date window and minute mark | 2017-02-08 | scene 6
+c011 | real | Susan Avery speaking at a dockside ceremony in June 2013 to celebrate the arriva | Susan Avery speaking at a dockside ceremony in June 2013 to celebrate the arrival of DEEPSEA CHALLENGER vehicle donated  | 2013-06-14 | scene 6
+c012 | real | Lander Skaff.jpg | Auf diesem Bild kann man den Lander Skaff sehen. Der Auftriebskörper besteht aus Syntactic Foam (weiße Blöcke- rechts un | 2019-09-10 | scene 7
+c013 | real | Skeletal morphology of holotype hadal snailfish P. swirei.jpg | a) Skeletal morphology of holotype hadal snailfish, Pseudoliparis swirei, from micro-computed tomography. Amphipod prey  | 2019-03-23 | scene 8
+c014 | real | Strange spoon worm, an elegant sea pen, a stalked crinoid, and two xenophyophore | Mountains in the Sea Expedition. Phenomenal line-up of organisms representing the great diversity on Balanus Seamount -  | 2004-05 | scene 8
+c015 | real | Map of the Kermadec and Tonga subduction trench.jpg | Map of the Kermadec and Tonga subduction trench. At this trench the Pacific Plate is moving west, towards New Caledonia, | 2021-03-04 | scene 9
+c016 | real | Jacques Piccard (1979).jpg | Prins Bernhard en prof.dr. Jacques Piccard aanwezig bij de opening van de tentoonstelling "Expozee" in Den Haag 25 oktob | 1979-10-25 | scene 10
+c017 | real | ROV Kaiko Launcher P5123681.jpg | Launcher of the Remotely Operated Vehicle Kaiko. Photographed on the open house day of JAMSTEC Headquarters in Yokosuka, | 2018-05-12 | scene 11
+c018 | real | Sea cucumber swimming near Puerto Rico April 2015.png | A sea cucumber swimming near Puerto Rico. | Sometime b | scene 11
+c019 | real | Cay sand.JPG | Cay foraminifera sand under a microscope, from Warraber Island - Torres Strait . Photo by DE Hart 2003. | 2003 | scene 12
+c020 | real | Sediment core collection and processing.jpg | (a) An overview of sediment core collection and processing for micropaleontological research. (b) Ocean-floor sediment s | 2020-09-24 | scene 12
+c021 | real | USNS Sumner (T-AGS 61).jpg | A starboard side view of the PATHFINDER CLASS: SURVEYING SHIP USNS SUMNER (T-AGS 61), underway off the coast of Hawaii ( | 2001-08-26 | scene 13
+c022 | real | Campagne FUTUNA - Visualisation de la bathymétrie fournit par le sondeur multifa | Multibeam echosounder bathymetry | 10 August  | scene 13
+c023 | real | Photo of Dr. Dawn Wright with Snoopy at Challenger Deep 071222 in the submersibl | This photograph was taken by submersible pilot and explorer Victor L. Vescovo onboard the Deep Submergence Vessel (DSV)  | 2022-07-12 | scene 14
+c024 | real | Mothership Pressure Drop passes iceberg.jpg | The mothership Pressure Drop passing an iceberg | 2019-02-02 | scene 14
+c025 | real | Victor Lance Vescovo.jpg | Victor Vescovo on board his ship Pressure Drop picture taken during the Five Deeps Expedition | 2018-10-24 | scene 14
+c026 | real | Plastic Bag Jelly Fish.jpg | An exhibit at the Mote Marine Aquarium that displayed plastic bags in the ocean that look similar to jelly fish. | 2018-09-16 | scene 15
+c027 | real | Sullivan Views the Earth - GPN-2000-001082.jpg | Astronaut Kathryn D. Sullivan, 41-G mission specialist, uses binoculars for a magnified viewing of Earth through Challen | 1984-10-06 | scene 15
+c028 | real | Landsat Plumbs the (Shallow) Depths (153529 - oli2 lrg).jpg | As the workhorses for Earth science from space, Landsat satellites have imaged Earth’s land surfaces uninterrupted for o | 4 November | scene 2
+c029 | real | Screen showing view from ROV Jason (OOI 219).jpg | ~1500 m beneath the R/V Atlantis at the summit of Axial Seamount streams live video of the active hydrothermal vent call | 5 July 202 | scene 3
+c030 | real | HMS Challenger (1858).jpg | HMS Challenger. Illustration for The Illustrated London News, 14 December 1872. (launched 1858) Reprinted for The Report | 14 Decembe | scene 4
+c031 | real | Admiralty Manual Plate N.jpg | Ship's boat with echo sounding gear. From: Admiralty Manual of Hydrographic Surveying, Second edition, 1948 | 1948-12-31 | scene 5
+c032 | real | Rolex Deepsea Sea-Dweller 116660 Blue Dial 'James Cameron' (without background,  | Rolex Deepsea Sea-Dweller 116660 Blue Dial. This Blue Dial model was released to honor James Cameron's 10,898.4 metres ( | 2017-02-08 | scene 6
+c033 | real | Don Walsh and James Cameron in front of the Bathyscaph Trieste.jpg | Filmmaker James Cameron, left, and Don Walsh meet by the Trieste at the National Museum of the U.S. Navy in Washington,  | 2013-06-10 | scene 6
+c034 | real | USS NImitz CVN-68 Apra Harbor, Guam.JPG | SANTA RITA, Guam (June 24, 2020) The aircraft carrier USS Nimitz (CVN 68) enters Apra Harbor prior to mooring at Naval B | 2020-06-24 | scene 6
+c035 | real | Detached rusticles hires.jpg | Detached rusticles below starboard side anchor indicating that the rusticles pass through a cycle of growth, maturation  | 2003 | scene 7
+c036 | real | Echiuridae.jpg | Spoon worm (Echiura) | scene 8
+c037 | real | Hokulea Homecoming 2017 (35396838326).jpg | Many world renowned speakers came to celebrate the homecoming of the Hokulea. Several panel discussions focused on the i | Taken on 1 | scene 10
+c038 | real | ROV Kaiko Mk-IV P5123684.jpg | Kaiko Mk-IV, a remotely-operated underwater vehicle . Photographed on the open house day of the JAMSTEC Headquarters in  | 2018-05-12 | scene 11
+c039 | real | Deep sea hydrothermal sea vent cucumber Chiridota heheva.jpg | The sampling site of the sea cucumber Chiridota heheva at the Kairei vent field of the Indian Ocean, and a photo taken f | 2024-01-04 | scene 11
+c040 | real | Haeckel Stephoidea.jpg | (top center): Lithocircus magnificus (Haeckel) = Lithocircus sp.?, living animal (top left): Semantis sigillum (Haeckel) | 1904 | scene 12
+c041 | real | USS Sumner County (LST-1148).jpg | Tank landing ship USS Sumner County (LST-1148) underway off the coast of Oahu, Hawaii. Note ship's crew manning the rail | 1968-05-17 | scene 13
+c042 | real | Campagne FUTUNA - Visualisation de la bathymétrie fournit par le sondeur multifa | Multibeam echosounder bathymetry | 10 August  | scene 13
+c043 | real | PD bridge.jpg | Dieses Bild zeigt die Brücke des Forschungsschiffs Pressure Drop. | 2019-09-10 | scene 14
+c044 | real | Dr Dawn Wright and Pilot Victor Vescovo Pre Challenger Deep Dive 072.jpg | Picture taken with camera on timer propped on ready room bookshelf prior to Challenger Deep Dive on July 12, 2022 with D | 07/12/2022 | scene 14
+c045 | real | Spawning Chinook salmon at Entiat (51857077720).jpg | Eggs from an adult summer Chinook salmon are fertilized and placed into a labeled plastic bag at Entiat National Fish Ha | Taken on 6 | scene 15
+c046 | real | Astronauts Sullivan and Ride synchronize their watches before liftoff (41G-90082 | Astronauts Sally K. Ride (right) and Kathryn D. Sullivan, two of three mission specialists, synchronize their watches pr | 1984-10-05 | scene 15
+c047 | real | Pacific Ocean salinity June 2026 ESA524355.tiff | As the Pacific Ocean moves into an El Niño phase, scientists are monitoring changes in sea-surface temperature, but also | 30 July 20 | scene 16
+c048 | real | ISS-20 Thunderstorms on the Brazilian Horizon.jpg | A picturesque line of thunderstorms and numerous circular cloud patterns filled the view as the International Space Stat | Taken on 6 | scene 16
+c049 | real | USN 1044871 Bathyscaphe Trieste.tif | Bathyscaphe Trieste after her dive at 18,600 feet. On the conning tower are Dr. Andrea B. Rechnitzer (left) and Jacques  | 1959-11-15 | scene 1
+c050 | real | Seamounts and Abyssal Hills Mapped From Space (154078 - seir swot 2024 2160p).jp | There are better maps of the Moon’s surface than of the bottom of Earth’s ocean. Researchers have been working for decad | 1 April 20 | scene 3
+c051 | real | Rolex Deepsea Sea-Dweller 116660 Blue Dial 'James Cameron' (cropped and turned). | Rolex Deepsea Sea-Dweller 116660 Blue Dial. This Blue Dial model was released to honor James Cameron's 10,898.4 metres ( | 2017-02-08 | scene 6
+c052 | real | Susan Avery DSC 6-14-13.jpg | Susan Avery speaking at dockside ceremony in June 2013 to celebrate arrival of Deepsea Challenger vehicle donated to WHO | 2013-06-14 | scene 6
+c053 | real | RMS Titanic wreck depth to scale.jpg | This image demonstrates the actual depth of the RMS Titanic wreck by contrasting it with a section of lower Manhattan. O | 2013-10-30 | scene 7
+c054 | real | JAMSTEC Deep Sea ROV kaikou7000.jpg | Remotely Operated Vehicle (ROV) Kaiko 7000Ⅱ Launcher | 2010-05-22 | scene 11
+c055 | real | Map of Germany's western Pacific colonies as of 1910 (map0005325727).jpg | A map of Germany's western Pacific colonies as of 1910. The Mariana Trench and Tonga-Kermadec Trenches are shown clearly | 1910 | scene 9
+c056 | real | Prins Bernhard en prof.dr. Jacques Piccard aanwezig bij de opening van de tentoo | Prins Bernhard en prof.dr. Jacques Piccard aanwezig bij de opening van de tentoonstelling "Expozee" in Den Haag | 25 October | scene 10
+c057 | real | Sponges and sea cucumbers at Tafelberg deep pinnacle P9257647.jpg | Sponges and sea cucumbers at Tafelberg deep pinnacle, Hout Bay. | 2011-09 | scene 11
+c058 | real | T-ags-61.jpg | My Photo | 8 October  | scene 13
+c059 | real | Campagne FUTUNA - Visualisation de la bathymétrie fournit par le sondeur multifa | Multibeam echosounder bathymetry | 10 August  | scene 13
+c060 | real | Limiting Factor floating on the water surface.jpg | The pictures shows the deep diving submersible Limiting Factor during the test phase near in 2018 | 2019-02-21 | scene 14
+c061 | real | Skaf and Closp shortly before a launch.jpg | Two Benthic landers will be prepared for a launch | 2018-12-16 | scene 14
+c062 | real | Stalked Anenome on Challenger Deep Dive Dr Dawn Wright and Pilot Victor Vescovo  | Wildlife along the Southern Wall of Challenger Deep, western pool taken with a Samsung S23+ camera phone by Victor Vesco | 07/12/2022 | scene 14
+c063 | real | Oregon-spring-beach-cleanup-projects-by-ocean-blue-project.jpg | Volunteers at local beach cleanups with Ocean Blue Project. | 2023-04-22 | scene 15
+c064 | real | STS-41-G Sullivan checks SIR-B antenna latch.jpg | Astronaut Kathryn Sullivan checks the latch of the SIR-B antenna in the Challenger's open cargo bay during her extravehi | 1984-10-11 | scene 15
+c065 | real | Pacific Ocean salinity June 2026 ESA524355.jpg | As the Pacific Ocean moves into an El Niño phase, scientists are monitoring changes in sea-surface temperature, but also | 30 July 20 | scene 16
+c066 | real | 2022-08-21 01 HORIZON ARCTIC - IMO 9732838.jpg | Anchor Handling Tug Supply (AHTS) vessel, HORIZON ARCTIC - IMO 9732838, leaving the harbor at Port aux Basques, Newfound | 2022-08-21 | scene 16
+c067 | real | USN 1044872 Bathyscaphe Trieste.tif | Left to Right: Lieutenant Larry Shumaker, Assistant Officer in Charge; Lieutenant Donald Walsh, Officer in Charge; Dr. A | 1959-11-16 | scene 1
+c068 | real | Canthigaster valentini and corals in Apra Inner Harbor 2022.png | Canthigaster valentini and corals in Apra Inner Harbor, Guam. | 2022 | scene 6
+c069 | real | RMS Atlantic.jpg | The Steam-ship "Atlantic," Wrecked on Mars Head on the Morning of April 1, 1873, a wood engraving published in Harper's  | Original:  | scene 7
+c070 | real | Telegram Piccard Krupp.JPG | Telegramm von Jacques Piccard an Krupp Essen, 24. Januar 1960 | 2013-07-02 | scene 10
+c071 | real | Peniagone.jpg | A deep-ocean sea cucumber in the genus Peniagone that was collected during the 2010 ECO-MAR expedition in the Charlie-Gi | 18.07.2022 | scene 11
+c072 | real | Campagne FUTUNA - Visualisation de la bathymétrie fournit par le sondeur multifa | Multibeam echosounder bathymetry | 10 August  | scene 13
+c073 | real | Limiting Factor to be prepared for a dive into the Atlantic Ocean.jpg | Dieses Bild wurde im Rahmen der Tauchgänge im Atlantischen Ozean aufgenommen. | 2018-12-17 | scene 14
+c074 | real | Wetlab of the research vessel Pressure Drop.jpg | The picture shows the wetlab of the research vessel Pressure Drop. | 2019-09-10 | scene 14
+c075 | real | Victor Vescovo after summiting Mauna Kea 3 February 2021.jpg | Victor Vescovo after summiting Mauna Kea 3 February 2021 | 2021-02-03 | scene 14
+c076 | real | USDA Farmers Market and Ocean Spray Cranberries (20160916-AMS-LSC-2993).jpg | The U.S. Department of Agriculture (USDA) Farmers Market in partnership with the Ocean Spray agricultural cooperative fe | Taken on 1 | scene 15
+c077 | real | First Female Astronaut Candidates (16316773350).jpg | Taking a break from the various training exercises at a three-day water survival school held near Homestead Air Force Ba | Taken in 1 | scene 15
+c078 | real | Island Archway, Great Ocean Rd, Victoria, Australia - Nov 08.jpg | Island Archway on the Great Ocean Road in Victoria, Australia. Taken as a 6 segment panorama showing the surrounding coa | 2008-11-24 | scene 16
+c079 | real | Pseudoliparis swirei in Mariana Trench map.jpg | Map of collection locations of Pseudoliparis swirei within the Mariana Trench. Isobaths are added between 5,000 and 9,00 | 2017 | scene 2
+c080 | real | U S Coast Guard Cutter Stratton crew train with a Navy MH-60R Seahawk helicopter | Crewmembers assigned to the Legend-class USCGC Stratton (WMSL 752) perform a foreign object debris (FOD) walk across the | Taken on 7 | scene 2
+c081 | real | Profile view of Seine Seamount.jpg | A profile view of Seine Seamount near the Portuguese island of Madeira, showing a flat-topped seamount (today called "gu | 1912 | scene 3
+c082 | real | ILN 1873, p. 412.jpg | The Voyage of HMS Challenger, St Paul's Rocks, from the East. Illustration for The Illustrated London News, 1 November 1 | 1 November | scene 4
+c083 | real | Secretary Mullin Visits Guam (55502254775).jpg | Secretary of Homeland Security Markwayne Mullin meets with U.S. Coast Guard cutter crews at U.S. Coast Guard Forces Micr | Taken on 2 | scene 6
+c084 | real | MarlboroughFaultSystem.png | Map of the Marlborough Fault System, the set of dextral strike-slip faults that accommodates the switch from the Alpine  | 2010-06-27 | scene 9
+c085 | real | Campagne BIOZAIRE 2 - Holothurie lie de vin (Ifremer 00573-68537).jpg | In this underwater photo taken during the Biozaire 2 campaign: a wine-coloured sea cucumber from the Elasipoda family, m | 18 Novembe | scene 11
+c086 | real | Teledyne Odom MB1 multibeam echosounder.jpg | Hydrographic multibeam echosounder, showing the seperate transmit and receive arrays on the face of the unit. | 2011-09-28 | scene 13
+c087 | real | Limiting Factor floating on the surface of the water after a dive into the Puert | Victor Vescovo dove a board the deep diving submersible Limiting Factor to the bottom of the Puerto Rico Trench. The pic | 2018-12-19 | scene 14
+c088 | real | Victor Vescovo near summit of Mauna Kea, 3 February 2021.jpg | Victor Vescovo near summit of Mauna Kea 3 February 2021 | 2021-02-03 | scene 14
+c089 | real | USDA Farmers Market and Ocean Spray Cranberries (20160916-AMS-LSC-3019).jpg | The U.S. Department of Agriculture (USDA) Farmers Market in partnership with the Ocean Spray agricultural cooperative fe | Taken on 1 | scene 15
+c090 | real | Hawley, Sullivan and Shriver at LC-39B during STS-31 preparations.jpg | STS-31 Mission Specialists Steven A. Hawley (left) and Kathryn D. Sullivan, and Commander Loren J. Shriver prepare to en | Taken on 2 | scene 15
+c091 | real | ENSO Pacific Region Sees Cooling Surface Temperatures (CIRA 2024-05-29).png | The ENSO region of the eastern Pacific Ocean has seen cooling sea surface temperatures in this imagery going back to mid | Taken on 2 | scene 16
+c092 | real | U S Coast Guard Cutter Stratton crew train with a Navy MH-60R Seahawk helicopter | Crewmembers assigned to the Legend-class USCGC Stratton (WMSL 752) train with a Navy MH-60R Seahawk helicopter crew from | Taken on 7 | scene 2
+c093 | real | Secretary Mullin Visits Guam (55502033564).jpg | Secretary of Homeland Security Markwayne Mullin receives a tour of U.S. Coast Guard Forces Micronesia Sector Guam in Apr | Taken on 2 | scene 6
+c094 | real | F.A. Forel midget submarine (1).jpg | The midget submarine F.A. Forel, built in the 1970's for Jacques Piccard, a swiss oceanograph and oceanaut. It was given | 2015-05-25 | scene 10
+c095 | real | Cratères sous-marins en baie de Concarneau (Ifremer 00705-81751 - 34709).jpg | Data representation with a multibeam echosounder, between 17 and 27 meters | 1 January  | scene 13
+c096 | real | Limiting Factor on the water surface.jpg | Cropped image of the deep diving submersible Limiting Factor during the test phase in 2018 | 2019-02-21 | scene 14
+c097 | real | Victor Vescovo after summiting Mauna Kea, 3 February 2021.jpg | Victor Vescovo after summiting Mauna Kea 3 February 2021 | 2021-02-03 | scene 14
+c098 | real | Kathryn D. Sullivan.jpg | Portrait former NASA astronaut Kathryn Dwyer Sullivan. | scene 15
+c099 | real | USS Montgomery (LCS-8) fires AGM-114L Longbow Hellfire missile Pacific Ocean 12  | The United States Navy littoral combat ship USS Montgomery (LCS-8) fires an AGM-114L Longbow Hellfire missile from her S | 2022-05-12 | scene 16
+c100 | real | Twilight Unit Telescope (jml pna eso 10-cc).jpg | As the Sun disappears behind the horizon of the Pacific Ocean in northern Chile, the dome of a VLT Unit Telescope at ESO | 3 November | scene 16
+c101 | real | Mariana trench.png | SRTM bathymetry map of the Mariana trench region | 2017-08-27 | scene 2
+c102 | real | U S Coast Guard Cutter Stratton crew train with a Navy MH-60R Seahawk helicopter | Crewmembers assigned to the Legend-class USCGC Stratton (WMSL 752) train with a Navy MH-60R Seahawk helicopter crew from | Taken on 7 | scene 2
+c103 | real | Colosseum Guyot, Tamu Massif.png | An extinct underwater volcano in the middle of the pacific. This image was created using a multibeam sonar | 2015-10-17 | scene 3
+c104 | real | Secretary Mullin Visits Guam (55501974988).jpg | Secretary of Homeland Security Markwayne Mullin receives a tour of U.S. Coast Guard Forces Micronesia Sector Guam in Apr | Taken on 2 | scene 6
+c105 | real | Block rotation2.png | Block rotation2 | 2021-10-09 | scene 9
+c106 | real | F.A. Forel midget submarine (2).jpg | The midget submarine F.A. Forel, built in the 1970's for Jacques Piccard, a swiss oceanograph and oceanaut. It was given | 2015-05-25 | scene 10
+c107 | real | Cratères sous-marins en baie de Concarneau (Ifremer 00705-81751 - 34708).jpg | Data representation with a multibeam echosounder, between 27 and 30 meters | 1 January  | scene 13
+c108 | real | In Submersible Limiting Factor during Challenger Deep Dive - Dr Dawn Wright and  | Dr Dawn Wright and Pilot Victor Vescovo in Submersible Limiting Factor July 12, 2022 at Challenger Deep, Mariana Trench | 2022-07-12 | scene 14
+c109 | real | Victor Vescovo near summit of Mauna Kea 3 February 2021.jpg | Victor Vescovo near summit of Mauna Kea 3 February 2021 | 2021-02-03 | scene 14
+c110 | real | First Class of Female Astronauts - GPN-2004-00025.jpg | From left to right are Shannon W. Lucid, Margaret Rhea Seddon, Kathryn D. Sullivan, Judith A. Resnik, Anna L. Fisher, an | Taken on 2 | scene 15
+c111 | real | Twilight Unit Telescope (jml pna eso 10-cc).tiff | As the Sun disappears behind the horizon of the Pacific Ocean in northern Chile, the dome of a VLT Unit Telescope at ESO | 3 November | scene 16
+c112 | real | Bathyscaphe Trieste with USS Lewis (DE-535) over the Marianas Trench, 23 January | The U.S. Navy Bathyscaphe Trieste, just before her record dive to the bottom of the Marianas Trench, 23 January 1960. Th | 23 January | scene 1
+c113 | real | U S Coast Guard Cutter Stratton crew train with a Navy MH-60R Seahawk helicopter | Crewmembers assigned to the Legend-class USCGC Stratton (WMSL 752) train with a Navy MH-60R Seahawk helicopter crew from | Taken on 7 | scene 2
+c114 | real | Secretary Mullin Visits Guam (55500872777).jpg | Secretary of Homeland Security Markwayne Mullin receives a tour of U.S. Coast Guard Forces Micronesia Sector Guam in Apr | Taken on 2 | scene 6
+c115 | real | The destruction of RMS Titanic.jpg | Identifier: wrecksinkingofti00ever (find matches) Title: Wreck and sinking of the Titanic : the ocean's greatest disaste | 1912 | scene 7
+c116 | real | Campagne ESSRESON08-2 - Evaluation des enregistrements des sondeurs multifaiscea | The Essreson mission from 8 to 13 December 2008 aboard the Pourquoi pas? consisted of carrying out sea trials of multibe | 13 Decembe | scene 13
+c117 | real | VV Mariana Trench Profile(2).jpg | Victor Vescovo in full dive gear during his 2019 dives to the bottom of the Mariana Trench's Challenger Deep. | 2019-06-17 | scene 14
+c118 | real | First Six Women Astronauts with Rescue Ball - GPN-2002-000207.jpg | NASAs first six women astronauts pose with a mockup of a personal rescue enclosure (PRE) or "rescue ball" in the crew sy | Taken in 1 | scene 15
+c119 | real | Warming Sea Surface Temperatures in the Equatorial Pacific in 2026 (CIRA 2026-11 | The progression of the historical 2026 El Niño in the Pacific Ocean can be seen from GOES-West through an eight-month pe | Taken on 1 | scene 16
+c120 | real | Princetown (AU), Port Campbell National Park, Twelve Apostles -- 2019 -- 0969.jp | Twelve Apostles at Port Campbell National Park, Princetown, Victoria, AustraliaPort Campbell National Park is located on | Taken on 1 | scene 16
+c121 | real | Challenger Deep Dive 071222 by V Vescovo in DSV Limiting Factor - Southern Wall  | This is an image of the southern subduction slope and wall as photographed by a Samsung phone on July 12, 2022 in the We | 2022-07-12 | scene 2
+c122 | real | U S Coast Guard Cutter Stratton crew train with a Navy MH-60R Seahawk helicopter | Crewmembers assigned to the Legend-class USCGC Stratton (WMSL 752) train with a Navy MH-60R Seahawk helicopter crew from | Taken on 7 | scene 2
+c123 | real | H.M.S. Challenger - ILN 1872.jpg | HMS Challenger. Illustration for The Illustrated London News, 14 December 1872. (launched 1858) To prepare the ship for  | 14 Decembe | scene 4
+c124 | real | Secretary Mullin Visits Guam (55501871976).jpg | Secretary of Homeland Security Markwayne Mullin receives a tour of U.S. Coast Guard Forces Micronesia Sector Guam in Apr | Taken on 2 | scene 6
+c125 | real | RMS Titanic Women's Memorial (35733167).jpg | The Women's Titanic Memorial is a granite statue in southwest Washington, D.C., that honors the men who died on the RMS  | 2011-05-30 | scene 7
+c126 | real | Campagne ESSRESON08-2 - Evaluation des enregistrements des sondeurs multifaiscea | The Essreson mission from 8 to 13 December 2008 aboard the Pourquoi pas? consisted of carrying out sea trials of multibe | 13 Decembe | scene 13
+c127 | real | Sally Ride Tribute.jpg | From left, astronauts Pam Melroy; Kay Hire; Cady Coleman; Kathy Sullivan; Tam O'Shaughnessy, Sally Ride's life partner a | 2013-05-20 | scene 15
+c128 | real | Sea Surface Height Anomaly, 2026 (SVS31399).tiff | This video shows Earth in a perspective view centered on the Pacific ocean, sea surface height anomaly is shown in red,  | 9 June 202 | scene 16
+c129 | real | Test d'une station de mesures autonomes EGIM (EMSO Generic Instrument Module) du | The GEORGE project, funded by Horizon Europe, aims to improve the quality, coverage, and continuity of ocean observation | 22 April 2 | scene 16
+c130 | real | U S Coast Guard Cutter Stratton crew train with a Navy MH-60R Seahawk helicopter | Ensign Carmen Zipf a crewmember assigned to the Legend-class USCGC Stratton (WMSL 752) directs a Navy MH-60R Seahawk hel | Taken on 7 | scene 2
+c131 | real | Secretary Mullin Visits Guam (55501975138).jpg | Secretary of Homeland Security Markwayne Mullin receives a tour of U.S. Coast Guard Forces Micronesia Sector Guam in Apr | Taken on 2 | scene 6
+c132 | real | Close view of the huge iceberg with which the Titanic collided.jpg | Close view of the huge iceberg with which the Titanic collided Identifier: wrecksinkingofti00ever (find matches) Title:  | 1912 | scene 7
+c133 | real | Campagne ESSRESON08-2 - Evaluation des enregistrements des sondeurs multifaiscea | The Essreson mission from 8 to 13 December 2008 aboard the Pourquoi pas? consisted of carrying out sea trials of multibe | 13 Decembe | scene 13
+c134 | real | LF´s lower viewport and CDT probe.jpg | In den Druckkörper des Tiefseetauchboots Limiting Factor sind drei Öffnungen für Sichtfenster eingearbeitet worden. Auf  | 2019-09-10 | scene 14
+c135 | real | FEMALE ASTRONAUT CANDIDATES - KATHRYN D SULLIVAN - NARA - 17472009.jpg | Scope and content: The original finding aid described this as: Person Pictured: KATHRYN D SULLIVAN Capture Date: 4/24/19 | 1973 – 201 | scene 15
+c136 | real | Test d'une station de mesures autonomes EGIM (EMSO Generic Instrument Module) du | The GEORGE project, funded by Horizon Europe, aims to improve the quality, coverage, and continuity of ocean observation | 22 April 2 | scene 16
+c137 | real | Bathyscaphe Trieste2 1.jpg |  | scene 1
+c138 | real | U S Coast Guard Cutter Stratton crew train with a Navy MH-60R Seahawk helicopter | Ensign Carmen Zipf a crewmember assigned to the Legend-class USCGC Stratton (WMSL 752) directs a Navy MH-60R Seahawk hel | Taken on 7 | scene 2
+c139 | real | Secretary Mullin Visits Guam (55500870602).jpg | Secretary of Homeland Security Markwayne Mullin tours Coast Guard Cutter Hickory at U.S. Coast Guard Forces Micronesia S | Taken on 2 | scene 6
+c140 | real | Launching the S. S. Titanic.jpg | Launching the S. S. Titanic Identifier: wrecksinkingofti00ever (find matches) Title: Wreck and sinking of the Titanic :  | 1912 | scene 7
+a01 | AI STILL | sphere-over-ooze | a small steel sphere hanging beneath a long float just above a pale flat seafloor, black water, one floodlight beam | scene 1
+a02 | AI STILL | floodlight-seabed | a circle of white floodlight on pale, untouched deep-sea sediment, total darkness beyond it | scene 1
+a03 | AI STILL | open-pacific-calm | an empty Pacific Ocean surface from low altitude, deep blue swell, soft morning light | scene 2
+a04 | AI STILL | slot-valley-floor | a long narrow slot-shaped valley at the bottom of a giant ocean trench, three shallow basins in a row, dark blue relief  | scene 2
+a05 | AI STILL | plate-bending-down | a cutaway view of one ocean plate bending and sliding beneath another, dark blue water above, cold light | scene 3
+a06 | AI STILL | splintered-seamount | an underwater mountain cracked apart at the edge of a deep trench, dim blue light | scene 3
+a07 | AI STILL | corvette-at-sea | a nineteenth century three-masted sailing corvette alone on a wide grey ocean, wind in the sails, overcast light | scene 4
+a08 | AI STILL | weighted-rope-descending | a weighted sounding rope dropping straight down into black water, last blue light above | scene 4
+a09 | AI STILL | taut-wire-winch | a 1950s ship winch paying out a thin steel wire over the rail into the sea, dusk light | scene 5
+a10 | AI STILL | sound-pulse-trench | a cone of sound rings spreading from a small ship down into a very deep trench, dark blue cross-section | scene 5
+a11 | AI STILL | green-sub-vertical | a slim vertical bright green submersible slipping beneath the sea surface, shafts of sunlight | scene 6
+a12 | AI STILL | last-blue-light | looking up at the last faint blue glow of the sea surface from far below, black all around | scene 6
+a13 | AI STILL | foam-microspheres | tiny hollow glass spheres packed in clear resin, extreme macro, cool studio light | scene 7
+a14 | AI STILL | sub-falling-dark | a slim vertical submersible falling through black water, a small ring of lights, drifting particles | scene 7
+a15 | AI STILL | snailfish-dark-water | a pale pink snailfish drifting above grey sediment in black water, narrow light beam | scene 8
+a16 | AI STILL | amphipods-sediment | small pale shrimp-like amphipods on deep-sea sediment, narrow light beam, macro | scene 8
+a17 | AI STILL | rocky-outcrop-color | yellow and orange rocky outcrops rising from a dark deep seafloor, submersible light | scene 8
+a18 | AI STILL | robot-sub-descending | a small twin-hulled robotic submersible descending into black water on a hair-thin cable | scene 9
+a19 | AI STILL | debris-on-surface | small white fragments floating on a calm grey ocean at dawn, no ship in sight | scene 9
+a20 | AI STILL | porthole-view | a tiny round porthole seen from inside a dark steel cabin, pale light outside, no people | scene 10
+a21 | AI STILL | flat-shape-ooze | a vague flat oval shape half buried in pale sediment at the edge of a light beam, unclear and distant | scene 10
+a22 | AI STILL | sub-on-seafloor | a slim vertical submersible standing just above an endless flat pale seafloor, its lights fading into black | scene 11
+a23 | AI STILL | sampling-arm | a robotic arm hanging motionless above pale sediment, black water, cold light | scene 11
+a24 | AI STILL | soft-shelled-forams | microscopic soft-shelled single-celled organisms on dark sediment, microscope photograph style | scene 12
+a25 | AI STILL | ooze-core-tube | a clear tube filled with layered pale deep-sea sediment on a laboratory bench, cool light | scene 12
+a26 | AI STILL | sound-bending | sound rays bending as they pass through layers of ocean water of different color, dark cross-section | scene 13
+a27 | AI STILL | three-basins-map | a blue relief map of three elongated basins lying in a staggered row, no labels | scene 13
+a28 | AI STILL | titanium-sub-launch | a compact white two-seat submersible being lowered from the stern of a ship, evening light, no people | scene 14
+a29 | AI STILL | lander-on-bottom | a metal research lander standing on a flat pale seafloor, small lights, black water | scene 14
+a30 | AI STILL | plastic-on-ooze | a thin plastic bag resting on pale deep-sea sediment in a narrow light beam, black water | scene 15
+a31 | AI STILL | ascent-toward-light | looking up from black water toward the first faint blue of the surface, rising bubbles | scene 16
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 55.1s)
+  0.54  Depth thirty five thousand eight hundred feet.
+  4.07  Light none.
+  5.70  It is January nineteen sixty,
+  8.07  and two men in a steel vessel named Trieste are settling onto the
+  11.95  deepest known point of the ocean floor.
+  14.50  No human being has ever been here.
+  17.14  No lamp has ever been switched on here,
+  19.78  and in the circle of the floodlight, just beneath them,
+  23.07  one of the men sees something lying on the mud.
+  25.95  It has two round eyes, he will write later, and they are looking back.
+  30.76  Today, many biologists doubt what he saw.
+  34.34  But the place is real,
+  35.91  and by the summer of twenty twenty two,
+  38.22  only twenty more people had followed those first two.
+  41.39  So let us make that dive ourselves,
+  43.60  slowly, from the surface to the bottom,
+  46.39  and ask what is really down there,
+  48.57  and why,
+  49.61  after a century and a half of measuring,
+  51.95  nobody can say exactly how deep it is.
+SCENE 02 (chapter card: THE SURFACE) (length 52.8s)
+  0.50  Depth, zero. We are floating on the western Pacific,
+  3.78  in the ocean territory of the Federated States of Micronesia.
+  7.38  The nearest land is Fais, a small island about one hundred
+  10.62  and seventy eight miles to the southwest.
+  13.05  Guam lies about one hundred and eighty nine miles to the northeast.
+  16.97  There is nothing here to see,
+  18.88  but below the hull runs the Mariana Trench,
+  21.74  a crescent in the seabed about fifteen hundred and fifty miles long,
+  25.77  or twenty five hundred kilometers.
+  28.23  Near its southern end,
+  29.77  the floor of that trench drops once more,
+  32.47  into a small slot shaped valley.
+  34.94  That slot is the Challenger Deep.
+  37.28  Compared with the trench around it, it is tiny,
+  40.40  about thirty miles from west to east,
+  42.80  and only around a mile wide. If Mount Everest were turned upside down and
+  47.45  lowered into it, more than a mile of water would still be left beneath the summit.
+SCENE 03 (length 57.3s)
+  0.45  Before we sink, one question.
+  2.77  Why is there a hole here at all?
+  4.86  Because this is a place where the surface of the Earth is being swallowed. A huge
+  9.13  slab of old Pacific crust is bending down and sliding beneath the plate next to it.
+  14.57  Where it bends, the seabed falls away,
+  17.51  and the trench is the crease.
+  19.60  The crust carries mountains with it,
+  22.14  whole seamounts riding toward the edge.
+  25.18  When American scientists mapped the trench in detail,
+  28.40  they could see what happens to them.
+  30.56  As the plate starts to bend,
+  32.51  said Jim Gardner of the University of New Hampshire,
+  35.60  it cracks the old brittle crust,
+  38.08  and the cracks run right through the seamounts.
+  41.11  They are splintered, whittled away, and pulled under. Researchers have long
+  45.59  debated whether those buried mountains help to trigger large earthquakes.
+  49.66  So the deepest place in the sea is not simply a pit.
+  52.87  It is a very slow machine,
+  54.86  and it is still running.
+SCENE 04 (chapter card: THE FIRST SOUNDING) (length 53.7s)
+  0.48  The first people to touch it did so by accident.
+  3.46  In March eighteen seventy five, the sailing
+  6.02  corvette HMS Challenger was on a voyage of more than three years around the world.
+  11.02  The first major expedition devoted entirely to the science of the ocean.
+  15.51  She was trying to reach the islands we now call the Marianas.
+  19.13  Baffling winds pushed her west instead,
+  21.60  over a stretch of sea that nobody had any reason to stop at.
+  25.12  On the twenty third of March, at station number two hundred and twenty five,
+  29.44  the crew lowered a weighted, marked rope.
+  31.99  It ran out for twenty six thousand eight hundred and fifty feet
+  35.59  before it found the bottom, more than eight thousand meters.
+  39.35  They took a second sounding at the same spot, and it confirmed the first.
+  43.90  It was the deepest sounding of the whole voyage. They
+  46.90  had stopped within about fifteen miles of the deepest spot in all the oceans,
+  51.02  and they had no way of knowing it.
+SCENE 05 (length 57.5s)
+  0.58  Seventy-five years later, another British survey ship came back to look.
+  4.41  She carried the same name, Challenger. In nineteen fifty-one,
+  8.09  her crew found water so deep that their echo sounder could not confirm it,
+  12.33  so they went back to the old method,
+  14.44  a wire with one hundred and forty pounds of scrap iron on the end.
+  18.25  The senior scientist on board, Thomas Gaskell,
+  21.42  remembered that the weight went over the side at ten past five in the evening
+  25.69  and did not strike the seabed until twenty to seven,
+  28.90  an hour and a half falling.
+  31.04  It was almost dark, he wrote, but great excitement greeted the reading.
+  36.08  In New Zealand, a naval dockyard boosted the ship's echo sounder,
+  40.65  and that October they returned and recorded thirty-five thousand, six
+  45.03  hundred and forty feet, or ten thousand, eight hundred and sixty-three meters.
+  50.11  After that voyage,
+  51.50  the place finally had a name, one that honors both ships: the Challenger Deep.
+SCENE 06 (chapter card: THE LONG FALL) (length 51.5s)
+  0.49  Now we let go. For our descent we will borrow the path of one real dive.
+  4.82  On March twenty sixth twenty twelve,
+  7.07  the vehicle is the Deepsea Challenger, twenty four feet tall,
+  10.66  built in a small workshop in Sydney Australia.
+  13.36  It does not travel like a submarine.
+  15.46  It falls upright, like a torpedo pointed at the center of the Earth,
+  19.73  carrying eleven hundred pounds of ballast to pull it down.
+  23.48  Inside sits one person,
+  25.71  the film director James Cameron,
+  27.90  folded into a steel sphere just big enough for one.
+  31.78  The walls are two and a half inches thick.
+  34.43  Depth, thirty two hundred feet.
+  36.94  This is how far down he had gone on an early test dive a month before,
+  40.82  where he met a robot vehicle working on the seabed.
+  43.83  On most scales, that is already the deep sea.
+  47.14  On our gauge, we have covered less than a tenth of the way.
+SCENE 07 (length 51.2s)
+  0.48  Depth thirteen thousand feet, about four thousand meters. If this were the North
+  5.14  Atlantic, the wreck of the Titanic would be drifting past the window.
+  9.21  Here, there is only black water, and the gauge keeps turning.
+  13.29  The sphere around the pilot is steel, but most of the vehicle
+  16.85  above him is not metal at all.
+  18.73  About seventy percent of its volume is a special foam, made of tiny hollow glass
+  23.56  spheres set in resin. It is strong enough to stand the pressure at the bottom,
+  28.11  and light enough to float.
+  29.77  That matters more than anything else on board, because the foam is the way home.
+  34.47  When the pilot drops the ballast, the foam lifts him,
+  38.10  and if the release fails,
+  39.85  a backup link is designed to corrode away in salt water after a set time,
+  44.74  and let the weights go by itself.
+  46.96  The ocean,
+  48.00  given long enough, opens the lock.
+SCENE 08 (chapter card: THE CRUSHING DARK) (length 60.6s)
+  0.48  Depth twenty three thousand feet, seven thousand meters.
+  4.50  The water is close to freezing and there is no daylight at all.
+  8.25  This should be the empty part.
+  10.02  It is not.
+  11.06  In twenty nineteen, an expedition to this
+  13.55  trench reported a creature called a spoon worm. At about this depth,
+  17.70  we sink another three thousand feet.
+  20.01  At twenty six thousand feet, or eight thousand meters,
+  23.44  the same team saw a pink snailfish,
+  26.08  a small soft fish going about its business under the weight of five miles of sea.
+  31.93  They found brightly colored rock outcrops too, possibly the work of microbes,
+  36.85  and they believed they had discovered four new species of amphipods,
+  40.80  crustaceans that look a little like shrimp.
+  43.74  Now watch the gauge.
+  45.28  At twenty six thousand eight hundred and fifty feet, we pass the depth
+  49.36  where the old Challengers rope touched down in eighteen seventy five.
+  53.36  For the ship, that was the bottom of the world.
+  56.23  For us, there is still more than a mile and a half to go.
+SCENE 09 (length 57.2s)
+  0.50  Depth about thirty three thousand feet, ten thousand
+  3.62  meters, a little over six miles. This is where we should talk about the pressure.
+  8.18  In May twenty fourteen, far to the south,
+  11.15  an American robot named Nereus
+  13.45  was working in another great trench, the Kermadec, near New Zealand.
+  17.83  It was one of the most capable research vehicles in the world.
+  21.29  It had cost eight million dollars, and in two thousand nine it
+  24.81  had been to the bottom of the Challenger Deep and back. At around this depth,
+  29.12  contact was lost.
+  30.64  Later, pieces were found floating on the surface.
+  33.76  The scientists concluded that it had most likely imploded,
+  36.88  crushed in a moment by the sea around it.
+  39.42  At full ocean depth, the water presses with about a thousand times
+  43.21  the pressure of the air at sea level.
+  45.43  The BBC compared it to fifty jumbo jets piled on top of one person.
+  50.47  The sphere we are borrowing was tested for sixteen thousand
+  53.99  five hundred pounds on every square inch.
+SCENE 10 (chapter card: THE BOTTOM) (length 62.3s)
+  0.49  Depth thirty five thousand eight hundred feet.
+  4.10  Now we are back where we started in January nineteen sixty
+  8.26  with a United States Navy Lieutenant named Don Walsh
+  12.03  and a Swiss engineer Jacques Piccard.
+  14.89  The Trieste floated on tanks of gasoline
+  17.55  and carried the two men in a sphere underneath.
+  20.85  As they settled, Piccard looked down.
+  23.68  He described a flatfish,
+  25.46  like a sole,
+  26.61  about a foot long, with two round eyes on top of its head.
+  30.72  Slowly,
+  31.81  extremely slowly, he wrote,
+  34.27  it swam away.
+  35.68  For him, it was the answer to a question biologists had asked for decades.
+  40.33  Could life exist in the greatest depths of the ocean?
+  44.09  Then, he remembered, he and Walsh shook hands,
+  47.38  but no camera recorded that fish.
+  49.81  Many marine biologists now think he may have seen a sea cucumber,
+  53.61  an animal that is known to live this deep and could be mistaken for a sole.
+  58.17  The most famous fish in the deep sea may never have been a fish.
+SCENE 11 (length 60.3s)
+  0.50  After that,
+  1.58  no human being came back for fifty two years.
+  4.58  Then our borrowed vehicle arrives.
+  6.71  Descent time, two hours and thirty seven minutes,
+  10.00  almost twice as fast as the Trieste.
+  12.51  Depth at touchdown, thirty five thousand, seven hundred and fifty six feet,
+  17.47  ten thousand, eight hundred and ninety eight meters.
+  20.84  James Cameron is only the third person ever to reach this place,
+  24.91  and the first to do it alone.
+  26.90  Not everything works.
+  28.74  The sonar that was meant to find his bait landers fails,
+  32.09  so the landers are never dropped.
+  34.40  The hydraulics give trouble,
+  36.14  and that limits the samples he can take.
+  38.66  But he has something the first two men did not have,
+  41.69  which is time.
+  43.13  He stays for roughly three hours,
+  45.31  filming a dark plain with lights and three D cameras.
+  48.81  Back on the surface,
+  50.19  he told the BBC it was the most remote, isolated place on the planet.
+  55.11  He said he felt that in one day, he had been to another planet and come back.
+SCENE 12 (length 66.5s)
+  0.48  So what is really down here?
+  2.18  Kneel in your imagination and look at the mud.
+  5.76  A Japanese robot named Kaiko scooped some up,
+  9.05  and it was full of life.
+  10.69  Most of it was tiny,
+  12.19  single-celled creatures called foraminifera,
+  15.13  four hundred and thirty- two species by one count.
+  18.24  In most deep-sea mud,
+  19.76  the soft-shelled kinds make up between five and twenty percent.
+  23.87  Here, a soft-shelled group made up eighty-five percent.
+  27.64  One reason may be chemistry.
+  29.59  Under this pressure, the mineral that hard shells are made of dissolves too easily.
+  34.72  Scientists have suggested something stranger as well, that these are the
+  38.70  descendants of a community that lived here when the valley was shallower,
+  42.54  and that over six to nine million years,
+  45.01  as the floor sank, the species that could not adapt died out.
+  49.49  There are larger neighbors too.
+  51.32  Robot cameras have seen a shrimp, a scale worm, a sea cucumber,
+  55.96  and one worm about an inch long.
+  58.20  And in nineteen eighty, a pressurized trap brought a living amphipod up from about
+  63.31  thirty-five thousand eight hundred feet.
+SCENE 13 (chapter card: HOW DEEP IS DEEP) (length 62.7s)
+  0.48  Now look at the gauge one more time,
+  2.79  because here is the strangest thing about the deepest place on Earth.
+  6.58  We do not agree on the number.
+  8.58  In nineteen fifty seven, a Soviet ship reported more than thirty six thousand
+  13.87  one hundred feet,
+  15.22  but a depth beyond eleven thousand meters has never been proven.
+  19.70  A survey from twenty ten, after years of analysis,
+  23.29  gave thirty six thousand and thirty seven feet. Other scientists answered that this
+  28.20  was more than two hundred feet too deep.
+  30.57  The trouble is sound.
+  32.25  A ship measures depth by timing an echo,
+  34.97  and sound changes speed with the temperature,
+  37.51  the pressure, and the salt in the water.
+  40.40  Over seven miles, small errors grow.
+  43.37  A study in twenty twenty one used pressure readings from a submersible as well,
+  47.91  and came to thirty five thousand eight hundred and seventy six feet,
+  52.01  or ten thousand nine hundred and thirty five meters,
+  55.44  give or take twenty feet.
+  57.20  It is one of the most careful answers we have.
+  60.08  It is not the last word.
+SCENE 14 (length 64.2s)
+  0.49  There is a second problem.
+  2.29  The deep is not one hole but three.
+  4.72  A western, a central, and an eastern basin,
+  8.26  separated by mounds hundreds of feet high.
+  10.97  For decades, ships studied the western one, and missed that the
+  14.74  eastern basin is at least as deep.
+  16.90  Sorting that out took a machine that could go back again and again.
+  20.89  It was called the limiting factor.
+  22.89  A two person submersible with a titanium hull three and a half inches thick.
+  27.50  In twenty nineteen,
+  28.98  the American explorer who funded it, Victor Vescovo,
+  32.41  took it down and spent four hours on the bottom.
+  35.37  Don Walsh,
+  36.47  by then an old man, was on the ship above to congratulate him.
+  40.65  Vescovo's team made five dives on that expedition alone.
+  44.72  By August twenty twenty two, he had personally made fifteen.
+  48.56  Before twenty nineteen, three people had reached
+  51.32  the Challenger deep in all of history.
+  53.65  By July twenty twenty two, the count was twenty two.
+  57.04  They included the first two women, the former astronaut Kathryn Sullivan,
+  61.33  and the mountaineer Vanessa OBrien.
+SCENE 15 (length 46.5s)
+  0.74  And on that dive in twenty nineteen, nearly seven miles down,
+  4.74  in a place it had taken humanity until nineteen sixty to reach,
+  8.58  Vescovo reported something else on the sea floor,
+  11.44  a plastic bag, and candy wrappers.
+  14.30  Nobody had carried them there.
+  16.28  Millions of tons of plastic enter the oceans every year,
+  19.62  and little is known about where much of it ends up.
+  22.50  Here was a small part of the answer.
+  24.65  The team planned to test the animals they had collected for microplastics, which
+  28.90  another study had already found to be widespread, even in creatures of the deep.
+  33.62  There is also growing evidence that the trenches store carbon,
+  37.00  and so play a part in the chemistry and climate of the whole planet.
+  40.53  The bottom of the sea is a long way from us.
+  43.22  It turns out that we are not a long way from it.
+SCENE 16 (length 29.7s)
+  0.44  Drop the ballast.
+  1.84  The mud falls away,
+  3.30  and the dark closes over it again.
+  5.67  Behind us are three basins,
+  7.53  a few tracks,
+  8.81  and a floor that has been lit by a lamp for only a tiny part of its life.
+  13.04  We know roughly how deep it is.
+  15.59  We know that it is alive.
+  17.51  We do not know most of what lives there.
+  19.91  And somewhere below, in water no light has ever reached,
+  23.42  there may or may not be something with two round eyes.
+  26.69  The gauge starts to turn the other way.
