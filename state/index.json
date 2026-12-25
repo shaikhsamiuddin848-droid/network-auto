@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:41:49.328Z",
+ "updated": "2026-12-25T22:53:11.712Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -380,7 +380,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -388,13 +388,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T22:41:17.513Z",
+   "since": "2026-12-25T22:43:17.628Z",
    "stage": "renders",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "error": null,
    "title": "सिल्क्यारा सुरंग: 41 मज़दूर, 17 दिन और एक पाइप",
-   "updated": "2026-12-25T22:41:17.513Z",
+   "updated": "2026-12-25T22:43:17.628Z",
    "preview": null,
    "final": null
   },
@@ -2983,8 +2983,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -2995,13 +2995,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T22:34:19.375Z",
-   "stage": "factcheck",
+   "since": "2026-12-25T22:52:33.814Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-25T22:34:19.375Z",
+   "title": "Kapadokya'nın Peribacaları: Taşlaşmış Devlerin Sırrı",
+   "updated": "2026-12-25T22:53:06.063Z",
    "preview": null,
    "final": null
   }
