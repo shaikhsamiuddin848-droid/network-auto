@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:50:06.592Z",
+ "updated": "2026-12-25T08:51:09.968Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2653,8 +2653,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -2665,13 +2665,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T08:28:45.873Z",
-   "stage": "factcheck",
+   "since": "2026-12-25T08:51:04.306Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-25T08:28:45.873Z",
+   "title": "How Lahore Built a Film City After 1947",
+   "updated": "2026-12-25T08:51:04.306Z",
    "preview": null,
    "final": null
   },
