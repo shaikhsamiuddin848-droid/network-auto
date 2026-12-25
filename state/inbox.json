@@ -140,5 +140,15 @@
   "url": "",
   "at": "2026-12-25T11:20:43.588Z",
   "from": "network-hq"
+ },
+ {
+  "id": "d40a75c2-d58c-4f57-94e7-a87d2a2fc7f1",
+  "type": "approve",
+  "slug": "built-big--burj-khalifa",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-25T11:20:46.113Z",
+  "from": "network-hq"
  }
 ]
