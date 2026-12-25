@@ -6,8 +6,8 @@ import { addClips, needsClips, queriesOf } from "./clips-core.mjs";
 //   cartoon: only a few, the drawings stay the look · drama: only empty places (street, rain, house), never a person who is not in the story · sleep: long calm ones
 const HOME = { ES: "Mexico", AR: "Dubai", ID: "Indonesia", TR: "Istanbul", EN: "American" };
 const dramaQueries = (slug) => { const h = HOME[spec(slug).lang] || HOME.EN, n = (readJson(path.join(dirOf(slug), "research/outline.json"), {}).scenes || []).length || 10;
-  return [`${h} city street night`, "rain window night", "house exterior evening", "candle flame dark", "empty road night", "sunset city skyline", "storm clouds sky", "curtain window light"].map((q, i) => [q, 1 + Math.floor((i * n) / 8)]); };
-export const KIND = { E3: { max: 4, maxStock: 3 }, E5: { max: 5, maxStock: 5, commons: false }, E7: { max: 10, maxStock: 7, len: 30, min: 19 } };
+  return [`${h} city street night`, "rain window night", "suburban homes evening aerial", "candle flame dark", "empty road night", "sunset city skyline", "storm clouds sky", "curtain window light"].map((q, i) => [q, 1 + Math.floor((i * n) / 8)]); };
+export const KIND = { E3: { max: 4, maxStock: 4, commons: false }, E5: { max: 5, maxStock: 5, commons: false }, E7: { max: 10, maxStock: 7, len: 30, min: 19 } };
 export async function clips(slug, index, log) {
   const dir = dirOf(slug), outline = readJson(path.join(dir, "research/outline.json"), { scenes: [] }), e = engineFor(chOf(slug)).id;
   return addClips({ root: ROOT, dir, queries: e === "E5" ? dramaQueries(slug) : queriesOf(outline.scenes, topicOf(slug)?.topic), index, curl, log, ...KIND[e] });
