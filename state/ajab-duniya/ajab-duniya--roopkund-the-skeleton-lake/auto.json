@@ -82,10 +82,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T10:49:25.696Z",
+   "at": "2026-12-25T11:19:12.932Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-ajab-duniya--roopkund-the-skeleton-lake/draft-preview.mp4",
+    "realPct": 74,
+    "aiPct": 26,
+    "warnings": 2,
+    "summary": "105 shots · 11.1 min · real 74% · AI 26% · graphics 0% (real ≥ 33% required)"
+   },
+   "seconds": 1786
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-25T11:19:12.934Z"
   },
   "delivery": {
    "status": "todo"
@@ -144,5 +156,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 105 shots · 11.1 min · real 74% · AI 26% · graphics 0% (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-25T10:30:09.757Z"
+ "updated": "2026-12-25T11:19:12.934Z"
 }
