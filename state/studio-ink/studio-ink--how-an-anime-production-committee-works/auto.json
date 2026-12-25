@@ -60,10 +60,10 @@
    "seconds": 1464
   },
   "renders": {
-   "status": "running",
-   "error": null,
+   "status": "failed",
+   "error": "node scripts/kaggle.mjs images studio-ink/studio-ink--how-an-anime-production-committee-works failed: file:///C:/Users/USER/Downloads/AI%20Video/scripts/lib.mjs:113\r\n      code === 0 ? resolve() : reject(new Error(`${path.basename(cmd)} exited with code ${code}\\n${err.slice(-3000)}`)),\r\n                                      ^\r\n\r\nError: python exited with code 1\r\n\r\n    at ChildProcess.<anonymous> (file:///C:/Users/USER/Downloads/AI%20Video/scripts/lib.mjs:113:39)\r\n    at ChildProcess.emit (node:events:514:20)\r\n    at maybeClose (node:internal/child_process:1156:16)\r\n    at ChildProcess._handle.onexit (node:internal/child_process:334:5)\r\n\r\nNode.js v26.13.0\r\n",
    "started": "2026-12-25T20:03:43.598Z",
-   "at": "2026-12-25T20:03:43.599Z",
+   "at": "2026-12-25T20:20:42.841Z",
    "note": "run on the PC (no Kaggle login in the cloud)"
   },
   "plan": {
@@ -107,5 +107,5 @@
    "note": "run on the PC (no Kaggle login in the cloud)"
   }
  ],
- "updated": "2026-12-25T20:03:43.599Z"
+ "updated": "2026-12-25T20:20:42.841Z"
 }

@@ -61,9 +61,10 @@
   },
   "renders": {
    "status": "failed",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
-   "started": "2026-12-25T20:03:43.947Z",
-   "at": "2026-12-25T20:03:45.252Z"
+   "error": "node scripts/kaggle.mjs images secretos-de-familia/secretos-de-familia--the-will-that-left-the-house-to-the-maid failed: file:///C:/Users/USER/Downloads/AI%20Video/scripts/lib.mjs:113\r\n      code === 0 ? resolve() : reject(new Error(`${path.basename(cmd)} exited with code ${code}\\n${err.slice(-3000)}`)),\r\n                                      ^\r\n\r\nError: python exited with code 1\r\n\r\n    at ChildProcess.<anonymous> (file:///C:/Users/USER/Downloads/AI%20Video/scripts/lib.mjs:113:39)\r\n    at ChildProcess.emit (node:events:514:20)\r\n    at maybeClose (node:internal/child_process:1156:16)\r\n    at ChildProcess._handle.onexit (node:internal/child_process:334:5)\r\n\r\nNode.js v26.13.0\r\n",
+   "started": "2026-12-25T20:28:18.811Z",
+   "at": "2026-12-25T20:30:10.705Z",
+   "note": "run on the PC (no Kaggle login in the cloud)"
   },
   "plan": {
    "status": "todo"
@@ -114,7 +115,12 @@
    "at": "2026-12-25T11:48:12.775Z",
    "stage": "voice",
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
+  },
+  {
+   "at": "2026-12-25T20:28:18.671Z",
+   "stage": "renders",
+   "note": "run on the PC (no Kaggle login in the cloud)"
   }
  ],
- "updated": "2026-12-25T20:03:45.252Z"
+ "updated": "2026-12-25T20:30:10.705Z"
 }
