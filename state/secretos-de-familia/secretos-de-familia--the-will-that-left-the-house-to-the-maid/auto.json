@@ -38,10 +38,16 @@
    "error": null
   },
   "voice": {
-   "status": "failed",
-   "error": "AI33_API_KEY is missing: add it on GitHub → network-auto → Settings → Secrets and variables → Actions → New repository secret (name AI33_API_KEY), then press Retry in Network HQ (or run `node projects/network-auto/cloud.mjs pc-voice` on the PC)",
-   "started": "2026-12-25T11:46:17.017Z",
-   "at": "2026-12-25T11:46:18.389Z"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T11:48:12.852Z",
+   "at": "2026-12-25T11:51:40.358Z",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)",
+   "result": {
+    "credits": 11361,
+    "minutes": 11
+   },
+   "seconds": 208
   },
   "photos": {
    "status": "todo"
@@ -93,7 +99,12 @@
    "at": "2026-12-25T11:46:16.990Z",
    "stage": "approve_script",
    "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-25T11:48:12.775Z",
+   "stage": "voice",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)"
   }
  ],
- "updated": "2026-12-25T11:46:18.389Z"
+ "updated": "2026-12-25T11:51:40.358Z"
 }
