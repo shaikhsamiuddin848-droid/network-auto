@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:41:27.339Z",
+ "updated": "2026-12-25T18:48:10.300Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -600,7 +600,7 @@
    "slug": "unmade--jodorowsky-s-dune",
    "channel": "unmade",
    "topic": "Jodorowsky's Dune",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -614,20 +614,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-25T10:03:29.010Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Jodorowsky's Dune: The Film That Existed Only as a Book",
-   "updated": "2026-12-25T10:03:29.010Z",
+   "updated": "2026-12-25T18:47:47.038Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-unmade--jodorowsky-s-dune/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-unmade--jodorowsky-s-dune/unmade--jodorowsky-s-dune.mp4"
   },
   {
    "slug": "streaming-wars--how-netflix-went-from-dvds-by-mail-to-streaming",

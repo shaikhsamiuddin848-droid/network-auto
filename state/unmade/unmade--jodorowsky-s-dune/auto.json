@@ -96,17 +96,42 @@
    "seconds": 2910
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-25T10:03:29.010Z"
+   "status": "done",
+   "at": "2026-12-25T18:36:24.096Z",
+   "note": "approved online: automatic approval",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T18:36:24.126Z",
+   "at": "2026-12-25T18:47:35.804Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51830366791"
+   },
+   "seconds": 670
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/unmade--jodorowsky-s-dune.mp4"
+   },
+   "at": "2026-12-25T18:47:35.803Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T18:47:35.805Z",
+   "at": "2026-12-25T18:47:47.038Z",
+   "result": {
+    "descriptionChars": 1991,
+    "chapters": 7,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 10
   }
  },
  "log": [
@@ -139,7 +164,17 @@
    "at": "2026-12-25T08:55:38.332Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 103 shots · 12.1 min · real 60% · AI 36% · graphics 4% (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-25T18:36:24.096Z",
+   "stage": "approve_draft",
+   "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-25T18:47:35.803Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-25T10:03:29.010Z"
+ "updated": "2026-12-25T18:47:47.038Z"
 }

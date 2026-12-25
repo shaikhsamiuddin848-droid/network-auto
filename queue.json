@@ -158,9 +158,10 @@
    "slug": "unmade--jodorowsky-s-dune",
    "channel": "unmade",
    "topic": "Jodorowsky's Dune",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
-   "started": "2026-12-22T14:57:21.886Z"
+   "started": "2026-12-22T14:57:21.886Z",
+   "doneAt": "2026-12-25"
   },
   {
    "slug": "streaming-wars--how-netflix-went-from-dvds-by-mail-to-streaming",
