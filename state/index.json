@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:04:04.880Z",
+ "updated": "2026-12-25T17:04:10.185Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1337,7 +1337,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -1345,13 +1345,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T11:58:37.727Z",
+   "since": "2026-12-25T17:03:46.956Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "How the Burj Khalifa Was Built, From 0 to 100 Percent",
-   "updated": "2026-12-25T11:58:37.727Z",
+   "updated": "2026-12-25T17:03:46.956Z",
    "preview": null,
    "final": null
   },
