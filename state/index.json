@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:28:01.801Z",
+ "updated": "2026-12-25T08:28:07.892Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2804,6 +2804,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-25T08:27:44.106Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "signal-failure--quintinshill-1915-britain-s-worst-rail-disaster",
+   "channel": "signal-failure",
+   "topic": "Quintinshill (1915): Britain's worst rail disaster",
+   "status": "active",
+   "added": "2026-12-25",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "todo",
+    "script": "todo",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": null,
+   "stage": "research",
+   "stageStatus": "todo",
+   "who": "auto",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-25T08:28:05.508Z",
    "preview": null,
    "final": null
   }
