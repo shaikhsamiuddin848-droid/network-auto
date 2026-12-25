@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:27:35.080Z",
+ "updated": "2026-12-25T08:27:40.306Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2738,6 +2738,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-25T08:27:33.574Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "one-good-question--why-is-the-sky-blue",
+   "channel": "one-good-question",
+   "topic": "Why is the sky blue?",
+   "status": "active",
+   "added": "2026-12-25",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "todo",
+    "script": "todo",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": null,
+   "stage": "research",
+   "stageStatus": "todo",
+   "who": "auto",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-25T08:27:38.769Z",
    "preview": null,
    "final": null
   }
