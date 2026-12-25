@@ -82,10 +82,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T18:59:12.005Z",
+   "at": "2026-12-25T19:53:40.395Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-under-ground--derinkuyu/draft-preview.mp4",
+    "realPct": 89,
+    "aiPct": 0,
+    "warnings": 46,
+    "summary": "186 shots · 12.9 min · real 89% · AI 0% · graphics 11% (real ≥ 33% required)"
+   },
+   "seconds": 3267
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-25T19:53:40.395Z"
   },
   "delivery": {
    "status": "todo"
@@ -144,5 +156,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 186 shots · 12.9 min · real 89% · AI 0% · graphics 11% (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-25T18:48:09.252Z"
+ "updated": "2026-12-25T19:53:40.395Z"
 }
