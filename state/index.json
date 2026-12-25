@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:28:57.675Z",
+ "updated": "2026-12-25T08:29:06.326Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2837,6 +2837,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-25T08:28:05.508Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "sleepy-folktales--sindbad-s-first-voyage",
+   "channel": "sleepy-folktales",
+   "topic": "Sindbad's first voyage",
+   "status": "active",
+   "added": "2026-12-25",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "todo",
+    "script": "todo",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": null,
+   "stage": "research",
+   "stageStatus": "todo",
+   "who": "auto",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-25T08:28:12.041Z",
    "preview": null,
    "final": null
   }
