@@ -1,0 +1,59 @@
+[
+ {
+  "id": "S1",
+  "kind": "news",
+  "title": "EXPLAINED | America wants to restrict Dutch chip giant ASML from repairing machines in China. Can it really do that? - Open Magazine (22 Dec 2026)",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdUVPZExTOVhvNW5DVTZLY2JoVGtaYzV2QXdtOXJCN3hrbTdSYjU5THkyMVFDTGVldGtWS1JVbEVXVXd3VU5MeHdzSDIyZGNfa21tN29XRXhXSkR0dGxRZ2EzY253THpSbldvb3Q2eXJiWTlMbmZ3R2szRHVQRjRfRXJKcnRYWWxSOTBVUFNsVTB6VGVRLW9oTUZFd19PYXUzeEs4T195aXVHTjJPVzlxXzFialJQTFdhLVhRSzAyWjVfRUF5anBIM25VOV85aVZRUmNtMFMtdFRLM3JvbzBMb1MzZw?oc=5",
+  "file": "news-1.md"
+ },
+ {
+  "id": "S2",
+  "kind": "news",
+  "title": "How a Tiny Chip Became America’s Biggest Weapon - The New York Times (22 Dec 2026)",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZjB4cGVIQ3kxV2Noc0M3R3kwb25HcjJ5MEpvVnlDb3lEQjJiZk9sSE1ucW43OFN3aGVKVEczbEtGNklEeGlPelBfeTk1RGxZU1hJVTg5YjNsc0tVQTItTzJTTXJvQWVTSGw1MklPMWJfWDVvWHdreUhUSi1nTUtLY3BjYUV4NTBCS1oyMHR0TGQ?oc=5",
+  "file": "news-2.md"
+ },
+ {
+  "id": "S3",
+  "kind": "news",
+  "title": "What a new bill to restrict AI chip exports means for the U.S. and China - PBS (22 Dec 2026)",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQemRGdHc3QW5SUW9QQWVkX1RFOUNWbFd1R3AybDA2RmNJMkFWSXRFLWsyODFXbDJYY2k4dmxlbkRiekRrT2ZvaDY4MTZlaXhXd1dWUFZyb3hEY0dnVFowLVdvbDFETXFYMnV0bm9WUVVxMl8yN2VSSWNCVS1ycjI1VDlfYmxmVnBEcWw4aHgxRVFzU3pJamVQblFHUGlEZVhyRGIwYVE0MjM?oc=5",
+  "file": "news-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "news",
+  "title": "What If ASML Needed Beijing’s Permission to Sell Lithography Machines? - Pekingnology (24 Dec 2026)",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WZlR5dWFtU09LS0tPd3VBc1d1aFNibTFoaEFERFFtVXRSdGJlM3VIY1I2THBlZ0hpWThsd2U3RkJjVXVOTENJamc0X2gxUkFjWnRXYWZzSE56Q0U4QXB3Q2U4aE5nQVE0enlFVkxZVjc5elNoMTRKUDRR?oc=5",
+  "file": "news-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "news",
+  "title": "Washington wants the final say on which chipmaking equipment Europe sells to China - Tomorrow's Affairs (22 Dec 2026)",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkw5c01SVXk2LWMxMUFsd0k3RkNmUk5uX1NDT1lzZHcwWkNyUkROd05qNmRYM1BNdXRXWlRhS1BPXzFLT3NpdTE2S0VmcF9NcXFyUURCaGRDQ00wZ3diVlRKNFBLckwtbzdUSjg5X0s1akNsQjY3U0JHSEpidElLYUNON2l0QWhCSEFnVXNzcUdOUW5STTZBN1EyZzBJSEk2RWoxdGMwMnZpanNDdHpFdQ?oc=5",
+  "file": "news-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "news",
+  "title": "Congress passes tougher chip export controls - Morning Brew (23 Dec 2026)",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY01tS2NiNWlrWHVPdldnemZLdW5TelZCNlB2M0JkTjEzMDg1N1BERXlScE45dWRrNDJZM1BuX1lvdXVrZ3hJTV91SG0tS2w5UlVIR3FwejRzUVJDRDBUanlCeTVoMUYteGZ5SzZkOHo4TEZLZDFsbUI2X21lWHdyRGtJNkwzMkE?oc=5",
+  "file": "news-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "news",
+  "title": "ASML pushes back against US bill targeting chip exports to China - TRT World (22 Dec 2026)",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81RGVuUWZSRmIyZmpIRlA2YmVFRV9TWmUyOU4weTE0VU9hb0hUR1VBTHBmQ0ZObExfN0NyMXZVdmp1ZzlLZnZiN0swNnpWNzJiLTY4MWxrLWk?oc=5",
+  "file": "news-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "IBM",
+  "url": "https://en.wikipedia.org/wiki/IBM",
+  "file": "wiki-en-8.txt"
+ }
+]
