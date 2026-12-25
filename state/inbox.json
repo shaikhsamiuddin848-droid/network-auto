@@ -110,5 +110,15 @@
   "url": "",
   "at": "2026-12-25T09:25:44.140Z",
   "from": "network-hq"
+ },
+ {
+  "id": "206c121e-9c1f-4ec0-892f-f47c27de7070",
+  "type": "approve",
+  "slug": "selamat--aceh-2004-martunis-the-boy-in-the-football-shirt",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-25T10:05:44.135Z",
+  "from": "network-hq"
  }
 ]
