@@ -160,5 +160,15 @@
   "url": "",
   "at": "2026-12-25T11:45:43.581Z",
   "from": "network-hq"
+ },
+ {
+  "id": "f5358c5a-5c3b-4db0-88af-ca3dcc970435",
+  "type": "approve",
+  "slug": "secretos-de-familia--the-will-that-left-the-house-to-the-maid",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-25T11:45:46.285Z",
+  "from": "network-hq"
  }
 ]
