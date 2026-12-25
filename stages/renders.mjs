@@ -8,6 +8,7 @@ import { spawnSync } from "node:child_process";
 import path from "node:path";
 import { ROOT, chOf, dirOf, readJson, writeJson, logTo, sleep, run, spec } from "../lib.mjs";
 import { cfStills } from "./cf-stills.mjs";
+import { clips } from "./clips.mjs";
 
 const font = process.platform === "win32" ? "fontfile='C\\:/Windows/Fonts/arialbd.ttf':" : "";
 function kaggleReady() {
@@ -84,6 +85,8 @@ export default async function renders(slug) {
     if (fiction || !existsSync(failed)) { writeFileSync(failed, String(e.message).slice(0, 300)); throw e; }
     skipped = "Kaggle failed twice: " + String(e.message).slice(0, 120); log(`⚠ ${skipped}. The video goes on with real photos + graphics.`);
   }
+  // real video clips (Commons + stock); a fault here never stops a video
+  try { await clips(slug, index, log); } catch (e) { log(`· video clips skipped: ${String(e.message).slice(0, 160)}`); }
   // index the renders as aNN
   let k = index.filter((x) => x.kind === "ai").length;
   for (const r of want) {
@@ -94,7 +97,7 @@ export default async function renders(slug) {
   writeJson(path.join(dir, "footage/index.json"), index);
   const sheets = contactSheets(slug, index);
   log(`renders done: ${index.filter((x) => x.kind === "ai").length} AI renders, ${index.filter((x) => x.kind !== "ai").length} real photos · ${sheets} contact sheets`);
-  return { ai: index.filter((x) => x.kind === "ai").length, real: index.filter((x) => x.kind !== "ai").length, sheets, skipped };
+  return { ai: index.filter((x) => x.kind === "ai").length, real: index.filter((x) => x.kind !== "ai").length, sheets, skipped, clips: index.filter((x) => x.clip).length };
 }
 
 // numbered contact sheets: 20 thumbs (384x216) per sheet, placed with xstack (the tile filter reorders/drops frames)
@@ -106,7 +109,7 @@ export function contactSheets(slug, index) {
   writeJson(path.join(cs, "contact.json"), list.map((x) => x.id)); // the order on the sheets, for the free-AI plan gate
   list.forEach((x, i) => {
     const src = x.kind === "ai" ? path.join(dir, "footage/ai", x.file) : path.join(dir, "footage", x.file);
-    spawnSync("ffmpeg", ["-v", "error", "-y", "-i", src, "-vf", `scale=384:216:force_original_aspect_ratio=decrease,pad=384:216:(ow-iw)/2:(oh-ih)/2:color=0x0b0c0e,drawtext=${font}text='${x.id}':x=6:y=6:fontsize=26:fontcolor=${x.kind === "ai" ? "0xc5d36a" : "white"}:box=1:boxcolor=black@0.7`, "-frames:v", "1", path.join(tdir, `t-${String(i + 1).padStart(4, "0")}.jpg`)]);
+    spawnSync("ffmpeg", ["-v", "error", "-y", "-i", src, "-vf", `scale=384:216:force_original_aspect_ratio=decrease,pad=384:216:(ow-iw)/2:(oh-ih)/2:color=0x0b0c0e,drawtext=${font}text='${x.id}${x.clip ? " VIDEO" : ""}':x=6:y=6:fontsize=26:fontcolor=${x.kind === "ai" ? "0xc5d36a" : "white"}:box=1:boxcolor=black@0.7`, "-frames:v", "1", path.join(tdir, `t-${String(i + 1).padStart(4, "0")}.jpg`)]);
   });
   const layout = Array.from({ length: 20 }, (_, i) => `${(i % 5) * 384}_${Math.floor(i / 5) * 216}`).join("|");
   let k = 0;

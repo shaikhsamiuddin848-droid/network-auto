@@ -159,18 +159,18 @@ function planPacket(slug) {
   const outline = readJson(path.join(d, "research/outline.json"), {}), pub = readJson(path.join(d, "publish.json"), {});
   const request = loadState(slug).stages.plan.request, sheets = sheetsOf(slug), ch = outline.chapters || {};
   const cues = Object.keys(plan).sort().map((n) => `SCENE ${n}${ch[n] ? ` (chapter card: ${ch[n]})` : ""} (length ${plan[n].sceneSeconds}s)\n${plan[n].cues.map((c) => `  ${c[0].toFixed(2)}  ${c[1]}`).join("\n")}`).join("\n");
-  const list = index.map((x) => `${x.id} | ${x.kind === "ai" ? "AI STILL" : "real"} | ${x.title.slice(0, 80)} | ${(x.desc || "").slice(0, 120)}${x.date ? " | " + x.date.slice(0, 10) : ""} | scene ${x.scene || "-"}`).join("\n");
+  const list = index.map((x) => `${x.id} | ${x.kind === "ai" ? "AI STILL" : x.clip ? `VIDEO CLIP ${x.dur}s${x.stock ? ", STOCK" : ", real"}` : "real"} | ${x.title.slice(0, 80)} | ${(x.desc || "").slice(0, 120)}${x.date ? " | " + x.date.slice(0, 10) : ""} | scene ${x.scene || "-"}`).join("\n");
   const allowed = e.graphics.filter((g) => g.startsWith("g:"));
   return `You are the picture editor for the faceless YouTube channel ${p.displayName.toUpperCase()} (${LANGS[S.lang]?.name}, engine ${p.engine}). Video: "${pub.title || slug}".
-I am attaching ${sheets.length} CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+I am attaching ${sheets.length} CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
 FORMAT "${p.format?.name}": ${p.format?.spine}
 SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in ${LANGS[S.lang]?.name}): ${sigText(p) || "none (pictures only)"}.
 
 YOUR JOB: choose the picture for every sentence and return the edit plan.
 Rules:
-- At least ${S.realMin}% of the running time must be REAL material (cNNN). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- At least ${S.realMin}% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
 - A cut every ${S.shot[0]}–${S.shot[1]} seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most ${e.id === "E7" ? 2 : 3} times.
-- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+${index.some((x) => x.clip && x.kind !== "junk") ? `- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person or event it does not show.\n` : ""}- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
 ${e.id === "E7" ? "- SLEEP: no text on screen at all after the title: only pictures, g:title once at the start and g:end at the very end. Slow, calm, no dramatic images." : `- Extras on a picture (all TRUE, from the script; text in ${LANGS[S.lang]?.name}):
   "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
   "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
@@ -188,7 +188,7 @@ ANSWER WITH ONE JSON CODE BLOCK ONLY:
   "music": [["track", "01"]],
   "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
 \`\`\`
-"kinds": "real" or "junk" for EVERY cNNN photo. Include EVERY scene (${Object.keys(plan).sort().join(", ")}).
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (${Object.keys(plan).sort().join(", ")}).
 
 ========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
 ${list}
@@ -207,6 +207,17 @@ export function buildPacket(slug, gate) {
   return { text, images, chars: text.length };
 }
 
+// clips the planner left out: each takes the place of a plain picture in the scene it was searched for (stock clips only where the planner put them)
+export function useClips(scenes, plan, index) {
+  const used = new Set(Object.values(scenes).flat().map((b) => b.s)), isClip = new Set(index.filter((x) => x.clip).map((x) => x.id)); let n = 0;
+  for (const x of index.filter((x) => x.clip && !x.stock && x.kind !== "junk" && !used.has(x.id))) {
+    const k = String(x.scene).padStart(2, "0"), beats = scenes[k]; if (!beats || !plan[k]) continue;
+    const len = (i) => (beats[i + 1]?.t ?? plan[k].sceneSeconds) - beats[i].t;
+    const i = beats.findIndex((b, i) => !b.s.startsWith("g:") && !isClip.has(b.s) && !isClip.has(beats[i - 1]?.s) && !isClip.has(beats[i + 1]?.s) && Object.keys(b).every((q) => ["t", "s", "pos"].includes(q)) && len(i) >= 2.5 && len(i) + 0.45 <= x.dur);
+    if (i >= 0) { beats[i] = { t: beats[i].t, s: x.id }; n++; }
+  }
+  return n;
+}
 async function applyPlan(slug, ans) {
   const S = spec(slug), d = dirOf(slug);
   const m = ans.match(/```(?:json)?\s*([\s\S]*?)```/) || [null, ans.slice(ans.indexOf("{"), ans.lastIndexOf("}") + 1)];
@@ -231,13 +242,14 @@ async function applyPlan(slug, ans) {
   if (errs.length) throw new Error("Claude's plan was not used: " + errs.slice(0, 8).join("; ") + (errs.length > 8 ? ` (+${errs.length - 8} more)` : ""));
   for (const x of index) if (x.kind !== "ai" && j.kinds?.[x.id]) x.kind = j.kinds[x.id] === "junk" ? "junk" : "real";
   writeJson(path.join(d, "footage/index.json"), index);
+  const moved = useClips(j.scenes, plan, index);
   const pub = readJson(path.join(d, "publish.json"), {});
   writeJson(path.join(d, "edit.json"), { scenes: j.scenes, music: j.music || [], thumbs: (j.thumbs || []).filter((t) => ids.has(t.img)).slice(0, 3), title: j.title || null, by: "Claude", titleText: pub.title });
   const { buildScenes } = await import("./build-scenes.mjs");
   const b = buildScenes(slug);
   if (b.realPct < S.realMin) throw new Error(`plan saved, but real material is only ${b.realPct}% (rule: ≥ ${S.realMin}%). Swap some AI stills for real photos.`);
   setStage(slug, "plan", { status: "done", note: `Claude: ${b.summary}${b.warn.length ? " · " + b.warn.length + " warnings" : ""}`, request: null, error: null });
-  return { summary: b.summary, warn: b.warn };
+  return { summary: b.summary, warn: b.warn, clipsAdded: moved };
 }
 
 export async function applyAnswer(slug, gate, answer) {

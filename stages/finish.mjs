@@ -28,7 +28,9 @@ export default async function finish(slug) {
   const start = {}; let acc = 0; for (const n of Object.keys(plan).sort()) { start[n] = acc; acc += plan[n].sceneSeconds; }
   const chapters = [`0:00 ${(outline.scenes || [])[0]?.title || pub.title}`, ...Object.entries(outline.chapters || {}).sort().filter(([n]) => n !== "01").map(([n, name]) => `${ts(start[n] || 0)} ${name}`)];
   const rows = usedReal.map((x) => credits.find((c) => c.file === x.file)).filter(Boolean);
-  const authors = new Set(rows.map((c) => c.author)), lics = [...new Set(rows.map((c) => c.license))].slice(0, 6);
+  const stockRows = rows.filter((c) => c.clip && /^(pixabay|pexels):/.test(c.source)), freeClips = rows.filter((c) => c.clip && !stockRows.includes(c)); // real pictures below = photos + clips from Commons
+  const free = rows.filter((c) => !stockRows.includes(c));
+  const authors = new Set(free.map((c) => c.author)), lics = [...new Set(free.map((c) => c.license))].slice(0, 6);
   const set = musicSet(ch), usedTracks = [...new Set((edit.music || []).map((m) => m[0]))];
   const names = (usedTracks.length ? usedTracks : set.slice(0, 1).map((t) => t.slug)).map((s) => set.find((t) => t.slug === s)?.title || s);
   const music = `Music: ${names.map((t) => `"${t}"`).join(", ")} by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)`;
@@ -39,7 +41,8 @@ export default async function finish(slug) {
     pub.title, "", pub.hook, "", ...(disclaimer ? [disclaimer, ""] : []), `${lCh}:`, ...chapters, "",
     ...(srcLines.length ? [`${lSrc}:`, ...srcLines, ""] : []),
     `${lCred}:`, music, prof.voice?.engine === "edge-tts" ? `Voice: AI voice (Microsoft "${prof.voice.id}").` : `Voice: ai33.pro (ElevenLabs) "${String(prof.voice?.name || "").split(" - ")[0]}".`,
-    ...(rows.length ? [`Photos: ${rows.length} free-licence photos from Wikimedia Commons by ${authors.size} authors (${lics.join(", ")}); full list in the pinned comment.`] : []),
+    ...(free.length ? [`${freeClips.length ? "Photos + clips" : "Photos"}: ${free.length - freeClips.length} free-licence photos${freeClips.length ? ` and ${freeClips.length} video clips` : ""} from Wikimedia Commons by ${authors.size} authors (${lics.join(", ")}); full list in the pinned comment.`] : []),
+    ...(stockRows.length ? [`Stock footage: ${stockRows.length} clips, ${[...new Set(stockRows.map((c) => c.author))].join(", ")}.`.slice(0, 400)] : []),
     ...(usedAi.length ? [`AI images: ${usedAi.length} stills made with FLUX, tagged on screen.${S.e.id === "E5" ? "" : " No real person is AI-generated."}`] : []), "",
     p.footer || prof.displayName, "", (p.hashtags || []).join(" "),
   ].join("\n");
