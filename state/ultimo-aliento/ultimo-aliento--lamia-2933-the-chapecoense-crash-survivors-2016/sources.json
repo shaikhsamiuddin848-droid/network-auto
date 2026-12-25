@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "LaMia Flight 2933",
+  "url": "https://en.wikipedia.org/wiki/LaMia_Flight_2933",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "es",
+  "title": "Vuelo 2933 de LaMia",
+  "url": "https://es.wikipedia.org/wiki/Vuelo_2933_de_LaMia",
+  "file": "wiki-es-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "LaMia",
+  "url": "https://en.wikipedia.org/wiki/LaMia",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Alan Ruschel",
+  "url": "https://en.wikipedia.org/wiki/Alan_Ruschel",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "The AAIB is sending a team of inspectors to Colombia",
+  "url": "https://www.gov.uk/government/news/the-aaib-is-sending-a-team-of-inspectors-to-colombia",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Colombia plane crash: Fans gather to mourn Chapecoense footballers among 75 killed – as it happened",
+  "url": "https://www.theguardian.com/world/live/2016/nov/29/brazilian-team-chapecoense-onboard-plane-that-crashed-over-colombia-latest",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Brazilian team Chapecoense among those on board crashed plane",
+  "url": "https://www.theguardian.com/world/2016/nov/29/plane-carrying-brazilian-footballers-team-chapecoense-crashes-en-route-to-medellin",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Chapecoense fans gather in grief at football club's stadium in Brazil",
+  "url": "https://www.theguardian.com/football/2016/nov/29/chapecoense-fans-gather-stadium-brazil-chapeco-plane-crash-colombia",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Colombia plane crash: Second Bolivian suspect charged",
+  "url": "https://www.bbc.com/news/world-latin-america-38277788",
+  "file": "web-9.md"
+ }
+]

@@ -1,0 +1,63 @@
+{
+ "slug": "ultimo-aliento--lamia-2933-the-chapecoense-crash-survivors-2016",
+ "channel": "ultimo-aliento",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T23:11:16.156Z",
+   "at": "2026-12-25T23:11:52.468Z",
+   "result": {
+    "sources": 9,
+    "facts": false
+   },
+   "seconds": 35
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T23:11:52.468Z",
+   "at": "2026-12-25T23:11:53.441Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-25T23:11:53.442Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-25T23:11:53.442Z"
+}

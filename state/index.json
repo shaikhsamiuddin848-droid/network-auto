@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:10:08.507Z",
+ "updated": "2026-12-25T23:11:58.884Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3002,6 +3002,39 @@
    "error": null,
    "title": "Kapadokya'nın Peribacaları: Taşlaşmış Devlerin Sırrı",
    "updated": "2026-12-25T22:53:45.621Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "ultimo-aliento--lamia-2933-the-chapecoense-crash-survivors-2016",
+   "channel": "ultimo-aliento",
+   "topic": "LaMia 2933: the Chapecoense crash survivors (2016)",
+   "status": "active",
+   "added": "2026-12-25",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-25T23:11:53.442Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-25T23:11:53.442Z",
    "preview": null,
    "final": null
   }
