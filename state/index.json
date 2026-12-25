@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:04:10.185Z",
+ "updated": "2026-12-25T17:04:12.180Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -149,7 +149,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -157,13 +157,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T12:18:51.131Z",
+   "since": "2026-12-25T17:03:47.999Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Everest 1996: How One Storm Killed Eight Climbers",
-   "updated": "2026-12-25T12:18:51.131Z",
+   "updated": "2026-12-25T17:03:47.999Z",
    "preview": null,
    "final": null
   },
