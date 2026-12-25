@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:47:30.561Z",
+ "updated": "2026-12-25T23:50:25.018Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1302,7 +1302,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -1312,13 +1312,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T23:46:25.880Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "AI33_API_KEY is missing: add it on GitHub → network-auto → Settings → Secrets and variables → Actions → New repository secret (name AI33_API_KEY), then press Retry in Network HQ (or run `node projects/network-auto/cloud.mjs pc-voice` on the PC)",
+   "error": null,
    "title": "Api Biru Kawah Ijen: Seberapa Berbahaya Sebenarnya?",
-   "updated": "2026-12-25T23:46:25.880Z",
+   "updated": "2026-12-25T23:49:30.364Z",
    "preview": null,
    "final": null
   },
