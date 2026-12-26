@@ -1,0 +1,447 @@
+You are the picture editor for the faceless YouTube channel BUMI ANEH (Indonesian, engine E1 Doc-VO). Video: "Api Biru Kawah Ijen: Seberapa Berbahaya Sebenarnya?".
+I am attaching 8 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "FEAR LADDER": places climb a 1-10 scariness ladder; scariest last
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Indonesian): ladder (TANGGA KETAKUTAN), counter (LEVEL).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Indonesian):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: theothersideofthedoor, eastminster, unseenhorrors, redletter.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Indonesian that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Sulfur mining in Kawah Ijen - Indonesia - 20110608.jpg | Sulfur mining in Kawah Ijen volcano, Java, Indonesia. At the upper left of the picture, the sulfur, yellow and orange, i | 2011-06-08 | scene 2
+c002 | real | Bergelut dengan asap nan beracun.jpg | Traditional sulfur mining at Ijen Volcano, East Java, Indonesia. This image shows the dangerous and rugged conditions th | 2015-05-02 | scene 2
+c003 | real | The blue fire of Kawah Ijen 2.jpg | Mount Ijen - the blue fire of Mt. Ijen- taken during a photo trip to Indonesia in 2018 - by Thomas Fuhrmann - see more p | 2018-11-06 | scene 1
+c004 | real | Blue flames in the Ijen Caldera.jpg | The blue sulfur flames in the Ijen Caldera | 2025-04-18 | scene 3
+c005 | real | Ijen Volcano, Indonesia (ASTER).jpg | West of Gunung Merapi, East Java, Indonesia, is the Ijen volcano, which has a one-kilometer-wide turquoise-colored acidi | Taken on 1 | scene 3
+c006 | real | Trail from Kawah Ijen, East Java, Indonesia, 20220821 0641 9775.jpg | Trail from the top of Kawah Ijen volcano, Raung volcano on the left | 2022-08-21 | scene 4
+c007 | real | Beginning of the Kawah Ijen hike.jpg | Beginning of the Kawah Ijen hike in East Java. | 2018-11-05 | scene 4
+c008 | real | Kawah Ijen - Bayuwangi.jpg | View of walking path to Ijen crater | 2013-11-03 | scene 5
+c009 | real | Kawah-Ijen Indonesia The-sulfur-mine-at the-floor-of-the-crater-03.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: Sulfurous smokes from the volcano are the source of the sulfur m | 2015-02-09 | scene 5
+c010 | real | Ijen Volcano at dawn.jpg | Ijen Volcano houses the most acidic lake in the world, it is also a source of sulfur, such sulfur creates a chemical rea | 2019-05-12 | scene 6
+c011 | real | Combustion of Sulfur.jpg | A pile of sulfur burning displaying its signature blue flame | 2026-06-03 | scene 6
+c012 | real | Kawah-Ijen Indonesia Acidious-Lake-at the-floor-of-the-crater-01.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: The lake at the floor of the crater. Its pH is around 0,5 becaus | 2015-02-09 | scene 7
+c013 | real | Yellowstone National Park (WY, USA), Grand Prismatic Spring -- 2022 -- 2514.jpg | Grand Prismatic Spring, Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on March 1, 1872, a | Taken on 2 | scene 8
+c014 | real | Kilauea-May2018Eruption-BlueMethaneFlames.jpg | Kilauea Volcano Lower East Rift Zone May 22, 2018 The blue burning flames of methane gas were observed in cracks on Kahu | 2018-05-22 | scene 8
+c015 | real | Indonesian postcard (Kawah Ijen) (37372445806).jpg | Ijen crater - Java Early departure (3 am) for the Kawah Ijen, near the top you will about 3km on a small rise (about 1:3 | 2017-09-30 | scene 9
+c016 | real | DSC00326 Java East Kawah Ijen Crater and Acid Lake (6223843263).jpg | This photo show the edge of the acid lake and the solid part of the crater extremly noxious | 2011-09-23 | scene 9
+c017 | real | Kawah-Ijen Indonesia Morning-fog-at-crater-rim-01.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: Morning fog at the crater rim, before entering the crater. | 2015-02-09 | scene 10
+c018 | real | Kawah Ijen sulfur miner - Indonesia.jpg | Mount Ijen - miner carring the sulfur - taken during a photo trip to Indonesia in 2018 - by Thomas Fuhrmann - see more p | 2018-11-06 | scene 11
+c019 | real | Kawah Ijen sulfur mining - Indonesia.jpg | Mount Ijen - sulfur - taken during a photo trip to Indonesia in 2018 - by Thomas Fuhrmann - see more pictures on www.sno | 2018-11-06 | scene 11
+c020 | real | Sunrise from Kawah Ijen.jpg | Sunrise from Kawah Ijen in East Java. | 2018-11-05 | scene 16
+c021 | real | Kawah Ijen yang mempesona.jpg | Pesona Kawah ijen akan selalu takjub, karena keindahan panorama alamnya dan keunikan para penambang belerangnya membuat  | 2020-08-05 | scene 16
+c022 | real | The blue fire of Kawah Ijen 1.jpg | Mount Ijen - the blue fire of Mt. Ijen- taken during a photo trip to Indonesia in 2018 - by Thomas Fuhrmann - see more p | 2018-11-06 | scene 1
+c023 | real | Ijen Creater.jpg | Description The beauty of the Ijen Crater as a world-famous natural phenomenon is undeniable. The Blue Fire is one of th | 2023-08-25 | scene 1
+c024 | real | Interior of Kawah Ijen volcano crater, 20220821 0547 9699.jpg | Interior of Kawah Ijen volcano crater, East Java, Indonesia | 2022-08-21 | scene 2
+c025 | real | Menambang Belerang.jpg | Traditional sulfur extraction at the Ijen volcano complex on the border between Banyuwangi Regency and Bondowoso Regency | 2015-05-02 | scene 2
+c026 | real | Ijen Caldera Rim.jpg | Ijen Caldera Rim in Java, Indonesia. | 2020-03-14 | scene 3
+c027 | real | Merapi Kawah Ijen.jpg | Blick vom oberen Ijen-Plateau nach Osten. Dampfwolken steigen aus dem Kawah Ijen, der im Hintergrund vom erloschenen Gun | 2006-07-22 | scene 3
+c028 | real | Mengamati Aktivitas Seismik Gunung Ijen dari Kawah (29537310335).jpg | Gunung Ijen dekat dengan dua daerah berpenduduk sangat padat di Jawa Timur: Banyuwangi dan Bondowoso. Dua kali sebulan,  | 2015-09-26 | scene 4
+c029 | real | DSC00310 Java East Kawah Ijen Caldeira (6223843811).jpg | The way from the bottom area open on the upper part of the caldeira; with the crater on left at 2300 m altitude . I have | 2011-09-24 | scene 5
+c030 | real | Kawah-Ijen Indonesia The-sulfur-mine-at the-floor-of-the-crater-02.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: Sulfurous smokes from the volcano are the source of the sulfur m | 2015-02-09 | scene 5
+c031 | real | Kawah Ijen -East Java -Indonesia -sulphur-31July2009-c.jpg | Kawah Ijen a volcano in East Java, Indonesia. | 2009-07-31 | scene 7
+c032 | real | Yellowstone National Park (WY, USA), Grand Prismatic Spring -- 2022 -- 2519.jpg | Grand Prismatic Spring, Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on March 1, 1872, a | Taken on 2 | scene 8
+c033 | real | Kawah-Ijen Indonesia Warning-sign-at-the-crater-rim-01.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: Warning sign at the crater rim. | 2015-02-09 | scene 10
+c034 | real | Kawah-Ijen Indonesia Ijen-Sulfur-Miner-08.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: A indonesian sulfur miner is carrying his 90-kg-load of sulfur f | 2015-02-09 | scene 11
+c035 | real | Sulfur mining at Kawah Ijen, Java, Indonesia, 20220821 0523 9640.jpg | Sulfur mining at Kawah Ijen, Java, Indonesia | 2022-08-21 | scene 11
+c036 | real | Ijen Crater.jpg | Kawah Ijen terletak di perbatasan Kabupaten Banyuwangi dan Kabupaten Bondowoso Jawa Timur, gunung berapi yang berstatus  | 2016-09-11 | scene 16
+c037 | real | Panorama keindahan Kawah Ijen.jpg | Keindahan Panorama Alam Kawah Ijen | 2017-11-25 | scene 16
+c038 | real | Blue fire of Ijen, Kawah Ijen, Java, Indonesia, 20220821 0432 9579.jpg | Blue fire of Ijen, Kawah Ijen, Java, Indonesia | 2022-08-21 | scene 1
+c039 | real | 'SELFIE'.Tourist on 'Blue-Flame Night Trek' to Kawah Ijen Sulphur Mines..JPG | A "Selfie" of me trekking to the Sulphur mines in the night/morning , a 3 Kms uphill trek from the base camp of "PALTUDI | Friday(20- | scene 1
+c040 | real | Interior of Kawah Ijen volcano crater, 20220821 0547 9700.jpg | Interior of Kawah Ijen volcano crater, East Java, Indonesia | 2022-08-21 | scene 2
+c041 | real | Soupre - Kawah Ijen.png | Tròç de soupre de la caldera dau Kawah Ijen (Indonesia). Colleccion personala Nicolas Eynaud. | 2024-03-18 | scene 3
+c042 | real | Gunung dan Kawah Ijen Banyuwangi, Jawa Timur, Indonesia.jpg | Foto ini merupakan gambar sebuah kawah dan gunung. Gunung Ijen namanya, gunung ini merupakan gunung berapi yang terletak | 2021-02-07 | scene 3
+c043 | real | Kawah-Ijen Indonesia The-sulfur-mine-at the-floor-of-the-crater-04.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: Sulfurous smokes from the volcano are the source of the sulfur m | 2015-02-09 | scene 5
+c044 | real | Kawah Ijen -East Java -Indonesia -sulphur-31July2009-b.jpg | A man resting after carrying sulphur blocks up the volcano at Kawah Ijen, a volcano in East Java, Indonesia. | 2009-07-31 | scene 7
+c045 | real | Yellowstone National Park (WY, USA), Fountain Geyser -- 2022 -- 2443.jpg | Fountain Geyser (Lower Geyser Basin) in the Yellowstone National Park, Wyoming, USAYellowstone National Park was founded | Taken on 2 | scene 8
+c046 | real | Kawah Ijen, Java, Indonesia, 20220821 0536 9681.jpg | Crater of Kawah Ijen volcano: sulfur mine and acidic lake | 2022-08-21 | scene 9
+c047 | real | Kawah-Ijen Indonesia Ijen-Sulfur-Miner-09.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: Indonesian sulfur miner carrying their 90-kg-load of sulfur from | 2015-02-09 | scene 10
+c048 | real | Kawah-Ijen Indonesia Ijen-Sulfur-Miner-10.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: An indonesian sulfur miner on his way downhill to the sulphur co | 2015-02-09 | scene 11
+c049 | real | Sulfur mining at Kawah Ijen, Java, Indonesia, 20220821 0523 9641.jpg | Sulfur mining at Kawah Ijen, Java, Indonesia | 2022-08-21 | scene 11
+c050 | real | Ijen Craters.jpg | Ijen has its unique blue lights at night and looks like fire because its sulfur mining below the mountains. This sulfur  | 2021-03-27 | scene 15
+c051 | real | Standing at the Edge.jpg | Seorang wisatawan yang sedang menunggu munculnya "sunrise" di Kawah Ijen, Banyuwangi | 2018-08-19 | scene 16
+c052 | real | Panorama puncak Kawah Ijen.jpg | Kawah Ijen adalah salah satu gunung yang masih aktif menghasilkan batu belerang yang masih aktif | 2013-09-08 | scene 16
+c053 | real | Blue fire of Ijen, Kawah Ijen, Java, Indonesia, 20220821 0432 9581.jpg | Blue fire of Ijen, Kawah Ijen, Java, Indonesia | 2022-08-21 | scene 1
+c054 | real | Interior of Kawah Ijen volcano crater, 20220821 0545 9696.jpg | Interior of Kawah Ijen volcano crater, East Java, Indonesia | 2022-08-21 | scene 2
+c055 | real | Ijen Merapi Kawah Ijen.jpg | Merapi and Kawah Ijen from Ijen caldera, Java island, Indonesia | 2006-07-22 | scene 3
+c056 | real | Kawah-Ijen Indonesia The-sulfur-mine-at the-floor-of-the-crater-01.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: Sulfurous smokes from the volcano are the source of the sulfur m | 2015-02-09 | scene 5
+c057 | real | Kawah Ijen -East Java -Indonesia -sulphur-31July2009-d.jpg | People carrying sulphur blocks at Kawah Ijen a volcano in East Java, Indonesia. | 2009-07-31 | scene 7
+c058 | real | Yellowstone National Park (WY, USA), Upper Geyser Basin -- 2022 -- 2583.jpg | Upper Geyser Basin with Old Faithful Geyser in Yellowstone National Park, Wyoming, USAYellowstone National Park was foun | Taken on 2 | scene 8
+c059 | real | Kawah Ijen, Java, Indonesia, 20220821 0617 9739.jpg | Crater of Kawah Ijen volcano: sulfur mine and acidic lake | 2022-08-21 | scene 9
+c060 | real | Kawah-Ijen Indonesia Ijen-Sulfur-Miner-07.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: Two indonesian sulfur miner on their way to the crater rim. | 2015-02-09 | scene 10
+c061 | real | Kawah-Ijen Indonesia Ijen-Sulfur-Miner-06.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: An indonesian sulfur miner is weighting his load of sulfur after | 2015-02-09 | scene 11
+c062 | real | Sulfur mining at Kawah Ijen, Java, Indonesia, 20220821 0534 9673.jpg | Sulfur mining at Kawah Ijen, Java, Indonesia | 2022-08-21 | scene 11
+c063 | real | ElangJawa.jpg | Elang Jawa /Javan Hawk Eagle ( Nisaetus bartelsi) adalah burung Elang endemik pulau Jawa yang sudah mulai jarang di temu | Taken on 1 | scene 15
+c064 | real | Gunung Ranti.png | Gunung Ranti berada di kawasan wisata Ijen Geopark yang merupakan kawasan dilindungi. | 2022-05-22 | scene 15
+c065 | real | Asrinya Pemandangan Hijau setelah Mendaki Gunung Ijen.jpg | Setelah mendaki gunung dan menuruni kawah dini hari, para wisatawan mulai kembali melanjutkan perjalanan kembali ke temp | 2019-12-29 | scene 16
+c066 | real | Blue fire of Ijen, Kawah Ijen, Java, Indonesia, 20220821 0432 9580.jpg | Blue fire of Ijen, Kawah Ijen, Java, Indonesia | 2022-08-21 | scene 1
+c067 | real | Interior of Kawah Ijen volcano crater, 20220821 0605 9710.jpg | Interior of Kawah Ijen volcano crater, East Java, Indonesia | 2022-08-21 | scene 2
+c068 | real | Kawah Ijen -East Java -Indonesia -sulphur-31July2009.jpg | A man carrying sulphur blocks at Gunung Ijen, a volcano in East Java, Indonesia. | 2009-07-31 | scene 7
+c069 | real | Ruins of Dallol, Ethiopia.jpg | Aerial photograph of Dallol, Ethiopia, taken January 2020. Ruins of old Italian mining town. The ground is yellow due to | 2020-01-26 | scene 8
+c070 | real | Yellowstone National Park (WY, USA), Norris Geyser Basin -- 2022 -- 2680.jpg | Norris Porcelain Basin in Norris Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone National Park was fo | Taken on 2 | scene 8
+c071 | real | Kawah Ijen, Java, Indonesia, 20220821 0617 9740.jpg | Crater of Kawah Ijen volcano: sulfur mine and acidic lake | 2022-08-21 | scene 9
+c072 | real | Kawah-Ijen Indonesia Ijen-Sulfur-Mining-01.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: The gate at the crater rim. Descending the crater is extremly da | 2015-02-09 | scene 10
+c073 | real | Kawah-Ijen Indonesia Ijen-Sulfur-Miner-04.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: A indonesian sulfur miner is carrying his 90-kg-load of sulfur f | 2015-02-09 | scene 11
+c074 | real | Sulfur mining at Kawah Ijen, Java, Indonesia, 20220821 0526 9644.jpg | Sulfur mining at Kawah Ijen, Java, Indonesia | 2022-08-21 | scene 11
+c075 | real | Portrait of Spilornis cheela, Gembira Loka Zoo, 2015-03-15.jpg | Portrait of a Crested Serpent Eagle Spilornis cheela, Gembira Loka Zoo, 2015-03-15 | 2015-03-15 | scene 15
+c076 | real | Eksotika Kawah Ijen.jpg | Lokasi : Kawah Ijen, Banyuwangi, Jawa Timur Kawah Ijen merupakan salah satu pesona alam yang ada di Banyuwangi. Gunung y | 2020-01-28 | scene 1
+c077 | real | Interior of Kawah Ijen volcano crater, 20220821 0503 9600.jpg | Interior of Kawah Ijen volcano crater before sunrise, East Java, Indonesia | 2022-08-21 | scene 2
+c078 | real | Blue Sulfur Flames.JPG | The blue sulfur flames in the Ijen Caldera. | 2014-01-31 | scene 3
+c079 | real | Ijen lake with sulfur-clouds.jpg | Lake at Kawah Ijen | 2009-07-30 | scene 7
+c080 | real | Ethiopia - Dallol.jpg | Ethiopia - an aerial view of the Dallol, the hydrothermal system in the Danakil Depression - taken during an overlanding | 2019-11-15 | scene 8
+c081 | real | Yellowstone National Park (WY, USA), Lower Geyser Basin -- 2022 -- 2399.jpg | Celestine Pool in Lower Geyser Basin in the Yellowstone National Park, Wyoming, USAYellowstone National Park was founded | Taken on 2 | scene 8
+c082 | real | Kawah Ijen, Java, Indonesia, 20220821 0559 9707.jpg | Crater of Kawah Ijen volcano: sulfur mine and acidic lake | 2022-08-21 | scene 9
+c083 | real | Miners on Mount Ijen.jpg | Miners extracting sulfur on Mount Ijen. | 2018-10-19 | scene 11
+c084 | real | Sulfur mining at Kawah Ijen, Java, Indonesia, 20220821 0534 9672.jpg | Sulfur mining at Kawah Ijen, Java, Indonesia | 2022-08-21 | scene 11
+c085 | real | Panorama alam sekitar kawah ijen.jpg | Selain blue fire, kawah ijen menyuguhkan keindahan alam di sekitarnya. Dari atas puncak gunung kawah ijen terlihat nampa | 2019-01-13 | scene 1
+c086 | real | Kawah Ijen crater - Indonesia 1.jpg | taken during a photo trip to Indonesia in 2018 - taken by Thomas Fuhrmann, SnowmanStudios - see more pictures on / mehr  | 2018-11-06 | scene 2
+c087 | real | Ketapang Ferry Port, East Java, 20220821 1054 9794.jpg | Ketapang ferry terminal in Banyuwangi, East Java. Ijen volcano in the distant background | 2022-08-21 | scene 2
+c088 | real | Ijen2009.jpg | Ijen volcano complex | 2009-07-31 | scene 3
+c089 | real | Yellowstone National Park (WY, USA), Clepsydra Geyser -- 2022 -- 2421.jpg | Clepsydra Geyser (Lower Geyser Basin) in the Yellowstone National Park, Wyoming, USAYellowstone National Park was founde | Taken on 2 | scene 8
+c090 | real | Kawah Ijen, Java, Indonesia, 20220821 0534 9676.jpg | Crater of Kawah Ijen volcano: sulfur mine and acidic lake | 2022-08-21 | scene 9
+c091 | real | Kawah-Ijen Indonesia Ijen-Sulfur-Miner-06a.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: An indonesian sulfur miner is weighting his load of sulfur after | 2015-02-09 | scene 11
+c092 | real | Sulfur mining at Kawah Ijen, Java, Indonesia, 20220821 0533 9670.jpg | Sulfur mining at Kawah Ijen, Java, Indonesia | 2022-08-21 | scene 11
+c093 | real | Anakan Elang jawa dan Induk Betina.jpg | The female parent feeds the chick of the Javan Hawk-Eagle (Nisaetus bartelsi). The weaning and parental care process las | 2026-06-13 | scene 15
+c094 | real | Crater of Kawah Ijen volcano, East Java, Indonesia, 20220821 0613 9738.jpg | Crater of Kawah Ijen volcano, East Java, Indonesia | 2022-08-21 | scene 2
+c095 | real | Banyuwangi View From Ijen Mountain.jpg | View from Ijen Mountain next to its Crater in the morning, that shows Banyuwangi and part of Bali Straits landscapes wit | 2020-12-21 | scene 2
+c096 | real | Raung volcano.jpg | Raung Mountain, Indonesia The Idjen volcanic plateau on the eastern end of the island of Java (Jawa) appears in this nea | Taken on 1 | scene 3
+c097 | real | Yellowstone National Park (WY, USA), Upper Geyser Basin, Blue Star Spring -- 202 | Blue Star Spring in Upper Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone National Park was founded o | Taken on 2 | scene 8
+c098 | real | Kawah Ijen, Java, Indonesia, 20220821 0542 9689.jpg | Crater of Kawah Ijen volcano: sulfur mine and acidic lake | 2022-08-21 | scene 9
+c099 | real | Kawah-Ijen Indonesia Sulfur-Balance-at-the-miners-canteen-01.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: The sulfur balance at the miners canteen, where the miners are s | 2015-02-09 | scene 11
+c100 | real | Sulfur mining at Kawah Ijen, Java, Indonesia, 20220821 0518 9628.jpg | Sulfur mining at Kawah Ijen, Java, Indonesia | 2022-08-21 | scene 11
+c101 | real | JavanHawkEagle.jpg | Mengapa Elang Jawa semakin langka? Selain karena banyak di buru, Elang Jawa betina hanya mampu bertelur selama periode 2 | 2017-05-26 | scene 15
+c102 | real | Ijen View.jpg | kawah ijen merupakan salah satu gunung yang memiliki keindahan yang sangat cocok sebagai objek fotografi. disekitaran ka | 2020-01-28 | scene 1
+c103 | real | Kawah Ijen crater - Indonesia 2.jpg | Kawah Ijen - Mount Ijen - taken during a photo trip to Indonesia in 2018 - by Thomas Fuhrmann - see more pictures on www | 2018-11-06 | scene 2
+c104 | real | Wisata kawah ijen Juli 2024.jpg | Kawah Ijen is one of the tourist destinations in East Java Province. This tour goes to parts of Bondowoso district and B | 2024-01-13 | scene 2
+c105 | real | Heru Putranto Pesona Cagar Alam Gunung Ijen Jember.jpg | Seorang penambang berjalan turun gunung sambil memanggul belerang yang di tambang dari kawah Gunung Ijen. Gunung Ijen be | 2022-05-20 | scene 3
+c106 | real | Dallol, Ethiopia - 50409776082.jpg | Centered here is Dallol, a Cinder Cone Volcano in the Danakil Depression in North-East Ethiopia. Captured by Sentinel 2  | 2020-10-02 | scene 8
+c107 | real | Yellowstone National Park (WY, USA), Old Faithful Geyser (und Bison) -- 2022 --  | Grazing bison between grandstands and Old Faithful Geyser in Yellowstone National Park, Wyoming, USAYellowstone National | Taken on 2 | scene 8
+c108 | real | Kawah Ijen, Java, Indonesia, 20220821 0545 9695.jpg | Crater of Kawah Ijen volcano: sulfur mine and acidic lake | 2022-08-21 | scene 9
+c109 | real | Kawah-Ijen Indonesia Ijen-Sulfur-Miner-05.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: An indonesian sulfur miner is weighting his load of sulfur after | 2015-02-09 | scene 11
+c110 | real | Sulfur mining at Kawah Ijen, Java, Indonesia, 20220821 0517 9618.jpg | Sulfur mining at Kawah Ijen, Java, Indonesia | 2022-08-21 | scene 11
+c111 | real | ELJA.jpg | Elang jawa (nisaetus bartelsi) di tetapkan sebagai maskot satwa langka indonesia oleh IUCN Redlist, lembaga konservasi h | 2017-03-31 | scene 15
+c112 | real | Sulfur Mine At Kawah Ijen Volcano (184770899).jpeg | 500px provided description: Sulfur Miners work during the night at Kawah Ijen Volcano. The blue fire is a liquid sulfur  | 31 March 2 | scene 1
+c113 | real | Crater of Kawah Ijen volcano, East Java, Indonesia, 20220821 0612 9731.jpg | Crater of Kawah Ijen volcano, East Java, Indonesia | 2022-08-21 | scene 2
+c114 | real | Kawah-Ijen Indonesia Ijen-Sulfur-Miner-01.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: A indonesian sulfur miner is carrying his 90-kg-load of sulfur f | 2015-02-09 | scene 2
+c115 | real | Dallol, Ethiopia.png | Color enhanced render of Dallol, Ethiopia, one of the lowest places on Earth. This image, centered on one of Dallol's ge | 2020-10-05 | scene 8
+c116 | real | Yellowstone National Park (WY, USA), Grand Prismatic Spring -- 2022 -- 2519 (cin | Grand Prismatic Spring, Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on March 1, 1872, a | Taken on 2 | scene 8
+c117 | real | Sulfur miner, Kawah Ijen 2017-08-06.jpg | Sulfur miner, Kawah Ijen | 2017-08-06 | scene 11
+c118 | real | Sulfur mining at Kawah Ijen, Java, Indonesia, 20220821 0533 9668.jpg | Sulfur mining at Kawah Ijen, Java, Indonesia | 2022-08-21 | scene 11
+c119 | real | KAWAH IJEN.jpg | Kawah Ijen merupakan sebuah danau di atas Gunung Ijen yang terbentuk akibat proses letusan Gunung Ijen, membuat kawah te | 2017-05-13 | scene 1
+c120 | real | Crater of Kawah Ijen volcano, East Java, Indonesia, 20220821 0612 9732.jpg | Crater of Kawah Ijen volcano, East Java, Indonesia | 2022-08-21 | scene 2
+c121 | real | Kawah-Ijen Indonesia Ijen-Baskets-with-native-sulfur-01.jpg | Ijen Volcano, Banyuwangi Regency, East Java, Indonesia: Baskets with native sulfur from the floor of the volcano. | 2015-02-09 | scene 2
+c122 | real | The hydrothermal system of Dallol, Ethiopia.png | Hydrothermal chimneys, salt pillars and terraces of Dallol. | 10/01/2016 | scene 8
+c123 | real | Kawah Ijen Acid Lake 2.jpg | Kawah Ijen Acid Lake | 2015-10-17 | scene 9
+c124 | real | The sulfur miner of Kawah Ijen Mountain, Indonesia.jpg | The sulfur miner of Kawah Ijen mountain, Indonesia | 2013-12-31 | scene 11
+c125 | real | Sulfur mining at Kawah Ijen, Java, Indonesia, 20220821 0518 9630.jpg | Sulfur mining at Kawah Ijen, Java, Indonesia | 2022-08-21 | scene 11
+c126 | real | Kawah Ijen (48140807781).jpg | Morning view of the Ijen volcano crater in East Java. It is a proper hike to reach the crater but a very surreal experie | 2019-06-24 | scene 1
+c127 | real | Crater of Kawah Ijen volcano, East Java, Indonesia, 20220821 0611 9726.jpg | Crater of Kawah Ijen volcano, East Java, Indonesia | 2022-08-21 | scene 2
+c128 | real | Mount Ijen Crater.jpg | The view of Mount Ijen, Banyuwangi, Indonesia. | 2020-11-01 | scene 2
+c129 | real | Salt workers Dallol Ethiopia.jpg | This is an image of "African people at work" from | 2011-01-24 | scene 8
+c130 | real | West Thumb of Yellowstone Lake (15835499285).jpg | Hot spring on the shore of the West Thumb of Yellowstone Lake; Jim Peaco; November 19, 2014; Catalog #19753d; Original # | 2014-11-19 | scene 8
+c131 | real | Kawah Ijen Acid Lake.jpg | Kawah Ijen Acid Lake | 2015-10-17 | scene 9
+c132 | real | Sulfurminer.jpg | Sulfur miner | 2015-10-25 | scene 11
+c133 | real | Sulfur mining at Kawah Ijen, Java, Indonesia, 20220821 0518 9633.jpg | Sulfur mining at Kawah Ijen, Java, Indonesia | 2022-08-21 | scene 11
+c134 | real | Jalan Menuju sunrise terbaik di ujung timur Pulau Jawa (Ijen Crater).jpg | A road in the morning after seeing a blue fire that only 2 in the world then heading to the top of the Ijen crater with  | 2020-12-27 | scene 1
+c135 | real | Kawah Ijen, Java, Indonesia, 20220821 0608 9712.jpg | Crater of Kawah Ijen volcano: sulfur mine and acidic lake | 2022-08-21 | scene 2
+c136 | real | Banyuwangi Landscapce View from Ijen Mountain.jpg | View from Ijen Mountain next to its Crater in the morning, that shows Banyuwangi and part of Bali Straits landscapes wit | 2020-12-21 | scene 2
+c137 | real | Dallol gejzer solny - panoramio.jpg | Dallol gejzer solny | Taken on 1 | scene 8
+c138 | real | Yellowstone (166993639).jpeg | 500px provided description: Besides the beautiful colors and surreal landscape, what makes this place awesome is that yo | 3 August 2 | scene 8
+c139 | real | Kawah Ijen Acid Lake 3.jpg | Kawah Ijen Lake | 2015-10-17 | scene 9
+c140 | real | The sulfur miner of Kawah Ijen Mountain, Indonesia (2).jpg | The sulfur miner of Kawah Ijen mountain, Indonesia | 2013-12-31 | scene 11
+v01 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial view of Ijen crater lake Video | Aerial view of Ijen’s turquoise crater lake shrouded in volcanic gas and clouds. ijen, crater, indonesia, volcano, fog,  | scene 2
+v02 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Ijen Crater and Volcanic Steam Video | Aerial view of Ijen Crater as volcanic steam drifts across the mountain landscape. Ijen, volcano, crater, Indonesia, Jav | scene 3
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Ijen Crater and Volcanic Gases Video | Aerial view of Ijen Crater’s turquoise lake and rising volcanic gases. Ijen, crater, volcano, crater lake, sulfur, fumar | scene 5
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Winter lake and mountain reflection video | Winter lake and mountain landscape with peaks reflected in still water. lake, mountain, reflection, tree, forest, winter | scene 10
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Bald eagle calling in an enclosure Video | A captive bald eagle turns its head and calls out. eagle, bird, hawk, falcon, animal | scene 15
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Man walking on a misty forest trail Video | A man walks along a forest trail through winter mist and morning sunlight. hiking, walking, trail, man, forest, path, wi | scene 4
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Burning match macro video | Macro shot of a burning match as its flame gradually dies out against a dark background. matchstick, ignition, matchhead | scene 6
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Turquoise Yugama Crater Lake in Japan Video | Turquoise Yugama crater lake on the volcanic slopes of Mount Kusatsu-Shirane in Japan. volcano, mountain, crater, lake,  | scene 9
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 41.3s)
+  0.49  Tengah malam di dalam kawah gunung berapi ada api yang warnanya salah,
+  5.05  bukan merah,
+  6.09  bukan jingga,
+  7.21  tapi biru.
+  8.34  Biru terang seperti api kompor gas raksasa
+  11.62  keluar dari celah batu dan kadang mengalir turun seperti sungai.
+  15.78  Orang di sana menyebutnya api Biru.
+  18.10  Dari jauh,
+  19.06  orang mengira itu lava.
+  20.74  Padahal bukan.
+  22.18  Dan yang lebih mengejutkan,
+  23.87  di sebelah api itu ada danau yang airnya bisa merusak logam.
+  27.46  Dan ada orang yang bekerja di sana hampir setiap hari.
+  30.59  Jadi, seberapa menakutkan sebenarnya kawah Ijen?
+  33.86  Kita pakai tangga ke takutan.
+  35.62  Dari satu sampai sepuluh,
+  37.31  angkanya penilaian kami sendiri.
+  39.32  Faktanya bukan.
+SCENE 02 (chapter card: GUNUNG DAN KALDERA) (length 38.2s)
+  0.50  Level satu.
+  1.66  Dari kejauhan,
+  2.75  tempat ini justru indah.
+  4.34  Gunung Ijen berada di ujung timur pulau Jawa,
+  7.06  di perbatasan kabupaten Banyuwangi dan Kabupaten Bondowoso. Tingginya sekitar
+  11.30  dua ribu tiga ratus delapan puluh enam meter di atas permukaan laut.
+  14.90  Di puncaknya ada kahwah dengan danau berwarna hijau kebiruan.
+  18.41  Pada tahun dua ribu dua puluh tiga,
+  20.41  kawasan Ijen masuk jaringan geopark dunia UNESCO.
+  23.69  Orang datang dari banyak negara untuk melihat matahari terbit di sini.
+  27.53  Kalau hanya melihat fotonya, kita tidak akan merasa takut sama sekali.
+  31.52  Tapi foto tidak punya bau,
+  33.13  tidak punya suhu, dan tidak menceritakan apa yang pernah terjadi di bawahnya.
+SCENE 03 (length 46.3s)
+  0.50  Level dua.
+  1.70  Ternyata, gunung yang kita lihat
+  3.79  hanyalah bagian kecil dari sesuatu yang jauh lebih besar.
+  7.14  Ijen berdiri di dalam kaldera,
+  9.30  yaitu cekungan raksasa yang tersisa dari letusan besar pada masa lalu.
+  13.46  Lebarnya sekitar dua puluh kilometer.
+  16.01  Harian The Jakarta Post menulis bahwa kaldera itu terbentuk oleh tiga
+  19.85  ratus tiga puluh lima ratus tahun yang lalu, dengan ukuran dua puluh dua
+  24.09  kali dua puluh lima kilometer.
+  25.93  Di dalamnya tumbuh banyak kerucut gunung yang lebih muda. Artinya,
+  29.85  desa, kebun kopi, dan jalan raya di dataran tinggi itu
+  33.92  berada di dalam bekas gunung purba,
+  36.33  dan gunungnya belum tidur selamanya.
+  38.72  Menurut catatan yang kami baca, letusan
+  41.06  terakhir Ijen terjadi pada tahun seribu sembilan ratus sembilan puluh sembilan.
+SCENE 04 (chapter card: JALAN MALAM) (length 42.6s)
+  0.50  Level tiga.
+  1.62  Untuk melihat api biru, kita harus datang pada jam yang paling tidak nyaman.
+  6.26  Pendakian dimulai tengah malam.
+  8.34  Dari pos,
+  9.36  jalannya menanjak kira-kira dua jam sampai ke bibir kawah.
+  12.90  Udaranya dingin, dan yang terlihat hanya lingkaran kecil dari cahaya center.
+  17.46  Kenapa harus malam?
+  18.90  Karena pada siang hari,
+  20.51  api itu hampir tidak bisa dilihat.
+  22.82  Cahayanya kalah oleh matahari.
+  24.82  Jadi orang yang datang siang akan melihat asap, batu kuning, dan danau,
+  29.29  lalu pulang tanpa tahu bahwa apinya mungkin ada di depan mata.
+  33.44  Fenomena ini sudah lama dikenal warga sekitar.
+  36.33  Yang baru adalah ramainya wisata malam,
+  38.74  terutama setelah National Geographic membuktikannya.
+SCENE 05 (length 42s)
+  0.50  Level empat,
+  1.71  sampai dibibir kawah,
+  3.22  sebagian orang berhenti karena sekarang jalannya turun ke dalam.
+  7.67  Sekitar empat puluh lima menit,
+  9.61  lewat jalan batu yang curam dalam gelap,
+  12.47  seorang fotografer dari Surabaya,
+  14.73  Pudjianto, pernah mengalibatkan bahwa jalur itu berbahaya pada malam hari.
+  19.45  Alasannya bukan hanya karena curam. Asap belerang membuat mata pri dan
+  23.60  napas menjadi berat. Seorang penulis perjalanan yang turun pada tahun dua
+  27.44  ribu empat belas bercerita bahwa ia dan pemandunya harus segera memakai masker gas
+  32.08  dan dalam perjalanan pulang ia terjatu tiga kali.
+  35.11  Jadi sebelum kita sampai ke apinya,
+  37.35  gunung ini sudah menguji kaki,
+  39.31  mata, dan paru-paru.
+SCENE 06 (chapter card: API BIRU) (length 40.9s)
+  0.50  Level lima.
+  1.64  Lalu dibalik asap, warnanya muncul.
+  4.90  Api biru terang bisa setinggi lima meter menyambur dari celah batu.
+  9.37  Rahasianya adalah belerang.
+  11.34  Dari dalam gunung, gas yang kaya belerang keluar lewat retakan
+  15.05  dengan suhu yang bisa mencapai enam ratus derajat Celsius.
+  18.65  Begitu bertemu udara,
+  20.22  gas itu terbakar.
+  21.85  Dan ketika belerang terbakar,
+  23.76  nyalanya memang biru.
+  25.19  Sebagian gas berubah menjadi cair,
+  27.45  tapi tetap menyala.
+  28.89  Cairan yang terbakar itu lalu mengalir menuruni lereng.
+  32.14  Itulah sebabnya.
+  33.35  Dari jauh,
+  34.33  kita seperti melihat lava biru.
+  36.41  Kawah Ijen disebut sebagai kawasan api biru terbesar di dunia.
+SCENE 07 (length 41.4s)
+  0.50  Mari berhenti sebentar. Karena di internet hal ini sering salah.
+  4.16  Lava biru sebenarnya tidak ada.
+  6.06  Lava asli warnanya merah sampai jingga,
+  8.42  karena panasnya.
+  9.58  Supaya batu cair bisa bersinar biru, karena panas saja,
+  12.65  suhunya harus paling sedikit sekitar enam ribu derajat Celsius.
+  16.25  Tidak ada lava di permukaan Bumi yang bisa sepanjang itu.
+  19.53  Yang kita lihat di Ijen adalah api,
+  21.77  bukan batu cair.
+  23.05  Dan belerang sendiri suka berganti warna.
+  25.53  Satu masih cair dan sangat panas, warnanya merah tua,
+  29.17  hampir seperti darah.
+  30.70  Satu dingin dan mengeras, ia menjadi kuning terang.
+  33.91  Satu bahan, tiga warna.
+  35.92  Merah ketika meleleh,
+  37.44  kuning ketika diam,
+  38.81  dan biru ketika terbakar.
+SCENE 08 (length 40.7s)
+  0.50  Banyak orang berkata
+  1.76  bahwa api biru seperti ini hanya ada di dua tempat di dunia,
+  5.29  Ijen dan Dallol di Etiopia.
+  8.09  Benarkah?
+  9.11  Hampir. Dua tempat itu memang yang paling dikenal sebagai lokasi api
+  13.04  biru yang muncul secara rutin. Tapi nyala biru juga pernah terlihat di tempat lain.
+  17.91  Di Taman Nasional Yellowstone, Serikat, kebakaran hutan kadang ikut membakar
+  22.30  belerang di tanah.
+  23.50  Dan di gunung Kilauea, Hawaii, pada bulan Mei dua ribu delapan belas,
+  27.66  nyala biru juga terlihat,
+  29.25  tapi penyebabnya gas metana,
+  31.02  bukan belerang.
+  32.21  Jadi yang membuat Ijen istimewa bukan karena ia satu-satunya.
+  35.64  Ia istimewa karena apinya besar,
+  37.72  dan karena ia kembali setiap malam.
+SCENE 09 (chapter card: DANAU ASAM) (length 41.6s)
+  0.50  Level enam.
+  1.62  Ketika langit mulai terang, api biru menghilang dari pandangan,
+  5.22  dan sesuatu yang lain muncul di sebelahnya.
+  7.75  Danau.
+  8.74  Warnanya hijau kebiruan,
+  10.41  tenang, dan sangat cantik.
+  12.51  Lebarnya sekitar satu kilometer.
+  14.74  Tentang kedalamannya sumber berbeda sedikit. Ada yang menulis sekitar dua
+  18.97  ratus meter, ada yang menulis lebih dari seratus delapan puluh dua meter.
+  23.21  Isinya puluhan juta meter kubik air.
+  25.68  Tapi ini bukan air biasa.
+  27.52  Ini disebut sebagai danau kawasan sangat asam yang terbesar di dunia.
+  31.36  Airnya bercampur dengan gas dari dalam gunung,
+  33.98  sehingga menjadi asam sulfat. Danau yang paling tenang di pulau Jawa ini juga salah
+  38.71  satu yang paling tidak boleh disentuh.
+SCENE 10 (length 40.3s)
+  0.50  Level tujuh,
+  1.54  sebanyak asam.
+  2.74  Para ilmuwan memakai skala pH,
+  4.82  angka tujuh berarti netral,
+  6.49  seperti air murni.
+  7.90  Makin kecil angkanya,
+  9.30  makin asam.
+  10.34  Pada bulan Juli dua ribu delapan, seorang penjelajah bernama George Kourounis
+  14.66  melakukan sesuatu yang sulit dipercaya.
+  17.06  Ia naik perahu karet kecil ke tengah danau itu untuk mengukurnya.
+  21.14  Di tepi danau, angkanya nol koma lima,
+  23.70  di tengah nol koma satu tiga,
+  25.71  hampir nol.
+  26.77  BBC menulis bahwa air danau
+  28.42  ini cukup asam untuk menaruhkan pakaian dan menggerogoti logam.
+  32.14  Sekarang bayangkan perahu karet itu,
+  34.26  di atas air sedalam hampir dua ratus meter,
+  37.00  di dalam kawah gunung berapi yang masih aktif.
+SCENE 11 (chapter card: PARA PENAMBANG) (length 63.5s)
+  0.50  Level delapan.
+  1.78  Dan di titik ini,
+  3.14  kita sadar bahwa kita tidak sendirian.
+  5.62  Di dekat api, di antara asap,
+  7.96  ada orang bekerja.
+  9.30  Mereka penambang Belerang.
+  10.89  Gas dari dalam gunung di alirkan lewat pipa.
+  13.53  Di ujung pipa,
+  14.65  Belerang cair menetes pelan,
+  16.49  merah tua, lalu mengeras menjadi kuning. Para penambang memecahkannya menjadi
+  20.89  bongkahan dan memasukkannya ke dalam keranjang.
+  23.53  Pada tahun dua ribu sebelas, tercatat sekitar dua ratus penambang di sini,
+  27.85  menghasilkan sekitar empat belas ton sehari.
+  30.48  Belerang itu dipakai untuk memutihkan gula,
+  33.13  membuat korek api,
+  34.56  pupuk, dan karet.
+  36.00  Cara kerja seperti ini hampir punah di dunia.
+  38.88  Menurut Clive Oppenheimer,
+  40.72  ahli gunung api dari Universitas Cambridge,
+  43.52  sampai akhir abad kesembilan belas, tambang Belerang di gunung api
+  47.28  juga ada di Italia,
+  48.87  Selandia Baru,
+  50.08  dan Cile.
+  51.11  Letusan dan teknologi baru membuat sebagian besar ditutup.
+  54.55  Di Ijen,
+  55.51  pekerjaan itu masih dilakukan dengan tangan.
+  58.15  Bagi kita,
+  59.22  ini tempat yang aneh.
+  60.63  Bagi mereka,
+  61.83  ini kantor.
+SCENE 12 (length 59.9s)
+  0.49  Sekarang coba bayangkan berat di pundak mereka.
+  3.33  Sekali jalan,
+  4.46  seorang penambang memikul sekitar tujuh puluh lima sampai sembilan puluh kilogram.
+  9.14  Beban itu dibawa naik dari dasar ke bibir kawah,
+  12.12  dijauh dengan kemiringan empat puluh lima sampai enam puluh derajat.
+  15.88  Setelah itu masih ada sekitar tiga kilometer turun ke tempat penimbangan.
+  20.18  Banyak yang melakukannya dua kali sehari.
+  22.66  Upahnya menurut laporan tahun dua ribu sebelas,
+  26.03  antara lima puluh ribu sampai tujuh puluh lima ribu rupiah sehari.
+  29.69  Laporan lain menyebut sepuluh sampai lima belas dolar. Itu angka lama.
+  33.85  Dan sekarang mungkin sudah berubah. Tapi alasan mereka sederhana.
+  37.85  Seorang penambang bernama Sulaiman mengatakan kepada BBC
+  41.05  bahwa tidak ada pekerjaan lain yang bayarannya sebanyak ini.
+  44.65  Ia melakukannya untuk istri dan anaknya.
+  47.21  Dan tubuh mereka ikut berubah.
+  49.13  Peneliti BBC melihat bahwa banyak penambang mampu menahan napas cukup lama.
+  53.69  Dan otot bahu sebagian
+  54.99  dari mereka tumbuh jauh lebih besar setelah bertahun-tahun memikul keranjang.
+SCENE 13 (length 42.2s)
+  0.50  Level sembilan.
+  1.78  Bahaya terbesar di Ijen bukan api,
+  4.11  dan bukan danau.
+  5.50  Bahaya terbesarnya hampir tidak punya bentuk. Gas.
+  9.21  Hidrogen sulfida dan sulfur dioksida
+  12.22  bisa tiba-tiba berputar keluar dari celah batu.
+  15.25  Gas itu membakar mata dan tenggorokan,
+  17.83  dan lama-lama bisa merusak gigi.
+  20.31  BBC melaporkan pada tahun dua ribu sebelas bahwa dalam empat puluh tahun,
+  24.78  tujuh puluh empat penambang meninggal karena gas itu.
+  27.89  Saat tim BBC merekam di sana,
+  30.05  mereka terjebak dalam awan yang kadarnya empat puluh kali batas aman di Inggris.
+  34.60  Kamera mereka rusak,
+  36.21  dan pada waktu itu,
+  37.72  banyak penambang hanya melindungi hidung dan mulut dengan kain basah.
+SCENE 14 (chapter card: SUNGAI PAHIT) (length 41.9s)
+  0.50  Level sepuluh.
+  1.65  Sekarang kita pergi menjauh dari kawah dan justru di sinilah anak tangga paling atas.
+  6.58  Air danau yang asam itu tidak tinggal diam.
+  8.98  Ia masuk ke sungai Banyupahit, yang namanya berarti air pahit,
+  12.74  lalu mengalir melewati permukiman dan sawah.
+  15.35  Sebuah penelitian Universitas Katolik Soegijapranata pada tahun dua ribu tujuh,
+  19.94  bersama beberapa universitas Belanda,
+  22.25  menemukan bahwa air itu mencemari sungai dan sumur warga.
+  25.93  Dampaknya dikaitkan dengan kerusakan gigi dan tulang,
+  29.45  karena terlalu banyak fluorin.
+  31.37  Lebih dari tiga ribu lima ratus hektar sawah memakai air yang tercemar.
+  35.29  Api hanya menakuti orang yang datang malam hari.
+  38.11  Air ini menyentuh orang yang tidak pernah naik ke gunung.
+SCENE 15 (length 41.7s)
+  0.49  Tapi cerita Ijen tidak hanya soal takut.
+  2.86  Banyak warga di lerengnya memandang gunung sebagai rumah yang bisa diandalkan,
+  6.97  bukan sebagai musuh.
+  8.41  Di hutan sekitar kawah hidup elang Jawa,
+  10.95  burung langka yang sering dikaitkan dengan lambang Garuda.
+  14.09  Pada tahun dua ribu sebelas,
+  15.77  seorang pegiat satwa mengatakan hanya dua ekor yang masih tersisa di sana.
+  20.44  Bagaimana keadaannya sekarang, sumber kami tidak menjelaskan.
+  23.84  Kami juga tidak menemukan angka baru tentang jumlah korban atau upah penambang.
+  28.20  Banyak tulisan di internet masih mengulang angka dari lebih sepuluh tahun yang lalu.
+  32.78  Jadi kalau suatu hari kamu ke sana, mungkin pertanyaan terbaik
+  36.31  bukan di mana apinya, tapi bagaimana kabar orang-orang yang bekerja di sebelahnya.
+SCENE 16 (length 16.8s)
+  0.49  Pagi datang, Api biru itu masih menyala, tapi mata kita tidak bisa lagi melihatnya.
+  5.37  Yang tinggal hanya asap,
+  6.79  batu kuning, dan danau yang tenang. Mungkin itu yang paling aneh
+  10.26  dari Kawah Ijen. Hal yang paling berbahaya di sini tidak hilang ketika terang,
+  14.46  ia hanya berhenti terlihat.
