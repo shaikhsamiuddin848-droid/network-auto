@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:58:07.255Z",
+ "updated": "2026-12-26T08:36:29.569Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1436,7 +1436,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -1444,13 +1444,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-26T04:23:48.629Z",
+   "since": "2026-12-26T08:17:37.767Z",
    "stage": "renders",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "error": null,
    "title": "El testamento que le dejó la casa a la empleada",
-   "updated": "2026-12-26T04:23:48.629Z",
+   "updated": "2026-12-26T08:17:37.767Z",
    "preview": null,
    "final": null
   },
@@ -3115,8 +3115,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3127,13 +3127,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-26T01:41:42.831Z",
-   "stage": "factcheck",
+   "since": "2026-12-26T08:10:57.188Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-26T01:41:42.831Z",
+   "title": "A Day in Pompeii: Life Before the Eruption",
+   "updated": "2026-12-26T08:10:57.188Z",
    "preview": null,
    "final": null
   },
@@ -3181,8 +3181,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3193,13 +3193,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-26T06:32:20.646Z",
-   "stage": "factcheck",
+   "since": "2026-12-26T08:35:20.228Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-26T06:32:20.646Z",
+   "title": "एयर इंडिया 171: वो अकेला मुसाफिर जो मौत को मात दे आया",
+   "updated": "2026-12-26T08:35:56.433Z",
    "preview": null,
    "final": null
   },
