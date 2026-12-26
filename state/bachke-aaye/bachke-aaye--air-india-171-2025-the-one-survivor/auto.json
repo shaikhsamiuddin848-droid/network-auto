@@ -1,0 +1,63 @@
+{
+ "slug": "bachke-aaye--air-india-171-2025-the-one-survivor",
+ "channel": "bachke-aaye",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T06:31:14.933Z",
+   "at": "2026-12-26T06:32:19.580Z",
+   "result": {
+    "sources": 9,
+    "facts": false
+   },
+   "seconds": 63
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T06:32:19.581Z",
+   "at": "2026-12-26T06:32:20.645Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-26T06:32:20.646Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-26T06:32:20.646Z"
+}
