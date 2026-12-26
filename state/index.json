@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:07:03.639Z",
+ "updated": "2026-12-26T01:13:50.421Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1106,7 +1106,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -1114,13 +1114,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-26T00:23:15.281Z",
+   "since": "2026-12-26T01:13:42.771Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "दंगल: असली फ़ाइनल में क्या हुआ था?",
-   "updated": "2026-12-26T00:23:15.281Z",
+   "updated": "2026-12-26T01:13:42.771Z",
    "preview": null,
    "final": null
   },
