@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:40:44.109Z",
+ "updated": "2026-12-26T03:44:08.996Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2131,20 +2131,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-26T03:43:43.076Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Entrada de cine en España: la sala recibe menos de la mitad",
-   "updated": "2026-12-26T03:05:13.445Z",
-   "preview": null,
+   "updated": "2026-12-26T03:43:43.076Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-taquilla--how-a-cinema-ticket-is-split-in-spain/draft-preview.mp4",
    "final": null
   },
   {

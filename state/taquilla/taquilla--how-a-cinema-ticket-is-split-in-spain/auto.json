@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T03:11:51.699Z",
+   "at": "2026-12-26T03:43:43.075Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-taquilla--how-a-cinema-ticket-is-split-in-spain/draft-preview.mp4",
+    "realPct": 87,
+    "aiPct": 0,
+    "warnings": 15,
+    "summary": "103 shots · 8.4 min · real 87% · AI 0% · graphics 10% · stock 3% · 5 video clips · 18 mood shots (real ≥ 30% required)"
+   },
+   "seconds": 1910
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-26T03:43:43.076Z"
   },
   "delivery": {
    "status": "todo"
@@ -135,5 +147,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 103 shots · 8.4 min · real 87% · AI 0% · graphics 10% · stock 3% · 5 video clips (real ≥ 30% required)"
   }
  ],
- "updated": "2026-12-26T03:05:13.445Z"
+ "updated": "2026-12-26T03:43:43.076Z"
 }
