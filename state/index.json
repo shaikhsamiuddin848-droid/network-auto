@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:09:39.113Z",
+ "updated": "2026-12-26T07:12:02.148Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3266,6 +3266,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-26T07:02:30.213Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "built-big--shanghai-tower",
+   "channel": "built-big",
+   "topic": "Shanghai Tower",
+   "status": "active",
+   "added": "2026-12-26",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-26T07:11:58.039Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-26T07:11:58.039Z",
    "preview": null,
    "final": null
   }

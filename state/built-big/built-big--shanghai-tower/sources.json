@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Shanghai Tower",
+  "url": "https://en.wikipedia.org/wiki/Shanghai_Tower",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Oriental Pearl Tower",
+  "url": "https://en.wikipedia.org/wiki/Oriental_Pearl_Tower",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Jin Mao Tower",
+  "url": "https://en.wikipedia.org/wiki/Jin_Mao_Tower",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Inside Shanghai Tower: China's tallest skyscraper claims to be world's greenest",
+  "url": "https://www.theguardian.com/cities/2016/aug/23/inside-shanghai-tower-china-tallest-building-green-skyscrapers",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Shifting foundations threaten to undermine China's cities",
+  "url": "https://www.theguardian.com/world/2012/apr/03/china-cities-suffer-land-subsidence?newsfeed=true",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "China tallest building, Shanghai Tower, gets final beam",
+  "url": "https://www.bbc.co.uk/news/world-asia-23559852",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "BBC NEWS | World | Asia-Pacific",
+  "url": "http://news.bbc.co.uk/2/hi/asia-pacific/7585913.stm",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Shanghai Tower - The Skyscraper Center",
+  "url": "http://skyscrapercentre.com/building/shanghai-tower/56",
+  "file": "web-8.md"
+ }
+]
