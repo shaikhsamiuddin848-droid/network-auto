@@ -24,7 +24,8 @@ Sources:
 Credits:
 Music: "Rynos Theme", "Airship Serenity", "Voltaic", "Air Prelude" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)
 Voice: ai33.pro (ElevenLabs) "James".
-Photos: 51 free-licence photos from Wikimedia Commons by 39 authors (CC BY 2.0, CC BY 3.0, CC BY-SA 3.0, CC BY 2.5, CC BY-SA 2.0, Public domain); full list in the pinned comment.
+Photos + clips: 44 free-licence photos and 1 video clips from Wikimedia Commons by 35 authors (CC BY 2.0, CC BY 3.0, CC BY-SA 3.0, CC BY 2.5, CC BY-SA 2.0, Public domain); full list in the pinned comment.
+Stock footage: 18 clips, ArturLuczka / Pixabay, antonlukin / Pixabay, LadislavBur / Pixabay, Macb3t / Pixabay, Kmeel_com / Pixabay, RicardoVallejos / Pixabay, AlexKopeykin / Pixabay, bellergy / Pixabay, Jesehab / Pixabay, edsoncowboy / Pixabay, tiburi / Pixabay, fokus_media / Pixabay, aboutneyna / Pixabay, chayka1270 / Pixabay, chuduyen215 / Pixabay.
 
 Built Big: Megaprojects under construction now.
 

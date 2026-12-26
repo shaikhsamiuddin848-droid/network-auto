@@ -335,8 +335,9 @@
    "slug": "built-big--burj-khalifa",
    "channel": "built-big",
    "topic": "Burj Khalifa",
-   "status": "active",
-   "added": "2026-12-22"
+   "status": "done",
+   "added": "2026-12-22",
+   "doneAt": "2026-12-26"
   },
   {
    "slug": "rahasya-files--roopkund-s-skeletons-the-dna-answer",

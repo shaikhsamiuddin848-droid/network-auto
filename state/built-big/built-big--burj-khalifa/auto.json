@@ -102,38 +102,38 @@
    "error": null
   },
   "delivery": {
-   "status": "todo",
-   "error": "",
-   "started": "2026-12-25T21:26:14.863Z",
-   "at": "2026-12-26T06:36:21.644Z",
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T06:58:49.885Z",
+   "at": "2026-12-26T07:08:52.872Z",
    "result": {
     "where": "cloud",
-    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51850427934"
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51912491297"
    },
-   "seconds": 598,
+   "seconds": 601,
    "note": "again, with more video clips"
   },
   "mix": {
-   "status": "todo",
-   "note": "again, with more video clips",
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
    "result": {
     "file": "output/<channel>/built-big--burj-khalifa.mp4"
    },
-   "at": "2026-12-26T06:36:21.646Z",
+   "at": "2026-12-26T07:08:52.871Z",
    "error": ""
   },
   "finish": {
-   "status": "todo",
-   "error": "",
-   "started": "2026-12-25T21:36:14.740Z",
-   "at": "2026-12-26T06:36:21.648Z",
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T07:08:52.872Z",
+   "at": "2026-12-26T07:08:58.068Z",
    "result": {
-    "descriptionChars": 1785,
+    "descriptionChars": 2164,
     "chapters": 8,
     "pinnedComments": 1,
     "thumbs": 3
    },
-   "seconds": 3,
+   "seconds": 4,
    "note": "again, with more video clips"
   }
  },
@@ -217,7 +217,12 @@
    "at": "2026-12-26T06:36:21.648Z",
    "stage": "finish",
    "note": "again, with more video clips"
+  },
+  {
+   "at": "2026-12-26T07:08:52.871Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-26T06:36:21.648Z"
+ "updated": "2026-12-26T07:08:58.068Z"
 }
