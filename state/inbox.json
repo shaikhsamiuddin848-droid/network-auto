@@ -617,5 +617,15 @@
   "topic": "Shanghai Tower",
   "at": "2026-12-26T07:10:45.818Z",
   "from": "network-hq"
+ },
+ {
+  "id": "114d8ccc-020a-4d94-b1cf-1c0d4c859ec4",
+  "type": "approve",
+  "slug": "bumi-aneh--kawah-ijen-s-blue-fire",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-26T07:25:43.397Z",
+  "from": "network-hq"
  }
 ]
