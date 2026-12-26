@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:58:53.811Z",
+ "updated": "2026-12-26T00:58:57.223Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1304,7 +1304,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -1312,13 +1312,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-26T00:08:15.464Z",
+   "since": "2026-12-26T00:58:38.474Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Api Biru Kawah Ijen: Seberapa Berbahaya Sebenarnya?",
-   "updated": "2026-12-26T00:08:15.464Z",
+   "updated": "2026-12-26T00:58:38.474Z",
    "preview": null,
    "final": null
   },
