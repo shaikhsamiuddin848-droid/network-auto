@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:57:01.705Z",
+ "updated": "2026-12-26T06:28:57.913Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -369,7 +369,7 @@
    "slug": "bachke-aaye--silkyara-tunnel-41-workers-17-days-2023",
    "channel": "bachke-aaye",
    "topic": "Silkyara tunnel: 41 workers, 17 days (2023)",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -383,20 +383,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-26T03:14:04.482Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "सिल्क्यारा सुरंग: 41 मज़दूर, 17 दिन और एक पाइप",
-   "updated": "2026-12-26T03:14:04.482Z",
+   "updated": "2026-12-26T06:28:36.208Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bachke-aaye--silkyara-tunnel-41-workers-17-days-2023/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bachke-aaye--silkyara-tunnel-41-workers-17-days-2023/bachke-aaye--silkyara-tunnel-41-workers-17-days-2023.mp4"
   },
   {
    "slug": "ajaib-al-ard--socotra-the-alien-island",

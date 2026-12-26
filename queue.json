@@ -102,9 +102,10 @@
    "slug": "bachke-aaye--silkyara-tunnel-41-workers-17-days-2023",
    "channel": "bachke-aaye",
    "topic": "Silkyara tunnel: 41 workers, 17 days (2023)",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
-   "started": "2026-12-22T14:57:21.457Z"
+   "started": "2026-12-22T14:57:21.457Z",
+   "doneAt": "2026-12-26"
   },
   {
    "slug": "ajaib-al-ard--socotra-the-alien-island",

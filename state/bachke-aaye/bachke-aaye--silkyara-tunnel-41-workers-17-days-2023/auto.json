@@ -97,17 +97,42 @@
    "seconds": 3774
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-26T03:14:04.482Z"
+   "status": "done",
+   "at": "2026-12-26T06:16:54.615Z",
+   "note": "approved online: automatic approval",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T06:16:54.641Z",
+   "at": "2026-12-26T06:28:23.328Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51908146248"
+   },
+   "seconds": 687
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/bachke-aaye--silkyara-tunnel-41-workers-17-days-2023.mp4"
+   },
+   "at": "2026-12-26T06:28:23.324Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T06:28:23.357Z",
+   "at": "2026-12-26T06:28:36.208Z",
+   "result": {
+    "descriptionChars": 2496,
+    "chapters": 9,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 12
   }
  },
  "log": [
@@ -145,7 +170,17 @@
    "at": "2026-12-26T02:01:49.546Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 138 shots · 13.4 min · real 69% · AI 0% · graphics 0% · stock 31% · 43 video clips (real ≥ 25% required)"
+  },
+  {
+   "at": "2026-12-26T06:16:54.615Z",
+   "stage": "approve_draft",
+   "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-26T06:28:23.324Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-26T03:14:04.482Z"
+ "updated": "2026-12-26T06:28:36.208Z"
 }
