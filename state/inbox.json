@@ -665,5 +665,15 @@
   "topic": "Bhaag Milkha Bhaag: Milkha Singh",
   "at": "2026-12-26T08:55:43.844Z",
   "from": "network-hq"
+ },
+ {
+  "id": "8a56fbbe-3b34-4bff-8c77-918142d82f1c",
+  "type": "approve",
+  "slug": "secretos-de-familia--the-will-that-left-the-house-to-the-maid",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-26T13:45:44.121Z",
+  "from": "network-hq"
  }
 ]
