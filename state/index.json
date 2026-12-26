@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:18:40.643Z",
+ "updated": "2026-12-26T09:28:28.347Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3214,8 +3214,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3226,13 +3226,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-26T06:37:00.924Z",
-   "stage": "factcheck",
+   "since": "2026-12-26T09:27:02.971Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-26T06:37:00.924Z",
+   "title": "How The Matrix Built the Rooftop Bullet Time",
+   "updated": "2026-12-26T09:27:36.562Z",
    "preview": null,
    "final": null
   },
