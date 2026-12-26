@@ -76,8 +76,8 @@
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-25T17:29:52.545Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 174 shots · 10.4 min · real 92% · AI 0% · graphics 8% (real ≥ 25% required)",
+   "at": "2026-12-26T06:36:21.637Z",
+   "note": "🤖 FREE AI (the plan stays, new clips), not Claude: 163 shots · 10.4 min · real 74% · AI 0% · graphics 8% · stock 18% · 19 video clips (real ≥ 25% required)",
    "request": null,
    "error": null
   },
@@ -85,7 +85,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-25T17:39:56.066Z",
-   "at": "2026-12-25T18:11:20.951Z",
+   "at": "2026-12-26T06:36:21.640Z",
    "result": {
     "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-built-big--burj-khalifa/draft-preview.mp4",
     "realPct": 92,
@@ -97,41 +97,44 @@
   },
   "approve_draft": {
    "status": "done",
-   "at": "2026-12-25T21:26:14.838Z",
+   "at": "2026-12-26T06:36:21.642Z",
    "note": "approved online: automatic approval",
    "error": null
   },
   "delivery": {
-   "status": "done",
-   "error": null,
+   "status": "todo",
+   "error": "",
    "started": "2026-12-25T21:26:14.863Z",
-   "at": "2026-12-25T21:36:14.739Z",
+   "at": "2026-12-26T06:36:21.644Z",
    "result": {
     "where": "cloud",
     "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51850427934"
    },
-   "seconds": 598
+   "seconds": 598,
+   "note": "again, with more video clips"
   },
   "mix": {
-   "status": "done",
-   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "status": "todo",
+   "note": "again, with more video clips",
    "result": {
     "file": "output/<channel>/built-big--burj-khalifa.mp4"
    },
-   "at": "2026-12-25T21:36:14.739Z"
+   "at": "2026-12-26T06:36:21.646Z",
+   "error": ""
   },
   "finish": {
-   "status": "done",
-   "error": null,
+   "status": "todo",
+   "error": "",
    "started": "2026-12-25T21:36:14.740Z",
-   "at": "2026-12-25T21:36:18.962Z",
+   "at": "2026-12-26T06:36:21.648Z",
    "result": {
     "descriptionChars": 1785,
     "chapters": 8,
     "pinnedComments": 1,
     "thumbs": 3
    },
-   "seconds": 3
+   "seconds": 3,
+   "note": "again, with more video clips"
   }
  },
  "log": [
@@ -179,7 +182,42 @@
    "at": "2026-12-25T21:36:14.739Z",
    "stage": "mix",
    "note": "mixed in the cloud (-14 LUFS, no watermark)"
+  },
+  {
+   "at": "2026-12-26T06:36:06.735Z",
+   "stage": "plan",
+   "note": "Claude: 174 shots · 10.4 min · real 92% · AI 0% · graphics 8% · 1 video clips (real ≥ 25% required) · 42 warnings"
+  },
+  {
+   "at": "2026-12-26T06:36:18.091Z",
+   "stage": "plan",
+   "note": "Claude: 163 shots · 10.4 min · real 74% · AI 0% · graphics 8% · stock 18% · 19 video clips (real ≥ 25% required) · 41 warnings"
+  },
+  {
+   "at": "2026-12-26T06:36:21.637Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (the plan stays, new clips), not Claude: 163 shots · 10.4 min · real 74% · AI 0% · graphics 8% · stock 18% · 19 video clips (real ≥ 25% required)"
+  },
+  {
+   "at": "2026-12-26T06:36:21.642Z",
+   "stage": "approve_draft",
+   "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-26T06:36:21.644Z",
+   "stage": "delivery",
+   "note": "again, with more video clips"
+  },
+  {
+   "at": "2026-12-26T06:36:21.646Z",
+   "stage": "mix",
+   "note": "again, with more video clips"
+  },
+  {
+   "at": "2026-12-26T06:36:21.648Z",
+   "stage": "finish",
+   "note": "again, with more video clips"
   }
  ],
- "updated": "2026-12-25T21:36:18.962Z"
+ "updated": "2026-12-26T06:36:21.648Z"
 }
