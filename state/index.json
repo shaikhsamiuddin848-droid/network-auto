@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:39:24.082Z",
+ "updated": "2026-12-26T07:53:18.371Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1161,7 +1161,7 @@
    "slug": "cine-real--diarios-de-motocicleta-che-s-real-journey",
    "channel": "cine-real",
    "topic": "Diarios de motocicleta: Che's real journey",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -1175,20 +1175,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-26T04:25:13.636Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Diarios de motocicleta: qué fue real y qué se inventó",
-   "updated": "2026-12-26T04:25:13.636Z",
+   "updated": "2026-12-26T07:52:52.822Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-cine-real--diarios-de-motocicleta-che-s-real-journey/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-cine-real--diarios-de-motocicleta-che-s-real-journey/cine-real--diarios-de-motocicleta-che-s-real-journey.mp4"
   },
   {
    "slug": "selamat--aceh-2004-martunis-the-boy-in-the-football-shirt",

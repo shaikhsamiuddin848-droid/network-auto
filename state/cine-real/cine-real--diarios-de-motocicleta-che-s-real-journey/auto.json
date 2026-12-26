@@ -97,17 +97,42 @@
    "seconds": 2923
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-26T04:25:13.636Z"
+   "status": "done",
+   "at": "2026-12-26T07:41:22.621Z",
+   "note": "approved online: automatic approval",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T07:41:22.650Z",
+   "at": "2026-12-26T07:52:48.434Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51916997101"
+   },
+   "seconds": 684
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/cine-real--diarios-de-motocicleta-che-s-real-journey.mp4"
+   },
+   "at": "2026-12-26T07:52:48.434Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T07:52:48.435Z",
+   "at": "2026-12-26T07:52:52.822Z",
+   "result": {
+    "descriptionChars": 1630,
+    "chapters": 8,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 3
   }
  },
  "log": [
@@ -150,7 +175,17 @@
    "at": "2026-12-26T03:27:36.528Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 103 shots · 11.7 min · real 94% · AI 0% · graphics 2% · stock 4% · 6 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-26T07:41:22.621Z",
+   "stage": "approve_draft",
+   "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-26T07:52:48.434Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-26T04:25:13.636Z"
+ "updated": "2026-12-26T07:52:52.822Z"
 }
