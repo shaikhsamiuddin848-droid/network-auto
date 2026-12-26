@@ -328,8 +328,9 @@
    "slug": "bumi-aneh--kawah-ijen-s-blue-fire",
    "channel": "bumi-aneh",
    "topic": "Kawah Ijen's blue fire",
-   "status": "active",
-   "added": "2026-12-22"
+   "status": "done",
+   "added": "2026-12-22",
+   "doneAt": "2026-12-26"
   },
   {
    "slug": "built-big--burj-khalifa",

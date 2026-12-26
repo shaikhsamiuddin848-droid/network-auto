@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:12:02.148Z",
+ "updated": "2026-12-26T07:39:24.082Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1293,7 +1293,7 @@
    "slug": "bumi-aneh--kawah-ijen-s-blue-fire",
    "channel": "bumi-aneh",
    "topic": "Kawah Ijen's blue fire",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -1307,20 +1307,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-26T04:22:16.917Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Api Biru Kawah Ijen: Seberapa Berbahaya Sebenarnya?",
-   "updated": "2026-12-26T04:22:16.917Z",
+   "updated": "2026-12-26T07:39:03.040Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--kawah-ijen-s-blue-fire/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--kawah-ijen-s-blue-fire/bumi-aneh--kawah-ijen-s-blue-fire.mp4"
   },
   {
    "slug": "built-big--burj-khalifa",
