@@ -589,5 +589,15 @@
   "topic": "The bullet-time rooftop in The Matrix",
   "at": "2026-12-26T06:35:44.241Z",
   "from": "network-hq"
+ },
+ {
+  "id": "b38079c6-90f7-40a7-846d-b67349e4cc00",
+  "type": "approve",
+  "slug": "taquilla--how-a-cinema-ticket-is-split-in-spain",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-26T06:45:46.310Z",
+  "from": "network-hq"
  }
 ]
