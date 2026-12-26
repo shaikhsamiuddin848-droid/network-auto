@@ -599,5 +599,14 @@
   "url": "",
   "at": "2026-12-26T06:45:46.310Z",
   "from": "network-hq"
+ },
+ {
+  "id": "77428437-37d1-41b1-af86-30e0c800257c",
+  "type": "start",
+  "slug": "taquilla--how-a-ticket-is-split-in-mexico",
+  "channel": "taquilla",
+  "topic": "How a ticket is split in Mexico",
+  "at": "2026-12-26T07:00:44.511Z",
+  "from": "network-hq"
  }
 ]
