@@ -513,5 +513,15 @@
   "url": "",
   "at": "2026-12-26T01:20:45.675Z",
   "from": "network-hq"
+ },
+ {
+  "id": "4e84a8e4-94f4-4d00-8f13-a8f00b42b695",
+  "type": "approve",
+  "slug": "ordinary-ancients--a-day-as-a-roman-legionary",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-26T01:25:43.872Z",
+  "from": "network-hq"
  }
 ]
