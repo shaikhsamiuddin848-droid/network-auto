@@ -3,22 +3,59 @@
   "id": "S1",
   "kind": "wikipedia",
   "lang": "en",
+  "title": "Eruption of Mount Vesuvius in 79 AD",
+  "url": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "The Last Day of Pompeii",
+  "url": "https://en.wikipedia.org/wiki/The_Last_Day_of_Pompeii",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
   "title": "Pompeii: Out of Time with Tom Hiddleston",
   "url": "https://en.wikipedia.org/wiki/Pompeii:_Out_of_Time_with_Tom_Hiddleston",
   "file": "wiki-en-3.txt"
  },
  {
-  "id": "S2",
-  "kind": "wikipedia",
-  "title": "Pompeii",
-  "url": "https://en.wikipedia.org/wiki/Pompeii",
-  "file": "more-9.txt"
+  "id": "S4",
+  "kind": "web",
+  "title": "Pompeii: Vesuvius eruption may have been later than thought",
+  "url": "https://www.bbc.co.uk/news/world-europe-45874858",
+  "file": "web-4.md"
  },
  {
-  "id": "S3",
-  "kind": "wikipedia",
-  "title": "Herculaneum loaf",
-  "url": "https://en.wikipedia.org/wiki/Herculaneum_loaf",
-  "file": "more-14.txt"
+  "id": "S5",
+  "kind": "web",
+  "title": "Archaeological find changes date of Pompeii's destruction",
+  "url": "https://www.theguardian.com/world/2018/oct/16/archeological-find-changes-date-of-pompeiis-destruction",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "URL Source: http://volcanology.geol.ucsb.edu/pliny.htm",
+  "url": "http://volcanology.geol.ucsb.edu/pliny.htm",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Pompeiians Flash-Heated to Death—\"No Time to Suffocate\"",
+  "url": "https://www.nationalgeographic.com/news/2010/11/pompeii-mount-vesuvius-science-died-instantly-heat-bodies/",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Suetonius • Life of Titus",
+  "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Titus*.html",
+  "file": "web-8.md"
  }
 ]

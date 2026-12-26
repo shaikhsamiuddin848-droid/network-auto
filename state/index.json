@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:35:30.741Z",
+ "updated": "2026-12-26T03:01:12.250Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2129,21 +2129,21 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
-    "plan": "todo",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-26T00:58:45.699Z",
-   "stage": "renders",
-   "stageStatus": "failed",
-   "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "since": "2026-12-26T02:54:53.238Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
    "title": "Entrada de cine en España: la sala recibe menos de la mitad",
-   "updated": "2026-12-26T00:58:45.699Z",
+   "updated": "2026-12-26T02:54:53.238Z",
    "preview": null,
    "final": null
   },

@@ -1,0 +1,342 @@
+You are the picture editor for the faceless YouTube channel TAQUILLA (Spanish, engine E8 Fast-News). Video: "Entrada de cine en España: la sala recibe menos de la mitad".
+I am attaching 8 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "LUCHA BRACKET": films fight in a wrestling-style weekly bracket
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Spanish): versus (PELÍCULA / PELÍCULA), bars (TAQUILLA), stamp (GANA / PIERDE).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 30% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 4–6 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Spanish):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: edmdetectionmode, gymnopedieno1, thelift, gymnopedieno2.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Spanish that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Edison's Greatest Marvel-The Vitascope - Restoration.jpg | Edison's Greatest Marvel--The Vitascopelabel QS:Len,"Edison's Greatest Marvel--The Vitascope" Poster for The Vitascope s | 1896 | scene 3
+c002 | real | Gran Vía -Palacio de la Prensa.(Madrid).jpg | In the foreground the Palacio de la Prensa building. At bottom left the Torre de Madrid building. The "Palacio de la Pre | 2010-05-12 | scene 1
+c003 | real | 159 Cines Callao, pl. Callao 3 (Madrid).jpg | Cines Callao, pl. Callao 3 (Madrid) | 2024-06-01 | scene 1
+c004 | real | Madrid - Calle del Sacramento, Agencia Tributaria.jpg | Oficina de la Agencia Tributaria en la Calle del Sacramento de Madrid | 2024-12-31 | scene 2
+c005 | real | Confocal measurement of 1-euro-star 3d and euro.png | Three dimensional representation of a 1-euro coin's surface detail: One of the stars embossed on one side of the coin is | 2010-04-04 | scene 2
+c006 | real | Sonia Guerra congreso de los diputados.jpg | Sonia Guerra congreso de los diputados | 2025-02-06 | scene 2
+c007 | real | El-hijo-del-hombre-perseguido-por-un-ovni.jpg | El hijo del hombre perseguido por un ovni (film poster). 2020 film directed by Juan Carlos Olaria. Movie poster designed | 2021-03-31 | scene 4
+c008 | real | Bilbao - Azkuna Zentroa (28952033680).jpg | (Indautxu) Arriquibar Plaza Azkuna Centre, previously known as Alhóndiga Bilbao, is a multi-purpose venue. Originally it | Taken on 3 | scene 5
+c009 | real | Kinepolis - panoramio.jpg | Kinepolis | Taken on 1 | scene 5
+c010 | real | Nelson García Miranda (2025).jpg | El crítico de cine y guionista Nelson García Miranda siendo entrevistado tras el conversatorio "Cuando el cine era una f | 2025-10-01 | scene 6
+c011 | real | SZ 深圳 Shenzhen 福田 Futian 89 Shixia North 2nd Street 石廈時代廣場 Shixia Times Square m | SZ 深圳 Shenzhen 福田 Futian 89 Shixia North 2nd Street 石廈時代廣場 Shixia Times Square mall shop 纵横国际影城 Zone international Cinem | 2025-07-04 | scene 6
+c012 | real | Yelmo Cines Berceo 01.jpg | View of movie theater Yelmo Cines Berceo, at the shopping mall Berceo in Logroño, Spain | 2019-02-10 | scene 6
+c013 | real | Cinesa.png | Nueva imagen de Cinesa | 2018-01-09 | scene 7
+c014 | real | Popcorn machine.jpg | Blue painted popcorn machine with popcorns atop for selling in Lukaya, Kalungu district | 2025-04-27 | scene 8
+c015 | real | Gardena Cinema - Concession Stand.jpg | The concession stand at the Gardena Cinema in Gardena, California. | 2025-02-22 | scene 8
+c016 | real | Cine Dore Madrid.jpg | Cine Dore Madrid | 2009-05-17 | scene 9
+c017 | real | Cinema audience at DOK Leipzig 2026.jpg | Audience members in a cinema during the 69th DOK Leipzig film festival in Leipzig, Germany. Photographed by Mojtaba Mort | 2026-10-27 | scene 9
+c018 | real | Madrid - Cine Capitol.jpg | Cine Capitol in Madrid, Spain. | 2016-09-02 | scene 10
+c019 | real | Brea-edwards cinema night.jpg | Edwards Cinema in downtown Brea, CA at night. | 6 August 2 | scene 11
+c020 | real | Fachada Cine Bogart - Madrid - 2023.jpg | Facade of the old Bogart Cinema in 2022, located in Cedaceros street number 7, Madrid (Spain). | 2023-01-28 | scene 11
+c021 | real | Madrid. Capitol Cinema. Gran Vía street. Spain (2850243983).jpg | Cine Capitol, Madrid, España | 2008-09-07 | scene 1
+c022 | real | 157 Cines Callao, pl. Callao 3 - c. Jacometrezo 1 (Madrid).jpg | Cines Callao, pl. Callao 3 - c. Jacometrezo 1 (Madrid) | 2024-06-01 | scene 1
+c023 | real | Back of Bulgarian 1 euro coin.png | Bulgarian 1 euro coin | 2026-01-01 | scene 2
+c024 | real | Congreso de los Diputados - Madrid 02.jpg | Exterior of Congreso de los Diputados, Madrid (Spain). | 2023-11-01 | scene 2
+c025 | real | Maurice Costello & John Bunny & Florence Turner & Jean (dog) c. 1912.jpg | Maurice Costello &amp; John Bunny &amp; Florence Turner &amp; Jean (dog) c. 1912 Identifier: cinenewgaz01cine (find matc | 1912 | scene 4
+c026 | real | Bilbao - Azkuna Zentroa (29306191926).jpg | (Indautxu) Arriquibar Plaza Azkuna Centre, previously known as Alhóndiga Bilbao, is a multi-purpose venue. Originally it | Taken on 1 | scene 5
+c027 | real | Kinepolis - panoramio - Ricardo Ricote Rodrí….jpg | Kinepolis | Taken on 1 | scene 5
+c028 | real | Aldo Salvini (2025).jpg | El cineasta Aldo Salvini siendo entrevistado tras el conversatorio "Cuando el cine era una fiesta" en la sala Armando Ro | 2025-10-01 | scene 6
+c029 | real | SZ 深圳 Shenzhen 福田 Futian 89 Shixia North 2nd Street 石廈時代廣場 Shixia Times Square m | SZ 深圳 Shenzhen 福田 Futian 89 Shixia North 2nd Street 石廈時代廣場 Shixia Times Square mall shop 纵横国际影城 Zone international Cinem | 2025-07-04 | scene 6
+c030 | real | Yelmo Cines Berceo 02.jpg | View of movie theater Yelmo Cines Berceo, at the shopping mall Berceo in Logroño, Spain | 2019-02-10 | scene 6
+c031 | real | Dolby Cinema Mathäser München.jpg | Zuschauerraum im Mathäser-Filmpalast München. | 2019-05-13 | scene 7
+c032 | real | Alhambra Cinema Keswick main auditorium.jpg | Main auditorium of the Alhambra Cinema Keswick with the curtains closed | 2026-07-29 | scene 7
+c033 | real | Regal Cinemas popcorn bucket.jpg | A Regal Cinemas popcorn bucket | 2025-11-22 | scene 8
+c034 | real | Person self-serves popcorn from popcorn machine.jpg | Person gets popcorn from machine | 2026-10-16 | scene 8
+c035 | real | Playhouse Cinema Hamilton, Ontario, Canada Concession Stand.png | The concession stand of the Playhouse Cinema in Hamilton, Ontario, Canada. | 2025-11-04 | scene 8
+c036 | real | Cine-Dore-Madrid-April-2024.jpg | Cine Doré cinema in Madrid, Spain in April 2024 | 2024-04-01 | scene 9
+c037 | real | Gardena Cinema - Screen.jpg | The screen of the Gardena Cinema in Gardena, California. | 2025-02-22 | scene 10
+c038 | real | Billy Wilder films at New Beverly Cinema.jpg | This is for a presentation of the films, Some Like It Hot and Avanti! on film | 2022-02-24 | scene 11
+c039 | real | Fachada Cine Bogart - Madrid - 2022.jpg | Facade of the old Bogart Cinema in 2022, located in Cedaceros street number 7, Madrid (Spain). | 2022-12-05 | scene 11
+c040 | real | Cine Gran Rex deTarija.jpg | Cine Gran Rex deTarija que estaba ubicado en la calle La Madrid | 2025-04-19 | scene 1
+c041 | real | Parte del equipo técnico de WildMed en el estreno en los cines Callao de Madrid. | Arturo Menor, director, junto a parte del equipo técnico de WildMed, el último bosque mediterráneo, presentando la pelíc | 2014-11-26 | scene 1
+c042 | real | Slovak euro coins.jpg | Slovak euro coins starting set | 2008-12-01 | scene 2
+c043 | real | Congreso de los Diputados - Madrid 01.jpg | Exterior of Congreso de los Diputados, Madrid (Spain). | 2023-04-30 | scene 2
+c044 | real | PikiWiki Israel 79176 cinema projector in shefayim.jpg | Cinema projector in Shefayim | 2021-06-24 | scene 4
+c045 | real | Alcalá de Henares (RPS 09-11-2013) Teatro Salón Cervantes. ALCINE 43.png | Fotografía tomada durante el Festival de Cine de Alcalá de Henares de 2013, con cartel anunciador de ALCINE43 sobre la f | 2013-11-09 | scene 4
+c046 | real | Bilbao - Azkuna Zentroa (29206086956).jpg | (Indautxu) Arriquibar Plaza Azkuna Centre, previously known as Alhóndiga Bilbao, is a multi-purpose venue. Originally it | Taken on 3 | scene 5
+c047 | real | Pozuelo de Alarcón, Madrid, Spain - panoramio - Ricardo Ricote Rodrí… (22).jpg | Pozuelo de Alarcón, Madrid, Spain | Taken on 1 | scene 5
+c048 | real | Victoria Chicón (2025).jpg | La realizadora Victoria Chicón siendo entrevistada tras el conversatorio "Cuando el cine era una fiesta" en la sala Arma | 2025-10-01 | scene 6
+c049 | real | SZ 深圳 Shenzhen 福田 Futian 89 Shixia North 2nd Street 石廈時代廣場 Shixia Times Square m | SZ 深圳 Shenzhen 福田 Futian 89 Shixia North 2nd Street 石廈時代廣場 Shixia Times Square mall shop 纵横国际影城 Zone international Cinem | 2025-07-04 | scene 6
+c050 | real | Logroño - Centro Comercial Berceo 20.jpg | Centro Comercial Berceo (Logroño) | 2014-06-16 | scene 6
+c051 | real | Empty Cinema (51189700235).jpg | Empty Cinema | 2021-05-18 | scene 7
+c052 | real | Moorish Cinema Design Auditorium Interior 10 01 2026.jpg | Soho Theatre Walthamstow restored Komisarjevsky Auditorium interior | 2026-01-10 | scene 7
+c053 | real | Madrid - Cinesa Proyecciones (36368539270).jpg | Chamberí / Calle de Fuencarral Art Deco movie theater. | Taken on 2 | scene 7
+c054 | real | Popcorn in cinema IMG 7715.jpg | Popcorn in cinema | 2016-08-13 | scene 8
+c055 | real | POPCORN MACHINE MAKER POPPER1.jpg | POPCORN MACHINE MAKER POPPER | 2018-04-14 | scene 8
+c056 | real | Don Otello - Concession Stand.jpg | The concession stand at the Don Otello, a historic cinema in Irkutsk, Siberia. | 2026-04-06 | scene 8
+c057 | real | Cine-Dore-cinema-Madrid-April-2024.jpg | Cine Doré cinema in Madrid, Spain in April 2024 | 2024-04-01 | scene 9
+c058 | real | National Cinema Day September 12 2026 Cinema Exhibitors Association of the Phili | Est. 1953 Cinema Exhibitors Association of the Philippines (CEAP) National Cinema Day on September 12 P100 movie tickets | 2026-09-12 | scene 9
+c059 | real | Guild Cinema at night, Albuquerque NM.jpg | Guild Cinema at night, Albuquerque New Mexico | 2016-12-16 | scene 11
+c060 | real | Ticket stubs of the Hongōza Movie Theater 1937-1940.jpg | 1937年～1940年（昭和12年～15年）の本郷座（昭和5年から常設映画館）の半券。 | between 19 | scene 11
+c061 | real | Cine Ideal (Madrid) 01.jpg | Façade of Cine Ideal (a cinema) in Madrid (Spain). | 2011-02-27 | scene 11
+c062 | real | Madrid. Capitol Cinema neon sign. Gran Vía street. Spain (2851061638).jpg | Cine Capitol, Madrid, España | 2008-09-12 | scene 1
+c063 | real | Cine Callao (Madrid) 01.jpg | View of Cine Callao (a cinema) at 3 Plaza del Callao (square) in Centro district in Madrid (Spain). Building was project | 2010-10-16 | scene 1
+c064 | real | Congreso de los Diputados - Madrid 05.jpg | Exterior of Congreso de los Diputados, Madrid (Spain). | 2024-12-19 | scene 2
+c065 | real | Song of The Flame production.png | Behind the scenes shot of the production for "Song of The Flame" 1929 | 1929 | scene 3
+c066 | real | Dresden D21 cinema projectors.JPG | Image was taken with Canon Digital IXUS 950IS and may be digitally altered or cropped using iPhoto English: Two old Germ | 2008-03-23 | scene 4
+c067 | real | Alcalá de Henares (RPS 11-11-2017) Teatro Salón Cervantes. ALCINE 47.png | Fachada del Teatro Salón Cervantes con cartel anunciador de ALCINE47, Festival de Cine de Alcalá de Henares de 2017 (Com | 2017-11-11 | scene 4
+c068 | real | Bilbao - Azkuna Zentroa (29131883162).jpg | (Indautxu) Arriquibar Plaza Azkuna Centre, previously known as Alhóndiga Bilbao, is a multi-purpose venue. Originally it | Taken on 3 | scene 5
+c069 | real | Pozuelo de Alarcón, Madrid, Spain - panoramio - Ricardo Ricote Rodrí… (18).jpg | Pozuelo de Alarcón, Madrid, Spain | Taken on 1 | scene 5
+c070 | real | Alejandro Legaspi (2025).jpg | El director de Grupo Chaski Alejandro Legaspi siendo entrevistado tras el conversatorio "Cuando el cine era una fiesta"  | 2025-10-01 | scene 6
+c071 | real | SZ 深圳 Shenzhen 福田 Futian 89 Shixia North 2nd Street 石廈時代廣場 Shixia Times Square m | SZ 深圳 Shenzhen 福田 Futian 89 Shixia North 2nd Street 石廈時代廣場 Shixia Times Square mall shop 纵横国际影城 Zone international Cinem | 2025-07-04 | scene 6
+c072 | real | Logroño - Centro Comercial Berceo 21.jpg | Centro Comercial Berceo (Logroño) | 2014-06-16 | scene 6
+c073 | real | Cinema Seats I (51830912465).jpg | Cinema Seats I | 2022-01-18 | scene 7
+c074 | real | Europa Cinema Auditorium, February 2025.jpg | Interior of the Europa Cinema in Zagreb prior to renovation work | 2025-02-26 | scene 7
+c075 | real | 031 Can Balasc i cinemes Cinesa Diagonal, c. Santa Fe de Nou Mèxic (Barcelona).j | Can Balasc (Barcelona) | 2021-03-09 | scene 7
+c076 | real | HK SKD TKO 將軍澳 Tseung Kwan O Popcorn mall shop Star Cinemas film permit Septembe | HK SKD TKO 將軍澳 Tseung Kwan O Popcorn mall shop in September 2025 The Shadow's Edge The Conjuring Last Rites Dead To Righ | 2025-09-21 | scene 8
+c077 | real | POPCORN MACHINE MAKER POPPER.jpg | POPCORN MACHINE MAKER POPPER | 2018-04-14 | scene 8
+c078 | real | Concession stand at Showcase Cinema Avonmeads - August 2026.jpg | A picture of in a concession stand at Showcase Avonmeads in Bristol, England. | 01 August  | scene 8
+c079 | real | Interior del Cine Dore.jpg | Interior del Cine Doré, Madrid | 2022-03-11 | scene 9
+c080 | real | National Cinema Day September 12 2026 Cinema Exhibitors Association of the Phili | Est. 1953 Cinema Exhibitors Association of the Philippines (CEAP) National Cinema Day on September 12 P100 movie tickets | 2026-09-12 | scene 9
+c081 | real | Madrid, Noche en Blanco 2008 (2856955119).jpg | Noche en Blanco, Gran Vía, Madrid. | 2008-09-13 | scene 10
+c082 | real | 31st Acad Awards.jpg | Title: Crowd lining street under the marquee of the Pantages Theater at the 31st Academy Awards in 1959 Published captio | 1959-04-07 | scene 11
+c083 | real | Cine Barceló (1930, Madrid) 01.jpg | Facade of Pachá Madrid (former Barceló Cinema), at 11 Calle de Barceló (street) in Centro district in Madrid (Spain). Bu | 2011-01-29 | scene 11
+c084 | real | Madrid. Capitol Cinema neon sign. Gran Vía street. Spain (2850231969).jpg | Cine Capitol, Madrid, España | 2008-09-07 | scene 1
+c085 | real | Entrada a FESILUZ, validación de tickets - A742829 copia.jpg | Entrance to FESILUZ, validation of tickets. | 2023-02-16 | scene 1
+c086 | real | Cine Callao (Madrid) 02.jpg | View of Cine Callao (a cinema) in Madrid (Spain). | 2011-07-04 | scene 1
+c087 | real | Regent Hokitika Interior MRD 03.jpg | NEC NC2000C DLP Digital Cinema Projector in the 1935 Regent Theatre in Hokitika, New Zealand. | 2023-04-26 | scene 4
+c088 | real | Bilbao - Azkuna Zentroa (29131879462).jpg | (Indautxu) Arriquibar Plaza Azkuna Centre, previously known as Alhóndiga Bilbao, is a multi-purpose venue. Originally it | Taken on 3 | scene 5
+c089 | real | Estación de Ciudad del Cine.JPG | Estación de Ciudad del Cine | 2016-02-14 | scene 5
+c090 | real | NL-HaNA 2.24.01.03 0 911-4981.jpg | Photo of a cinema in Rotterdam | 1960-08-13 | scene 6
+c091 | real | Cine Yelmo.jpg | Cine Yelmo. Sevilla, Andalucía, España. | 2019-10-03 | scene 6
+c092 | real | Empty Movie Theater Seats (54279616742).jpg | We thought we were the only ones at this 9:10 pm showing of "Wolf Man"; on the way out, we saw there was one person, app | 2025-01-21 | scene 7
+c093 | real | Strood 510 seat Queens Cinema auditorium and proscenium arch 5708.jpg | The buildings were once used as the Gem Cinema, renamed to the Queens Cinema. There were two other cinemas in Strood, th | 2020-06-19 | scene 7
+c094 | real | 034 Can Balasc, Cinesa Diagonal i piscina coberta, c. Santa Fe de Nou Mèxic (Bar | Can Balasc (Barcelona) | 2021-03-09 | scene 7
+c095 | real | HK TKO 將軍澳 Tseung Kwan O PopCorn mall 商場 shop Star Cinema September 2026 N13P 04 | HK TKO 將軍澳 Tseung Kwan O PopCorn mall 商場 shop Star Cinema in September 2026 | 2026-09-26 | scene 8
+c096 | real | POPCORN MACHINE MAKER POPPER IN TEMPLE CAR FESTIVAL IN PUTTUR.jpg | POPCORN MACHINE MAKER POPPER | 2018-04-14 | scene 8
+c097 | real | Lobby, Cottage Road Cinema, Leeds.jpg | Lobby, featuring ticket office and concession stand, at Cottage Road Cinema | 2026-06-01 | scene 8
+c098 | real | Cine Doré de la Filmoteca Española en septiembre de 2022 01.jpg | Cine Doré de la Filmoteca Española en septiembre de 2022. | 2022-09-15 | scene 9
+c099 | real | Cinema Village August 2023.jpg | Cinema Village in New York City | 2023-08-26 | scene 11
+c100 | real | Cine Proyecciones (Madrid) 03.jpg | Façade of Cine Proyecciones (a cinema) in Madrid (Spain). | 2015-08-07 | scene 11
+c101 | real | Madrid. Capitol Cinema neon sign. Gran Vía street. Spain (2850239921).jpg | Cine Capitol, Madrid, España | 2008-09-07 | scene 1
+c102 | real | Boleto cine Esperanza en Coyoacán Ciudad de México domingo 6 de mayo de 1928 02. | List (program) of films announced to be shown at Esperanza movie theater (Santa Catarina, Coyoacán, Mexico City) (from 4 | 2019-03-11 | scene 1
+c103 | real | Cine Callao, Madrid, Spain 2012.jpg | Cine Callao | 2012-08-09 | scene 1
+c104 | real | Bilbao - Azkuna Zentroa (29052550460).jpg | (Indautxu) Arriquibar Plaza Azkuna Centre, previously known as Alhóndiga Bilbao, is a multi-purpose venue. Originally it | Taken on 1 | scene 5
+c105 | real | Sala de cine.jpg | cinema auditorium | 2018-04-14 | scene 5
+c106 | real | Cinema queue.jpg | Cinema queue. | 1999-05-01 | scene 6
+c107 | real | Abandoned Theater (97702985).jpeg | 500px provided description: dilapidated [#urban ,#abandoned ,#theater ,#graffiti ,#urban exploration ,#grime ,#grit] | 31 August  | scene 7
+c108 | real | Strood 510 seat Queens Cinema, auditorium and proscenium arch 5709.jpg | The buildings were once used as the Gem Cinema, renamed to the Queens Cinema. There were two other cinemas in Strood, th | 2020-06-19 | scene 7
+c109 | real | 030 Can Balasc i cinemes Cinesa Diagonal, c. Santa Fe de Nou Mèxic (Barcelona).j | Can Balasc (Barcelona) | 2021-03-09 | scene 7
+c110 | real | HK TKO 將軍澳 Tseung Kwan O PopCorn mall 商場 shop Star Cinema September 2026 N13P 05 | HK TKO 將軍澳 Tseung Kwan O PopCorn mall 商場 shop Star Cinema in September 2026 | 2026-09-26 | scene 8
+c111 | real | Popcorn processing.jpg | A popcorn seller processing popcorn with a machine and selling at Makumbusho bus stand in Dar es salaam Tanzania. | 2024-03-29 | scene 8
+c112 | real | A movie theater concession stand in Hiawassee, Georgia.jpg | A movie theater concession stand in Hiawassee, Georgia | 2023-07-18 | scene 8
+c113 | real | Cine Doré de la Filmoteca Española en septiembre de 2022 04.jpg | Cine Doré de la Filmoteca Española en septiembre de 2022. | 2022-09-15 | scene 9
+c114 | real | Late Night Marquee (52941264548).jpg | Late Night Marquee | 2023-05-30 | scene 11
+c115 | real | Cine Europa (Tetuán, Madrid) 03.jpg | Former Cinema Europa in Madrid (Spain). | 2016-02-27 | scene 11
+c116 | real | Madrid. Capitol Cinema neon sign. Gran Vía street. Spain (2850221289).jpg | Cine Capitol, Madrid, España | 2008-09-07 | scene 1
+c117 | real | Boleto cine Esperanza en Coyoacán Ciudad de México domingo 6 de mayo de 1928 01. | List (program) of films announced to be shown at Esperanza movie theater (Santa Catarina, Coyoacán, Mexico City) (from 4 | 2019-03-11 | scene 1
+c118 | real | Madrid - Cine Callao.jpg | Cine Callao in Madrid, Spain. | 2016-09-02 | scene 1
+c119 | real | Congreso de los Diputados - Madrid 03.jpg | Exterior of Congreso de los Diputados, Madrid (Spain). | 2023-11-01 | scene 2
+c120 | real | Alcobendas - Kinépolis Diversia.jpg | Kinépolis Diversia (Alcobendas, Madrid) | 2023-06-28 | scene 5
+c121 | real | Cinema Queue.jpg | Cinema Queue | 2012-03-08 | scene 6
+c122 | real | Empty IMAX theater with multicolored seats.jpg | Empty IMAX theater with multicolored seats | 2007-08-21 | scene 7
+c123 | real | Cinema Bertini.jpg | Auditorium Cinema Bertini | 18 August  | scene 7
+c124 | real | HK TKO 將軍澳 Tseung Kwan O PopCorn mall 商場 shop Star Cinema September 2026 N13P 02 | HK TKO 將軍澳 Tseung Kwan O PopCorn mall 商場 shop Star Cinema in September 2026 | 2026-09-26 | scene 8
+c125 | real | 50th FSS hosts free movie night (4075056).jpg | A popcorn machine is on display during the 50th Force Support Squadron’s “free food and flick Friday” in the event cente | Taken on 5 | scene 8
+c126 | real | Odeon Oxford George Street concession stand, January 2025.jpg | Concession stand at the former Odeon George Street cinema. This photo was taken on the day the cinema closed and you can | 2025-01-28 | scene 8
+c127 | real | Cine Doré de la Filmoteca Española en septiembre de 2022 06.jpg | Cine Doré de la Filmoteca Española en septiembre de 2022. | 2022-09-15 | scene 9
+c128 | real | Tickets to a Paramount Picture, 1926.jpg | Movie audience entering the theater to see a Paramount Picture | 1926 | scene 9
+c129 | real | 20260810 133802 Wensin Showtime Cinemas ScreenX.jpg | ScreenX in Wensin Showtime Cinemas, Taichung, Taiwan | 2026-08-10 | scene 10
+c130 | real | Cine Europa (Tetuán, Madrid) 02.jpg | Former Cinema Europa in Madrid (Spain). | 2015-02-25 | scene 11
+c131 | real | Capitol Cinema. Gran Vía street. Spain.jpg | Cine Capitol. Gran Vía, Madrid. España, 2008. | 2008-09-07 | scene 1
+c132 | real | Cine Callao (6032869541).jpg | Cine Callao | 2011-08-10 | scene 1
+c133 | real | Congreso de los Diputados - Madrid 04.jpg | Exterior of Congreso de los Diputados, Madrid (Spain). | 2024-12-19 | scene 2
+c134 | real | Bilbao - Azkuna Zentroa (29239760995).jpg | (Indautxu) Arriquibar Plaza Azkuna Centre, previously known as Alhóndiga Bilbao, is a multi-purpose venue. Originally it | Taken on 3 | scene 5
+c135 | real | Preestreno de Mi Gran Noche.jpg | El Atlético de Madrid al completo se presentó en las instalaciones de Kinépolis, en la madrileña Ciudad de la Imagen, pa | 2015-10-19 | scene 5
+c136 | real | Light on cinema queue.jpg | Cinema queue, Cambridge, England. | 2005-08-02 | scene 6
+c137 | real | Alhambra Cinema Keswick.jpg | Main auditorium of the Alhambra Cinema Keswick with a show about to start | 2026-07-29 | scene 7
+c138 | real | HK TKO 將軍澳 Tseung Kwan O PopCorn mall 商場 shop Star Cinema September 2026 N13P 06 | HK TKO 將軍澳 Tseung Kwan O PopCorn mall 商場 shop Star Cinema in September 2026 | 2026-09-26 | scene 8
+c139 | real | Bowl of Popcorn (Unsplash).jpg | Alex Munsell 2015-05-20 | 2015-05-20 | scene 8
+c140 | real | Costa Coffee Stand at Toho Cinemas Lalaport Kadoma.jpg | Costa Coffee Stand at Toho Cinemas Lalaport Kadoma | 25 June 20 | scene 8
+v01 | VIDEO CLIP 10s, real | VIDEO CLIP: Nematode Steinernema Feltiae with size comparison of 1 EURO coin.web | Microscopic video footage of an individual of the entomopathogenic nematode species Steinernema feltiae in a droplet of  | scene 2
+v02 | VIDEO CLIP 10s, real | VIDEO CLIP: Equipment debugging of old-fashioned popcorn machine.webm | Equipment debugging of old-fashioned popcorn machine | scene 8
+v03 | VIDEO CLIP 10s, real | VIDEO CLIP: Cine-Dore-2021 01 11-01.webm | Cine Doré, Madrid | scene 9
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Retro movie projector animation Video | Retro animation of a movie projector casting a beam of light. movie projector, animation, film reel, retro, nostalgia, t | scene 4
+v05 | VIDEO CLIP 5s, STOCK | VIDEO CLIP: Empty cinema seats Video | Empty rows of numbered cinema seats in a dark theater. cinema seats, cinema, armchairs, public | scene 7
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Vintage reel-to-reel tape recorder Video | Vintage reel-to-reel tape recorder playing in a detailed close-up. reel-to-reel recorder, tape reel, magnetic tape, anal | scene 3
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Live video production control Video | An operator controls live video production on a laptop and monitor in a dim control room. video, recording, cinema, came | scene 10
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 42.6s)
+  0.58  De cada entrada de siete euros que se vende en España,
+  3.99  la sala de cine se queda con unos tres euros con cuarenta.
+  7.83  Menos de la mitad.
+  9.50  El cálculo lo publicó el medio español Qué en octubre de dos mil veintiséis,
+  14.34  y sorprende,
+  15.67  porque casi todos creemos que el precio lo cobra el cine.
+  19.05  En realidad, esa entrada sube a un ring con cuatro rivales en el cuadro:
+  23.46  Hacienda, los autores, la distribuidora y la sala.
+  27.28  Cada uno pelea por su parte, en un orden fijo, y solo dos llegan a la final.
+  32.24  Y hay un quinto luchador, que no aparece en el cartel,
+  35.60  que no comparte su dinero con nadie,
+  37.84  y que quizá sea el verdadero campeón.
+  40.62  Suena la campana.
+SCENE 02 (chapter card: HACIENDA) (length 50.7s)
+  0.48  El primer rival no pelea, simplemente cobra.
+  4.34  En España, la entrada de cine paga un IVA reducido del diez
+  8.49  por ciento desde dos mil dieciocho.
+  10.73  Antes, desde la subida de dos mil doce, pagaba el veintiuno.
+  14.96  De una entrada de siete euros, unos sesenta y cuatro céntimos son impuesto.
+  19.94  ¿Y qué pasó con el precio cuando el impuesto bajó?
+  23.11  La asociación de consumidores Facua revisó cincuenta cines de veintiséis
+  27.51  ciudades en julio de dos mil dieciocho.
+  30.22  Solo catorce habían trasladado la rebaja al público.
+  33.65  En veintitrés, el precio seguía igual que a principios de año.
+  37.82  La federación de cines respondía que cada empresa decide sus precios.
+  42.21  El dinero que soltó Hacienda entonces, en muchos casos se quedó en el ring.
+  46.95  Hacienda gana su combate y se va temprano.
+SCENE 03 (chapter card: AUTORES) (length 49.4s)
+  0.49  El segundo rival es el más ligero.
+  3.02  Son los derechos de autor, guionistas, directores, compositores e intérpretes,
+  8.46  representados por las entidades de gestión.
+  11.22  La tarifa general que las SGAE y DAMA pactaron con los cines es del dos
+  15.32  por ciento de la taquilla,
+  16.90  una vez descontado el IVA.
+  18.82  Sumando a las demás entidades,
+  20.58  el sector calcula cerca de un tres por ciento del precio.
+  24.18  En una entrada de siete euros hablamos de entre trece y veinte céntimos.
+  28.89  Es decir, la gente que imaginó la historia que estás viendo
+  32.69  recibe por esta vía menos que una moneda de veinte.
+  36.50  Cobra por otros caminos también, claro,
+  39.14  como los contratos de la producción.
+  41.38  Pero en este cuadro, la pelea por la entrada, los autores salen con muy poco.
+  46.42  Quedan unos seis euros sobre la lona.
+SCENE 04 (chapter card: LA SEMIFINAL) (length 50.9s)
+  0.49  Ahora sí, el combate principal.
+  2.98  En una esquina, la distribuidora, la empresa que trae la película,
+  7.15  la anuncia y la coloca en los cines.
+  9.94  En la otra, la sala, que pone la pantalla, las butacas, el personal
+  15.46  y la luz.
+  16.48  ¿Cómo se reparten esos seis euros?
+  18.71  No hay una ley que fije el porcentaje.
+  20.98  Se negocia película por película.
+  23.88  Según que, la distribuidora reclama en promedio un cuarenta y cinco por ciento.
+  28.96  El director de la federación de cines, Luis Gil,
+  32.13  daba en dos mil veintitrés una versión más pareja.
+  35.48  Sobre el precio completo, diez por ciento de IVA, tres de derechos,
+  39.97  cuarenta y tres y medio para la distribuidora y lo mismo para la sala.
+  44.33  Las dos cuentas no coinciden en el decimal, pero cuentan lo mismo.
+  48.62  Es casi un empate.
+SCENE 05 (length 49.7s)
+  0.48  Casi un empate en promedio, porque el estreno se pelea con otras reglas.
+  5.15  Cuanto más fuerte es la película, más pide la distribuidora, sobre todo al principio.
+  10.42  Un expediente de competencia que hoy conserva la CNMC lo muestra con números.
+  15.75  En dos mil dos,
+  16.93  las grandes distribuidoras investigadas cobraban el sesenta
+  20.42  por ciento de la recaudación de la primera semana en sus películas más comerciales.
+  25.40  Después, el porcentaje bajaba en escalones de cinco puntos.
+  29.47  Son datos de hace más de veinte años y las condiciones actuales no son públicas,
+  34.81  pero la lógica se mantiene.
+  36.73  Según que el porcentaje suele bajar con las semanas,
+  40.49  por eso a una sala le conviene una película que aguante en cartel.
+  44.32  El estreno llena las butacas,
+  46.33  la cuarta semana deja más de cada entrada.
+SCENE 06 (chapter card: FIESTA DEL CINE) (length 46s)
+  0.49  Subamos otra entrada al ring, una mucho más pequeña.
+  4.09  En la fiesta del cine, durante cuatro días,
+  6.81  los cines participantes cobran tres euros con cincuenta. En la
+  10.46  edición de octubre de dos mil veintiséis, fueron trescientos veintiún cines.
+  14.99  ¿Quién paga la rebaja?
+  16.40  No es el Estado, según los convenios publicados.
+  19.63  La pagan los dos finalistas,
+  21.51  porque el porcentaje es el mismo sobre un precio más chico.
+  25.26  La cuenta de qué queda así: treinta y dos céntimos para Hacienda,
+  29.10  unos diez para los autores, un euro con cuarenta para la distribuidora,
+  33.42  y alrededor de un euro con setenta para la sala.
+  36.28  La mitad de lo normal para ambos.
+  38.52  Entonces, ¿por qué aceptan perder?
+  41.08  Porque no pelean por el precio.
+  42.99  Pelean por las butacas vacías.
+SCENE 07 (length 49.9s)
+  0.49  Un lunes cualquiera,
+  1.86  la función empieza igual con diez personas que con doscientas.
+  5.54  El alquiler, el proyector y los empleados ya están pagados.
+  10.12  Así que cada espectador extra le cuesta casi nada al cine.
+  14.01  En junio de dos mil veintiséis, según la federación de cines,
+  17.80  la fiesta reunió a un millón trescientos cincuenta mil espectadores,
+  21.76  la mejor edición de primavera desde dos mil diecinueve.
+  24.96  Pero no siempre gana.
+  26.32  En noviembre de dos mil veinticinco,
+  28.48  fueron ochocientos sesenta y dos mil, una de las peores cifras de su historia.
+  33.11  Y los propios cines advierten que esto no demuestra
+  36.26  que bajar el precio todo el año funcione.
+  38.79  Es una promoción y funciona porque es corta.
+  42.14  Además, cada persona que entra pasa caminando frente a un mostrador.
+  46.70  Y ahí espera el quinto luchador.
+SCENE 08 (chapter card: PALOMITAS) (length 47.7s)
+  0.58  Entran las palomitas.
+  2.34  Lo que se vende en el bar queda fuera del reparto.
+  5.24  Nada para la distribuidora. Nada para los derechos de autor de la película.
+  9.81  Después de impuestos, todo es para la sala.
+  12.65  Y el margen es enorme.
+  14.55  Un estudio de la organización de consumidores OCU encontró que
+  18.17  cien gramos de palomitas costaban en el cine tres euros con veintinueve de media,
+  23.31  contra treinta y dos céntimos en una tienda.
+  25.94  Diez veces más.
+  27.59  El resultado está en las cuentas.
+  30.03  Uno de cada tres euros que ingresó la cadena Yelmo en España,
+  33.98  en su último ejercicio,
+  35.70  vino de la comida y la bebida.
+  38.06  Por eso muchos cines cuidan tanto el mostrador.
+  41.10  La película trae a la gente.
+  43.25  Las palomitas, muchas veces,
+  45.73  pagan la luz.
+SCENE 09 (chapter card: EL MARCADOR) (length 48.6s)
+  0.49  Ahora el marcador completo.
+  2.26  En dos mil veinticinco, según datos provisionales de Comscore,
+  6.10  los cines españoles vendieron unos sesenta y cinco millones de entradas y recaudaron
+  10.90  cuatrocientos cincuenta y tres millones de euros.
+  13.86  El año anterior habían sido casi setenta y tres millones de entradas.
+  18.33  Si dividimos, cada entrada costó en promedio unos siete euros.
+  22.81  Otro medio, citando también a Comscore, habla de siete con setenta.
+  27.76  El cine español se quedó con el diecinueve por ciento de la taquilla
+  31.61  y su película más vista fue la quinta parte de Padre no hay más que uno,
+  35.69  con más de trece millones.
+  37.53  Con el reparto que vimos,
+  39.22  de esos trece millones, a las salas les tocaría algo menos de la mitad
+  43.79  y a quienes hicieron la película lo que quede después de la distribuidora.
+SCENE 10 (length 46.3s)
+  0.42  Y si vives en México, Colombia o Argentina,
+  4.09  los impuestos y los porcentajes cambian en cada país.
+  7.47  Así que estos números son solo de España.
+  10.18  Pero las preguntas sirven en cualquier taquilla.
+  13.05  Cuando leas que una película recaudó cien millones,
+  16.13  recuerda que nadie se llevó cien millones.
+  18.89  Y cuando tu cine te parezca caro,
+  20.99  mira quién está en el ring.
+  22.89  En Europa, las entradas vendidas bajaron un cuatro coma cuatro por
+  26.74  ciento en dos mil veinticinco.
+  28.65  Pero el dinero bajó solo un uno coma dos, según la Unión Internacional de Cines.
+  33.87  Menos gente,
+  35.01  pagando un poco más. Lo que hay que seguir ahora es si los cines españoles
+  39.44  recuperan público en dos mil veintiséis,
+  41.92  o si el mostrador tiene que cargar con más peso todavía.
+SCENE 11 (length 21.9s)
+  0.51  Resultado oficial de una entrada de siete euros en España.
+  4.43  Hacienda, sesenta y cuatro céntimos.
+  7.27  Autores, menos de veinte.
+  9.54  Distribuidora, cerca de tres euros.
+  12.50  La, sala, alrededor de tres con cuarenta.
+  15.56  Gana la sala, por puntos.
+  17.93  Pero el cinturón de campeón huele a mantequilla.
