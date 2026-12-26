@@ -627,5 +627,15 @@
   "url": "",
   "at": "2026-12-26T07:25:43.397Z",
   "from": "network-hq"
+ },
+ {
+  "id": "d4347867-5668-4e24-9849-8f4971345d8a",
+  "type": "approve",
+  "slug": "cine-real--diarios-de-motocicleta-che-s-real-journey",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-26T07:40:43.898Z",
+  "from": "network-hq"
  }
 ]
