@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:49:23.107Z",
+ "updated": "2026-12-26T10:03:35.744Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1437,20 +1437,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-26T09:49:14.387Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "El testamento que le dejó la casa a la empleada",
-   "updated": "2026-12-26T09:49:14.387Z",
+   "updated": "2026-12-26T09:50:44.295Z",
    "preview": null,
    "final": null
   },
