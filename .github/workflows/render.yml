@@ -60,7 +60,7 @@ jobs:
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           s="${{ inputs.slug }}"; c="${s%%--*}"; d="projects/$c/$s/work/${{ inputs.quality }}"
-          gh release download "na-$s" -p bundle.tgz -p 'scene-*.mp4' -R "${{ github.repository }}"
+          gh release download "na-$s" -p bundle.tgz -p 'scene-[0-9][0-9].mp4' -R "${{ github.repository }}"
           tar xzf bundle.tgz && rm bundle.tgz && mkdir -p "$d" out && mv scene-*.mp4 "$d/"
           (cd "$d" && for f in scene-*.mp4; do echo "file '$f'"; done > list.txt && ffmpeg -v error -y -f concat -safe 0 -i list.txt -c copy joined.mp4)
           node scripts/mix-explainer.mjs "$c/$s" "$d" --no-watermark --music "projects/$c/$s/work/music-bed.mp3" --out "out/$s.mp4"
@@ -68,4 +68,4 @@ jobs:
       - name: Remove the per-scene files from the release
         if: success()
         env: { GH_TOKEN: '${{ github.token }}' }
-        run: for n in $(gh release view "na-${{ inputs.slug }}" -R "${{ github.repository }}" --json assets -q '.assets[].name' | grep '^scene-'); do gh release delete-asset "na-${{ inputs.slug }}" "$n" -y -R "${{ github.repository }}"; done
+        run: for n in $(gh release view "na-${{ inputs.slug }}" -R "${{ github.repository }}" --json assets -q '.assets[].name' | grep -E '^scene-[0-9][0-9][.]mp4$'); do gh release delete-asset "na-${{ inputs.slug }}" "$n" -y -R "${{ github.repository }}"; done
