@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:37:25.067Z",
+ "updated": "2026-12-26T03:40:44.109Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3134,6 +3134,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-26T01:41:42.831Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "studio-ink--why-anime-animators-are-paid-so-little",
+   "channel": "studio-ink",
+   "topic": "Why anime animators are paid so little",
+   "status": "active",
+   "added": "2026-12-26",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-26T03:40:38.762Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-26T03:40:38.762Z",
    "preview": null,
    "final": null
   }

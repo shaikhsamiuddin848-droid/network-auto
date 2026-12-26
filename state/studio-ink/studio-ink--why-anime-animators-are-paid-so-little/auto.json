@@ -1,0 +1,63 @@
+{
+ "slug": "studio-ink--why-anime-animators-are-paid-so-little",
+ "channel": "studio-ink",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T03:36:19.335Z",
+   "at": "2026-12-26T03:40:37.314Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 256
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T03:40:37.314Z",
+   "at": "2026-12-26T03:40:38.761Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-26T03:40:38.762Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-26T03:40:38.762Z"
+}

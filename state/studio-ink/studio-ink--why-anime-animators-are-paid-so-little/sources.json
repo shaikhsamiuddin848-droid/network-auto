@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "List of animated feature films of 2026",
+  "url": "https://en.wikipedia.org/wiki/List_of_animated_feature_films_of_2026",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "My Little Pony: Friendship Is Magic",
+  "url": "https://en.wikipedia.org/wiki/My_Little_Pony:_Friendship_Is_Magic",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Neon Genesis Evangelion",
+  "url": "https://en.wikipedia.org/wiki/Neon_Genesis_Evangelion",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Hasbro and Discovery Unveil New Television Brand for Children",
+  "url": "https://www.nytimes.com/2010/10/11/business/media/11adco.html",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "My Little Pony mobile phone game in-app payment row",
+  "url": "https://www.bbc.com/news/technology-20629245",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Exclusive Season 1 Retrospective Interview with Lauren Faust",
+  "url": "http://www.equestriadaily.com/2011/09/exclusive-season-1-retrospective.html",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Interview: Will Anderson (Friendship is Magic score composer)",
+  "url": "http://www.equestriadaily.com/2011/06/interview-will-anderson-friendship-is.html",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Exclusive Season 2 audio interview with Jayson Thiessen",
+  "url": "http://www.equestriadaily.com/2011/09/exclusive-season-2-audio-interview-with.html",
+  "file": "web-8.md"
+ }
+]
