@@ -646,5 +646,15 @@
   "topic": "Che (Soderbergh): Cuba and Bolivia",
   "at": "2026-12-26T07:55:46.205Z",
   "from": "network-hq"
+ },
+ {
+  "id": "1ac532f5-332d-48ac-b461-a4cea11ac5c5",
+  "type": "approve",
+  "slug": "filmi-sach--dangal-the-phogat-sisters",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-26T08:40:45.354Z",
+  "from": "network-hq"
  }
 ]
