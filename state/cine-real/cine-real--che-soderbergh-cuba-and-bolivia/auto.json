@@ -1,0 +1,63 @@
+{
+ "slug": "cine-real--che-soderbergh-cuba-and-bolivia",
+ "channel": "cine-real",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T07:56:23.843Z",
+   "at": "2026-12-26T07:57:59.636Z",
+   "result": {
+    "sources": 9,
+    "facts": false
+   },
+   "seconds": 94
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T07:57:59.637Z",
+   "at": "2026-12-26T07:58:00.828Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-26T07:58:00.828Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-26T07:58:00.828Z"
+}

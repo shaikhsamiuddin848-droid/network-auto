@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:53:18.371Z",
+ "updated": "2026-12-26T07:58:07.255Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3299,6 +3299,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-26T07:11:58.039Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "cine-real--che-soderbergh-cuba-and-bolivia",
+   "channel": "cine-real",
+   "topic": "Che (Soderbergh): Cuba and Bolivia",
+   "status": "active",
+   "added": "2026-12-26",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-26T07:58:00.828Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-26T07:58:00.828Z",
    "preview": null,
    "final": null
   }
