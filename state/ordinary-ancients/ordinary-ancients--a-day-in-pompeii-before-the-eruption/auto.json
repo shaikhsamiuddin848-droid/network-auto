@@ -1,0 +1,63 @@
+{
+ "slug": "ordinary-ancients--a-day-in-pompeii-before-the-eruption",
+ "channel": "ordinary-ancients",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T01:41:13.553Z",
+   "at": "2026-12-26T01:41:41.327Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 26
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T01:41:41.328Z",
+   "at": "2026-12-26T01:41:42.831Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-26T01:41:42.831Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-26T01:41:42.831Z"
+}
