@@ -1,0 +1,63 @@
+{
+ "slug": "al-najat--afriqiyah-771-2010-the-nine-year-old-sole-surviv",
+ "channel": "al-najat",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T00:46:18.775Z",
+   "at": "2026-12-26T00:46:50.156Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 30
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T00:46:50.157Z",
+   "at": "2026-12-26T00:46:51.343Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-26T00:46:51.344Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-26T00:46:51.344Z"
+}

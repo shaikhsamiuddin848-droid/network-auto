@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Afriqiyah Airways Flight 771",
+  "url": "https://en.wikipedia.org/wiki/Afriqiyah_Airways_Flight_771",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "ar",
+  "title": "الخطوط الجوية الإفريقية الرحلة 771",
+  "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D8%B7%D9%88%D8%B7_%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9_%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9_%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A9_771",
+  "file": "wiki-ar-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Afriqiyah Airways",
+  "url": "https://en.wikipedia.org/wiki/Afriqiyah_Airways",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Boy Is Sole Survivor of Libyan Plane Crash",
+  "url": "https://www.nytimes.com/2010/05/13/world/middleeast/13libya.html",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "For Ann Napolitano, the Third Time’s the Charm",
+  "url": "https://www.nytimes.com/2020/02/06/books/review/inside-the-list-ann-napolitano.html",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Libyan plane crash",
+  "url": "https://www.gov.uk/government/news/libyan-plane-crash",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Plane crash in Libya 'kills more than 100'",
+  "url": "https://news.bbc.co.uk/2/hi/africa/8676758.stm",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Dutch boy who survived Libya crash flies home",
+  "url": "https://news.bbc.co.uk/1/hi/world/africa/8684060.stm",
+  "file": "web-8.md"
+ }
+]
