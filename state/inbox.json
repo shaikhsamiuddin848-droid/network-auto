@@ -637,5 +637,14 @@
   "url": "",
   "at": "2026-12-26T07:40:43.898Z",
   "from": "network-hq"
+ },
+ {
+  "id": "a3544726-6cf6-4d3b-a9c7-bdffd5819b04",
+  "type": "start",
+  "slug": "cine-real--che-soderbergh-cuba-and-bolivia",
+  "channel": "cine-real",
+  "topic": "Che (Soderbergh): Cuba and Bolivia",
+  "at": "2026-12-26T07:55:46.205Z",
+  "from": "network-hq"
  }
 ]
