@@ -1,0 +1,291 @@
+You are the picture editor for the faceless YouTube channel SECRETOS DE FAMILIA (Spanish, engine E5 Drama). Video: "El testamento que le dejó la casa a la empleada".
+I am attaching 3 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "TELENOVELA": bright colours; dramatic zooms; freeze-frame cliffhanger
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Spanish): stamp (CONTINUARÁ).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 0% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 4–6 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- This is a DRAMA: clips are only establishing shots (street, rain, house) at the start of a scene or between two scenes; never where a character acts or is described.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Spanish):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:title, g:quote, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: rainbows, celebration, symmetry, ghoststory.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Spanish that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+v02 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Rain and lights behind a window Video | Raindrops trickle down a window in front of blurred lights at night. rain, window, drops, dripping, night, light, wet, r | scene 2
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial view of countryside homes and forest video | Aerial drone view of homes, green fields and pine forest at sunset. drone, aerial, landscape, summer, evening, sunset, g | scene 4
+v01 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Nighttime pedestrian street in Mexico City Video | Pedestrians walk along a lively downtown Mexico City street at night near the Latin American Tower. street, pedestrian,  | scene 1
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Candle being lit and extinguished Video | A match lights a candle, its flame flickers against a dark background before going out. candle, lighting, flame, burning | scene 6
+v07 | VIDEO CLIP 6s, STOCK | VIDEO CLIP: Dramatic mountain landscape Video | Dramatic mountain landscape beneath storm clouds and golden sunlight. storm, cloud, dark, landscape, mountain, overcast, | scene 11
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial view of a modern hotel district at night Video | Aerial footage of illuminated hotels and roads at night in Xiong'an, China. aerial view, drone, hotel, architecture, cit | scene 8
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Dubai skyline and Burj Khalifa at sunset video | Dubai skyline and Burj Khalifa at sunset beneath a glowing orange sky. dubai, skyline, architecture, skyscraper, sunset, | scene 9
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Curtains gently moving in a breeze Video | Sunlight shines through curtains as they gently move in a soft breeze. curtain, sheer-curtain, window, sunlight, breeze, | scene 13
+a01 | AI STILL | rosaura-coffee-tray | Rosaura, 55-year-old Mexican woman, round kind face, black hair with grey streaks in a low bun, simple light blue dress  | scene 1
+a02 | AI STILL | family-freezes-table | Beatriz, 62-year-old elegant Mexican woman, thin severe face, short silver hair, emerald green dress, pearl necklace and | scene 1
+a03 | AI STILL | notary-reads-will | a 60-year-old notary, bald, round glasses, grey suit reading a document at the head of a long polished table, sunlit ele | scene 1
+a04 | AI STILL | big-house-facade | a grand two-storey colonial house painted deep pink with yellow window frames and bougainvillea, sunny Mexican street | scene 2
+a05 | AI STILL | octavio-portrait | a framed oil portrait of Octavio, 70-year-old Mexican man, white moustache, thin white hair, brown cardigan above a fire | scene 2
+a06 | AI STILL | beatriz-stairs | Beatriz, 62-year-old elegant Mexican woman, thin severe face, short silver hair, emerald green dress, pearl necklace com | scene 2
+a07 | AI STILL | rodrigo-phone | Rodrigo, 38-year-old Mexican man, square jaw, slicked-back dark hair, short beard, navy suit without tie speaking on a p | scene 2
+a08 | AI STILL | rosaura-kitchen-dawn | Rosaura, 55-year-old Mexican woman, round kind face, black hair with grey streaks in a low bun, simple light blue dress  | scene 3
+a09 | AI STILL | lucia-hug-rosaura | Lucia, 30-year-old Mexican woman, oval face, shoulder-length curly brown hair, mustard yellow blouse hugging Rosaura, 55 | scene 3
+a10 | AI STILL | octavio-domino | Octavio, 70-year-old Mexican man, white moustache, thin white hair, brown cardigan and Rosaura, 55-year-old Mexican woma | scene 3
+a11 | AI STILL | will-envelope | a thick cream envelope with a red wax seal on a polished table, bright window light | scene 4
+a12 | AI STILL | rodrigo-stands-up | Rodrigo, 38-year-old Mexican man, square jaw, slicked-back dark hair, short beard, navy suit without tie standing up abr | scene 4
+a13 | AI STILL | rosaura-shocked-door | Rosaura, 55-year-old Mexican woman, round kind face, black hair with grey streaks in a low bun, simple light blue dress  | scene 4
+a14 | AI STILL | beatriz-points-door | Beatriz, 62-year-old elegant Mexican woman, thin severe face, short silver hair, emerald green dress, pearl necklace poi | scene 5
+a15 | AI STILL | rosaura-packs-suitcase | Rosaura, 55-year-old Mexican woman, round kind face, black hair with grey streaks in a low bun, simple light blue dress  | scene 5
+a16 | AI STILL | lucia-blocks-door | Lucia, 30-year-old Mexican woman, oval face, shoulder-length curly brown hair, mustard yellow blouse standing in front o | scene 5
+a17 | AI STILL | rodrigo-lawyer-cafe | Rodrigo, 38-year-old Mexican man, square jaw, slicked-back dark hair, short beard, navy suit without tie leaning over pa | scene 6
+a18 | AI STILL | old-papers-debts | overdue letters and a calculator on a messy desk, red light from a lamp | scene 6
+a19 | AI STILL | rodrigo-forced-smile | Rodrigo, 38-year-old Mexican man, square jaw, slicked-back dark hair, short beard, navy suit without tie smiling falsely | scene 6
+a20 | AI STILL | rosaura-reads-paper | Rosaura, 55-year-old Mexican woman, round kind face, black hair with grey streaks in a low bun, simple light blue dress  | scene 6
+a21 | AI STILL | lucia-finds-receipts | Lucia, 30-year-old Mexican woman, oval face, shoulder-length curly brown hair, mustard yellow blouse sitting on a floor  | scene 7
+a22 | AI STILL | receipts-closeup | a bundle of yellowed receipts tied with a green ribbon, wooden floor, warm light | scene 7
+a23 | AI STILL | lucia-market-old-woman | Lucia, 30-year-old Mexican woman, oval face, shoulder-length curly brown hair, mustard yellow blouse talking with an eld | scene 7
+a24 | AI STILL | locked-door-corridor | a narrow corridor ending in an old blue wooden door with a brass lock, a thin line of light below it | scene 8
+a25 | AI STILL | key-in-hand | an old brass key on an open palm, close-up, warm dramatic light | scene 8
+a26 | AI STILL | nursery-room-dust | a small abandoned nursery with a white wooden crib covered by a sheet, yellow wallpaper, dusty light | scene 8
+a27 | AI STILL | rosaura-by-crib | Rosaura, 55-year-old Mexican woman, round kind face, black hair with grey streaks in a low bun, simple light blue dress  | scene 8
+a28 | AI STILL | young-rosaura-pregnant | young Rosaura, 25-year-old Mexican woman, round kind face, long black braid, simple light blue dress standing in the rai | scene 9
+a29 | AI STILL | hospital-corridor-old | an empty hospital corridor of the early nineties with a wooden bench, pale green light | scene 9
+a30 | AI STILL | young-beatriz-baby | young Beatriz, 32-year-old elegant Mexican woman, thin face, dark wavy shoulder-length hair, emerald green robe sitting  | scene 9
+a31 | AI STILL | letter-handwriting | a handwritten letter unfolded on a table beside reading glasses, soft window light | scene 10
+a32 | AI STILL | octavio-writing | Octavio, 70-year-old Mexican man, white moustache, thin white hair, brown cardigan writing a letter at a desk at night u | scene 10
+a33 | AI STILL | beatriz-reads-letter | Beatriz, 62-year-old elegant Mexican woman, thin severe face, short silver hair, emerald green dress, pearl necklace hol | scene 10
+a34 | AI STILL | bus-to-atlixco | an old colorful bus on a road between flower fields, volcano in the distance, morning light | scene 11
+a35 | AI STILL | registry-book | a large old civil registry book open on a counter, a finger on one line, bright daylight | scene 11
+a36 | AI STILL | lucia-reads-registry | Lucia, 30-year-old Mexican woman, oval face, shoulder-length curly brown hair, mustard yellow blouse standing at an offi | scene 11
+a37 | AI STILL | table-confrontation | Rosaura, 55-year-old Mexican woman, round kind face, black hair with grey streaks in a low bun, simple light blue dress  | scene 12
+a38 | AI STILL | rodrigo-hands-head | Rodrigo, 38-year-old Mexican man, square jaw, slicked-back dark hair, short beard, navy suit without tie sitting with hi | scene 12
+a39 | AI STILL | beatriz-kneels-memory | Beatriz, 62-year-old elegant Mexican woman, thin severe face, short silver hair, emerald green dress, pearl necklace sit | scene 13
+a40 | AI STILL | rosaura-lucia-hands | Rosaura, 55-year-old Mexican woman, round kind face, black hair with grey streaks in a low bun, simple light blue dress  | scene 13
+a41 | AI STILL | doorbell-night | a tall front door seen from inside a dark hall with a silhouette behind the frosted glass, bright pink light outside | scene 14
+a42 | AI STILL | daniel-at-door | Daniel, 30-year-old Mexican man, round face, short black hair, dark red jacket standing at an open front door at night h | scene 14
+a43 | AI STILL | rosaura-frozen | extreme close view of Rosaura, 55-year-old Mexican woman, round kind face, black hair with grey streaks in a low bun, si | scene 14
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 42.8s)
+  0.46  Las tazas empezaron a temblar antes de que nadie dijera una palabra.
+  4.84  Rosaura estaba en la puerta del comedor, con la bandeja del café en las manos,
+  9.69  como todos los viernes desde hacía treinta y un años.
+  12.88  El notario leía en voz alta: Cuentas del banco, un terreno,
+  17.76  un reloj de oro, y entonces, la casa.
+  21.83  El notario se detuvo, se acomodó los lentes y volvió a leer la línea,
+  26.63  como si él tampoco la creyera.
+  28.98  La casa de la familia Arrieta,
+  31.10  con todo lo que había dentro, pasaba a manos de la señora Rosaura Méndez.
+  36.04  La bandeja cayó al suelo,
+  38.05  y nadie miró las tazas rotas.
+  40.45  Todos la miraron a ella.
+SCENE 02 (chapter card: LA FAMILIA) (length 48.6s)
+  0.48  En Puebla, todo el barrio conocía la casa rosada de la esquina.
+  4.98  Don Octavio Arrieta la había comprado con su primera fábrica de azulejos y
+  9.47  había jurado que nunca se vendería.
+  12.10  Allí vivía con su esposa, doña Beatriz,
+  15.06  una mujer que podía callar una mesa entera con solo dejar el tenedor sobre el plato.
+  20.49  Tenían dos hijos.
+  22.22  Rodrigo, el mayor,
+  23.61  dirigía la fábrica y llevaba meses contestando el teléfono en voz baja,
+  28.27  y Lucía, la menor, de treinta años, maestra de escuela,
+  32.97  la única que todavía entraba a la casa por la puerta de la cocina.
+  36.89  Era una familia de fotografías perfectas, pero en todas esas fotografías,
+  41.85  si uno miraba bien, había alguien en el fondo, un poco fuera de foco,
+  46.64  sosteniendo algo.
+SCENE 03 (length 46.9s)
+  0.48  Ese alguien era Rosaura.
+  2.70  Había llegado a los veinticuatro años con una bolsa pequeña y una
+  6.74  carta de recomendación y nunca se fue.
+  9.86  Ella sabía que don Octavio tomaba el café sin azúcar aunque le decía a su
+  14.42  médico que no tomaba café.
+  16.42  Sabía que escalón crujía.
+  18.55  Le enseñó a Lucía a atarse los zapatos,
+  21.23  a hacer tortillas y a no llorar delante de quien quiere verte llorar.
+  26.18  Por las noches, cuando la casa dormía,
+  29.38  don Octavio bajaba a la cocina
+  31.83  y los dos jugaban una partida de dominó casi sin hablar.
+  36.30  Doña Beatriz lo sabía.
+  38.25  Nunca dijo nada y ese silencio que parecía desprecio
+  43.13  era en realidad otra cosa.
+  45.03  Era miedo.
+SCENE 04 (chapter card: EL TESTAMENTO) (length 51.2s)
+  0.58  Rodrigo fue el primero en ponerse de pie.
+  3.22  Dijo que su padre estaba enfermo,
+  5.38  que no sabía lo que firmaba, que aquello era un error.
+  8.94  El notario respondió con calma.
+  11.33  Don Octavio había firmado el testamento hacía seis años,
+  15.13  sano, solo y con dos testigos.
+  18.48  Después, sacó otra hoja.
+  20.88  Había una condición.
+  22.53  Durante treinta días, nadie podía vender,
+  25.92  cambiar ni sacar nada de la casa.
+  28.80  Y al terminar ese plazo, Rosaura debía abrir,
+  32.24  delante de toda la familia, el cuarto del final del pasillo.
+  36.63  Lucía frunció el ceño.
+  38.55  Aquel cuarto llevaba cerrado toda su vida.
+  41.45  Siempre le dijeron que tenía humedad.
+  43.90  Doña Beatriz se llevó la mano a las perlas del cuello y apretó,
+  48.22  hasta que el hilo casi se rompió.
+SCENE 05 (length 46.9s)
+  0.48  Esa misma tarde, doña Beatriz señaló la puerta.
+  4.48  Le dijo a Rosaura que tenía una hora para irse.
+  7.96  Rosaura no discutió.
+  9.85  Subió a su cuarto, sacó una maleta vieja y empezó a doblar su ropa,
+  15.06  tan despacio como si doblara los años.
+  18.00  Pero cuando bajó, Lucía estaba delante de la puerta, con los brazos abiertos.
+  24.31  Mamá, dijo, no puedes echarla de su propia casa.
+  28.70  La frase quedó flotando en el recibidor.
+  31.50  Era la primera vez que alguien lo decía en voz alta.
+  34.93  Doña Beatriz miró a su hija,
+  36.85  luego a Rosaura, y por un segundo pareció que iba a contarlo todo.
+  41.57  En lugar de eso, subió la escalera y cerró su puerta con llave.
+SCENE 06 (chapter card: LA PRIMERA MENTIRA) (length 50.6s)
+  0.47  Dos días después,
+  1.94  Rodrigo entró a la cocina con pan dulce y una sonrisa que no le conocían.
+  6.74  Se sentó, preguntó por la salud de Rosaura y puso un papel sobre la mesa.
+  12.17  Era solo un trámite, explicó, para proteger la casa de los impuestos.
+  17.37  Rosaura se puso los lentes y leyó.
+  19.77  Leyó todo, hasta la letra más pequeña.
+  22.75  Aquello no era un trámite.
+  24.96  Era una renuncia.
+  26.81  Y al final había una fecha, muy cercana, y el nombre de un prestamista.
+  31.76  Entonces lo entendió.
+  33.52  La fábrica estaba quebrada y Rodrigo ya había prometido la casa como garantía.
+  38.88  Había apostado algo que nunca fue suyo.
+  41.82  Rosaura le devolvió el papel, doblado en dos.
+  45.11  Tu padre también lo sabía, le dijo.
+  47.73  Por eso firmó hace seis años.
+SCENE 07 (length 52.8s)
+  0.47  Mientras tanto, Lucía buscaba respuestas en el desván.
+  4.34  Encontró cajas de azulejos, disfraces de la escuela y,
+  8.74  debajo de todo, un paquete de recibos atado con una cinta verde.
+  13.42  Eran envíos de dinero.
+  15.23  Uno cada mes, durante veinticinco años, siempre a la misma ciudad,
+  20.25  Atlixco, y siempre a la misma persona, una mujer llamada Amparo Ruiz.
+  25.95  Todos los había pagado su padre, en efectivo, y en ninguno explicaba por qué.
+  31.43  En el último solo había escrito tres palabras: que Dios perdone.
+  36.11  Lucía fue al mercado a buscar a
+  38.24  la vendedora de flores más antigua del barrio y le preguntó por aquel nombre.
+  43.34  La anciana dejó de cortar tallos.
+  45.82  Amparo, respondió,
+  47.42  era partera y venía a esta casa, hija, el año en que tú naciste.
+SCENE 08 (chapter card: EL CUARTO CERRADO) (length 46.2s)
+  0.48  Lucía no esperó los treinta días.
+  2.88  Esa noche, encontró a Rosaura en el pasillo, frente a la puerta azul,
+  7.70  con una llave en la mano.
+  9.39  No sé si tengo derecho, dijo Rosaura.
+  12.58  Lucía le contestó que, según el notario, era la única que lo tenía.
+  18.01  La cerradura tardó en ceder.
+  20.11  Adentro no había humedad.
+  22.25  Había papel amarillo en las paredes,
+  24.67  un móvil de estrellas y una cuna blanca, cubierta con una sábana.
+  29.71  En la madera, alguien había grabado una inicial.
+  33.26  Lucía esperaba encontrar una L,
+  35.76  pero no era una L, era una Don Rosaura puso la mano sobre la
+  40.43  baranda y lloró como lloran las personas que han aprendido a hacerlo sin ruido.
+SCENE 09 (length 46.6s)
+  0.48  Rosaura habló en voz baja, sin levantar la vista.
+  4.26  Un año después de llegar a la casa,
+  6.66  quedó embarazada de un muchacho que se marchó sin despedirse.
+  10.50  Pensó que la echarían, pero don Octavio le dijo que se quedara y preparó ese cuarto.
+  16.34  Al mismo tiempo, doña Beatriz también esperaba un bebé.
+  20.34  Las dos dieron a luz la misma semana,
+  22.74  en una noche de tormenta, con la misma partera.
+  26.10  Por la mañana, a Rosaura le dijeron que su hijo, un varón que iba a llamarse Daniel,
+  31.38  no había sobrevivido.
+  33.06  No la dejaron verlo.
+  34.42  Le dieron una semana de descanso y después le pusieron en
+  37.81  los brazos a la niña de la señora, porque lloraba y nadie más lograba calmarla.
+  43.14  Esa niña eras tú, le dijo a Lucía.
+SCENE 10 (chapter card: LA CARTA) (length 49.7s)
+  0.47  Debajo del colchón de la cuna había un sobre.
+  3.73  Era la letra de don Octavio.
+  5.93  Rosaura empezaba.
+  8.02  Llevo media vida sin valor para decirte esto en la cocina.
+  12.08  Tu hijo no murió.
+  13.60  Lucía tuvo que leer la línea dos veces.
+  16.56  La carta decía que el bebé que murió aquella noche fue el de doña Beatriz,
+  21.20  y que nadie se atrevió a decírselo.
+  23.93  Amparo, la partera, cobraba por entregar niños a otras familias,
+  28.54  y tomó una decisión terrible.
+  30.78  Él se enteró cinco años después.
+  33.34  Pagó para encontrar la verdad, y luego pagó para esconderla.
+  37.41  La casa no es un regalo, terminaba la carta.
+  40.77  Es una deuda.
+  42.20  Desde la puerta se oyó un ruido.
+  44.44  Doña Beatriz estaba en el pasillo, y había escuchado cada palabra.
+SCENE 11 (length 50.6s)
+  0.42  Pero algo no encajaba.
+  2.34  Si el bebé de doña Beatriz había muerto, entonces, ¿quién era Lucía?
+  7.62  A la mañana siguiente, Lucía tomó el primer autobús a Atlixco.
+  12.25  Amparo, Ruiz, ya no vivía, pero el registro civil guardaba sus libros.
+  17.29  Una empleada puso el dedo sobre una línea.
+  20.50  Aquella semana, la partera había registrado a dos recién nacidos.
+  25.89  Un niño, Daniel, entregado a una familia del pueblo,
+  30.17  y una niña sin apellido, hija de una joven que no podía criarla.
+  34.72  La niña había salido del pueblo ese mismo día, hacia Puebla.
+  39.36  Lucía cerró el libro.
+  41.20  Ella no era una Arrieta.
+  43.03  Tampoco era hija de Rosaura.
+  45.19  Era la tercera criatura de aquella noche, la que nadie había mencionado.
+SCENE 12 (chapter card: LA MESA) (length 42.5s)
+  0.48  Esa noche, por primera vez en treinta y un años, Rosaura no sirvió la mesa.
+  5.69  Se sentó a la cabecera.
+  7.53  Doña Beatriz se quedó de pie.
+  9.77  Rodrigo quiso hablar de abogados y Lucía puso los recibos sobre el mantel,
+  14.64  uno por uno.
+  15.85  Usted lo sabía, dijo Rosaura.
+  18.40  No era una pregunta.
+  20.00  Durante veinticinco años me vio poner flores en una tumba vacía
+  24.23  y me pidió más café.
+  25.99  Doña Beatriz abrió la boca y no salió nada.
+  29.67  Rodrigo miró a su madre, después a su hermana y entendió que la casa era
+  34.56  lo menos importante que se había perdido en esa familia.
+  37.96  Bajó la cabeza y por primera vez no pidió nada.
+SCENE 13 (length 48.7s)
+  0.46  Al final, doña Beatriz se quitó las perlas y las dejó sobre la mesa.
+  5.54  Lo supe cuando Lucía cumplió cinco años, confesó.
+  9.49  Amparo vino a pedirme perdón.
+  11.78  Yo le pedí que se callara.
+  13.62  Tenía miedo de que, si te devolvía a tu hijo, alguien me quitara a la mía.
+  18.59  Lucía lloraba en silencio.
+  20.76  Rosaura se levantó, caminó alrededor de la mesa y le tomó las manos.
+  25.91  Yo te enseñé a caminar, le dijo.
+  28.97  Eso no lo cambia ningún libro.
+  31.29  Luego miró a doña Beatriz.
+  33.29  Usted puede quedarse esta noche.
+  35.58  Mañana hablaremos de la casa.
+  37.53  Pero primero, dígame dónde está mi hijo.
+  40.57  Y doña Beatriz, por fin respondió.
+  43.60  No hace falta buscarlo.
+  45.36  Yo le escribí.
+  46.56  Viene en camino.
+SCENE 14 (length 33.6s)
+  0.47  Entonces sonó el timbre.
+  2.34  Rosaura cruzó el recibidor,
+  4.41  pasó sobre la mancha de café que nunca salió del todo y abrió la puerta.
+  9.50  Afuera había un hombre de treinta años, con una fotografía vieja en la mano.
+  14.90  Tenía sus mismos ojos.
+  17.15  Rosaura dio un paso hacia él.
+  19.67  Pero el hombre no la miraba a ella, miraba a Rodrigo, que se había puesto pálido.
+  25.34  Tú, dijo Rodrigo.
+  27.66  Y Daniel sacó del abrigo el contrato del préstamo.
+  31.03  Vengo a cobrar la casa.
