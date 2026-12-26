@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:58:57.223Z",
+ "updated": "2026-12-26T00:59:04.727Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1172,7 +1172,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -1180,13 +1180,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-25T23:58:15.089Z",
+   "since": "2026-12-26T00:58:45.870Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Diarios de motocicleta: qué fue real y qué se inventó",
-   "updated": "2026-12-25T23:58:15.089Z",
+   "updated": "2026-12-26T00:58:45.870Z",
    "preview": null,
    "final": null
   },
