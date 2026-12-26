@@ -493,5 +493,15 @@
   "url": "",
   "at": "2026-12-26T00:50:44.670Z",
   "from": "network-hq"
+ },
+ {
+  "id": "598fb063-19b5-4197-ae70-71f56028c174",
+  "type": "approve",
+  "slug": "planeta-extrano--salar-de-uyuni",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-26T01:10:43.929Z",
+  "from": "network-hq"
  }
 ]
