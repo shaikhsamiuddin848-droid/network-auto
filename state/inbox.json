@@ -608,5 +608,14 @@
   "topic": "How a ticket is split in Mexico",
   "at": "2026-12-26T07:00:44.511Z",
   "from": "network-hq"
+ },
+ {
+  "id": "ec1e044d-c7d6-4341-a82f-17685003b2e3",
+  "type": "start",
+  "slug": "built-big--shanghai-tower",
+  "channel": "built-big",
+  "topic": "Shanghai Tower",
+  "at": "2026-12-26T07:10:45.818Z",
+  "from": "network-hq"
  }
 ]
