@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:12:55.173Z",
+ "updated": "2026-12-26T09:17:21.113Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3346,8 +3346,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3358,13 +3358,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-26T08:58:15.242Z",
-   "stage": "factcheck",
+   "since": "2026-12-26T09:16:43.208Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-26T08:58:15.242Z",
+   "title": "मिल्खा सिंह: रोम की वो हार और 1 रुपये का सच",
+   "updated": "2026-12-26T09:16:57.699Z",
    "preview": null,
    "final": null
   }
