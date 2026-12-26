@@ -483,5 +483,15 @@
   "topic": "Afriqiyah 771 (2010): the nine-year-old sole survivor",
   "at": "2026-12-26T00:45:43.432Z",
   "from": "network-hq"
+ },
+ {
+  "id": "671b04b4-c13a-4dac-8d24-c68c1e7b098e",
+  "type": "approve",
+  "slug": "deep-hull--titanic-the-flooding-sequence",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-26T00:50:44.670Z",
+  "from": "network-hq"
  }
 ]
