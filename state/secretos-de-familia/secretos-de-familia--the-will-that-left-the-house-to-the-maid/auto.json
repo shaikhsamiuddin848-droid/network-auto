@@ -82,10 +82,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T10:04:16.040Z",
+   "at": "2026-12-26T10:44:40.840Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-secretos-de-familia--the-will-that-left-the-house-to-the-maid/draft-preview.mp4",
+    "realPct": 0,
+    "aiPct": 91,
+    "warnings": 26,
+    "summary": "122 shots · 11.0 min · real 0% · AI 91% · graphics 0% · stock 9% · 15 video clips · 17 mood shots (real ≥ 0% required)"
+   },
+   "seconds": 2424
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-26T10:44:40.840Z"
   },
   "delivery": {
    "status": "todo"
@@ -144,5 +156,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 122 shots · 11.0 min · real 0% · AI 91% · graphics 0% · stock 9% · 15 video clips (real ≥ 0% required)"
   }
  ],
- "updated": "2026-12-26T09:50:44.295Z"
+ "updated": "2026-12-26T10:44:40.840Z"
 }

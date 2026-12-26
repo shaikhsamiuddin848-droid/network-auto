@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:17:53.441Z",
+ "updated": "2026-12-26T10:45:13.661Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1438,20 +1438,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-26T10:44:40.840Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "El testamento que le dejó la casa a la empleada",
-   "updated": "2026-12-26T09:50:44.295Z",
-   "preview": null,
+   "updated": "2026-12-26T10:44:40.840Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-secretos-de-familia--the-will-that-left-the-house-to-the-maid/draft-preview.mp4",
    "final": null
   },
   {
