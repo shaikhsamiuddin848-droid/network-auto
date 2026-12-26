@@ -96,11 +96,16 @@
    "seconds": 1752
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-25T22:31:53.020Z"
+   "status": "done",
+   "at": "2026-12-26T01:36:51.467Z",
+   "note": "approved online: automatic approval",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "failed",
+   "error": "final mp4 was not downloaded",
+   "started": "2026-12-26T01:36:51.499Z",
+   "at": "2026-12-26T01:47:57.467Z"
   },
   "mix": {
    "status": "todo"
@@ -149,7 +154,12 @@
    "at": "2026-12-25T21:51:43.486Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 181 shots · 10.4 min · real 86% · AI 0% · graphics 4% · stock 10% · 20 video clips (real ≥ 25% required)"
+  },
+  {
+   "at": "2026-12-26T01:36:51.467Z",
+   "stage": "approve_draft",
+   "note": "approved online: automatic approval"
   }
  ],
- "updated": "2026-12-25T22:31:53.020Z"
+ "updated": "2026-12-26T01:47:57.467Z"
 }
