@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T03:47:52.415Z",
+   "at": "2026-12-26T04:22:16.916Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--kawah-ijen-s-blue-fire/draft-preview.mp4",
+    "realPct": 87,
+    "aiPct": 0,
+    "warnings": 18,
+    "summary": "108 shots · 11.4 min · real 87% · AI 0% · graphics 5% · stock 8% · 6 video clips · 16 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 2063
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-26T04:22:16.917Z"
   },
   "delivery": {
    "status": "todo"
@@ -140,5 +152,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 108 shots · 11.4 min · real 87% · AI 0% · graphics 5% · stock 8% · 6 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-26T03:39:56.671Z"
+ "updated": "2026-12-26T04:22:16.917Z"
 }
