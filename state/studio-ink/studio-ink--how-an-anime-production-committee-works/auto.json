@@ -96,17 +96,42 @@
    "seconds": 2731
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-25T22:59:09.188Z"
+   "status": "done",
+   "at": "2026-12-26T03:16:21.259Z",
+   "note": "approved online: automatic approval",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T03:16:21.293Z",
+   "at": "2026-12-26T03:30:17.364Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51889403147"
+   },
+   "seconds": 835
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/studio-ink--how-an-anime-production-committee-works.mp4"
+   },
+   "at": "2026-12-26T03:30:17.363Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T03:30:17.364Z",
+   "at": "2026-12-26T03:30:30.463Z",
+   "result": {
+    "descriptionChars": 2486,
+    "chapters": 7,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 12
   }
  },
  "log": [
@@ -139,7 +164,17 @@
    "at": "2026-12-25T22:04:13.284Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 119 shots · 11.3 min · real 96% · AI 0% · graphics 0% · stock 4% · 3 video clips (real ≥ 10% required)"
+  },
+  {
+   "at": "2026-12-26T03:16:21.259Z",
+   "stage": "approve_draft",
+   "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-26T03:30:17.363Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-25T22:59:09.188Z"
+ "updated": "2026-12-26T03:30:30.463Z"
 }

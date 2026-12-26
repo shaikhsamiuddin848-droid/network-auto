@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:23:51.991Z",
+ "updated": "2026-12-26T03:30:52.549Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1128,7 +1128,7 @@
    "slug": "studio-ink--how-an-anime-production-committee-works",
    "channel": "studio-ink",
    "topic": "How an anime production committee works",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -1142,20 +1142,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-25T22:59:09.188Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Why Anime Studios Rarely Profit From Their Own Hits",
-   "updated": "2026-12-25T22:59:09.188Z",
+   "updated": "2026-12-26T03:30:30.463Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-studio-ink--how-an-anime-production-committee-works/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-studio-ink--how-an-anime-production-committee-works/studio-ink--how-an-anime-production-committee-works.mp4"
   },
   {
    "slug": "cine-real--diarios-de-motocicleta-che-s-real-journey",
