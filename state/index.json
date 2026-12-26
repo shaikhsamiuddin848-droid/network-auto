@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:04:50.848Z",
+ "updated": "2026-12-26T09:11:44.061Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3313,8 +3313,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3325,13 +3325,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-26T07:58:00.828Z",
-   "stage": "factcheck",
+   "since": "2026-12-26T09:11:00.126Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-26T07:58:00.828Z",
+   "title": "Che: La verdad tras la épica de Steven Soderbergh",
+   "updated": "2026-12-26T09:11:10.274Z",
    "preview": null,
    "final": null
   },
