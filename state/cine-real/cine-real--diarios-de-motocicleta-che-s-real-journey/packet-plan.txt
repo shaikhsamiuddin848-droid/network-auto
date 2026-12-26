@@ -1,0 +1,430 @@
+You are the picture editor for the faceless YouTube channel CINE REAL (Spanish, engine E1 Doc-VO). Video: "Diarios de motocicleta: qué fue real y qué se inventó".
+I am attaching 8 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "EXPEDIENTE": folder per film; REAL / INVENTADO rubber stamps
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Spanish): stamp (REAL / INVENTADO), card (EXPEDIENTE).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Spanish):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: tenebrousbrotherscarnivalmermaid, tabuk, sendforthehorses, exotics.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Spanish that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Che Guevara - Guerrillero Heroico by Alberto Korda.jpg | Popularized cropped version of Guerrillero Heroico - Che Guevara at the funeral for the victims of the La Coubre explosi | Photo take | scene 14
+c002 | real | Machu Picchu.png | On the left are the western agricultural terraces. Above them is the Sacred Plaza, with the Chief Temple and the three-w | 1912date Q | scene 9
+c003 | real | Moto Che Guevara.JPG | La moto Norton utilizzata nelle riprese del film I diari della motocicletta che narra il viaggio di Che Guevara e Albert | scene 2
+c004 | real | IN MEMORY OF A DEAD CHE (1570838339).jpg | Ernesto Guevara de la Serna (June 14,1928 – October 9, 1967), commonly known as Che Guevara, El Che or just Che was an A | Taken on 1 | scene 2
+c005 | real | English vintage tour bus (1950s) in Córdoba, Argentina (33513031643).jpg | English vintage tour bus (1950s) in Córdoba, Argentina | 2017-04-03 | scene 3
+c006 | real | Norton Mod 18 500 1939.JPG | Norton Mod. 18 500 (1939). Used during the Spanish Civil War by the Republican Army. | 2015-11-07 | scene 4
+c007 | real | Miramar playa.JPG | Summer in Miramar Village. Sea View of "Mar Chiquita" in Córdoba Province, Argentine. | 2008-01-24 | scene 5
+c008 | real | Plaza San Martín, San Martín de los Andes, Neuquén, Argentina.jpg | Photo taken in Plaza San Martín. San Martín de los andes | 2020-02-23 | scene 5
+c009 | real | Lago Frías, Argentina.jpg | Lake Frías, Río Negro Province, Argentina | 2014-05-10 | scene 5
+c010 | real | Mina de Chuquicamata, Calama, Chile, 2016-02-01, DD 110-112 PAN.JPG | Panoramic view of Chuquicamata, a state-owned copper mine located at 2,850 metres (9,350 ft) above sea level just outsid | 2016-02-01 | scene 7
+c011 | real | Catedrales de Tara, Chile, 2016-02-07, DD 62.JPG | Panoramic view of the Tara Cathedrals (left) and the Tara salt flat in the Atacama Desert, northern Chile. | Taken on 7 | scene 7
+c012 | real | Chuquicamata 1.jpg | Chuquicamata ghost town. | 2018-09-26 | scene 8
+c013 | real | Laundry day at the Amazon River in Loreto Region.jpg | Scene on the Amazon River, appr. 50 miles down-river from Iquitos — in the Loreto Region of northeastern Perú.. | scene 11
+c014 | real | Oil drilling rig in Peru next to Ucayali River 2021.jpg | Oil drilling rig in close proximity to the Ucayali River, a critical Amazon headwater, Peru, 2021 | 2021-06-19 | scene 11
+c015 | real | Brazil–Colombia border stone. Leticia, Colombia.jpg | Brazil–Colombia border stone. Leticia, Colombia | 2024-02-17 | scene 13
+c016 | real | Colegio Andino Bogotá Zeugnisheft Vorderseite 1952.jpg | Vorderseite eines Zeugnisheftes des Colegio Andino Bogotá für das Jahr 1952 | 2020-04-12 | scene 13
+c017 | real | Se-inaugura-el-estadio-olimpico-de-la-ciudad-universitaria-de-caracas-6.jpg | Olímpico de la UCV, Caracas, 1950s | c. 1950 | scene 13
+c018 | real | Walter Salles at the 2024 Toronto International Film Festival 3.jpg | Walter Salles, director, at the 2024 Toronto International Film Festival (TIFF) for the movie I'm Still Here. | 2021-12-19 | scene 15
+c019 | real | 27th Latin GRAMMY Awards - Red Carpet 0129 - Jorge Drexler.jpg | Red carpet arrivals at the 27th Annual Latin GRAMMY Awards, presented by the Latin Recording Academy at the MGM Grand Ga | 2026-11-13 | scene 16
+c020 | real | Leung Kwok-hung with Che Guevara T-shirt 20120813.jpg | ​梁國雄出席8.13要求教協罷課遊行 | 2012-08-13 | scene 16
+c021 | real | Ernesto Che Guevara monument Vienna DSC 8342w.jpg | This is a photo of public art indexed in a public art catalogue of Vienna (Austria) under the number: 76520 (commons, de | 2014-03-30 | scene 17
+c022 | real | USCG, Peruvian Coast Guard conduct joint riverine operations training during Res | A Peruvian Coast Guardsman steers a boat down the Amazon River during Resolute Sentinel 2024 in Iquitos, Peru, May 30, 2 | Taken on 3 | scene 1
+c023 | real | Norton 16H 1942.JPG | Norton 16H 1942 | 2008-05-20 | scene 4
+c024 | real | Miscanti Lagoon near San Pedro de Atacama Chile Luca Galuzzi 2006.jpg | Cerros de Incahuasi mountains with the Salar de Talar salt flat in the foreground near San Pedro de Atacama, 4010 meters | 2006-04-12 | scene 7
+c025 | real | Outdoor em Havana, Cuba.jpg | Outdoor em Havana, Cuba, mostrando três heróis da Revolução Cubana. Da esquerda para a direita: Camilo Cienfuegos, Ernes | 2012-11-04 | scene 2
+c026 | real | Norton 16H WD civilisée après guerre.jpg | moto d'origine militaire adaptée pour l'usage civil après guerre | 2019 | scene 4
+c027 | real | Asthenes pyrrholeuca Sharp-billed Canastero; San Martín de los Andes, Neuquén, A | Sharp-billed Canastero; San Martín de los Andes, Neuquén, Argentina | 2025-01-10 | scene 5
+c028 | real | ISS074-E-813959 - View of Argentina and Chile - Perito Moreno Glacier - Cerro Do | View of Argentina and Chile taken during ISS Expedition 74. Perito Moreno Glacier, mountain (and shadow of) Cerro Dos Pi | Taken on 1 | scene 5
+c029 | real | Los Angeles Chile Centro 2018.jpg | Los Angeles´s downtown, Chile; Colon st. between Colo Colo and Rengo streets | 2018-03-18 | scene 6
+c030 | real | Mina de Chuquicamata, Calama, Chile, 2016-02-01, DD 121.JPG | Interior view of Chuquicamata, a state-owned copper mine located 2,850 metres (9,350 ft) above sea level just outside Ca | 2016-02-01 | scene 7
+c031 | real | Chuquicamata ghost town - panoramio.jpg | Chuquicamata ghost town | Taken on 2 | scene 8
+c032 | real | Peru Machu Picchu Sunrise.jpg | Allard Schmidt: "This picture was taken at sunrise, after hiking ahead of the group towards Machu Picchu I found Machu P | 2005-04-09 | scene 9
+c033 | real | Woman Drinking Chicha by Martin Chambi 1931.jpg | Photo of a mestiza woman drinking chicha in Cusco, Peru | 1931 | scene 9
+c034 | real | Lima metropolitana (1954) - 11.png | «PLANO DE AREAS VERDES LIMA CALLAO Y ALEDAÑOS. HECTAREAS POR MUNICIPIO» | 1954-12 | scene 10
+c035 | real | En el Rincón Rojo.jpg | Diciembe de 1929. En la casa de Washington -Izquierda, durante la fiesta que Mariátegui ofreció a Waldo Frank. Aparecen  | 2010-03-17 | scene 10
+c036 | real | Plaza Mayor Lima 19XXs.png | Vista de la Plaza Mayor de Lima con sus palmeras que datan de 1910 durante el siglo XX. Las torres de la catedral presen | 20th centu | scene 10
+c037 | real | Leticia airport, Colombia.jpg | Leticia airport, Colombia | 2024-02-21 | scene 13
+c038 | real | Cuban President Manuel Urrutia with rebel leaders Che Guevara and Camilo Cienfue | Cuban President Manuel Urrutia with rebel leaders Che Guevara and Camilo Cienfuegos, in 1959. | 1959-09-02 | scene 14
+c039 | real | Mural of revolutionaries in Hernani (2018).jpg | Revolutionaries' mural (Emma Goldman, Leila Khaled, Fidel Castro, Che Guevara and Hugo Chávez) in the Basque municipalit | 2018-11-07 | scene 14
+c040 | real | Walter Salles at the 2024 Toronto International Film Festival 2.jpg | Walter Salles, director, at the 2024 Toronto International Film Festival (TIFF) for the movie I'm Still Here. | 2021-12-19 | scene 15
+c041 | real | 27th Latin GRAMMY Awards - Red Carpet 0127 -Jorge Drexler.jpg | Red carpet arrivals at the 27th Annual Latin GRAMMY Awards, presented by the Latin Recording Academy at the MGM Grand Ga | 2026-11-13 | scene 16
+c042 | real | Leung Kwok-hung with Che Guevara T-shirt 20141108.jpg | Leung Kwok-hang, members of the Legislative Council of Hong Kong. | 2014-11-08 | scene 16
+c043 | real | Donaupark Che Guevara Denkmal.jpg | Donaupark Che Guevara Denkmal im Juni 2022 | 2022-06-14 | scene 17
+c044 | real | USCG, Peruvian Coast Guard conduct joint riverine operations training during Res | A U.S. Coast Guardsman with the Maritime Security Response Team West rides a boat down the Amazon River during Resolute  | Taken on 3 | scene 1
+c045 | real | ETH-BIB-Córdoba, Südost, Barranca-Dia 247-11450.tif |  | 1938date Q | scene 3
+c046 | real | Playa de Centinela del Mar.jpg | Cliff and open beach of Centinela del Mar, Buenos Aires Province, Argentina | 2020-02-19 | scene 5
+c047 | real | J28 076 San Martín de los Andes.jpg | Vom Aussichtspunkt an der Ruta provincial 48 von Pirihueico, im Hintergrund liegt das Ostende des Lago Lácar mit der Rut | 2017-02-15 | scene 5
+c048 | real | ISS060-E-58822 - View of Argentina - Perito Moreno Glacier - Brazo Sur - Cerro C | View of Argentina taken during ISS Expedition 60. | 2019-09-10 | scene 5
+c049 | real | Map losangeles chile.png | City map of Los Ángeles, Chile | 2010-11-29 | scene 6
+c050 | real | Chuquicamata copper mine - Chuquicamata-Kupfermine.jpg | These big holes influenced human history quite a bit. One of them is the Chuquicamata copper mine in the Atacama Desert, | 2018-09-10 | scene 7
+c051 | real | Anfiteatro, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 149.JP | View of "the Amfitheater", a rock formation in Valle de la Luna (in Spanish "Moon Valley") during the golden hour, Ataca | 2016-02-01 | scene 7
+c052 | real | Campamento de Chuquicamata, Calama, Chile, 2016-02-01, DD 92.jpg | Chuquicamata town, Calama, Chile | 2016-02-01 | scene 8
+c053 | real | 99 - Machu Picchu - Juin 2009.edit3.jpg | Machu Picchu from Wayna Picchu | 2009-06-28 | scene 9
+c054 | real | Lima metropolitana (1954) - 49.png | Imagen del libro "Lima Metropolitana" (1954). | 1954-12 | scene 10
+c055 | real | Plaza mayor de Lima, año 1870.jpg | Vista de la Plaza mayor de Lima hacia la catedral, año 1870. | circa 1870 | scene 10
+c056 | real | After rain in Leticia, Colombia 05.jpg | After rain in Leticia, Colombia | 2024-02-17 | scene 13
+c057 | real | Refuge Walter Bonatti salle de restauration.jpg | La salle de restauration du refuge Walter Bonatti, Courmayeur, Vallée d'Aoste, Italie | 2023-06-27 | scene 15
+c058 | real | Rodrigo de la Serna-Fénix 2017.jpg | En el Teatro de la Ciudad Esperanza Iris, se realizó la 4ª Entrega del Premio Iberoamericano de Cine, Fenix, previo a la | 2017-12-06 | scene 15
+c059 | real | 27th Latin GRAMMY Awards - Red Carpet 0128 - Jorge Drexler.jpg | Red carpet arrivals at the 27th Annual Latin GRAMMY Awards, presented by the Latin Recording Academy at the MGM Grand Ga | 2026-11-13 | scene 16
+c060 | real | Cristina Fernández de Kirchner Bahiano Gustavo Santaolalla Alejandro Lerner 2007 | Cristina Fernández de Kirchner at the inauguration day. In the picture, can be seen singing with El Bahiano, Gustavo San | 2007-12-10 | scene 16
+c061 | real | Monument vum Che Guevara zu Kuba.JPG | Monument vum Che Guevara zu Kuba | 24 June 20 | scene 17
+c062 | real | USCG, Peruvian Coast Guard conduct joint riverine operations training during Res | A U.S. Coast Guardsman with the Maritime Security Response Team West and Peruvian Coast Guardsmen rescue a simulated man | Taken on 3 | scene 1
+c063 | real | Alberto-granado.JPG | Alberto Granado, es un escritor argentino, nacido el 8 de agosto de 1922 en Buenos Aires. Estudió Bioquímica, y a los tr | 23 March 2 | scene 2
+c064 | real | ETH-BIB-Córdoba, Matpaso Kalkbruch-Dia 247-11457.tif |  | 1938date Q | scene 3
+c065 | real | PlayaenMiramar feb2021.jpg | Beach of Miramar, Buenos Aires Province, Argentina | 2021-01-28 | scene 5
+c066 | real | J28 081 San Martín de los Andes.jpg | Derartige Gebäude mit Läden und Restaurants gibt es in San Martín de los Andes mehrfach, die Stadt ist eins der argentin | 2017-02-16 | scene 5
+c067 | real | ISS074-E-813993 - View of Argentina - Southern Patagonian Ice Field - Perito Mor | View of Argentina and Chile taken during ISS Expedition 74. Southern Patagonian Ice Field, Perito Moreno Glacier, snow | Taken on 1 | scene 5
+c068 | real | Los Angeles mi tierra natal.jpg | Los Ángeles, mi tierra natal | 2023-11-02 | scene 6
+c069 | real | Catedrales de Tara, Chile, 2016-02-07, DD 57-60 PAN.JPG | Panoramic view of the Tara Cathedrals, a rock formation at the Tara salt flat in the Atacama Desert, northern Chile. | 2016-02-07 | scene 7
+c070 | real | Campamento de Chuquicamata, Calama, Chile, 2016-02-01, DD 96.jpg | Chuquicamata town, Calama, Chile | 2016-02-01 | scene 8
+c071 | real | 80 - Machu Picchu - Juin 2009 - edit.jpg | The Macchu Picchu, a UNESCO World Heritage Site near Cusco in Peru, at twilight. | 2009-06-27 | scene 9
+c072 | real | Lima metropolitana (1954) - 19.png | «Diagrama general de la circulación de vehículos en Lima Metropolitana. Compárese con el apiñamiento de accidentes de tr | 1954-12 | scene 10
+c073 | real | Plaza Mayor de Lima, 1907.jpg | Identifier: cu31924019989015 (find matches) Title: The Andes and the Amazon; life and travel in Peru Authors: Enock, C.  | 1907 | scene 10
+c074 | real | After rain in Leticia, Colombia 10.jpg | After rain in Leticia, Colombia | 2024-02-17 | scene 13
+c075 | real | Walter Salles in 2024.jpg | Walter Salles, director, at the 2024 Toronto International Film Festival (TIFF) for the movie I'm Still Here. | 2021-12-19 | scene 15
+c076 | real | 27th Latin GRAMMY Awards - Red Carpet 0126 - Jorge Drexler.jpg | Red carpet arrivals at the 27th Annual Latin GRAMMY Awards, presented by the Latin Recording Academy at the MGM Grand Ga | 2026-11-13 | scene 16
+c077 | real | Palestinians wearing Che Guevara tshirts.jpg | Palestinians wearing Che Guevara t-shirts. | August 200 | scene 16
+c078 | real | Monumento al che Guevara.jpg | Monument tô che guevara | 2025-06-17 | scene 17
+c079 | real | USCG, Peruvian Coast Guard conduct joint riverine operations training during Res | A U.S. Coast Guardsman with the Maritime Security Response Team West prepares to steer a boat down the Amazon River duri | Taken on 3 | scene 1
+c080 | real | ETH-BIB-Córdoba, Monumento Dante-Dia 247-11451.tif |  | 1938date Q | scene 3
+c081 | real | Norton 16H (1925) (9138801694).jpg | Heskin Hall Steam Fair 02/06/2013 | 2013-06-02 | scene 4
+c082 | real | Miramar view from the beach.jpg | Miramar, Buenos Aires Province, Argentina | 2007-04-01 | scene 5
+c083 | real | J28 082 San Martín de los Andes.jpg | Derartige Gebäude mit Läden und Restaurants gibt es in San Martín de los Andes mehrfach, die Stadt ist eins der argentin | 2017-02-16 | scene 5
+c084 | real | Lago Frías. .jpg | Vista del cerro Tronador, navegando por el lago Frías. Río Negro, Argentina. | 16 August  | scene 5
+c085 | real | Monumento a los colonos alemanes, suizos y austriacos de Los Ángeles.jpg | Monumento conmemorativo a los colonos alemanes, suizos y austriacos de Los Ángeles, Región del Biobío, Chile. Inaugurado | 2019-07-04 | scene 6
+c086 | real | Biblioteca Lautaro.jpg | Fotografía de la Biblioteca Municipal Lautaro Cánovas Zurita, Lautaro. | 2022-06-19 | scene 6
+c087 | real | Chiquicamata Mine, Chile (ASTER).jpg | Chuquicamata, in Chile’s Atacama Desert, is the largest open pit copper mine in the world, by excavated volume. The copp | Taken on 2 | scene 7
+c088 | real | Campamento de Chuquicamata, Calama, Chile, 2016-02-01, DD 102.jpg | Chuquicamata town, Calama, Chile | 2016-02-01 | scene 8
+c089 | real | Machu Picchu, Perú, 2015-07-30, DD 60.JPG | Machu Picchu, Peru | 2015-07-30 | scene 9
+c090 | real | Lima metropolitana (1954) - 07.png | «Gráficos del crecimiento de la ciudad desde su fundación (1535) hasta el año de 1954. Véase como se ha efectuado la con | 1954-12 | scene 10
+c091 | real | Sunset in Leticia, Amazonas, Colombia 03.jpg | Sunset in Leticia, Amazonas, Colombia | 2024-02-21 | scene 13
+c092 | real | Gustavo Santaolalla (cropped).jpg | Gustavo Santaolalla, compositor, músico y productor musical argentino. Fotos Kaloian/ Ministerio de Cultura de la Nación | 2022-11-29 | scene 16
+c093 | real | Che Guevara Monument Wall.jpg | Part of the Che Guevara Monument in Santa Clara, Cuba | 2017-01-22 | scene 17
+c094 | real | USCG, Peruvian Coast Guard conduct joint riverine operations training during Res | U.S. Coast Guardsmen with the Maritime Security Response Team West and a Peruvian Navy military member watch a video on  | Taken on 3 | scene 1
+c095 | real | ETH-BIB-Córdoba, Mineralquelle Suldan-Dia 247-11458.tif |  | 1938date Q | scene 3
+c096 | real | Norton 16H (1925) (9136578645).jpg | Heskin Hall Steam Fair 02/06/2013 | 2013-06-02 | scene 4
+c097 | real | ISS010-E-5976 - View of Argentina.jpg | View of Argentina taken during ISS Expedition 10. | 2004-11-06 | scene 5
+c098 | real | J28 080 San Martín de los Andes, Lago Lácar.jpg | Rotwildskulptur am Stadtstrand, Richtung Seeufer | 2017-02-16 | scene 5
+c099 | real | Lago Frias Puerto Frias Argentina - panoramio.jpg | Lago Frias Puerto Frias Argentina | 16 April 2 | scene 5
+c100 | real | Vega Techada de Los Ángeles.jpg | Frontis de la Vega Techada de Los Ángeles | 2026-02-12 | scene 6
+c101 | real | Centinela mining district open pits.jpg | These big holes influenced human history quite a bit. Here, the Minera Centinela in the Atacama Desert. With an oval ope | 2018-09-10 | scene 7
+c102 | real | Campamento de Chuquicamata, Calama, Chile, 2016-02-01, DD 100.jpg | Chuquicamata town, Calama, Chile | 2016-02-01 | scene 8
+c103 | real | Machu Picchu, Perú, 2015-07-30, DD 47.JPG | View of the ancient houses of Machu Picchu houses, Urubamba Province, Cusco Region, today Peru. The 15th-century Inca ci | 2015-07-30 | scene 9
+c104 | real | Lima metropolitana (1954) - 16.png | «Avenida Arequipa, ubicación de accidentes de tránsito. Datos obtenidos de la Dirección de Tránsito correspondientes al  | 1954-12 | scene 10
+c105 | real | Escolta presidencial, Plaza de Armas, Lima, Perú, 2015-07-28, DD 40.JPG | Presidential guard of Peru during Peru's National (Independence) Day in front of the Government Palace, Plaza de Armas,  | 2015-07-28 | scene 10
+c106 | real | After rain in Leticia, Colombia 09.jpg | Typical dwelling in Leticia, Colombia | 2024-02-17 | scene 13
+c107 | real | Fidel Castro and his men in the Sierra Maestra.jpg | Fidel Castro and his men in the Sierra Maestra. From left: Guillermo García, w:Ernesto "Che" Guevara, Universo Sánchez,  | 1956-12-02 | scene 14
+c108 | real | Walter Salles at TIFF 2012.jpg | Director Walter Salles at the Toronto International Film Festival premiere of "On The Road" | 2012-09-07 | scene 15
+c109 | real | 27th Annual Latin GRAMMY Awards - Press room - Jorge Drexler - JJxFile 0013.jpg | The 27th Annual Latin GRAMMY Awards ceremony, presented by the Latin Recording Academy and broadcast live by Univision f | 2026-11-13 | scene 16
+c110 | real | Gustavo Santaolalla (Guadalajara).jpg | Guadalajara, Jalisco, 7 de marzo de 2008. El músico y productor Argentino Gustavo Santaolalla durante la rueda de prensa | 2008-03-07 | scene 16
+c111 | real | Che Guevara nach Fabris02.jpg | Che Guevara 2.0 nach Fabris Graphic Design | 2013-02-24 | scene 16
+c112 | real | Che Guevara Monument 2017.jpg | Che Guevara Monument in Santa Clara, Cuba | 2017-01-22 | scene 17
+c113 | real | USCG, Peruvian Coast Guard conduct joint riverine operations training during Res | U.S. Coast Guardsmen with the Maritime Security Response Team West and Peruvian Coast Guardsmen talk before steering a b | Taken on 3 | scene 1
+c114 | real | Alberto Granados.JPG | Alberto Granados | 2009-05-15 | scene 2
+c115 | real | ETH-BIB-Córdoba, Portlandfabrik, "Ercules" Minetti-Dia 247-11456.tif |  | 1938date Q | scene 3
+c116 | real | PlayaMiramar-0020 04.jpg | Beach in Miramar, Buenos Aires Province, Argentina | 2021-01-28 | scene 5
+c117 | real | J28 077 San Martín de los Andes, Hostal Rukalhue.jpg | Juez del Valle 682, Weiß der Geier, wie man in einer so kurzen Straße auf derartig hohe Hausnummern kommt. | 2017-02-16 | scene 5
+c118 | real | Bus rural los angeles g6.jpg | Bus in Los Angeles, Chile | 2024-07-04 | scene 6
+c119 | real | Campamento de Chuquicamata, Calama, Chile, 2016-02-01, DD 93.jpg | Chuquicamata town, Calama, Chile | 2016-02-01 | scene 8
+c120 | real | Genealogie des empereurs incas du Machu Picchu (Aguas Calientes).jpg | Genealogy of the 14 Sapa Inca (Inca emperors): 1. Manco Cápac, 2. Sinchi Roca, 3. Lloque Yupanqui, 4. Mayta Cápac, 5. Cá | 2011-11-16 | scene 9
+c121 | real | Lima metropolitana (1954) - 24.png | «RED DE DESAGÜE» | 1954-12 | scene 10
+c122 | real | 80 - Machu Picchu - Juin 2009 - edit.2.jpg | The Macchu Picchu, a UNESCO World Heritage Site near Cusco in Peru, at twilight. | 2009-06-27 | scene 9
+c123 | real | Sunset in Leticia, Amazonas, Colombia 01.jpg | Sunset in Leticia, Amazonas, Colombia | 2024-02-21 | scene 13
+c124 | real | Robert y Che 4.JPG | Robert A. Paneque &amp; Che Guevara | 1959 | scene 14
+c125 | real | Estatua del Che y Fidel en la colonia Tabacalera 2.jpg | Estatuas de Fidel Castro y Ernesto "el che" Guevara en la colonia Tabacalera de la Ciudad de México. | 2020-10-16 | scene 14
+c126 | real | Walter Salles 2024 (2x3).jpg | Walter Salles, director, at the 2024 Toronto International Film Festival (TIFF) for the movie I'm Still Here. | 2021-12-19 | scene 15
+c127 | real | Presentadores Premio Fénix Mejor película 2017.jpg | Miércoles 6 de diciembre de 2017 En el Teatro de la Ciudad Esperanza Iris, se realizó la 4ª Entrega del Premio Iberoamer | 2017-12-06 | scene 15
+c128 | real | 27th Annual Latin GRAMMY Awards - Press room - Jorge Drexler - JJxFile 0008.jpg | The 27th Annual Latin GRAMMY Awards ceremony, presented by the Latin Recording Academy and broadcast live by Univision f | 2026-11-13 | scene 16
+c129 | real | Rauf Mammadov 2007.jpg | GM Rauf Mammadov (Azerbaijan) wearing Che Guevara t-shirt, Heraklion 2007. | 2007-11-06 | scene 16
+c130 | real | Che Guevara Monument in Santa Clara in Cuba.jpg | Che Guevara Monument in Santa Clara, Cuba | 2003-12-11 | scene 17
+c131 | real | USCG, Peruvian Coast Guard conduct joint riverine operations training during Res | U.S. Coast Guardsmen with the Maritime Security Response Team West and Peruvian Coast Guardsmen steer a boat down the Am | Taken on 3 | scene 1
+c132 | real | ETH-BIB-Córdoba, Rio Cosquin aufwärts-Dia 247-11470.tif | Kolorierung des Dias durch Margrit Wehrli-Frey | 1938date Q | scene 3
+c133 | real | Norton 16H (1946) (10233825244).jpg | Cholmondeley Classic Car Show 01/09/2013 | 2013-09-01 | scene 4
+c134 | real | PlayaenMiramar.jpg | Beach in Miramar, Buenos Aires province, Argentina | 2021-01-28 | scene 5
+c135 | real | Sylviorthorhynchus desmursii Des Murs's Wiretail; Laguna Rosales, San Martín de  | Des Murs's Wiretail; Laguna Rosales, San Martín de los Andes, Neuquén, Argentina | 2025-01-10 | scene 5
+c136 | real | Artturooh! 018.JPG | Route 5 destroyen in Los Ángeles, Chile. | 2010-07 | scene 6
+c137 | real | "ENTRADA LIBERADA" EN EL MUSEO DE LA IDENTIDAD DE LAUTARO LUIS VULLIAMY ISLER.jp | "ENTRADA LIBERADA" EN EL MUSEO DE LA IDENTIDAD DE LAUTARO LUIS VULLIAMY ISLER | 2023-02-17 | scene 6
+c138 | real | Atacama Desert vistas (upr atacama selfie).tiff | ESO Photo Ambassador Petr Horálek takes in the breathtaking vistas of the rust-tinted Chilean Atacama Desert. | 10 Decembe | scene 7
+c139 | real | Campamento de Chuquicamata, Calama, Chile, 2016-02-01, DD 95.jpg | Chuquicamata town, Calama, Chile | 2016-02-01 | scene 8
+c140 | real | Lima metropolitana (1954) - 21.png | «ZONAS DE PRESION DEL AGUA POTABLE. DATOS TOMADOS POR LA SUB-DIRECCION DE OBRAS SANITARIAS DEL MINISTERIO DE FOMENTO. ES | 1954-12 | scene 10
+v01 | VIDEO CLIP 10s, real | VIDEO CLIP: Chuquicamata Mine, Chile.webm | Earth Timelapse is a global, zoomable time-lapse video of the entire planet, from 1984 to now. Explore this location at: | scene 7
+v02 | VIDEO CLIP 10s, real | VIDEO CLIP: Google Earth Timelapse- Chuquicamata Mine, Chile.webm | Timelapse is a global, zoomable video that lets you see how the Earth has changed over the past 32 years. Explore the wo | scene 7
+v03 | VIDEO CLIP 6.07s, real | VIDEO CLIP: Machu Picchu Timelapse—Cloudy Morning 03.webm | Timelapse video of Machu Picchu on a cloudy morning. | scene 9
+v04 | VIDEO CLIP 5.13s, real | VIDEO CLIP: Machu Picchu Timelapse—Cloudy Morning 01.webm | Timelapse video of Machu Picchu on a cloudy morning. | scene 9
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Amazon river and misty rainforest aerial view Video | Aerial view of a river and mist-covered rainforest in Amapá, Brazil. drone, nature, forest, river, landscape, drone foot | scene 1
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Storm clouds over a Florida beach Video | Storm clouds gather over turquoise water and a white sand beach in Florida. beach, white sand, ocean, storm cloud, coast | scene 5
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Amazon river and rainforest aerial view Video | Aerial view of a river and tropical rainforest in the Brazilian Amazon. drone, aerial-view, Amazon, Amapá, Brazil, river | scene 12
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Piranhas swimming in an aquarium Video | A school of piranhas swims calmly through the dark water of an aquarium. piranha, freshwater fish, aquarium, underwater, | scene 11
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Modern glass tower above Córdoba Video | Aerial view of a modern glass tower above the cityscape of Córdoba, Argentina. architecture, tower, city, building, cord | scene 3
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Church tower restoration Video | Aerial view of a scaffolded church tower undergoing restoration. construction, roof, roofing, scaffolding, restoration,  | scene 8
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 39.6s)
+  0.50  Es de noche en la Amazonía peruana.
+  2.96  Un joven con asma se tira al río y empieza a nadar hacia la otra orilla,
+  7.02  donde viven los enfermos de lepra.
+  9.03  En la película Diarios de motocicleta, es la escena que lo cambia todo.
+  13.31  ¿Pasó de verdad?
+  14.57  Sí, pasó.
+  16.33  Pero el hombre que estaba allí aquella noche contó, medio siglo después,
+  20.49  que no fue tan dramático como en el cine.
+  22.88  Alberto Granado tampoco se quedó mirando desde la orilla.
+  26.15  Iba detrás, en una balsa pequeña, con una luz.
+  29.83  Este es el expediente de un viaje real,
+  32.41  y de la película que lo volvió leyenda.
+  34.89  Vamos a ponerle dos sellos:
+  36.66  ¿real o inventado?
+SCENE 02 (chapter card: LOS DOS AMIGOS) (length 45.5s)
+  0.47  Primer documento.
+  1.77  Los protagonistas.
+  3.20  Ernesto Guevara tenía veintitrés años y estudiaba medicina en Buenos Aires.
+  7.86  Todavía nadie lo llamaba Che en los periódicos.
+  11.10  Alberto Granado tenía veintinueve,
+  13.70  era bioquímico y trabajaba en un hospital de provincia.
+  17.14  Años más tarde,
+  18.39  describió cómo se sentía entonces:
+  20.72  cansado, aburrido y harto.
+  23.70  Se conocían desde mil novecientos cuarenta y dos, cuando Ernesto
+  27.30  era un adolescente de catorce.
+  29.30  La película los presenta como un joven tímido y un amigo mayor,
+  32.98  bromista y mujeriego.
+  34.82  En lo básico, el sello es real.
+  37.19  Granado incluso dijo
+  38.36  que le gustaba que la película mostrara a un Ernesto de carne y hueso,
+  42.41  y no la cara que aparece en las camisetas.
+SCENE 03 (length 40.9s)
+  0.48  Hay algo que la película no cuenta.
+  2.71  Aquel no fue el primer gran viaje de Guevara.
+  5.35  En enero de mil novecientos cincuenta,
+  7.56  dos años antes, le puso un pequeño motor a una bicicleta
+  11.21  y recorrió unos cuatro mil quinientos kilómetros por el norte de Argentina.
+  15.36  En el camino,
+  16.47  pasó por San Francisco del Chañar, cerca de Córdoba,
+  19.83  donde Granado trabajaba con enfermos de lepra.
+  22.77  Ernesto conversó largamente con los pacientes.
+  25.59  Al terminar,
+  26.68  escribió que la mejor manera de entender un país no eran sus lugares turísticos,
+  31.43  sino sus hospitales y la gente que uno encuentra por la ruta.
+  35.66  Así que la curiosidad que vemos nacer en la pantalla ya venía de antes.
+SCENE 04 (chapter card: LA PODEROSA) (length 43.4s)
+  0.48  Segundo documento.
+  1.70  La moto.
+  2.66  En la película se llama la Poderosa, pierde aceite,
+  5.85  se cae y parece a punto de morir en cada curva.
+  9.13  Sello. Real.
+  10.88  Era una Norton de quinientos centímetros cúbicos,
+  13.68  fabricada en mil novecientos treinta y nueve.
+  16.36  Según The Guardian, Granado había pagado por ella ochocientos dólares.
+  20.63  En rigor, se llamaba la Poderosa Segunda.
+  23.62  Salieron de Buenos Aires en enero de mil novecientos cincuenta y dos.
+  27.42  A los padres de Ernesto no les gustaba la idea,
+  30.29  porque su hijo tenía asma grave y le faltaba poco para recibirse.
+  34.61  Granado les hizo una promesa.
+  36.60  Lo traería de vuelta para terminar la carrera.
+  39.32  Esa promesa va a ser importante al final de este expediente.
+SCENE 05 (length 43.1s)
+  0.49  La primera parada fue Miramar, en la costa argentina.
+  4.34  Allí pasaba el verano la novia de Ernesto, Chichina, con su familia de clase alta.
+  9.46  Pensaban quedarse dos días y se quedaron ocho.
+  12.82  Al despedirse,
+  14.02  ella le dio una pulsera de oro.
+  16.17  La historia de amor de la película tiene entonces una base real.
+  20.22  También lo es el paso por el sur, por San Martín de los Andes y el lago Frías.
+  25.13  El catorce de febrero cruzaron a Chile.
+  27.69  Y aquí conviene mirar los números,
+  29.78  porque las fuentes no coinciden.
+  31.88  La película habla de más de catorce mil kilómetros en total.
+  35.69  La ficha del libro dice más de ocho mil.
+  38.64  El viaje fue enorme.
+  40.23  La cifra exacta sigue abierta.
+SCENE 06 (length 44.2s)
+  0.47  En Chile, la película tiene una
+  2.36  de sus escenas más divertidas. Los dos llegan a un pueblo sin dinero
+  6.43  y un periódico los presenta como grandes especialistas en lepra.
+  10.09  Parece un chiste de guionista.
+  11.86  Sello real.
+  13.38  Ellos mismos se presentaron así ante un diario local,
+  16.34  que publicó una nota llena de elogios,
+  18.73  y después usaron el recorte para conseguir comida y favores.
+  22.58  Guevara lo resumió con humor.
+  24.50  Eran mendigos motorizados.
+  26.58  Poco después, en Los Ángeles, Chile,
+  29.10  la moto se rompió para siempre.
+  31.22  Granado dijo que fue como despedirse de alguien a quien uno quiere.
+  34.94  Siguieron en camión,
+  36.38  en barco, a caballo y a pie.
+  38.75  Y Guevara reconoció que, sin moto, conocieron mucho mejor a la gente.
+SCENE 07 (chapter card: LA MINA) (length 42.9s)
+  0.45  tercer documento.
+  1.71  y el tono cambia.
+  3.15  en la película, de noche, en el desierto,
+  5.85  encuentran a una pareja sin casa,
+  8.08  perseguida por ser comunista,
+  10.02  que va a buscar trabajo en una mina.
+  12.34  los dos amigos sienten vergüenza al admitir que ellos viajan por gusto.
+  16.50  el encuentro está en el diario.
+  18.56  en chile, el partido comunista estaba prohibido en ese momento.
+  22.82  guevara escribió que los vio a la luz de una sola vela,
+  26.06  helados, abrazados en la noche del desierto, y que le parecieron el
+  30.26  retrato vivo de los trabajadores de cualquier parte del mundo.
+  33.80  sello,
+  34.74  real.
+  35.68  los diálogos exactos son del guión, pero la pareja, la vela y el frío,
+  40.74  estaban en el papel.
+SCENE 08 (length 39.8s)
+  0.49  La pareja iba hacia Chuquicamata, la mina de cobre a cielo abierto
+  4.35  más grande del mundo y una de las grandes fuentes de riqueza de Chile.
+  8.37  Entonces la manejaban empresas de Estados Unidos.
+  11.29  En la pantalla, Ernesto se enfurece por la manera en que tratan a los obreros.
+  15.61  En la vida real,
+  16.81  durante la visita, hizo una pregunta sencilla:
+  19.91  ¿cuántos hombres habían muerto allí?
+  22.13  En su diario escribió que los trabajadores vivían un infierno.
+  25.61  Granado también recordaba a los mineros enfermos de los pulmones por el polvo.
+  30.10  Muchos biógrafos ven en estas semanas el comienzo de su conciencia política.
+  34.56  No fue un relámpago.
+  35.92  Fue una suma de noches, preguntas y caras.
+SCENE 09 (chapter card: PERÚ) (length 43.3s)
+  0.49  En marzo llegaron a Perú.
+  2.32  Sin moto, subieron a camiones junto a campesinos indígenas y sus animales.
+  7.11  En la película,
+  8.33  las ruinas de Machu Picchu
+  10.01  lo dejan pensando en cómo una civilización capaz de construir algo así
+  14.32  terminó aplastada.
+  15.92  El diario confirma su admiración por los incas y su cercanía con los campesinos.
+  21.12  Y Granado contaba una conversación de ese viaje.
+  23.98  Él soñaba con una revolución indígena por la vía política.
+  27.50  Guevara, según se cuenta, le respondió:
+  30.45  ¿Una revolución sin disparar un tiro?
+  32.67  ¿Estás loco?
+  33.89  La frase es muy conocida, pero llega a través del recuerdo, no de una grabación.
+  39.01  Este sello queda a medias,
+  40.84  contado por un testigo.
+SCENE 10 (length 40s)
+  0.48  En mayo llegaron a Lima y conocieron a un
+  3.14  hombre que la mayoría de los espectadores apenas recuerda,
+  6.64  el doctor Hugo Pesce. Era el director del programa nacional contra la lepra
+  11.31  y un marxista importante en el Perú.
+  13.81  Los tres conversaron noches enteras, hasta la madrugada.
+  17.68  Años después, Guevara dijo que esas charlas fueron muy importantes para
+  21.83  cambiar su manera de ver la vida y la sociedad.
+  24.64  Aquí la película tiene un problema de cine, no de verdad.
+  28.14  Una conversación larga entre libros no se filma igual que un río de noche.
+  32.46  Pero si uno busca el momento en que las ideas empezaron a tener nombre,
+  36.21  quizá esté más en esa sala que en cualquier paisaje.
+SCENE 11 (chapter card: EL RÍO) (length 45.4s)
+  0.49  En junio llegaron al leprosario de San Pablo,
+  3.24  en plena selva.
+  4.58  En la película trabajan allí tres semanas.
+  7.42  El personal vive en una orilla del río y los enfermos en la otra.
+  11.46  Y Ernesto se niega a usar guantes.
+  13.99  Sobre el tiempo, las fuentes varían.
+  16.64  Unas hablan de algunas semanas y la BBC de una sola.
+  21.10  Sobre los guantes hay un texto del propio Guevara.
+  24.49  Escribió que todo el cariño consistía en acercarse sin guantes ni bata,
+  28.94  darles la mano como a cualquier vecino,
+  31.26  sentarse a conversar o jugar al fútbol con ellos.
+  34.78  También escribió que faltaba ropa, comida y medicinas.
+  38.97  Sello real.
+  40.94  Y es quizá la parte más verdadera de toda la película.
+SCENE 12 (length 41.4s)
+  0.49  Volvamos al río.
+  1.94  En la pantalla, Ernesto cruza de noche, en su cumpleaños, luchando contra el asma,
+  7.29  mientras los enfermos gritan desde la otra orilla y lo reciben como a un héroe.
+  12.10  Lo que sabemos es esto:
+  13.81  Guevara cumplió veinticuatro años en San Pablo y sí cruzó a nado.
+  18.29  Una fuente habla de cuatro kilómetros,
+  20.66  y Granado recordaba remolinos y pirañas.
+  23.54  Pero él mismo admitió que no fue tan dramático como lo muestra el director,
+  27.63  y agregó un detalle que el cine cambió:
+  30.15  nunca pensó en saltar detrás de su amigo,
+  32.73  porque le tenía miedo al agua.
+  34.79  Lo siguió en una balsa, con una luz.
+  37.54  Sello: real, con música agregada.
+SCENE 13 (chapter card: EL FINAL) (length 41.8s)
+  0.48  Los pacientes y el personal los despidieron
+  2.98  y ellos bajaron por el Amazonas en una balsa con nombre de baile, Mambo, Tango.
+  7.86  Llegaron a Leticia en Colombia.
+  9.91  Desde Bogotá, el seis de julio, Ernesto le escribió a su madre que había
+  14.02  más represión que en cualquier otro país que habían visitado.
+  17.62  Ese mismo mes llegaron a Caracas y allí se separaron.
+  21.46  Granado se quedó a trabajar en la investigación de la lepra.
+  24.87  En la película, los amigos se despiden y termina el viaje.
+  28.98  En la vida real faltaba un capítulo extraño.
+  31.92  Un avión de carga llevó a Guevara a Miami.
+  34.65  Tuvo una avería y él pasó allí cerca de un mes,
+  38.06  trabajando de camarero y lavando platos.
+SCENE 14 (length 43.6s)
+  0.42  Y la promesa se cumplió.
+  2.80  Ernesto volvió a Buenos Aires y se recibió de médico.
+  6.14  Los dos pensaban reunirse para seguir viajando,
+  8.98  pero eso nunca ocurrió.
+  10.84  Guevara conoció en México a Fidel Castro, y en mil
+  13.79  novecientos cincuenta y seis desembarcó en Cuba con un ejército rebelde.
+  18.33  Después del triunfo de la revolución,
+  20.57  invitó a Granado a la isla, y Granado se quedó a vivir y a enseñar medicina.
+  25.90  Uno eligió los laboratorios,
+  27.78  el otro eligió las armas, con un legado que todavía divide a la gente.
+  32.33  Héroe para unos y responsable de violencia para otros.
+  36.28  Murió ejecutado en Bolivia en octubre de mil novecientos sesenta y siete.
+  40.94  Tenía treinta y nueve años.
+SCENE 15 (chapter card: LA PELÍCULA) (length 46.7s)
+  0.48  Último, documento la película.
+  3.22  El director Walter Salles recorrió la ruta antes de filmar
+  7.79  y el guionista José Rivera
+  10.25  trabajó dos años usando los dos diarios,
+  13.22  el de Guevara y el de Granado.
+  15.60  Gael García Bernal se preparó durante meses
+  18.49  y nadó él mismo en el Amazonas durante tres noches.
+  21.62  De rodaje
+  22.85  filmaron en el verdadero San Pablo y,
+  25.11  según el actor, la mayoría de los enfermos que aparecen lo eran en la vida real.
+  30.22  Algunos recordaban a Granado, que volvió con el equipo con más de ochenta años.
+  35.34  Un dato para corregir:
+  37.02  se ha dicho muchas veces que Rodrigo de la Serna es primo segundo del Che.
+  42.05  Según la Wikipedia en español,
+  44.05  él mismo lo ha desmentido.
+SCENE 16 (length 38.9s)
+  0.49  La película se estrenó en Sundance, en enero de dos mil cuatro.
+  4.35  Ganó el Óscar a la mejor canción,
+  6.46  Al otro lado del río,
+  7.99  de Jorge Drexler. Una historiadora que revisa películas para The Guardian
+  12.55  le puso una nota muy alta en historia.
+  15.04  Pero no todos quedaron contentos.
+  17.20  El crítico Roger Ebert la encontró pesada y simple.
+  21.11  Otros la acusaron de embellecer a Guevara
+  23.51  y de mostrar solo al joven idealista, sin mirar lo que vino después.
+  27.82  Es una crítica que hay que escuchar.
+  30.06  La película no miente sobre el viaje,
+  32.29  pero elige dónde terminar,
+  34.00  y elegir dónde termina una historia también es una manera de contarla.
+SCENE 17 (length 19s)
+  0.47  Cerramos el expediente.
+  2.13  La moto, la vela, la mina, los guantes y el río fueron reales.
+  7.13  El cine puso la luz y la música.
+  9.76  Granado lo dijo mejor que nadie.
+  11.68  Al recordar cómo terminaron,
+  13.62  solo eran dos vagabundos con mochila,
+  16.07  cubiertos por el polvo del camino.
