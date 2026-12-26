@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:37:05.999Z",
+ "updated": "2026-12-26T06:55:57.503Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2118,7 +2118,7 @@
    "slug": "taquilla--how-a-cinema-ticket-is-split-in-spain",
    "channel": "taquilla",
    "topic": "How a cinema ticket is split in Spain",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -2132,20 +2132,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-26T03:43:43.076Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Entrada de cine en España: la sala recibe menos de la mitad",
-   "updated": "2026-12-26T03:43:43.076Z",
+   "updated": "2026-12-26T06:55:32.655Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-taquilla--how-a-cinema-ticket-is-split-in-spain/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-taquilla--how-a-cinema-ticket-is-split-in-spain/taquilla--how-a-cinema-ticket-is-split-in-spain.mp4"
   },
   {
    "slug": "bachar-golpo--bhola-cyclone-1970",

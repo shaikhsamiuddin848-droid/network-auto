@@ -506,8 +506,9 @@
    "slug": "taquilla--how-a-cinema-ticket-is-split-in-spain",
    "channel": "taquilla",
    "topic": "How a cinema ticket is split in Spain",
-   "status": "active",
-   "added": "2026-12-22"
+   "status": "done",
+   "added": "2026-12-22",
+   "doneAt": "2026-12-26"
   },
   {
    "slug": "bachar-golpo--bhola-cyclone-1970",
