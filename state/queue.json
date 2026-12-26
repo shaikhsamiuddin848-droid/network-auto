@@ -186,9 +186,10 @@
    "slug": "al-najat--yemenia-626-2009-bahia-bakari-13-hours-in-the-se",
    "channel": "al-najat",
    "topic": "Yemenia 626 (2009): Bahia Bakari, 13 hours in the sea",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
-   "started": "2026-12-22T18:33:26.377Z"
+   "started": "2026-12-22T18:33:26.377Z",
+   "doneAt": "2026-12-26"
   },
   {
    "slug": "maquinas-colosales--the-panama-canal-s-new-locks",
