@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T03:57:23.019Z",
+   "at": "2026-12-26T04:56:36.475Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-filmi-sach--dangal-the-phogat-sisters/draft-preview.mp4",
+    "realPct": 78,
+    "aiPct": 0,
+    "warnings": 49,
+    "summary": "184 shots · 13.3 min · real 78% · AI 0% · graphics 5% · stock 17% · 33 video clips · 18 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 3552
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-26T04:56:36.476Z"
   },
   "delivery": {
    "status": "todo"
@@ -145,5 +157,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 184 shots · 13.3 min · real 78% · AI 0% · graphics 5% · stock 17% · 33 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-26T03:49:36.475Z"
+ "updated": "2026-12-26T04:56:36.476Z"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:25:40.185Z",
+ "updated": "2026-12-26T04:57:01.705Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1108,20 +1108,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-26T04:56:36.476Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "दंगल: असली फ़ाइनल में क्या हुआ था?",
-   "updated": "2026-12-26T03:49:36.475Z",
-   "preview": null,
+   "updated": "2026-12-26T04:56:36.476Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-filmi-sach--dangal-the-phogat-sisters/draft-preview.mp4",
    "final": null
   },
   {
