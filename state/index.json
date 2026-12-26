@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:03:35.744Z",
+ "updated": "2026-12-26T10:17:14.361Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3247,8 +3247,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3259,13 +3259,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-26T07:02:30.213Z",
-   "stage": "factcheck",
+   "since": "2026-12-26T10:16:55.321Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-26T07:02:30.213Z",
+   "title": "¿Quién se queda con tu dinero? El desglose del boleto",
+   "updated": "2026-12-26T10:17:07.666Z",
    "preview": null,
    "final": null
   },
