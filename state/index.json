@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:32:25.994Z",
+ "updated": "2026-12-26T06:33:36.575Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1062,7 +1062,7 @@
    "slug": "scene-breakdown--the-rotating-hallway-fight-in-inception",
    "channel": "scene-breakdown",
    "topic": "The rotating hallway fight in Inception",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -1077,19 +1077,19 @@
     "plan": "done",
     "draft": "done",
     "approve_draft": "done",
-    "delivery": "failed",
-    "mix": "todo",
-    "finish": "todo"
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-26T02:35:06.067Z",
-   "stage": "delivery",
-   "stageStatus": "failed",
-   "who": "auto",
-   "error": "final mp4 was not downloaded",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
+   "error": null,
    "title": "How Inception's Spinning Hallway Fight Was Really Filmed",
-   "updated": "2026-12-26T02:35:06.067Z",
+   "updated": "2026-12-26T06:33:14.465Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-scene-breakdown--the-rotating-hallway-fight-in-inception/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-scene-breakdown--the-rotating-hallway-fight-in-inception/scene-breakdown--the-rotating-hallway-fight-in-inception.mp4"
   },
   {
    "slug": "filmi-sach--dangal-the-phogat-sisters",

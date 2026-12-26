@@ -102,16 +102,36 @@
    "error": null
   },
   "delivery": {
-   "status": "failed",
-   "error": "final mp4 was not downloaded",
-   "started": "2026-12-26T02:23:46.181Z",
-   "at": "2026-12-26T02:35:06.067Z"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T06:18:44.182Z",
+   "at": "2026-12-26T06:33:03.507Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51908345084"
+   },
+   "seconds": 858
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/scene-breakdown--the-rotating-hallway-fight-in-inception.mp4"
+   },
+   "at": "2026-12-26T06:33:03.507Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T06:33:03.508Z",
+   "at": "2026-12-26T06:33:14.465Z",
+   "result": {
+    "descriptionChars": 2060,
+    "chapters": 7,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 10
   }
  },
  "log": [
@@ -159,7 +179,12 @@
    "at": "2026-12-26T01:36:51.467Z",
    "stage": "approve_draft",
    "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-26T06:33:03.507Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-26T02:35:06.067Z"
+ "updated": "2026-12-26T06:33:14.465Z"
 }
