@@ -1,0 +1,63 @@
+{
+ "slug": "scene-breakdown--the-bullet-time-rooftop-in-the-matrix",
+ "channel": "scene-breakdown",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T06:36:19.651Z",
+   "at": "2026-12-26T06:36:59.795Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 39
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T06:36:59.795Z",
+   "at": "2026-12-26T06:37:00.923Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-26T06:37:00.924Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-26T06:37:00.924Z"
+}
