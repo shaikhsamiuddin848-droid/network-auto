@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T02:11:09.317Z",
+   "at": "2026-12-26T03:14:04.480Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bachke-aaye--silkyara-tunnel-41-workers-17-days-2023/draft-preview.mp4",
+    "realPct": 69,
+    "aiPct": 0,
+    "warnings": 24,
+    "summary": "138 shots · 13.4 min · real 69% · AI 0% · graphics 0% · stock 31% · 43 video clips · 20 mood shots (real ≥ 25% required)"
+   },
+   "seconds": 3774
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-26T03:14:04.482Z"
   },
   "delivery": {
    "status": "todo"
@@ -135,5 +147,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 138 shots · 13.4 min · real 69% · AI 0% · graphics 0% · stock 31% · 43 video clips (real ≥ 25% required)"
   }
  ],
- "updated": "2026-12-26T02:01:49.546Z"
+ "updated": "2026-12-26T03:14:04.482Z"
 }

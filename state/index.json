@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:13:39.339Z",
+ "updated": "2026-12-26T03:14:30.609Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -382,20 +382,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-26T03:14:04.482Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "सिल्क्यारा सुरंग: 41 मज़दूर, 17 दिन और एक पाइप",
-   "updated": "2026-12-26T02:01:49.546Z",
-   "preview": null,
+   "updated": "2026-12-26T03:14:04.482Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bachke-aaye--silkyara-tunnel-41-workers-17-days-2023/draft-preview.mp4",
    "final": null
   },
   {
