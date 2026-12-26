@@ -243,8 +243,9 @@
    "slug": "factory-floor--pencils",
    "channel": "factory-floor",
    "topic": "Pencils",
-   "status": "active",
-   "added": "2026-12-22"
+   "status": "done",
+   "added": "2026-12-22",
+   "doneAt": "2026-12-26"
   },
   {
    "slug": "ordinary-ancients--a-day-as-a-roman-legionary",

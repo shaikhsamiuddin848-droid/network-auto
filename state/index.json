@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:21:57.247Z",
+ "updated": "2026-12-26T01:33:22.722Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -930,7 +930,7 @@
    "slug": "factory-floor--pencils",
    "channel": "factory-floor",
    "topic": "Pencils",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -944,20 +944,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-25T22:15:48.427Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "How a Pencil Is Made, From Tree to Your Hand",
-   "updated": "2026-12-25T22:15:48.427Z",
+   "updated": "2026-12-26T01:32:57.414Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-factory-floor--pencils/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-factory-floor--pencils/factory-floor--pencils.mp4"
   },
   {
    "slug": "ordinary-ancients--a-day-as-a-roman-legionary",
