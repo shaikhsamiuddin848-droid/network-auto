@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:33:22.722Z",
+ "updated": "2026-12-26T01:40:34.328Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -963,7 +963,7 @@
    "slug": "ordinary-ancients--a-day-as-a-roman-legionary",
    "channel": "ordinary-ancients",
    "topic": "A day as a Roman legionary",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -977,20 +977,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-25T22:16:35.922Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "A Day as a Roman Legionary, From Dawn to Night Watch",
-   "updated": "2026-12-25T22:16:35.922Z",
+   "updated": "2026-12-26T01:40:06.750Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-ordinary-ancients--a-day-as-a-roman-legionary/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-ordinary-ancients--a-day-as-a-roman-legionary/ordinary-ancients--a-day-as-a-roman-legionary.mp4"
   },
   {
    "slug": "declassified--the-jfk-files-releases-2017-2025",

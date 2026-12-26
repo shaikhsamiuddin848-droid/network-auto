@@ -251,8 +251,9 @@
    "slug": "ordinary-ancients--a-day-as-a-roman-legionary",
    "channel": "ordinary-ancients",
    "topic": "A day as a Roman legionary",
-   "status": "active",
-   "added": "2026-12-22"
+   "status": "done",
+   "added": "2026-12-22",
+   "doneAt": "2026-12-26"
   },
   {
    "slug": "declassified--the-jfk-files-releases-2017-2025",

@@ -96,17 +96,42 @@
    "seconds": 3803
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-25T22:16:35.922Z"
+   "status": "done",
+   "at": "2026-12-26T01:26:42.418Z",
+   "note": "approved online: automatic approval",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T01:26:42.446Z",
+   "at": "2026-12-26T01:39:53.265Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/51877477739"
+   },
+   "seconds": 790
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/ordinary-ancients--a-day-as-a-roman-legionary.mp4"
+   },
+   "at": "2026-12-26T01:39:53.265Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T01:39:53.265Z",
+   "at": "2026-12-26T01:40:06.750Z",
+   "result": {
+    "descriptionChars": 2187,
+    "chapters": 7,
+    "pinnedComments": 3,
+    "thumbs": 3
+   },
+   "seconds": 12
   }
  },
  "log": [
@@ -149,7 +174,17 @@
    "at": "2026-12-25T20:59:38.635Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 240 shots · 14.5 min · real 66% · AI 32% · graphics 0% · stock 2% · 8 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-26T01:26:42.418Z",
+   "stage": "approve_draft",
+   "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-26T01:39:53.265Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-25T22:16:35.922Z"
+ "updated": "2026-12-26T01:40:06.750Z"
 }
