@@ -218,8 +218,9 @@
    "slug": "deep-hull--titanic-the-flooding-sequence",
    "channel": "deep-hull",
    "topic": "Titanic: the flooding sequence",
-   "status": "active",
-   "added": "2026-12-22"
+   "status": "done",
+   "added": "2026-12-22",
+   "doneAt": "2026-12-26"
   },
   {
    "slug": "ajab-duniya--roopkund-the-skeleton-lake",

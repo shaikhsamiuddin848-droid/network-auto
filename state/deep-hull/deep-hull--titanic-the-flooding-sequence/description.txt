@@ -1,0 +1,40 @@
+Titanic: How the Water Moved, Minute by Minute
+
+The openings that sank the Titanic added up to only about twelve square feet. This is the flooding of the ship followed minute by minute and compartment by compartment, from the first jet of water in Boiler Room 6 to the moment the hull broke.
+
+AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below.
+
+Chapters:
+0:00 A Jet of Water
+0:59 SIXTEEN BOXES
+3:01 SIX SECONDS
+5:10 THE COUNT
+7:09 THE QUIET HOUR
+10:00 THE SLOPE
+11:59 THE BREAK
+13:50 THE EVIDENCE
+
+Sources:
+- Sinking of the Titanic — Wikipedia: https://en.wikipedia.org/wiki/Sinking_of_the_Titanic
+- Titanic — Wikipedia: https://en.wikipedia.org/wiki/Titanic
+- Wreck of the Titanic — Wikipedia: https://en.wikipedia.org/wiki/Wreck_of_the_Titanic
+- Titanic digital scan reveals new details of ship's final hours — BBC News, 2025: https://www.bbc.co.uk/news/articles/cwy6gjwd0g6o
+- Last Titanic survivor, a baby put in a lifeboat, dies at 97 — The Guardian, 2009: https://www.theguardian.com/world/2009/jun/01/last-titanic-survivor-dies
+- The Titanic is sunk, with great loss of life — The Guardian, 1912: https://www.theguardian.com/news/1912/apr/16/leadersandreply.mainsection
+
+Credits:
+Music: "Canon in D Major", "Concentration", "The Whip (Extended Version)", "Lithium" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)
+Voice: ai33.pro (ElevenLabs) "Arkam".
+Photos: 89 free-licence photos from Wikimedia Commons by 45 authors (Public domain, CC0, CC BY-SA 3.0, CC BY 2.0, CC BY-SA 4.0, CC BY-SA 2.0); full list in the pinned comment.
+Stock footage: 5 clips, JamesReaJr / Pixabay, Eaktas06 / Pixabay, ChristianBodhi / Pixabay, Jacko-007 / Pixabay, MaxWdhs / Pixabay.
+AI images: 30 stills made with FLUX, tagged on screen. No real person is AI-generated.
+
+Deep Hull: Ship disasters and sinkings.
+
+#DeepHull
+
+----- tags (YouTube Studio → Tags) -----
+Titanic, Titanic sinking, Titanic flooding, watertight compartments, boiler room 6, Thomas Andrews, Titanic minute by minute, RMS Titanic, shipwreck documentary, Titanic wreck, Titanic digital scan, Harland and Wolff, maritime disaster, SOLAS, Deep Hull
+
+----- tick in YouTube Studio -----
+Altered or synthetic content: YES (realistic AI images)

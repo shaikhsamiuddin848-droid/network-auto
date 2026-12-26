@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:59:04.727Z",
+ "updated": "2026-12-26T01:07:03.639Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -831,7 +831,7 @@
    "slug": "deep-hull--titanic-the-flooding-sequence",
    "channel": "deep-hull",
    "topic": "Titanic: the flooding sequence",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -845,20 +845,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-25T21:50:09.304Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Titanic: How the Water Moved, Minute by Minute",
-   "updated": "2026-12-25T21:50:09.304Z",
+   "updated": "2026-12-26T01:06:20.432Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-deep-hull--titanic-the-flooding-sequence/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-deep-hull--titanic-the-flooding-sequence/deep-hull--titanic-the-flooding-sequence.mp4"
   },
   {
    "slug": "ajab-duniya--roopkund-the-skeleton-lake",
