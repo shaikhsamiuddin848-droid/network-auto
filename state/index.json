@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:45:13.661Z",
+ "updated": "2026-12-26T13:56:48.740Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1425,7 +1425,7 @@
    "slug": "secretos-de-familia--the-will-that-left-the-house-to-the-maid",
    "channel": "secretos-de-familia",
    "topic": "The will that left the house to the maid",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -1439,20 +1439,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-26T10:44:40.840Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "El testamento que le dejó la casa a la empleada",
-   "updated": "2026-12-26T10:44:40.840Z",
+   "updated": "2026-12-26T13:56:26.727Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-secretos-de-familia--the-will-that-left-the-house-to-the-maid/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-secretos-de-familia--the-will-that-left-the-house-to-the-maid/secretos-de-familia--the-will-that-left-the-house-to-the-maid.mp4"
   },
   {
    "slug": "lost-giants--the-woolly-mammoth",
