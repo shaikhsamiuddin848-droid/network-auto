@@ -1,0 +1,52 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Straight-ticket voting",
+  "url": "https://en.wikipedia.org/wiki/Straight-ticket_voting",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "web",
+  "title": "Opinion | This Year’s Butterfly Ballot",
+  "url": "https://www.nytimes.com/2008/10/27/opinion/27mon2.html?ref=opinion",
+  "file": "web-2.md"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "SB 249 Text",
+  "url": "https://www.wvlegislature.gov/bill_status/bills_text.cfm?billdoc=SB249%20SUB1%20enr.htm&yr=2015&sesstype=RS&billtype=B&houseorig=S&i=249",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "042106.pdf",
+  "url": "https://www.senate.mo.gov/06info/reports/weekly/042106.pdf",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "ticket voting | MIT Election Lab",
+  "url": "https://electionlab.mit.edu/research/straight-ticket-voting",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "J.C. Seneca seeks Seneca Nation presidency again",
+  "url": "http://www.salamancapress.com/news/j-c-seneca-seeks-seneca-nation-presidency-again/article_7a699e4c-9a2c-11e6-a6d8-6bb82d32b950.html",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Gov. Abbott signs bill to eliminate straight-ticket voting beginning in 2020",
+  "url": "https://www.texastribune.org/2017/06/01/texas-gov-greg-abbott-signs-bill-eliminate-straight-ticket-voting/",
+  "file": "web-7.md"
+ }
+]

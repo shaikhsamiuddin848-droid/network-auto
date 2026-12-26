@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:57:58.937Z",
+ "updated": "2026-12-26T07:02:35.656Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3233,6 +3233,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-26T06:37:00.924Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "taquilla--how-a-ticket-is-split-in-mexico",
+   "channel": "taquilla",
+   "topic": "How a ticket is split in Mexico",
+   "status": "active",
+   "added": "2026-12-26",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-26T07:02:30.213Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-26T07:02:30.213Z",
    "preview": null,
    "final": null
   }
