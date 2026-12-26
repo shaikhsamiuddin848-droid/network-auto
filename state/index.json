@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:23:55.156Z",
+ "updated": "2026-12-26T04:25:40.185Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1174,20 +1174,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-26T04:25:13.636Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Diarios de motocicleta: qué fue real y qué se inventó",
-   "updated": "2026-12-26T03:27:36.528Z",
-   "preview": null,
+   "updated": "2026-12-26T04:25:13.636Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-cine-real--diarios-de-motocicleta-che-s-real-journey/draft-preview.mp4",
    "final": null
   },
   {

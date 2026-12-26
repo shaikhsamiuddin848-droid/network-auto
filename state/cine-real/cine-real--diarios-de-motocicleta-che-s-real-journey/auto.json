@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-26T03:36:29.098Z",
+   "at": "2026-12-26T04:25:13.635Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-cine-real--diarios-de-motocicleta-che-s-real-journey/draft-preview.mp4",
+    "realPct": 94,
+    "aiPct": 0,
+    "warnings": 5,
+    "summary": "103 shots · 11.7 min · real 94% · AI 0% · graphics 2% · stock 4% · 6 video clips · 14 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 2923
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-26T04:25:13.636Z"
   },
   "delivery": {
    "status": "todo"
@@ -140,5 +152,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 103 shots · 11.7 min · real 94% · AI 0% · graphics 2% · stock 4% · 6 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-26T03:27:36.528Z"
+ "updated": "2026-12-26T04:25:13.636Z"
 }
