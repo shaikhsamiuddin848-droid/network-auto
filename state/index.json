@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:22:43.710Z",
+ "updated": "2026-12-26T04:23:55.156Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1436,7 +1436,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -1444,13 +1444,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-26T03:33:13.864Z",
+   "since": "2026-12-26T04:23:48.629Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "El testamento que le dejó la casa a la empleada",
-   "updated": "2026-12-26T03:33:13.864Z",
+   "updated": "2026-12-26T04:23:48.629Z",
    "preview": null,
    "final": null
   },
