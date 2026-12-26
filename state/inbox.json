@@ -561,5 +561,15 @@
   "topic": "Why anime animators are paid so little",
   "at": "2026-12-26T03:35:43.793Z",
   "from": "network-hq"
+ },
+ {
+  "id": "a4305f7e-a026-4591-82e8-2f9a8765d4a7",
+  "type": "approve",
+  "slug": "bachke-aaye--silkyara-tunnel-41-workers-17-days-2023",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-26T06:15:44.612Z",
+  "from": "network-hq"
  }
 ]
