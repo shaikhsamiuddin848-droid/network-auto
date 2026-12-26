@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:53:33.870Z",
+ "updated": "2026-12-26T08:55:11.650Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3280,8 +3280,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3292,13 +3292,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-26T07:11:58.039Z",
-   "stage": "factcheck",
+   "since": "2026-12-26T08:54:31.708Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-26T07:11:58.039Z",
+   "title": "China's 2,073-Foot Twisting Megatall: Shanghai Tower",
+   "updated": "2026-12-26T08:54:45.451Z",
    "preview": null,
    "final": null
   },
