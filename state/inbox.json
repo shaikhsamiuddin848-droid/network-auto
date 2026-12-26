@@ -533,5 +533,14 @@
   "url": "",
   "at": "2026-12-26T01:35:44.319Z",
   "from": "network-hq"
+ },
+ {
+  "id": "05c872e6-a0f2-4683-bdc3-dec038478c4d",
+  "type": "start",
+  "slug": "ordinary-ancients--a-day-in-pompeii-before-the-eruption",
+  "channel": "ordinary-ancients",
+  "topic": "A day in Pompeii before the eruption",
+  "at": "2026-12-26T01:40:43.448Z",
+  "from": "network-hq"
  }
 ]
