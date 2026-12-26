@@ -464,5 +464,15 @@
   "url": "",
   "at": "2026-12-25T23:45:46.791Z",
   "from": "network-hq"
+ },
+ {
+  "id": "e210e26f-5c3a-48b9-b429-f89392624164",
+  "type": "approve",
+  "slug": "al-najat--yemenia-626-2009-bahia-bakari-13-hours-in-the-se",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-26T00:25:43.671Z",
+  "from": "network-hq"
  }
 ]
