@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:57:22.108Z",
+ "updated": "2026-12-28T12:03:23.034Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3431,6 +3431,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-28T11:57:18.237Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "bumi-aneh--kelimutu-s-three-coloured-lakes",
+   "channel": "bumi-aneh",
+   "topic": "Kelimutu's three-coloured lakes",
+   "status": "active",
+   "added": "2026-12-28",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-28T12:03:18.333Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-28T12:03:18.333Z",
    "preview": null,
    "final": null
   }
