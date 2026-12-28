@@ -720,5 +720,14 @@
   "topic": "Uyuni's train cemetery",
   "at": "2026-12-28T11:55:43.970Z",
   "from": "network-hq"
+ },
+ {
+  "id": "ab184250-aa9a-48bd-a963-72878899b795",
+  "type": "start",
+  "slug": "bumi-aneh--kelimutu-s-three-coloured-lakes",
+  "channel": "bumi-aneh",
+  "topic": "Kelimutu's three-coloured lakes",
+  "at": "2026-12-28T12:00:43.794Z",
+  "from": "network-hq"
  }
 ]
