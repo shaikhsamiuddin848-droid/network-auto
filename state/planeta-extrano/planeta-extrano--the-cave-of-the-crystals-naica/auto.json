@@ -1,0 +1,63 @@
+{
+ "slug": "planeta-extrano--the-cave-of-the-crystals-naica",
+ "channel": "planeta-extrano",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-28T14:56:40.837Z",
+   "at": "2026-12-28T14:57:55.455Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 73
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-28T14:57:55.455Z",
+   "at": "2026-12-28T14:57:56.628Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-28T14:57:56.629Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-28T14:57:56.629Z"
+}

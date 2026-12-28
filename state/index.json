@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:12:13.618Z",
+ "updated": "2026-12-28T14:58:03.521Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3497,6 +3497,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-28T12:12:08.972Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "planeta-extrano--the-cave-of-the-crystals-naica",
+   "channel": "planeta-extrano",
+   "topic": "The Cave of the Crystals, Naica",
+   "status": "active",
+   "added": "2026-12-28",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-28T14:57:56.629Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-28T14:57:56.629Z",
    "preview": null,
    "final": null
   }

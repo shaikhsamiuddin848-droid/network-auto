@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Cave of the Crystals",
+  "url": "https://en.wikipedia.org/wiki/Cave_of_the_Crystals",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "es",
+  "title": "Cueva de los cristales (Naica)",
+  "url": "https://es.wikipedia.org/wiki/Cueva_de_los_cristales_(Naica)",
+  "file": "wiki-es-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Naica Mine",
+  "url": "https://en.wikipedia.org/wiki/Naica_Mine",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "National Geographic",
+  "url": "http://news.nationalgeographic.com/news/2007/04/070406-giant-crystals.html",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Naica's crystal caves hold long-dormant life",
+  "url": "https://www.bbc.com/news/science-environment-39013829",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "A rare glimpse of the cave of crystals",
+  "url": "https://news.bbc.co.uk/2/hi/science/nature/8466493.stm",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Cave of the Giant Crystals, Mexico",
+  "url": "http://www.crystalinks.com/mexicocrystals.html",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Crystal Cave of Giants - Naica, Mexico",
+  "url": "http://www.stormchaser.ca/Caves/Naica/Naica.html",
+  "file": "web-8.md"
+ }
+]
