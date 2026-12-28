@@ -93,10 +93,12 @@
    "slug": "planeta-extrano--salar-de-uyuni",
    "channel": "planeta-extrano",
    "topic": "Salar de Uyuni",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-22",
    "started": "2026-12-22T14:57:21.446Z",
-   "doneAt": "2026-12-26"
+   "doneAt": "2026-12-26",
+   "uploadedAt": "2026-12-28",
+   "youtube": "https://youtu.be/TSp3gIaAlX0"
   },
   {
    "slug": "bachke-aaye--silkyara-tunnel-41-workers-17-days-2023",

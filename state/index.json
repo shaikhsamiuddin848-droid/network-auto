@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:01:31.438Z",
+ "updated": "2026-12-28T11:09:20.499Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -336,10 +336,10 @@
    "slug": "planeta-extrano--salar-de-uyuni",
    "channel": "planeta-extrano",
    "topic": "Salar de Uyuni",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-22",
-   "youtube": null,
-   "uploadedAt": null,
+   "youtube": "https://youtu.be/TSp3gIaAlX0",
+   "uploadedAt": "2026-12-28",
    "stages": {
     "research": "done",
     "script": "done",
