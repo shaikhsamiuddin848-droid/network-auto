@@ -1,0 +1,63 @@
+{
+ "slug": "ajab-duniya--kuldhara-the-abandoned-village",
+ "channel": "ajab-duniya",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-28T12:06:17.187Z",
+   "at": "2026-12-28T12:12:07.643Z",
+   "result": {
+    "sources": 9,
+    "facts": false
+   },
+   "seconds": 349
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-28T12:12:07.644Z",
+   "at": "2026-12-28T12:12:08.971Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-28T12:12:08.972Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-28T12:12:08.972Z"
+}

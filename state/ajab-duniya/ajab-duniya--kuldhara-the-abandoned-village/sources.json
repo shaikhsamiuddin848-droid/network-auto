@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Kuldhara",
+  "url": "https://en.wikipedia.org/wiki/Kuldhara",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "hi",
+  "title": "कुलधरा",
+  "url": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%81%E0%A4%B2%E0%A4%A7%E0%A4%B0%E0%A4%BE",
+  "file": "wiki-hi-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "List of reportedly haunted locations in India",
+  "url": "https://en.wikipedia.org/wiki/List_of_reportedly_haunted_locations_in_India",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Jaisalmer",
+  "url": "https://en.wikipedia.org/wiki/Jaisalmer",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "GeoHack - Kuldhara",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=Kuldhara&params=26_52_12_N_70_47_06_E_",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "The Eerie Town of Kuldhara, Rajasthan- Moneycontrol.com",
+  "url": "https://www.moneycontrol.com/news/trends/travel-trends/the-eerie-townkuldhara-rajasthan-1487431.html",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "0402.pdf",
+  "url": "https://www.currentscience.ac.in/Volumes/112/02/0402.pdf",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "A Unesco castle where families live rent-free",
+  "url": "https://www.bbc.com/travel/article/20190528-a-unesco-castle-where-families-live-rent-free",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "GeoHack - Jaisalmer",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=Jaisalmer&params=26.913_N_70.915_E_",
+  "file": "web-9.md"
+ }
+]
