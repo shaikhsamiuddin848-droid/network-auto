@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/crooked-borders/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "SCP-x5x (Outer Thoughts)",
+   "file": "SCP-x5x.mp3",
+   "slug": "scpx5xouterthoughts",
+   "feel": "Dark, Mysterious, Somber",
+   "length": "00:03:36"
+  },
+  {
+   "role": "lift",
+   "title": "Grand Dark Waltz Trio Allegro",
+   "file": "Grand Dark Waltz Trio Allegro.mp3",
+   "slug": "granddarkwaltztrioallegro",
+   "feel": "Relaxed, Calming, Grooving",
+   "length": "00:03:15"
+  },
+  {
+   "role": "tension",
+   "title": "Mandeville",
+   "file": "Mandeville.mp3",
+   "slug": "mandeville",
+   "feel": "Dark, Grooving",
+   "length": "00:03:37"
+  },
+  {
+   "role": "low",
+   "title": "Crusade",
+   "file": "Crusade.mp3",
+   "slug": "crusade",
+   "feel": "Dark, Epic, Somber, Suspenseful",
+   "length": "00:03:19"
+  }
+ ]
+}

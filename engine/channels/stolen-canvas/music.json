@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/stolen-canvas/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Oppressive Gloom",
+   "file": "Oppressive Gloom.mp3",
+   "slug": "oppressivegloom",
+   "feel": "Dark, Eerie, Epic, Mysterious, Somber, Suspenseful",
+   "length": "00:03:19"
+  },
+  {
+   "role": "lift",
+   "title": "Night in Venice",
+   "file": "Night in Venice.mp3",
+   "slug": "nightinvenice",
+   "feel": "Calming, Grooving, Relaxed",
+   "length": "00:03:38"
+  },
+  {
+   "role": "tension",
+   "title": "Chill",
+   "file": "Chill.mp3",
+   "slug": "chill",
+   "feel": "Calming, Dark, Grooving, Relaxed",
+   "length": "00:03:51"
+  },
+  {
+   "role": "low",
+   "title": "Jalandhar",
+   "file": "Jalandhar.mp3",
+   "slug": "jalandhar",
+   "feel": "Mysterious, Mystical, Grooving",
+   "length": "00:04:09"
+  }
+ ]
+}

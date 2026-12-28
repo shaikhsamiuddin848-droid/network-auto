@@ -1,0 +1,130 @@
+{
+  "id": "final-sale",
+  "displayName": "Final Sale",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-28",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 26,
+  "wave": "W1",
+  "engine": "E3 Cartoon",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "D11 How it's made & what it costs",
+  "angle": "Rise and fall of famous stores and brands",
+  "type": "evergreen",
+  "style": "cartoon",
+  "description": "Final Sale: Rise and fall of famous stores and brands. Faceless, voiceover only (no AI avatar or presenter). Format \"CLOSING DOWN\": a drawn shop window empties chapter by chapter; stores-left counter.",
+  "minMinutes": 10,
+  "targetMinutes": [
+    10,
+    14
+  ],
+  "script": {
+    "wordsRange": [
+      1426,
+      2213
+    ],
+    "wordsTarget": 1820,
+    "scenes": [
+      10,
+      16
+    ],
+    "renders": [
+      35,
+      65
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_zcBfZ4AGcj564dW17iSQ",
+    "name": "Michael Bongiorno - Bright and Inspiring",
+    "speed": 1,
+    "wpm": 155,
+    "note": "Picked for E3 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/final-sale",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "playful",
+      "light jazz",
+      "quirky"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "CLOSING DOWN",
+    "spine": "a drawn shop window empties chapter by chapter; stores-left counter",
+    "chapterWord": "AISLE",
+    "chapterStyle": "ticket",
+    "signature": [
+      {
+        "kind": "counter",
+        "labels": [
+          "STORES LEFT"
+        ]
+      },
+      {
+        "kind": "bars",
+        "labels": [
+          "SALES"
+        ]
+      },
+      {
+        "kind": "stamp",
+        "labels": [
+          "CLOSED",
+          "SAVED"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": ""
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 10,
+    "feel": "a drawn shop window empties chapter by chapter; stores-left counter"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Shrikhand (#221a16 with one word in #d7263d), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/final-sale",
+  "outputDir": "output/final-sale",
+  "publish": {
+    "tags": [
+      "Final Sale"
+    ],
+    "hashtags": [
+      "#FinalSale"
+    ],
+    "footer": "Final Sale: Rise and fall of famous stores and brands.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#fff4e0",
+      "surface": "#ffe2b8",
+      "text": "#221a16",
+      "muted": "#7a6656",
+      "accent": "#d7263d",
+      "accent2": "#1b998b"
+    },
+    "fonts": {
+      "title": "Shrikhand",
+      "text": "DM Sans",
+      "data": "Red Hat Mono"
+    },
+    "mark": "Final Sale",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

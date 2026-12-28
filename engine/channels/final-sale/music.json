@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/final-sale/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Future Cha Cha",
+   "file": "Future Cha Cha.mp3",
+   "slug": "futurechacha",
+   "feel": "Bouncy, Driving",
+   "length": "00:04:38"
+  },
+  {
+   "role": "lift",
+   "title": "8bit Dungeon Boss",
+   "file": "8bit Dungeon Boss.mp3",
+   "slug": "8bitdungeonboss",
+   "feel": "Action, Dark, Humorous",
+   "length": "00:02:52"
+  },
+  {
+   "role": "tension",
+   "title": "Organic Grunge",
+   "file": "Organic Grunge.mp3",
+   "slug": "organicgrunge",
+   "feel": "Aggressive, Bouncy, Grooving, Intense",
+   "length": "00:03:29"
+  },
+  {
+   "role": "low",
+   "title": "Infados",
+   "file": "Infados.mp3",
+   "slug": "infados",
+   "feel": "Eerie, Mystical, Relaxed, Unnerving",
+   "length": "00:03:43"
+  }
+ ]
+}

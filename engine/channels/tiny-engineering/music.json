@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/tiny-engineering/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Full On",
+   "file": "Full On.mp3",
+   "slug": "fullon",
+   "feel": "Action, Aggressive, Dark, Driving, Epic, Intense",
+   "length": "00:02:36"
+  },
+  {
+   "role": "lift",
+   "title": "There is Romance",
+   "file": "There is Romance.mp3",
+   "slug": "thereisromance",
+   "feel": "Calming, Relaxed, Uplifting",
+   "length": "00:03:18"
+  },
+  {
+   "role": "tension",
+   "title": "Sax, Rock, and Roll",
+   "file": "Sax Rock and Roll.mp3",
+   "slug": "saxrockandroll",
+   "feel": "Driving, Dark",
+   "length": "00:03:25"
+  },
+  {
+   "role": "low",
+   "title": "Slow Burn",
+   "file": "Slow Burn.mp3",
+   "slug": "slowburn",
+   "feel": "Bright, Dark, Grooving",
+   "length": "00:03:49"
+  }
+ ]
+}

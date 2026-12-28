@@ -22,8 +22,8 @@ no,niche,channel,status,language,type,angle,length_min,format (unique to this ch
 22,M2 Streaming & Asian entertainment,Track Record,NEW,EN,evergreen,Stories behind famous songs + music business,10-14,"VINYL: a record spins; each groove = a chapter; chart-position line drawn live",E3 Cartoon,W6
 23,M3 Cinema & TV history,Golden Reels,NEW,EN,evergreen,Forgotten golden ages of world cinema,14-18,"CINEMA HOARDING: hand-painted billboard art style; reels as chapter cards",E1 Doc-VO,W2
 24,M3 Cinema & TV history,Cost Per Episode,NEW,EN,evergreen,"The business of TV shows: ratings / budgets / salaries",10-14,"RATINGS METER: ratings needle + cost-per-episode tag; show-vs-show scoreboard",E3 Cartoon,W3
-25,M3 Cinema & TV history,Filmi Sach,NEW,HI,evergreen,Real stories behind Indian + Pakistani films,12-16,"ASLI vs FILMI: newspaper-clipping collage; 'asli' / 'filmi' stamps per scene",E1 Doc-VO,W4
-26,M3 Cinema & TV history,Box Office Desi,NEW,HI,TREND,Bollywood / Lollywood box office day by day,6-9,"HOUSEFULL BOARD: cinema ticket-window board; day-wise collection; HIT/FLOP stamp",E8 Fast-News,W1
+25,M3 Cinema & TV history,Dead Formats,NEW,EN,evergreen,Gadgets / media / formats that everyone owned and that died,12-16,EJECT: a tape-deck shelf; winner vs loser of each format war; DISCONTINUED stamp,E1 Doc-VO,W4
+26,D11 How it's made & what it costs,Final Sale,NEW,EN,evergreen,Rise and fall of famous stores and brands,10-14,CLOSING DOWN: a drawn shop window empties chapter by chapter; stores-left counter,E3 Cartoon,W1
 27,M3 Cinema & TV history,Period Accurate,NEW,EN,trend+evergreen,Historical TV series vs the real history,14-20,"ON SCREEN / ON RECORD: old-map look; two-column truth cards",E1 Doc-VO,W1
 28,M4 Films in Arabic & Spanish,Hikayat Al Aflam,NEW,AR,evergreen,Real stories behind famous films (Arab audience),12-16,"FILM STRIP: archive photos ride a moving film strip; calligraphy chapter titles",E1 Doc-VO,W3
 29,M4 Films in Arabic & Spanish,Haqiqat Al Musalsal,NEW,AR,trend+evergreen,Arabic + Turkish historical series vs real history,14-20,"MAJLIS: storyteller's majlis set; verdict scroll unrolls after each claim",E1 Doc-VO,W5
@@ -34,14 +34,14 @@ no,niche,channel,status,language,type,angle,length_min,format (unique to this ch
 34,D1 Survival: new languages,Al Najat,NEW,AR,evergreen,Arab-world desert + sea survival,15-20,"SURVIVOR'S VOICE: first person (narrated, disclosed); silhouettes only",E2 Survival-Recon,W3
 35,D1 Survival: new languages,Ueberleben,NEW,DE,evergreen,Alps / North Sea / WWII escapes,15-20,"ENTSCHEIDUNG: pauses at 3 decisions - 'what would you do?' - then the real choice",E2 Survival-Recon,W2
 36,D1 Survival: new languages,Sobreviventes,NEW,PT-BR,evergreen,Amazon / sea / flood survival (Brazil first),15-20,"RADIO DIARY: recreated radio-log entries + map pings; warm-tropical palette",E2 Survival-Recon,W5
-37,D2 Survival: Asian languages,Bachke Aaye,NEW,HI,evergreen,Indian + world survival stories,15-20,"AKHBAAR: told through day-by-day newspaper front pages",E2 Survival-Recon,W2
+37,D1 Survival: new languages,Over the Wall,NEW,EN,evergreen,True escapes from prisons / camps / closed borders,15-20,ROLL CALL: told night by night against the next head count; plan checklist,E2 Survival-Recon,W2
 38,D2 Survival: Asian languages,Selamat,NEW,ID,evergreen,Indonesian + Asian survival (volcano / sea / jungle),15-20,"RESCUE MAP: told from the rescuers' side; search grid fills square by square",E2 Survival-Recon,W4
 39,D2 Survival: Asian languages,Hayatta Kalanlar,NEW,TR,evergreen,Survival stories for Turkey (quake / mountain / sea),15-20,"POCKET WATCH: one ticking watch counts the hours; sepia grade",E2 Survival-Recon,W5
 40,D2 Survival: Asian languages,Bachar Golpo,NEW,BN,evergreen,Bangladesh + Bengal cyclone / river / flood survival,15-20,"WATER LEVEL: a rising water gauge is the spine; each metre = a chapter",E2 Survival-Recon,W6
 41,D3 Strange places: big languages,Planeta Extrano,NEW,ES,evergreen,Strange places + mysteries (LatAm first),12-16,"EXPEDITION: GPS title cards; route line; 'expedition day' chapters",E1 Doc-VO,W2
 42,D3 Strange places: big languages,Terra Estranha,NEW,PT-BR,evergreen,Strange places (Brazil first),12-16,"MAPA VIVO: hand-drawn map inks itself; 'perigo' danger rating",E1 Doc-VO,W3
 43,D3 Strange places: big languages,Ajaib Al Ard,NEW,AR,evergreen,Wonders of the Arab world + Earth,12-16,"TOP-5 COUNTDOWN: desert-gold look; 5 places per video",E1 Doc-VO,W2
-44,D3 Strange places: big languages,Ajab Duniya,NEW,HI,evergreen,Strange places for an Indian audience,12-16,"POSTCARD: each place flips in as a postcard with a danger stamp",E1 Doc-VO,W3
+44,D14 History & big questions,Crooked Borders,NEW,EN,evergreen,The strangest borders on Earth and why they are there,12-16,BOTH SIDES: the map line is drawn live; this side vs that side,E1 Doc-VO,W3
 45,D3 Strange places: big languages,Bumi Aneh,NEW,ID,evergreen,Strange places for Indonesia,12-16,"FEAR LADDER: places climb a 1-10 scariness ladder; scariest last",E1 Doc-VO,W4
 46,D4 Strange places: more languages,Garip Dunya,NEW,TR,evergreen,Strange places for Turkey,12-16,"COMPASS: needle swings to the next place; bearing + distance from Istanbul",E1 Doc-VO,W4
 47,D4 Strange places: more languages,Terre Etrange,NEW,FR,evergreen,Strange places for French speakers,12-16,"CARNET: watercolour sketchbook pages paint themselves",E1 Doc-VO,W5
@@ -50,7 +50,7 @@ no,niche,channel,status,language,type,angle,length_min,format (unique to this ch
 50,D5 Giant machines: new languages,Maquinas Colosales,NEW,ES,evergreen,Giant machines (mining / ports / Panama Canal),10-14,"RECORD BREAKER: vs the previous record holder; podium at the end",E4 Cinematic,W3
 51,D5 Giant machines: new languages,Giganten,NEW,DE,evergreen,German engineering + giant machines,10-14,"5 TESTS: load / heat / speed...; pass/fail stamps; Bauhaus look",E4 Cinematic,W2
 52,D5 Giant machines: new languages,Alaat Amlaqa,NEW,AR,evergreen,Gulf megaprojects + giant machines,10-14,"NUMBERS-FIRST: every scene opens on a giant Arabic numeral",E4 Cinematic,W4
-53,D5 Giant machines: new languages,Mahayantra,NEW,HI,evergreen,Giant machines for India,10-14,"JUGAAD vs GIANT: everyday desi tool vs the giant machine doing the same job",E4 Cinematic,W3
+53,D12 Fast-turn science & tech,Tiny Engineering,NEW,EN,evergreen,The hidden engineering inside small everyday objects,10-14,CUTAWAY: one object opened layer by layer; one part per chapter,E4 Cinematic,W3
 54,D5 Giant machines: new languages,Mesin Raksasa,NEW,ID,evergreen,Giant machines for Indonesia (mining / ports),10-14,"12-HOUR SHIFT: one work shift of the machine; clock + output counter",E4 Cinematic,W5
 55,D6 Megaprojects & rail,Unfinished,NEW,EN,evergreen,Failed / abandoned megaprojects,14-18,"BUDGET OVERRUN: cost meter climbs from promised budget to final loss",E1 Doc-VO,W2
 56,D6 Megaprojects & rail,Built Big,NEW,EN,TREND,Megaprojects under construction now,8-12,"PROGRESS REPORT: % complete bar; satellite before/after",E4 Cinematic,W4
@@ -71,7 +71,7 @@ no,niche,channel,status,language,type,angle,length_min,format (unique to this ch
 71,D10 Mysteries (gap angles),Declassified,NEW,EN,TREND,Newly released government files,10-14,"REDACTED: real document pages; black bars lift one by one",E1 Doc-VO,W3
 72,D10 Mysteries (gap angles),Lost Treasure,NEW,EN,trend+evergreen,Treasure hunts / shipwreck gold / new finds,14-18,"TREASURE MAP: parchment map; X moves with clues; 'value today' counter",E1 Doc-VO,W4
 73,D10 Mysteries (gap angles),Vanished,NEW,EN,evergreen,Real disappearances,14-18,"LAST KNOWN POSITION: pulsing last point; theories as routes; probability bars",E1 Doc-VO,W1
-74,D10 Mysteries (gap angles),Rahasya Files,NEW,HI,evergreen,Mysteries for an Indian audience,12-16,"GUPT FILE: typewriter dossier pages; SULJHA / ANSULJHA verdict",E1 Doc-VO,W4
+74,D10 Mysteries (gap angles),Stolen Canvas,NEW,EN,evergreen,Art thefts / forgeries / lost masterpieces,12-16,THE LOT: auction-catalogue pages; STOLEN / RECOVERED / FAKE stamp,E1 Doc-VO,W4
 75,D10 Mysteries (gap angles),Asrar Ghamida,NEW,AR,evergreen,Mysteries in Arabic,12-16,"THEORY TOURNAMENT: 8 theories in a knockout bracket",E1 Doc-VO,W6
 76,D11 How it's made & what it costs,Factory Floor,NEW,EN,evergreen,How everyday things are made at scale,10-14,"ONE ITEM JOURNEY: single item raw material to your hand; station counter",E4 Cinematic,W3
 77,D11 How it's made & what it costs,Price Explained,NEW,EN,evergreen,Why X is so expensive,8-12,"PRICE TAG: giant tag cut down to $0, each cut a reason",E3 Cartoon,W1

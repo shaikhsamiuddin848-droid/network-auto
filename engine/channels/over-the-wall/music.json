@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/over-the-wall/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Crypto",
+   "file": "Crypto.mp3",
+   "slug": "crypto",
+   "feel": "Dark, Eerie, Unnerving, Suspenseful",
+   "length": "00:03:24"
+  },
+  {
+   "role": "lift",
+   "title": "Revival",
+   "file": "Revival.mp3",
+   "slug": "revival",
+   "feel": "Calming, Mystical, Relaxed, Uplifting",
+   "length": "00:17:26"
+  },
+  {
+   "role": "tension",
+   "title": "Faster Does It",
+   "file": "Faster Does It.mp3",
+   "slug": "fasterdoesit",
+   "feel": "Grooving, Intense",
+   "length": "00:03:02"
+  },
+  {
+   "role": "low",
+   "title": "The Hive",
+   "file": "The Hive.mp3",
+   "slug": "thehive",
+   "feel": "Dark, Unnerving",
+   "length": "00:04:12"
+  }
+ ]
+}

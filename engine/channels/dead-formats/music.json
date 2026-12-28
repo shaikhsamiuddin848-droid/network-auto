@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/dead-formats/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "SCP-x6x (Hopes)",
+   "file": "SCP-x6x.mp3",
+   "slug": "scpx6xhopes",
+   "feel": "Dark, Mysterious, Somber",
+   "length": "00:03:30"
+  },
+  {
+   "role": "lift",
+   "title": "Grand Dark Waltz Allegretto",
+   "file": "Grand Dark Waltz Allegretto.mp3",
+   "slug": "granddarkwaltzallegretto",
+   "feel": "Relaxed, Calming, Grooving",
+   "length": "00:07:30"
+  },
+  {
+   "role": "tension",
+   "title": "Vadodora Chill Mix",
+   "file": "Vadodora Chill Mix.mp3",
+   "slug": "vadodorachillmix",
+   "feel": "Intense, Grooving",
+   "length": "00:03:43"
+  },
+  {
+   "role": "low",
+   "title": "Heart of the Beast",
+   "file": "Heart of the Beast.mp3",
+   "slug": "heartofthebeast",
+   "feel": "Dark, Unnerving, Eerie, Intense",
+   "length": "00:04:57"
+  }
+ ]
+}

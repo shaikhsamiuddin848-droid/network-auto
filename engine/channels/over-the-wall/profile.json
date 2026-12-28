@@ -1,0 +1,130 @@
+{
+  "id": "over-the-wall",
+  "displayName": "Over the Wall",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2026-12-28",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 37,
+  "wave": "W2",
+  "engine": "E2 Survival-Recon",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "D1 Survival: new languages",
+  "angle": "True escapes from prisons / camps / closed borders",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Over the Wall: True escapes from prisons / camps / closed borders. Faceless, voiceover only (no AI avatar or presenter). Format \"ROLL CALL\": told night by night against the next head count; plan checklist.",
+  "minMinutes": 15,
+  "targetMinutes": [
+    15,
+    20
+  ],
+  "script": {
+    "wordsRange": [
+      2001,
+      2958
+    ],
+    "wordsTarget": 2480,
+    "scenes": [
+      14,
+      22
+    ],
+    "renders": [
+      30,
+      55
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_p9YYCPSacULBBkeDMrfY",
+    "name": "Steven - Bold and Direct",
+    "speed": 1,
+    "wpm": 145,
+    "note": "Picked by hand (US audience, clear narrator) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+  },
+  "music": {
+    "folder": "music/over-the-wall",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "tension",
+      "cold ambient",
+      "hope"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "ROLL CALL",
+    "spine": "told night by night against the next head count; plan checklist",
+    "chapterWord": "NIGHT",
+    "chapterStyle": "bar",
+    "signature": [
+      {
+        "kind": "checklist",
+        "labels": [
+          "THE PLAN"
+        ]
+      },
+      {
+        "kind": "counter",
+        "labels": [
+          "HOURS TO ROLL CALL"
+        ]
+      },
+      {
+        "kind": "stamp",
+        "labels": [
+          "ESCAPED",
+          "RECAPTURED"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 25,
+    "feel": "told night by night against the next head count; plan checklist"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Allerta Stencil (#eef0ea with one word in #f26b21), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/over-the-wall",
+  "outputDir": "output/over-the-wall",
+  "publish": {
+    "tags": [
+      "Over the Wall"
+    ],
+    "hashtags": [
+      "#OvertheWall"
+    ],
+    "footer": "Over the Wall: True escapes from prisons / camps / closed borders.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#15181b",
+      "surface": "#262c31",
+      "text": "#eef0ea",
+      "muted": "#9ea7a6",
+      "accent": "#f26b21",
+      "accent2": "#c7d66d"
+    },
+    "fonts": {
+      "title": "Allerta Stencil",
+      "text": "Public Sans",
+      "data": "Share Tech Mono"
+    },
+    "mark": "Over the Wall",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}
