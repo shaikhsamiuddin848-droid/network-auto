@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:42:33.242Z",
+ "updated": "2026-12-29T21:10:03.865Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3662,6 +3662,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-29T17:15:09.008Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "bumi-aneh--komodo-island",
+   "channel": "bumi-aneh",
+   "topic": "Komodo Island",
+   "status": "active",
+   "added": "2026-12-29",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-29T21:09:59.743Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-29T21:09:59.743Z",
    "preview": null,
    "final": null
   }
