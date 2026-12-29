@@ -5,48 +5,103 @@
   "research": {
    "status": "done",
    "error": null,
-   "started": "2026-12-29T13:56:17.565Z",
-   "at": "2026-12-29T13:57:49.462Z",
+   "started": "2026-12-28T12:01:34.458Z",
+   "at": "2026-12-28T12:03:17.110Z",
    "result": {
-    "sources": 9,
+    "sources": 4,
     "facts": false
    },
-   "seconds": 91
+   "seconds": 101
   },
   "script": {
    "status": "done",
    "error": null,
-   "started": "2026-12-29T13:57:49.462Z",
-   "at": "2026-12-29T13:57:50.753Z",
+   "started": "2026-12-28T12:03:17.110Z",
+   "at": "2026-12-29T07:52:05.613Z",
    "result": {
     "byClaude": true
    },
-   "seconds": 0
+   "seconds": 0,
+   "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-29T13:57:50.762Z"
+   "status": "done",
+   "at": "2026-12-29T07:52:34.079Z",
+   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1769 words",
+   "request": null,
+   "error": null
   },
   "approve_script": {
-   "status": "todo"
+   "status": "done",
+   "at": "2026-12-29T07:56:16.767Z",
+   "note": "approved online: automatic approval",
+   "error": null
   },
   "voice": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T08:35:41.749Z",
+   "at": "2026-12-29T08:35:43.523Z",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)",
+   "result": {
+    "credits": 0,
+    "minutes": 12.3
+   },
+   "seconds": 2
   },
   "photos": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T08:37:16.072Z",
+   "at": "2026-12-29T09:02:52.323Z",
+   "result": {
+    "photos": 140,
+    "searched": 42
+   },
+   "seconds": 1535
   },
   "renders": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T09:08:18.611Z",
+   "at": "2026-12-29T09:23:55.915Z",
+   "note": "run on the PC (no Kaggle login in the cloud)",
+   "result": {
+    "ai": 23,
+    "real": 153,
+    "sheets": 9,
+    "skipped": null,
+    "clips": 13
+   },
+   "seconds": 937
   },
   "plan": {
-   "status": "todo"
+   "status": "done",
+   "at": "2026-12-29T13:31:41.994Z",
+   "note": "Claude: 91 shots · 12.2 min · real 70% · AI 29% · graphics 0% · stock 1% · 18 mood shots (real ≥ 33% required) · 18 warnings",
+   "request": null,
+   "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T15:00:01.152Z",
+   "at": "2026-12-29T15:44:46.375Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--kelimutu-s-three-coloured-lakes/draft-preview.mp4",
+    "realPct": 70,
+    "aiPct": 29,
+    "warnings": 18,
+    "summary": "91 shots · 12.2 min · real 70% · AI 29% · graphics 0% · stock 1% · 18 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 2684,
+   "note": ""
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-29T15:44:46.376Z",
+   "note": "",
+   "error": null
   },
   "delivery": {
    "status": "todo"
@@ -58,6 +113,82 @@
    "status": "todo"
   }
  },
- "log": [],
- "updated": "2026-12-29T13:57:50.762Z"
+ "log": [
+  {
+   "at": "2026-12-29T07:50:04.739Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-29T07:50:04.740Z",
+   "stage": "factcheck",
+   "note": "Claude: 1791 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-29T07:50:31.732Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-29T07:50:31.733Z",
+   "stage": "factcheck",
+   "note": "Claude: 1785 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-29T07:52:05.613Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-29T07:52:05.614Z",
+   "stage": "factcheck",
+   "note": "Claude: 1769 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-29T07:52:34.079Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1769 words"
+  },
+  {
+   "at": "2026-12-29T07:56:16.767Z",
+   "stage": "approve_script",
+   "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-29T08:35:41.675Z",
+   "stage": "voice",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)"
+  },
+  {
+   "at": "2026-12-29T09:08:18.504Z",
+   "stage": "renders",
+   "note": "run on the PC (no Kaggle login in the cloud)"
+  },
+  {
+   "at": "2026-12-29T11:38:36.280Z",
+   "stage": "plan",
+   "note": "Claude: 90 shots · 12.3 min · real 78% · AI 5% · graphics 0% · stock 17% · 5 video clips (real ≥ 33% required) · 32 warnings"
+  },
+  {
+   "at": "2026-12-29T11:38:44.516Z",
+   "stage": "plan",
+   "note": "Claude: 90 shots · 12.3 min · real 72% · AI 5% · graphics 0% · stock 23% · 11 video clips (real ≥ 33% required) · 31 warnings"
+  },
+  {
+   "at": "2026-12-29T11:38:47.889Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 90 shots · 12.3 min · real 72% · AI 5% · graphics 0% · stock 23% · 11 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-29T13:31:08.489Z",
+   "stage": "plan",
+   "note": "Claude: 91 shots · 12.2 min · real 70% · AI 29% · graphics 0% · stock 1% · 18 mood shots (real ≥ 33% required) · 18 warnings"
+  },
+  {
+   "at": "2026-12-29T13:31:41.994Z",
+   "stage": "plan",
+   "note": "Claude: 91 shots · 12.2 min · real 70% · AI 29% · graphics 0% · stock 1% · 18 mood shots (real ≥ 33% required) · 18 warnings"
+  }
+ ],
+ "updated": "2026-12-29T15:44:46.376Z"
 }
