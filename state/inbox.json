@@ -846,5 +846,15 @@
   "url": "",
   "at": "2026-12-29T13:22:00.187Z",
   "from": "network-hq"
+ },
+ {
+  "id": "8d33b58a-06d1-4834-a687-6c2bd89c1217",
+  "type": "reject",
+  "slug": "bumi-aneh--kelimutu-s-three-coloured-lakes",
+  "gate": "approve_draft",
+  "note": "Wrong pictures: Moraine Lake Canada, snowy forest, stone cottage, Tenerife coast, Hindu and Telugu rituals, alpine ridge. Use only Kelimutu, Flores, Indonesian and the AI pictures.",
+  "url": "",
+  "at": "2026-12-29T13:22:04.647Z",
+  "from": "network-hq"
  }
 ]
