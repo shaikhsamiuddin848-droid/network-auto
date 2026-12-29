@@ -865,5 +865,15 @@
   "topic": "Why Point Roberts is American but you drive through Canada",
   "at": "2026-12-29T13:45:43.536Z",
   "from": "network-hq"
+ },
+ {
+  "id": "79cd08d3-d9d2-43d2-a75b-3f496685bf96",
+  "type": "approve",
+  "slug": "planeta-extrano--uyuni-s-train-cemetery",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-29T13:50:43.728Z",
+  "from": "network-hq"
  }
 ]
