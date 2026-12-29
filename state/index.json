@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:41:02.499Z",
+ "updated": "2026-12-29T08:48:42.186Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1038,7 +1038,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "running",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -1048,13 +1048,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T08:29:15.731Z",
-   "stage": "voice",
-   "stageStatus": "running",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
    "error": null,
    "title": "A Slow Journey From Earth to the Edge of the Universe",
-   "updated": "2026-12-29T08:29:15.731Z",
+   "updated": "2026-12-29T08:45:11.278Z",
    "preview": null,
    "final": null
   },
