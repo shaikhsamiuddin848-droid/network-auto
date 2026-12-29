@@ -25,10 +25,37 @@
  },
  {
   "id": "S4",
-  "kind": "wikipedia",
-  "lang": "en",
-  "title": "Ende Regency",
-  "url": "https://en.wikipedia.org/wiki/Ende_Regency",
-  "file": "wiki-en-4.txt"
+  "kind": "web",
+  "title": "Kelimutu Crater Lakes: Color Changes and Volcanic Geology",
+  "url": "https://geologyscience.com/gallery/geological-wonders/kelimutu-crater-lakes-changing-colors-geology/",
+  "file": "more-15.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Mount Kelimutu's Colour-Changing Lakes: Indonesia's Strangest Natural ...",
+  "url": "https://www.outlooktraveller.com/experiences/places-of-interest/this-indonesian-volcano-has-3-lakes-that-change-coloursand-nobody-can-fully-explain-why",
+  "file": "more-16.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "The geochemistry of the Keli Mutu crater lakes, Flores, Indonesia",
+  "url": "https://www.jstage.jst.go.jp/article/geochemj1966/28/3/28_3_243/_pdf/-char/en",
+  "file": "more-17.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "The geochemistry of the Keli Mutu crater lakes, Flores, Indonesia",
+  "url": "https://geochemical-journal.jp/papers/view/851",
+  "file": "more-18.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Why the Kelimutu Lakes Change Colour: Science & Legend",
+  "url": "https://floresoverland.com/kelimutu-lakes-why-colours-change/",
+  "file": "more-19.md"
  }
 ]
