@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Catatumbo lightning",
+  "url": "https://en.wikipedia.org/wiki/Catatumbo_lightning",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "es",
+  "title": "Relámpago del Catatumbo",
+  "url": "https://es.wikipedia.org/wiki/Rel%C3%A1mpago_del_Catatumbo",
+  "file": "wiki-es-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Catatumbo River",
+  "url": "https://en.wikipedia.org/wiki/Catatumbo_River",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Lake Maracaibo",
+  "url": "https://en.wikipedia.org/wiki/Lake_Maracaibo",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "IRI – International Research Institute for Climate and Society",
+  "url": "http://iri.columbia.edu/news/worlds-first-seasonal-lightning-forecast/",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Drought extinguishes Venezuela's lightning phenomenon",
+  "url": "https://www.theguardian.com/world/2010/mar/05/venezuela-lightning-el-nino",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Where bolts strike 10 hours a night",
+  "url": "https://www.bbc.com/travel/article/20140912-in-venezuela-natures-most-electrifying-lightning-show",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Catatumbo Lightning - Venezuela",
+  "url": "http://www.stormchaser.ca/Lightning/Catatumbo/Catatumbo.html",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Catatumbo, the everlasting storm",
+  "url": "http://www.fogonazos.es/2007/06/catatumbo-everlasting-storm.html",
+  "file": "web-9.md"
+ }
+]

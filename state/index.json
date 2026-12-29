@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:36:44.745Z",
+ "updated": "2026-12-29T21:47:20.124Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3695,6 +3695,39 @@
    "error": null,
    "title": "Pulau Komodo: Tangga Ketakutan dari Mitos hingga Pengusiran",
    "updated": "2026-12-29T21:23:14.743Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "planeta-extrano--catatumbo-lightning",
+   "channel": "planeta-extrano",
+   "topic": "Catatumbo lightning",
+   "status": "active",
+   "added": "2026-12-29",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-29T21:47:14.901Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-29T21:47:14.901Z",
    "preview": null,
    "final": null
   }
