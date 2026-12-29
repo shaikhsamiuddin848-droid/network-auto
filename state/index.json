@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:24:15.542Z",
+ "updated": "2026-12-29T08:26:24.536Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1037,8 +1037,8 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
-    "voice": "todo",
+    "approve_script": "done",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -1048,13 +1048,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-22T22:27:37.003Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
-   "error": null,
+   "since": "2026-12-29T08:26:19.909Z",
+   "stage": "voice",
+   "stageStatus": "failed",
+   "who": "auto",
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "A Slow Journey From Earth to the Edge of the Universe",
-   "updated": "2026-12-22T22:27:37.003Z",
+   "updated": "2026-12-29T08:26:19.909Z",
    "preview": null,
    "final": null
   },
