@@ -1,5 +1,5 @@
 You are the picture editor for the faceless YouTube channel SOBREVIVENTES (Brazilian Portuguese, engine E2 Survival-Recon). Video: "36 dias na Amazônia: o piloto que andou para o leste".
-I am attaching 10 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+I am attaching 12 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
 FORMAT "RADIO DIARY": recreated radio-log entries + map pings; warm-tropical palette
 SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Brazilian Portuguese): card (DIÁRIO DE RÁDIO), counter (DIA).
 
@@ -228,6 +228,29 @@ a40 | AI STILL | rain-on-runway | an airport runway in heavy tropical rain, a wa
 a41 | AI STILL | nut-tree-giant | a giant Brazil nut tree rising above the forest canopy at golden hour | scene 18
 a42 | AI STILL | brown-river-clear-river | a brown muddy river meeting a clear dark river in the rainforest, aerial view | scene 18
 a43 | AI STILL | shelter-overgrown | an abandoned palm shelter being covered by new green leaves, soft morning light | scene 19
+v18 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Chestnuts on the forest floor video | Ripe chestnuts and spiny husks lie among fallen leaves on a forest floor. chestnut, chestnut burr, spiny husk, forest fl | scene 16
+v19 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Electric Chainsaw Beside Logs Video | Electric chainsaw beside freshly cut logs in a woodland setting. chainsaw, electric chainsaw, chain saw, wood, log, bran | scene 15
+v20 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Ostrich rising beside eggs Video | An ostrich rises beside its eggs in an outdoor enclosure. ostrich, bird, egg, ostrich egg, nest, incubation, flightless  | scene 14
+v22 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Retro movie projector animation Video | Retro animation of a movie projector casting a beam of light. movie projector, animation, film reel, retro, nostalgia, t | scene 3
+v21 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Misty mountain conifer forest Video | A misty forest on mountain slopes, wrapped in drifting clouds. forest, mist, fog, trees, clouds, nature, wilderness, ser | scene 1
+v24 | VIDEO CLIP 6s, STOCK | VIDEO CLIP: Forest fire and helicopter response Video | A helicopter flies above a forest fire as thick smoke fills the sky. wildfire, forest-fire, helicopter, smoke, firefight | scene 6
+v23 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Tuning a vintage FM radio Video | A hand tunes a vintage FM radio with a green frequency display and stereo amplifier. FM radio, stereo receiver, tuning k | scene 4
+v25 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Person searching in darkness with a flashlight Video | A hooded person searches the darkness with a handheld flashlight. flashlight, person, hood, search, exploration, darknes | scene 7
+v26 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Full moon through tree branches Video | A bright full moon glows through clouds and bare tree branches in a dark night sky. full-moon, night, spooky, woods, for | scene 8
+v28 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Playful macaques climbing among trees Video | Macaques play and climb among massive tree trunks and branches. monkey, macaque, primate, mammal, wildlife, animal, play | scene 12
+v27 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Golden ocean waves at sunset Video | Golden sunset light shimmers on gently rolling ocean waves in slow motion. ocean, sea, wave, water, sunset, reflection,  | scene 9
+v29 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Fly agaric in the forest Video | A red fly agaric with white spots grows among grass on the forest floor. fly agaric, mushroom, fungus, toadstool, amanit | scene 13
+v30 | VIDEO CLIP 9.67s, STOCK | VIDEO CLIP: Ants at the nest entrance Video | Ants crawl around the entrance to their nest in a close-up nature video. ant, insect, ant nest, nest entrance, soil, gro | scene 14
+v32 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Park stroll and relaxation Video | People relax and stroll along a tree-lined park path in autumn. park, senior, elderly, happy, woman, retired, smiling, m | scene 16
+v31 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Golden wheat ears swaying in the breeze Video | Golden wheat ears sway gently in the breeze across a summer field. wheat, wheat field, nature, agriculture, field, summe | scene 15
+v35 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Analog watch with chronograph Video | Close-up of an analog watch with moving hands and a chronograph dial. watch, wristwatch, time, clock, analog, watch-dial | scene 4
+v34 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Amazon river and rainforest aerial view Video | Aerial view of a river and tropical rainforest in the Brazilian Amazon. drone, aerial-view, Amazon, Amapá, Brazil, river | scene 3
+v33 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunlit forest canopy Video | Sunlight filters through the green canopy of tall trees in a peaceful forest. forest, canopy, foliage, nature, hike, wal | scene 1
+v36 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Opening a turquoise backpack Video | Close-up of a turquoise backpack being unzipped by hand against a white background. backpack, zipper, unzippering, hand, | scene 5
+v38 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Rain falling on evergreen branches in a forest Video | Rain falls on lush evergreen branches with a forest in the background. tree, rain, heavy-rain, nature, forest, woods, ra | scene 8
+v37 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Forest stream and cascade video | A clear forest stream flows over rocks through a lush green ravine. river, stream, waterfall, trees, forest, mountain, l | scene 7
+v39 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial waterfall in tropical forest Video | Aerial view of a powerful waterfall plunging into a rocky pool in lush tropical forest. waterfall, water, river, nature, | scene 9
+v40 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Campfire at night Video | A campfire burns outdoors at night, its flames flickering over glowing firewood. campfire, night, flame, fire, camp, bur | scene 10
 
 ========== NARRATION (start time in seconds | sentence) ==========
 SCENE 01 (length 52.2s)
