@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:04:52.670Z",
+ "updated": "2026-12-29T14:22:32.286Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3414,7 +3414,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3424,13 +3424,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T13:51:17.303Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "El cementerio de trenes de Uyuni: gigantes de acero olvidados",
-   "updated": "2026-12-29T13:51:17.303Z",
+   "updated": "2026-12-29T14:21:47.314Z",
    "preview": null,
    "final": null
   },
