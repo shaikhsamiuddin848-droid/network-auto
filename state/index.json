@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:22:32.286Z",
+ "updated": "2026-12-29T14:34:57.584Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -2096,21 +2096,21 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
-    "plan": "todo",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T12:18:51.608Z",
-   "stage": "renders",
-   "stageStatus": "failed",
-   "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "since": "2026-12-29T14:27:06.099Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
    "title": "Bohemian Rhapsody: The Hit Everyone Said Was Too Long",
-   "updated": "2026-12-29T12:18:51.608Z",
+   "updated": "2026-12-29T14:27:06.099Z",
    "preview": null,
    "final": null
   },

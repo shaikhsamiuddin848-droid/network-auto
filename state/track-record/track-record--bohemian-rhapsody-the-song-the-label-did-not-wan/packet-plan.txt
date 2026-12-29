@@ -1,0 +1,350 @@
+You are the picture editor for the faceless YouTube channel TRACK RECORD (English, engine E3 Cartoon). Video: "Bohemian Rhapsody: The Hit Everyone Said Was Too Long".
+I am attaching 8 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "VINYL": a record spins; each groove = a chapter; chart-position line drawn live
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): counter (CHART POSITION), timeline (CHART RUN).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 10% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 4–6 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- This is a CARTOON channel: a clip is a short real-life break, at most one per scene and never two in a row; the drawings stay the look of the video.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: oldetimey, twisted, outfoxingthefox, valsegymnopedie.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Library of Congress, Washington, D.C. - c. 1902.jpg | Library of Congress, Thomas Jefferson Building, Washington, D.C. | circa 1902 | scene 13
+c002 | real | Rhodes electric piano (53719506642).jpg | A tour of Rockfield Studios near Monmouth, Wales. So many great records have been recorded at Rockfield that it is diffi | 2024-05-14 | scene 2
+c003 | real | London parade 9 July 1974 - Princess Ann.jpg | Father mother older sister and I in London, flying in via JFK airport in New York. In a tube station we saw a notice on  | 1974-07-09 | scene 2
+c004 | real | My piano in the early 1960s, Eugene, Oregon.jpg | Photo taken in about 1963 in Eugene, Oregon (USA). I bought the piano in about 1959. A few years before that, one of my  | circa 1963 | scene 2
+c005 | real | Ridge Farm Studio in 2015.jpg | Ridge Farm Studio | 2015-07-03 | scene 3
+c006 | real | Studer A800 MK III professional 24-track audio tape recorder, at Bullet Sound St | A lovely vintage Studer open reel machine | 2007-11-01 | scene 4
+c007 | real | Studer J37 4-track tape recorder (1964-1972), Abbey Road Studios.jpg | Studer J37 4-track tape recorder (1964–1972) Studer J37 4-track tape recorder (1964-1962) As EMI had not yet made its ow | 2009-11-25 | scene 4
+c008 | real | Red Special noBG.jpg | Zwei "Red Special" (Gitarrenmodell von Brian May / Queen): Links eine BMG Brian May Super Red Special, rechts eine Einze | 2026-09-08 | scene 4
+c009 | real | Teddington Riverside, Kenny Everett, Comic Heritage plaque.jpg | Teddington Riverside, Kenny Everett, Comic Heritage plaque | 2022-01-03 | scene 7
+c010 | real | Abbey HQ.jpg | London office of Abbey bank (part of the Spanish Santander group) in the foreground on the Euston road - in background y | 2007-08-06 | scene 7
+c011 | real | WWOZ radio studios in Jackson Brewery, 14 May 2025 - 16.jpg | WWOZ radio studios and offices in the Jackson Brewery complex, New Orleans, 14 May 2025. Old Schwegmann's brown paper gr | 2025-05-14 | scene 7
+c012 | real | Euston Tower 2004.jpg | Euston Tower in London. The reflection of the en:BT Tower can be seen at the base of the tower.. Image stitched from 4 p | 2004-09-08 | scene 8
+c013 | real | Queen A Night At The Opera (1975 Elektra publicity photo 02).jpg | Musical group Queen, in a 1975 promotional photo for their album A Night At The Opera. Photo was published by their Amer | 1975 | scene 8
+c014 | real | Top of the Pops LP.jpg | The iconic television series ‘Top of the Pops’ ran from 1964 until 2006. This album is a compilation of songs, and was r | 2012-02-17 | scene 9
+c015 | real | Piper mosaic, BBC Television Centre, London.jpg | Mosaic by John Piper, BBC Television Centre, London, UK | 5/12/2024 | scene 9
+c016 | real | Freddie Mercury statue in Montreux-Sept2023-2.jpg | Statue de Freddie Mercury à Montreux, couverte de fleurs et de messages (anniversaire de sa naissance 5 septembre 1946). | 2023-09-17 | scene 11
+c017 | real | Mike Myers 2017 (37220071326) (cropped).jpg | Television and movie personality Mike Myers speaks about his family’s military heritage during the 2017 Invictus Games o | 2017-09-23 | scene 11
+c018 | real | AMC Pacer Mexico 2018 (2).jpg | 1979 AMC Pacer in Mexico City | 2018-10-25 | scene 12
+c019 | real | Rodz & Bodz Movie Car Museum auction, Wayne's World Mirthmobile 1974 AMC Pacer X | "This is one of 3 versions of this car made for the film and it's sequel. Comes complete with the licorice dispenser, a  | 2025-08-22 | scene 12
+c020 | real | Queen + Adam Lambert Concert in Lodz.png | Queen + Adam Lambert concert in 2017 in Polish city Lodz | 2017-11-06 | scene 13
+c021 | real | Amanada with Coldplay piano in Studio 1 (53720843405).jpg | A tour of Rockfield Studios near Monmouth, Wales. So many great records have been recorded at Rockfield that it is diffi | 2024-05-14 | scene 2
+c022 | real | London parade 9 July 1974.jpg | Father mother older sister and I in London, flying in via JFK airport in New York. In a tube station we saw a notice on  | 1974-07-09 | scene 2
+c023 | real | Studer A827 analog 2inch 24-track (also 16-track headstack available) clip1.jpg | Studer A827 analog 2" 24-track (one optional 16-track headstack) they can still record in analogue, which sounds waaaay  | Taken on 2 | scene 4
+c024 | real | Seargent Peppers-Arrangement with Studer J37 4-track-Tape Machine in the Beatles | Sergeant Peppers arrangement with Studer J37 4-track tape machine in the Beatles Museum in Halle (Saale) (October 2021) | 2021-10-16 | scene 4
+c025 | real | Kenny Everett 91 Lexham Gardens blue plaque.jpg | Kenny Everett 91 Lexham Gardens blue plaque | 2015-01-19 | scene 7
+c026 | real | Euston Tower, London, June 2023.jpg | Euston Tower from Euston Road, London Borough of Camden in June 2023 | Taken on 1 | scene 8
+c027 | real | Elstree Studios 100.jpg | Elstree Studios 100 | 2025-09-28 | scene 9
+c028 | real | Partial Freddie Mercury Statue in Montreux.jpg | Freddie Mercury Statue close to his museum in Montreux, Switzerland | 2019-04-15 | scene 11
+c029 | real | AMC Pacer Mexico 2018 (1).jpg | 1979 AMC Pacer in Mexico City | 2018-10-25 | scene 12
+c030 | real | CassetteSingle1.jpg |  | scene 12
+c031 | real | Adam Lambert sur la mascotte de Queen.jpg | Adam Lambert sur la mascotte de Queen, le 17 juillet 2017 à Montréal. | 2017-07-17 | scene 13
+c032 | real | July 4th fireworks, Washington, D.C. (LOC).jpg | July 4th fireworks, Washington, D.C. 2008 July 4. 1 photograph : digital, TIFF file, color. Washington, D.C., is a spect | 2008-07-04 | scene 13
+c033 | real | Bohemian Rhapsody Track Sheet (replica) (edit) 1975.jpg | 1975年。クイーン50周年展覧会より。多くのトラックがボーカルとコーラスに使われたことがわかる。 | 2021-11-17 | scene 1
+c034 | real | Amanda Ward with Studio 2 piano used by Oasis (53720843395).jpg | A tour of Rockfield Studios near Monmouth, Wales. So many great records have been recorded at Rockfield that it is diffi | 2024-05-14 | scene 2
+c035 | real | London parade 9 July 1974 - Princess Margaret.jpg | Father mother older sister and I in London, flying in via JFK airport in New York. In a tube station we saw a notice on  | 1974-07-09 | scene 2
+c036 | real | Bito Primary School - Yamaha upright piano, opened (circa 1960) - George W. Elli | 沖縄市立美東小学校 From the George W. Ellis Collection (COLL/4729) at the Archives Branch, Marine Corps History DivisionOFFICIAL  | circa 1960 | scene 2
+c037 | real | Seargent Peppers-Arrangement with Studer J37 4-track-Tape Machine in the Beatles | Sergeant Peppers arrangement with Studer J37 4-track tape machine in the Beatles Museum in Halle (Saale) (October 2021) | 2021-10-16 | scene 4
+c038 | real | Back in black by acdc US 7-inch single side-A.tif | "Back in Black" (matrix/runout #ST-A-38821 MO) by AC/DC. One of side-A labels of the US 7-inch vinyl single release (cat | 1980 | scene 5
+c039 | real | Kenny Everett plaque.jpg | Comic Heritage blue plaque in Teddington | 2026-09-20 | scene 7
+c040 | real | CHYR AM Studio mid 1970s.JPG | Talbot St. Studio | circa 1975 | scene 7
+c041 | real | BT Tower from Euston Road, London - 4080886525.jpg | Walking down the Euston Road in London, I kept seeing the BT Tower. The sun was behind it so they mostly came out dark.  | 2009-10-18 | scene 8
+c042 | real | The Stooges (1969 Publicity Photo).jpg | Publicity photo of The Stooges distributed in 1969 by Elektra Records | 1969 | scene 8
+c043 | real | BBC Elstree Centre, Borehamwood (33045615514).jpg | BBC Elstree Centre, Borehamwood, Hertfordshire, 25 March 2016. | 2016-03-25 | scene 9
+c044 | real | BBC TV Centre.jpg | BBC TV Centre | 2009-05-12 | scene 9
+c045 | real | Opeth live at Hammersmith Odeon 181122 - 52510643348.jpg | Swedish Prog-Metal monsters Opeth played a sold-out 5000 capacity Hammersmith Odeon (aka Apollo) with a set voted for by | 2022-11-19 | scene 10
+c046 | real | AMC Pacer Mexico 2018 (3).jpg | 1979 AMC Pacer in Mexico City | 2018-10-25 | scene 12
+c047 | real | Marantz SD-60 cassette deck layout.jpg | Marantz SD-60 cassette deck - layout. The boards are still single-sided with plenty of jumper wires, but the flat ribbon | 2021-12-26 | scene 12
+c048 | real | Brian May Queen Adam Lambert 6 June 2022.jpg | Brian May during Queen + Adam Lambert concert in London O2 on 6 June 2022 | 2022-06-06 | scene 13
+c049 | real | Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947 ( | Gottlieb, William P., 1917-, photographer. [Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 19 | 1947 | scene 13
+c050 | real | Studio 2 Piano Rockfield - used by Chris Martin to write "Yellow" (53720747909). | A tour of Rockfield Studios near Monmouth, Wales. So many great records have been recorded at Rockfield that it is diffi | 2024-05-14 | scene 2
+c051 | real | London parade 9 July 1974 - Raja of Malaysia.jpg | Father mother older sister and I in London, flying in via JFK airport in New York. In a tube station we saw a notice on  | 1974-07-09 | scene 2
+c052 | real | Lois, daughter of B. H. Barksdale, section foreman in the mines, playing the pia |  | 17 August  | scene 2
+c053 | real | Studer 827 analog 2inch 24-track (also 16-track headstack available).jpeg | Studer 827 analog 2" 24-track (one optional 16-track headstack) they can still record in analogue, which sounds waaaay b | 2013-07-27 | scene 4
+c054 | real | Jeff Beck's Fender Esquire, B.B. King's Gibson Lucille, Bo Diddley's Hut & Twang | Beck BB Bo [bottom left] Fender Esquire JEFF BECK[1] MANY CONSIDE JEFF BECK AS INNOVATIVE AS JIMMY PAGE, AS TASTEFIL AS  | 2022-03-27 | scene 4
+c055 | real | Kenny Everett - 91 Lexham Gardens London W8 6JN.jpg | Kenny Everett 25 December 1944 to 4 April 1995 Revolutionary broadcaster and entertainer Lived here from 1981 to 1995 | 2015-07-20 | scene 7
+c056 | real | BT Tower from Euston Road, London - 4081640164.jpg | Walking down the Euston Road in London, I kept seeing the BT Tower. The sun was behind it so they mostly came out dark.  | 2009-10-18 | scene 8
+c057 | real | BBC Television Centre 2008-07-27.jpg | We decided this would look well in Coventry precinct. | 2008-07-27 | scene 9
+c058 | real | Opeth live at Hammersmith Odeon 181122 - 52510576975.jpg | Swedish Prog-Metal monsters Opeth played a sold-out 5000 capacity Hammersmith Odeon (aka Apollo) with a set voted for by | 2022-11-19 | scene 10
+c059 | real | Freddie Mercury statue in Montreux-Sept2023-1.jpg | Statue de Freddie Mercury à Montreux, couverte de fleurs et de messages (anniversaire de sa naissance 5 septembre 1946). | 2023-09-17 | scene 11
+c060 | real | 1978 AMC Pacer coupe in Khaki and British Bronze with custom wheels 4of7.jpg | 1978 AMC Pacer D/L coupe made by American Motors Corporation (AMC). This car is finished in factory two-tone Khaki and B | 2025-07-20 | scene 12
+c061 | real | Leland DeWayne Warne in the World War II draft registration.jpg | World War II draft registration card for Leland DeWayne Warne (1922–2002). | circa 1943 | scene 12
+c062 | real | Adam Lambert and Queen.jpg | Adam Lambert and Queen concert July 2014 | 2014-07-22 | scene 13
+c063 | real | Three chiefs Piegan p.39 horizontal.png | See the original image | 1900 | scene 13
+c064 | real | Groove and needle in close embrace from beginning to end.jpg | Technics SL-1200 with SME model 3009 series II improved pick-up arm and Shure V-15 type III Stereo Dynetic Phonograph Ca | 2019-04-28 | scene 1
+c065 | real | Switzerland-03050 - Music in the Air (23488167581).jpg | Sunset along the lake, a man playing great music on a old piano near the statue of Freddie Mercury. | 2015-06-23 | scene 2
+c066 | real | London parade 9 July 1974 - Waiting for the parade.jpg | Father mother older sister and I in London, flying in via JFK airport in New York. In a tube station we saw a notice on  | 1974-07-09 | scene 2
+c067 | real | 1964Eisert-ChevroletArcieroBrothersSpecial.jpg | 1964 Eisert-Chevrolet 'Arciero Brothers Special' | 2009-07-05 | scene 4
+c068 | real | Kenny Everett 25 December 1944 to 4 April 1995 Revolutionary broadcaster and ent | Blue plaque erected by The British Comedy Society on 14 September 2013 at 91 Lexham Gardens, Earl's Court, London W8 6JN | 2015-07-20 | scene 7
+c069 | real | BT Tower from Euston Road, London - 4080889903.jpg | Walking down the Euston Road in London, I kept seeing the BT Tower. The sun was behind it so they mostly came out dark.  | 2009-10-18 | scene 8
+c070 | real | Wet umbrella squeegee 2, lobby, BBC Studios, Television Centre, White City, Lond | Wet umbrella squeegee, lobby, BBC Studios, Television Centre, White City, London, UK | 2025-11-20 | scene 9
+c071 | real | Opeth live at Hammersmith Odeon 181122 - 52510580255.jpg | Swedish Prog-Metal monsters Opeth played a sold-out 5000 capacity Hammersmith Odeon (aka Apollo) with a set voted for by | 2022-11-19 | scene 10
+c072 | real | Full Freddie Mercury Statue in Montreux.jpg | Freddie Mercury Statue close to his museum in Montreux, Switzerland | 2019-04-15 | scene 11
+c073 | real | 1978 AMC Pacer coupe in Khaki and British Bronze with custom wheels 6of7.jpg | 1978 AMC Pacer D/L coupe made by American Motors Corporation (AMC). This car is finished in factory two-tone Khaki and B | 2025-07-20 | scene 12
+c074 | real | Michael Angelo Batio workshop at Wayne's World Music (2010-11-13 13.21.34 by min | The only item Michael brought with him was the Double Guitar - everything else - the amplifiers, the two guitars (two of | 2010-11-13 | scene 12
+c075 | real | Technics RS-M270x transport, top view.jpg | Pars of the Technics RS-M270X cassette deck. This 1981 model, built on the already outgoing M85 platform, was the compan | 2021-12-02 | scene 12
+c076 | real | Queen + Adam Lambert The Rhapsody Tour (49997528281).jpg | Queen + Adam Lambert The Rhapsody Tour | 2020-01-25 | scene 13
+c077 | real | Lange-MigrantMother02.jpg | Portrait shows Florence Thompson with several of her children in a photograph known as "Migrant Mother". The Library of  | 6 March 19 | scene 13
+c078 | real | Samuel Coleridge-Taylor.jpg | Samuel Coleridge-Taylor, composer | circa 1905 | scene 13
+c079 | real | Nguyen Aïn Nuä'C (Ho-Chi-Minh), délégué indochinois, Congrès communiste de Marse | Ho Chi Minh, here named Nguyen Ai Quoc (1890 - 1969), indochinese delegate to the French Communist Congress in Marseille | Taken on 2 | scene 13
+c080 | real | Vinyl record close up.jpg | A close up on a vinyl record of the Spanish artist Mari Trini. | 2014-05-11 | scene 1
+c081 | real | The Courtyard at Rockfield - used for A Farewell to Kings (53720747929).jpg | A tour of Rockfield Studios near Monmouth, Wales. So many great records have been recorded at Rockfield that it is diffi | 2024-05-14 | scene 2
+c082 | real | London parade 9 July 1974 - Horseguard.jpg | Father mother older sister and I in London, flying in via JFK airport in New York. In a tube station we saw a notice on  | 1974-07-09 | scene 2
+c083 | real | BT Tower from Euston Road, London - 4080893719.jpg | Walking down the Euston Road in London, I kept seeing the BT Tower. The sun was behind it so they mostly came out dark.  | 2009-10-18 | scene 8
+c084 | real | Tardis BBC Television Center.jpg | The TARDIS, in front of the BBC Television Center. The uploader was assured that this was the old "Original Tardis". | 2010-07-05 | scene 9
+c085 | real | Opeth live at Hammersmith Odeon 181122 - 52509623962.jpg | Swedish Prog-Metal monsters Opeth played a sold-out 5000 capacity Hammersmith Odeon (aka Apollo) with a set voted for by | 2022-11-19 | scene 10
+c086 | real | SW45-D-41-Freddie Mercury statue at Montreux.jpg | 3D view of statue of Freddie Mercury, in the promenade along the Lake Geneva, in Montreux, Switzerland. Parallel view im | 2024-12 | scene 11
+c087 | real | Mike Myers speaks during the Opening Ceremony (37021673570).jpg | Canadian-born actor Mike Myers speaks during the Opening Ceremony of the 2017 Invictus Games at the Air Canada Centre in | 2017-09-23 | scene 11
+c088 | real | 1978 AMC Pacer coupe in Khaki and British Bronze with custom wheels 2of7.jpg | 1978 AMC Pacer D/L coupe made by American Motors Corporation (AMC). This car is finished in factory two-tone Khaki and B | 2025-07-20 | scene 12
+c089 | real | Michael Angelo Batio - Double Guitar - workshop at Wayne's World Music (2010-11- | Michael Angelo Batio's Double Guitar, all tuned up and ready for the show. This is the newest guitar (first seen on the  | 2010-11-13 | scene 12
+c090 | real | Technics RS-M270x dbx NR pcb.jpg | Pars of the Technics RS-M270X cassette deck. This 1981 model, built on the already outgoing M85 platform, was the compan | 2021-12-03 | scene 12
+c091 | real | Queen + Adam Lambert The Rhapsody Tour (49997008308).jpg | Queen + Adam Lambert The Rhapsody Tour | 2020-01-25 | scene 13
+c092 | real | Man reading vinyl record (Unsplash).jpg | Crew 2016-01-10 | 2016-01-10 | scene 1
+c093 | real | Studio 2 48-track desk (53720747939).jpg | A tour of Rockfield Studios near Monmouth, Wales. So many great records have been recorded at Rockfield that it is diffi | 2024-05-14 | scene 2
+c094 | real | London parade 9 July 1974 - Bagpipers.jpg | Father mother older sister and I in London, flying in via JFK airport in New York. In a tube station we saw a notice on  | 1974-07-09 | scene 2
+c095 | real | BT Tower from Euston Road, London - 4080888141.jpg | Walking down the Euston Road in London, I kept seeing the BT Tower. The sun was behind it so they mostly came out dark.  | 2009-10-18 | scene 8
+c096 | real | Barbra Streisand 2 Allan Warren (portrait crop).jpg | Barbra Streisand | scene 9
+c097 | real | Wet umbrella squeegee 1, lobby, BBC Studios, Television Centre, White City, Lond | Wet umbrella squeegee, lobby, BBC Studios, Television Centre, White City, London, UK | 2025-11-20 | scene 9
+c098 | real | Opeth live at Hammersmith Odeon 181122 - 52509621352.jpg | Swedish Prog-Metal monsters Opeth played a sold-out 5000 capacity Hammersmith Odeon (aka Apollo) with a set voted for by | 2022-11-19 | scene 10
+c099 | real | Freddy Statue Montreux Sunset.jpg |  | scene 11
+c100 | real | Mike Myers Drive in Scarborough, July 5 2026.jpg | Mike Myers Drive in Scarborough, ON, named in honour of the actor in 2003. | 2026-07-05 | scene 11
+c101 | real | 1978 AMC Pacer coupe in Khaki and British Bronze with custom wheels 5of7.jpg | 1978 AMC Pacer D/L coupe made by American Motors Corporation (AMC). This car is finished in factory two-tone Khaki and B | 2025-07-20 | scene 12
+c102 | real | Michael Angelo Batio workshop at Wayne's World Music - The stage setup. (2010-11 | The stage setup. | 2010-11-13 | scene 12
+c103 | real | Tevion MD7815 - board 1 - Sanyo LA1828-0345.jpg | Tevion MD7815 - board 1 - Sanyo LA1828 - Single-Chip Tuner IC for Portable Radio/Cassette Recorders with Manual Tuning.  | 2026-03-26 | scene 12
+c104 | real | Queen + Adam Lambert The Rhapsody Tour (49997007038).jpg | Queen + Adam Lambert The Rhapsody Tour | 2020-01-25 | scene 13
+c105 | real | DJ Setup Vinyl Records.jpg | DJ putting on a vinyl record at a flea market in Frankfurt am Main, Germany. | 2014-06-09 | scene 1
+c106 | real | Studio 2 drum room - a favorite of Cozy Powell (53719506547).jpg | A tour of Rockfield Studios near Monmouth, Wales. So many great records have been recorded at Rockfield that it is diffi | 2024-05-14 | scene 2
+c107 | real | BT Tower from Euston Road, London - 4081653566.jpg | Walking down the Euston Road in London, I kept seeing the BT Tower. The sun was behind it so they mostly came out dark.  | 2009-10-18 | scene 8
+c108 | real | Opeth live at Hammersmith Odeon 181122 - 52510579880.jpg | Swedish Prog-Metal monsters Opeth played a sold-out 5000 capacity Hammersmith Odeon (aka Apollo) with a set voted for by | 2022-11-19 | scene 10
+c109 | real | Statue of Freddie Mercury in Montreux 2005-07-15.jpg | Freddie Mercury Statue in Montreux, Switzerland. According to [1] | 15.07.05 1 | scene 11
+c110 | real | Mike Myers Drive Street Sign, July 5 2026.jpg | A street sign for Mike Myers Drive in Scarborough, ON, named in honour of the actor in 2003. | 2026-07-05 | scene 11
+c111 | real | 1978 AMC Pacer coupe in Khaki and British Bronze with custom wheels 3of7.jpg | 1978 AMC Pacer D/L coupe made by American Motors Corporation (AMC). This car is finished in factory two-tone Khaki and B | 2025-07-20 | scene 12
+c112 | real | Michael Angelo Batio playing a guitar - 0 - workshop at Wayne's World Music (201 | 039 | 2010-11-13 | scene 12
+c113 | real | Queen + Adam Lambert The Rhapsody Tour (49997009493).jpg | Queen + Adam Lambert The Rhapsody Tour | 2020-01-25 | scene 13
+c114 | real | Toward Los Angeles, California LOC 3549663710.jpg | Toward Los Angeles, California, 1937 Mar. 1 negative : nitrate ; 2 1/4 x 2 1/4 inches or smaller. Notes: Photo shows two | 1937-03 | scene 13
+c115 | real | The "Wonderwall" at Rockfield - Gallagher sang the lead vocal perched on top of  | A tour of Rockfield Studios near Monmouth, Wales. So many great records have been recorded at Rockfield that it is diffi | 2024-05-14 | scene 2
+c116 | real | BT Tower from Euston Road, London.jpg | Walking down the Euston Road in London, I kept seeing the BT Tower. The sun was behind it so they mostly came out dark.  | 2009-10-18 | scene 8
+c117 | real | British International Studios, Boreham Wood, postcard.jpg | Postcard view of British International Pictures Studios, Borehamwood, Hertfordshire, England. Original title "BRITISH IN | circa 1936 | scene 9
+c118 | real | Opeth live at Hammersmith Odeon 181122 - 52510640448.jpg | Swedish Prog-Metal monsters Opeth played a sold-out 5000 capacity Hammersmith Odeon (aka Apollo) with a set voted for by | 2022-11-19 | scene 10
+c119 | real | Freddie Mercury Statue Montreux (retouched).jpg | Freddy Mercury Statue in Montreux, Switzerland. According to [1] | 15.07.05 1 | scene 11
+c120 | real | 1978 AMC Pacer coupe in Khaki and British Bronze with custom wheels 1of7.jpg | 1978 AMC Pacer D/L coupe made by American Motors Corporation (AMC). This car is finished in factory two-tone Khaki and B | 2025-07-20 | scene 12
+c121 | real | Michael Angelo Batio playing a guitar - -1 - workshop at Wayne's World Music (20 | 037 | 2010-11-13 | scene 12
+c122 | real | Queen + Adam Lambert The Rhapsody Tour (49997785077).jpg | Queen + Adam Lambert The Rhapsody Tour | 2020-01-25 | scene 13
+c123 | real | Hammond organ and Leslie speaker Studio 2 (53720407971).jpg | A tour of Rockfield Studios near Monmouth, Wales. So many great records have been recorded at Rockfield that it is diffi | 2024-05-14 | scene 2
+c124 | real | Island girl elton john US single.tif | "Island Girl" (#MC 4392) by Elton John. One of side-A label variants of the US vinyl single release (#MCA-40461) | 1975 | scene 6
+c125 | real | BT Tower from Euston Road, London - 4080880479.jpg | Walking down the Euston Road in London, I kept seeing the BT Tower. The sun was behind it so they mostly came out dark.  | 2009-10-18 | scene 8
+c126 | real | Elstree Studios (22148981961).jpg | Elstree Studios | 2015-10-13 | scene 9
+c127 | real | Opeth live at Hammersmith Odeon 181122 - 52510097581.jpg | Swedish Prog-Metal monsters Opeth played a sold-out 5000 capacity Hammersmith Odeon (aka Apollo) with a set voted for by | 2022-11-19 | scene 10
+c128 | real | 1978 AMC Pacer coupe in Khaki and British Bronze with custom wheels 7of7.jpg | 1978 AMC Pacer D/L coupe made by American Motors Corporation (AMC). This car is finished in factory two-tone Khaki and B | 2025-07-20 | scene 12
+c129 | real | Michael Angelo Batio playing on a double guitar - 6 - workshop at Wayne's World  | 048 | 2010-11-13 | scene 12
+c130 | real | Queen + Adam Lambert The Rhapsody Tour (49997531106).jpg | Queen + Adam Lambert The Rhapsody Tour | 2020-01-25 | scene 13
+c131 | real | Saami Family 1900.jpg | A Sami indigenous northern European family in Norway around 1900. The picture was probably taken in 1896 around the Kans | between 18 | scene 13
+c132 | real | Portland, Oregon, in 1898 - Herbert A. Hale.jpg | Portland, Oregon in 1898. Per [1] this is a view of "Downtown Portland and the West Hills", which seems accurate. The ci | 1898[3] | scene 13
+c133 | real | Me in the Coach House Studio control room (53719506612).jpg | A tour of Rockfield Studios near Monmouth, Wales. So many great records have been recorded at Rockfield that it is diffi | 2024-05-14 | scene 2
+c134 | real | Planet rock by afrika bambaataa and the soul sonic force US 7-inch vocal side (o | One of side-A (vocal side) labels—orange label—of the US 7-inch vinyl single of "Planet Rock" by Afrika Bambaataa &amp;  | 1982 | scene 5
+c135 | real | BT Tower from Euston Road, London - 4081644780.jpg | Walking down the Euston Road in London, I kept seeing the BT Tower. The sun was behind it so they mostly came out dark.  | 2009-10-18 | scene 8
+c136 | real | Liberace 1 Allan Warren.jpg | Liberace | 1968 | scene 9
+c137 | real | Opeth live at Hammersmith Odeon 181122 - 52510375254.jpg | Swedish Prog-Metal monsters Opeth played a sold-out 5000 capacity Hammersmith Odeon (aka Apollo) with a set voted for by | 2022-11-18 | scene 10
+c138 | real | Freddie Mercury statue in Montreux.JPG | Likely the best-known statue in Montreux, Switzerland: Freddie Mercury (from the rock group Queen) at the shore of Lake  | 2013-07-28 | scene 11
+c139 | real | Wayne's World AMC Pacer.jpg | Wayne's World AMC Pacer - Celebrity Car Museum, Missouri | 2014-12-13 | scene 12
+c140 | real | Michael Angelo Batio playing on a double guitar - 5 - workshop at Wayne's World  | 047 | 2010-11-13 | scene 12
+v02 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: London skyline at dusk Video | Aerial view of London's illuminated skyline at dusk, with skyscrapers and city lights. london, night, cityscape, skyline | scene 8
+v01 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Vintage reel-to-reel tape recorder Video | Vintage reel-to-reel tape recorder playing magnetic tape in close-up. reel-to-reel tape recorder, tape recorder, magneti | scene 4
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Live concert with cheering crowd Video | A live band performs onstage for a cheering crowd beneath colorful concert lights. concert, light effects, cheering, aud | scene 10
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Eiffel Tower and visitors in Paris Video | Visitors walk through the park by the Eiffel Tower in Paris under a cloudy sky. Eiffel Tower, Paris, France, landmark, t | scene 7
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial view of rural farmland Video | Aerial view of rolling farmland in Victoria beneath a cloudy sunset sky. farm, farmland, rural landscape, ridge, hill, p | scene 3
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Spinning vinyl record Video | Close-up of a vinyl record spinning on a turntable in warm light. record, vinyl, turntable, retro, spinning, music, soun | scene 1
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Upright piano mechanism Video | Close-up of hammers, strings, and dampers inside an upright piano. piano, upright piano, piano mechanism, hammer, damper | scene 2
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 53.7s)
+  0.40  Drop the needle and start a stopwatch.
+  3.46  A normal hit single in 1975 is finished in about three minutes.
+  9.01  This one is still going.
+  11.41  It has no chorus.
+  13.61  It starts as a ballad, stops dead, turns into an opera, explodes into hard rock, and fades out with a gong.
+  21.77  Total time: five minutes and fifty-five seconds.
+  26.01  Before it was released, people in the music business told the band it was too long to be played on the radio.
+  32.67  It would never be a hit.
+  34.95  Then it spent nine weeks at number one in Britain.
+  38.70  And sixteen years later, it did it again.
+  42.28  So what did the record company really say about "Bohemian Rhapsody"?
+  47.44  And how did a tape that nobody was allowed to play end up on the air fourteen times?
+SCENE 02 (chapter card: THE COWBOY SONG) (length 60s)
+  0.40  First groove.
+  2.22  The song is older than it sounds.
+  4.98  In the late 1960s, before Queen existed, Freddie Mercury was playing pieces of unfinished songs on the piano.
+  13.43  A friend from those days, Chris Smith, remembered one they just called "The Cowboy Song.
+  20.02  It already had the line about Mama and a man who had been killed.
+  24.44  Years later, producer Roy Thomas Baker went to Mercury's flat to hear something new.
+  30.56  Mercury played the opening ballad, stopped, and announced that this was where the opera section would come in.
+  37.40  Then, Baker said, they went out to eat dinner.
+  41.25  In 2023, an early handwritten draft came up for auction.
+  46.60  It was on airline stationery from British Midland.
+  50.39  And the title on it was not "Bohemian Rhapsody.
+  54.23  It said "Mongolian Rhapsody," with the first word crossed out.
+SCENE 03 (chapter card: MORE GALILEOS) (length 53.7s)
+  0.40  Second groove, and the record starts to swell.
+  4.31  The band rehearsed for weeks, then began recording on August 24, 1975, at Rockfield, a studio near Monmouth in Wales.
+  14.53  Four more studios would follow.
+  17.17  Brian May said the whole song was already in Freddie's mind before they started.
+  22.59  The rest of the band was finding out as they went.
+  26.21  The opera part was supposed to last a couple of seconds.
+  30.36  But Mercury kept walking in with another idea.
+  33.97  Baker said that every time Freddie came up with another "Galileo," he had to add another piece of tape to the reel.
+  41.38  The section got bigger, and bigger again.
+  44.91  Baker called the song basically a joke, but a successful joke.
+  49.64  He also said they never stopped laughing.
+SCENE 04 (length 57.7s)
+  0.40  Here is the problem they had created.
+  3.22  A studio tape machine in 1975 had twenty-four tracks.
+  8.43  The opera section alone needed around a hundred and eighty vocal overdubs, sung by just three people: Mercury, May, and drummer Roger Taylor, reportedly ten to twelve hours a day.
+  21.28  So the engineers mixed groups of voices down to a few tracks, wiped the rest, and started over.
+  28.20  Again and again.
+  30.14  By the end, they were working on eighth-generation tape.
+  34.23  May remembered holding it up to the light, and being able to see straight through it.
+  39.68  The music was literally wearing off.
+  42.79  The opera section took about three weeks.
+  46.07  Then the pieces of tape were cut with a blade and joined in the right order.
+  50.81  And for the first time, everybody heard all of it.
+  54.71  Five fifty-five.
+SCENE 05 (chapter card: FIVE FIFTY-FIVE) (length 53.4s)
+  0.40  Third groove.
+  2.21  This is where the record nearly gets cut, and where the story you may know from the movies bends a little.
+  8.51  In the 2018 film, an EMI executive named Ray Foster refuses to release the song, and the band storms out.
+  16.86  Ray Foster never existed.
+  19.58  The character is loosely based on a real EMI boss, Roy Featherstone, and Queen did not leave EMI until 2010.
+  27.91  But the worry was real.
+  30.11  According to Mercury's biographer Lesley-Ann Jones, EMI and the industry in general had misgivings.
+  37.22  Radio stations did not know what to do with a six-minute single.
+  42.06  The suggestion was simple: make it shorter.
+  45.61  Mercury's answer was simpler.
+  48.48  Either it goes out in its entirety, or not at all.
+SCENE 06 (length 55.1s)
+  0.40  And it was not only the label.
+  3.02  Queen's manager then, John Reid, says two or three promotion men thought it was way too long.
+  9.54  Other accounts say Reid himself suggested an edit.
+  13.35  He also remembers playing it to Elton John, who was his partner at the time.
+  18.65  Elton asked if they were crazy, and said it would never be a hit.
+  23.17  Even inside the band there was doubt.
+  26.32  Bass player John Deacon is said to have feared, in private, that releasing this song would be the biggest mistake of Queen's career.
+  34.62  So the counter on our chart line is not at a hundred, or at fifty.
+  39.50  It is at zero.
+  41.38  One of the most famous singles of the decade has a finished tape, a stubborn singer, and almost nobody who believes in the running time.
+  50.11  What it needed was someone who did not care about the rules.
+SCENE 07 (chapter card: FOURTEEN SLIPS) (length 59.5s)
+  0.40  Fourth groove.
+  2.14  Enter Kenny Everett, a disc jockey at Capital Radio in London, and a friend of Mercury's.
+  8.79  The band gave him a copy of the tape on one condition: he must not play it.
+  14.44  Baker remembered his reply.
+  16.98  I won't play it," he said, winking.
+  20.44  Everett loved it.
+  22.44  He said they would have to invent a new chart position for it.
+  26.48  Instead of number one, it would be number half.
+  30.11  Then the weekend came.
+  32.36  First he teased his listeners with little pieces.
+  36.03  Then he played the whole thing.
+  38.43  And played it again.
+  40.47  Fourteen times in two days.
+  43.24  As one version tells it, his excuse to the boss was the same every time: his finger had slipped.
+  50.09  By Monday morning, people were walking into record stores and asking for it.
+  55.41  The stores had to tell them it was not out.
+SCENE 08 (length 54.9s)
+  0.40  There was one more listener that weekend.
+  3.40  Paul Drew ran the RKO General radio stations in the United States, and he happened to be in London.
+  10.54  He heard Everett's show, got hold of a copy of the tape, and started playing it back home.
+  16.86  That put pressure on Queen's American label, Elektra.
+  20.88  Baker loved the irony.
+  23.19  Radio on both sides of the Atlantic, he said, was breaking a record that the record companies said would never get airplay.
+  31.47  To be fair to history, Everett did not do it alone.
+  35.49  His station only covered London.
+  38.44  The biographer points out that David Hamilton on BBC Radio One, who said he reached sixteen million listeners a day, gave the song a push too.
+  48.52  But the argument about length was over.
+  51.52  The single came out in full.
+SCENE 09 (chapter card: NUMBER ONE) (length 58.2s)
+  0.40  Fifth groove.
+  2.14  Now they had a hit, and a new problem.
+  5.51  A hit band was expected on the TV show Top of the Pops, pretending to play.
+  11.15  How do you pretend to be a hundred and eighty voices?
+  14.72  Besides, they were going to be on tour that day.
+  18.29  So on November 10, 1975, at Elstree Studios, where they were rehearsing, they filmed themselves instead.
+  26.92  Four faces in the dark, in a diamond.
+  30.26  It took about four hours and cost four thousand five hundred pounds.
+  35.09  The trails of repeating faces were not computer effects.
+  39.38  The crew pointed the camera at its own monitor.
+  42.84  Bands had made promo clips before, including Queen.
+  47.19  But after this one, The Guardian wrote, videos became a mandatory tool for selling music.
+  53.68  MTV was still almost six years away.
+SCENE 10 (length 54.3s)
+  0.40  Watch the line climb.
+  2.58  Number one in Britain.
+  4.84  It stays there for Christmas.
+  7.35  It stays for nine weeks.
+  9.90  Greg Lake had a Christmas song out that winter, "I Believe in Father Christmas," and got stuck behind Queen.
+  17.00  He later said he had been beaten by one of the greatest records ever made.
+  22.00  The critics were less sure.
+  24.37  Melody Maker compared it to an amateur opera society.
+  28.57  Record Mirror could not find a tune in it.
+  32.01  And yet both of them wrote that it would probably be a hit.
+  35.92  In America the line climbs more slowly.
+  39.32  It stops at number nine in 1976, after twenty-four weeks on the chart.
+  45.52  That is a very good result for a song that was never supposed to be on the radio.
+  50.80  It looks like the end of the record.
+SCENE 11 (chapter card: SECOND SPIN) (length 59.2s)
+  0.40  Sixth groove.
+  2.17  In November 1991, Freddie Mercury died.
+  6.68  He was forty-five.
+  8.82  The song was released again in Britain, and it went straight back to where it had been.
+  13.95  Number one, for five more weeks.
+  17.26  It was the first song ever to reach the top there twice in the same version, and it was the Christmas number one twice, sixteen years apart.
+  26.23  Fourteen weeks at the top in total.
+  29.19  In the United States, the single came back in January 1992, and the proceeds went to AIDS research.
+  37.06  People were listening to the same recording.
+  40.23  But it was hard not to hear it differently.
+  43.34  Mercury had never explained the words.
+  46.73  He only said it was about relationships.
+  49.90  May has said he thinks Freddie put a lot of himself into that song.
+  54.46  The rest, the band agreed, was his business.
+SCENE 12 (length 52.4s)
+  0.40  Then came the strangest push of all: a comedy.
+  4.26  In Wayne's World, a few friends drive around at night, put in a tape, and bang their heads to the heavy part.
+  11.59  The director wanted a more current song.
+  14.80  Mike Myers insisted on Queen, and has said he was ready to walk away over it.
+  20.36  By then, according to one music scholar, even classic rock stations had stopped playing it.
+  26.99  The film brought it back.
+  29.39  In 1992 the song passed its old American peak and stopped at number two, blocked by "Jump" from Kris Kross.
+  37.70  And here is the punch line.
+  40.18  In the 2018 movie, the EMI man who refuses the song is played by Mike Myers.
+  46.70  His character complains that nobody will ever bang their head to it in a car.
+SCENE 13 (chapter card: THE RUN-OUT) (length 44.2s)
+  0.40  So, did the label not want it?
+  3.43  The honest answer is that they wanted a shorter one.
+  7.09  So did almost everybody else.
+  9.96  In 2021 the song was certified diamond in the United States.
+  15.35  By 2025 it was the most-streamed song of the twentieth century, with more than two point eight billion plays on Spotify alone.
+  24.33  The piano it was written on sold for one point seven million pounds.
+  29.41  Nobody has ever asked for the three-minute version.
+  33.24  The needle reaches the last groove, there is that quiet gong, and the stopwatch says five fifty-five.
+  40.26  Exactly as long as he said it had to be.
