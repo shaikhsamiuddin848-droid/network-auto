@@ -4,7 +4,7 @@ Channel: Planeta Extraño (planeta-extrano) · engine E1 Doc-VO · 12–16 min (
 Rules: channels/planeta-extrano/rules.md
 Title: El río de los cinco colores que brota de la piedra
 Alt titles: "El secreto vegetal de Caño Cristales" · "La historia real del río más hermoso del mundo" · "Por qué este río colombiano cambia de color"
-Format: written + fact-checked by Claude from the raw sources (Network Auto), see factcheck.md
+Format: written + checked by a free AI (not Claude) from the raw sources (Network Auto), see factcheck.md
 
 ## Scene 1: El arcoíris líquido de Colombia
 **VISUAL:** real: Caño Cristales river bed, Macarenia clavigera, aerial view Colombia | AI: ancient-tableland

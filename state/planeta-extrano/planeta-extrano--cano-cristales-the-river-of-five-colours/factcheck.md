@@ -1,4 +1,6 @@
-# Script + fact check: planeta-extrano--cano-cristales-the-river-of-five-colours (Claude, 2026-12-29)
+🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude
+
+# Script + fact check: planeta-extrano--cano-cristales-the-river-of-five-colours (free AI, 2026-12-29)
 
 - S1: Ubicación en Serranía de la Macarena, Meta, Colombia; afluente del Guayabero, cuenca del Orinoco; descubierto en 1969 por ganaderos; llamado río de los cinco colores o arcoíris líquido; lecho coloreado de julio a noviembre; más de 16.000 visitantes en 2016. S1, S2, S4.
 - S2: Descubrimiento en 1969 por ganaderos; pinturas rupestres inexploradas en la zona escarpada. S1, S2.
