@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:38:06.036Z",
+ "updated": "2026-12-29T19:39:39.217Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3548,7 +3548,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3556,13 +3556,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T18:18:22.185Z",
+   "since": "2026-12-29T19:39:15.888Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Baarle: The Town Divided by a Front Door",
-   "updated": "2026-12-29T18:18:22.185Z",
+   "updated": "2026-12-29T19:39:15.888Z",
    "preview": null,
    "final": null
   },
