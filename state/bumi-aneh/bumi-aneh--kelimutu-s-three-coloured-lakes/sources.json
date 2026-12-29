@@ -25,37 +25,45 @@
  },
  {
   "id": "S4",
-  "kind": "web",
-  "title": "Kelimutu Crater Lakes: Color Changes and Volcanic Geology",
-  "url": "https://geologyscience.com/gallery/geological-wonders/kelimutu-crater-lakes-changing-colors-geology/",
-  "file": "more-15.md"
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Ende Regency",
+  "url": "https://en.wikipedia.org/wiki/Ende_Regency",
+  "file": "wiki-en-4.txt"
  },
  {
   "id": "S5",
   "kind": "web",
-  "title": "Mount Kelimutu's Colour-Changing Lakes: Indonesia's Strangest Natural ...",
-  "url": "https://www.outlooktraveller.com/experiences/places-of-interest/this-indonesian-volcano-has-3-lakes-that-change-coloursand-nobody-can-fully-explain-why",
-  "file": "more-16.md"
+  "title": "Locals help protect Kelimutu national park - Tue, January 4, 2011 - The Jakarta Post",
+  "url": "http://www.thejakartapost.com/news/2011/01/04/locals-help-protect-kelimutu-national-park.html",
+  "file": "web-5.md"
  },
  {
   "id": "S6",
   "kind": "web",
-  "title": "The geochemistry of the Keli Mutu crater lakes, Flores, Indonesia",
-  "url": "https://www.jstage.jst.go.jp/article/geochemj1966/28/3/28_3_243/_pdf/-char/en",
-  "file": "more-17.md"
+  "title": "Kelimutu lakes change color for the 6th time this year",
+  "url": "http://www.thejakartapost.com/travel/2016/11/24/kelimutu-lakes-change-color-for-the-6th-time-this-year.html",
+  "file": "web-6.md"
  },
  {
   "id": "S7",
   "kind": "web",
-  "title": "The geochemistry of the Keli Mutu crater lakes, Flores, Indonesia",
-  "url": "https://geochemical-journal.jp/papers/view/851",
-  "file": "more-18.md"
+  "title": "Kelimutu Volcano",
+  "url": "http://www.photovolcanica.com/VolcanoInfo/Kelimutu/Kelimutu.html",
+  "file": "web-7.md"
  },
  {
   "id": "S8",
   "kind": "web",
-  "title": "Why the Kelimutu Lakes Change Colour: Science & Legend",
-  "url": "https://floresoverland.com/kelimutu-lakes-why-colours-change/",
-  "file": "more-19.md"
+  "title": "Indonesia Travel 2027 - Lonely Planet | Asia",
+  "url": "https://www.lonelyplanet.com/indonesia/kelimutu/attractions/kelimutu-national-park/a/poi-sig/1308377/1318688",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "GeoHack - Kelimutu",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=Kelimutu&params=8.77_S_121.82_E_type:mountain_scale:100000",
+  "file": "web-9.md"
  }
 ]
