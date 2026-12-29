@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:17:41.781Z",
+ "updated": "2026-12-29T22:31:42.550Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3549,20 +3549,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T20:42:11.643Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Baarle: The Town Divided by a Front Door",
-   "updated": "2026-12-29T20:42:11.643Z",
+   "updated": "2026-12-29T22:12:58.015Z",
    "preview": null,
    "final": null
   },
@@ -3643,8 +3643,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3655,13 +3655,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T17:15:09.008Z",
-   "stage": "factcheck",
+   "since": "2026-12-29T22:20:03.674Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-29T17:15:09.008Z",
+   "title": "El río de los cinco colores que brota de la piedra",
+   "updated": "2026-12-29T22:20:03.674Z",
    "preview": null,
    "final": null
   },
