@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Raja Ampat Islands",
+  "url": "https://en.wikipedia.org/wiki/Raja_Ampat_Islands",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "id",
+  "title": "Kepulauan Raja Ampat",
+  "url": "https://id.wikipedia.org/wiki/Kepulauan_Raja_Ampat",
+  "file": "wiki-id-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Raja Ampat Regency",
+  "url": "https://en.wikipedia.org/wiki/Raja_Ampat_Regency",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Southwest Papua",
+  "url": "https://en.wikipedia.org/wiki/Southwest_Papua",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "British-owned cruise ship wrecks one of Indonesia’s best coral reefs",
+  "url": "https://www.theguardian.com/environment/2017/mar/10/british-owned-cruise-ship-wrecks-one-of-indonesias-best-coral-reefs",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Raja Ampat, Hasanuddin University sign MoU - Mon, March 28, 2011 - The Jakarta Post",
+  "url": "http://www.thejakartapost.com/news/2011/03/28/raja-ampat-hasanuddin-university-sign-mou.html",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Saving Raja Ampat waters with tourism",
+  "url": "http://www.thejakartapost.com/travel/2017/03/14/saving-raja-ampat-waters-with-tourism.html",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Cruise ship smashes into coral in Raja Ampat - National - The Jakarta Post",
+  "url": "http://www.thejakartapost.com/news/2017/03/13/cruise-ship-smashes-into-coral-in-raja-ampat.html",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Best Diving in Raja Ampat",
+  "url": "https://www.diveglobal.com/diving/raja-ampat/",
+  "file": "web-9.md"
+ }
+]
