@@ -97,11 +97,16 @@
    "seconds": 15870
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-29T16:29:34.949Z"
+   "status": "done",
+   "at": "2026-12-29T19:46:21.092Z",
+   "note": "approved online: automatic approval",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "failed",
+   "error": "cloud render failure: https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/52600904111",
+   "started": "2026-12-29T19:46:21.128Z",
+   "at": "2026-12-29T20:26:21.980Z"
   },
   "mix": {
    "status": "todo"
@@ -145,7 +150,12 @@
    "at": "2026-12-29T11:44:45.447Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 192 shots · 98.9 min · real 72% · AI 28% · graphics 0% · 1 video clips (real ≥ 30% required)"
+  },
+  {
+   "at": "2026-12-29T19:46:21.092Z",
+   "stage": "approve_draft",
+   "note": "approved online: automatic approval"
   }
  ],
- "updated": "2026-12-29T16:29:34.949Z"
+ "updated": "2026-12-29T20:26:21.980Z"
 }
