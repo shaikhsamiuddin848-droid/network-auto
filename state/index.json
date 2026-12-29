@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:15:12.995Z",
+ "updated": "2026-12-29T17:22:55.615Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1603,20 +1603,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-29T17:22:16.906Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "The Korean Wave Began in 1997 With a Family TV Drama",
-   "updated": "2026-12-29T16:33:12.354Z",
-   "preview": null,
+   "updated": "2026-12-29T17:22:16.906Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-hallyu-desk--how-the-korean-wave-started-1990s-china-and-japa/draft-preview.mp4",
    "final": null
   },
   {

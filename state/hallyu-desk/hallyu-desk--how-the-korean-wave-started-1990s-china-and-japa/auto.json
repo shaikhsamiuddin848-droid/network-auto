@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T16:54:59.478Z",
+   "at": "2026-12-29T17:22:16.897Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-hallyu-desk--how-the-korean-wave-started-1990s-china-and-japa/draft-preview.mp4",
+    "realPct": 32,
+    "aiPct": 24,
+    "warnings": 15,
+    "summary": "100 shots · 9.3 min · real 32% · AI 24% · graphics 8% · stock 36% · 36 video clips · 11 mood shots (real ≥ 30% required)"
+   },
+   "seconds": 1636
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-29T17:22:16.906Z"
   },
   "delivery": {
    "status": "todo"
@@ -140,5 +152,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 100 shots · 9.3 min · real 32% · AI 24% · graphics 8% · stock 36% · 36 video clips (real ≥ 30% required)"
   }
  ],
- "updated": "2026-12-29T16:33:12.354Z"
+ "updated": "2026-12-29T17:22:16.906Z"
 }
