@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T12:08:50.771Z",
+   "at": "2026-12-29T12:50:41.083Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--kelimutu-s-three-coloured-lakes/draft-preview.mp4",
+    "realPct": 72,
+    "aiPct": 5,
+    "warnings": 31,
+    "summary": "90 shots · 12.3 min · real 72% · AI 5% · graphics 0% · stock 23% · 11 video clips · 18 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 2509
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-29T12:50:41.083Z"
   },
   "delivery": {
    "status": "todo"
@@ -165,5 +177,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 90 shots · 12.3 min · real 72% · AI 5% · graphics 0% · stock 23% · 11 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-29T11:38:47.889Z"
+ "updated": "2026-12-29T12:50:41.083Z"
 }
