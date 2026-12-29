@@ -836,5 +836,15 @@
   "topic": "Baarle: the town with a border through its front doors",
   "at": "2026-12-29T12:55:43.906Z",
   "from": "network-hq"
+ },
+ {
+  "id": "dd140ac8-cf27-4065-bf92-34e39512dda5",
+  "type": "reject",
+  "slug": "planeta-extrano--the-cave-of-the-crystals-naica",
+  "gate": "approve_draft",
+  "note": "Wrong pictures: land-mine warning signs (explosive mines) are shown for a mining site; medical and lab pictures. Use only Naica, crystals, mining and the AI cave pictures.",
+  "url": "",
+  "at": "2026-12-29T13:22:00.187Z",
+  "from": "network-hq"
  }
 ]
