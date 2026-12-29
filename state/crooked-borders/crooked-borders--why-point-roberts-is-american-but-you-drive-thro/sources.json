@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Drive-through",
+  "url": "https://en.wikipedia.org/wiki/Drive-through",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Charlie Kirk",
+  "url": "https://en.wikipedia.org/wiki/Charlie_Kirk",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Drive-Away Dolls",
+  "url": "https://en.wikipedia.org/wiki/Drive-Away_Dolls",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Coronavirus in South Korea: How 'trace, test and treat' may be saving lives",
+  "url": "https://www.bbc.com/news/world-asia-51836898",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Horse in McDonald's: Rider fined after 'drive-thru' refusal - BBC News",
+  "url": "https://www.bbc.co.uk/news/uk-england-manchester-23403935",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Tesco trials UK's first drive-through supermarket",
+  "url": "https://www.theguardian.com/business/2010/aug/22/tesco-drive-through-supermarket",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "McDonald's turns away horse carriage at drive-through",
+  "url": "https://www.bbc.com/news/uk-england-derbyshire-13548984",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Coronavirus: Drive-through testing centre launched in Wales",
+  "url": "https://www.bbc.com/news/uk-wales-51766298",
+  "file": "web-8.md"
+ }
+]
