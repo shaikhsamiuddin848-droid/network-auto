@@ -45,7 +45,7 @@ export function profileFor(r, voice) {
   const words = e.id === "E7" ? [Math.round(range[0] * wpm * 0.9), Math.round(range[1] * wpm)] : [Math.round(range[0] * wpm * 0.92), Math.round(range[1] * wpm * 1.02)];
   const trend = /TREND/i.test(r.type);
   return {
-    id: r.id, displayName: r.channel, generatedBy: GEN, generated: new Date().toISOString().slice(0, 10),
+    id: r.id, displayName: { "planeta-extrano": "Planeta Extraño" }[r.id] || r.channel, generatedBy: GEN, generated: new Date().toISOString().slice(0, 10),
     handle: "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
     portfolioNo: +r.no, wave: r.wave, engine: r.engine, lang: r.language, language: `${W.name} — ${W.rules}`, audience: AUDIENCE[r.id] || W.audience,
     niche: r.niche, angle: r.angle, type: r.type, style: e.id === "E3" ? "cartoon" : "footage",

@@ -243,6 +243,8 @@ async function applyPlan(slug, ans) {
   const b = buildScenes(slug);
   if (b.realPct < S.realMin) throw new Error(`plan saved, but real material is only ${b.realPct}% (rule: ≥ ${S.realMin}%). Swap some AI stills for real photos.`);
   setStage(slug, "plan", { status: "done", note: `Claude: ${b.summary}${b.warn.length ? " · " + b.warn.length + " warnings" : ""}`, request: null, error: null });
+  // a new plan = a new draft: after a draft was sent back, the old one must never count as done (it would be approved again)
+  for (const x of ["draft", "approve_draft", "delivery", "mix", "finish"]) if (loadState(slug).stages[x] && loadState(slug).stages[x].status !== "todo") setStage(slug, x, { status: "todo", note: "", error: null });
   return { summary: b.summary, warn: b.warn, clipsAdded: moved };
 }
 

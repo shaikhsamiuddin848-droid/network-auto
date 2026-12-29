@@ -1,6 +1,6 @@
 {
   "id": "planeta-extrano",
-  "displayName": "Planeta Extrano",
+  "displayName": "Planeta Extraño",
   "generatedBy": "projects/network-auto/gen-channels.mjs",
   "generated": "2026-12-22",
   "handle": "@PlanetaExtranoDocs",
@@ -14,7 +14,7 @@
   "angle": "Strange places + mysteries (LatAm first)",
   "type": "evergreen",
   "style": "footage",
-  "description": "Planeta Extrano: Strange places + mysteries (LatAm first). Faceless, voiceover only (no AI avatar or presenter). Format \"EXPEDITION\": GPS title cards; route line; 'expedition day' chapters.",
+  "description": "Planeta Extraño: Strange places + mysteries (LatAm first). Faceless, voiceover only (no AI avatar or presenter). Format \"EXPEDITION\": GPS title cards; route line; 'expedition day' chapters.",
   "minMinutes": 12,
   "targetMinutes": [
     12,
@@ -108,7 +108,7 @@
     "hashtags": [
       "#PlanetaExtrano"
     ],
-    "footer": "Planeta Extrano: Strange places + mysteries (LatAm first).",
+    "footer": "Planeta Extraño: Strange places + mysteries (LatAm first).",
     "chapters": true,
     "sources": true,
     "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
@@ -127,7 +127,7 @@
       "text": "Outfit",
       "data": "Geist Mono"
     },
-    "mark": "Planeta Extrano",
+    "mark": "Planeta Extraño",
     "kit": "graphics/assets/network/nw.js (themed by this profile)"
   }
 }

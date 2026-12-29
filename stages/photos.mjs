@@ -14,12 +14,19 @@ const STOP = new Set("the and for with from into over under about after before a
 const strip = (h) => String(h || "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 const keyWords = (s) => String(s).toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 3 && !STOP.has(w));
 
+// the names in a topic ("Kelimutu's three-coloured lakes" → Kelimutu): searched first and alone, because longer searches miss most photos of the real place
+const COMMON = new Set("hotel crystals salar kawah lago isla cueva danau gunung mexico india america europe the cave town city lake lakes river island islands mountain sea desert forest crater train with that this from into over under inside what when where which while three four five first last lost great real story mystery secret secrets world your they their there have been were does after before between behind about lake's how why who and for".split(" "));
+export function namesOf(topic) {
+  const w = [...String(topic).matchAll(/[\p{L}][\p{L}'’-]*/gu)].map((m) => m[0].replace(/['’]s$/, "").replace(/['’]$/, ""));
+  return [...new Set(w.filter((x) => x.length > 3 && /^\p{Lu}/u.test(x) && !COMMON.has(x.toLowerCase())))].slice(0, 4);
+}
+
 export default async function photos(slug) {
   const t = topicOf(slug), dir = dirOf(slug), log = logTo(slug, "photos"), t0 = Date.now();
   if (engineFor(chOf(slug)).realMin === 0) { log("fiction channel: no real photos"); return { photos: 0 }; }
   const foot = path.join(dir, "footage"); mkdirSync(foot, { recursive: true });
   const outline = readJson(path.join(dir, "research/outline.json"), { scenes: [] });
-  const Q = [...(t.photoQueries || [])].map((q) => [q, 0]);
+  const names = namesOf(t.topic), Q = [...names, ...(t.photoQueries || [])].map((q) => [q, 0]);
   for (const s of outline.scenes) for (const q of s.photoQueries || []) Q.push([q, s.n]);
   if (!Q.length) Q.push([t.topic, 0]);
   const exclude = t.photoExclude?.length ? new RegExp(t.photoExclude.join("|"), "i") : null;
@@ -27,9 +34,9 @@ export default async function photos(slug) {
   const seen = new Map();
   for (const [query, scene] of Q) {
     let j = {};
-    try { j = JSON.parse(curl(`https://api.wikimedia.org/core/v1/commons/search/page?q=${encodeURIComponent(query)}&limit=30`)); } catch (e) { log("· search failed:", query); continue; }
+    try { j = JSON.parse(curl(`https://api.wikimedia.org/core/v1/commons/search/page?q=${encodeURIComponent(query)}&limit=${names.includes(query) ? 50 : 30}`)); } catch (e) { log("· search failed:", query); continue; }
     let k = 0;
-    for (const p of j.pages || []) if (/^File:.*\.(jpe?g|png|tiff?)$/i.test(p.title) && !SKIP.test(p.title) && !seen.has(p.title)) seen.set(p.title, { query, scene, rank: k++ });
+    for (const p of j.pages || []) if (/^File:.*\.(jpe?g|png|tiff?)$/i.test(p.title) && !SKIP.test(p.title) && !seen.has(p.title) && (!names.includes(query) || p.title.toLowerCase().includes(query.toLowerCase()))) seen.set(p.title, { query, scene, rank: k++ });
     log(`· "${query}" → ${k} new`);
     await sleep(500);
   }
