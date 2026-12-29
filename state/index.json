@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:23:44.756Z",
+ "updated": "2026-12-29T13:40:09.998Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1669,20 +1669,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-29T13:39:23.277Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "36 dias na Amazônia: o piloto que andou para o leste",
-   "updated": "2026-12-29T12:11:52.583Z",
-   "preview": null,
+   "updated": "2026-12-29T13:39:23.277Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-sobreviventes--antonio-sena-36-days-in-the-amazon-after-a-crash/draft-preview.mp4",
    "final": null
   },
   {
@@ -3528,9 +3528,9 @@
    "stageStatus": "waiting",
    "who": "claude",
    "error": null,
-   "title": null,
+   "title": "La Cueva de los Cristales: el misterio bajo Naica",
    "updated": "2026-12-29T13:23:38.042Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--the-cave-of-the-crystals-naica/draft-preview.mp4",
    "final": null
   },
   {
