@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:56:22.327Z",
+ "updated": "2026-12-29T07:56:22.964Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3511,8 +3511,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3523,13 +3523,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-28T14:57:56.629Z",
-   "stage": "factcheck",
+   "since": "2026-12-29T07:55:38.792Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-28T14:57:56.629Z",
+   "title": "La Cueva de los Cristales: el misterio bajo Naica",
+   "updated": "2026-12-29T07:56:15.901Z",
    "preview": null,
    "final": null
   }
