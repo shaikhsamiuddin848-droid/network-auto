@@ -97,17 +97,42 @@
    "seconds": 1636
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-29T17:22:16.906Z"
+   "status": "done",
+   "at": "2026-12-29T20:56:46.842Z",
+   "note": "approved online: automatic approval",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T20:56:46.878Z",
+   "at": "2026-12-29T21:27:02.084Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/52612367671"
+   },
+   "seconds": 1814
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/hallyu-desk--how-the-korean-wave-started-1990s-china-and-japa.mp4"
+   },
+   "at": "2026-12-29T21:27:02.083Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T21:27:02.084Z",
+   "at": "2026-12-29T21:27:13.555Z",
+   "result": {
+    "descriptionChars": 2399,
+    "chapters": 8,
+    "pinnedComments": 1,
+    "thumbs": 2
+   },
+   "seconds": 10
   }
  },
  "log": [
@@ -150,7 +175,17 @@
    "at": "2026-12-29T16:33:12.354Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 100 shots · 9.3 min · real 32% · AI 24% · graphics 8% · stock 36% · 36 video clips (real ≥ 30% required)"
+  },
+  {
+   "at": "2026-12-29T20:56:46.842Z",
+   "stage": "approve_draft",
+   "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-29T21:27:02.083Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-29T17:22:16.906Z"
+ "updated": "2026-12-29T21:27:13.555Z"
 }

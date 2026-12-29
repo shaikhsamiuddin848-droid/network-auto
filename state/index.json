@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:27:25.537Z",
+ "updated": "2026-12-29T21:28:06.197Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1590,7 +1590,7 @@
    "slug": "hallyu-desk--how-the-korean-wave-started-1990s-china-and-japa",
    "channel": "hallyu-desk",
    "topic": "How the Korean Wave started (1990s China and Japan)",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -1604,20 +1604,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-29T17:22:16.906Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "The Korean Wave Began in 1997 With a Family TV Drama",
-   "updated": "2026-12-29T17:22:16.906Z",
+   "updated": "2026-12-29T21:27:13.555Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-hallyu-desk--how-the-korean-wave-started-1990s-china-and-japa/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-hallyu-desk--how-the-korean-wave-started-1990s-china-and-japa/hallyu-desk--how-the-korean-wave-started-1990s-china-and-japa.mp4"
   },
   {
    "slug": "haqiqat-al-musalsal--antarah-ibn-shaddad-poet-and-warrior",
