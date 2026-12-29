@@ -1,0 +1,224 @@
+You are the picture editor for the faceless YouTube channel PLANETA EXTRANO (Spanish, engine E1 Doc-VO). Video: "La Cueva de los Cristales: el misterio bajo Naica".
+I am attaching 5 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "EXPEDITION": GPS title cards; route line; 'expedition day' chapters
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Spanish): card (COORDENADAS), dateline (RUTA).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Spanish):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: vulcan, partingofthewayspart1, perigrinegrandeur, lamentation.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Spanish that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Cristales cueva de Naica.JPG | Gypsum crystals of the Naica cave. Note person for scale. Author: Alexander Van Driessche | 15 April 2 | scene 1
+c002 | real | Goethite after gypsum (Cave of Swords, Naica Mine, Chihuahua, Mexico).jpg | Goethite pseudomorph after gypsum from Mexico. A mineral is a naturally-occurring, solid, inorganic, crystalline substan | 2007-03-31 | scene 3
+c003 | real | A Vision of Nocturnal Cataclysm - contortions of layers of hot ash recorded as t | This "Vision of Nocturnal Cataclysm" is a macro image of areas of rotating particles that represent the unfolding moveme | 2020-12-04 | scene 5
+c004 | real | Navy supports medical evacuation during Freedom Shield 26 (9571445).jpg | A U.S. Navy aircrewman assigned to Commander, Helicopter Sea Combat Wing Atlantic, Helicopter Mine Countermeasures Squad | Taken on 9 | scene 5
+c005 | real | Hydrothermal system.png | Conceptual diagram showing sources of water and solutes in a terrestrial hydrothermal system. The diagram depicts ground | 2022-12-16 | scene 6
+c006 | real | FZU AV CR Silicon Single Crystal C.jpg | A sample of a silicon single crystal presented during a tour of the Department of Thin Films and Nanostructures in the S | 2026-05-14 | scene 7
+c007 | real | Primary aqueous fluid inclusion in garnet from the Tabuaço skarn deposit.jpg | Fluid inclusions are relics of ancient fluids trapped within minerals during their formation. Its petrography is essenti | 2024-05-09 | scene 9
+c008 | real | Blue methylene staining of a microbial culture aggregate.jpg | Blue methylene staining of a microbial culture aggregate | 2024-02-06 | scene 10
+c009 | real | Mines warning sign.jpg |  | scene 11
+c010 | real | SMP May 2008-9a.jpg | Runners in tunnel. São Martinho do Porto, Portugal. | 2008-05-27 | scene 11
+c011 | real | Gypsum ("fishtail selenite") (22926739394).jpg | Gypsum ("fishtail selenite") (public display, Minnesota Discovery Center, Chisholm, Minnesota, USA) A mineral is a natur | 2015-06-11 | scene 12
+c012 | real | Naica bloque diagrama de la mina.jpg | Idealized block diagram with the ore fluids exsolved from the magmatic chamber at Naica mine (Mexico). The topography co | 2013-02-09 | scene 13
+c013 | real | Naica Mine, Chihuahua, Mexico (ASTER).jpg | The Naica mine in Chihuahua, Mexico, with its enormous gypsum crystals, may well be called the «Queen of the Giant Cryst | Taken on 1 | scene 1
+c014 | real | Gemini 8 Flown Large Heat Shield Transverse Segment (45207759382).jpg | Flown by Astronauts Neil Armstrong and David Scott, and part of the space collection at work. You can see the scorched u | Taken on 1 | scene 5
+c015 | real | Observing the growth of protein crystals (5453586315).jpg | Flora Meilleur observes the growth of protein crystals that will be used for structural studies at the ORNL neutron faci | 2011-02-11 | scene 7
+c016 | real | A unique Chaixmeca heating-freezing stage for fluid inclusion studies in Portuga | Fluid inclusions are relics of ancient fluids trapped within minerals during their formation. Studying these inclusions  | 2026-06-02 | scene 9
+c017 | real | Nile blue of a mixed microbial culture.jpg | Nile blue of a mixed microbial culture | 2024-02-20 | scene 10
+c018 | real | Mines warning sign ku.jpg | Warning sign: mines. | 2011-11-20 | scene 11
+c019 | real | Krummhörn, Greetsiel, Schöpfwerk Greetsiel -- 2018 -- 1139.jpg | Pumping station of Greetsiel, Krummhörn, Lower Saxony, GermanyThe fishing village of Greetsiel is located in Krummhörn o | Taken on 1 | scene 12
+c020 | real | Primary aqueous-carbonic fluid inclusion in scheelite from the Freixo de Numão d | Fluid inclusions are relics of ancient fluids trapped within minerals during their formation. Its petrography is essenti | 2024-06-11 | scene 9
+c021 | real | Sequencing batch reactor with mixed microbial culture.jpg | Sequencing batch reactor with mixed microbial culture | 2026-10-28 | scene 10
+c022 | real | Details of Antarctic Ice Shelf boreholes that have seafloor images, including th | Abstract of the study: "The seafloor beneath floating ice shelves accounts roughly a third of the Antarctic’s 5 million  | 2021-02-15 | scene 10
+c023 | real | Korean DMZ land mine warning sign (9120122).jpg | A land mine warning sign near the Demilitarized Zone which separates military forces on the Korean Peninsula, photograph | Taken on 2 | scene 11
+c024 | real | American-Marsh Pumps.jpg | 2 steam powered water pumps and an air compressor pre-1915. Made by American steam Pump co / American-Marsh Pumps. bulle | 1915-01-01 | scene 12
+c025 | real | Sequencing batch reactor with mixed microbial culture monitoring.jpg | Sequencing batch reactor with mixed microbial culture monitoring | 2026-10-28 | scene 10
+c026 | real | Rio Tinto water, pH 2,2.jpg | The acidic waters of Rio Tinto, but seem incapable of supporting life, provide shelter for some microorganisms that cons | 2009-02-27 | scene 10
+c027 | real | Great Cobar Mine, Cobar NSW - Fencing and warning sign (August 2024).jpg | Great Cobar Mine, Cobar NSW - Fencing and warning sign (August 2024) | 2024-08-18 | scene 11
+c028 | real | San antonio water works pump station no 2.jpg | San Antonio Water Works Pump Station No. 2 in San Antonio, Texas, United States. The water works was listed on the Natio | Taken on 1 | scene 12
+c029 | real | Blue methylene staining of a microbial culture.jpg | Blue methylene staining of a microbial culture | 2024-01-24 | scene 10
+c030 | real | Greenish-colored Cyanidium caldarium red algae in South Fork of Tantalus Creek n | Cyanidium caldarium (Tilden, 1898) - greenish-colored red algae in a thermal creek in Wyoming, USA (10 August 2011). Rho | 2011-08-09 | scene 10
+c031 | real | Hatton Water Pumping Station And Chimney.jpg | architectural structure | Taken on 1 | scene 12
+c032 | real | Nile blue staining of a mixed microbial culture under fluorescent light.jpg | Nile blue staining of a mixed microbial culture under fluorescent light | 2024-02-16 | scene 10
+c033 | real | Greenish-colored Cyanidium caldarium red algae in South Fork of Tantalus Creek n | Cyanidium caldarium (Tilden, 1898) - greenish-colored red algae in a thermal creek in Wyoming, USA (10 August 2011). Rho | 2011-08-09 | scene 10
+c034 | real | Milwaukee River Flushing Pump.jpg | Pump and steam engine designed by Edwin Reynolds of the E.P. Allis Company of Milwaukee for flushing the Milwaukee River | circa 1900 | scene 12
+c035 | real | Nile blue staining of a mixed microbial culture under fluorescent light 3.jpg | Nile blue staining of a mixed microbial culture under fluorescent light | 2024-03-22 | scene 10
+c036 | real | Greenish-colored Cyanidium caldarium red algae in South Fork of Tantalus Creek n | Cyanidium caldarium (Tilden, 1898) - greenish-colored red algae in a thermal creek in Wyoming, USA (10 August 2011). Rho | 2011-08-09 | scene 10
+c037 | real | Barranco de Badajoz mine shaft warning sign 3.jpg | Barranco de Badajoz warning sign, Guimar | 2019-08-18 | scene 11
+c038 | real | Seidenstricker Farms-Reservoir-Irrigation-Precision Land leveled fields (2019062 | An electric pump on the Seidenstricker Farm starts up with a spurt of water, then begins to irrigate a rice field, in De | Taken on 2 | scene 12
+c039 | real | Nile blue staining of a mixed microbial culture under fluorescent light 1.jpg | Nile blue staining of a mixed microbial culture under fluorescent light | 2024-02-27 | scene 10
+c040 | real | Barranco de Badajoz mine shaft entrance 4.jpg | Barranco de Badajoz mine shaft entrance with warning sign, Guimar | 2019-08-18 | scene 11
+c041 | real | Nile blue staining of a mixed microbial culture under fluorescent light 4.jpg | Nile blue staining of a mixed microbial culture under fluorescent light | 2024-04-08 | scene 10
+c042 | real | Barranco de Badajoz mine shaft entrance.jpg | Barranco de Badajoz mine shaft entrance with warning sign | 2019-08-18 | scene 11
+c043 | real | Nile blue staining of a mixed microbial culture under fluorescent light 5.jpg | Nile blue staining of a mixed microbial culture under fluorescent light | 2024-04-08 | scene 10
+c044 | real | Barranco de Badajoz mine shaft entrance 2.jpg | Barranco de Badajoz mine shaft entrance with warning sign | 2019-08-18 | scene 11
+c045 | real | Nile blue staining of a mixed microbial culture under fluorescent light 2.jpg | Nile blue staining of a mixed microbial culture under fluorescent light | 2024-03-07 | scene 10
+c046 | real | Continuous Culture System.jpg | A microbial continuous culture system demonstrating the continuous movement of culture and growth medium into and out of | 2024-04-23 | scene 10
+c047 | real | Bagtor Mine Wheelpit Sign.jpg | Sign on the fence surrounding an old wheelpit at the abandoned Bagtor Mine in Devon, England. The sign is quite weathere | 2020-08-08 | scene 11
+c048 | real | Microbial growth on culture media and their antibiogram patterns.jpg | Microbial growth on culture media and their antibiogram patterns play a crucial role in clinical microbiology and resear | 2015-09-09 | scene 10
+c049 | real | Ytterby gruva rastriskskylt.jpg | Ytterby mine warning sign | 2019-03-31 | scene 11
+c050 | real | Analysis of the microbial composition of mare’s milk by observing microorganisms | Analysis of the microbial composition of mare’s milk by observing microorganisms grown on solid culture media after stor | 2026-01-20 | scene 10
+c051 | real | Blasting area door.jpg | Warning sign on blasting area door at Sterling Hill Mine | 2026-06-13 | scene 11
+c052 | real | Analysis of the microbial composition of mare’s milk by observing microorganisms | Analysis of the microbial composition of mare’s milk by observing microorganisms grown on solid culture media after stor | 2026-01-20 | scene 10
+c053 | real | Déminage d'une bombe du 26 mai 1944 à Chambéry le 30 mai 2017.JPG | Sight of the Boulevard de Lémenc boulevard with public signs warning the population about a mine-clearing operation of a | 2017-05-29 | scene 11
+c054 | real | Red-pigmented microbial culture.jpg | Cultivo de microorganismos pigmentados | 2019-08-23 | scene 10
+c055 | real | Mine warning sign in Croatia.JPG | Mine warning sign in Croatia (picture taken near Primislje) | 2007-08 | scene 11
+c056 | real | Microbial culture flasks-set.jpg | Set of Erlenmayer flask for microbial cultures from 100 to 500ml | 2011-01-23 | scene 10
+c057 | real | Mine Warning Sign (30457453004).jpg | NPS/Hannah Schwalbe | 2016-03-12 | scene 11
+c058 | real | Protozoa viewed under a microscope.jpg | Protozoa in a mixed microbial culture used for wastewater treatment (microscope x100) | 2024-02-05 | scene 10
+c059 | real | Listeria monocytogenes on Tryton soya yeast extract agar.jpg | listeria monocytogenes colonies from palcam agar to tryptone soya yeast extract agar plate on right side &amp; contamina | 2017-10-23 | scene 10
+c060 | real | Analysis of microbial growth in Petri dishes.jpg | Analysis of microbial growth in Petri dishes | 2026-01-20 | scene 10
+c061 | real | Selection of microbial consortia for keratin degradation.jpg | Workflow of enrichment and dilution-to-extinction cultures to select simplified microbial consortia (SMC) for keratin de | 2019-11-27 | scene 10
+v01 | VIDEO CLIP 10s, real | VIDEO CLIP: Established-Microbial-Colonies-Can-Survive-Type-VI-Secretion-Assault | Time series of T6S-mediated competition during range expansion. Overnight growth on X-Gal media from an inoculum consist | scene 10
+v03 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Purple amethyst crystals Video | Close-up of purple amethyst crystals with sparkling facets. amethyst, crystal, purple, mineral, quartz, gemstone, macro, | scene 7
+v02 | VIDEO CLIP 9s, STOCK | VIDEO CLIP: Aerial view of an open-pit mine Video | Aerial view of a vast open-pit mine with terraced slopes and mining equipment. open-pit mine, mining, quarry, drone, aer | scene 2
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Locked wooden door in a stone wall Video | Camera moves toward a locked wooden door set in a stone castle wall. wooden door, padlock, lock, stone wall, stone archw | scene 11
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Traditional wooden Zille boat on Lake Hallstatt Video | A man travels in a traditional wooden Zille boat across Lake Hallstatt in the Austrian Alps. boat, wooden-boat, man, fis | scene 14
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Workers Clean Industrial Drainage Basin Video | Workers remove sludge and water from an industrial drainage basin. worker, wastewater, sludge, mud, shovel, pump, draina | scene 12
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Large Gourami Swimming in Aquarium Video | A large gourami swims past aquatic plants in an aquarium. giant-gourami, fish, freshwater, aquarium, underwater, swimmin | scene 1
+v08 | VIDEO CLIP 6s, STOCK | VIDEO CLIP: Patient vital signs check with pulse oximeter Video | Medical professional checks a patient's vital signs with a pulse oximeter. medical device, pulse oximeter, oxygen satura | scene 5
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Water Crown Splash in Slow Motion Video | Slow-motion close-up of a clear water droplet forming a crown splash against a dark background. drop, splash, water, flu | scene 6
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Freezing soap bubble with ice crystals Video | A soap bubble freezes on a winter surface, forming delicate ice crystals. frozen, bubble, ice, formation, winter, crysta | scene 8
+a01 | AI STILL | lung-condensation | condensation forming inside human lungs, dark moist interior, macro-photography | scene 1
+a02 | AI STILL | crystal-cathedral | massive white crystal beams crisscrossing a dark cavern, orange glow, cinematic-lighting | scene 1
+a03 | AI STILL | miners-shock | two anonymous miners in silhouettes looking at a massive crystal wall, dark tunnel, flashlight-beam | scene 2
+a04 | AI STILL | sword-cave | smaller sharp crystals hanging from a ceiling like swords, limestone walls, dim-light | scene 3
+a05 | AI STILL | ice-suit-detail | close up of a cooling suit with tubes and ice packs, technical-gear, studio-light | scene 4
+a06 | AI STILL | heat-hallucination | distorted view of giant crystals through shimmering heat waves, hazy atmosphere, glowing-edges | scene 5
+a07 | AI STILL | magma-chamber | glowing orange magma deep beneath grey limestone layers, geological-cross-section, internal-glow | scene 6
+a08 | AI STILL | slow-growth | a single crystal molecule attaching to a surface, microscopic-view, ethereal-light | scene 7
+a09 | AI STILL | cauliflower-crystals | white rounded mineral formations resembling cauliflower, dark cave floor, soft-focus | scene 8
+a10 | AI STILL | crystal-void | a tiny bubble of water trapped inside a transparent crystal, macro-view, back-lit | scene 9
+a11 | AI STILL | ancient-microbe | glowing alien-looking bacteria moving in a liquid drop, microscopic-dark-field, neon-glow | scene 10
+a12 | AI STILL | thief-shadow | silhouette of a person in a dark tunnel near a glowing aperture, mysterious-atmosphere, high-contrast | scene 11
+a13 | AI STILL | rising-water | dark mineral-rich water slowly covering white crystals, underwater-view, murky-light | scene 12
+a14 | AI STILL | future-exploration | a robotic probe entering a flooded crystal chamber, underwater-tech, blue-light | scene 13
+a15 | AI STILL | eternal-crystals | giant crystals submerged in clear still water, peaceful-atmosphere, deep-glow | scene 14
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 58s)
+  0.40  En las profundidades de Chihuahua, México, existe un lugar donde el aire es un arma mortal.
+  6.90  Si entraras sin protección, tus pulmones serían la superficie más fría de la habitación, provocando que el vapor de agua se condense inmediatamente dentro de tu pecho, ahogándote desde el interior.
+  18.61  Estamos a trescientos metros bajo la superficie, en una cámara donde la temperatura alcanza los cincuenta y ocho grados Celsius y la humedad roza el cien por ciento.
+  28.54  Aquí, la naturaleza ha esculpido vigas de cristal de más de once metros de largo, tan grandes que un ser humano parece una hormiga caminando sobre ellas.
+  38.15  Es la Cueva de los Cristales de Naica, un espectáculo geológico que desafía la supervivencia humana.
+  44.86  Pero, ¿cómo es posible que estructuras tan perfectas crecieran en un entorno tan hostil?
+  50.61  Marcamos nuestras coordenadas en el mapa para descender a uno de los puntos más extraños de nuestro planeta.
+SCENE 02 (chapter card: EL DESCUBRIMIENTO) (length 61.3s)
+  0.40  DÍA DE EXPEDICIÓN I: EL DESCUBRIMIENTO.
+  3.68  Nuestra ruta nos lleva al año dos mil, en la mina de Naica, operada por Industrias Peñoles.
+  10.00  Esta mina es conocida mundialmente por ser una de las mayores productoras de plata, zinc y plomo.
+  16.22  En abril de aquel año, los hermanos mineros Juan y Pedro Sánchez, o según otras fuentes Eloy y Javier Delgado, estaban perforando un nuevo túnel de exploración.
+  26.19  Su mayor preocupación en ese momento era la falla de Naica, un punto crítico que amenazaba con inundar las operaciones.
+  33.83  Al romper una de las paredes de piedra caliza, no encontraron agua, sino una visión que parecía extraída de una novela de ciencia ficción.
+  42.64  Ante ellos se extendía una cavidad en forma de herradura repleta de vigas blancas y traslúcidas que cruzaban el espacio en todas direcciones.
+  51.43  El ingeniero a cargo, Roberto González, comprendió de inmediato que habían hallado un tesoro natural y ordenó desviar el túnel para proteger la cámara.
+SCENE 03 (length 57.9s)
+  0.40  Este no era el primer hallazgo asombroso en la zona.
+  3.97  Noventa años antes, en mil novecientos diez, otros mineros habían descubierto la Cueva de las Espadas a una profundidad menor, de unos ciento veinte metros.
+  14.27  Aquella cámara también contenía cristales de selenita, pero sus dimensiones eran mucho más modestas, con apenas un metro de longitud.
+  23.05  Los expertos creen que en ese nivel superior, la temperatura descendió mucho más rápido, deteniendo el crecimiento de los cristales de forma prematura.
+  32.47  En cambio, la nueva cueva, situada mucho más cerca del calor interno de la Tierra, permitió que el proceso continuara durante milenios.
+  41.25  La diferencia de profundidad entre ambas cámaras fue la clave para que una se convirtiera en una curiosidad geológica y la otra en una maravilla del mundo.
+  50.14  La Cueva de los Cristales se mantuvo sellada y protegida por el calor extremo, esperando ser descubierta.
+SCENE 04 (length 53.9s)
+  0.40  Explorar este entorno requiere una tecnología similar a la de un paseo espacial.
+  5.81  Para que los científicos pudieran trabajar más de diez minutos sin morir por hipertermia, se desarrollaron los trajes Tolomea y los respiradores Sinusit.
+  14.61  Estos equipos consisten en overoles especiales equipados con una red de tubos refrigerantes conectados a una mochila de veinte kilogramos cargada de hielo y agua fría.
+  24.75  El sistema permite bombear aire fresco y seco directamente a una máscara, evitando que el vapor queme las vías respiratorias.
+  33.06  Incluso con esta armadura térmica, la autonomía es de apenas treinta a cuarenta y cinco minutos, el tiempo exacto que tarda el hielo en derretirse.
+  42.29  Los exploradores describen la sensación de entrar como recibir un golpe físico, un muro de calor que intenta detener cada movimiento mientras el corazón se acelera buscando enfriar el cuerpo.
+SCENE 05 (chapter card: CONDICIONES EXTREMAS) (length 62.3s)
+  0.40  DÍA DE EXPEDICIÓN II: CONDICIONES EXTREMAS.
+  4.52  Una vez dentro, el peligro no solo proviene del calor.
+  8.80  El suelo de la cueva está cubierto de bloques cristalinos perfectamente facetados y extremadamente resbaladizos.
+  16.18  Un simple tropiezo podría ser fatal, ya que caer sobre las aristas afiladas de los cristales podría empalar a un investigador.
+  24.31  Además, el calor extremo afecta las funciones cognitivas superiores; el cerebro comienza a fallar, provocando desorientación, confusión e incluso alucinaciones.
+  35.55  Los latidos del corazón pueden subir hasta los ciento ochenta por minuto, un ritmo de ejercicio intenso simplemente por estar de pie.
+  43.35  Los fotógrafos y camarógrafos enfrentan retos adicionales, pues deben precalentar sus equipos en bolsas herméticas durante horas para evitar que la condensación destruya los mecanismos electrónicos al entrar.
+  55.23  En Naica, cada fotografía es el resultado de una lucha contra la física y la biología.
+SCENE 06 (length 58s)
+  0.40  La formación de estos gigantes es un proceso que tomó una eternidad.
+  4.95  Naica se asienta sobre una falla geológica situada directamente encima de una cámara magmática que se encuentra a unos tres o cinco kilómetros de profundidad.
+  14.68  Este magma calentó el agua subterránea, saturándola de iones de sulfuro.
+  20.03  Con el tiempo, el agua superficial, más fría y oxigenada, entró en contacto con este fluido caliente, pero no se mezclaron debido a sus diferentes densidades.
+  30.50  El oxígeno se difundió lentamente, oxidando los sulfuros en sulfatos que precipitaron como anhidrita.
+  37.29  Cuando la temperatura de la cueva bajó de los cincuenta y seis grados Celsius, la anhidrita comenzó a disolverse para formar cristales de selenita, una variedad de yeso.
+  47.49  Este proceso ocurrió a un ritmo increíblemente lento y estable, permitiendo que las estructuras crecieran sin interrupciones durante al menos quinientos mil años.
+SCENE 07 (length 61.1s)
+  0.40  Más allá de la teoría de su origen, el Proyecto Naica se propuso cuantificar este fenómeno con precisión científica.
+  7.56  Un equipo liderado por A. E. S.
+  10.42  Van Driessche analizó el agua actual de la mina para medir directamente la velocidad de formación de estos gigantes.
+  17.51  Los datos obtenidos revelaron una cifra asombrosa: una tasa de crecimiento de (1.4±0.2)×10−5 nanómetros por segundo.
+  28.31  Esta medición constituye la tasa de crecimiento normal más lenta jamás registrada directamente en cualquier proceso de cristalización conocido.
+  37.27  Es una prueba física de la estabilidad extrema que reinó en la cavidad durante milenios, permitiendo que la naturaleza esculpiera estas estructuras con una parsimonia casi eterna.
+  47.81  Lejos de la percepción humana del tiempo, este hallazgo cristalográfico confirma que Naica es un laboratorio natural único, donde la física se manifiesta a una escala de lentitud que desafía nuestra comprensión.
+SCENE 08 (length 50.9s)
+  0.40  Aunque la Cueva de los Cristales es la más famosa, no es la única.
+  5.06  Durante las perforaciones de dos mil y dos mil nueve, se hallaron otras cavidades menores pero igualmente fascinantes.
+  12.44  La Cueva Ojo de Reina y la Cueva de las Velas presentan formaciones distintas, mientras que el llamado Palacio de Hielo, descubierto a ciento cincuenta metros de profundidad, alberga cristales mucho más pequeños con formas que recuerdan a coliflores o hilos finos.
+  28.14  Estas variaciones demuestran cómo ligeros cambios en la temperatura y la composición química del agua pueden crear paisajes minerales completamente diferentes en una misma montaña.
+  38.59  Sin embargo, ninguna de estas cámaras alcanza la majestuosidad de la principal, donde las vigas de selenita parecen sostener el techo de la montaña como las columnas de una catedral sumergida.
+SCENE 09 (chapter card: VIDA ANCESTRAL) (length 59.1s)
+  0.40  Más allá de su valor geológico, la cueva es un enigma biológico.
+  5.26  En dos mil diecisiete, la doctora Penelope Boston y su equipo anunciaron el hallazgo de microbios atrapados en burbujas de fluido dentro de los cristales, alegando haber logrado reanimar organismos que habrían permanecido inactivos durante decenas de miles de años.
+  20.75  Sin embargo, este anuncio es objeto de un intenso debate científico.
+  25.91  La comunidad académica se muestra cautelosa, advirtiendo que el riesgo de contaminación moderna en entornos tan extremos es una preocupación crítica que pone en duda tales afirmaciones.
+  37.15  Aunque el equipo de la NASA sostiene que se aplicaron protocolos estériles estrictos, la posibilidad de una reanimación exitosa de vida tan antigua sigue siendo un tema altamente controvertido.
+  48.35  Para muchos expertos, la distinción entre microorganismos antiguos y contaminantes modernos en estas condiciones sigue siendo una frontera científica difícil de cruzar.
+SCENE 10 (length 51.4s)
+  0.40  Este descubrimiento tiene implicaciones que van más allá de la geología terrestre.
+  5.52  Para la NASA, Naica es un laboratorio natural para entender cómo podría existir la vida en otros planetas o lunas, como Marte o Europa.
+  14.47  Si la vida puede persistir durante decenas de miles de años encerrada en una matriz mineral en condiciones de calor y humedad extremas, las posibilidades de encontrar organismos similares en el sistema solar aumentan considerablemente.
+  28.33  La doctora Boston describió el lugar como "terriblemente hermoso" y escribió poemas sobre su experiencia, destacando que estos microbios forman comunidades completas con sus propios virus.
+  39.60  Naica nos enseña que la vida es persistente y capaz de colonizar los rincones más inhóspitos, transformando lo que consideramos un entorno mortal en un refugio biológico milenario.
+SCENE 11 (length 54.3s)
+  0.40  La belleza de Naica también ha atraído peligros humanos.
+  4.70  Poco después de su descubrimiento, la empresa minera tuvo que instalar una puerta de hierro para proteger los cristales de los saqueadores.
+  12.68  Se reportó que un trabajador intentó entrar ilegalmente con la intención de robar fragmentos de selenita para venderlos.
+  19.84  El hombre intentó llevar bolsas de plástico llenas de aire fresco para sobrevivir al calor, pero su plan falló trágicamente.
+  27.60  Debido a la humedad y la temperatura, perdió el conocimiento rápidamente y fue encontrado más tarde, según las crónicas locales, literalmente "horneado" por el ambiente de la cueva.
+  38.61  Este incidente subraya que, a pesar de su apariencia de fantasía, la cueva no perdona errores.
+  45.43  Es un recordatorio de que algunos tesoros de la Tierra están protegidos por barreras naturales que el ser humano no debe desafiar sin respeto.
+SCENE 12 (chapter card: EL REGRESO DEL AGUA) (length 47.7s)
+  0.40  DÍA DE EXPEDICIÓN IV: EL REGRESO DEL AGUA.
+  4.25  La visibilidad de esta maravilla siempre dependió de la tecnología minera.
+  9.23  La cueva permanecía accesible únicamente porque las bombas del complejo extraían constantemente el agua subterránea, impidiendo que la cámara se inundara.
+  18.80  Sin este drenaje artificial, el espacio se habría llenado de líquido de forma natural.
+  24.82  Cuando las operaciones se suspendieron indefinidamente debido a inundaciones incontrolables, las bombas se detuvieron.
+  32.28  El agua rica en minerales comenzó entonces a reclamar su territorio.
+  37.03  La Cueva de los Cristales volvió a sumergirse por completo, quedando oculta una vez más en la oscuridad y el calor que permitieron su creación hace medio millón de años.
+SCENE 13 (length 55s)
+  0.40  El regreso del agua es una medida de preservación química fundamental para la supervivencia de estos gigantes.
+  7.34  Los cristales de selenita, compuestos de sulfato de calcio dihidratado, son inherentemente inestables fuera de su solución original.
+  15.78  Al inundar la cámara, se restablece el equilibrio de saturación mineral necesario para estabilizar la matriz de yeso.
+  23.32  Sin esta inmersión, la exposición al aire provoca un deterioro estructural inevitable.
+  29.13  El agua rica en minerales, la misma que permitió su formación durante medio millón de años, satura ahora el entorno, deteniendo la degradación química que ocurre en la atmósfera.
+  40.36  Al sumergirse, los cristales recuperan su estabilidad, asegurando que su estructura molecular permanezca intacta, suspendida en el mismo fluido saturado que permitió su crecimiento milenario, lejos de la corrosión del aire.
+SCENE 14 (length 38.1s)
+  0.40  La Cueva de los Cristales nos recuerda que bajo nuestros pies existen mundos que superan cualquier imaginación.
+  6.85  Mientras el agua sigue circulando por esas cámaras oscuras, los gigantes de selenita continúan su lento baile de crecimiento, ajenos al paso de los siglos en la superficie.
+  17.20  Quizás, en algún lugar más profundo de la falla de Naica, existan cámaras aún más espectaculares esperando su momento para ser reveladas.
+  26.26  Por ahora, el misterio descansa bajo el agua, en el silencio absoluto de la tierra.
+  32.06  Suscríbete para seguir explorando los lugares más extraños de nuestro planeta.
