@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T16:18:44.650Z",
+   "at": "2026-12-29T17:43:34.550Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-haqiqat-al-musalsal--antarah-ibn-shaddad-poet-and-warrior/draft-preview.mp4",
+    "realPct": 64,
+    "aiPct": 24,
+    "warnings": 38,
+    "summary": "160 shots · 20.1 min · real 64% · AI 24% · graphics 2% · stock 10% · 13 video clips · 16 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 5088
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-29T17:43:34.551Z"
   },
   "delivery": {
    "status": "todo"
@@ -150,5 +162,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 160 shots · 20.1 min · real 64% · AI 24% · graphics 2% · stock 10% · 13 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-29T15:53:56.835Z"
+ "updated": "2026-12-29T17:43:34.551Z"
 }
