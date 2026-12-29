@@ -833,9 +833,10 @@
    "slug": "planeta-extrano--the-cave-of-the-crystals-naica",
    "channel": "planeta-extrano",
    "topic": "The Cave of the Crystals, Naica",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-28",
-   "started": "2026-12-28T14:55:44.088Z"
+   "started": "2026-12-28T14:55:44.088Z",
+   "doneAt": "2026-12-29"
   },
   {
    "slug": "crooked-borders--baarle-the-town-with-a-border-through-its-front",
