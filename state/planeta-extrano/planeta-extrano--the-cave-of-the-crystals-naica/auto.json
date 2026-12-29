@@ -83,23 +83,23 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "started": "2026-12-29T09:23:18.938Z",
-   "at": "2026-12-29T13:31:41.920Z",
+   "started": "2026-12-29T13:55:45.358Z",
+   "at": "2026-12-29T14:41:35.286Z",
    "result": {
     "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--the-cave-of-the-crystals-naica/draft-preview.mp4",
-    "realPct": 42,
-    "aiPct": 41,
-    "warnings": 28,
-    "summary": "90 shots · 12.8 min · real 42% · AI 41% · graphics 5% · stock 12% · 11 video clips · 13 mood shots (real ≥ 33% required)"
+    "realPct": 54,
+    "aiPct": 35,
+    "warnings": 27,
+    "summary": "91 shots · 12.8 min · real 54% · AI 35% · graphics 4% · stock 7% · 4 video clips · 13 mood shots (real ≥ 33% required)"
    },
-   "seconds": 3086,
+   "seconds": 2748,
    "note": ""
   },
   "approve_draft": {
-   "status": "todo",
-   "at": "2026-12-29T13:31:41.923Z",
+   "status": "waiting",
+   "at": "2026-12-29T14:41:35.287Z",
    "note": "",
    "error": null
   },
@@ -195,5 +195,5 @@
    "note": "Claude: 91 shots · 12.8 min · real 54% · AI 35% · graphics 4% · stock 7% · 4 video clips · 13 mood shots (real ≥ 33% required) · 27 warnings"
   }
  ],
- "updated": "2026-12-29T13:31:41.923Z"
+ "updated": "2026-12-29T14:41:35.287Z"
 }
