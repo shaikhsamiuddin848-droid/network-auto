@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:07:29.258Z",
+ "updated": "2026-12-29T12:09:06.387Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1634,7 +1634,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -1642,13 +1642,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T11:18:22.178Z",
+   "since": "2026-12-29T12:08:56.756Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "عنترة بن شداد: ما يثبته التاريخ وما أضافته السيرة",
-   "updated": "2026-12-29T11:18:22.178Z",
+   "updated": "2026-12-29T12:08:56.756Z",
    "preview": null,
    "final": null
   },
