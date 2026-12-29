@@ -1,0 +1,313 @@
+You are the picture editor for the faceless YouTube channel BUMI ANEH (Indonesian, engine E1 Doc-VO). Video: "Misteri Perubahan Warna Tiga Danau di Puncak Kelimutu".
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "FEAR LADDER": places climb a 1-10 scariness ladder; scariest last
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Indonesian): ladder (TANGGA KETAKUTAN), counter (LEVEL).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Indonesian):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: theothersideofthedoor, eastminster, unseenhorrors, redletter.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Indonesian that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Sulfur mining in Kawah Ijen - Indonesia - 20110608.jpg | Sulfur mining in Kawah Ijen volcano, Java, Indonesia. At the upper left of the picture, the sulfur, yellow and orange, i | 2011-06-08 | scene 5
+c002 | real | Close-up of hippos in the water at Ngorongoro Crater, Tanzania.jpg | Hippos in the water inside Ngorongoro volcanic crater in Tanzania. Photo taken in 2006. | 2006-07-15 | scene 1
+c003 | real | 20160402093325 - A small hillside village east of Moni (26185760045).jpg | 20160402093325 - A small hillside village east of Moni | 2016-04-02 | scene 2
+c004 | real | Kolam Agrowisata Desa Waturaka – Ende, NTT (2024).jpg | "A view of the agro-tourism fish pond and bamboo gazebo in Waturaka Village, Kelimutu District, Ende Regency, East Nusa  | 2024-05-20 | scene 2
+c005 | real | Eruption within Halema‘uma‘u crater, Kīlauea summit - November 3, 2021 (101111). | The vent in the western wall of Halema‘uma‘u continues to erupt at the summit of Kīlauea. Volcanic gas emissions, primar | Taken on 4 | scene 4
+c006 | real | Kawah Putih in Bandung.jpg | Kawah Putih in Bandung | 2020-01-25 | scene 5
+c007 | real | I-Ilustrim i shkallës të PH-së.png | Illustration of the PH scale in Albanian | 2025-11-24 | scene 5
+c008 | real | Lipid Islands on Soap Bubble.jpg | A close-up image of the surface of a soap bubble. The image reveals "lipid islands" of soap floating on a very thin film | 2019-12-27 | scene 6
+c009 | real | Kelimutu Monkey (198206659).jpeg | 500px provided description: Monkey lives at Kelimutu National Park [#forest ,#cold ,#nature ,#island ,#freedom ,#animals | Taken on 2 | scene 7
+c010 | real | Javan rusa Taman Safari.jpg | Javan rusa at Taman Safari | 2011-07-28 | scene 7
+c011 | real | Explosive interaction between lava and ocean (32258320220).jpg | Lava entering the ocean presents many hazards, including littoral explosions (steam explosions when lava hits the ocean  | Taken on 1 | scene 8
+c012 | real | -mypubliclandsroadtrip 2016- Places That Rock, Kasha-Katuwe Tent Rocks National  | The Kasha-Katuwe Tent Rocks National Monument is a remarkable outdoor laboratory, offering an opportunity to observe, st | Taken on 7 | scene 9
+c013 | real | Caci Dance.jpg | Caci Dance is one of the traditional arts of a kind of typical war dance from the Manggarai community on Flores Island,  | 2019-09-29 | scene 9
+c014 | real | Water in Lake Eyre (MODIS 2022-02-10).jpg | Lake Eyre, Australia’s largest salt pan, sits in the dry outback about 647 km (402 miles) north of Adelaide in the state | Taken on 5 | scene 12
+c015 | real | Inbound7437883692469417481.jpg | A contemporary twist on the classic Filipino dish, this modern take on adobo features tender pork ribs marinated to perf | 2024-12-16 | scene 13
+c016 | real | Beautiful Kelimutu at Sunrise.jpg | This photo was taken at around 5 a.m. After a long journey from the city of Ende we arrived at the gate of the Kelimutu  | 2013-03-26 | scene 14
+c017 | real | Earthrise over Compton crater -LRO full res.jpg | The Earth straddling the limb of the Moon, as seen from Lunar Reconnaissance Orbiter above Compton crater. The shadow in | 2015-10-12 | scene 14
+c018 | real | Kangaroo Point cliffs at Sunset from City Botanic Gardens Brisbane P1180010.jpg | Kangaroo Point Cliffs are a heritage-listed former quarry beside the Brisbane River at Kangaroo Point, Brisbane, Queensl | 2011-09-22 | scene 14
+c019 | real | South coast of Flores Island, Indonesia, with Mules Island in the background, 20 | South coast of Flores Island, Indonesia, with Mules Island in the background | 2025-08-24 | scene 1
+c020 | real | Mt. Drum Volcanic Crater Winter Close Up.jpg | NPS Photo by Bryan Petrtyl | 2015-02-02 | scene 1
+c021 | real | Ondorea Barat, Nangapanda, Ende Regency, East Nusa Tenggara, Indonesia - panoram | Ondorea Barat, Nangapanda, Ende Regency, East Nusa Tenggara, Indonesia | Taken on 1 | scene 2
+c022 | real | Tijdens het 25-jarig bestaan van de Algemene Nederlandse Politie Bond gaat een g | Omschrijving: Tijdens het 25-jarig bestaan van de Algemene Nederlandse Politie Bond gaat een groepje hoofdcommissarissen | 1912 | scene 2
+c023 | real | Kīlauea summit eruption in Halemaʻumaʻu crater - September 29, 2021 (96747).jpeg | At approximately 4:43 p.m. HST on September 29, 2021, another vent opened on the west wall of Halemaʻumaʻu crater. This  | Taken on 2 | scene 4
+c024 | real | Fe ox.jpg | This picture was taken in May 2016 at Pottawatomie state fishing lake number 2, in Pottawatomie County, Kansas, USA. The | 2016-05-07 | scene 4
+c025 | real | Parco archeologico di Baia - le fumose - solfatara 2.jpg | Fumerole (Smokey Reef). Underwater Archaeological Park of Baiae | 2018-07-18 | scene 6
+c026 | real | Black alder twig and water ripples at Wolfsberger Mühle, 2019-06-29.jpg | A twig of black alder (Alnus glutinosa), a piece of deadwood, and water ripples formed by a rising gas bubble. Photograp | Taken on 2 | scene 6
+c027 | real | Javan rusa in Komodo.jpg | Javan rusa in Komodo | 2017-06-03 | scene 7
+c028 | real | Earthset (art002e009288).jpg | art002e009288 (April 6, 2026) – Earthset captured through the Orion spacecraft window at 6:41 p.m. EDT, April 6, 2026, d | Taken on 6 | scene 14
+c029 | real | -mypubliclandsroadtrip 2016- Places That Rock, Kasha-Katuwe Tent Rocks National  | The Kasha-Katuwe Tent Rocks National Monument is a remarkable outdoor laboratory, offering an opportunity to observe, st | Taken on 3 | scene 9
+c030 | real | 马降龙 04 - 猪肉盘.jpg | Tray for offering sacrifices (猪肉盘, "Pork tray") on display in Majianglong (马降龙), Kaiping. | 2019-11-18 | scene 13
+c031 | real | Sunrise at Kelimutu.jpg | Many trourists came to Kelimutu to see the three-colored lakes and enjoy sunrise | 2016-07-27 | scene 14
+c032 | real | Rozcestnik Pod Pastevnim Vrchem.jpg | Tourist signpost in the car park as an entry point for ascent to Pastevní vrch, Růženka lookout tower and for ascent to  | 2022-03-12 | scene 14
+c033 | real | South coast of Flores Island, Indonesia, with Mules Island in the background, 20 | South coast of Flores Island, Indonesia, with Mules Island in the background | 2025-08-24 | scene 1
+c034 | real | Portret van Jacob Hendrik van Suchtelen, RP-P-1951-696.jpg | IdentificatieTitel(s): Portret van Jacob Hendrik van SuchtelenObjecttype: prent Objectnummer: RP-P-1951-696Catalogusrefe | between 17 | scene 2
+c035 | real | Bubbling Pond (crater-052025-loiacono-2862).jpg | Bubbles of gas pop up through a pond in Rincon de la Vieja National Park, which is an active volcanic system. Volcanic s | 6 November | scene 4
+c036 | real | Possible Olivine-Rich Terrain (52560154010).jpg | Olivine is the common name for a suite of iron-magnesium silicate minerals known to crystallize first from a magma and t | Taken on 2 | scene 4
+c037 | real | Parco archeologico di Baia - le fumose - solfatara.jpg | Fumerole. Underwater Archaeological Park of Baiae (Smokey Reef) | 2018-07-18 | scene 6
+c038 | real | Bubbles in the Gelenberger Quelle Mofette - wide.jpg | Close-up view of the mofette pool. Volcanic CO2 rises through the groundwater, creating a "boiling" effect on the surfac | 2026-05-09 | scene 6
+c039 | real | Javan rusa in Komodo, East Nusa Tenggara.jpg | Javan rusa in Komodo, East Nusa Tenggara | 2017-06-03 | scene 7
+c040 | real | Ssezibwa Falls, Mukono District, Uganda.jpg | A view of Ssezibwa Falls as water cascades over dark rocks surrounded by lush vegetation. A person stands on the rocks,  | 2025-06-08 | scene 9
+c041 | real | Mt. Vesuvius crater wall.jpg | The steep crater of Mount Vesuvius | 2022-12-02 | scene 11
+c042 | real | Sunrise at Kelimutu National Park - Flores.jpg | Sunrise At Kelimitu Nationals Park - Flores - East Nusa Tenggara | 2017-06-30 | scene 14
+c043 | real | Sentinella Hill.jpg | Sentinella Hill in Bangui, Ilocos Norte, is a scenic hill offering panoramic views of the surrounding landscape, includi | Taken on 2 | scene 14
+c044 | real | South coast of Flores Island, Indonesia, with Mules Island in the background, 20 | South coast of Flores Island, Indonesia, with Mules Island in the background | 2025-08-24 | scene 1
+c045 | real | Jezero crater and surrounds (annotated) ESA23161702.jpeg | Jezero crater, the touchdown site for NASA’s Mars 2020 Perseverance rover, in context of its surroundings. It is situate | 16 Februar | scene 1
+c046 | real | Leptothrix discophora Film and Iron Oxide Floc along the Vermilion River.jpg | What is important to notice about this photo is the fragmentation of the film, which indicates that this is not an oil s | 2010-08-31 | scene 4
+c047 | real | Kawah putih bandung.jpg | Kawah Putih adalah sebuah tempat wisata di Jawa Barat yang terletak di desa Alam Endah, Kecamatan Rancabali, Kabupaten B | 2020-05-21 | scene 5
+c048 | real | Yellowstone National Park (WY, USA), Grand Prismatic Spring -- 2022 -- 2514.jpg | Grand Prismatic Spring, Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on March 1, 1872, a | Taken on 2 | scene 5
+c049 | real | Maug Island - as seen from Navy P-3 cockpit on SAR mission - 1988.jpg | Maug Island - Commonwealth of the Northern Mariana Islands In early 1988, as part of a Familiarization / Search and Resc | 1988-03-01 | scene 6
+c050 | real | Bubbles in the Gelenberger Quelle Mofette.jpg | Close-up view of the mofette pool. Volcanic CO2 rises through the groundwater, creating a "boiling" effect on the surfac | 2026-05-09 | scene 6
+c051 | real | Kawanan Rusa.jpg | Cervus timorensis russa (or commonly called as Javan rusa) in Baluran National Park. | 2016-05-14 | scene 7
+c052 | real | Sezibwa Falls against the rocks.jpg | Sezibwa Falls is a cultural heritage site and natural wonder located in Mukono District, Uganda, roughly 20 miles east o | 2025-06-08 | scene 9
+c053 | real | Ritt zum Kufenstechen.jpg | The “Kufenstechen” is an event that takes place in Feistritz an der Gail in Carinthia, Republic of Austria during the an | 2009-06-01 | scene 9
+c054 | real | Kelimutu sunrise.jpg | Kelimutu volcanic lake, Flores, at sunrise | 2011-07-05 | scene 14
+c055 | real | Iridescent clouds over Gale Crater (true color) (54302485845).jpg | This true color panorama was taken by Curiosity's Left Mastcam after sunset on Sol 3724 (27 January, 2023). It shows an  | Taken on 2 | scene 14
+c056 | real | Road on the south coast of Flores Island, Indonesia, with Mules Island in the ba | Road on the south coast of Flores Island, Indonesia, with Mules Island in the background | 2025-08-23 | scene 1
+c057 | real | Bird’s-eye view of a martian crater near Eumenides Dorsum ESA516609.tiff | This view was generated from the digital terrain model and the nadir and colour channels of the High Resolution Stereo C | 7 January  | scene 1
+c058 | real | Morning ende.jpg | one view from a hotel in Ende east Nusa Tenggara | 2019-01-28 | scene 2
+c059 | real | Kīlauea summit eruption in Halemaʻumaʻu crater - October 2, 2021 (96854).jpg | A telephoto image of the west vent in Halema‘uma‘u at the summit of Kīlauea, taken from the western rim of the crater. T | Taken on 2 | scene 4
+c060 | real | Leptothrix discophora Film with Iron-Oxide-Encrusted Sheaths in the Vermilion Ri | What is important to notice about this photo is the fragmentation of the film, which indicates that this is not an oil s | 2009-09-12 | scene 4
+c061 | real | Argiope reinwardti, Kawah Putih, Bandung 2014-08-21 02.jpg | Unidentified spider, Kawah Putih, Bandung 2014-08-21 | 2014-08-21 | scene 5
+c062 | real | Aquamarine water pool at Bumpass Hell-8882.jpg | An aquamarine-colored water pool in the Bumpass Hell hydrothermal area, Lassen Volcanic National Park | Taken on 5 | scene 5
+c063 | real | Ash Streams from Klyuchevskaya Sopka (MODIS 2025-08-15).jpg | Of the 29 active volcanoes on Russia’s Kamchatka Peninsula, the tallest and most active is a basaltic stratovolcano call | Taken on 8 | scene 6
+c064 | real | Jantan Rusa Jawa.jpg | Seekor Rusa Jawa (Rusa timorensis) jantan dewasa di Taman Nasional Baluran, Situbondo, Jawa Timur tak terganggu dengan h | 2018-09-14 | scene 7
+c065 | real | Birch Trees Overlooking Pictured Rocks.jpg | This film photograph showcases the natural beauty of Pictured Rocks National Lakeshore as seen from the hiking trails th | 2023-07-20 | scene 9
+c066 | real | Kelimutu Sunrise (8184721542).jpg | Kelimutu Sunrise | 2012-11-13 | scene 14
+c067 | real | Iridescent clouds over Gale Crater (enhanced color) (54302292059).jpg | This enhanced color panorama was taken by Curiosity's Left Mastcam after sunset on Sol 3724 (27 January, 2023). It shows | Taken on 2 | scene 14
+c068 | real | Road on the south coast of Flores Island, Indonesia, with Mules Island in the ba | Road on the south coast of Flores Island, Indonesia, with Mules Island in the background | 2025-08-23 | scene 1
+c069 | real | Bird’s-eye view of Trouvelot Crater ESA518433.jpg | This view was generated from the digital terrain model and the nadir and colour channels of the High Resolution Stereo C | 4 March 20 | scene 1
+c070 | real | Pembangkit Listrik Tenaga Panas Bumi (PLTP) di Sokoria, Ende, NTT.jpg | Geothermal Power Plant (PLTP) in the Sokoria area, Ende, East Nusa Tenggara, Indonesia. This plant has a capacity of 30  | 2019-11-28 | scene 2
+c071 | real | Bubbling Mudpit (crater-052025-loiacono-2882).jpg | Bubbles erupt through a mud pit in Rincon de la Vieja National Park, which is an active volcanic system. Volcanic system | 6 November | scene 4
+c072 | real | A view of Kawah Putih (White Crater Lake) - Bandung, Indonesia, 2022-04-22.jpg | This is a view of Kawah Putih taken on an Android phone. The date is April 22nd, 2022, taken around 10 AM with. The lake | 2022-04-22 | scene 5
+c073 | real | Lake at Kīlauea's summit.jpg | Dark brown colors dominated the central and western portions of the lake at Kīlauea's summit. The greenish hues were pre | 2020-11-11 | scene 5
+c074 | real | Water surface disturbance Owalla Dam reservoir Osun.jpg | A ring-shaped disturbance on the calm surface of Owalla Dam reservoir, possibly caused by a fish or aquatic animal break | 2026-07-04 | scene 6
+c075 | real | Taal Continues to Rumble (MODIS 2024-03-07).jpg | On March 6, 2024, the Moderate Resolution Imaging Spectroradiometer (MODIS) on NASA’s Aqua satellite acquired a true-col | Taken on 6 | scene 6
+c076 | real | Schwaebischer-Vulkan Geoprofil-Torfmoor-Scharnhauser-Vulkan.jpg | Cross section of the Urach-Kirchheimer Vulkangebiet (german wikipedia), Swabian Alb. Most of the many volcanoes were of  | 2015-11-10 | scene 8
+c077 | real | An abandoned mica mine in Haywood County, North Carolina- U S Fish and Wildlife  | Big Ridge Mine, in Haywood County, North Carolina, was once the state’s most populous bat hibernation site, offering win | Taken on 2 | scene 9
+c078 | real | Kelimutu Banner.jpg | Mount Kelimutu (resized and cropped for use as a banner on Wikivoyage) | 2012-10-30 | scene 14
+c079 | real | Clouds over Meteor Crater.jpg | Clouds over Meteor Crater in Arizona. | 2018-07-03 | scene 14
+c080 | real | South coast of Flores Island, Indonesia, 20250824 1240 3138.jpg | South coast of Flores Island, Indonesia | 2025-08-24 | scene 1
+c081 | real | Bird’s-eye view of a martian crater near Eumenides Dorsum ESA516609.jpg | This view was generated from the digital terrain model and the nadir and colour channels of the High Resolution Stereo C | 7 January  | scene 1
+c082 | real | Warupele I, Aimere, Ngada Regency, East Nusa Tenggara, Indonesia - panoramio (3) | Warupele I, Aimere, Ngada Regency, East Nusa Tenggara, Indonesia | Taken on 2 | scene 2
+c083 | real | Mt Redoubt 2009-03-21 1237756418 ak231.JPG | Fumarole on Mount Redoubt, Alaska, USA. One day before the eruption of 2009-03-22 the volcano shows steam venting and th | 2009-03-21 | scene 4
+c084 | real | Argiope reinwardti, Kawah Putih, Bandung 2014-08-21.jpg | Unidentified spider, Kawah Putih, Bandung 2014-08-21 | 2014-08-21 | scene 5
+c085 | real | Water globules 037.jpg |  | scene 6
+c086 | real | Hot spots on Iceland’s Eyjafjallajökull Volcano.jpg | This image shows both the eruption plume and the heat signature of lava at the volcano’s summit and at nearby Fimmvörduh | 2010-04-21 | scene 6
+c087 | real | Menjangan deer.jpg | Javan rusa (Rusa timorensis) on Menjangan Island, West Bali National Park, Indonesia. | 2018-11-02 | scene 7
+c088 | real | Deer Medicine Rocks Prayer Offering.jpg | Prayer offerings at Deer Medicine Rocks | 2012-06-11 | scene 9
+c089 | real | Sunrise Danau Kelimutu.jpg | Foto ini diabadikan ketika rasa lelah mendaki hingga ke puncak gunung dengan ketinggian 1.639 m terbayarkan. Foto diambi | 23 Februar | scene 14
+c090 | real | Deep shadows in the future ELT site panorama (2019 07 05 Armazones Crater Pano 2 | This nighttime shot of the ELT construction site shows some familiar stellar objects, including the Milky Way and the Ma | 26 Septemb | scene 14
+c091 | real | Pohon Sukun Bung Karno di Ende.jpg | Pohon Sukun Bung Karno di Ende merupakan awal sejarah penemuan falsafah bangsa Pancasila. | 2018-05-31 | scene 2
+c092 | real | Sampling hydrothermal vent fluids (OOI 220).jpg | An RCA titanium "vent cap", which prevents mixing of hydrothermal fluids and seawater during sampling, sits atop the Tin | 5 July 202 | scene 4
+c093 | real | Kawah Putih Bandung Indonesia.jpg | Kawah Putih adalah sebuah tempat wisata di Jawa Barat yang terletak di kawasan Ciwidey. Kawah putih merupakan sebuah dan | 2016-02-07 | scene 5
+c094 | real | Merapi Volcano, Java (3791).jpg | At 2,911 meters, the summit of Merapi Volcano and its vigorous steam plume rises above a bank of stratus clouds on its s | Taken on 2 | scene 6
+c095 | real | Jalak Putih Punggung-abu dan Rusa Jawa.jpg | Hubungan yang menguntungkan atau Simbiosis mutualisme antara Jalak Putih Punggung-abu dengan Rusa Jawa di Taman Nasional | 2019-09-13 | scene 7
+c096 | real | Kelimutu National Park.jpg | Sunrise Kelimutu is one of "Wonderful Indonesia" in Nusa Tenggara Timur | 23 Februar | scene 14
+c097 | real | Silhouette of Tree, morning at Ngorongoro Crater.jpg | Taken at dawn as we descended into the crater. Tree silhouetted as clouds roll over the crater rim. | Taken on 2 | scene 14
+c098 | real | South coast of Flores Island, Indonesia, 20250824 1240 3141.jpg | South coast of Flores Island, Indonesia | 2025-08-24 | scene 1
+c099 | real | Poas Volcano 9.jpg | Poas Volcano landscape | 2013-05-24 | scene 4
+c100 | real | Kawah Putih Bandung.jpg | Kawah Putih adalah sebuah tempat wisata di Jawa Barat yang terletak di kawasan Ciwidey. Kawah putih merupakan sebuah dan | 2016-02-07 | scene 5
+c101 | real | Water globules 012.jpg |  | scene 6
+c102 | real | Rusa timor, anakan.jpg | Anakan rusa timor di Taman Nasional Bali Barat | Taken on 2 | scene 7
+c103 | real | ESP 081642 2175slump.jpg | A type of landslide called a slump happened on a steep crater wall. The dark strip in the image is because Since July 23 | 2023-12-26 | scene 11
+c104 | real | Potret Fajar Kelimutu.jpg | saat fajar menyingsing dikala alam masih dalam kegelapan yang terasa damai dengan suara-suara kicauan burung, hembusan a | 23 Februar | scene 14
+c105 | real | Water ice clouds hanging above Tharsis PIA02653 black background.jpg | Blueish-white water ice clouds hang above the volcanoes of Tharsis, on Mars. Some of the features in this image have bee | 2000-09-08 | scene 14
+c106 | real | South coast of Flores Island, Indonesia, 20250824 1244 3149.jpg | South coast of Flores Island, Indonesia | 2025-08-24 | scene 1
+c107 | real | Rumah Pengasingan Bung Karno.jpg | In 1933 Soekarno was arrested on charges of carrying out movements and gathering the natives to fight the Dutch, then ex | 2014-11-02 | scene 2
+c108 | real | Poas Volcano 1.jpg | Poas Volcano crater | 2013-05-24 | scene 4
+c109 | real | Kawah Putih Bandung Jawa Barat.jpg | Kawah Putih adalah sebuah tempat wisata di Jawa Barat yang terletak di kawasan Ciwidey. Kawah putih merupakan sebuah dan | 2016-02-07 | scene 5
+c110 | real | (202410) Air bubbles adhere to surface of tomatoes.jpg | Washing grape tomatoes under tap water. Naturally there are air bubbles, but an interesting observation is the bubbles r | 2024-10-23 | scene 6
+c111 | real | Ulawun Erupts (14999).jpg | A wispy plume of steam rises from the Ulawun Volcano on the Papua New Guinean island of New Britain in this photo-like M | Taken on 6 | scene 6
+c112 | real | Baby deer at a field.jpg | Javan rusa (Rusa timorensis) fawn in West Bali National Park, Bali, Indonesia. | 2017-07-29 | scene 7
+c113 | real | Earthrise over Compton crater -LRO full res - edit1.jpg | The Earth straddling the limb of the Moon, as seen from Lunar Reconnaissance Orbiter above Compton crater. The shadow in | 2015-10-12 | scene 14
+c114 | real | Sunrise at lake kelimitu - Flores.jpg | Sunrise at Kelimutu Lake - Flores - East Nusa Tenggara | 2017-06-30 | scene 14
+c115 | real | South coast of Flores Island, Indonesia, 20250824 1044 3113.jpg | South coast of Flores Island, Indonesia | 2025-08-24 | scene 1
+c116 | real | West vent fountain sequence, Halema‘uma‘u, Kīlauea summit—Nov 1, 2021 (101050).j | A sequence of telephoto images of the west vent (spanning 4 seconds), within Halema‘uma‘u at Kīlauea summit. The west ve | Taken on 1 | scene 4
+c117 | real | Coral burbuja (Plerogyra sinuosa), Anilao, Filipinas, 2023-08-21, DD 40.jpg | Bubble coral (Plerogyra sinuosa), Anilao, Philippines. The "bubbles", of up to 2.5 cm (1 in) in diameter, are grape-size | 2023-08-21 | scene 6
+c118 | real | Volcanic Eruption in the Philippines Forces Thousands to Evacuate (NESDIS 2020-0 | On Jan. 12, 2020, the Himawari-8 satellite captured an image of the Philippines during the aftermath of Taal Volcano’s f | 13 January | scene 6
+c119 | real | Javan rusa herd at the Situbondo Bekol Savannah.jpg | A herd of Javan rusa in the Situbondo Bekol Savannah of Baluran National Park, Situbondo, East Java, Indonesia | 2018-12-20 | scene 7
+c120 | real | Plains Zebras and African Buffalo Herd.jpg | The animals are situated on the open grassy plains of the Ngorongoro Crater, Tanzania, with the steep wall of the volcan | 2026-07-18 | scene 11
+c121 | real | Grasstone.jpg | rumput seperti lumut yang menyelimuti bebatuan disekitar gunung kelimutu tampak mempesona dikala fajar mulai datang, sek | 23 Februar | scene 14
+c122 | real | Crater Lake August 2013 - clouds over lake.JPG | w:Crater Lake National Park in August 2013. | 2013-08-02 | scene 14
+c123 | real | Wae Rebo village, Flores Island, Indonesia, 20250824 0753 3029.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene 1
+c124 | real | Kebo Lumbung Pangan Tradisional Detusoko Ende.jpg | Kebo merupakan Lumbun pangan tradisonal di area persawahan Detusoko Kabupaten Ende | 2019-09-22 | scene 2
+c125 | real | Male Javan rusa resting at Baluran National Park.jpg | A male Javan rusa resting at the savannahs of the Bekol region in Baluran National Park, Situbondo, East Java, Indonesia | 2018-12-20 | scene 7
+c126 | real | AS14-73-10093.jpg | Color image from lunar orbit.This photo was used in Figure 18-15 of the Apollo 14 Preliminary Science Report (SP-272), w | 1971-02 | scene 11
+c127 | real | Earthset on the Far Side (art002e021219).jpg | art002e021219 (April 6, 2026) – Earthset captured through the Orion spacecraft window at 6:41 p.m. EDT, April 6, 2026, d | Taken on 6 | scene 14
+c128 | real | Wooden pavilions on the south coast of Flores Island, Indonesia, 20250824 1218 3 | Wooden seaside pavilions on the south coast of Flores Island, Indonesia | 2025-08-24 | scene 1
+c129 | real | Pantai Penggajawa Ende.jpg | Penggajawa Ende Beach is a beach located in Nangapanda District Ende Regency NTT Province | 2019-09-29 | scene 2
+c130 | real | Unidentified fly, Kawah Putih, Bandung 2014-08-21.jpg | Unidentified fly, Kawah Putih, Bandung 2014-08-21 | 2014-08-21 | scene 5
+c131 | real | Post-splash with droplets.jpg |  | scene 6
+c132 | real | Ash Plume over Australia (MODIS 2022-01-19).jpg | On January 15, 2022, the island nation of Tonga was rocked by a monumental eruption of the Hunga Tonga-Hunga Ha’apai vol | Taken on 1 | scene 6
+c133 | real | Javan Deer Rusa timorensis wounded (7880449230).jpg | Komodo Island INDONESIA | 1999-01-01 | scene 7
+c134 | real | Wooden pavilions on the south coast of Flores Island, Indonesia, 20250824 1059 3 | Wooden seaside pavilions on the south coast of Flores Island, Indonesia | 2025-08-24 | scene 1
+c135 | real | Unidentified fly, Kawah Putih, Bandung 2014-08-21 02.jpg | Unidentified fly, Kawah Putih, Bandung 2014-08-21 | 2014-08-21 | scene 5
+c136 | real | Sea Water Bubbles.jpg | Water bubbles at the surface of sea water | 2019-03-04 | scene 6
+c137 | real | NOAA-20 Spies Volcanic Activity at Mount Etna (NESDIS 2019-09-16).jpg | Mount Etna, the famous volcano on the Italian island of Sicily, has been spewing ash and red-hot chunks of lava known as | 16 Septemb | scene 6
+c138 | real | Javan Deer (Rusa timorensis) wounded (7880596696).jpg | Komodo Island, INDONESIA Scanned Slide from 2003 | 1999-01-01 | scene 7
+c139 | real | Approaching Flaugergues Crater (bird’s-eye view) ESA517118.jpg | This view is taken from a Mars Express flyover video of Flaugergues Crater on Mars.This image shows the beginning of the | 4 February | scene 11
+c140 | real | Earthset (art002e009288) (2×1 cropped).jpg | art002e009288 (April 6, 2026) – Earthset captured through the Orion spacecraft window at 6:41 p.m. EDT, April 6, 2026, d | Taken on 6 | scene 14
+v01 | VIDEO CLIP 10s, real | VIDEO CLIP: Decrease-of-Population-Divergence-in-Eurasian-Perch-(Perca-fluviatil | 3D nMDS of fatty acid composition. Animation of three dimensions of non-metric multidimensional scaling (nMDS) of fatty  | scene 5
+v02 | VIDEO CLIP 5.93s, real | VIDEO CLIP: Alaska’s Bubbling Lakes 5CV2bz g3u8.webm | Bubbles, bubbles, and more bubbles, in a steady stream. Many lakes in the boreal regions of Alaska are emitting methane, | scene 6
+v03 | VIDEO CLIP 10s, real | VIDEO CLIP: Separating-hydrogen-and-oxygen-evolution-in-alkaline-water-electroly | Supplementary Movie 3 Supplementary Movie 3 shows the H2 production process (Step1) using the non-precious (Ni-foam) HER | scene 6
+v04 | VIDEO CLIP 10s, real | VIDEO CLIP: Phreatomagmatic eruption of Taal Volcano on March 26, 2022.webm | LOOK: Footage of the phreatomagmatic eruption of Taal Main Crater from onset at 7:22 AM to 8:59 AM, 26 March 2022, recor | scene 8
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Telugu wedding ritual video | Bride and groom hold betel leaves with traditional paste during a Telugu wedding ritual. wedding, Telugu wedding, South  | scene 13
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Hindu aarti ritual Video | Hindu aarti ritual with flames and worshippers at night in India. aarti, Hindu ritual, fire, flame, torch, priest, worsh | scene 9
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Yellow sulfur fumarole Video | Close-up of vivid yellow sulfur deposits surrounding a geothermal volcanic vent. sulfur, fumarole, geothermal, volcanic  | scene 4
+v09 | VIDEO CLIP 6s, STOCK | VIDEO CLIP: Volcanic landscape drive at sunrise Video | An off-road vehicle drives across a volcanic landscape at sunrise. mountain, Indonesia, landscape, nature, crater, Java, | scene 10
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snowy forest at sunrise Video | Sunrise lights a snow-covered forest as the camera glides through a quiet winter woodland. trees, forest, sunrise, snow, | scene 7
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Stone cottage in a winter landscape Video | A stone cottage with chimneys stands in a frosty winter landscape. cottage, stone house, winter, frost, rural, landscape | scene 11
+v11 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Moraine Lake and Rocky Mountains Video | Turquoise Moraine Lake and majestic Rocky Mountains in Canada's Banff National Park. moraine lake, banff national park,  | scene 12
+v12 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: São Miguel volcanic crater lake aerial view Video | Aerial view of a volcanic crater lake surrounded by green hills on São Miguel in the Azores. crater lake, lagoon, aerial | scene 14
+v13 | VIDEO CLIP 9.2s, STOCK | VIDEO CLIP: Geothermal mud volcanoes Video | Geothermal mud volcanoes bubble and ooze across the cracked landscape near California’s Salton Sea. mud volcano, Salton  | scene 1
+a01 | AI STILL | kelimutu-cold-open | Three vibrant crater lakes with different colors, jagged volcanic rims, dramatic morning mist | scene 1
+a02 | AI STILL | shifting-water-colors | A split-screen effect showing the transition of lake water from deep blue to murky black, ripples, volcanic reflection. | scene 1
+a03 | AI STILL | dutch-discovery | Silhouette of a Dutch military officer in 1915 uniform looking over a vast crater, sepia tones | scene 2
+a04 | AI STILL | flores-landscape | A vast, rolling mountainous terrain in Flores, lush green slopes transitioning into barren volcanic rock, distant horizo | scene 2
+a05 | AI STILL | chemical-reaction | Microscopic view of iron and manganese minerals swirling in acidic water, glowing orange and green | scene 3
+a06 | AI STILL | seventy-degree-walls | A vertical perspective looking down at a steep, 70-degree volcanic crater wall, loose scree, sharp jagged edges. | scene 3
+a07 | AI STILL | acid-corrosion | A metal object partially dissolved in bubbling turquoise water, steam rising, harsh light | scene 4
+a08 | AI STILL | boiling-vents | Underwater volcanic vents releasing thick gas bubbles into a dark lake bed, eerie blue light | scene 5
+a09 | AI STILL | eroded-volcanic-rock | Close-up of porous, chemically weathered volcanic rock with streaks of mineral deposits, harsh textures. | scene 5
+a10 | AI STILL | ancient-fight | Two powerful silhouettes of sorcerers clashing on a mountain peak, lightning in the background, dark atmosphere | scene 6
+a11 | AI STILL | sulfur-deposits | Vibrant yellow sulfur crystals encrusted on dark, porous volcanic rock, steam vents in the background. | scene 6
+a12 | AI STILL | lake-of-elders | A deep black lake surrounded by grey cliffs, a single white bird flying over, cold moonlight | scene 7
+a13 | AI STILL | lake-of-young | A bright turquoise lake with yellow sulfur stains on the edges, steep 70-degree walls, harsh sunlight | scene 8
+a14 | AI STILL | turquoise-lake-depths | A high-angle view of a bright turquoise lake, clear water showing deep underwater mineral formations, sunlight reflectin | scene 8
+a15 | AI STILL | lake-of-wicked | A thick blood-red lake surface with dark swirls, heavy steam rising, ominous red glow | scene 9
+a16 | AI STILL | black-lake-calm | A perfectly still, ink-black lake surface reflecting the grey sky, silent and serene, dark volcanic cliffs. | scene 9
+a17 | AI STILL | future-eruption | A sudden plume of white steam exploding from a calm lake surface, rocks flying, chaotic light | scene 10
+a18 | AI STILL | blood-red-surface | Close-up of viscous, blood-red water surface with dark, swirling mineral patterns, steam rising. | scene 11
+a19 | AI STILL | ominous-crater-rim | Jagged, dark volcanic rock formations surrounding a deep red lake, sharp shadows, gloomy atmosphere. | scene 11
+a20 | AI STILL | gas-monitoring-station | A rugged, weather-worn scientific sensor station perched on a cliff edge, metallic structure, volcanic landscape. | scene 12
+a21 | AI STILL | geothermal-steam-vents | A cluster of steaming fumaroles on a rocky slope, sulfurous yellow deposits, wisps of white gas rising into the air. | scene 12
+a22 | AI STILL | stone-altar | An ancient, moss-covered stone slab at the edge of a crater, scattered offerings of tropical leaves and dried fruit, mis | scene 13
+a23 | AI STILL | ritual-offering-site | A flat, weathered rock surface near the water's edge, small piles of colorful volcanic stones and natural debris. | scene 13
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 55.9s)
+  0.40  Bayangkan sebuah tempat di mana air bisa berubah dari biru cerah menjadi merah darah atau hitam pekat dalam waktu singkat, tanpa peringatan sama sekali.
+  8.69  Di puncak Gunung Kelimutu, Flores, fenomena ini bukan sekadar ilusi mata.
+  14.49  Antara bulan Januari hingga November dua ribu enam belas saja, warna danau-danau ini tercatat berubah sebanyak enam kali.
+  21.69  Para ilmuwan menemukan bahwa tingkat keasaman di sini sangat ekstrem, dengan pH yang pernah tercatat serendah nol koma lima, cukup kuat untuk melarutkan banyak benda.
+  31.12  Namun, yang paling membingungkan adalah bagaimana tiga danau yang berada di puncak gunung yang sama bisa memiliki warna yang berbeda-beda dan berubah secara independen satu sama lain.
+  41.03  Mengapa alam menciptakan laboratorium kimia yang begitu tidak terduga di ketinggian seribu enam ratus tiga puluh sembilan meter?
+  47.83  Apakah ini murni proses geologi, atau ada sesuatu yang lebih dalam yang dipercayai oleh masyarakat setempat selama berabad-abad?
+SCENE 02 (chapter card: PENEMUAN AWAL) (length 57.5s)
+  0.40  Gunung Kelimutu terletak sekitar lima puluh kilometer di sebelah timur Ende, ibu kota Kabupaten Ende di Provinsi Nusa Tenggara Timur.
+  8.30  Keberadaan danau ajaib ini mulai menarik perhatian dunia luar setelah dilaporkan oleh seorang komandan militer Belanda bernama B. van Suchtelen pada tahun seribu sembilan ratus lima belas.
+  17.84  Namun, namanya baru benar-benar dikenal luas setelah Y.
+  22.22  Bouman menulis tentang keindahan dan keangkeran situs ini pada tahun seribu sembilan ratus dua puluh sembilan.
+  28.34  Untuk mencapai tempat ini, wisatawan biasanya menempuh perjalanan darat selama tiga jam dari Ende menuju desa Moni, lalu melanjutkan berkendara sejauh tiga belas kilometer selama empat puluh lima menit menuju area parkir.
+  40.36  Biaya sewa mobil seperti Toyota Innova di sini bisa mencapai satu juta lima ratus ribu rupiah per hari.
+  46.53  Sejak tahun seribu sembilan ratus sembilan puluh dua, kawasan ini telah ditetapkan sebagai Taman Nasional Kelimutu untuk melindungi keanekaragaman hayati dan keunikan geologinya yang langka.
+SCENE 03 (length 55s)
+  0.40  Kita mulai tangga ketakutan kita di Level Satu: Keindahan yang Menipu.
+  5.26  Dari kejauhan, danau-danau ini tampak seperti permata berwarna-warni yang tenang, namun kenyataannya jauh lebih berbahaya.
+  13.19  Dinding kawah yang memisahkan danau-danau ini sangat terjal dengan sudut kemiringan mencapai tujuh puluh derajat dan ketinggian antara lima puluh hingga seratus lima puluh meter.
+  22.15  Batas antar danau hanyalah dinding batu sempit yang sangat mudah longsor.
+  26.82  Meskipun pemandangannya sangat memukau, terutama saat matahari terbit, pengunjung dilarang keras melewati pagar pengaman.
+  34.22  Kelimutu sendiri adalah bagian dari Busur Sunda, sebuah busur vulkanik yang terbentuk akibat subduksi Lempeng Indo-Australia di bawah Lempeng Eurasia.
+  42.98  Aktivitas tektonik ini menciptakan tekanan luar biasa di bawah tanah, yang menjadikan keindahan permukaan danau ini sebenarnya adalah tanda dari kekuatan vulkanik yang masih aktif dan bisa bergejolak kapan saja.
+SCENE 04 (chapter card: LEVEL I: REAKSI EKSTREM) (length 56.8s)
+  0.40  Beyond the surface visuals, the true nature of these craters lies in their complex geochemical identity.
+  6.97  Scientific analysis reveals that these are not merely pools of water, but rather cool, acid-sulfate-chloride brines.
+  14.73  Geochemical studies have uncovered a surprising reality: the lakes are heavily enriched with ore metals, specifically showing high concentrations of zinc and lead.
+  24.54  This indicates that the lakes are not isolated reaction vessels; instead, they are fed by deep-seated geothermal circulation systems that transport tonnes of minerals from the earth's interior over centuries.
+  36.42  This constant flux of elements from below creates a unique chemical fingerprint for each crater.
+  42.42  While the surface colors shift, the underlying mineral composition remains a testament to the intense, hidden geological activity that continuously reshapes the environment within these volcanic basins, far beneath the reach of human observation.
+SCENE 05 (length 54s)
+  0.40  Aktivitas geokimia ini menciptakan lingkungan yang sangat kompleks di dalam danau.
+  5.51  Secara ilmiah, danau-danau ini bukanlah sekadar genangan air, melainkan kolam air asam sulfat-klorida yang dingin dengan kandungan logam berat yang tinggi, khususnya seng dan timbal.
+  16.29  Danau-danau ini bukanlah wadah reaksi tertutup; mereka terus disuplai oleh sistem sirkulasi panas bumi dari kedalaman bumi yang membawa mineral selama berabad-abad.
+  25.37  Studi menunjukkan bahwa air danau mendekati titik jenuh dengan gipsum dan anhidrit.
+  30.86  Selain itu, terdapat akumulasi mineral spesifik seperti oksida besi, tembaga, dan arsenik yang mengendap di dasar danau.
+  39.47  Aliran mineral yang konstan dari bawah inilah yang membentuk sidik jari kimia unik bagi setiap kawah, menjadikannya laboratorium geokimia alami yang terus berubah dan membentuk kembali lingkungan di dalam cekungan vulkanik ini, jauh dari jangkauan pengamatan manusia.
+SCENE 06 (chapter card: LEVEL III: SUARA MENDIDIH) (length 46s)
+  0.40  Reaksi kimia agresif ini tidak hanya melarutkan batuan vulkanik, tetapi juga menciptakan endapan mineral spesifik di dasar danau.
+  8.22  Studi menunjukkan bahwa ketiga danau ini mendekati titik jenuh dengan gipsum dan anhidrit.
+  13.96  Pada danau yang paling asam, terdapat akumulasi belerang murni dan pirit, sementara danau lainnya jenuh dengan oksida besi, serta berbagai mineral tembaga dan arsenik.
+  24.28  Secara ilmiah, danau-danau ini merupakan kolam air asam sulfat-klorida yang dingin dengan kandungan logam berat yang tinggi.
+  31.67  Komposisi kimia yang kompleks ini mencerminkan sistem sirkulasi panas bumi dari kedalaman bumi yang terus mengalirkan material selama berabad-abad, menjadikannya laboratorium geokimia alami yang terus berubah dan membentuk kembali lingkungan di dalam cekungan vulkanik ini.
+SCENE 07 (length 54.7s)
+  0.40  Kita sampai di Level Lima: Sejarah Ledakan.
+  4.22  Meskipun saat ini dianggap tertidur, Kelimutu memiliki catatan aktivitas vulkanik yang menakutkan.
+  10.55  Peristiwa besar pertama yang tercatat terjadi pada tahun seribu delapan ratus enam puluh lima, berupa erupsi freatik yang berlangsung selama lebih dari lima tahun.
+  19.29  Erupsi freatik terjadi ketika air tanah dipanaskan oleh magma hingga meledak menjadi uap air yang dahsyat.
+  25.63  Setelah itu, terjadi ledakan hidrotermal pada tahun seribu sembilan ratus tiga puluh delapan dan seribu sembilan ratus enam puluh delapan.
+  33.57  Pada erupsi terakhir di tahun enam puluh delapan, terjadi ledakan kecil yang mengeluarkan abu dan gas, meskipun tidak ada aliran lava yang signifikan.
+  42.33  Sejarah ini menunjukkan bahwa danau-danau cantik ini sebenarnya adalah lubang-lubang ledakan yang bisa kembali memuntahkan material vulkanik kapan saja jika tekanan gas di bawahnya melampaui batas ketahanan air di atasnya.
+SCENE 08 (chapter card: LEVEL V: LEDAKAN HIDROTERMAL) (length 58.1s)
+  0.40  Di Level Enam, kita memasuki dunia legenda Lio yang kelam.
+  4.80  Konon, dahulu kala hidup dua orang sakti bernama Ata Mbupu yang baik hati dan Ata Polo, seorang penyihir jahat yang suka memangsa manusia.
+  13.43  Mereka awalnya berteman, hingga suatu hari dua anak yatim piatu meminta perlindungan pada Ata Mbupu.
+  19.55  Ata Polo ingin memangsa anak-anak itu, namun Ata Mbupu melindunginya.
+  24.45  Pertarungan hebat pun terjadi di puncak gunung.
+  27.95  Dalam upaya terakhirnya, Ata Mbupu mengeluarkan kesaktian yang memicu gempa bumi dahsyat.
+  33.80  Ata Mbupu melesat ke dasar bumi dan menghilang, sementara Ata Polo yang mencoba mengejarnya ikut terkubur hidup-hidup.
+  41.08  Dari tempat mereka lenyap, munculah lubang-lubang besar yang kemudian terisi air dan menjadi danau.
+  47.22  Masyarakat percaya bahwa warna danau yang berubah-ubah adalah tanda bahwa kekuatan kedua penyihir ini masih bergejolak di bawah sana, saling bertarung memperebutkan pengaruh di alam baka.
+SCENE 09 (length 48.5s)
+  0.40  Naik ke Level Tujuh, kita membahas Tiwu Ata Mbupu, atau Danau Orang Tua.
+  6.01  Danau ini terletak paling barat dan biasanya berwarna biru tua atau hitam pekat.
+  11.18  Menurut kepercayaan suku Lio, danau ini adalah tempat berkumpulnya jiwa-jiwa orang tua yang telah meninggal dunia setelah menjalani hidup yang bijaksana.
+  19.60  Suasana di sekitar danau ini sering digambarkan lebih dingin dan tenang dibandingkan dua danau lainnya.
+  25.72  Secara geologi, danau ini jarang menunjukkan aktivitas fumarole yang terlihat di permukaan, yang selaras dengan reputasinya sebagai tempat peristirahatan yang damai bagi mereka yang telah menyelesaikan perjalanan hidupnya.
+  37.82  Namun, warna hitamnya yang pekat sering kali memberikan kesan misterius dan mendalam, seolah-olah menyimpan rahasia dari masa lalu yang tidak boleh diganggu oleh manusia yang masih hidup.
+SCENE 10 (chapter card: LEVEL VII: JIWA MUDA) (length 53.7s)
+  0.40  Di Level Delapan, terdapat Tiwu Nua Muri Kooh Tai, atau Danau Pemuda dan Gadis.
+  6.29  Danau tengah ini biasanya berwarna pirus atau hijau cerah yang sangat kontras.
+  11.26  Masyarakat percaya bahwa ini adalah tempat bagi jiwa-jiwa mereka yang meninggal di usia muda.
+  16.89  Secara ilmiah, danau ini adalah yang paling aktif secara vulkanik.
+  21.60  Suhu airnya sering kali lebih tinggi dan menunjukkan aktivitas fumarole yang kuat, ditandai dengan endapan belerang kuning di tepiannya.
+  29.34  Pada tahun seribu sembilan ratus tiga puluh delapan, suhu air di sini dilaporkan sempat mencapai enam puluh lima derajat Celcius dan warnanya berubah menjadi putih.
+  38.49  Kontras antara warna hijau yang indah dengan aktivitas bawah air yang bergejolak menciptakan perasaan yang tidak tenang, seolah-olah mencerminkan energi jiwa-jiwa muda yang pergi terlalu cepat dan masih memiliki semangat yang meluap-luap di dalam kawah sedalam seratus dua puluh tujuh meter ini.
+SCENE 11 (length 50.8s)
+  0.40  Sampai di Level Sembilan, kita menghadapi Tiwu Ata Polo, yang dikenal sebagai Danau Penyihir atau Danau Terpesona.
+  8.01  Ini adalah tempat yang paling ditakuti karena dipercaya sebagai tempat berkumpulnya jiwa-jiwa orang jahat atau mereka yang mempraktikkan ilmu hitam semasa hidupnya.
+  16.55  Danau ini adalah yang paling tidak terduga; warnanya sering berubah menjadi merah darah, cokelat tua, atau hijau gelap yang sangat pekat.
+  24.97  Perubahan warna di sini sering kali dimulai dari dinding kawah dan menjalar ke tengah dalam hitungan hari.
+  31.07  Konsentrasi sulfur dan aktivitas gelembung gas di dekat pantai sangat mempengaruhi perubahan warnanya.
+  37.17  Bagi warga lokal, ketika Tiwu Ata Polo berubah warna menjadi merah darah, itu adalah pertanda bahwa arwah-arwah di dalamnya sedang gelisah, dan mereka harus segera memberikan sesajen untuk menenangkan kekuatan alam yang dahsyat tersebut.
+SCENE 12 (chapter card: LEVEL IX: DANAU PENYIHIR) (length 50.8s)
+  0.40  Meskipun danau-danau ini menjadi pusat perhatian, upaya untuk melakukan penelitian langsung di dalamnya menghadapi tantangan logistik yang luar biasa.
+  8.82  Dinding kawah yang mengelilingi danau-danau ini sangat terjal dan rapuh, menciptakan penghalang fisik yang berbahaya bagi para peneliti yang ingin mendekat.
+  17.18  Akses langsung ke permukaan air hampir mustahil dilakukan secara manual karena risiko longsor pada tebing batu yang sempit.
+  24.21  Akibatnya, para ilmuwan terpaksa mengandalkan sistem pengambilan sampel jarak jauh, seperti penggunaan kabel yang dibentangkan melintasi kawah, untuk mendapatkan data yang diperlukan.
+  34.79  Keterbatasan akses ini membuat pengumpulan data rutin menjadi sangat sulit dilakukan, sehingga memahami dinamika vulkanik di balik perubahan warna yang misterius ini tetap menjadi tantangan besar bagi dunia sains, yang memaksa para peneliti untuk bekerja dengan segala keterbatasan medan yang ekstrem ini.
+SCENE 13 (length 51.1s)
+  0.40  Di balik segala keterbatasan akses tersebut, kehidupan adat tetap terjaga melalui ritme yang pasti.
+  6.63  Setiap tanggal empat belas Agustus, masyarakat Lio menggelar upacara "Feed the Spirit of the Forefathers" atau memberi makan arwah leluhur.
+  15.06  Dalam momen ini, sesajen berupa daging babi, sirih pinang, nasi, dan barang berharga lainnya diletakkan di atas batu-batu upacara di tepi danau, diiringi tarian adat sebagai bentuk penghormatan.
+  27.69  Bagi siapa pun yang berkunjung, mematuhi aturan adat adalah kewajiban mutlak.
+  32.80  Pengunjung dilarang keras membuang benda apa pun ke dalam danau dan harus menjaga ketenangan di area kawah.
+  38.82  Aturan ini bukan sekadar tata tertib wisata, melainkan bentuk penghormatan nyata terhadap kesucian situs ini, memastikan bahwa aktivitas manusia tidak mengganggu kedamaian yang dipercaya bersemayam di sana.
+SCENE 14 (chapter card: MISTERI ABADI) (length 43.4s)
+  0.40  Hingga hari ini, Kelimutu tetap menjadi salah satu tempat paling aneh di bumi, di mana sains dan legenda hidup berdampingan dalam harmoni yang misterius.
+  9.28  Kita mungkin tahu tentang oksidasi besi, tetapi kita tetap tidak bisa menjelaskan mengapa alam memilih puncak ini untuk menampilkan tarian warna yang begitu dramatis.
+  18.50  Danau-danau ini akan terus berubah, menyimpan rahasia jiwa-jiwa yang dipercayai bersemayam di dalamnya, sementara kita hanya bisa memandang dari tepian kawah yang rapuh.
+  28.24  Apakah Anda berani menatap langsung ke dalam air merah Tiwu Ata Polo saat kabut mulai turun?
+  33.48  Jangan lupa untuk menghargai setiap langkah di tanah suci ini.
+  37.43  Subscribe untuk menjelajahi lebih banyak tempat aneh di Indonesia bersama Bumi Aneh.
