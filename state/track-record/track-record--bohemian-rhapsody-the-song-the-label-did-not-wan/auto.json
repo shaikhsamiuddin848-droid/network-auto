@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T16:21:14.313Z",
+   "at": "2026-12-29T17:04:28.481Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-track-record--bohemian-rhapsody-the-song-the-label-did-not-wan/draft-preview.mp4",
+    "realPct": 71,
+    "aiPct": 0,
+    "warnings": 26,
+    "summary": "100 shots · 11.9 min · real 71% · AI 0% · graphics 17% · stock 12% · 7 video clips · 14 mood shots (real ≥ 10% required)"
+   },
+   "seconds": 2593
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-29T17:04:28.482Z"
   },
   "delivery": {
    "status": "todo"
@@ -135,5 +147,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 100 shots · 11.9 min · real 71% · AI 0% · graphics 17% · stock 12% · 7 video clips (real ≥ 10% required)"
   }
  ],
- "updated": "2026-12-29T16:10:43.278Z"
+ "updated": "2026-12-29T17:04:28.482Z"
 }
