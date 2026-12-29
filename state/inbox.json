@@ -827,5 +827,14 @@
   "url": "",
   "at": "2026-12-29T12:40:43.654Z",
   "from": "network-hq"
+ },
+ {
+  "id": "f37e8e92-51f8-4fbc-8d4a-77d903e12919",
+  "type": "start",
+  "slug": "crooked-borders--baarle-the-town-with-a-border-through-its-front",
+  "channel": "crooked-borders",
+  "topic": "Baarle: the town with a border through its front doors",
+  "at": "2026-12-29T12:55:43.906Z",
+  "from": "network-hq"
  }
 ]
