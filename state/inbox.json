@@ -913,5 +913,15 @@
   "url": "",
   "at": "2026-12-29T16:38:04.974Z",
   "from": "network-hq"
+ },
+ {
+  "id": "033cc08c-3104-4e28-9b1c-8587796ad8ca",
+  "type": "approve",
+  "slug": "sobreviventes--antonio-sena-36-days-in-the-amazon-after-a-crash",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-29T17:05:45.963Z",
+  "from": "network-hq"
  }
 ]
