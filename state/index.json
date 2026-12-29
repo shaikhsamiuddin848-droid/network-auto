@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:22:55.615Z",
+ "updated": "2026-12-29T17:24:07.729Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1656,7 +1656,7 @@
    "slug": "sobreviventes--antonio-sena-36-days-in-the-amazon-after-a-crash",
    "channel": "sobreviventes",
    "topic": "Antônio Sena: 36 days in the Amazon after a crash (2021)",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -1670,20 +1670,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-29T13:39:23.277Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "36 dias na Amazônia: o piloto que andou para o leste",
-   "updated": "2026-12-29T13:39:23.277Z",
+   "updated": "2026-12-29T17:23:22.541Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-sobreviventes--antonio-sena-36-days-in-the-amazon-after-a-crash/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-sobreviventes--antonio-sena-36-days-in-the-amazon-after-a-crash/sobreviventes--antonio-sena-36-days-in-the-amazon-after-a-crash.mp4"
   },
   {
    "slug": "terre-etrange--mont-saint-michel-s-tides",
