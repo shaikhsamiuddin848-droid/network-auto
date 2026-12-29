@@ -1,5 +1,5 @@
 You are the picture editor for the faceless YouTube channel BUMI ANEH (Indonesian, engine E1 Doc-VO). Video: "Misteri Perubahan Warna Tiga Danau di Puncak Kelimutu".
-I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+I am attaching 11 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
 FORMAT "FEAR LADDER": places climb a 1-10 scariness ladder; scariest last
 SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Indonesian): ladder (TANGGA KETAKUTAN), counter (LEVEL).
 
@@ -205,6 +205,31 @@ a20 | AI STILL | gas-monitoring-station | A rugged, weather-worn scientific sens
 a21 | AI STILL | geothermal-steam-vents | A cluster of steaming fumaroles on a rocky slope, sulfurous yellow deposits, wisps of white gas rising into the air. | scene 12
 a22 | AI STILL | stone-altar | An ancient, moss-covered stone slab at the edge of a crater, scattered offerings of tropical leaves and dried fruit, mis | scene 13
 a23 | AI STILL | ritual-offering-site | A flat, weathered rock surface near the water's edge, small piles of colorful volcanic stones and natural debris. | scene 13
+v16 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Handwriting a reminder in a planner Video | A hand writes “Save the date” in a planner and circles the reminder. calendar, planner, appointment, reminder, date, han | scene 1
+v15 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Tenerife rocky coast and wooden stairs video | Sunny view of the Tenerife coast, with ocean waves, volcanic cliffs and wooden steps. ocean, sea, coastline, wave, cliff | scene 3
+v14 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Winding mountain road in Vietnam Video | Aerial view of a winding mountain road through the forested landscape of Hà Giang, Vietnam. dirt road, mountain path, st | scene 2
+v18 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial scrap metal recycling Video | Aerial view of scrap metal loading at a recycling yard beside a port. scrap metal, recycling, scrapyard, port, cargo shi | scene 4
+v19 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Iceland geothermal vent aerial video | Aerial view of a steaming geothermal vent amid colorful mineral-rich terrain in Iceland. geothermal, fumarole, steam, ho | scene 5
+v17 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial video of a lush tropical mountain forest | Aerial view of lush tropical mountain forest and a rugged rocky ridge. mountain, rainforest, tropical forest, jungle, mo | scene 3
+v20 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Volcanic eruption and lava flow Video | Lava flows from an Icelandic volcano as smoke rises above the dark landscape. volcano, Iceland, eruption, smoke, fire, l | scene 7
+v21 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Misty redwood forest video | Low-angle view of towering redwood trees and ferns in a misty forest. trees, forest, woods, fog, haze, outdoors, nature, | scene 9
+v22 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Rain on green plant leaves video | Rain falls on fresh green leaves of a garden plant in close-up. garden, rain, raindrops, plant, foliage, green, nature,  | scene 10
+v24 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial view of an alpine ridge Video | Aerial view of a rugged alpine ridge beneath a clear blue sky. mountain, mountain range, alpine, ridge, peak, rocky, lan | scene 12
+v23 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunset over calm ocean water Video | A glowing sunset over calm ocean water, with gentle waves and a shimmering reflection. seascape, sunset, ocean, horizon, | scene 11
+v25 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Elephant reaches for an apple from a zookeeper Video | A zookeeper offers an elephant an apple beside a pool at the zoo. elephant, apple, zookeeper, feeding, trunk, tusk, zoo, | scene 13
+v27 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial view of Ijen crater lake Video | Aerial view of Ijen crater lake as steam rises above the volcanic landscape. ijen, crater, indonesia, mine, volcano, fog | scene 1
+v26 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunrise over the Swiss Alps video | Sunrise over the Swiss Alps above a sea of clouds. sunrise, Tödi, Alps, mountain, range, mist, misty-landscape, sea-of-c | scene 14
+v28 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Winding Alpine Road Video | Aerial drone view of a winding road crossing a quiet alpine meadow. aerial, road, highway, drive, car, alps, asphalt, ae | scene 2
+v30 | VIDEO CLIP 9s, STOCK | VIDEO CLIP: Scientist Examining Green Liquid in Laboratory Video | Scientist in safety goggles examines a flask of bright green liquid in a laboratory. scientist, woman, laboratory, chemi | scene 4
+v29 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Woman walking through a rural gate Video | A woman walks away through an open wooden gate on a rural dirt path. woman, walking, walking-away, wooden-gate, open-gat | scene 3
+v31 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Icelandic geothermal landscape video | Aerial view of a vast geothermal landscape with mineral-rich slopes in Iceland. geothermal, volcanic, landscape, Iceland | scene 5
+v32 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Steam rising from an open manhole Video | Steam rises from an open manhole beside a hose on a wet city street. manhole, sewer, steam, water-vapor, hose, corrugate | scene 6
+v33 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Steaming pot Video | Steam rises from a hot black pot in soft backlight. pot, cooking, steam, steaming, hot, food, kettle, kitchen, heat, war | scene 7
+v34 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snowy Alps aerial view Video | Aerial view of snow-covered peaks and rugged ridges in the French Alps. mountain, drone, glacier, alpine, landscape, nat | scene 8
+v35 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Traditional wooden Zille boat on Lake Hallstatt Video | A man travels in a traditional wooden Zille boat across Lake Hallstatt in the Austrian Alps. boat, wooden-boat, man, fis | scene 9
+v36 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Geothermal sulfur fumarole Video | A yellow sulfur fumarole bubbles and releases steam in a geothermal area. volcano, sulfur, fumarole, geothermal, hot-spr | scene 10
+v37 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Bubbling geothermal mud pool video | Close-up of bubbling gray mud in a geothermal pool in Iceland. boiling mud, icelandic, mud, geothermal, hot, thermal, bo | scene 11
+v38 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Financial analysis on a laptop Video | Person analyzes financial charts and spreadsheets on a laptop in an office. investment, money, wealth, laptop, graph, pr | scene 12
 
 ========== NARRATION (start time in seconds | sentence) ==========
 SCENE 01 (length 55.9s)
