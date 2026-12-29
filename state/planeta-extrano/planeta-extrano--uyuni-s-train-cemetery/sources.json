@@ -2,15 +2,15 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "title": "Salar de Uyuni",
-  "url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni",
+  "title": "Uyuni",
+  "url": "https://en.wikipedia.org/wiki/Uyuni",
   "file": "more-10.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "Uyuni",
-  "url": "https://en.wikipedia.org/wiki/Uyuni",
+  "title": "Salar de Uyuni",
+  "url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni",
   "file": "more-11.txt"
  },
  {
@@ -18,13 +18,13 @@
   "kind": "wikipedia",
   "title": "History of rail transport in Bolivia",
   "url": "https://en.wikipedia.org/wiki/History_of_rail_transport_in_Bolivia",
-  "file": "more-12.txt"
+  "file": "more-19.txt"
  },
  {
   "id": "S4",
   "kind": "web",
   "title": "lonelyplanet.com/bolivia/uyuni/attractions/cementerio-de-trenes/a/poi-sig/467252/363148",
   "url": "https://www.lonelyplanet.com/bolivia/uyuni/attractions/cementerio-de-trenes/a/poi-sig/467252/363148",
-  "file": "more-25.md"
+  "file": "more-22.md"
  }
 ]

@@ -17,18 +17,23 @@
    "status": "done",
    "error": null,
    "started": "2026-12-28T11:57:16.910Z",
-   "at": "2026-12-28T11:57:18.236Z",
+   "at": "2026-12-29T08:22:03.406Z",
    "result": {
     "byClaude": true
    },
-   "seconds": 0
+   "seconds": 0,
+   "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-28T11:57:18.237Z"
+   "status": "done",
+   "at": "2026-12-29T08:22:14.156Z",
+   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 2237 words",
+   "request": null,
+   "error": null
   },
   "approve_script": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-29T08:22:03.409Z"
   },
   "voice": {
    "status": "todo"
@@ -58,6 +63,52 @@
    "status": "todo"
   }
  },
- "log": [],
- "updated": "2026-12-28T11:57:18.237Z"
+ "log": [
+  {
+   "at": "2026-12-29T08:14:48.392Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-29T08:14:48.394Z",
+   "stage": "factcheck",
+   "note": "Claude: 2212 words, 16 scenes · ⚠ title is 61 characters"
+  },
+  {
+   "at": "2026-12-29T08:16:12.530Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-29T08:16:12.532Z",
+   "stage": "factcheck",
+   "note": "Claude: 2259 words, 16 scenes · ⚠ title is 61 characters"
+  },
+  {
+   "at": "2026-12-29T08:21:39.099Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-29T08:21:39.101Z",
+   "stage": "factcheck",
+   "note": "Claude: 2240 words, 16 scenes · ⚠ title is 61 characters"
+  },
+  {
+   "at": "2026-12-29T08:22:03.406Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-29T08:22:03.408Z",
+   "stage": "factcheck",
+   "note": "Claude: 2237 words, 16 scenes · ⚠ title is 61 characters"
+  },
+  {
+   "at": "2026-12-29T08:22:14.156Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 2237 words"
+  }
+ ],
+ "updated": "2026-12-29T08:22:14.156Z"
 }

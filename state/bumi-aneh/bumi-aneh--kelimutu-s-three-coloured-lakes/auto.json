@@ -39,9 +39,10 @@
   },
   "voice": {
    "status": "failed",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
-   "started": "2026-12-29T08:09:20.879Z",
-   "at": "2026-12-29T08:09:22.261Z"
+   "error": "node scripts/explainer.mjs voice bumi-aneh/bumi-aneh--kelimutu-s-three-coloured-lakes failed: ✗ this voice is already being made by another run\n",
+   "started": "2026-12-29T08:18:11.965Z",
+   "at": "2026-12-29T08:18:12.096Z",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)"
   },
   "photos": {
    "status": "todo"
@@ -108,7 +109,12 @@
    "at": "2026-12-29T07:56:16.767Z",
    "stage": "approve_script",
    "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-29T08:18:11.918Z",
+   "stage": "voice",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)"
   }
  ],
- "updated": "2026-12-29T08:09:22.261Z"
+ "updated": "2026-12-29T08:18:12.096Z"
 }
