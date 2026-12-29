@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:04:04.874Z",
+ "updated": "2026-12-29T09:18:14.011Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1039,8 +1039,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -1048,13 +1048,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-29T09:17:52.564Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "A Slow Journey From Earth to the Edge of the Universe",
-   "updated": "2026-12-29T08:45:11.278Z",
+   "updated": "2026-12-29T09:17:52.564Z",
    "preview": null,
    "final": null
   },
