@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:19:13.296Z",
+ "updated": "2026-12-29T12:41:25.271Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1598,8 +1598,8 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
-    "voice": "todo",
+    "approve_script": "done",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -1609,13 +1609,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-23T01:32:01.029Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
-   "error": null,
+   "since": "2026-12-29T12:41:20.283Z",
+   "stage": "voice",
+   "stageStatus": "failed",
+   "who": "auto",
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "The Korean Wave Began in 1997 With a Family TV Drama",
-   "updated": "2026-12-23T01:32:01.029Z",
+   "updated": "2026-12-29T12:41:20.283Z",
    "preview": null,
    "final": null
   },

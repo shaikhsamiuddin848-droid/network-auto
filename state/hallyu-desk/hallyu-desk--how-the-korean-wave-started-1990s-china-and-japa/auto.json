@@ -32,11 +32,16 @@
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-23T01:32:01.029Z"
+   "status": "done",
+   "at": "2026-12-29T12:41:18.508Z",
+   "note": "approved online: automatic approval",
+   "error": null
   },
   "voice": {
-   "status": "todo"
+   "status": "failed",
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "started": "2026-12-29T12:41:18.532Z",
+   "at": "2026-12-29T12:41:20.283Z"
   },
   "photos": {
    "status": "todo"
@@ -73,7 +78,12 @@
    "at": "2026-12-23T01:31:17.113Z",
    "stage": "factcheck",
    "note": "Claude: 1409 words, 13 scenes"
+  },
+  {
+   "at": "2026-12-29T12:41:18.508Z",
+   "stage": "approve_script",
+   "note": "approved online: automatic approval"
   }
  ],
- "updated": "2026-12-23T01:32:01.029Z"
+ "updated": "2026-12-29T12:41:20.283Z"
 }
