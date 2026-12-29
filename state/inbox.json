@@ -960,5 +960,15 @@
   "url": "",
   "at": "2026-12-29T17:45:44.658Z",
   "from": "network-hq"
+ },
+ {
+  "id": "07051144-b5bb-4c5a-9ccf-85b8d6f8b03f",
+  "type": "approve",
+  "slug": "sleepy-cosmos--a-slow-journey-from-earth-to-the-edge-of-the-uni",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-29T19:45:43.959Z",
+  "from": "network-hq"
  }
 ]
