@@ -747,5 +747,15 @@
   "topic": "The Cave of the Crystals, Naica",
   "at": "2026-12-28T14:55:44.088Z",
   "from": "network-hq"
+ },
+ {
+  "id": "40f8bf23-35a7-42e7-bcb0-5912d747b0ed",
+  "type": "approve",
+  "slug": "bumi-aneh--kelimutu-s-three-coloured-lakes",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-29T07:55:43.787Z",
+  "from": "network-hq"
  }
 ]
