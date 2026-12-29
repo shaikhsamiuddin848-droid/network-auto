@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_XwBDVMuG0b0ApxhJ66q3",
-    "name": "Vidhita - Warm & Clear",
+    "engine": "edge-tts",
+    "id": "en-AU-NatashaNeural",
+    "rate": "+5%",
+    "pitch": "-6Hz",
+    "name": "Natasha (free Microsoft en-AU, +5%, -6Hz)",
     "speed": 1,
     "wpm": 160,
-    "note": "Picked for E8 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_XwBDVMuG0b0ApxhJ66q3",
+      "name": "Vidhita - Warm & Clear",
+      "speed": 1,
+      "wpm": 160,
+      "note": "Picked for E8 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/orbit-daily",

@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_KvF881AAumkuIe41Xt0N",
-    "name": "Josh - Professional, Warm, Deep",
+    "engine": "edge-tts",
+    "id": "en-US-BrianMultilingualNeural",
+    "rate": "+0%",
+    "pitch": "+5Hz",
+    "name": "Brian 2 (free Microsoft en-US, +0%, +5Hz)",
     "speed": 1,
     "wpm": 160,
-    "note": "Picked for E8 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_KvF881AAumkuIe41Xt0N",
+      "name": "Josh - Professional, Warm, Deep",
+      "speed": 1,
+      "wpm": 160,
+      "note": "Picked for E8 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/ev-shift",

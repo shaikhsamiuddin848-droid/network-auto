@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_Hi3DUV8jHzbYsJRTGATD",
-    "name": "Brian - Calm Friendly Narrator",
+    "engine": "edge-tts",
+    "id": "en-GB-SoniaNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "name": "Sonia (free Microsoft en-GB, -3%, +0Hz)",
     "speed": 1,
     "wpm": 155,
-    "note": "Picked for E3 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_Hi3DUV8jHzbYsJRTGATD",
+      "name": "Brian - Calm Friendly Narrator",
+      "speed": 1,
+      "wpm": 155,
+      "note": "Picked for E3 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/track-record",

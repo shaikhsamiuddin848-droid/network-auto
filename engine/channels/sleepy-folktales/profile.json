@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_M3N6yvFtYp3v8ssdeGjP",
-    "name": "Hollis - Calm British Sleep Storyteller",
-    "speed": 0.88,
+    "engine": "edge-tts",
+    "id": "en-US-EricNeural",
+    "rate": "-20%",
+    "pitch": "+5Hz",
+    "name": "Eric (free Microsoft en-US, -20%, +5Hz)",
+    "speed": 1,
     "wpm": 115,
-    "note": "Picked by hand (fits the format) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_M3N6yvFtYp3v8ssdeGjP",
+      "name": "Hollis - Calm British Sleep Storyteller",
+      "speed": 0.88,
+      "wpm": 115,
+      "note": "Picked by hand (fits the format) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/sleepy-folktales",

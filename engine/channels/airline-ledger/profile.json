@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_nUW12wFQlNKSxLWWr57n",
-    "name": "Jordon - Warm & Friendly Narration",
+    "engine": "edge-tts",
+    "id": "en-US-EricNeural",
+    "rate": "+0%",
+    "pitch": "-6Hz",
+    "name": "Eric (free Microsoft en-US, +0%, -6Hz)",
     "speed": 1,
     "wpm": 155,
-    "note": "Picked for E3 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_nUW12wFQlNKSxLWWr57n",
+      "name": "Jordon - Warm & Friendly Narration",
+      "speed": 1,
+      "wpm": 155,
+      "note": "Picked for E3 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/airline-ledger",

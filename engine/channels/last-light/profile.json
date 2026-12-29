@@ -44,12 +44,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_KMLpM4tgKxYUlv81Ue0p",
-    "name": "Christian - Warm Documentary Narrator (ElevenLabs via ai33.pro)",
+    "engine": "edge-tts",
+    "id": "en-US-RogerNeural",
+    "rate": "-4%",
+    "pitch": "-8Hz",
+    "name": "Roger (free Microsoft en-US, -4%, -8Hz)",
     "speed": 1,
     "wpm": 155,
-    "note": "the channel's own voice from profile.json"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_KMLpM4tgKxYUlv81Ue0p",
+      "name": "Christian - Warm Documentary Narrator (ElevenLabs via ai33.pro)",
+      "speed": 1,
+      "wpm": 155,
+      "note": "the channel's own voice from profile.json"
+    }
   },
   "music": {
     "folder": "music/last-light",

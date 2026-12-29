@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_97HtxzIJyA1Dv7QhzsU4",
-    "name": "Benson - Professional, Clear Educator",
+    "engine": "edge-tts",
+    "id": "en-US-AvaMultilingualNeural",
+    "rate": "+0%",
+    "pitch": "+5Hz",
+    "name": "Ava 2 (free Microsoft en-US, +0%, +5Hz)",
     "speed": 1,
     "wpm": 160,
-    "note": "Picked for E8 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_97HtxzIJyA1Dv7QhzsU4",
+      "name": "Benson - Professional, Clear Educator",
+      "speed": 1,
+      "wpm": 160,
+      "note": "Picked for E8 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/longevity-lab",

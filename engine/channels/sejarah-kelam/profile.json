@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_cSsCVlWoL5taJxbfNk8e",
-    "name": "Alvan Chus - Narrator",
+    "engine": "edge-tts",
+    "id": "id-ID-GadisNeural",
+    "rate": "+0%",
+    "pitch": "-6Hz",
+    "name": "Gadis (free Microsoft id-ID, +0%, -6Hz)",
     "speed": 1,
     "wpm": 150,
-    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Indonesian catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_cSsCVlWoL5taJxbfNk8e",
+      "name": "Alvan Chus - Narrator",
+      "speed": 1,
+      "wpm": 150,
+      "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Indonesian catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/sejarah-kelam",

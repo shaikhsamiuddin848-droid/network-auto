@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_hpp4J3VqNfWAUOO0d1Us",
-    "name": "Bella - Professional, Bright, Warm",
+    "engine": "edge-tts",
+    "id": "en-US-AvaNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "name": "Ava (free Microsoft en-US, -3%, +0Hz)",
     "speed": 1,
     "wpm": 155,
-    "note": "Picked for E3 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_hpp4J3VqNfWAUOO0d1Us",
+      "name": "Bella - Professional, Bright, Warm",
+      "speed": 1,
+      "wpm": 155,
+      "note": "Picked for E3 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/studio-ink",

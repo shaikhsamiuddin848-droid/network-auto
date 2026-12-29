@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_aYBKsdaXKq5dP7nn6PMg",
-    "name": "Caspian - Calm, Clear Narrator",
+    "engine": "edge-tts",
+    "id": "en-US-JennyNeural",
+    "rate": "+2%",
+    "pitch": "+0Hz",
+    "name": "Jenny (free Microsoft en-US, +2%, +0Hz)",
     "speed": 1,
     "wpm": 160,
-    "note": "Picked for E8 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_aYBKsdaXKq5dP7nn6PMg",
+      "name": "Caspian - Calm, Clear Narrator",
+      "speed": 1,
+      "wpm": 160,
+      "note": "Picked for E8 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/box-office-brief",

@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_UGlqRjgePy6psjjNH0U6",
-    "name": "James - Calm",
+    "engine": "edge-tts",
+    "id": "en-US-BrianNeural",
+    "rate": "-5%",
+    "pitch": "+5Hz",
+    "name": "Brian (free Microsoft en-US, -5%, +5Hz)",
     "speed": 1,
     "wpm": 150,
-    "note": "Picked by hand (fits the format) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_UGlqRjgePy6psjjNH0U6",
+      "name": "James - Calm",
+      "speed": 1,
+      "wpm": 150,
+      "note": "Picked by hand (fits the format) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/crescent-cities",

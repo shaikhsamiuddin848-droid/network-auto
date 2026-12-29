@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_XoPigySk4as5cKgN6BJg",
-    "name": "Ahmet Esen - Warm, Calm",
+    "engine": "edge-tts",
+    "id": "tr-TR-EmelNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "name": "Emel (free Microsoft tr-TR, -3%, +0Hz)",
     "speed": 1,
     "wpm": 150,
-    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Turkish catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_XoPigySk4as5cKgN6BJg",
+      "name": "Ahmet Esen - Warm, Calm",
+      "speed": 1,
+      "wpm": 150,
+      "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Turkish catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/garip-dunya",

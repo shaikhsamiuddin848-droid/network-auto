@@ -3,7 +3,7 @@
   "displayName": "Crooked Borders",
   "generatedBy": "projects/network-auto/gen-channels.mjs",
   "generated": "2026-12-28",
-  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "handle": "@CrookedBordersDocs",
   "portfolioNo": 44,
   "wave": "W3",
   "engine": "E1 Doc-VO",
@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_FP5ozBegoElgI6fLjXDM",
-    "name": "Tyler - Clear Engaging American Educator",
+    "engine": "edge-tts",
+    "id": "en-US-SteffanNeural",
+    "rate": "-2%",
+    "pitch": "+0Hz",
+    "name": "Steffan (free Microsoft en-US, -2%, +0Hz)",
     "speed": 1,
     "wpm": 150,
-    "note": "Picked by hand (US audience, clear narrator) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_FP5ozBegoElgI6fLjXDM",
+      "name": "Tyler - Clear Engaging American Educator",
+      "speed": 1,
+      "wpm": 150,
+      "note": "Picked by hand (US audience, clear narrator) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/crooked-borders",

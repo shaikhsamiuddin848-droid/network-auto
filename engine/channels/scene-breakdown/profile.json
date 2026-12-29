@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_Twc3kqnVOa7OPUCxz91e",
-    "name": "Callum - Deep, Energetic &  Captivating",
+    "engine": "edge-tts",
+    "id": "en-CA-LiamNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "name": "Liam (free Microsoft en-CA, -3%, +0Hz)",
     "speed": 1,
     "wpm": 155,
-    "note": "Picked for E6 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_Twc3kqnVOa7OPUCxz91e",
+      "name": "Callum - Deep, Energetic &  Captivating",
+      "speed": 1,
+      "wpm": 155,
+      "note": "Picked for E6 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/scene-breakdown",

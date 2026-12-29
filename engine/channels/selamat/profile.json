@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_Wqclo0zByd49jo8dSPFk",
-    "name": "Antari - Storyteller",
+    "engine": "edge-tts",
+    "id": "id-ID-GadisNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "name": "Gadis (free Microsoft id-ID, -3%, +0Hz)",
     "speed": 1,
     "wpm": 145,
-    "note": "Picked for E2 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Indonesian catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_Wqclo0zByd49jo8dSPFk",
+      "name": "Antari - Storyteller",
+      "speed": 1,
+      "wpm": 145,
+      "note": "Picked for E2 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Indonesian catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/selamat",

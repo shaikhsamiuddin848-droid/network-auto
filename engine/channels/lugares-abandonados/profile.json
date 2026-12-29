@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_nx47rfPg4HuEmmvmoab9",
-    "name": "Alberto Amarante - Spanish storyteller",
+    "engine": "edge-tts",
+    "id": "es-CO-GonzaloNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "name": "Gonzalo (free Microsoft es-CO, -3%, +0Hz)",
     "speed": 1,
     "wpm": 150,
-    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Spanish catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_nx47rfPg4HuEmmvmoab9",
+      "name": "Alberto Amarante - Spanish storyteller",
+      "speed": 1,
+      "wpm": 150,
+      "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Spanish catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/lugares-abandonados",

@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_GyGumRUMznOWQQJXSOWb",
-    "name": "Luke - Calm & Friendly",
+    "engine": "edge-tts",
+    "id": "en-IE-ConnorNeural",
+    "rate": "+0%",
+    "pitch": "-6Hz",
+    "name": "Connor (free Microsoft en-IE, +0%, -6Hz)",
     "speed": 1,
     "wpm": 155,
-    "note": "Picked for E3 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_GyGumRUMznOWQQJXSOWb",
+      "name": "Luke - Calm & Friendly",
+      "speed": 1,
+      "wpm": 155,
+      "note": "Picked for E3 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/hidden-fees",

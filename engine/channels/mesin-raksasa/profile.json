@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_jDPZlzUwqo2uBcJY7cCK",
-    "name": "Aldi - Deep and warm Indonesian Narrator",
+    "engine": "edge-tts",
+    "id": "id-ID-ArdiNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "name": "Ardi (free Microsoft id-ID, -3%, +0Hz)",
     "speed": 1,
     "wpm": 150,
-    "note": "Picked for E4 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Indonesian catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_jDPZlzUwqo2uBcJY7cCK",
+      "name": "Aldi - Deep and warm Indonesian Narrator",
+      "speed": 1,
+      "wpm": 150,
+      "note": "Picked for E4 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Indonesian catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/mesin-raksasa",

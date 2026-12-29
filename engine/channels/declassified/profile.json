@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_cEsih1id7pDr5rsIqSqg",
-    "name": "Molly - Warm, Friendly Narrator",
+    "engine": "edge-tts",
+    "id": "en-US-AndrewMultilingualNeural",
+    "rate": "+0%",
+    "pitch": "-6Hz",
+    "name": "Andrew 2 (free Microsoft en-US, +0%, -6Hz)",
     "speed": 1,
     "wpm": 150,
-    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_cEsih1id7pDr5rsIqSqg",
+      "name": "Molly - Warm, Friendly Narrator",
+      "speed": 1,
+      "wpm": 150,
+      "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/declassified",

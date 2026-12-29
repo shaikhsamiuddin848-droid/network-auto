@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_NYbSs4sr4zKcuMMWYJfB",
-    "name": "Arkam - Documentary Narrator",
+    "engine": "edge-tts",
+    "id": "en-US-MichelleNeural",
+    "rate": "+0%",
+    "pitch": "-6Hz",
+    "name": "Michelle (free Microsoft en-US, +0%, -6Hz)",
     "speed": 1,
     "wpm": 145,
-    "note": "Picked for E2 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_NYbSs4sr4zKcuMMWYJfB",
+      "name": "Arkam - Documentary Narrator",
+      "speed": 1,
+      "wpm": 145,
+      "note": "Picked for E2 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/deep-hull",

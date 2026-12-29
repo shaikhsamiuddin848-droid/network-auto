@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_74QvSb91nOoJUk7NT88s",
-    "name": "Adrian - Documentary & News",
+    "engine": "edge-tts",
+    "id": "de-DE-TanjaNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "name": "Tanja (free Microsoft de-DE, -3%, +0Hz)",
     "speed": 1,
     "wpm": 150,
-    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 German catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_74QvSb91nOoJUk7NT88s",
+      "name": "Adrian - Documentary & News",
+      "speed": 1,
+      "wpm": 150,
+      "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 German catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/raetselhafte-erde",

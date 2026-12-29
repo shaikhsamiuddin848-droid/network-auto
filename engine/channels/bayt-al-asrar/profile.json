@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_fdxzkUdtiOrsUhPkRnWm",
-    "name": "Mashael  - Warm & Expressive",
+    "engine": "edge-tts",
+    "id": "ar-QA-AmalNeural",
+    "rate": "-6%",
+    "pitch": "+0Hz",
+    "name": "Amal (free Microsoft ar-QA, -6%, +0Hz)",
     "speed": 1,
     "wpm": 140,
-    "note": "Picked for E5 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Arabic catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_fdxzkUdtiOrsUhPkRnWm",
+      "name": "Mashael  - Warm & Expressive",
+      "speed": 1,
+      "wpm": 140,
+      "note": "Picked for E5 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Arabic catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/bayt-al-asrar",

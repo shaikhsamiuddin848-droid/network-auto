@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_PlpkKuebOJKpERQ03iaR",
-    "name": "Abuelita - Narration",
+    "engine": "edge-tts",
+    "id": "es-MX-JorgeNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "name": "Jorge (free Microsoft es-MX, -3%, +0Hz)",
     "speed": 1,
     "wpm": 145,
-    "note": "Picked for E2 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Spanish catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_PlpkKuebOJKpERQ03iaR",
+      "name": "Abuelita - Narration",
+      "speed": 1,
+      "wpm": 145,
+      "note": "Picked for E2 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Spanish catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/ultimo-aliento",

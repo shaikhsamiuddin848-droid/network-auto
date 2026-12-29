@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_6cFz1T5FQxQS8Xk88qQi",
-    "name": "Ahmed - Arabic Documentary & Audiobook",
+    "engine": "edge-tts",
+    "id": "ar-JO-SanaNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "name": "Sana (free Microsoft ar-JO, -3%, +0Hz)",
     "speed": 1,
     "wpm": 150,
-    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Arabic catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_6cFz1T5FQxQS8Xk88qQi",
+      "name": "Ahmed - Arabic Documentary & Audiobook",
+      "speed": 1,
+      "wpm": 150,
+      "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Arabic catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/asrar-ghamida",

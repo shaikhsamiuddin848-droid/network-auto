@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_YKGG8oefXIWbncG7wgoX",
-    "name": "Ahmed - Deep, warm tone",
+    "engine": "edge-tts",
+    "id": "ar-KW-FahedNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "name": "Fahed (free Microsoft ar-KW, -3%, +0Hz)",
     "speed": 1,
     "wpm": 150,
-    "note": "Picked for E4 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Arabic catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_YKGG8oefXIWbncG7wgoX",
+      "name": "Ahmed - Deep, warm tone",
+      "speed": 1,
+      "wpm": 150,
+      "note": "Picked for E4 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Arabic catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/alaat-amlaqa",

@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_vFfadXv092ei40kxCwlq",
-    "name": "George - Spanish Friendly Narrator",
+    "engine": "edge-tts",
+    "id": "es-PE-CamilaNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "name": "Camila (free Microsoft es-PE, -3%, +0Hz)",
     "speed": 1,
     "wpm": 155,
-    "note": "Picked for E3 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Spanish catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_vFfadXv092ei40kxCwlq",
+      "name": "George - Spanish Friendly Narrator",
+      "speed": 1,
+      "wpm": 155,
+      "note": "Picked for E3 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Spanish catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/por-que-cuesta",

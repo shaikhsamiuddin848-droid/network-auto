@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_im5axDIsx7ikheaMjLr7",
-    "name": "Toby - Storytelling",
+    "engine": "edge-tts",
+    "id": "en-US-GuyNeural",
+    "rate": "-6%",
+    "pitch": "-2Hz",
+    "name": "Guy (free Microsoft en-US, -6%, -2Hz)",
     "speed": 1,
     "wpm": 140,
-    "note": "Picked by hand (fits the format) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_im5axDIsx7ikheaMjLr7",
+      "name": "Toby - Storytelling",
+      "speed": 1,
+      "wpm": 140,
+      "note": "Picked by hand (fits the format) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/maple-street",

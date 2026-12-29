@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_RJlkoG6NxO1r0h54fYnE",
-    "name": "Kay - Warm",
-    "speed": 0.88,
+    "engine": "edge-tts",
+    "id": "en-US-EmmaMultilingualNeural",
+    "rate": "-20%",
+    "pitch": "+5Hz",
+    "name": "Emma 2 (free Microsoft en-US, -20%, +5Hz)",
+    "speed": 1,
     "wpm": 115,
-    "note": "Picked for E7 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_RJlkoG6NxO1r0h54fYnE",
+      "name": "Kay - Warm",
+      "speed": 0.88,
+      "wpm": 115,
+      "note": "Picked for E7 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/sleepy-history",

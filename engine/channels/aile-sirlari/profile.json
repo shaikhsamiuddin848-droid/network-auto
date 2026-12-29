@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_i4Vkimmf9IrZ2RdG16Rv",
-    "name": "Ayaz - Warm, Calm & Expressive",
+    "engine": "edge-tts",
+    "id": "tr-TR-AhmetNeural",
+    "rate": "-3%",
+    "pitch": "-6Hz",
+    "name": "Ahmet (free Microsoft tr-TR, -3%, -6Hz)",
     "speed": 1,
     "wpm": 140,
-    "note": "Picked for E5 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Turkish catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_i4Vkimmf9IrZ2RdG16Rv",
+      "name": "Ayaz - Warm, Calm & Expressive",
+      "speed": 1,
+      "wpm": 140,
+      "note": "Picked for E5 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Turkish catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/aile-sirlari",

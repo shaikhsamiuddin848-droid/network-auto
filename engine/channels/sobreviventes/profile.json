@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_CdB4loOsd2iuUrRJZNRC",
-    "name": "Alisson - Calm, Narration",
+    "engine": "edge-tts",
+    "id": "pt-BR-AntonioNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "name": "Antonio (free Microsoft pt-BR, -3%, +0Hz)",
     "speed": 1,
     "wpm": 145,
-    "note": "Picked for E2 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Brazilian Portuguese catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_CdB4loOsd2iuUrRJZNRC",
+      "name": "Alisson - Calm, Narration",
+      "speed": 1,
+      "wpm": 145,
+      "note": "Picked for E2 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Brazilian Portuguese catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/sobreviventes",

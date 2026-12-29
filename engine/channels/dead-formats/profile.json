@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_FZnavUtF8g9ueUa4WvTn",
-    "name": "Lambo - Authoritative, Lead, Command",
+    "engine": "edge-tts",
+    "id": "en-CA-ClaraNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "name": "Clara (free Microsoft en-CA, -3%, +0Hz)",
     "speed": 1,
     "wpm": 150,
-    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_FZnavUtF8g9ueUa4WvTn",
+      "name": "Lambo - Authoritative, Lead, Command",
+      "speed": 1,
+      "wpm": 150,
+      "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/dead-formats",

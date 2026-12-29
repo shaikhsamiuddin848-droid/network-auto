@@ -42,12 +42,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_tNzBzSLJ9eF9PpvcnIms",
-    "name": "Pierre - French Documentary Narrator (ElevenLabs via ai33.pro)",
+    "engine": "edge-tts",
+    "id": "fr-FR-HenriNeural",
+    "rate": "-4%",
+    "pitch": "+0Hz",
+    "name": "Henri (free Microsoft fr-FR, -4%, +0Hz)",
     "speed": 1,
     "wpm": 175,
-    "note": "the channel's own voice from profile.json"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_tNzBzSLJ9eF9PpvcnIms",
+      "name": "Pierre - French Documentary Narrator (ElevenLabs via ai33.pro)",
+      "speed": 1,
+      "wpm": 175,
+      "note": "the channel's own voice from profile.json"
+    }
   },
   "music": {
     "folder": "music/dernier-souffle",

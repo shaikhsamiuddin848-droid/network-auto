@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_tnBkvv65Q7ApopoTflpb",
-    "name": "Juan - Clear Professional Narrator",
+    "engine": "edge-tts",
+    "id": "es-US-PalomaNeural",
+    "rate": "+2%",
+    "pitch": "+0Hz",
+    "name": "Paloma (free Microsoft es-US, +2%, +0Hz)",
     "speed": 1,
     "wpm": 160,
-    "note": "Picked for E8 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Spanish catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_tnBkvv65Q7ApopoTflpb",
+      "name": "Juan - Clear Professional Narrator",
+      "speed": 1,
+      "wpm": 160,
+      "note": "Picked for E8 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Spanish catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/taquilla",

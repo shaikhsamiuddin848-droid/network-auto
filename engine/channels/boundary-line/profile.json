@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_0UC8PuLKbLS5TW2gDg0T",
-    "name": "Josh - Crisp",
+    "engine": "edge-tts",
+    "id": "en-US-AvaNeural",
+    "rate": "-5%",
+    "pitch": "+5Hz",
+    "name": "Ava (free Microsoft en-US, -5%, +5Hz)",
     "speed": 1,
     "wpm": 150,
-    "note": "Picked by hand (fits the format) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_0UC8PuLKbLS5TW2gDg0T",
+      "name": "Josh - Crisp",
+      "speed": 1,
+      "wpm": 150,
+      "note": "Picked by hand (fits the format) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/boundary-line",

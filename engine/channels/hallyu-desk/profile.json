@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_21QKA2DLyNFpiT1LGrde",
-    "name": "David - Rich, Clear, Engaging",
+    "engine": "edge-tts",
+    "id": "en-GB-OliverNeural",
+    "rate": "+2%",
+    "pitch": "+0Hz",
+    "name": "Oliver (free Microsoft en-GB, +2%, +0Hz)",
     "speed": 1,
     "wpm": 160,
-    "note": "Picked for E8 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_21QKA2DLyNFpiT1LGrde",
+      "name": "David - Rich, Clear, Engaging",
+      "speed": 1,
+      "wpm": 160,
+      "note": "Picked for E8 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/hallyu-desk",

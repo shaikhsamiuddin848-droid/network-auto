@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_Xb7hH8MSUJpSbSDYk0k2",
-    "name": "Alice - Clear, Engaging Educator",
+    "engine": "edge-tts",
+    "id": "en-US-JennyNeural",
+    "rate": "-5%",
+    "pitch": "+5Hz",
+    "name": "Jenny (free Microsoft en-US, -5%, +5Hz)",
     "speed": 1,
     "wpm": 150,
-    "note": "Picked by hand (fits the format) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_Xb7hH8MSUJpSbSDYk0k2",
+      "name": "Alice - Clear, Engaging Educator",
+      "speed": 1,
+      "wpm": 150,
+      "note": "Picked by hand (fits the format) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/one-good-question",

@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_eM84FpDatw6DWP4RF1iB",
-    "name": "Aslam Hasib - Warm, Trust & Professional",
+    "engine": "edge-tts",
+    "id": "bn-BD-NabanitaNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "name": "Nabanita (free Microsoft bn-BD, -3%, +0Hz)",
     "speed": 1,
     "wpm": 150,
-    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Bengali catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_eM84FpDatw6DWP4RF1iB",
+      "name": "Aslam Hasib - Warm, Trust & Professional",
+      "speed": 1,
+      "wpm": 150,
+      "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Bengali catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/ajob-prithibi",

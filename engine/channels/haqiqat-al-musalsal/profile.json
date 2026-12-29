@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_s7VusoUfleDWGRQNqsF6",
-    "name": "Areen - Rich, resonant Arabic",
+    "engine": "edge-tts",
+    "id": "ar-SA-ZariyahNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "name": "Zariyah (free Microsoft ar-SA, -3%, +0Hz)",
     "speed": 1,
     "wpm": 150,
-    "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Arabic catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_s7VusoUfleDWGRQNqsF6",
+      "name": "Areen - Rich, resonant Arabic",
+      "speed": 1,
+      "wpm": 150,
+      "note": "Picked for E1 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 Arabic catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/haqiqat-al-musalsal",

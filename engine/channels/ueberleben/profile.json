@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_KSCfwwaXLQsqVymGuS2M",
-    "name": "Auré Lia - Warm & Calm",
+    "engine": "edge-tts",
+    "id": "de-DE-ConradNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "name": "Conrad (free Microsoft de-DE, -3%, +0Hz)",
     "speed": 1,
     "wpm": 145,
-    "note": "Picked for E2 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 German catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_KSCfwwaXLQsqVymGuS2M",
+      "name": "Auré Lia - Warm & Calm",
+      "speed": 1,
+      "wpm": 145,
+      "note": "Picked for E2 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 German catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/ueberleben",

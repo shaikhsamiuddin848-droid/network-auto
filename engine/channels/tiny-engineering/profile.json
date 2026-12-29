@@ -38,12 +38,22 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_MoGjktDNsVCp3mfI7d9x",
-    "name": "Jake - Young, Deep & Relaxed",
+    "engine": "edge-tts",
+    "id": "en-AU-NatashaNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "name": "Natasha (free Microsoft en-AU, -3%, +0Hz)",
     "speed": 1,
     "wpm": 150,
-    "note": "Picked for E4 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_MoGjktDNsVCp3mfI7d9x",
+      "name": "Jake - Young, Deep & Relaxed",
+      "speed": 1,
+      "wpm": 150,
+      "note": "Picked for E4 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
   },
   "music": {
     "folder": "music/tiny-engineering",
