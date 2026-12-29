@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:03:12.580Z",
+ "updated": "2026-12-29T09:03:43.282Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1665,7 +1665,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -1675,13 +1675,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T08:56:20.337Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "36 dias na Amazônia: o piloto que andou para o leste",
-   "updated": "2026-12-29T08:56:20.337Z",
+   "updated": "2026-12-29T09:03:03.522Z",
    "preview": null,
    "final": null
   },
@@ -3516,20 +3516,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T08:40:42.584Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "La Cueva de los Cristales: el misterio bajo Naica",
-   "updated": "2026-12-29T08:40:42.584Z",
+   "updated": "2026-12-29T09:03:34.109Z",
    "preview": null,
    "final": null
   }
