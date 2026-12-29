@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:24:07.729Z",
+ "updated": "2026-12-29T17:41:32.286Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3544,8 +3544,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3556,13 +3556,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T12:59:20.283Z",
-   "stage": "factcheck",
+   "since": "2026-12-29T17:40:54.803Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-29T12:59:20.283Z",
+   "title": "Baarle: The Town Divided by a Front Door",
+   "updated": "2026-12-29T17:41:26.580Z",
    "preview": null,
    "final": null
   },

@@ -22,5 +22,26 @@
   "title": "Baarle-Nassau",
   "url": "https://en.wikipedia.org/wiki/Baarle-Nassau",
   "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "washingtonpost.com/news/worldviews/wp/2016/11/29/netherlands-and-belgium-to-end-lawless-border-oddity-by-swapping-land-p",
+  "url": "https://www.washingtonpost.com/news/worldviews/wp/2016/11/29/netherlands-and-belgium-to-end-lawless-border-oddity-by-swapping-land-peacefully/",
+  "file": "more-16.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "amusingplanet.com/2012/11/the-curious-case-of-baarle-nassau-and.html",
+  "url": "http://www.amusingplanet.com/2012/11/the-curious-case-of-baarle-nassau-and.html",
+  "file": "more-17.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "thetimes.com/world/europe/article/coronavirus-dining-for-some-whining-for-others-in-border-town-msrwhrzkk",
+  "url": "https://www.thetimes.com/world/europe/article/coronavirus-dining-for-some-whining-for-others-in-border-town-msrwhrzkk",
+  "file": "more-20.md"
  }
 ]
