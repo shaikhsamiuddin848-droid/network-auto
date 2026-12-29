@@ -98,19 +98,42 @@
    "note": ""
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-29T15:44:46.376Z",
-   "note": "",
+   "status": "done",
+   "at": "2026-12-29T16:38:52.021Z",
+   "note": "approved online",
    "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T16:38:52.051Z",
+   "at": "2026-12-29T16:59:18.356Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/52566320444"
+   },
+   "seconds": 1225
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/bumi-aneh--kelimutu-s-three-coloured-lakes.mp4"
+   },
+   "at": "2026-12-29T16:59:18.355Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T16:59:18.356Z",
+   "at": "2026-12-29T16:59:23.301Z",
+   "result": {
+    "descriptionChars": 2142,
+    "chapters": 8,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 4
   }
  },
  "log": [
@@ -188,7 +211,17 @@
    "at": "2026-12-29T13:31:41.994Z",
    "stage": "plan",
    "note": "Claude: 91 shots · 12.2 min · real 70% · AI 29% · graphics 0% · stock 1% · 18 mood shots (real ≥ 33% required) · 18 warnings"
+  },
+  {
+   "at": "2026-12-29T16:38:52.021Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-29T16:59:18.355Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-29T15:44:46.376Z"
+ "updated": "2026-12-29T16:59:23.301Z"
 }
