@@ -1,0 +1,63 @@
+{
+ "slug": "crooked-borders--the-northwest-angle-a-map-mistake-that-stuck",
+ "channel": "crooked-borders",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T23:01:27.771Z",
+   "at": "2026-12-29T23:03:02.460Z",
+   "result": {
+    "sources": 7,
+    "facts": false
+   },
+   "seconds": 93
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T23:03:02.460Z",
+   "at": "2026-12-29T23:03:03.794Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-29T23:03:03.795Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-29T23:03:03.795Z"
+}

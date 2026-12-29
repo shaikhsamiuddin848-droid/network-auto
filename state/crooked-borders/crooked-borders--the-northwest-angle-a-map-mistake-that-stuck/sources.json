@@ -1,0 +1,53 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Northwest Angle",
+  "url": "https://en.wikipedia.org/wiki/Northwest_Angle",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Angle Inlet, Minnesota",
+  "url": "https://en.wikipedia.org/wiki/Angle_Inlet,_Minnesota",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "A Not-So-Straight Story",
+  "url": "https://opinionator.blogs.nytimes.com/2011/11/28/a-not-so-straight-story/",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "The US land lost in Canada",
+  "url": "https://www.bbc.com/travel/article/20170824-the-us-land-lost-in-canada",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "MPR: The Northwest Angle",
+  "url": "http://news.minnesota.publicradio.org/features/199808/17_radila_angle-m/",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Northwest Angle Trip Report",
+  "url": "http://www.cohp.org/extremes/Northwest_Angle_1.html",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Northwest Angle | MNopedia",
+  "url": "http://www.mnopedia.org/place/northwest-angle",
+  "file": "web-7.md"
+ }
+]
