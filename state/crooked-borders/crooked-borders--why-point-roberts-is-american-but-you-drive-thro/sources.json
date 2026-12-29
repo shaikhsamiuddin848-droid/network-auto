@@ -9,16 +9,16 @@
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "49th parallel north",
-  "url": "https://en.wikipedia.org/wiki/49th_parallel_north",
+  "title": "Oregon Treaty",
+  "url": "https://en.wikipedia.org/wiki/Oregon_Treaty",
   "file": "more-10.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "title": "Oregon Treaty",
-  "url": "https://en.wikipedia.org/wiki/Oregon_Treaty",
-  "file": "more-11.txt"
+  "title": "Enclave and exclave",
+  "url": "https://en.wikipedia.org/wiki/Enclave_and_exclave",
+  "file": "more-12.txt"
  },
  {
   "id": "S4",
@@ -29,16 +29,9 @@
  },
  {
   "id": "S5",
-  "kind": "web",
-  "title": "theguardian.com/us-news/2025/jun/04/point-roberts-washington-canada-tourism-trump",
-  "url": "https://www.theguardian.com/us-news/2025/jun/04/point-roberts-washington-canada-tourism-trump",
-  "file": "more-29.md"
- },
- {
-  "id": "S6",
-  "kind": "web",
-  "title": "cbc.ca/news/canada/british-columbia/point-roberts-covid-1.5740806",
-  "url": "https://www.cbc.ca/news/canada/british-columbia/point-roberts-covid-1.5740806",
-  "file": "more-33.md"
+  "kind": "wikipedia",
+  "title": "Point Roberts–Boundary Bay Border Crossing",
+  "url": "https://en.wikipedia.org/wiki/Point_Roberts%E2%80%93Boundary_Bay_Border_Crossing",
+  "file": "more-19.txt"
  }
 ]

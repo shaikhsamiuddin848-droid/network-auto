@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:14:22.207Z",
+ "updated": "2026-12-29T19:37:24.990Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3548,7 +3548,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3556,13 +3556,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T18:14:12.862Z",
+   "since": "2026-12-29T18:18:22.185Z",
    "stage": "renders",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "error": null,
    "title": "Baarle: The Town Divided by a Front Door",
-   "updated": "2026-12-29T18:14:12.862Z",
+   "updated": "2026-12-29T18:18:22.185Z",
    "preview": null,
    "final": null
   },
@@ -3577,8 +3577,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3589,13 +3589,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T13:47:18.272Z",
-   "stage": "factcheck",
+   "since": "2026-12-29T19:25:47.452Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-29T13:47:18.272Z",
+   "title": "The U.S. Town You Must Drive Through Canada To Reach",
+   "updated": "2026-12-29T19:37:19.098Z",
    "preview": null,
    "final": null
   },
