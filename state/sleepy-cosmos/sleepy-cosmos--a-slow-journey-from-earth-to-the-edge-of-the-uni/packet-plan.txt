@@ -1,0 +1,1308 @@
+You are the picture editor for the faceless YouTube channel SLEEPY COSMOS (English, engine E7 Sleep). Video: "A Slow Journey From Earth to the Edge of the Universe".
+I am attaching 10 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "Slow drift Sun to the edge; star-field only; no text": Slow drift Sun to the edge; star-field only; no text
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): none (pictures only).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 30% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 18–40 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 2 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- SLEEP: a clip may stand 18-29 s, only calm ones (water, sky, forest, candle), never busy or loud pictures.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- SLEEP: no text on screen at all after the title: only pictures, g:title once at the start and g:end at the very end. Slow, calm, no dramatic images.
+- music: 3–6 sections [track, first scene] from: soaring, tranquility, crypticsorrow, dreamcatcher.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | NASA-Apollo8-Dec24-Earthrise.jpg | Taken by Apollo 8 crewmember Bill Anders on December 24, 1968, at mission time 075:49:07 [8] (16:40 UTC), while in orbit | Taken on 2 | scene 6
+c002 | real | Top of Atmosphere.jpg | View of the crescent moon through the top of the Earth's atmosphere. Photographed above 21.5°N, 113.3°E by International | 2006-07-20 | scene 3
+c003 | real | Full Moon Luc Viatour.jpg | Nearly Full Moon view from earth in Belgium (Hamois). | 2006-10-07 | scene 7
+c004 | real | NASA Apollo 17 Lunar Roving Vehicle.jpg | Apollo 17 mission, 12 December 1972. Astronaut Eugene A. Cernan, commander, makes a short checkout of the Lunar Roving V | 12 Decembe | scene 9
+c005 | real | Aurora Australis From ISS.JPG | Aurora Australis Observed From the International Space Station Among the views of Earth afforded astronauts aboard the I | 2010-06-21 | scene 5
+c006 | real | The Earth seen from Apollo 17.jpg | "The Blue Marble" is a famous photograph of the Earth taken on December 7, 1972, by the crew of the Apollo 17 spacecraft | 7 December | scene 6
+c007 | real | Frederic Edwin Church - Aurora Borealis - Google Art Project.jpg |  | 1865date Q | scene 5
+c008 | real | OSIRIS Mars true color.jpg | True color image of Mars taken by the OSIRIS instrument on the ESA Rosetta spacecraft during its February 2007 flyby of  | Taken on 2 | scene 14
+c009 | real | The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory | The Sun photographed at 304 angstroms by the Atmospheric Imaging Assembly (AIA 304) of NASA's Solar Dynamics Observatory | 2010-08-19 | scene 11
+c010 | real | Staring Down Hurricane Florence.jpg | Photo taken of Hurricane Florence convection with deep eyewall in Atlantic Sea from ISS by astronaut Alexander Gerst: Ev | 2018-09-12 | scene 4
+c011 | real | Lights Over Under Ursa (54062703064).jpg | Cori and decided to take a night walk yo the end of our driveway. So nice the sky brought out his display rising over th | 2024-10-07 | scene 1
+c012 | real | City Lights of the United States 2012.jpg | NASA image acquired April 18 - October 23, 2012 This image of the United States of America at night is a composite assem | 2012-12-05 | scene 1
+c013 | real | 360-degree Panorama of the Southern Sky.jpg | The Milky Way arches across this 360-degree panorama of the night sky above the Paranal Observatory, home of ESO’s Very  | 2009-11-09 | scene 2
+c014 | real | 036 Milky Way during Perseids seen from Oeschinensee with water reflections Phot | Vertical panorama of the Milky Way during Perseids photographed from Oeschinensee with water reflections. Here is a step | Taken on 1 | scene 2
+c015 | real | Zodiacal light at Paranal (eso0812c).jpg | Photo of the morning sky above the Paranal Residencia taken by ESO astronomer Yuri Beletsky. The Milky Way is nicely see | 2 May 2008 | scene 2
+c016 | real | Dülmen, Merfeld, Feldweg am Mühlenbach -- 2021 -- 4278-80.jpg | Farm road at Mühlenbach in the hamlet in Merfeld, Dülmen, North Rhine-Westphalia, Germany | Taken on 1 | scene 3
+c017 | real | ISS-46 Northern India at night.jpg | This long exposure image of Northern India was taken by astronauts on the International Space Station while the Earth wa | 2016-01-18 | scene 3
+c018 | real | An orbital sunrise (iss071e001425).jpg | iss071e001425 (April 7, 2024) -- Orbital sunrise begins illuminating Earth's atmosphere as the Expedition 71 crew aboard | Taken on 7 | scene 4
+c019 | real | The Cygnus XL cargo spacecraft is in the grasp of the Canadarm2 robotic arm (iss | iss074e0378294 (March 12, 2026) --- Northrop Grumman's Cygnus XL cargo spacecraft, with its two prominent cymbal-shaped  | Taken on 1 | scene 4
+c020 | real | Full Disk View for CIRA’s Anniversary (CIRA 2023-09-15).png | Here’s to 43 years of connecting models and observations! | Taken on 1 | scene 6
+c021 | real | A New View of the Moon.jpg | art002e009287 (April 6, 2026) – Earth sets at 6:41 p.m. EDT, April 6, 2026, over the Moon’s curved limb in this photo ca | Taken on 6 | scene 7
+c022 | real | Full Moon ISS Transit (34970326924).jpg | I was able to capture the July full Moon (aka "Thunder Moon") rising earlier in the evening, and then 7 hours later, thi | 2017-07-09 | scene 7
+c023 | real | LRO Tycho Central Peak.jpg | Tycho crater's central peak complex casts a long, dark shadow near local sunrise in this spectacular lunar-scape. The dr | 2011-06-10 | scene 8
+c024 | real | LROC Tycho Crater.tif | An in-depth look at the amazing ~82 km diameter Tycho crater and its impact on our understanding of lunar geology. | 2023-09-01 | scene 8
+c025 | real | Panorama 4 - Tranquility Base.jpg | Panorama 4 - Tranquility Base - Taken by Neil Armstrong - Images AS11-40-5930 - 5941 | 1969-07-20 | scene 9
+c026 | real | AS08-13-2329.jpg | The first Earthrise photographed by humans | 1968-12-24 | scene 10
+c027 | real | Earthshine- the Moon shining in reflected light from the Earth (eso1210c).jpg | When the Moon appears as a thin crescent in the twilight skies of Earth it is often possible to see that the rest of the | 29 Februar | scene 10
+c028 | real | 4% Illuminated Crescent Moon with Earthshine (41490002672).jpg | 4% Illuminated Crescent Moon with Earthshine | 2018-04-17 | scene 10
+c029 | real | PHI's view of the Sun in visible light.jpg | The Sun Polarimetric and Helioseismic Imager (PHI) onboard the Solar Orbiter spacecraft on 22 March 2023, at a wavelengt | 2024-11-20 | scene 11
+c030 | real | Münster, Torminbrücke -- 2015 -- 7447.jpg | Tormin Bridge (at sunrise), Münster, North Rhine-Westphalia, GermanyThe 145-meter-long Tormin Bridge is a pedestrian and | Taken on 2 | scene 11
+c031 | real | Mercury in color - Prockter07 centered.jpg | Full-color image of Mercury from first MESSENGER flyby. | 2008-01-30 | scene 12
+c032 | real | Newly Named Mercury Craters (iau1506a).jpg | An image of Mercury marked with the locations of the five craters and their new names. | 29 April 2 | scene 12
+c033 | real | JPL Artistic Venus Cloud Map (Mariner 10, False Color).tif | Equirectangular texture map of Venus's clouds and atmosphere in false color. Uses cloned data from Mariner 10 and shows  | 1994-10-12 | scene 13
+c034 | real | Curiosity Shakes Loose a Pesky Rock.png | After NASA’s Curiosity Mars rover drilled a sample from this rock on April 25, 2026, it withdrew its robotic arm and pul | 15 May 202 | scene 14
+c035 | real | Titan globe.jpg | A mosaic of nine processed images acquired during Cassini's first very close flyby of Saturn's moon Titan on Oct. 26, 20 | 26 October | scene 21
+c036 | real | Olympus Mons alt.jpg | A composite Viking orbiter image of Olympus Mons on Mars, the tallest known volcano and mountain in the Solar System. | 1978-06-22 | scene 15
+c037 | real | Io highest resolution true color.jpg | Original Caption Released with Image: NASA's Galileo spacecraft acquired its highest resolution images of Jupiter's moon | 1999-07-03 | scene 19
+c038 | real | Saturn's rings in visible light and radio.jpg | Cassini instruments provide complementary information about the structure of Saturn's rings. Narrow and wide angle camer | Visible li | scene 20
+c039 | real | Pluto-01 Stern 03 Pluto Color TXT.jpg | NASA's New Horizons spacecraft captured this high-resolution enhanced color view of Pluto on July 14, 2015. The image co | 2015-07-14 | scene 25
+c040 | real | Charon in True Color - High-Res.jpg | Three years after NASA's New Horizons spacecraft gave humankind our first close-up views of Pluto and its largest moon,  | 2015-07-14 | scene 25
+c041 | real | PIA21972 Jupiter Blues.jpg | See Jovian clouds in striking shades of blue in this new view taken by NASA's Juno spacecraft. The Juno spacecraft captu | (published | scene 18
+c042 | real | PIA19048 realistic color Europa mosaic edited.jpg | Uploader's notes: the original NASA TIFF image has been modified by increasing linear pixel dimensions by a factor of 1. | 2014-11-21 | scene 19
+c043 | real | TerraformedMarsGlobeRealistic.jpg | An artist's impression of a terraformed Mars centered over Valles Marineris. The Tharsis region can be seen of the left  | 2007-06-05 | scene 14
+c044 | real | The View of Olympus Mons from Viking 1.jpg | The image was taken by Viking 1, which orbited and photographed Mars during 1971 and 1972. | 1972 | scene 15
+c045 | real | Perspective view of Mars’s Tharsis volcanoes ESA26003051.jpg | This oblique perspective view shows a slice of Mars imaged to mark a milestone for ESA’s Mars Express: its 25 000th orbi | 27 March 2 | scene 15
+c046 | real | Hubble Shows Winds in Jupiter’s Great Red Spot Are Speeding Up ESA23510231.tiff | In Jupiter’s Great Red Spot, a storm that has been roiling for centuries, its “outer lane” is moving faster than its “in | 8 October  | scene 18
+c047 | real | Cupid before Jupiter amid Clouds MET DP157952.jpg | Netherlandish; Cameo; Lapidary Work-Gems | late 17th  | scene 18
+c048 | real | Size comparison between Earth's Moon and Jupiter's Galilean moons ESA279101.png | EAS's Jupiter Icy Moons Explorer (Juice) will spend years in the Jovian system exploring the gas giant Jupiter, its spac | 18 July 20 | scene 19
+c049 | real | Saturn global view from Cassini, rings open Better Colour.png | Cassini captured the 30 frames required to construct this mosaic on 23 July 2008, from a distance of about a million kil | 2012/09/10 | scene 20
+c050 | real | Saturn closeup.jpg | This captivating natural color view of the planet Saturn was created from images collected shortly after Cassini began i | 2011-08-05 | scene 20
+c051 | real | Titan North Pole Lakes PIA08630.jpg |  | scene 21
+c052 | real | Dramatic plumes, both large and small, spray water ice out from many locations a | Dramatic plumes, both large and small, spray water ice out from many locations along the famed tiger stripes near the so | 28 Novembe | scene 22
+c053 | real | EN004 Moon with a Past.jpg |  | scene 22
+c054 | real | New moon of Uranus (uranus-moon-S2025U1).tiff | Astronomers using the NASA/ESA/CSA James Webb Space Telescope discovered a new moon orbiting Uranus in images taken by W | 19 August  | scene 23
+c055 | real | Uranus with rings and moons (eso0237b).tiff | A near-infrared view of the giant planet Uranus with rings and some of its moons, obtained on November 19, 2002, with th | 20 Decembe | scene 23
+c056 | real | Neptune Wide Field (NIRCam).jpg | In this image by Webb’s Near-Infrared Camera (NIRCam), a smattering of hundreds of background galaxies, varying in size  | 2022-09-21 | scene 24
+c057 | real | Pluto's Atmosphere (SVS30617 - pluto haze layers).png | A false color image reveals structure in the haze layers | 27 July 20 | scene 25
+c058 | real | Ed stone voyager press conference 1990.png | Ed Stone, the longtime project scientist of NASA’s Voyager mission, cohosts a news conference on June 6, 1990, during wh | June 6, 19 | scene 26
+c059 | real | NASA's Voyager 1 Spacecraft Light-Day (NHQ202611170006).jpg | Nicky Fox, associate administrator for NASA’s Science Mission Directorate, left, and Ann Druyan, Creative Director of NA | Taken on 1 | scene 27
+c060 | real | Comet-Hale-Bopp-29-03-1997 hires adj.jpg | Photo of the comet Hale-Bopp above a tree. This picture was taken in the vicinity of Pazin in Istria/Croatia during a sh | 1997-03-29 | scene 29
+c061 | real | Orion Nebula - Hubble 2006 mosaic 18000.jpg | In one of the most detailed astronomical images ever produced, NASA/ESA's Hubble Space Telescope captured an unprecedent | 2006-01-11 | scene 35
+c062 | real | Messier51 sRGB.jpg | The Whirlpool Galaxy (Spiral Galaxy M51, NGC 5194), a classic spiral galaxy located in the Canes Venatici constellation, | 2005-01 | scene 41
+c063 | real | Andromeda Galaxy (with h-alpha).jpg | The Andromeda Galaxy is a spiral galaxy approximately 2.5 million light-years away in the constellation Andromeda. The i | 2010-09-18 | scene 40
+c064 | real | Barnard 33.jpg | Horsehead Nebula (also known as Barnard 33 in emission nebula IC 434) is a dark nebula in the constellation Orion. The i | 2011-01-21 | scene 33
+c065 | real | Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg | NASA's Hubble Space Telescope has revisited the famous Pillars of Creation, originally photographed in 1995, revealing a | 2014-10-29 | scene 35
+c066 | real | VST snaps a very detailed view of the Triangulum Galaxy.jpg | The VLT Survey Telescope (VST) at ESO’s Paranal Observatory in Chile has captured this beautifully detailed image of the | 2014-08-06 | scene 40
+c067 | real | 72408main ACD97-0036-1.jpg |  | scene 28
+c068 | real | Comet NEOWISE above Strzelce Dolne.jpg | Comet NEOWISE above Strzelce Dolne | 2020-07-13 | scene 29
+c069 | real | William Herschel Telescope and Comet Tsuchinshan–ATLAS.jpg | This photograph shows the William Herschel Telescope (WHT) at the Roque de Los Muchachos observatory, alongside the come | 2024-10-14 | scene 29
+c070 | real | Kitt Peak National Observatory Beneath Star Trails (noirlab2512ae).jpg | The U.S. National Science Foundation Kitt Peak National Observatory (KPNO), a Program of NSF NOIRLab, beneath streaking  | 19 March 2 | scene 30
+c071 | real | Comet Tsuchinshan–ATLAS, in the night sky over Tuntorp 3.jpg | Comet C-2023 A3, Tsuchinshan–ATLAS, in the night sky over Tuntorp, Brastad, Lysekil Municipality, Sweden. The trees were | 2024-10-15 | scene 30
+c072 | real | Artist’s impression of the planet around Alpha Centauri B.jpg | This artist’s impression shows the planet orbiting the star Alpha Centauri B, a member of the triple star system that is | 2012-10-16 | scene 31
+c073 | real | Black Hole Outflows From Centaurus A.jpg | This image of Centaurus A shows a spectacular new view of a supermassive black hole's power. Jets and lobes powered by t | 2009-01-29 | scene 31
+c074 | real | Sirius A and B artwork.jpg | This picture is an artist's impression showing how the binary star system of Sirius A and its diminutive blue companion, | 13 Decembe | scene 32
+c075 | real | Canis Major (Annotated) (canis-major-ann).tiff | Photo of the constellation Canis Major with annotations from IAU and Sky &amp; Telescope. Here is the non-annotated vers | 17 Decembe | scene 32
+c076 | real | WR134-Hamois-06-08-2024-Luc-Viatour.jpg | Disk-shaped nebula formed by the winds of the B-type Wolf-Rayet star WR 134. This blue nebula is embedded within an inte | 2024-08-06 | scene 33
+c077 | real | Emission nebulae behind molecular clouds in Perseus and Taurus.jpg | Emission nebulae behind molecular clouds in the constellations Perseus and Taurus seen by the Northern Sky Narrowband Su | 2025-10-28 | scene 33
+c078 | real | M45-Les Pléiades Hamois le 28-12-2024-Luc Viatour.jpg | Astrophotography image of Messier 45 (The Pleiades). Acquisition Details Location: Hamois, Belgium (Bortle 4 Sky) Integr | 2024-12-28 | scene 34
+c079 | real | Beatrix comet passing close to pleiades reflection nebula (7 sisters) November 1 | Beatrix comet passing close to pleiades reflection nebula (7 sisters) November 13th 2026. Captured by Nathan Bookwalter, | 2026-11-13 | scene 34
+c080 | real | Merope Nebula in Plaiades.jpg | This is a photograph of Merope Nebula NGC1435 in M45 nebular complex taken with a 15cm f/5 Newtonian reflector and a DSL | 2017-11-18 | scene 34
+c081 | real | The Great Orion Nebula in Narrowband.jpg | Here's an image I captured this last week of the Orion Nebula M42. Everyone who has done any astronomy is probably quite | 2019-11-12 | scene 35
+c082 | real | The region around the Ring Nebula - Hubble LBT composite.jpg | This image is a composite of the Ring Nebula (Messier 57). This combines new Hubble Wide Field Camera 3 data with observ | 2013-05-23 | scene 36
+c083 | real | Ring Nebula (NIRCam Image).png | NASA’s James Webb Space Telescope has observed the well-known Ring Nebula in unprecedented detail. Formed by a star thro | 21 August  | scene 36
+c084 | real | Lyra (Annotated) (lyra-ann).tiff | Photo of the constellation Lyra with annotations from IAU and Sky &amp; Telescope. Here is the non-annotated version. | 17 Decembe | scene 36
+c085 | real | Bontecou Lake Milky Way panorama.jpg | Panorama of the Milky Way galactic plane stretching over Bontecou Lake in Dutchess County, New York. | Taken on 2 | scene 37
+c086 | real | Artist's impression of an ultra-short-period planet.jpg | This is an artist's impression of a unique type of extrasolar planet discovered with the Hubble Space Telescope. The pla | 2006-10-04 | scene 37
+c087 | real | Llyn Ogwen Milky Way.jpg | Just after the easing of lockdown we ventured to ogwen Valley to catch the milky way arch. | 2021-04-10 | scene 37
+c088 | real | Graveyard 27x39 ENGLISH.png | Macs 2129-1 Galactic Graveyard: "This chillingly haunted galaxy mysteriously stopped making stars only a few billion yea | 2020-07-27 | scene 38
+c089 | real | A view of the Milky Way supermassive black hole Sagittarius A* in polarised ligh | The Event Horizon Telescope (EHT) collaboration, who produced the first ever image of our Milky Way black hole released  | 2024-03-27 | scene 38
+c090 | real | New Gaia image of Omega Centauri ESA25118988.jpg | ESA's star-surveying Gaia mission has released a treasure trove of new data as part of its ‘focused product release’. As | 10 October | scene 38
+c091 | real | Large Magellanic Cloud.jpg | This image shows the Large Magellanic Cloud galaxy in infrared light as seen by the Herschel Space Observatory, a Europe | 2012-01-10 | scene 39
+c092 | real | VISTA’s view of the Small Magellanic Cloud.jpg | The Small Magellanic Cloud (SMC) galaxy is a striking feature of the southern sky even to the unaided eye. But visible-l | 2017-05-03 | scene 39
+c093 | real | Cosmic Fireworks in the Clouds-Volunteer Detectives Sought for Magellanic Clouds | A portrait of the night sky taken from Cerro Tololo Inter-American Observatory in Chile showing the Large and Small Mage | 27 March 2 | scene 39
+c094 | real | GALEX-NGC55.jpg |  | scene 40
+c095 | real | M104 ngc4594 sombrero galaxy hi-res.jpg | The famous Sombrero galaxy (M104) is a bright nearby elliptical galaxy. The prominent dust lane and halo of stars and gl | between Ma | scene 41
+c096 | real | Hubble ultra deep field high rez edit1.jpg | The Hubble Ultra Deep Field, is an image of a small region of space in the constellation Fornax, composited from Hubble  | between 3  | scene 44
+c097 | real | Tracy Caldwell Dyson in Cupola ISS.jpg | Self portrait of Tracy Caldwell Dyson in the Cupola module of the International Space Station observing the Earth below  | Taken on 1 | scene 4
+c098 | real | Needle Galaxy 4565.jpeg | NGC 4565 is an edge-on spiral galaxy about 30 to 50 million light-years away in the constellation Coma Berenices. | 2012-05-26 | scene 41
+c099 | real | Horn Antenna-in Holmdel, New Jersey - restoration1.jpg | The 15 meter Holmdel horn antenna at Bell Telephone Laboratories in Holmdel, New Jersey was built in 1959 for pioneering | 1962-06 | scene 45
+c100 | real | Webb's First Deep Field.jpg | SMACS 0723-73 (1RXS J072319.7-732735, SMACS J0723.3-7327) NASA’s James Webb Space Telescope has produced the deepest and | 2022-06-07 | scene 44
+c101 | real | Cluster of galaxies in Virgo (noao-virgo).jpg | The Virgo cluster of galaxies contains over 2000 galaxies and dominates the Local Supercluster: this picture shows the w | 30 June 20 | scene 42
+c102 | real | Black hole - Messier 87.jpg | The Event Horizon Telescope (EHT) — a planet-scale array of eight ground-based radio telescopes forged through internati | circa Apri | scene 42
+c103 | real | Markarian siltidega.jpg | Markarian's Chain of galaxies in Virgo (annotated) | 2022-04-03 | scene 42
+c104 | real | Simulation Showing Structures Growing with Cosmic Time (2010-a3376-more-2).tiff | Simulation Showing Structures Growing with Cosmic Time These are three snapshots taken from a simulation by J.Diemand, J | 14 April 2 | scene 43
+c105 | real | Stephan's Quintet Hubble 2009.full.jpg | Galactic Wreckage in Stephan's Quintet A clash among members of a famous galaxy quintet reveals an assortment of stars a | 2009-07 | scene 43
+c106 | real | The effects of the Universe’s large-scale structure on the light from distant ga | This illustration shows the bent paths of light from distant galaxies, caused by weak gravitational lensing from the Uni | 11 October | scene 43
+c107 | real | Jades Deep Field Annotated.png | The JADES Deep Field uses observations taken by NASA’s James Webb Space Telescope (JWST) as part of the JADES (JWST Adva | 2024-06-10 | scene 44
+c108 | real | Cosmic Microwave Background (Planck-CMB-SMICA).tiff | Cosmic Microwave Background | 25 Novembe | scene 45
+c109 | real | WMAP image of the CMB anisotropy.jpg | صورة مكونة باستخدام البيانات التي قدمها مرصد مسبار ويلكينسون لقياس التباين الميكروي (WMAP) للإشعاع المنبعث بعد فترة لا ت | scene 45
+c110 | real | Milky Way above ESO telescopes ( H9A2493P-CC).jpg | The Milky Way above the "Exoplanets in Transits and their Atmospheres" telescopes at La Silla Observatory in Chile. | 18 Decembe | scene 46
+c111 | real | Full moon over Southside–Saint Teresa.jpg | View of the full moon over houses in Southside–Saint Teresa from the American Tobacco Trail in Durham, North Carolina | 2025-11-05 | scene 47
+c112 | real | Gustaf Fjæstad - Under the starry sky, moose in winter landscape 1929.jpg |  | 1929date Q | scene 47
+c113 | real | The night sky in Rind village.jpg | This is a photo of a natural site in Armenia identified by the ID | 2020-05-07 | scene 47
+c114 | real | Ryan Ranch at Night (53434087258).jpg | Alt Text: A starry night sky over Ryan Ranch. NPS / Anna Cirimele | Taken on 1 | scene 1
+c115 | real | Melbourne at night from the International Space Station.jpg | The city of Melbourne, Victoria, Australia seen from the International Space Station at night reveals its young history. | Taken on 2 | scene 1
+c116 | real | Night Sky from Hawai‘i and Chile (iotw2225c).jpg | This is a composite panorama of the entire night sky taken from the platforms of Gemini South in Chile (left) and Gemini | 12 July 20 | scene 2
+c117 | real | In the photo there is one Perseid, Milky Way and Andromega galaxy and light poll | Looking for the Perseids meteor shower in Luhasoo bog in Estonia. In the photo there is one Perseid, Milky Way and Andro | 2015-08-12 | scene 2
+c118 | real | Zodiacal light at Paranal (eso0812c).tiff | Photo of the morning sky above the Paranal Residencia taken by ESO astronomer Yuri Beletsky. The Milky Way is nicely see | 2 May 2008 | scene 2
+c119 | real | S65-34771 Earth's limb and atmosphere at twilight.jpg | Gemini 4 photograph of the Earth's limb at twilight. The shadows of cloud layers are visible in the atmosphere. The blue | 1965-06-04 | scene 3
+c120 | real | Dülmen, Kirchspiel, Strohfiguren in Daldrup -- 2015 -- 5954.jpg | Straw sculptures in Daldrup, Kirchspiel, Dülmen, North Rhine-Westphalia, Germany | Taken on 1 | scene 3
+c121 | real | A dim airglow blankets Earth’s horizon as a faint Moon sets above the Indian Oce | iss074e0342246 (Feb. 22, 2026) --- A dim airglow blankets Earth’s horizon as a faint Moon sets above a dark and vast Ind | Taken on 2 | scene 3
+c122 | real | An orbital sunrise crowns Earth's horizon (iss072e340644).jpg | iss072e340644 (Nov., 18, 2024) --- An orbital sunrise crowns Earth's horizon in this photograph from the International S | Taken on 1 | scene 4
+c123 | real | ISS roll out solar array in the SSPF.jpg | NASA and Boeing workers manufacture and process new roll out solar arrays for the International Space Station. Seen here | Taken on 2 | scene 4
+c124 | real | ISS views Aurora from the November 11-13, 2025 Geomagnetic Storm (SVS31375).tiff | This video shows bright green, red, and purple aurora as seen from the ISS | 26 March 2 | scene 5
+c125 | real | Aurora borealis over Eielson Air Force Base, Alaska.jpg | Eielson Air Force Base, Alaska — The Aurora Borealis, or Northern Lights, shines above Bear Lake | 2005-01-18 | scene 5
+c126 | real | ISS-52 Aurora australis above Antarctica.jpg | One of my favorite things to do in my free time is watch the Aurora—it’s almost alive, as it slathers up the sky in awes | Taken on 2 | scene 5
+c127 | real | Blue Marble Eastern Hemisphere.jpg | Composite rendering of the Eastern Hemisphere of Earth, based on data from the Terra and Aqua satellites' MODIS instrume | 2007-10-02 | scene 6
+c128 | real | Full moon partially obscured by atmosphere.jpg | Original caption from NASA: "S103-E-5037 (21 December 1999)--- Astronauts aboard the Space Shuttle Discovery recorded th | Taken on 2 | scene 7
+c129 | real | August 2010 CME SDO Multi-Wavelength.jpg | On August 1, 2010, almost the entire Earth-facing side of the sun erupted in a tumult of activity. This image from the S | 2010-08-01 | scene 7
+c130 | real | Curiously Fast Degradation of Small Lunar Craters (LROC1009 - M152770233 LRmos c | Curiously Fast Degradation of Small Lunar Craters | 24 April 2 | scene 8
+c131 | real | Apollo 11 bootprint.jpg | Apollo 11 Lunar Module Pilot Buzz Aldrin's bootprint. Aldrin photographed this bootprint about an hour into their lunar  | 1969-07-21 | scene 9
+c132 | real | Martian Dust Devil Trails.jpg | This portion of a recent high-resolution picture from the HiRISE camera on board the Mars Reconnaissance Orbiter shows t | Taken on 2 | scene 11
+c133 | real | Mercury in color - Prockter07-edit1.jpg | Enhanced-color image of Mercury from first MESSENGER flyby. | 2008-01-14 | scene 12
+c134 | real | Magnificent CME Erupts on the Sun - August 31.jpg | On August 31, 2012 a long filament of solar material that had been hovering in the sun's atmosphere, the corona, erupted | 2012-08-31 | scene 11
+c135 | real | Artists’s impression of the Moon showing earthshine (eso1210d).tiff | This very realistic view of the Moon is a rendering based on detailed maps of the reflectivity and height of the lunar s | 29 Februar | scene 8
+c136 | real | Mare Tranquillitatis Si - Ferruggia.jpg | Mare Tranquillitatis area with some selenochromatic landmarks | 2025-02-08 | scene 9
+c137 | real | Schematic showing relative locations of Tranquility Base panoramas.jpg | Schematic showing relative locations of Tranquility Base panoramas. Five primary panoramas numbered as such; blue arrows | 1969-07-20 | scene 9
+c138 | real | Earthrise from Apollo 8 (iau1811b).tif | The Earthrise colour photograph taken by astronaut William Anders. It depicts the moment that our shiny blue Earth came  | Taken on 2 | scene 10
+c139 | real | Earthshine- the Moon shining in reflected light from the Earth (eso1210c).tiff | When the Moon appears as a thin crescent in the twilight skies of Earth it is often possible to see that the rest of the | 29 Februar | scene 10
+c140 | real | Crescent Moon with Earthshine.jpg | Crescent Moon with Earthshine was photographed from Sama Naicken Palayam, Coimbatore . | 2017-01-30 | scene 10
+v02 | VIDEO CLIP 30s, real | VIDEO CLIP: Hurricane Erin Seen From International Space Station - 8-19-2025 (js | Hurricane Erin Seen From International Space Station - 8-19-2025 | scene 4
+v09 | VIDEO CLIP 30s, real | VIDEO CLIP: Aurora Australis as seen from ISS (SVS31281 - 1080p25).webm | Time series of photos from the International Space station show aurora australis. | scene 5
+v10 | VIDEO CLIP 30s, real | VIDEO CLIP: Aurora Australis from ISS 2011 - 2 (cropped).ogv | Video of the Aurora Australis taken by the crew of Expedition 29 on board the International Space Station. This sequence | scene 5
+v11 | VIDEO CLIP 30s, real | VIDEO CLIP: SOS - Day-Night cycle with Blue Marble and Black Marble Nightlights  | Daylight and nighttime cycles of Earth over a three-day period, played on an interactive 3D globe. | scene 6
+v12 | VIDEO CLIP 30s, real | VIDEO CLIP: Artemis II Full Moon and Sunrise at LC 39B - Timelapse (KSC-20260201 | Full Moon of Artemis II Moon rocket at Launch Complex 39B; Sunrise of Artemis II Moon rocket at Launch Complex 39B | scene 7
+v14 | VIDEO CLIP 30s, real | VIDEO CLIP: Mons Mouton, a Newly Named Lunar Mountain (SVS5074 - mouton turntabl | A turntable view of Mons Mouton, beginning with Nobile crater in the foreground. | scene 8
+v15 | VIDEO CLIP 30s, real | VIDEO CLIP: Earthrise.ogv | A simulation of what the Apollo 8 crew saw as the Earth rose above the lunar horizon during their fourth orbit around th | scene 10
+v16 | VIDEO CLIP 26.1s, real | VIDEO CLIP: Earthrise in 4K LHbFIieK-uo.webm | In December of 1968, the crew of Apollo 8 became the first people to leave our home planet and travel to another body in | scene 10
+a01 | AI STILL | bed-window-stars | a cozy dark bedroom with a soft bed beside a window full of stars, faint blue light | scene 1
+a02 | AI STILL | garden-milky-way | a quiet garden with tall grass under the Milky Way, no lamps, deep blue night | scene 2
+a03 | AI STILL | dust-glow-triangle | a faint tall triangle of pale light rising from a dark horizon after sunset, many stars | scene 2
+a04 | AI STILL | above-the-clouds | a wide smooth field of clouds in starlight seen from above, silver and dark blue | scene 3
+a05 | AI STILL | thin-blue-edge | the thin glowing blue edge of the atmosphere against black space, soft light | scene 3
+a06 | AI STILL | station-far-light | a tiny bright space station as a distant point above the dark curve of the Earth, dawn glow | scene 4
+a07 | AI STILL | green-ribbon-above | a long soft green ribbon of aurora seen from above over snow and dark forest, night | scene 5
+a08 | AI STILL | evening-line-earth | the soft line between day and night crossing the blue Earth, warm and cool light | scene 6
+a09 | AI STILL | small-moon-ahead | a pale Moon in the far distance over empty black space, one side softly lit | scene 7
+a10 | AI STILL | gray-plain-craters | soft rounded lunar craters with very long shadows on a gray dusty plain, low sunlight | scene 8
+a11 | AI STILL | tranquil-gray-sea | a wide smooth dark lunar plain with low hills at the horizon and a black sky, gentle light | scene 9
+a12 | AI STILL | earth-over-moon | the blue Earth hanging still in a black sky above a gray lunar horizon, soft light | scene 10
+a13 | AI STILL | warm-distant-sun | a calm golden sun glowing in black space with a soft halo, warm light | scene 11
+a14 | AI STILL | sunlight-on-table | a slanting beam of morning light on a wooden table with floating dust, peaceful room | scene 11
+a15 | AI STILL | long-evening-mercury | a gray cratered plain with a low sun at the horizon and long shadows, black sky | scene 12
+a16 | AI STILL | cream-cloud-tops | endless smooth pale yellow cloud tops under a soft golden sky, calm | scene 13
+a17 | AI STILL | red-dunes-dusk | gentle red sand dunes under a pale dusty sky at dusk, light frost in the shadows | scene 14
+a18 | AI STILL | great-shield-mountain | an immense low rounded mountain rising from an orange plain, seen from very high above, soft light | scene 15
+a19 | AI STILL | lonely-asteroid | one dark asteroid floating alone in empty space, faint side light, distant stars | scene 16
+a20 | AI STILL | small-gray-world | a small round gray world with one bright spot in deep black space, soft sunlight | scene 17
+a21 | AI STILL | striped-giant-near | the soft cream and rust colored cloud bands of a giant planet filling the view, slow swirls | scene 18
+a22 | AI STILL | cracked-ice-plain | a smooth white ice plain with long thin brown lines under a black sky and a huge striped planet | scene 19
+a23 | AI STILL | ring-ice-closeup | countless pieces of shining ice floating in a flat ring, golden planet behind, soft sunlight | scene 20
+a24 | AI STILL | amber-lake-rain | a dark still lake under thick orange haze with slow rain and icy hills, dim amber light | scene 21
+a25 | AI STILL | snow-on-small-moon | fresh white snow plains with soft falling ice crystals under a black sky and a ringed planet | scene 22
+a26 | AI STILL | pale-green-planet | a smooth pale blue-green planet with thin dark rings standing upright, dim light | scene 23
+a27 | AI STILL | deep-blue-planet | a calm blue planet with thin white clouds and one small pale moon, faint sunlight | scene 24
+a28 | AI STILL | ice-plain-far-sun | a frozen pale plain with low ice mountains and a tiny bright sun in a black sky | scene 25
+a29 | AI STILL | tiny-blue-point | one tiny pale blue point of light inside a wide faint beam in deep darkness | scene 26
+a30 | AI STILL | golden-disk-drift | a golden metal disk turning slowly in black space, faint starlight reflections | scene 27
+a31 | AI STILL | thin-bubble-stars | an enormous thin transparent bubble glowing faintly around one small star, deep blue | scene 28
+a32 | AI STILL | sleeping-comets | a few dark icy bodies far apart in deep black space, one tiny star in the distance | scene 29
+a33 | AI STILL | lamp-light-traveling | a single soft beam of light crossing endless dark space, very faint stars | scene 30
+a34 | AI STILL | small-red-star | a small dim red star with a rocky planet in twilight beside it, calm glow | scene 31
+a35 | AI STILL | white-star-ocean-boat | a small sailing canoe far away on a dark ocean under one very bright white star | scene 32
+a36 | AI STILL | clearing-between-clouds | a wide empty clearing in space surrounded by faint dark dust clouds, few stars | scene 33
+a37 | AI STILL | blue-star-mist | a small group of bright blue stars wrapped in thin silky blue mist | scene 34
+a38 | AI STILL | rose-nebula-folds | huge soft folds of rose and pale green glowing gas with tiny new stars inside | scene 35
+a39 | AI STILL | smoke-ring-star | a round glowing ring of blue green and red gas with a small white star in the center | scene 36
+a40 | AI STILL | great-wheel-above | a huge barred spiral galaxy seen from above, golden center and blue arms, calm | scene 37
+a41 | AI STILL | golden-core-stars | dense golden stars around a quiet dark center, soft warm glow | scene 38
+a42 | AI STILL | globe-of-stars | a round ball of very many old golden stars in black space | scene 38
+a43 | AI STILL | two-pale-clouds | two small pale patches of light in a very dark southern night sky over a flat sea | scene 39
+a44 | AI STILL | tilted-spiral-far | a large tilted spiral galaxy floating in black space with two small companions, soft glow | scene 40
+a45 | AI STILL | passing-galaxies | several small galaxies of different shapes scattered far apart in deep black space | scene 41
+a46 | AI STILL | harbor-of-galaxies | many golden galaxies gathered together like harbor lights in the dark | scene 42
+a47 | AI STILL | web-of-light | fine glowing threads and knots of light crossing deep darkness like a dewy spider web | scene 43
+a48 | AI STILL | wide-empty-dark | almost complete soft darkness with two or three extremely faint points of light | scene 43
+a49 | AI STILL | beads-on-velvet | thousands of tiny colorful galaxies like beads spilled on black velvet | scene 44
+a50 | AI STILL | even-old-glow | a completely smooth very faint warm glow with the softest ripples, no stars | scene 45
+a51 | AI STILL | coming-home-night | the night side of the Earth with small warm city lights and a soft blue edge | scene 46
+a52 | AI STILL | roof-under-stars | a small house with one dark window under a calm starry sky, soft blue light | scene 47
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 115.6s)
+  0.40  Good evening.
+  2.36  You have come to the end of the day, and there is nothing more you have to do with it.
+  8.28  Let the bed take your weight.
+  11.11  Let the pillow hold your head, so that your neck no longer has to.
+  16.30  Tonight we are going on a very long journey, and the nice thing about it is that you will not have to move at all.
+  23.75  We will start here, in a quiet room on the Earth, and we will drift outward, slowly, past the Moon and the Sun and the planets, past the nearest stars, out of our own galaxy, and on, until we come to the edge of everything that can be seen.
+  39.41  There is no hurry.
+  41.92  Nobody is waiting for us there.
+  45.28  We will travel the way a leaf travels on slow water, turning a little, and stopping wherever it is pleasant to stop.
+  53.46  I will tell you what we pass.
+  56.49  Some of it is known very exactly, and some of it is only a careful guess, and I will tell you which is which.
+  64.42  But you do not have to remember any of it.
+  68.19  There are no questions at the end.
+  71.50  If you fall asleep beside the rings of Saturn, that is a fine place to fall asleep.
+  77.91  If you do not even get as far as the Moon, that is just as good.
+  83.21  The journey will go on quietly without you, and the stars will not mind.
+  88.86  Take a slow breath in, and let it go, a little more slowly than it came.
+  94.69  Feel the blanket, and the small warm space under it that belongs only to you.
+  100.69  Somewhere outside, beyond the wall and the roof, the sky is already there.
+  106.67  It has been there all day, behind the light.
+  110.63  Now that the light has gone, we can go and look.
+SCENE 02 (length 128s)
+  0.40  Imagine that we are standing outside, in a place where there are no street lamps.
+  6.46  The grass is cool.
+  9.02  It is one of those clear nights without a Moon, and at first the sky looks simply black, with a few bright points in it.
+  17.22  But we wait, because the eyes need a little time, and slowly the dark fills up.
+  23.32  There are more stars behind the first ones, and fainter ones behind those.
+  28.99  And across the whole sky, from one side to the other, lies a pale, hazy band, like breath on a window.
+  36.91  That is the light of our own galaxy, seen from the inside.
+  41.83  The stars in it are so far away that the eye cannot separate them, and they melt together into one soft glow.
+  49.60  Later tonight, we will see where it comes from.
+  53.71  If the night is dark enough, there may be something else, something many people never notice.
+  60.46  Low in the sky, in the direction where the Sun went down, there can be a very faint, tall triangle of light, wide at the bottom and narrow at the top.
+  70.81  It is called the zodiacal light.
+  74.16  It is sunlight, resting on dust.
+  77.83  Between the planets, there is a wide, flat cloud of tiny grains, shaped something like a thick pancake, and the grains are so small that a single one weighs almost nothing.
+  89.17  Each of them catches a little of the Sun and passes it on.
+  93.77  When this glow appears in the east, before the morning, people call it the false dawn.
+  99.94  The light of a street lamp is enough to hide it.
+  103.72  Even the Moon is enough.
+  106.58  But it is there, on every clear night, whether anyone is looking or not, a little evening light left on between the planets.
+  115.17  Now let us leave the garden.
+  118.35  We do not climb, and we do not push.
+  122.24  We simply become lighter than the air, and begin to rise.
+SCENE 03 (chapter card: LEAVING THE EARTH) (length 128.5s)
+  0.40  The roofs sink away below us, softly, and then the trees.
+  5.35  For a while, we can still hear small sounds from the ground, a door, a dog, a car on a distant road.
+  13.14  Then those are gone too.
+  15.94  We rise through a layer of cloud, and for a few moments everything is gray and quiet and close, like the inside of a pillow.
+  24.57  And then we are above it, and the clouds lie below us, like a wide field of snow in the starlight.
+  31.38  The air grows thinner as we go.
+  34.58  It does not stop at any one place.
+  38.13  There is no wall up here, and no door.
+  41.96  It simply becomes less, and then less again, like a voice that is getting softer at the end of a story.
+  49.44  People like to have a line, though, and so they have drawn one.
+  54.19  It is called the Kármán line, and it lies about sixty-two miles, or one hundred kilometers, above the sea.
+  62.60  By common agreement, that is where the sky ends and space begins.
+  67.91  But it is only an agreement.
+  71.02  Not everyone accepts it, and the experts still disagree about where exactly the border should be.
+  78.33  If you floated across it in your sleep, you would notice nothing at all.
+  83.88  There would be no sound, and no bump.
+  87.53  Sixty-two miles is not very far.
+  91.39  If you could drive straight up, on an empty road, at an easy speed, you would be there in little more than an hour.
+  99.19  That is how close it always is, the great quiet.
+  103.55  It is closer than the next city, for many people.
+  108.02  All our weather, all our birds, all our kites and evening breezes happen in that thin layer underneath us.
+  115.50  We cross the line now, somewhere, without knowing quite when.
+  120.47  And above us, the stars have stopped twinkling.
+  124.71  They are perfectly still.
+SCENE 04 (length 124.6s)
+  0.40  A little higher, about two hundred fifty miles above the ground, something bright comes toward us, moving silently from one side of the world to the other.
+  10.77  It is a house.
+  13.10  It is the International Space Station, and there are people inside.
+  18.44  It is almost as long as a football field, with wide golden panels spread out on both sides to gather sunlight, and the rooms inside hold about as much air as a large passenger jet.
+  30.63  Somebody has been living here without a break since November of the year two thousand.
+  36.80  In all that time, there has never been one night without somebody up here, awake or asleep.
+  43.53  The house goes around the Earth in about ninety-three minutes.
+  48.16  That means that the people inside see the Sun come up, and go down, and come up again, between fifteen and sixteen times in what we would call a single day.
+  58.61  Imagine that.
+  60.99  So many sunrises that no one could stay awake for all of them.
+  66.03  They must simply decide when it is night, and close the covers of the windows, and let the mornings go by outside.
+  73.83  In a moment, it will have crossed the whole sky and slipped down behind the curve of the world.
+  80.06  From the ground, on a clear evening, it looks like a star that has somewhere to be.
+  86.35  It does not blink, and it makes no sound.
+  90.33  It only slides along, steady and bright, and fades when it enters the shadow of the Earth.
+  96.88  Perhaps you have seen it.
+  99.77  Perhaps, at that very moment, someone inside was brushing their teeth, or reading a letter, or already falling asleep, in a sleeping bag tied loosely to the wall, so as not to drift away.
+  112.96  We let it pass.
+  115.39  The light on its panels grows small.
+  119.03  And we go on, a little farther out, into the quiet.
+SCENE 05 (length 124s)
+  0.40  Before we leave the Earth behind, let us float for a while over the far north, where the night is long in the winter.
+  8.32  Below us there is dark sea, and dark forest, and snow.
+  13.19  And above the snow, there is a light that moves.
+  17.41  It is the aurora, the northern lights.
+  21.07  In the far south there is another, just like it, called the southern lights, and the two of them hang over the two ends of the world like lamps at the two ends of a hallway.
+  31.82  From here, we look down on it, instead of up.
+  36.02  It is a long, soft ribbon of green, with a little red along the top, and here and there a touch of purple.
+  43.64  It folds, and it unfolds.
+  46.96  Sometimes it hangs in straight, tall rays, and sometimes it curls around into a spiral, and then it opens again, very slowly, like a curtain in front of an open window.
+  58.56  It has traveled a long way, this light.
+  62.41  A thin stream of tiny particles is always flowing out from the Sun, in every direction, and it is called the solar wind.
+  70.86  When some of those particles reach the Earth, they are guided down toward the poles, and there, high in the thin air, they meet the air itself.
+  80.08  The oxygen and the nitrogen take up a little energy, and then they give it back, as light.
+  86.92  That is all it is.
+  89.46  The Sun breathes out, and the edge of our sky glows.
+  93.99  The Earth is not alone in this.
+  97.14  Other planets have their auroras too, and nobody stands under those to look at them.
+  103.64  They fold and unfold over empty clouds, night after night, all by themselves.
+  109.81  The green ribbon turns once more below us.
+  113.75  It makes no sound that we can hear.
+  117.17  Then we lift away, and it becomes a thin bright ring around the top of the world.
+SCENE 06 (length 123.4s)
+  0.40  Now we have gone far enough to see the whole of it.
+  4.39  The Earth is round, and blue, and white, and it turns so slowly that you cannot see it turning.
+  11.24  Half of it is in daylight, and half of it is in the night.
+  15.96  Between them there is no sharp line, only a wide, soft band of evening that is always moving, from town to town, across fields and oceans.
+  25.94  At this moment, all along that band, people are switching on lamps.
+  31.66  They are closing curtains.
+  34.42  They are telling children that it is time for bed.
+  38.55  And a little deeper inside the dark, millions and millions of people are already asleep, all in the same wide shadow, breathing in and breathing out.
+  48.83  You are there too.
+  51.24  If you look for it, you can almost find the place.
+  55.58  There is the coast, there is the darkness of the land behind it, and somewhere in that darkness there is a small room and a warm bed.
+  64.35  It is good to know that it is there.
+  67.61  We are only borrowing the sky for a while.
+  71.46  The bed will wait.
+  73.85  What strikes you, from here, is how quiet it all is.
+  78.38  All the engines and all the voices and all the waves of all the seas make no sound at this distance, because there is no air between us and them to carry it.
+  88.60  The clouds make long, white, curving shapes, like cream being stirred into coffee, and those shapes take days to change.
+  97.16  Nothing down there seems to be in a hurry.
+  100.86  Perhaps nothing ever really was.
+  104.35  We turn away gently now, the way you turn over in bed, from one side to the other.
+  110.77  Behind us is the blue light of home.
+  114.14  In front of us, there is another light, small and pale and very old, and it has been waiting for us since the evening.
+SCENE 07 (chapter card: THE MOON) (length 130.1s)
+  0.40  The Moon looks close when it stands above a roof.
+  4.55  In truth, there is a good deal of nothing between here and there.
+  9.78  Its distance changes a little, because its path is not a perfect circle.
+  15.61  Sometimes it is about two hundred twenty-one thousand miles away, and sometimes almost two hundred fifty-three thousand, which is around four hundred thousand kilometers.
+  27.03  It breathes in and out, once in each trip around us.
+  31.63  It takes about twenty-nine and a half days from one full Moon to the next, and people have been counting their lives by that slow swing for as long as there have been people.
+  41.92  We drift along the empty road.
+  45.27  There is nothing to see on the way, and that is restful.
+  49.88  There are no signs, no stations, no other travelers.
+  54.80  Behind us, the Earth becomes a ball that you could hold in two hands, and then in one.
+  61.16  In front of us, the Moon opens like a pale flower.
+  65.72  It is about a quarter as wide as the Earth, roughly as wide as the United States from one side to the other.
+  73.46  And it always shows us the same face.
+  77.14  The Earth has been holding it, gently, for so long that the Moon has slowed down to match, so that it turns once for every time it goes around.
+  86.47  It is like two dancers who never look away from each other.
+  91.06  And it returns the favor.
+  94.02  It is the Moon, mostly, that draws the tides in and out.
+  98.91  On every beach in the world, tonight, water is climbing up the sand and sliding back again, because of this quiet gray stone, so far away.
+  108.78  There is a slow kind of patience in that.
+  112.42  In, and out.
+  114.94  In, and out.
+  117.46  You can let your breath go along with it, if you like.
+  121.91  The tide does not need any help.
+  125.27  It has been doing this for a very long time.
+SCENE 08 (length 121.6s)
+  0.40  Here it is, then, just below us.
+  4.08  The Moon, seen from close by, is not white at all.
+  8.71  It is gray, about as dark as an old road, and it only looks bright because the sky around it is so black.
+  16.46  We float over it, low and slow.
+  19.97  There are wide, round craters with soft edges, and smaller ones inside them, and some of the younger ones have pale rays running out in all directions, like the marks around a drop of water that has fallen on dust.
+  33.67  And everywhere there is that dust, fine and gray and deep, lying perfectly still.
+  40.05  Between the bright highlands are the dark, smooth plains that make the face we see from home.
+  46.64  Long ago, people looked up and thought that they were seas, and gave them the names of seas, and the names have stayed.
+  54.69  There is no water in them.
+  57.58  They are old lava, which once came up through the thin crust and filled the lowest places, and then cooled, and grew hard, and has rested there ever since.
+  67.91  A sea that came in once and never went out again.
+  72.05  There is no wind here.
+  74.77  There is almost no air at all.
+  78.08  A mark in the dust can lie for longer than anyone could count, because there is nothing to sweep it away.
+  85.61  There is no rustling, and no dripping, and no creaking of branches.
+  91.10  If you have ever wished for a place that was really quiet, this is one.
+  96.41  The shadows are long, and very black, and they creep over the ground so slowly that it takes two weeks for the day to finish.
+  104.46  Then the night comes, and it takes two weeks as well.
+  108.81  Think of that.
+  111.06  An evening that goes on for days.
+  114.46  All the time in the world to turn off the lamps, one by one, and to lie down.
+SCENE 09 (length 123.6s)
+  0.40  One of these dark plains has a beautiful name.
+  4.46  It is called the Sea of Tranquility.
+  8.05  If you look at it in a certain way, and bring out the faint colors that are hidden in the gray, it has a slight tint of blue, bluer than the plains around it.
+  18.50  Probably there is a little more metal in the ground here.
+  22.89  It is a wide, uneven, peaceful sort of place, with low mountains around its edges, and on one side a smaller bay, where the old lava spilled over and lay down.
+  33.94  That bay has a name too.
+  36.91  It is called the Marsh of Sleep.
+  39.99  Somebody once looked through a telescope, at a gray patch on the Moon, and thought of that.
+  46.47  It was here, on the Sea of Tranquility, that people first stood on another world, in July of nineteen sixty-nine.
+  55.05  In the few years that followed, twelve people walked on the Moon.
+  60.08  They stayed for three days at the most, and then they went home.
+  64.78  After that, the dust settled, and it was quiet again.
+  69.41  The Moon does not hold on to you very tightly.
+  73.47  Its pull is only about a sixth of what we feel at home.
+  78.14  If you lay down here to sleep, the ground would hardly press against you at all.
+  84.08  Your arms would weigh almost nothing.
+  87.47  Your legs would weigh almost nothing.
+  90.86  Even your eyelids would be light, although I think they would still want to close.
+  96.55  Let us imagine it for a moment.
+  99.89  Your hands grow lighter.
+  102.78  Your shoulders grow lighter.
+  105.78  Everything you have been carrying today becomes six times easier to carry, and then you simply put it down, in the soft gray dust, where nothing will disturb it.
+  116.44  It can stay there.
+  118.85  You do not have to come back for it in the morning.
+SCENE 10 (length 118.6s)
+  0.40  From the Moon, we can look up and see where we came from.
+  5.03  The Earth hangs in the black sky, blue and white, about four times as wide as the Moon looks from our garden.
+  12.78  For someone standing here, it would not rise, and it would not set.
+  18.22  It would stay in almost the same place in the sky, always, and only change its shape, slowly, from a thin curve to a full circle and back again.
+  28.32  And it is bright.
+  30.68  The Earth gives light to the Moon, just as the Moon gives light to us.
+  35.91  You can see that light from home, if you know when to look.
+  40.60  A few days after the new Moon, in the evening, there is a thin silver crescent low in the west.
+  47.44  If the sky is clear, you can also see the rest of the Moon, the round, dark part, glowing very softly, a kind of ashen gray.
+  56.99  That is earthlight.
+  59.39  Sunlight falls on our clouds and oceans, and some of it goes out to the Moon, and a little of that comes all the way back, to your eyes.
+  68.25  It has made the trip twice.
+  71.28  People had a lovely name for this.
+  74.67  They called it the old Moon in the new Moon's arms.
+  78.55  And when it happens at the other end of the month, in the thin Moon before sunrise, they turned the words around, and called it the new Moon in the old Moon's arms.
+  88.97  It is hard to think of a gentler thing to say about two pieces of stone.
+  94.46  One holding the other, and then the other way around, month after month.
+  100.14  We leave them like that.
+  102.77  We float up from the gray plains, and the horizon curves, and the Moon becomes small and round again behind us, with the blue Earth beside it.
+  112.35  Two lights, one large and one small, keeping each other company.
+SCENE 11 (chapter card: TOWARD THE SUN) (length 118.4s)
+  0.40  Now, for a little while, we go the other way, toward the light, because it would be strange to leave without saying good night to the Sun.
+  9.38  We do not need to go close.
+  12.44  Even from here, we can feel it, like the warmth of a stove on the far side of a room.
+  18.93  The Sun is a star.
+  21.60  It is the only one we ever see by day.
+  25.30  It is about eight hundred sixty-five thousand miles across, which is a hundred and nine times as wide as the Earth, and nearly everything in the Solar System is in it.
+  36.56  If you put all the planets together, and all the moons, and all the comets, and all the dust, they would come to only a small crumb, less than a fifth of one percent.
+  47.96  The rest is Sun.
+  50.61  The light we feel now left its surface a little more than eight minutes ago.
+  55.99  That is its journey from there to the Earth, eight minutes, about as long as it takes for a pot of tea to become too strong.
+  64.33  But that light was already very old when it set out.
+  68.69  Deep in the middle of the Sun, where it is made, there is no straight way out.
+  74.39  A small packet of light goes a little way, and is turned aside, and goes a little way again, and is turned aside again.
+  82.67  It wanders like this, back and forth, up and down, for somewhere between ten thousand and a hundred and seventy thousand years.
+  91.53  And then, one moment, it comes to the surface, and there is nothing in front of it any more, and it is free.
+  99.50  Eight minutes later, it falls through a window somewhere, on the edge of a table, or on a sleeping cat.
+  106.81  All that wandering, and then such a soft place to land.
+  111.53  There is a lesson in that, perhaps, but we do not need to look for it tonight.
+SCENE 12 (length 129.1s)
+  0.40  The planet closest to the Sun is also the smallest one, and it is called Mercury.
+  6.77  From the Earth, it is hard to see.
+  10.22  It always stays near the Sun, and so it only appears for a short while, low in the sky, just after sunset or just before sunrise, as a small evening star or a small morning star.
+  22.96  The Romans named it after the messenger of their gods.
+  27.49  From close by, it looks very much like our Moon.
+  31.89  It is gray and old and covered with craters, with bright rays running over the ground, and long cliffs, like the wrinkles in the skin of an apple that has been kept all winter.
+  43.14  Time is peculiar here.
+  46.10  Mercury goes around the Sun quickly, in only eighty-eight days.
+  51.44  But it turns around itself very slowly.
+  55.22  And because of the way those two movements fit together, one single day on Mercury, from one sunrise to the next sunrise, lasts for a hundred and seventy-six of our days.
+  66.67  That is two of its own years.
+  69.77  So on Mercury, the morning lasts longer than a whole season does at home, and the evening goes on and on.
+  77.67  If you waited there for the Sun to go down, you could read many books.
+  83.08  You could learn a language.
+  85.86  You could fall asleep and wake up again, dozens and dozens of times, and the Sun would still be standing there, a little lower, and a little lower still.
+  96.08  And near the poles, there are craters so deep, and tilted so gently, that the sunlight never reaches the bottom of them at all.
+  105.10  The planet nearest to the Sun has places where it has always been night.
+  110.39  There, in the shadow, some of the scientists think, there may be ice.
+  116.25  We do not know for certain.
+  119.22  It is a pleasant thing to imagine, though.
+  123.08  A little cool darkness, kept safe, right beside the fire.
+SCENE 13 (length 124.3s)
+  0.40  A little farther out, there is a planet wrapped completely in cloud.
+  5.91  This is Venus.
+  8.33  It is nearly the same size as the Earth, and it comes closer to us than any other planet does.
+  15.36  From home, it is the brightest of all the points of light in the sky, brighter than any star.
+  22.38  You have very likely seen it, even if you did not know its name.
+  27.69  It is the one that comes out first, in the west, while the sky is still blue and pink, and people say, look, the evening star.
+  37.03  At other times, it rises before the Sun, and then it is the morning star.
+  43.05  In Old English, there was a word for it that meant something like ray of light.
+  48.64  The clouds are thick, and pale yellow and white, and they cover the entire planet, with no gaps in them, so that from above, there is nothing to see but softness.
+  59.60  It is a very warm world underneath, much too warm for us, and so we will stay up here, over the smooth, bright cloud tops, and only drift along.
+  70.05  Venus turns even more slowly than Mercury does, and it turns backward, compared with most of the others.
+  77.91  On Venus, if you could see the Sun through the clouds, it would rise in the west and set in the east, and it would take almost a hundred and seventeen of our days to come around again.
+  89.30  Everything here happens slowly, and in the wrong order, the way things happen in dreams.
+  95.66  There is no moon in this sky.
+  98.86  There is only the long, dim, golden light, coming from nowhere in particular, like a lamp behind a curtain.
+  107.03  We have come far enough in this direction.
+  110.75  Let us turn around now, with the Sun at our backs, so that our own shadow would fall in front of us, if there were anything here for it to fall on.
+  120.14  And we begin to drift outward.
+SCENE 14 (chapter card: THE OUTER PLANETS) (length 122.2s)
+  0.40  We pass the Earth again, at a distance, a small blue star with an even smaller star beside it.
+  7.61  And then there is a light in front of us that is not blue or white, but orange, like the last coal in a fireplace.
+  15.27  It is Mars.
+  17.53  It is about half as wide as the Earth, and all of it is dry land, so that if you put all the dry land of the Earth together, you would have about the same amount of ground.
+  28.36  It is a desert, from one end to the other.
+  32.44  There are plains, and dunes, and old, empty valleys.
+  37.25  There is a canyon about two thousand five hundred miles long, which is most of the way across the United States.
+  45.36  The air is very thin, and the wind in it is weak, but the dust is so fine that even a weak wind can lift it, and carry it, and lay it down somewhere else.
+  55.89  Little by little, it goes everywhere.
+  59.60  It softens all the edges.
+  62.78  In some ways, this is a familiar place.
+  66.86  A day on Mars is only a little longer than a day at home, about twenty-four and a half hours.
+  74.08  If you lived here, you would have a bit more time every night to sleep.
+  79.11  There are seasons, as we have, but each of them lasts nearly twice as long.
+  85.30  In the cold part of the year, there is frost on the ground in the mornings.
+  90.74  There are thin clouds of ice, very high up, and sometimes there is fog in the low places.
+  97.46  At the poles, there are white caps that grow in the winter and shrink in the summer.
+  103.55  Nobody lives here.
+  106.16  There are only a few machines that we have sent, which roll slowly over the red ground, and stop to look at a stone, and roll on again.
+  115.39  When the Sun goes down, they wait in the dark, quite patiently, for the morning.
+SCENE 15 (length 127.6s)
+  0.40  There is one more thing to see on Mars, and it is so large that we have to back away in order to see it at all.
+  7.99  It is a mountain, and its name is Olympus Mons.
+  12.35  It is a volcano, but it has been asleep for a very long time.
+  17.75  The last time it stirred was about twenty-five million years ago.
+  22.83  It is around thirteen miles high, which is twenty-one kilometers, and that makes it about two and a half times as tall as Mount Everest.
+  32.06  There may be one other mountain in the Solar System as high as this one, on an asteroid, and nobody is quite sure which of the two should have the prize.
+  42.03  Neither of them seems to mind.
+  45.11  This is not a steep, sharp mountain with a point at the top.
+  50.11  It is a shield volcano, built up from many layers of runny lava, one over another, each one spreading out before it cooled.
+  59.14  Mountains like that are broad and low and rounded, like an overturned saucer, or like a person lying on their side under a thick blanket.
+  68.22  You could walk up it.
+  70.69  It would take you many days, and for much of the way, you might not even be sure that you were climbing.
+  77.60  On old maps, this spot was marked long before anyone knew what it was.
+  83.36  Astronomers saw it through their telescopes, in the late nineteenth century, as a pale patch, and they called it Nix Olympica, the snow of Olympus.
+  93.83  They already suspected that it might be high.
+  97.88  It was only a small, bright smudge, on a small, orange disk, trembling in the eyepiece on a cold night.
+  105.86  And underneath that smudge was the greatest mountain any of them would ever see.
+  111.58  It was there all along, quite calm, waiting for somebody to come a little closer.
+  117.92  We float over the wide summit.
+  121.11  We leave the red dust to settle.
+  124.50  And we move on.
+SCENE 16 (length 130.5s)
+  0.40  Beyond Mars, there is a wide space before the next planet, and in that space there are stones.
+  7.36  This is the asteroid belt.
+  10.38  In stories, it is often shown as a crowded and noisy place, with great rocks tumbling everywhere, and pilots who have to steer between them.
+  20.25  The truth is much more peaceful.
+  23.43  The larger stones that we know about are, on average, about six hundred thousand miles apart from each other.
+  31.38  That is about a million kilometers, more than twice the distance from the Earth to the Moon.
+  38.06  If you stood on one of them, you would most likely not be able to see another.
+  43.81  You would think that you were alone.
+  46.92  Many spacecraft have flown through here, on their way to somewhere else, and nothing has happened to them at all.
+  54.44  So we can float straight through, with our eyes closed.
+  58.89  There are a great many of these stones, all the same.
+  63.35  Some are dark, with a lot of carbon in them, and some are paler and stony, and some have metal in them.
+  70.86  They are pieces that were left over when the planets were made, a planet that never quite came together, because Jupiter, not so far away, kept stirring them.
+  81.63  If you gathered up the whole belt, every stone and every grain, it would come to only about three percent of our Moon.
+  89.74  And so they go around, each on its own path, each at its own pace, with an enormous amount of room.
+  97.03  They have been doing it since the beginning of the Solar System.
+  101.94  It is something like a field at night, with sheep in it, very far apart, all asleep.
+  108.75  One here.
+  110.97  And after a long while, another one, over there.
+  115.47  You could count them, if you wanted to.
+  118.94  One.
+  120.63  And then a long, dark space.
+  123.89  And then two.
+  126.06  And then another long, dark space.
+SCENE 17 (length 128.2s)
+  0.40  The largest of them all is so large that it has become round, like a proper world.
+  6.60  Its name is Ceres.
+  9.19  It was the first one that anybody found, and it was found on the first day of a new century, on the first of January, eighteen hundred one, by an astronomer named Giuseppe Piazzi, who was watching the sky from Palermo, in Sicily.
+  24.71  For a while, people called it a planet.
+  28.46  Then they decided that it was an asteroid.
+  32.30  More recently, they changed their minds once more, and now it is a dwarf planet.
+  38.52  All that time, Ceres itself has stayed exactly the same.
+  43.74  It is about a quarter as wide as our Moon.
+  47.69  From the Earth, it is just a little too dim for the naked eye, except perhaps for somebody with very good eyes, under a very dark sky.
+  57.17  Even through large telescopes, it was only a blur.
+  61.75  Then, in twenty fifteen, a small spacecraft called Dawn arrived, and went into orbit, and looked down.
+  69.47  It found a dark, dusty, quiet surface, made partly of clay and salts, and partly of ice.
+  76.83  And it found that Ceres is probably not completely frozen on the inside.
+  82.42  There may be some salty water left deep down there, and now and then, some of it finds its way slowly to the top.
+  90.49  It makes a mountain, not of lava, but of ice and salt and mud.
+  95.81  They think that this happens about once in every fifty million years.
+  101.14  So, on Ceres, a new hill is a great event, and there is plenty of time to get ready for it.
+  108.36  Round it goes, once in every few years, with its hills and its salts and its one small secret sea, between all those other stones.
+  117.49  A tiny world, minding its own business.
+  121.52  We nod to it, as you might nod to someone at a window, and drift past.
+SCENE 18 (length 127.6s)
+  0.40  And now there is something ahead that grows, and keeps growing, until it fills half of the sky.
+  7.10  This is Jupiter.
+  9.58  It is the largest of all the planets.
+  13.11  It is eleven times as wide as the Earth, and if you took all the other planets, and put them together, Jupiter would still weigh two and a half times as much.
+  23.47  But for all its weight, there is no ground here.
+  27.49  There is nothing to stand on.
+  30.52  It is made mostly of hydrogen and helium, the two lightest things there are, and it is clouds, and under those, more clouds, becoming gradually thicker and warmer, with no floor that you would ever come to.
+  44.19  The clouds lie in long stripes, cream and brown and white and a soft rust color, wrapped all the way around.
+  51.75  Where two stripes touch, the edges curl into each other in slow loops, like the patterns inside a marble, or milk in a cup of coffee.
+  61.28  You could watch them for a long time.
+  64.71  Nothing there is ever quite the same twice, and nothing there needs anything from you.
+  70.81  In the southern half, there is a great oval, brick red and pale orange, turning slowly on itself.
+  78.42  It is called the Great Red Spot.
+  81.61  It is a storm, but from this far away, it looks as calm as a knot in a piece of wood.
+  88.25  People have been watching it since eighteen thirty-one, at least.
+  93.33  There was a spot like it in the sixteen hundreds, too, and for a long time, people believed it was the same one.
+  101.67  A recent study says that it probably is not.
+  105.88  The planet turns quickly for something so large.
+  110.14  It takes only about ten hours to go once around.
+  114.56  So the stripes glide by, and the red oval comes into view, and passes, and disappears around the edge.
+  122.38  And after a while, quietly, there it is again.
+SCENE 19 (length 130.6s)
+  0.40  Jupiter does not travel alone.
+  3.81  At least one hundred and fifteen moons have been counted around it, and there may well be more.
+  10.49  Most of them are little more than stones.
+  14.22  But four of them are worlds, and you can see those four from your own garden, with an ordinary pair of binoculars.
+  22.18  They look like tiny sparks, lined up on both sides of a bright dot.
+  27.58  Galileo saw them in the year sixteen ten, night after night, always in a different order, and he understood that they were going around.
+  36.88  The largest, Ganymede, is bigger than the planet Mercury.
+  42.03  The innermost one is named Io, and Io is the lively one.
+  47.22  Jupiter and the other moons are always pulling on it, and squeezing it a little, and that keeps it warm inside.
+  55.00  It is painted in yellow and orange and white and pale green, all of it sulfur, like a very old map that has been left out in the sun.
+  63.96  The next one is called Europa, and Europa is the quiet one.
+  69.24  It is a little smaller than our Moon, and it is covered with ice, and it may be the smoothest solid thing in the whole Solar System.
+  77.99  There are hardly any hills on it, and hardly any craters.
+  82.99  There are only long, thin, light brown lines, running for great distances across the white, like the cracks in the glaze of an old cup.
+  92.36  Under that ice, there is probably an ocean.
+  96.49  It is dark down there, and it is not frozen, because Jupiter keeps that warm as well.
+  103.11  Nobody has ever seen it.
+  106.08  Nobody knows if anything lives in it.
+  109.66  A spacecraft is on its way there right now.
+  113.53  It left in twenty twenty-four, and it will arrive in twenty thirty, and so there is no need to stay awake for it.
+  121.55  There is only the thought of all that water, moving slowly in the dark, under a white roof, with no one listening.
+SCENE 20 (length 124.9s)
+  0.40  It is a long way from Jupiter to the next planet, and we take all the time we need.
+  6.71  The Sun behind us has become small, though it is still very bright.
+  12.08  And then, ahead, there is a pale gold light, with a shape that is unlike anything else.
+  18.83  This is Saturn, and those are its rings.
+  22.74  Even people who have seen it in a hundred pictures become a little quiet when they see it through a telescope for the first time.
+  31.07  The planet itself is soft and plain, the color of butter or weak tea.
+  36.88  A thin haze of ammonia crystals lies over it and smooths everything out.
+  42.50  It is nine times as wide as the Earth, and yet it is so light, for its size, that it has only an eighth of the density of our own planet.
+  51.94  Around it lie the rings.
+  54.78  From a distance, they look solid, like something cut from paper.
+  60.14  But we can float right up to them and look, and then we see that they are made of pieces.
+  66.17  They are pieces of ice, almost pure water ice, with a trace of rock.
+  72.08  The smallest are finer than flour, and the largest are as big as a truck or a small house, and every one of them is a tiny moon, going around on its own path.
+  83.00  There are countless numbers of them, all moving together, all in the same direction, very orderly, shining in the sunlight like fresh snow under a lamp.
+  93.14  Here and there, a gap runs through the rings, thin and dark, like the space between two songs on a record.
+  100.83  Some of these gaps are kept clear by little moons that live inside them.
+  106.11  Some of them, nobody can explain yet.
+  109.96  Nobody is sure how old the rings are, either.
+  113.88  Some think that they are nearly as old as the planet, and others think that they are much younger.
+  120.42  The rings go round, and do not say.
+SCENE 21 (length 136.1s)
+  0.40  Saturn has more moons than any other planet.
+  4.56  At least two hundred and ninety-three of them have been counted, and only sixty-three have proper names so far.
+  12.30  The largest is Titan.
+  15.03  Titan is a moon, but it is bigger than the planet Mercury, and it is the only moon we know that has a real sky.
+  23.21  The air is thicker than ours is at home.
+  26.82  It is mostly nitrogen, as ours is, and it is filled with an orange haze, so that from above, you cannot see the ground at all.
+  36.14  For a long time, no one knew what was under there.
+  40.50  Then a spacecraft came, in two thousand and four, and looked through the haze, and what it found was strangely familiar.
+  48.88  There are dunes.
+  51.22  There are rivers.
+  53.52  There are lakes with shorelines, and there are wide seas near the poles.
+  58.85  There are clouds, and there is rain.
+  62.25  Only it is not water.
+  65.03  It is far too cold for that.
+  68.10  It is about two hundred ninety degrees below zero, Fahrenheit, and at that temperature, water is as hard as stone.
+  76.83  The rain on Titan is methane, the same thing that burns with a small blue flame in a kitchen stove.
+  83.83  Here, it is a liquid, and it falls from the clouds, runs down the hills, and gathers in the lakes, and in time it rises again, just as water does with us.
+  94.64  So let us stand for a while, in our imagination, on the shore of one of those lakes, wrapped up as warmly as you like.
+  103.05  The light is dim and amber, like late afternoon in the autumn.
+  107.86  The haze is so thick that there are no stars.
+  111.99  Somewhere up there is Saturn, more than ten times as wide as our Moon looks from home, but we cannot see it from down here.
+  120.50  A slow rain begins.
+  123.33  Behind us is a hill made of ice.
+  126.67  In front of us is a dark, still lake.
+  130.31  And it rains on the lake, very quietly, for a long time.
+SCENE 22 (length 132s)
+  0.40  Close to Saturn, there is another moon, a small one this time.
+  5.58  You could fit it easily inside a single state, or a small country.
+  11.07  It is only about three hundred ten miles wide, which is five hundred kilometers.
+  17.44  Its name is Enceladus, and it is one of the whitest things in the Solar System.
+  23.80  It shines because it is covered with snow, clean and new, and in some places it lies hundreds of feet deep.
+  31.72  And here is the lovely part.
+  34.74  The snow is made here.
+  37.42  Near the south pole of this little moon, there are long cracks in the ice, and out of those cracks come fine fountains of water vapor and ice, more than a hundred of them.
+  48.28  Under the ice, there is a sea, kept from freezing by a slow, gentle kneading, as the moon goes around.
+  56.10  A little of that sea is always finding its way out.
+  60.42  Some of it escapes, and drifts away, and becomes a part of one of the rings.
+  66.47  That whole, wide, faint ring around Saturn is fed by this one small moon.
+  72.44  And the rest of it rises up into the dark, freezes, slows down, and turns around, and falls back again, as snow.
+  81.11  It falls in the quietest way that you can imagine.
+  85.33  There is almost no air here to push it.
+  88.94  There is hardly any weight in it.
+  92.19  Each grain comes straight down, slowly, and settles on all the other grains that came down before it.
+  99.41  It has been snowing like this for a very, very long time.
+  104.28  Nobody has ever left a footprint here.
+  108.14  If you like, you can lie down in it, in your thoughts, and look up.
+  113.60  The great pale planet stands above you, with its rings, thin as a thread, seen from the side.
+  120.88  The Sun is just a small, bright lamp.
+  124.66  And all around you, without a sound, it snows, and it snows, and it snows.
+SCENE 23 (length 133.5s)
+  0.40  We drift on, and the light grows weaker, the way it does in a room when the last lamp is far down the hall.
+  7.96  The next planet is Uranus.
+  11.07  It is a pale blue-green color, very smooth, like a piece of glass that has been rolled in the sea for many years.
+  19.11  There are hardly any marks on it.
+  22.39  It is called an ice giant, because so much of it is made of water and ammonia and methane, although it is not ice in the way that we would think of it.
+  32.13  And it has one unusual habit.
+  35.60  It lies on its side.
+  38.25  The other planets spin more or less upright, like tops.
+  43.08  Uranus is tipped over so far that it seems to roll along its path, like someone who has lain down in the grass and does not intend to get up again.
+  52.78  Because of that, the seasons are very long.
+  56.86  A year on Uranus lasts for eighty-four of our years.
+  61.53  And at each of its poles, there are about forty-two years of daylight, and then about forty-two years of night.
+  69.06  Imagine a night like that.
+  71.86  A whole half of a lifetime of darkness, soft and unbroken, with nothing to get up for.
+  78.60  It has rings, but they are as dark as coal and very hard to see.
+  83.99  It has twenty-nine known moons, and the five large ones have gentle names, Miranda, Ariel, Umbriel, Titania, and Oberon.
+  93.88  You can say them to yourself slowly, like a spell.
+  98.30  Miranda.
+  100.33  Ariel.
+  102.28  Umbriel.
+  104.33  Titania.
+  106.49  Oberon.
+  108.55  Only one spacecraft has ever come here.
+  112.47  It flew past in nineteen eighty-six, took its pictures, and went on, and since then, nobody has been to visit.
+  120.56  Uranus does not seem to be waiting.
+  124.16  It lies there on its side, in its thin blue light, turning over slowly, like a sleeper who is perfectly comfortable.
+SCENE 24 (length 126.5s)
+  0.40  And then there is the last one.
+  3.39  It takes a long time to reach it, but time is what we have.
+  8.16  This is Neptune, and it is blue, a soft, faint blue, and named after the god of the sea.
+  15.46  It is about two point eight billion miles from the Sun, or four and a half billion kilometers.
+  22.72  Nobody on the Earth can see it without a telescope.
+  27.18  In fact, it was found with a pencil before it was found with the eye.
+  32.50  In the last century but one, astronomers noticed that Uranus was not quite where it ought to be, as if something unseen were tugging at its sleeve.
+  42.71  Two men, one in England and one in France, sat down and worked out where that something had to be.
+  49.61  And on a September night in eighteen forty-six, an astronomer named Johann Galle pointed his telescope at the place, and there it was, less than one degree away.
+  60.91  A small blue dot that had been there all the time.
+  65.10  Neptune needs almost a hundred and sixty-five years to go around the Sun a single time.
+  71.61  Since the night it was discovered, it has made only a little more than one trip.
+  77.53  High winds blow through its upper clouds, but we are too far away to hear them, and from here, it is just a round, blue calm.
+  86.69  One large moon travels beside it.
+  90.21  It is called Triton, and it goes around in the opposite direction from the planet's own turning, which no other large moon does.
+  98.86  They think that it was once a wanderer from farther out, which came a little too close one day, and was gently caught, and stayed.
+  107.56  There is a thin haze over it, and small clouds of nitrogen ice, and frozen plains, pale and new.
+  115.10  It is a good place to have ended up.
+  118.50  We float past the two of them, the blue one and the white one, and there are no more planets after this.
+SCENE 25 (chapter card: BEYOND THE PLANETS) (length 120.2s)
+  0.40  But there is still something here.
+  3.47  Beyond Neptune, there is another belt, like the one between Mars and Jupiter, but twenty times as wide, and it is made mostly of ice.
+  13.13  It is called the Kuiper belt.
+  16.10  In it, there are thousands of small frozen worlds that we know about, and there may be a hundred thousand more that are over sixty miles wide.
+  25.39  They are left over from the very beginning.
+  29.13  When the planets were finished, these were the pieces that nobody used, and they were allowed to stay out here in the cold, unchanged, like things kept in an attic.
+  39.64  The best known of them is Pluto.
+  42.81  It was found in nineteen thirty by a man named Clyde Tombaugh.
+  47.89  For a long time, it was called the ninth planet, and then, in two thousand and six, it was called a dwarf planet instead, and there are people who still do not agree.
+  59.36  Pluto is smaller than our Moon.
+  62.66  It has five moons of its own, and the largest one, Charon, is half as wide as Pluto itself.
+  70.14  The two of them turn around each other and always show each other the same face, like two old friends on a bench, who no longer need to say very much.
+  79.56  Sunlight takes about five and a half hours to get here.
+  84.11  By the time it arrives, the Sun is only a star, though it is a very bright one.
+  90.36  The day is like the hour after sunset at home, when you can still find your way through the garden, but you would not try to read.
+  98.83  In twenty fifteen, a spacecraft flew by, and for a little while, it looked.
+  105.10  And then it was past, and it was quiet here again.
+  109.39  It is quiet now.
+  112.00  The ice is pale, the sky is dark, even at noon, and nothing moves along the edge of the world.
+SCENE 26 (length 125s)
+  0.40  Now let us stop for a moment and turn around, as somebody once did.
+  5.77  In nineteen seventy-seven, a spacecraft was sent out, called Voyager One.
+  12.05  It went by Jupiter, and it went by Saturn, and then its work was done, and there was nothing more in front of it but the dark.
+  20.74  But before its cameras were switched off, it was asked to do one last thing.
+  26.43  On the fourteenth of February, nineteen ninety, it turned around and took a picture of home.
+  33.46  It was more than three point seven billion miles away by then, about six billion kilometers.
+  40.55  In that picture, there are a few wide, soft bands of light, which are only sunlight, scattered in the camera.
+  48.64  And in the middle of one of these bands, there is a tiny point.
+  53.69  It is smaller than a single grain of the picture.
+  57.92  It is pale, and it is blue.
+  61.11  That is the Earth.
+  63.56  It is everything that we saw from the space station, and everything that we saw from the Moon.
+  70.05  All the coasts are in it, and all the forests, and every room with a lamp in it, and your own bed.
+  77.13  A man named Carl Sagan had asked for this picture, and later he wrote a book about it.
+  83.66  He called it Pale Blue Dot.
+  86.69  Some people feel small when they look at it.
+  90.60  But you can also look at it in another way.
+  94.53  It is such a little light, and we know it so well.
+  98.67  In all that darkness, there is one place where somebody knows your name.
+  104.19  There is one place where the blanket is warm.
+  108.03  If you were very far away and very tired, that is the dot you would look for.
+  113.86  We look at it for a little while longer.
+  117.60  Then we let it go, and turn slowly around, and we follow the way that Voyager went.
+SCENE 27 (length 130.9s)
+  0.40  It is still out there.
+  2.91  As I tell you this, Voyager One is around sixteen billion miles from home, or about twenty-six billion kilometers, farther than anything else that people have ever made.
+  14.78  It is an old machine now.
+  17.75  Most of its instruments have been turned off, one after another, the way you turn off the lights in a house before you go to bed.
+  26.39  Two are still working, listening to the space around them, and they send back what they hear, in a very faint voice.
+  34.53  In about ten years, there may no longer be enough power even for that.
+  40.16  And then it will be silent.
+  43.03  But it will not stop.
+  45.71  There is nothing out here to stop it.
+  48.97  It has something with it, fastened to its side.
+  53.03  It is a record, a golden one, like the records people used to play in their living rooms.
+  59.88  There are sounds on it, and there are pictures, too, hidden in the grooves.
+  65.71  They were chosen to show what life on Earth is like, in case someone should ever find it.
+  71.89  There is an identical one on its twin, Voyager Two.
+  76.78  Nobody really expects that anyone will.
+  80.91  Carl Sagan said that launching this bottle into the cosmic ocean says something very hopeful about life on this planet.
+  89.22  The little ship is not heading toward any star in particular.
+  94.22  In about forty thousand years, it will drift by one, a small star called Gliese four forty-five, and even then, it will pass by at a great distance, and go on.
+  105.42  Forty thousand years, and nothing to do.
+  109.33  No wind, no rust, no rain.
+  113.16  Only a gold disk, turning slowly in the dark, with all of those sounds asleep inside it.
+  120.03  We float beside it for a while, like someone walking a friend part of the way home.
+  126.02  Then we wish it a good night, and we go ahead.
+SCENE 28 (length 131s)
+  0.40  Remember the stream of tiny particles that made the northern lights.
+  5.69  It does not end at the Earth.
+  8.72  It flows on, past all of the planets, in all directions, thinner and thinner, for billions of miles, and as it goes, it fills a great, soft bubble.
+  19.60  The bubble is called the heliosphere.
+  23.19  Everything we have seen tonight is inside it.
+  26.97  The Sun blows it up, always, without ever taking a breath, and it helps to protect us, because it keeps out some of the radiation that comes from far away.
+  37.77  But even the breath of the Sun gets tired.
+  41.61  A long way beyond Pluto, it begins to feel the thin gas that lies between the stars, pushing gently from the outside.
+  50.35  It slows down.
+  52.74  It swirls a little.
+  55.36  And then there comes a place where the two are equally strong, and there it stops.
+  61.06  That is the edge.
+  63.49  It has the shape of a comet, some people think, round in front, with a long tail behind.
+  70.47  Voyager One went through the edge on the twenty-fifth of August, twenty twelve.
+  76.64  There was no flash, and there was no sound.
+  80.66  The thin gas around it simply became, quite suddenly, about forty times as dense as before, though it was still emptier than any emptiness that we could ever make at home.
+  91.97  And that was the moment when something built by human hands was, for the first time, between the stars.
+  99.56  We come to the same place now.
+  102.71  If you like, you can think of it as the skin of a soap bubble, enormously large and enormously thin.
+  110.22  We lean against it, and it lets us through.
+  114.17  Behind us is the breath of our own star.
+  117.91  In front of us is the breath of all the others.
+  121.83  There is no difference that you could feel.
+  125.41  Only, perhaps, that it is a little quieter here.
+SCENE 29 (length 135.6s)
+  0.40  You might think that we have now left the Solar System.
+  4.72  In a way, we have.
+  7.49  In another way, we have hardly begun.
+  11.30  The Sun still has a very long arm.
+  14.89  Far outside of everything we have passed, they think, there is a cloud.
+  20.39  It is called the Oort cloud, after Jan Oort, a Dutch astronomer, who suggested it in nineteen fifty.
+  28.33  No one has ever seen it.
+  31.25  No telescope that we have can show it to us.
+  35.28  But now and then, a comet comes in from a very great distance, and those comets have to come from somewhere.
+  42.97  So the cloud is thought to be there, all around us, like a huge, hollow ball, made of billions of pieces of ice, with the Sun, no more than a star, in the middle.
+  54.28  Each of these pieces is a comet that is asleep.
+  58.39  They were probably made much closer in, near the fire, when the planets were young, and then the large planets pushed them out here, one by one, into the cold.
+  69.05  And here they have stayed.
+  71.78  They hardly move.
+  74.27  The Sun holds them so loosely that it is almost not holding them at all.
+  79.97  Sometimes, a star goes by, very far away, and one of these comets feels it, as a sleeper feels it when somebody walks past the door.
+  90.08  It turns over.
+  92.47  It begins to sink, so slowly at first that you would not notice, inward, toward the light.
+  99.46  It may take a very long time.
+  102.67  And then, one spring, there is a new star with a pale tail over the roofs, and people come out into their gardens in their coats, and point.
+  112.47  But most of them never wake up.
+  115.58  Most of them simply stay, dark and round and cold, each one far away from the next.
+  122.03  We pass through the middle of them.
+  125.13  It takes a long time, and we meet nobody.
+  129.30  The outer edge of this cloud may be more than three light-years from the Sun.
+SCENE 30 (chapter card: AMONG THE STARS) (length 127.9s)
+  0.40  A light-year.
+  2.49  We should stop a moment and look at that word, because from now on, we will need it.
+  8.60  It sounds like a length of time, but it is a distance.
+  13.21  It is how far light can go in one year, if nothing gets in its way.
+  18.66  It comes to about five point nine trillion miles, or nine and a half trillion kilometers, but you do not have to picture that.
+  27.44  Nobody can.
+  29.78  It is better to think of the light itself.
+  33.52  Imagine a small lamp.
+  36.38  You switch it on, and the light sets out.
+  40.17  After a little more than a second, it has gone as far as the Moon.
+  45.39  After eight minutes, it has gone as far as the Sun.
+  49.78  After five and a half hours, it is passing Pluto.
+  54.33  And then it goes on, through an evening, and a night, and a day, and a week.
+  60.21  The leaves fall, and it goes on.
+  63.46  The snow comes, and melts, and it goes on.
+  67.44  It never slows down, it never gets tired, and there is nothing for it to look at.
+  73.81  When a whole year has gone by, and the same evening has come around again, it has traveled one light-year.
+  81.10  And in all of that way, it has not yet come to a single other star.
+  86.71  That is how much room there is.
+  89.77  It also means that when we look at the sky, we do not see how things are.
+  95.27  We see how they were, when the light set out.
+  99.10  Every star is a letter, and some of them were written a few years ago, and some of them were written long before there was anybody to read them.
+  108.38  They have all arrived tonight, at the same moment, at the same window.
+  113.77  You do not have to open them now.
+  117.14  They will be there tomorrow.
+  119.97  Some of them have been on their way for thousands of years.
+  124.49  They are good at waiting.
+SCENE 31 (length 124.4s)
+  0.40  After a little more than four light-years, there is a light.
+  5.05  It is small and dim and red, like the tip of a match after the flame has gone out.
+  11.19  This is Proxima Centauri, and the name means the nearest one, in the constellation of the Centaur.
+  18.69  Apart from the Sun, no other star is as close to us.
+  23.63  And yet you cannot see it from the Earth.
+  27.18  It is too faint for the naked eye, and it was only found in nineteen fifteen.
+  33.14  It is about a seventh as wide as the Sun, and it burns its fuel so slowly, and so carefully, that it will still be shining four trillion years from now.
+  43.71  That is hundreds of times longer than the universe has existed.
+  49.02  It is in no hurry whatsoever.
+  52.41  It has at least two planets.
+  55.42  One of them is about as heavy as the Earth, and it goes around in only eleven days, keeping close to its little star, like a cat beside a stove that is almost out.
+  66.64  We do not know what it looks like there.
+  70.16  Perhaps there is always a red evening.
+  73.74  Not far from here, by the measure of stars, there are two more, much brighter, both of them something like our own Sun.
+  82.24  They go slowly around each other, once in seventy-nine years.
+  87.22  From the Earth, they look like one single star, one of the brightest in the whole sky, and the people who live in the south know it well.
+  96.28  It is called Alpha Centauri.
+  99.56  The little red star belongs to them.
+  102.97  It goes around the two of them on a very wide path, and it needs around five hundred fifty thousand years to go around once.
+  111.49  A family of three, then.
+  114.61  Two who sit together by the fire, and one who prefers to walk by itself, far out in the dark, but always comes back.
+SCENE 32 (length 128.9s)
+  0.40  We go on from star to star now, as one goes from stone to stone across a wide and shallow stream, only that the stones are years apart.
+  9.80  Six light-years from home, there is another small red one, called Barnard's Star.
+  16.30  It is very old.
+  18.77  It is too dim to be seen without a telescope, and it is almost by itself, except for four little planets, which were found only a short time ago.
+  29.11  For more than a hundred years, people had looked for them, and thought that they had them, and lost them again.
+  36.42  And now they are known, all four of them, each of them smaller than the Earth.
+  42.13  A little farther along, at a distance of eight and a half light-years, there is a light of a very different kind.
+  49.80  It is white, and it is strong and clear.
+  53.58  This is Sirius, and there is no brighter star in our night sky.
+  58.83  On winter evenings, in the north, it stands low in the south, and it sparkles so much, through the moving air, that it seems to change its color.
+  68.63  Up here, it does not sparkle.
+  71.94  It only shines.
+  74.47  People have always noticed it.
+  77.67  In ancient Egypt, when it came back into the morning sky, they knew that the river would soon rise.
+  84.74  In Greece, it belonged to the hottest days of the summer.
+  89.33  Sailors on the wide Pacific steered by it, from island to island, at night, in open boats.
+  96.56  They called it by many names, but it was the same light.
+  101.13  It has a small companion, a faint white star no one can see without a good telescope, and the two of them circle each other once in fifty years.
+  111.03  Sirius is very slowly coming closer to us.
+  115.47  Over the next sixty thousand years, it will become a little bit brighter.
+  121.19  Only a little.
+  123.49  There will be plenty of time for everyone to get used to it.
+SCENE 33 (length 119.8s)
+  0.40  It would be easy to believe that there is nothing at all between the stars.
+  5.92  But there is something.
+  8.32  There is a gas, mostly hydrogen, with some helium in it, and there is a very small amount of fine dust.
+  16.43  It is so thin that, by any measure we have at home, it is not there.
+  22.18  In the air of your bedroom, in a space the size of a sugar cube, there are more particles than anyone could ever count.
+  30.49  Out here, in a space of that same size, there might be one, or not even one.
+  36.67  And yet this is what everything is made of.
+  40.27  The stars came out of this, and in time, they give some of it back, and then new stars are made from it.
+  47.55  It is like the flour in a kitchen, a little of it always in the air.
+  52.81  The place where we live is even emptier than most.
+  57.10  The Sun, and all of the stars nearby, are floating inside a great hollow, at least a thousand light-years across, and it is called the Local Bubble.
+  67.44  Long before there were people, some large stars here came to the end of their lives, and swept the gas away in all directions, and left this wide, clear space behind them.
+  78.69  And the Sun is drifting through it now.
+  82.22  That is good luck for anybody who likes to look out of the window.
+  87.05  We live in a clearing.
+  89.56  Think of a large, dark forest, and in the middle of it an open meadow, where the grass is short, and where you can lie down on your back and see the whole sky.
+  99.81  That is where we are.
+  102.44  That is where we have been all along, without noticing it.
+  107.17  We float across the meadow now, a long, long way, and there is a soft and even darkness on every side, and here and there, between the dark and the dark, there is a star.
+SCENE 34 (length 120.6s)
+  0.40  In front of us, there is a small group of lights, close together, blue and white, as if somebody had breathed on a handful of sparks.
+  9.77  You know them.
+  11.89  On autumn and winter evenings, they stand high over the houses, a tiny, misty cluster, and if you look at them directly, you cannot quite count them.
+  22.22  They are easier to see if you look a little to one side.
+  26.57  These are the Pleiades, or the Seven Sisters.
+  30.86  Most people can find six of them, or seven, but there are more than a thousand, all born at about the same time, out of the same cloud.
+  40.47  They are about four hundred forty-four light-years away from the Earth.
+  45.58  So, when you see them from your garden, the light that comes to you left them long before anybody in your family that you have ever heard of was born.
+  54.92  As stars go, they are young.
+  58.17  The brightest ones are less than a hundred million years old.
+  62.85  Around them, there is a faint blue mist, in very fine threads, like combed silk.
+  69.22  For a long time, it was believed that this was left over from the time when they were made.
+  75.61  Now it is thought that it has nothing to do with them.
+  79.67  It is just a cloud of dust that they happen to be drifting through, and they light it up as they go by, like a boat with lanterns passing through fog.
+  89.39  The sisters will not stay together forever.
+  93.49  In about two hundred fifty million years, they will have wandered off, each in her own direction, slowly, the way that children leave a playground in the evening, when they are called home, one after another.
+  106.49  But that is a long time from now.
+  109.89  Tonight, they are all here.
+  112.88  We float between them for a while, in the blue mist, and it is cool and bright, and very still.
+SCENE 35 (length 128.3s)
+  0.40  Let us go on to the place where stars begin.
+  4.31  In the winter sky, there is the figure of a hunter, Orion, with three stars in a row for his belt.
+  11.72  From the belt hangs a sword, and in the middle of the sword, there is something that is not a star.
+  18.61  It is a small, soft blur.
+  21.91  You can see it with the naked eye, if the night is dark.
+  26.44  It is a cloud, the Orion Nebula, and it is nearly thirteen hundred light-years away.
+  33.24  From up close, it is so large that we could wander around in it for years.
+  39.00  It is about twenty-five light-years from one side to the other.
+  43.92  The gas glows in rose, and in pale green, and in a dim violet, in great folds and hollows, like the inside of a seashell.
+  53.05  And in those folds, new stars are being made.
+  57.25  It happens very slowly.
+  60.24  A little bit of the cloud begins to sink together, under its own weight.
+  65.75  It gathers, and it turns, and it gets warmer.
+  70.05  And after a long time, there is a faint red light in the middle of it, like a night-light in a child's room.
+  77.08  Around some of these young stars, there are flat, dark rings of dust, and out of rings like that, planets can be made.
+  85.52  Our own Sun began in a cloud, too, more than four and a half billion years ago.
+  91.97  It must have looked something like this.
+  95.41  So, in a sense, we are visiting the kind of place where we come from.
+  101.05  There is another cloud like it, much farther away, with tall, dark columns of dust in it.
+  108.16  A picture of those columns became so famous that it was printed on shirts and coffee cups.
+  114.83  They are called the Pillars of Creation.
+  118.36  But the name is louder than the place is.
+  122.02  In there, it is only dark, and soft, and slowly growing warm.
+SCENE 36 (length 126s)
+  0.40  And because we have seen where stars begin, we may as well see how a star says good night.
+  6.74  It is a gentle thing, most of the time.
+  10.57  In the small constellation of the Lyre, high up in the summer sky, there is a ring.
+  16.99  It is too faint for the naked eye, but in a small telescope, it looks like a ring of smoke that somebody has blown, and that has stopped in the air.
+  27.00  It is called the Ring Nebula, and it was found in seventeen seventy-nine by Charles Messier, a Frenchman, who was really looking for comets.
+  36.55  Again and again, he came upon small, misty spots that were not comets, and that did not move.
+  43.97  So he made a list of them, in order not to be fooled by them twice.
+  49.25  Today, hardly anyone remembers his comets, but everyone who loves the sky knows his list.
+  56.41  Once, there was a star here, in many ways like others.
+  61.25  When it grew old, it let go of its outer layers, softly, the way you would take off a heavy coat at the end of the day.
+  69.21  And that coat is still floating around it, spreading out.
+  73.78  It has been doing so for about sixteen hundred years, and now it is one light-year across, blue in the middle, and then green, and then a dark, warm red around the edge.
+  85.41  In the very center is a small, white point.
+  89.56  That is what remains of the star.
+  92.94  It has nothing left to do.
+  95.89  It does not need to burn anything any more.
+  99.77  It simply glows, because it is still warm, and it will go on cooling for longer than we can imagine.
+  107.33  And the smoke will grow thinner, and spread out among the stars, and perhaps, someday, a part of it will be in some new cloud, and begin again.
+  117.02  Nothing here is in pain.
+  119.78  Nothing here is lost.
+  122.47  It is only an evening.
+SCENE 37 (chapter card: THE MILKY WAY) (length 129.1s)
+  0.40  Now we rise.
+  2.77  We have been traveling among the stars as one might walk between trees, and now we go up, above the tops of them, to see the forest.
+  12.25  It takes a long time.
+  15.00  The stars that were beside us are below us, and then they are close together, and then you cannot tell them apart any longer.
+  23.38  And slowly, underneath us, the whole shape appears.
+  28.11  It is a great, flat, shining wheel, with a bright bar across the middle, and long arms curving away from it.
+  35.99  It is our own galaxy, the Milky Way.
+  39.88  This is the band of light that we saw from the garden, when we were inside of it, looking out along the edge.
+  47.33  It is almost ninety thousand light-years wide.
+  51.47  There are at least a hundred billion stars in it, and maybe four hundred billion, and at least as many planets.
+  59.35  No one has ever counted them, and no one ever will.
+  64.00  Our Sun is not in the middle.
+  67.14  We live about twenty-seven thousand light-years out, along the inner side of a small arm that is named after Orion.
+  75.25  It is a quiet street, away from the center.
+  79.39  And everything is turning.
+  82.13  The Sun and all its planets are moving with the rest, at more than half a million miles an hour, and you have never felt it, not even once.
+  91.61  It is the smoothest ride there is.
+  95.02  It takes about two hundred twenty-five million years to go around one time.
+  100.74  People call that a galactic year.
+  104.11  When the Sun was last in this place, there was nobody anywhere to see it.
+  109.83  And it has turned since then, slowly, carrying us along, through every night that there has ever been.
+  116.91  It is carrying you now.
+  119.74  You are lying completely still, and you are being carried, very gently, around the center of a hundred billion lights.
+SCENE 38 (length 125.3s)
+  0.40  In the middle of the wheel, the light is thicker, and older, and more golden.
+  6.16  The stars there stand close together, like the lamps of a city that you see from the window of an airplane, late at night.
+  14.21  If you lived on a planet there, it might never be completely dark.
+  19.52  And at the very center is something that gives no light at all.
+  24.35  It is a black hole, and its name is Sagittarius A Star.
+  29.61  It weighs as much as about four million suns.
+  33.72  That sounds like a thing to be afraid of, but it is twenty-seven thousand light-years away from home, and the stars around it have found their paths, and go around it, year after year, as the planets go around the Sun.
+  47.31  It is only the quiet, dark hub that the wheel turns on.
+  52.02  In twenty twenty-two, people showed the first picture of it.
+  57.00  They had joined together radio telescopes all over the world to make it.
+  62.61  You cannot see the dark thing itself, naturally.
+  67.05  You can only see a soft, blurry, orange ring, of warm gas, with a shadow in the middle.
+  74.36  It looks a little like a doughnut, and a little like the glow around a candle, when your eyes are almost closed.
+  81.80  We do not need to go any closer.
+  85.24  We stay up here, high over the center, and look down on the golden light, and on the arms, as they curve away into the distance, blue and silver, with dark lanes of dust between them.
+  97.66  All around the wheel, above it and below it, there are small round balls of very old stars, like snow globes.
+  105.71  The largest of them is called Omega Centauri.
+  109.88  It has about ten million stars in it, and from the south of the Earth, you can see it with your own eyes, as a single, fuzzy point.
+  119.24  Ten million suns, and it looks like a bit of lint on a dark coat.
+SCENE 39 (length 127.8s)
+  0.40  And now we leave the galaxy, too.
+  4.10  There is no gate here, either.
+  7.17  The stars become fewer.
+  10.16  Then there is one, and after a long while there is another, and then there is only the dark, and behind us, the great wheel, slowly growing smaller.
+  20.00  In front of us, there are two patches of light, a larger one and a smaller one.
+  26.22  If you have ever been far in the south, in the countryside, on a clear night, you may have seen them, and thought that they were clouds.
+  35.11  They look exactly like two small clouds that have been left behind in the sky after the others blew away.
+  42.35  But they do not move, and they are there again the next night.
+  47.13  They are called the Magellanic Clouds, and each one is a little galaxy by itself.
+  53.63  The larger is about a hundred and sixty thousand light-years from us, and the smaller about two hundred thousand.
+  61.39  They keep the Milky Way company, like two small boats that follow a large ship.
+  67.33  The small one, they think, used to follow the large one, and now they both follow us.
+  73.74  In each of them, there are hundreds of millions of stars, or more.
+  79.27  There is hardly a shape to them.
+  82.35  They are a little crooked, and a little untidy, like a bed that somebody has slept well in.
+  88.97  And there may be planets there, and on those planets, perhaps, there are evenings.
+  95.30  If there were somebody in one of those clouds, who looked up at night, what they would see would be our own galaxy.
+  103.00  It would fill a good part of their sky, a huge, pale spiral, brighter than anything.
+  109.56  And they would never know that in one of those arms, there was a small, yellow star, and a blue planet, and a room, and a window, and you.
+  119.10  But they might think that it was beautiful.
+  122.69  They might even look at it as they were falling asleep.
+SCENE 40 (chapter card: OTHER GALAXIES) (length 128.7s)
+  0.40  The next great wheel is two and a half million light-years away.
+  5.11  It takes all the patience we have to get there, and so we will not try to be patient.
+  11.24  We will just let the time go by.
+  14.58  There is nothing on the way that needs looking at.
+  18.66  There is only the dark, deep and even, like the dark behind your eyelids.
+  24.41  And then, after a while, there is a glow, and it grows, and turns into an oval, and the oval has arms.
+  32.58  This is Andromeda.
+  35.27  It is a galaxy much like our own, somewhat wider, about a hundred and fifty thousand light-years across.
+  42.75  On a night with no Moon, in the autumn, you can see it from the Earth without any instrument, if somebody shows you where to look.
+  51.31  It is only a small, longish smudge.
+  55.03  But that smudge is the light of all those suns together, and it is one of the farthest things that you can ever see with nothing but your eyes.
+  63.96  The light that you see left there two and a half million years ago.
+  68.78  It was already on its way before there was a single house in the world, or a single word for star.
+  76.06  And it came all that distance, straight, without stopping, and it ended in your eye.
+  82.28  Beside it there is a smaller spiral, the Triangulum Galaxy, and all around them both there are little ones, like crumbs around a plate.
+  91.67  We all belong together.
+  94.56  The Milky Way, and Andromeda, and the small ones, at least a hundred and thirty of them, are called the Local Group.
+  102.89  It is a village, really.
+  105.88  There are two large houses, one at each end, and a great many sheds and barns.
+  111.97  And the two large houses are drifting slowly toward each other.
+  116.77  Perhaps they will meet, in many billions of years, or perhaps they will only pass by.
+  123.53  Nobody knows, and nobody needs to know tonight.
+SCENE 41 (length 129.4s)
+  0.40  Beyond our village, there are others.
+  3.89  We begin to pass galaxies now as you pass farmhouses at night, from the window of a train.
+  10.89  A light, and then a long stretch of darkness, and then a light.
+  15.88  No two of them are quite the same.
+  19.28  About thirty-one million light-years away, there is one called the Whirlpool.
+  25.18  It is facing us, so that you can see all of it, two clear, curving arms, with a small companion at the end of one of them, as if it were holding a balloon by its string.
+  36.60  It was the first one that people ever saw a spiral in.
+  41.21  With a pair of binoculars, on a good night, you can find the two of them, just two small, dim spots, side by side.
+  50.08  And there is another one, about as far away, that we see from the edge.
+  55.96  It has a large, round, glowing middle, and a thin, dark line of dust around the outside, and so it looks like a wide hat, lying on a table in a dim hallway.
+  67.36  It is called the Sombrero.
+  70.35  It is a funny thing to find out here, in all this silence, an old hat that someone put down and forgot.
+  77.78  And they go on.
+  79.99  There are some that are round and plain, with no arms, just a smooth, yellow light that is fading at the edges.
+  87.56  There are some that are thin as a needle, and there are some that are bent, and leaning on each other.
+  94.31  Each of them has billions of stars.
+  97.91  For each of those stars there might be a morning, somewhere, and a night.
+  103.31  You do not have to think about it.
+  106.55  You only have to let them go by.
+  109.81  There is one now, on the left, quite small.
+  114.16  And there is one over there, far below.
+  118.02  The train goes on.
+  120.47  It makes no sound.
+  123.17  The seat is soft, and there is no station for a very long time.
+SCENE 42 (length 131.2s)
+  0.40  The farther we go, the more we see that the galaxies are not scattered just anywhere.
+  6.74  They gather.
+  8.80  After nearly fifty-four million light-years, we come to a place where there are more than a thousand of them together, like the lights of a harbor.
+  18.25  It is called the Virgo Cluster, and in the middle of it, there are huge, old, round galaxies, golden and still.
+  26.53  Everything around here feels its pull a little, even our own small village, far out on the edge of the countryside.
+  34.50  And this harbor, in turn, is a part of something greater still.
+  39.64  In twenty fourteen, a group of astronomers looked at how the galaxies move, where they are streaming to, the way you might look at a landscape and find out where the rivers go.
+  51.00  And they saw that about a hundred thousand galaxies, ours included, belong to one great basin, as if they were all lying in the same wide valley.
+  60.96  They looked for a good name, and one of them worked in Hawaii, and so they gave it a Hawaiian name.
+  67.92  They called it Laniakea.
+  70.91  It means immense heaven.
+  73.77  It is a nice word to say, when you are tired.
+  77.75  Laniakea.
+  80.28  It has nothing but soft sounds in it, like water running up on a beach at night.
+  86.14  So, if somebody should ever ask you for your full address, you can tell them.
+  91.89  There is the house and the street, and there is the town.
+  96.27  There is the country and the Earth.
+  99.47  There is the Sun, and the arm of Orion, and the Milky Way.
+  104.50  There is the Local Group.
+  107.25  There is Virgo, and then there is Laniakea, immense heaven.
+  112.33  And after that, you do not have to write anything else.
+  116.81  The letter will find you.
+  119.42  And in the middle of all of it, at the very first line of that address, there is a bed.
+  125.94  And somebody is lying in it who is almost asleep.
+SCENE 43 (length 134.5s)
+  0.40  Now we are so far out that a whole galaxy is no more than a grain of light.
+  6.13  And here, for the first time, we see the pattern.
+  10.52  The grains lie along threads.
+  13.63  There are long, fine, glowing threads, hundreds of millions of light-years long, and they run from one knot to the next, and where they cross, it is brighter.
+  24.32  It looks like a spider's web, early in the morning, when there is dew on it.
+  30.16  It is called the cosmic web, and it is the largest thing that we know.
+  35.77  Nobody spun it.
+  38.22  After the beginning, there were some places with a little more in them, and other places with a little less, and that was enough.
+  46.64  Everything has been gathering along these lines, quietly, ever since.
+  52.33  And most of it, we cannot see.
+  55.66  There is something else here, and it is called dark matter, because it gives no light and stops no light.
+  62.88  There seems to be more than five times as much of it as there is of everything else that we could touch.
+  69.47  The galaxies rest in it, like lights on the branches of a tree at night, when you see the lights but not the tree.
+  77.46  What it is, nobody knows.
+  80.77  Many people have been looking for it for many years, with great patience, in deep and quiet places.
+  88.28  And maybe one day they will find it.
+  91.60  Between the threads there is very little.
+  95.14  There are large, round, empty spaces, called voids.
+  99.97  One of them, in the direction of the constellation Boötes, is around four hundred million light-years from one side to the other, and in the whole of it, only sixty galaxies have been found.
+  112.55  It has been called the Great Nothing.
+  115.72  We drift across it now.
+  118.67  It is the widest, darkest, softest place there is.
+  123.60  There is nothing to look at here.
+  126.71  There is nothing to think about.
+  129.71  You could not find a better room to sleep in.
+SCENE 44 (chapter card: THE OLDEST LIGHT) (length 133.8s)
+  0.40  And we go farther.
+  2.81  Remember that the light needs time.
+  6.22  So, the farther out we look, the longer ago it is.
+  10.97  We are traveling into the past now, as if we were walking down a long flight of stairs, in an old house, into rooms where everything has been kept just as it was.
+  21.61  Once, the Hubble telescope was pointed at a small, black piece of the sky, where there did not seem to be anything at all.
+  30.16  It was so small that you could cover it with a tiny scrap of paper, one millimeter wide, held at arm's length and a bit more.
+  39.10  And then it looked, night after night, for months, without turning away.
+  44.77  And in that little patch of nothing, there were about ten thousand galaxies.
+  50.49  They were blue and red and gold, like a handful of beads spilled on black velvet.
+  56.49  Wherever you look, if you look long enough, it is like that.
+  61.31  There is no empty place.
+  64.21  There are only places where we have not yet been patient.
+  68.83  Some of that light had been on its way for around thirteen billion years.
+  74.27  Later on, there came a newer telescope, called Webb, with a larger, golden mirror, and it could look even farther down the stairs.
+  83.92  It found a small galaxy, a smudge, really, with a name that is only letters and numbers.
+  91.11  We see it as it was about three hundred million years after the beginning, when almost nothing else was there yet.
+  98.97  It was one of the first lamps that anybody lit.
+  103.05  And before that, there were none.
+  106.36  There was a long time, before there was any star, when the whole universe was dark.
+  112.86  It was not a bad darkness.
+  115.94  It was only early.
+  118.56  Everything was still to come.
+  121.56  We go down past the last small lamp, and we leave it burning behind us.
+  127.24  And now it is truly dark, and it is warm, and there are no more stairs.
+SCENE 45 (length 139.7s)
+  0.40  There is still one light left, and it is the oldest of all.
+  5.25  It is not a star, and it is not in any one place.
+  9.80  It is everywhere, in every direction, the same soft, even glow.
+  15.58  Our eyes cannot see it.
+  18.38  But in nineteen sixty-four, two men with a large radio antenna heard it, as a faint hiss that would not go away.
+  26.72  They had not been looking for it.
+  29.85  They turned their antenna this way, and that way, and it was always there.
+  35.47  What they had found was the glow that is left over from the beginning.
+  40.56  When the universe was very young, it was hot, and it was filled with a bright, thick fog, and light could not get through.
+  48.99  Then, as everything spread out, it became cooler, and at a certain moment, the fog cleared.
+  56.27  The light was free.
+  58.74  And it has been traveling ever since.
+  62.28  It is still coming in, tonight, from all sides.
+  66.69  It has become very weak and very cold on the way, but it is still here, and there is a little bit of it in every corner of space, and there is a little bit of it in your room.
+  78.19  It is almost perfectly smooth.
+  81.60  There are only the very faintest ripples in it, a little warmer here, a little cooler there.
+  88.46  And out of those ripples, in time, came the web, and the threads, and the galaxies, and the Sun, and you.
+  96.80  This is as far as we can go.
+  99.94  Behind this glow, we cannot see.
+  103.36  It is about forty-six billion light-years from here to home, because space has been stretching gently all this while, as the light was on its way.
+  113.19  This is the edge.
+  115.63  But it is not a wall, and it is not the end.
+  119.71  It is only a horizon, like the line at the end of the sea.
+  124.72  Somebody who stood here would have a horizon of their own, and would see just as far, on every side.
+  132.00  There is always more.
+  134.63  But for us, for tonight, this is far enough.
+SCENE 46 (length 142.8s)
+  0.40  And now we can turn around.
+  3.36  The way back is much shorter than the way out, because we already know it, and because we do not have to pay attention.
+  11.39  The oldest light closes softly behind us.
+  15.44  We float back up the dark stairs, past the first small lamp.
+  20.43  We cross the great, quiet nothing.
+  23.96  The web spreads out around us, and draws together again into threads, and the threads into grains, and the grains into galaxies.
+  33.11  There is the harbor of Virgo, with all its lights.
+  37.53  There is Andromeda, on the one side, and on the other side there is a pale wheel, that we would know anywhere.
+  45.31  We sink down into it, along the arm of Orion, over the blue sisters in their mist, and through the wide, clear meadow between the stars.
+  54.89  There is the little red star, the nearest one, still in no hurry.
+  60.19  There are the sleeping comets, who have not noticed that we were gone.
+  65.33  And far ahead there is one yellow point, not very bright, and it grows a little.
+  71.52  We pass the old ship with the golden record.
+  75.50  We pass Neptune, and it is blue.
+  79.05  We pass Uranus, lying on its side.
+  83.00  We pass Saturn, where it is raining on a lake, and where it is snowing on a small white moon.
+  89.63  We pass the stripes of Jupiter, and the stones, so far apart.
+  95.03  One.
+  96.72  And then a long, dark space.
+  99.99  And then two.
+  102.16  We pass the red desert, with its frost.
+  106.17  And there it is.
+  108.39  It is a pale blue dot, and then a ball, and then a world, with clouds like cream in coffee, and a soft edge of evening moving over it.
+  117.81  Next to it, there is the Moon, holding its own shadow in its arms.
+  123.35  We come in slowly from above, on the night side.
+  127.64  The stars begin to twinkle again.
+  131.11  There is the coast.
+  133.58  There is the dark land.
+  136.33  There are the roofs, and the trees, and the garden, and the cool grass.
+SCENE 47 (length 62.2s)
+  0.40  And here is the room.
+  2.86  Everything is just as we left it.
+  6.21  The bed is warm.
+  8.58  Nobody has moved the curtains.
+  11.83  It has only been a little while, and you have been around the whole of it, and you never even had to put on your shoes.
+  19.60  Outside, above the roof, it is all still there, every bit of it, turning so slowly and so quietly.
+  27.27  It does not need you to watch it.
+  30.52  It will go on through the night, and it will be there tomorrow, and on all the evenings after that.
+  37.33  So you can close your eyes now, if they are not closed already.
+  42.36  Let your breath go out, like a tide.
+  45.89  Let your hands be heavy again.
+  49.10  There is nothing left to see, and nowhere left to go.
+  53.53  The light from the stars is falling on the roof, very softly, like snow.
+  59.42  Good night.
