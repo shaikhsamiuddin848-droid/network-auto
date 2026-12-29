@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:36:38.115Z",
+ "updated": "2026-12-29T08:37:31.012Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3447,7 +3447,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "done",
+    "voice": "running",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3457,13 +3457,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-29T08:37:24.559Z",
+   "stage": "voice",
+   "stageStatus": "running",
    "who": "auto",
    "error": null,
    "title": "Misteri Perubahan Warna Tiga Danau di Puncak Kelimutu",
-   "updated": "2026-12-29T08:35:43.523Z",
+   "updated": "2026-12-29T08:37:24.559Z",
    "preview": null,
    "final": null
   },

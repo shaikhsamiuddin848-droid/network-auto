@@ -38,16 +38,10 @@
    "error": null
   },
   "voice": {
-   "status": "done",
+   "status": "running",
    "error": null,
-   "started": "2026-12-29T08:35:41.749Z",
-   "at": "2026-12-29T08:35:43.523Z",
-   "note": "run on the PC (repo secret AI33_API_KEY missing)",
-   "result": {
-    "credits": 0,
-    "minutes": 12.3
-   },
-   "seconds": 2
+   "started": "2026-12-29T08:37:24.557Z",
+   "at": "2026-12-29T08:37:24.559Z"
   },
   "photos": {
    "status": "todo"
@@ -114,12 +108,7 @@
    "at": "2026-12-29T07:56:16.767Z",
    "stage": "approve_script",
    "note": "approved online: automatic approval"
-  },
-  {
-   "at": "2026-12-29T08:35:41.675Z",
-   "stage": "voice",
-   "note": "run on the PC (repo secret AI33_API_KEY missing)"
   }
  ],
- "updated": "2026-12-29T08:35:43.523Z"
+ "updated": "2026-12-29T08:37:24.559Z"
 }
