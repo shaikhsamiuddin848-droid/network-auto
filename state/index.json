@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:59:50.395Z",
+ "updated": "2026-12-29T14:04:52.670Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1601,7 +1601,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -1609,13 +1609,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T13:13:19.470Z",
+   "since": "2026-12-29T14:04:29.339Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "The Korean Wave Began in 1997 With a Family TV Drama",
-   "updated": "2026-12-29T13:13:19.470Z",
+   "updated": "2026-12-29T14:04:29.339Z",
    "preview": null,
    "final": null
   },
