@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:01:42.511Z",
+ "updated": "2026-12-29T08:05:33.211Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3457,13 +3457,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T07:56:18.294Z",
+   "since": "2026-12-29T08:04:01.835Z",
    "stage": "voice",
    "stageStatus": "failed",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": "node scripts/explainer.mjs voice bumi-aneh/bumi-aneh--kelimutu-s-three-coloured-lakes failed: node:fs:1593\r\n  return binding.rmSync(getValidatedPath(path), opts.maxRetries, opts.recursive, opts.retryDelay);\r\n                 ^\r\n\r\nError: EPERM, Permission denied: 'C:\\Users\\USER\\Downloads\\AI Video\\pro",
    "title": "Misteri Perubahan Warna Tiga Danau di Puncak Kelimutu",
-   "updated": "2026-12-29T07:56:18.294Z",
+   "updated": "2026-12-29T08:04:01.835Z",
    "preview": null,
    "final": null
   },
@@ -3513,7 +3513,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3523,13 +3523,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T08:01:38.115Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "La Cueva de los Cristales: el misterio bajo Naica",
-   "updated": "2026-12-29T08:01:38.115Z",
+   "updated": "2026-12-29T08:05:03.597Z",
    "preview": null,
    "final": null
   }

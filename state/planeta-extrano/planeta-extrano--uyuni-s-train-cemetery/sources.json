@@ -2,68 +2,29 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Uyuni",
-  "url": "https://en.wikipedia.org/wiki/Uyuni",
-  "file": "wiki-en-1.txt"
+  "title": "Salar de Uyuni",
+  "url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni",
+  "file": "more-10.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "lang": "es",
   "title": "Uyuni",
-  "url": "https://es.wikipedia.org/wiki/Uyuni",
-  "file": "wiki-es-2.txt"
+  "url": "https://en.wikipedia.org/wiki/Uyuni",
+  "file": "more-11.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Salar de Uyuni",
-  "url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni",
-  "file": "wiki-en-3.txt"
+  "title": "History of rail transport in Bolivia",
+  "url": "https://en.wikipedia.org/wiki/History_of_rail_transport_in_Bolivia",
+  "file": "more-12.txt"
  },
  {
   "id": "S4",
-  "kind": "wikipedia",
-  "lang": "en",
-  "title": "Train graveyard",
-  "url": "https://en.wikipedia.org/wiki/Train_graveyard",
-  "file": "wiki-en-4.txt"
- },
- {
-  "id": "S5",
   "kind": "web",
-  "title": "Página no encontrada - INE",
-  "url": "https://www.ine.gob.bo/index.php/notas-de-prensa-y-monitoreo/item/731-la-quinua-principal-cultivo-del-municipio-de-uyuni",
-  "file": "web-5.md"
- },
- {
-  "id": "S6",
-  "kind": "web",
-  "title": "GeoHack - Uyuni",
-  "url": "https://geohack.toolforge.org/geohack.php?pagename=Uyuni&params=20.4628_S_66.8239_W_type:adm3rd",
-  "file": "web-6.md"
- },
- {
-  "id": "S7",
-  "kind": "web",
-  "title": "National Geographic",
-  "url": "http://news.nationalgeographic.com/news/2007/07/070725-salt-hotel.html",
-  "file": "web-7.md"
- },
- {
-  "id": "S8",
-  "kind": "web",
-  "title": "BBC NEWS | Business | Bolivia holds key to electric car future",
-  "url": "http://news.bbc.co.uk/1/hi/business/7707847.stm",
-  "file": "web-8.md"
- },
- {
-  "id": "S9",
-  "kind": "web",
-  "title": "Lithium Harvesting at Salar de Uyuni - NASA Science",
-  "url": "https://earthobservatory.nasa.gov/images/144976/lithium-harvesting-at-salar-de-uyuni",
-  "file": "web-9.md"
+  "title": "lonelyplanet.com/bolivia/uyuni/attractions/cementerio-de-trenes/a/poi-sig/467252/363148",
+  "url": "https://www.lonelyplanet.com/bolivia/uyuni/attractions/cementerio-de-trenes/a/poi-sig/467252/363148",
+  "file": "more-25.md"
  }
 ]

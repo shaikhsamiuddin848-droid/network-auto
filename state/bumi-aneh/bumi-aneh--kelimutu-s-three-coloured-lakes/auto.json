@@ -39,9 +39,10 @@
   },
   "voice": {
    "status": "failed",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
-   "started": "2026-12-29T07:56:16.798Z",
-   "at": "2026-12-29T07:56:18.294Z"
+   "error": "node scripts/explainer.mjs voice bumi-aneh/bumi-aneh--kelimutu-s-three-coloured-lakes failed: node:fs:1593\r\n  return binding.rmSync(getValidatedPath(path), opts.maxRetries, opts.recursive, opts.retryDelay);\r\n                 ^\r\n\r\nError: EPERM, Permission denied: 'C:\\Users\\USER\\Downloads\\AI Video\\projects\\bumi-aneh\\bumi-aneh--kelimutu-s-three-coloured-lakes\\vo\\s01.mp3'\r\n    at rmSync (node:fs:1593:18)\r\n    at file:///C:/Users/USER/Downloads/AI%20Video/scripts/explainer.mjs:172:7\r\n    at Array.forEach (<anonymous>)\r\n    at voice (file:///C:/Users/USER/Downloads/AI%20Video/scripts/explainer.mjs:161:20)\r\n    at file:///C:/Users/USER/Downloads/AI%20Video/scripts/explainer.mjs:304:23\r\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\r\n    at async node:internal/modules/esm/loader:650:26\r\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:105:5) {\r\n  errno: 1,\r\n  code: 'EPERM',\r\n  path: 'C:\\\\Users\\\\USER\\\\Downloads\\\\AI Video\\\\projects\\\\bumi-aneh\\\\bumi-aneh--kelimutu-s-three-coloured-lakes\\\\vo\\\\s01.mp3',\r\n  syscall: 'rm'\r\n}\r\n\r\nNode.js v26.13.0\r\n",
+   "started": "2026-12-29T08:04:01.559Z",
+   "at": "2026-12-29T08:04:01.835Z",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)"
   },
   "photos": {
    "status": "todo"
@@ -108,7 +109,12 @@
    "at": "2026-12-29T07:56:16.767Z",
    "stage": "approve_script",
    "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-29T08:04:01.496Z",
+   "stage": "voice",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)"
   }
  ],
- "updated": "2026-12-29T07:56:18.294Z"
+ "updated": "2026-12-29T08:04:01.835Z"
 }
