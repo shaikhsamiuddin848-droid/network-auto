@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:19:13.705Z",
+ "updated": "2026-12-29T21:19:12.788Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3676,8 +3676,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3688,13 +3688,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T21:09:59.743Z",
-   "stage": "factcheck",
+   "since": "2026-12-29T21:15:30.360Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-29T21:09:59.743Z",
+   "title": "Pulau Komodo: Tangga Ketakutan dari Mitos hingga Pengusiran",
+   "updated": "2026-12-29T21:19:07.594Z",
    "preview": null,
    "final": null
   }
