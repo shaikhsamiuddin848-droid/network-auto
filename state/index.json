@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:18:14.011Z",
+ "updated": "2026-12-29T09:21:42.791Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1040,7 +1040,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -1048,13 +1048,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T09:17:52.564Z",
+   "since": "2026-12-29T09:21:13.528Z",
    "stage": "renders",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "error": null,
    "title": "A Slow Journey From Earth to the Edge of the Universe",
-   "updated": "2026-12-29T09:17:52.564Z",
+   "updated": "2026-12-29T09:21:13.529Z",
    "preview": null,
    "final": null
   },
@@ -3449,7 +3449,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3457,13 +3457,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T09:03:56.572Z",
+   "since": "2026-12-29T09:08:18.613Z",
    "stage": "renders",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "error": null,
    "title": "Misteri Perubahan Warna Tiga Danau di Puncak Kelimutu",
-   "updated": "2026-12-29T09:03:56.572Z",
+   "updated": "2026-12-29T09:08:18.613Z",
    "preview": null,
    "final": null
   },
