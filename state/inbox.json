@@ -817,5 +817,15 @@
   "url": "",
   "at": "2026-12-29T10:45:45.100Z",
   "from": "network-hq"
+ },
+ {
+  "id": "f07ad2ab-7b8f-42d3-9397-0177aefdd6d6",
+  "type": "approve",
+  "slug": "hallyu-desk--how-the-korean-wave-started-1990s-china-and-japa",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-29T12:40:43.654Z",
+  "from": "network-hq"
  }
 ]
