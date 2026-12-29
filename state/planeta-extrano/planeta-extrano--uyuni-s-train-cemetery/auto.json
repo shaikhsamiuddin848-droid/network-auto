@@ -32,11 +32,16 @@
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-29T08:23:04.427Z"
+   "status": "done",
+   "at": "2026-12-29T13:51:16.045Z",
+   "note": "approved online: automatic approval",
+   "error": null
   },
   "voice": {
-   "status": "todo"
+   "status": "failed",
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "started": "2026-12-29T13:51:16.071Z",
+   "at": "2026-12-29T13:51:17.303Z"
   },
   "photos": {
    "status": "todo"
@@ -108,7 +113,12 @@
    "at": "2026-12-29T08:22:14.156Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 2237 words"
+  },
+  {
+   "at": "2026-12-29T13:51:16.045Z",
+   "stage": "approve_script",
+   "note": "approved online: automatic approval"
   }
  ],
- "updated": "2026-12-29T08:23:04.427Z"
+ "updated": "2026-12-29T13:51:17.303Z"
 }
