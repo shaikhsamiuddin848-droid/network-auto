@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:11:27.984Z",
+ "updated": "2026-12-29T13:23:32.026Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3450,20 +3450,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "done",
+    "plan": "waiting",
     "draft": "done",
-    "approve_draft": "waiting",
+    "approve_draft": "rejected",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T12:50:41.083Z",
-   "stage": "approve_draft",
+   "since": "2026-12-29T13:22:53.121Z",
+   "stage": "plan",
    "stageStatus": "waiting",
-   "who": "user",
+   "who": "claude",
    "error": null,
    "title": "Misteri Perubahan Warna Tiga Danau di Puncak Kelimutu",
-   "updated": "2026-12-29T12:50:41.083Z",
+   "updated": "2026-12-29T13:22:53.121Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--kelimutu-s-three-coloured-lakes/draft-preview.mp4",
    "final": null
   },
