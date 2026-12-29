@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:57:12.057Z",
+ "updated": "2026-12-29T08:01:42.511Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3512,8 +3512,8 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
-    "voice": "todo",
+    "approve_script": "done",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3523,13 +3523,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T07:57:10.008Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
-   "error": null,
+   "since": "2026-12-29T08:01:38.115Z",
+   "stage": "voice",
+   "stageStatus": "failed",
+   "who": "auto",
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "La Cueva de los Cristales: el misterio bajo Naica",
-   "updated": "2026-12-29T07:57:10.008Z",
+   "updated": "2026-12-29T08:01:38.115Z",
    "preview": null,
    "final": null
   }
