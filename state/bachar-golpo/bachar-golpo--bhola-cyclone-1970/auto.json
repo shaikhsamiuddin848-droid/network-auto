@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T16:01:47.245Z",
+   "at": "2026-12-29T16:52:51.154Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bachar-golpo--bhola-cyclone-1970/draft-preview.mp4",
+    "realPct": 51,
+    "aiPct": 32,
+    "warnings": 34,
+    "summary": "196 shots · 16.2 min · real 51% · AI 32% · graphics 1% · stock 16% · 31 video clips · 25 mood shots (real ≥ 25% required)"
+   },
+   "seconds": 3062
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-29T16:52:51.156Z"
   },
   "delivery": {
    "status": "todo"
@@ -155,5 +167,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 196 shots · 16.2 min · real 51% · AI 32% · graphics 1% · stock 16% · 31 video clips (real ≥ 25% required)"
   }
  ],
- "updated": "2026-12-29T15:35:57.238Z"
+ "updated": "2026-12-29T16:52:51.156Z"
 }
