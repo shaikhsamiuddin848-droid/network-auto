@@ -5,52 +5,103 @@
   "research": {
    "status": "done",
    "error": null,
-   "started": "2026-12-29T13:22:37.358Z",
-   "at": "2026-12-29T13:23:36.661Z",
+   "started": "2026-12-28T14:56:40.837Z",
+   "at": "2026-12-28T14:57:55.455Z",
    "result": {
     "sources": 8,
     "facts": false
    },
-   "seconds": 58
+   "seconds": 73
   },
   "script": {
    "status": "done",
    "error": null,
-   "started": "2026-12-29T13:23:36.661Z",
-   "at": "2026-12-29T13:23:38.041Z",
+   "started": "2026-12-28T14:57:55.455Z",
+   "at": "2026-12-29T07:55:38.789Z",
    "result": {
     "byClaude": true
    },
-   "seconds": 0
+   "seconds": 0,
+   "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-29T13:23:38.042Z"
+   "status": "done",
+   "at": "2026-12-29T07:56:15.901Z",
+   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1870 words",
+   "request": null,
+   "error": null
   },
   "approve_script": {
-   "status": "todo"
+   "status": "done",
+   "at": "2026-12-29T08:01:36.614Z",
+   "note": "approved online: automatic approval",
+   "error": null
   },
   "voice": {
-   "status": "todo"
+   "status": "done",
+   "error": "node scripts/explainer.mjs voice planeta-extrano/planeta-extrano--the-cave-of-the-crystals-naica failed: node:fs:1593\r\n  return binding.rmSync(getValidatedPath(path), opts.maxRetries, opts.recursive, opts.retryDelay);\r\n                 ^\r\n\r\nError: EPERM, Permission denied: 'C:\\Users\\USER\\Downloads\\AI Video\\projects\\planeta-extrano\\planeta-extrano--the-cave-of-the-crystals-naica\\vo\\s06.mp3'\r\n    at rmSync (node:fs:1593:18)\r\n    at file:///C:/Users/USER/Downloads/AI%20Video/scripts/explainer.mjs:172:7\r\n    at Array.forEach (<anonymous>)\r\n    at voice (file:///C:/Users/USER/Downloads/AI%20Video/scripts/explainer.mjs:161:20)\r\n    at file:///C:/Users/USER/Downloads/AI%20Video/scripts/explainer.mjs:304:23\r\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\r\n    at async node:internal/modules/esm/loader:650:26\r\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:105:5) {\r\n  errno: 1,\r\n  code: 'EPERM',\r\n  path: 'C:\\\\Users\\\\USER\\\\Downloads\\\\AI Video\\\\projects\\\\planeta-extrano\\\\planeta-extrano--the-cave-of-the-crystals-naica\\\\vo\\\\s06.mp3',\r\n  syscall: 'rm'\r\n}\r\n\r\nNode.js v26.13.0\r\n",
+   "started": "2026-12-29T08:04:04.719Z",
+   "at": "2026-12-29T08:05:03.597Z",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)",
+   "result": {
+    "credits": 0,
+    "minutes": 12.8
+   },
+   "seconds": 106
   },
   "photos": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T08:06:17.638Z",
+   "at": "2026-12-29T08:19:17.734Z",
+   "result": {
+    "photos": 61,
+    "searched": 42
+   },
+   "seconds": 778
   },
   "renders": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T08:23:17.995Z",
+   "at": "2026-12-29T08:30:13.027Z",
+   "note": "run on the PC (no Kaggle login in the cloud)",
+   "result": {
+    "ai": 15,
+    "real": 71,
+    "sheets": 5,
+    "skipped": null,
+    "clips": 10
+   },
+   "seconds": 415
   },
   "plan": {
-   "status": "waiting",
-   "request": "Wrong pictures: land-mine warning signs (explosive mines) are shown for a mining site; medical and lab pictures. Use only Naica, crystals, mining and the AI cave pictures.",
-   "at": "2026-12-29T13:22:37.324Z"
+   "status": "done",
+   "at": "2026-12-29T13:31:41.916Z",
+   "note": "Claude: 91 shots · 12.8 min · real 54% · AI 35% · graphics 4% · stock 7% · 4 video clips · 13 mood shots (real ≥ 33% required) · 27 warnings",
+   "request": null,
+   "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "started": "2026-12-29T09:23:18.938Z",
+   "at": "2026-12-29T13:31:41.920Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--the-cave-of-the-crystals-naica/draft-preview.mp4",
+    "realPct": 42,
+    "aiPct": 41,
+    "warnings": 28,
+    "summary": "90 shots · 12.8 min · real 42% · AI 41% · graphics 5% · stock 12% · 11 video clips · 13 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 3086,
+   "note": ""
   },
   "approve_draft": {
-   "status": "rejected",
-   "note": "Wrong pictures: land-mine warning signs (explosive mines) are shown for a mining site; medical and lab pictures. Use only Naica, crystals, mining and the AI cave pictures.",
-   "at": "2026-12-29T13:22:37.324Z"
+   "status": "todo",
+   "at": "2026-12-29T13:31:41.923Z",
+   "note": "",
+   "error": null
   },
   "delivery": {
    "status": "todo"
@@ -64,10 +115,85 @@
  },
  "log": [
   {
-   "at": "2026-12-29T13:22:37.324Z",
+   "at": "2026-12-29T07:54:20.903Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-29T07:54:20.905Z",
+   "stage": "factcheck",
+   "note": "Claude: 1885 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-29T07:54:43.456Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-29T07:54:43.457Z",
+   "stage": "factcheck",
+   "note": "Claude: 1890 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-29T07:55:38.789Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-29T07:55:38.791Z",
+   "stage": "factcheck",
+   "note": "Claude: 1870 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-29T07:56:15.901Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1870 words"
+  },
+  {
+   "at": "2026-12-29T08:01:36.614Z",
+   "stage": "approve_script",
+   "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-29T08:04:04.675Z",
+   "stage": "voice",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)"
+  },
+  {
+   "at": "2026-12-29T08:23:17.854Z",
+   "stage": "renders",
+   "note": "run on the PC (no Kaggle login in the cloud)"
+  },
+  {
+   "at": "2026-12-29T09:03:22.491Z",
+   "stage": "plan",
+   "note": "Claude: 90 shots · 12.8 min · real 46% · AI 43% · graphics 5% · stock 6% · 3 video clips (real ≥ 33% required) · 31 warnings"
+  },
+  {
+   "at": "2026-12-29T09:03:30.160Z",
+   "stage": "plan",
+   "note": "Claude: 90 shots · 12.8 min · real 42% · AI 41% · graphics 5% · stock 12% · 11 video clips (real ≥ 33% required) · 28 warnings"
+  },
+  {
+   "at": "2026-12-29T09:03:34.109Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 90 shots · 12.8 min · real 42% · AI 41% · graphics 5% · stock 12% · 11 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-29T13:20:29.698Z",
    "stage": "approve_draft",
-   "note": "Wrong pictures: land-mine warning signs (explosive mines) are shown for a mining site; medical and lab pictures. Use only Naica, crystals, mining and the AI cave pictures."
+   "note": "wrong pictures in the draft (seen by Claude), being replaced"
+  },
+  {
+   "at": "2026-12-29T13:31:08.407Z",
+   "stage": "plan",
+   "note": "Claude: 91 shots · 12.8 min · real 54% · AI 35% · graphics 4% · stock 7% · 4 video clips · 13 mood shots (real ≥ 33% required) · 27 warnings"
+  },
+  {
+   "at": "2026-12-29T13:31:41.916Z",
+   "stage": "plan",
+   "note": "Claude: 91 shots · 12.8 min · real 54% · AI 35% · graphics 4% · stock 7% · 4 video clips · 13 mood shots (real ≥ 33% required) · 27 warnings"
   }
  ],
- "updated": "2026-12-29T13:23:38.042Z"
+ "updated": "2026-12-29T13:31:41.923Z"
 }

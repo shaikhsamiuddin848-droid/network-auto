@@ -76,17 +76,17 @@
    "seconds": 937
   },
   "plan": {
-   "status": "waiting",
-   "at": "2026-12-29T13:22:53.121Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 90 shots · 12.3 min · real 72% · AI 5% · graphics 0% · stock 23% · 11 video clips (real ≥ 33% required)",
-   "request": "Wrong pictures: Moraine Lake Canada, snowy forest, stone cottage, Tenerife coast, Hindu and Telugu rituals, alpine ridge. Use only Kelimutu, Flores, Indonesian and the AI pictures.",
+   "status": "done",
+   "at": "2026-12-29T13:31:41.994Z",
+   "note": "Claude: 91 shots · 12.2 min · real 70% · AI 29% · graphics 0% · stock 1% · 18 mood shots (real ≥ 33% required) · 18 warnings",
+   "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-29T12:08:50.771Z",
-   "at": "2026-12-29T12:50:41.083Z",
+   "at": "2026-12-29T13:31:41.997Z",
    "result": {
     "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--kelimutu-s-three-coloured-lakes/draft-preview.mp4",
     "realPct": 72,
@@ -94,12 +94,14 @@
     "warnings": 31,
     "summary": "90 shots · 12.3 min · real 72% · AI 5% · graphics 0% · stock 23% · 11 video clips · 18 mood shots (real ≥ 33% required)"
    },
-   "seconds": 2509
+   "seconds": 2509,
+   "note": ""
   },
   "approve_draft": {
-   "status": "rejected",
-   "at": "2026-12-29T13:22:53.072Z",
-   "note": "Wrong pictures: Moraine Lake Canada, snowy forest, stone cottage, Tenerife coast, Hindu and Telugu rituals, alpine ridge. Use only Kelimutu, Flores, Indonesian and the AI pictures."
+   "status": "todo",
+   "at": "2026-12-29T13:31:41.999Z",
+   "note": "",
+   "error": null
   },
   "delivery": {
    "status": "todo"
@@ -178,10 +180,15 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 90 shots · 12.3 min · real 72% · AI 5% · graphics 0% · stock 23% · 11 video clips (real ≥ 33% required)"
   },
   {
-   "at": "2026-12-29T13:22:53.072Z",
-   "stage": "approve_draft",
-   "note": "Wrong pictures: Moraine Lake Canada, snowy forest, stone cottage, Tenerife coast, Hindu and Telugu rituals, alpine ridge. Use only Kelimutu, Flores, Indonesian and the AI pictures."
+   "at": "2026-12-29T13:31:08.489Z",
+   "stage": "plan",
+   "note": "Claude: 91 shots · 12.2 min · real 70% · AI 29% · graphics 0% · stock 1% · 18 mood shots (real ≥ 33% required) · 18 warnings"
+  },
+  {
+   "at": "2026-12-29T13:31:41.994Z",
+   "stage": "plan",
+   "note": "Claude: 91 shots · 12.2 min · real 70% · AI 29% · graphics 0% · stock 1% · 18 mood shots (real ≥ 33% required) · 18 warnings"
   }
  ],
- "updated": "2026-12-29T13:22:53.121Z"
+ "updated": "2026-12-29T13:31:41.999Z"
 }
