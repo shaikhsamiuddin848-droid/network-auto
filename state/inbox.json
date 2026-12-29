@@ -1010,5 +1010,14 @@
   "url": "",
   "at": "2026-12-29T21:00:43.743Z",
   "from": "network-hq"
+ },
+ {
+  "id": "e1277022-2302-4ca5-a3da-b142a8cdc979",
+  "type": "start",
+  "slug": "bumi-aneh--komodo-island",
+  "channel": "bumi-aneh",
+  "topic": "Komodo Island",
+  "at": "2026-12-29T21:05:44.371Z",
+  "from": "network-hq"
  }
 ]
