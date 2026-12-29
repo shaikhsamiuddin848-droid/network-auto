@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:58:59.928Z",
+ "updated": "2026-12-29T15:40:05.530Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3416,7 +3416,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3424,13 +3424,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T14:48:17.604Z",
+   "since": "2026-12-29T15:39:57.675Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "El cementerio de trenes de Uyuni: gigantes de acero olvidados",
-   "updated": "2026-12-29T14:48:17.604Z",
+   "updated": "2026-12-29T15:39:57.675Z",
    "preview": null,
    "final": null
   },
