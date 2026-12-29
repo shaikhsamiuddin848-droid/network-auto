@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:17:35.431Z",
+ "updated": "2026-12-29T10:21:29.500Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1631,8 +1631,8 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
-    "voice": "todo",
+    "approve_script": "done",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -1642,13 +1642,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-23T01:25:41.797Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
-   "error": null,
+   "since": "2026-12-29T10:21:23.318Z",
+   "stage": "voice",
+   "stageStatus": "failed",
+   "who": "auto",
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "عنترة بن شداد: ما يثبته التاريخ وما أضافته السيرة",
-   "updated": "2026-12-23T01:25:41.797Z",
+   "updated": "2026-12-29T10:21:23.318Z",
    "preview": null,
    "final": null
   },
