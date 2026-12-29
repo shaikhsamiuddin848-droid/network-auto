@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:56:25.585Z",
+ "updated": "2026-12-29T09:03:12.580Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3448,8 +3448,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3457,13 +3457,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-29T09:02:53.451Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Misteri Perubahan Warna Tiga Danau di Puncak Kelimutu",
-   "updated": "2026-12-29T08:39:45.969Z",
+   "updated": "2026-12-29T09:02:53.451Z",
    "preview": null,
    "final": null
   },
