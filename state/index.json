@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:23:06.634Z",
+ "updated": "2026-12-29T08:24:15.542Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3457,13 +3457,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T08:18:12.096Z",
+   "since": "2026-12-29T08:24:10.183Z",
    "stage": "voice",
    "stageStatus": "failed",
    "who": "auto",
-   "error": "node scripts/explainer.mjs voice bumi-aneh/bumi-aneh--kelimutu-s-three-coloured-lakes failed: ✗ this voice is already being made by another run\n",
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "Misteri Perubahan Warna Tiga Danau di Puncak Kelimutu",
-   "updated": "2026-12-29T08:18:12.096Z",
+   "updated": "2026-12-29T08:24:10.183Z",
    "preview": null,
    "final": null
   },
