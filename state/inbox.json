@@ -884,5 +884,14 @@
   "url": "",
   "at": "2026-12-29T13:55:43.961Z",
   "from": "network-hq"
+ },
+ {
+  "id": "95a7ceaf-0e27-4ed2-a560-2059a9727d82",
+  "type": "start",
+  "slug": "bumi-aneh--raja-ampat",
+  "channel": "bumi-aneh",
+  "topic": "Raja Ampat",
+  "at": "2026-12-29T15:45:45.304Z",
+  "from": "network-hq"
  }
 ]
