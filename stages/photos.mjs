@@ -34,14 +34,16 @@ export default async function photos(slug) {
   const seen = new Map();
   for (const [query, scene] of Q) {
     let j = {};
-    try { j = JSON.parse(curl(`https://api.wikimedia.org/core/v1/commons/search/page?q=${encodeURIComponent(query)}&limit=${names.includes(query) ? 50 : 30}`)); } catch (e) { log("· search failed:", query); continue; }
+    try { j = JSON.parse(curl(`https://api.wikimedia.org/core/v1/commons/search/page?q=${encodeURIComponent(query)}&limit=${names.includes(query) ? 100 : 30}`)); } catch (e) { log("· search failed:", query); continue; }
     let k = 0;
     for (const p of j.pages || []) if (/^File:.*\.(jpe?g|png|tiff?)$/i.test(p.title) && !SKIP.test(p.title) && !seen.has(p.title) && (!names.includes(query) || p.title.toLowerCase().includes(query.toLowerCase()))) seen.set(p.title, { query, scene, rank: k++ });
     log(`· "${query}" → ${k} new`);
     await sleep(500);
   }
   // 2. order: best hits of every query first (round-robin by rank) so every scene gets pictures before the cap
-  const list = [...seen].sort((a, b) => a[1].rank - b[1].rank || a[1].scene - b[1].scene);
+  // photos of the place or person in the topic count eight times: with 50 searches the cap was full of water pipes and shopping streets, and only 8 of 46 Baarle photos came in
+  const turn = (m) => (names.includes(m.query) ? Math.floor(m.rank / 8) : m.rank);
+  const list = [...seen].sort((a, b) => turn(a[1]) - turn(b[1]) || a[1].scene - b[1].scene);
   const credits = readJson(path.join(foot, "credits.json"), []), index = readJson(path.join(foot, "index.json"), []);
   const have = new Set(index.map((x) => x.title));
   let n = index.filter((x) => x.kind !== "ai").length, bytes = 0, gap = 2500;
