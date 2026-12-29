@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:23:32.026Z",
+ "updated": "2026-12-29T13:23:44.756Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3511,26 +3511,26 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "done",
-    "approve_script": "done",
-    "voice": "done",
-    "photos": "done",
-    "renders": "done",
-    "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "waiting",
+    "draft": "todo",
+    "approve_draft": "rejected",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T10:14:45.898Z",
-   "stage": "approve_draft",
+   "since": "2026-12-29T13:23:38.042Z",
+   "stage": "factcheck",
    "stageStatus": "waiting",
-   "who": "user",
+   "who": "claude",
    "error": null,
-   "title": "La Cueva de los Cristales: el misterio bajo Naica",
-   "updated": "2026-12-29T10:14:45.898Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--the-cave-of-the-crystals-naica/draft-preview.mp4",
+   "title": null,
+   "updated": "2026-12-29T13:23:38.042Z",
+   "preview": null,
    "final": null
   },
   {
