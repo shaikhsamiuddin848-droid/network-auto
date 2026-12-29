@@ -9,43 +9,36 @@
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "Oregon Treaty",
-  "url": "https://en.wikipedia.org/wiki/Oregon_Treaty",
-  "file": "more-12.txt"
+  "title": "49th parallel north",
+  "url": "https://en.wikipedia.org/wiki/49th_parallel_north",
+  "file": "more-10.txt"
  },
  {
   "id": "S3",
+  "kind": "wikipedia",
+  "title": "Oregon Treaty",
+  "url": "https://en.wikipedia.org/wiki/Oregon_Treaty",
+  "file": "more-11.txt"
+ },
+ {
+  "id": "S4",
   "kind": "wikipedia",
   "title": "Tsawwassen",
   "url": "https://en.wikipedia.org/wiki/Tsawwassen",
   "file": "more-13.txt"
  },
  {
-  "id": "S4",
-  "kind": "web",
-  "title": "nytimes.com/2020/09/01/us/coronavirus-point-roberts-washington-canada.html",
-  "url": "https://www.nytimes.com/2020/09/01/us/coronavirus-point-roberts-washington-canada.html",
-  "file": "more-33.md"
- },
- {
   "id": "S5",
   "kind": "web",
-  "title": "cbc.ca/news/canada/british-columbia/point-roberts-covid-1.5740806",
-  "url": "https://www.cbc.ca/news/canada/british-columbia/point-roberts-covid-1.5740806",
-  "file": "more-34.md"
+  "title": "theguardian.com/us-news/2025/jun/04/point-roberts-washington-canada-tourism-trump",
+  "url": "https://www.theguardian.com/us-news/2025/jun/04/point-roberts-washington-canada-tourism-trump",
+  "file": "more-29.md"
  },
  {
   "id": "S6",
   "kind": "web",
-  "title": "theguardian.com/us-news/2020/apr/16/coronavirus-point-roberts-geography",
-  "url": "http://www.theguardian.com/us-news/2020/apr/16/coronavirus-point-roberts-geography",
-  "file": "more-35.md"
- },
- {
-  "id": "S7",
-  "kind": "web",
-  "title": "bbc.com/travel/article/20191201-a-us-town-only-reached-through-canada",
-  "url": "https://www.bbc.com/travel/article/20191201-a-us-town-only-reached-through-canada",
-  "file": "more-36.md"
+  "title": "cbc.ca/news/canada/british-columbia/point-roberts-covid-1.5740806",
+  "url": "https://www.cbc.ca/news/canada/british-columbia/point-roberts-covid-1.5740806",
+  "file": "more-33.md"
  }
 ]
