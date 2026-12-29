@@ -10,6 +10,8 @@ import { ROOT, dirOf, readJson, writeJson, setStage, loadState, rel, topicOf, wo
 import { useClips, clipRule } from "./stages/clips-core.mjs";
 import { GRAPHICS } from "./build-scenes.mjs";
 import { tracksOf } from "./stages/music-bed.mjs";
+/** true when a paragraph is mostly English (a quoted English name or title is fine) */
+export const inEnglish = (t) => (String(t).match(/\b(the|these|this|that|they|are|was|were|with|of|from|and|which|have|has|its|by|for)\b/gi) || []).length > 0.08 * String(t).split(/\s+/).length;
 
 const BANNED = /\bin this video\b|smash (that|the) like|mind-?blowing|\binsane\b|\[S\d+\]|narrator:|welcome to (the )?channel/i;
 const BANNED_TITLE = /shocking|breaking|unreal|watch now|terrif|[!?]{2}|[A-Z]{5,}.*[A-Z]{5,}/;
@@ -110,6 +112,8 @@ function applyFactcheck(slug, ans) {
   const all = scenes.map((s) => s.vo).join(" ");
   const ban = all.match(BANNED); if (ban) errs.push(`narration has a banned phrase / tag: "${ban[0]}"`);
   if (S.lang !== "EN") { const latin = (all.match(/[A-Za-z]{3,}/g) || []).length / Math.max(1, words(all)); if (["UR", "AR", "HI", "BN"].includes(S.lang) && latin > 0.2) errs.push(`narration is ${Math.round(latin * 100)}% Latin-script words: write it in ${LANGS[S.lang].name} script`); }
+  // the free editor once answered a whole scene in English (Bumi Aneh, 2026-12-29)
+  if (S.lang !== "EN") for (const s of scenes) if (inEnglish(s.vo)) errs.push(`scene ${s.n} is in English: write it in ${LANGS[S.lang]?.name || S.lang}`);
   const chapters = Object.fromEntries(sec("CHAPTERS").split("\n").map((l) => l.match(/^\s*(\d+)\s*[|:]\s*(.+)$/)).filter(Boolean).map((m) => [String(+m[1]).padStart(2, "0"), m[2].trim().slice(0, 40)]));
   const nCh = Object.keys(chapters).length; if (nCh < 3 || nCh > 9) errs.push(`${nCh} chapters (needs 4–8)`);
   if (chapters["01"]) delete chapters["01"];
