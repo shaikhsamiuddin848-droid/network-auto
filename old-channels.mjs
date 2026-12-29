@@ -1,6 +1,7 @@
 // The 10 OLD channels in the shared Start pipeline. Writes channels/<id>/auto-profile.json (read ONLY by the Start pipeline, for slugs
 // <channel>--<topic>) + channels/<id>/music.json. The hand-made profile.json / rules.md / kits stay untouched: videos made by hand keep
 // using them. Colours, fonts and voice are the channel's own. Run again after changing profile.json: node projects/network-auto/old-channels.mjs
+import { pick as pickVoice } from "./voices/free.mjs";
 import { readFileSync, writeFileSync, existsSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { portfolio, WRITE } from "./gen-channels.mjs";
@@ -72,14 +73,14 @@ function music(id, e) {
 
 for (const r of portfolio().filter((r) => O[r.id])) {
   const o = O[r.id], dir = path.join(ROOT, "channels", r.id), old = J(path.join(dir, "profile.json")), e = engineOf(o.e), W = WRITE[r.language], [bg, surface, text, muted, accent, accent2] = o.c;
-  const words = [Math.round(o.min[0] * o.wpm * 0.92), Math.round(o.min[1] * o.wpm * 1.02)], v = old.voice, voice = v.id ? v : { ...v, ...v.narrator };
+  const words = [Math.round(o.min[0] * o.wpm * 0.92), Math.round(o.min[1] * o.wpm * 1.02)], v = old.voice?.paid || old.voice, voice = v.id ? v : { ...v, ...v.narrator };
   const p = {
     id: r.id, displayName: old.displayName.replace(/ \(.*$/, ""), generatedBy: "projects/network-auto/old-channels.mjs", generated: new Date().toISOString().slice(0, 10),
     note: "Only for the Start pipeline (slugs <channel>--<topic>). Hand-made videos use profile.json.",
     handle: old.handle || null, made: MADE[r.id] || [], portfolioNo: +r.no, wave: r.wave, engine: e.id + " " + e.name, lang: r.language, language: `${W.name} — ${LANG[r.id] || W.rules}`, audience: old.audience || W.audience,
     niche: r.niche, angle: r.angle + (LIMITS[r.id] ? `. ${LIMITS[r.id]}` : ""), type: r.type, style: old.style, description: old.description,
     minMinutes: o.min[0], targetMinutes: o.min, script: { wordsRange: words, wordsTarget: Math.round((words[0] + words[1]) / 2), scenes: e.scenes, renders: e.renders, rules: "rules.md", topics: "topics.md" },
-    voice: { engine: voice.engine, id: voice.id, name: voice.name || voice.id, speed: voice.speed || 1, ...(voice.rate ? { rate: voice.rate } : {}), wpm: o.wpm, note: "the channel's own voice from profile.json" },
+    voice: pickVoice(r.id, { engine: voice.engine, id: voice.id, name: voice.name || voice.id, speed: voice.speed || 1, ...(voice.rate ? { rate: voice.rate } : {}), wpm: o.wpm, note: "the channel's own voice from profile.json" }),
     music: { folder: `music/${r.id}`, dbUnderVoice: old.music?.dbUnderVoice ?? -20, crossfade: 4 }, loudnessLUFS: -14,
     format: { name: o.name, spine: o.spine, chapterWord: o.ch[0], chapterStyle: o.ch[1], signature: parseSig(o.sig), endLine: { FR: "ABONNEZ-VOUS", UR: "سبسکرائب کریں" }[r.language] || "SUBSCRIBE", reconLabel: e.id === "E3" || e.id === "E5" ? "" : r.language === "FR" ? "RECONSTITUTION IA" : "AI RECONSTRUCTION" },
     look: { shotSeconds: e.shot, realMin: e.realMin, feel: o.spine },

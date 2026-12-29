@@ -694,5 +694,53 @@
     "gender": "male",
     "picked": "by hand (fits the format)",
     "preview": "https://api.us.elevenlabs.io/v1/voices/im5axDIsx7ikheaMjLr7/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJhZDBjY2VkMzVjNmY0ZDEyOTVjZjIzZDIyMzQzOTQ1ZCIsImZpbGVuYW1lIjoiN2E3Y2RjOGYtYjJkYy00NmRlLWEzZGQtMTI0YWZkYTY1MmY0Lm1wMyIsInRpbWVzdGFtcCI6MTc5Nzk0ODAwMDAwMDAwMH0%3D"
+  },
+  "dead-formats": {
+    "id": "elevenlabs_FZnavUtF8g9ueUa4WvTn",
+    "name": "Lambo - Authoritative, Lead, Command",
+    "lang": "en",
+    "gender": "male",
+    "picked": "for E1 (engine fit)",
+    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/515d360b8d9241a093a2d167062d8f27/voices/FZnavUtF8g9ueUa4WvTn/b066565d-020b-41ff-8760-a3420854e8a1.mp3"
+  },
+  "final-sale": {
+    "id": "elevenlabs_zcBfZ4AGcj564dW17iSQ",
+    "name": "Michael Bongiorno - Bright and Inspiring",
+    "lang": "en",
+    "gender": "male",
+    "picked": "for E3 (engine fit)",
+    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/4a4cf4bf96674c78b9a205dfc926226f/voices/zcBfZ4AGcj564dW17iSQ/tH40jwfJVZyqce7fWK56.mp3"
+  },
+  "over-the-wall": {
+    "id": "elevenlabs_p9YYCPSacULBBkeDMrfY",
+    "name": "Steven - Bold and Direct",
+    "lang": "en",
+    "gender": "male",
+    "picked": "by hand (US audience, clear narrator)",
+    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/35172f35bf2149e9809bf5654b1d08da/voices/p9YYCPSacULBBkeDMrfY/uoYgHuPtJ03WgWa7ypz6.mp3"
+  },
+  "crooked-borders": {
+    "id": "elevenlabs_FP5ozBegoElgI6fLjXDM",
+    "name": "Tyler - Clear Engaging American Educator",
+    "lang": "en",
+    "gender": "male",
+    "picked": "by hand (US audience, clear narrator)",
+    "preview": "https://api.us.elevenlabs.io/v1/voices/FP5ozBegoElgI6fLjXDM/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJjOWU3YjdiNDA1MDU0ZWQwYTUyMWVhYmY0MzNjNmVmNiIsImZpbGVuYW1lIjoiMTdlZVpkWm5KeUFqTWp5NzBQY2subXAzIiwidGltZXN0YW1wIjoxNzk3OTQ4MDAwMDAwMDAwfQ%3D%3D"
+  },
+  "tiny-engineering": {
+    "id": "elevenlabs_MoGjktDNsVCp3mfI7d9x",
+    "name": "Jake - Young, Deep & Relaxed",
+    "lang": "en",
+    "gender": "male",
+    "picked": "for E4 (engine fit)",
+    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7001495886964e8aa5fbcef8e007dcbe/voices/MoGjktDNsVCp3mfI7d9x/f673ac90-3a2d-42f4-acf0-a3bced46404b.mp3"
+  },
+  "stolen-canvas": {
+    "id": "elevenlabs_GPiCooFeyb3hGsYkjFLx",
+    "name": "Tabitha - True Crime Narrator",
+    "lang": "en",
+    "gender": "female",
+    "picked": "for E1 (engine fit)",
+    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/17d39b7c94ee480ea42e2ab4271aa4ca/voices/GPiCooFeyb3hGsYkjFLx/RJYP1pNik5FCyDoJURvV.mp3"
   }
 }

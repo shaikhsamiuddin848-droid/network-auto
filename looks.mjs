@@ -93,6 +93,12 @@ export const LOOKS = {
   "bayt-al-asrar": ["#14100d", "#2a211a", "#f7ead8", "#c6ad8f", "#c38e4a", "#7a9e9f", "Lemonada", "Mada", "Fira Mono", "اليوميات", "tab", "card:اليوميات; quote:من يومياتي"],
   "kisah-keluarga": ["#10120f", "#22261f", "#f3f1e6", "#a9ad9a", "#e0a458", "#5c8001", "Vidaloka", "Be Vietnam Pro", "Fira Mono", "BAGIAN", "rules", "quote:RUMAH INI BERCERITA"],
   "aile-sirlari": ["#120c0a", "#2a1d18", "#f8ebe0", "#c9a998", "#b5651d", "#6b8f71", "Prata", "Open Sans", "Fira Mono", "BÖLÜM", "rules", "stamp:SOFRADA"],
+  "dead-formats": ["#14121a", "#262233", "#f2eee6", "#a39cb5", "#36e0c4", "#ff5d8f", "Squada One", "Sora", "Space Mono", "SIDE", "plate", "versus:WINNER|LOSER; stamp:DISCONTINUED; timeline:SHELF LIFE"],
+  "final-sale": ["#fff4e0", "#ffe2b8", "#221a16", "#7a6656", "#d7263d", "#1b998b", "Shrikhand", "DM Sans", "Red Hat Mono", "AISLE", "ticket", "counter:STORES LEFT; bars:SALES; stamp:CLOSED|SAVED"],
+  "over-the-wall": ["#15181b", "#262c31", "#eef0ea", "#9ea7a6", "#f26b21", "#c7d66d", "Allerta Stencil", "Public Sans", "Share Tech Mono", "NIGHT", "bar", "checklist:THE PLAN; counter:HOURS TO ROLL CALL; stamp:ESCAPED|RECAPTURED"],
+  "crooked-borders": ["#f3efe2", "#dfe6dc", "#17303a", "#5c7079", "#d1495b", "#00798c", "Fjalla One", "Source Sans 3", "IBM Plex Mono", "LINE", "frame", "card:THE LINE; dateline:DRAWN IN; versus:THIS SIDE|THAT SIDE"],
+  "tiny-engineering": ["#f7f7f2", "#e5e7df", "#16181d", "#666b73", "#ff6b00", "#1f5fbf", "Archivo Black", "Archivo", "JetBrains Mono", "PART", "box", "scan:INSIDE; num:TOLERANCE; checklist:HOW IT WORKS"],
+  "stolen-canvas": ["#1c1013", "#35191f", "#faf0e2", "#cfae9f", "#d8b35a", "#7ea3a1", "Playfair Display", "EB Garamond", "Courier Prime", "LOT", "frame", "card:THE WORK; stamp:STOLEN|RECOVERED|FAKE; scan:UNDER THE PAINT"],
   "maple-street": ["#1b1712", "#322a20", "#fbf1e2", "#c3b196", "#d9713c", "#6f9ab0", "Playfair Display SC", "Libre Franklin", "Fira Mono", "HOUSE", "plate", "stamp:TO BE CONTINUED"],
 };
 // signature string → [{ kind, labels: [..] }]

@@ -3,6 +3,7 @@
 // Sources: the portfolio row (niche, angle, language, length, format, engine), looks.mjs (palette, fonts, chapter card, signature),
 // engines.mjs (pace, length, structure), voices/assign.json (the voice picked per channel, see voices/assign.mjs).
 //   node projects/network-auto/gen-channels.mjs [--force] [id ...]
+import { pick as pickVoice } from "./voices/free.mjs";
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import path from "node:path";
 import { LOOKS, parseSig } from "./looks.mjs";
@@ -51,7 +52,7 @@ export function profileFor(r, voice) {
     description: `${r.channel}: ${r.angle}. Faceless, voiceover only (no AI avatar or presenter). Format "${fmtName}": ${fmtSpine}.`,
     minMinutes: range[0], targetMinutes: range,
     script: { wordsRange: words, wordsTarget: Math.round((words[0] + words[1]) / 2), scenes: e.scenes, renders: e.renders, rules: "rules.md", topics: "topics.md" },
-    voice: voice ? { engine: "ai33", id: voice.id, name: voice.name, speed: voice.speed || (e.id === "E7" ? 0.88 : 1), wpm, note: `Picked ${voice.picked || ""} by projects/network-auto/voices/assign.mjs from the ai33 ${W.name} catalog; used by this channel only. Test lines: projects/network-auto/voices/test/` } : null,
+    voice: voice ? pickVoice(r.id, { engine: "ai33", id: voice.id, name: voice.name, speed: voice.speed || (e.id === "E7" ? 0.88 : 1), wpm, note: `Picked ${voice.picked || ""} by projects/network-auto/voices/assign.mjs from the ai33 ${W.name} catalog; used by this channel only. Test lines: projects/network-auto/voices/test/` }) : null,
     music: { folder: `music/${r.id}`, dbUnderVoice: e.id === "E7" ? -16 : e.id === "E4" ? -17 : -20, crossfade: 4, moods: musicMoods(e.id, trend), note: "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks." },
     loudnessLUFS: -14,
     format: { name: fmtName, spine: fmtSpine, chapterWord: chWord, chapterStyle: chStyle, signature: parseSig(sig), endLine: { EN: "SUBSCRIBE", ES: "SUSCRÍBETE", "PT-BR": "INSCREVA-SE", DE: "ABONNIEREN", FR: "ABONNEZ-VOUS", TR: "ABONE OL", ID: "SUBSCRIBE", UR: "سبسکرائب کریں", AR: "اشترك", HI: "सब्सक्राइब करें", BN: "সাবস্ক্রাইব করুন" }[r.language] || "SUBSCRIBE", reconLabel: e.id === "E3" || e.id === "E5" ? "" : { EN: "AI RECONSTRUCTION", ES: "RECONSTRUCCIÓN IA", "PT-BR": "RECONSTRUÇÃO IA", DE: "KI-REKONSTRUKTION", FR: "RECONSTITUTION IA", TR: "YAPAY ZEKÂ CANLANDIRMA", ID: "REKONSTRUKSI AI", UR: "AI RECONSTRUCTION", AR: "إعادة بناء بالذكاء الاصطناعي", HI: "AI पुनर्निर्माण", BN: "এআই পুনর্গঠন" }[r.language] || "AI RECONSTRUCTION" },

@@ -1,0 +1,606 @@
+{
+ "on": true,
+ "since": "2026-12-29T07:54:45.825Z",
+ "voices": {
+  "strange-earth": {
+   "id": "en-GB-RyanNeural",
+   "rate": "-4%",
+   "pitch": "+0Hz",
+   "name": "Ryan (free Microsoft en-GB, -4%, +0Hz)"
+  },
+  "deep-time": {
+   "id": "en-GB-ThomasNeural",
+   "rate": "-6%",
+   "pitch": "+0Hz",
+   "name": "Thomas (free Microsoft en-GB, -6%, +0Hz)"
+  },
+  "crooked-borders": {
+   "id": "en-US-SteffanNeural",
+   "rate": "-2%",
+   "pitch": "+0Hz",
+   "name": "Steffan (free Microsoft en-US, -2%, +0Hz)"
+  },
+  "planeta-extrano": {
+   "id": "es-MX-DaliaNeural",
+   "rate": "-4%",
+   "pitch": "+0Hz",
+   "name": "Dalia (free Microsoft es-MX, -4%, +0Hz)"
+  },
+  "bumi-aneh": {
+   "id": "id-ID-ArdiNeural",
+   "rate": "-4%",
+   "pitch": "+0Hz",
+   "name": "Ardi (free Microsoft id-ID, -4%, +0Hz)"
+  },
+  "maple-street": {
+   "id": "en-US-GuyNeural",
+   "rate": "-6%",
+   "pitch": "-2Hz",
+   "name": "Guy (free Microsoft en-US, -6%, -2Hz)"
+  },
+  "odd-origins": {
+   "id": "en-US-AndrewMultilingualNeural",
+   "rate": "-6%",
+   "pitch": "+0Hz",
+   "name": "Andrew 2 (free Microsoft en-US, -6%, +0Hz)"
+  },
+  "buried-atlas": {
+   "id": "en-US-RogerNeural",
+   "rate": "-6%",
+   "pitch": "+0Hz",
+   "name": "Roger (free Microsoft en-US, -6%, +0Hz)"
+  },
+  "last-light": {
+   "id": "en-US-RogerNeural",
+   "rate": "-4%",
+   "pitch": "-8Hz",
+   "name": "Roger (free Microsoft en-US, -4%, -8Hz)"
+  },
+  "bell-to-bell": {
+   "id": "en-US-SteffanNeural",
+   "rate": "+4%",
+   "pitch": "-6Hz",
+   "name": "Steffan (free Microsoft en-US, +4%, -6Hz)"
+  },
+  "dernier-souffle": {
+   "id": "fr-FR-HenriNeural",
+   "rate": "-4%",
+   "pitch": "+0Hz",
+   "name": "Henri (free Microsoft fr-FR, -4%, +0Hz)"
+  },
+  "decoded-planet": {
+   "id": "en-US-BrianMultilingualNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Brian 2 (free Microsoft en-US, -3%, +0Hz)"
+  },
+  "mega-machines": {
+   "id": "en-US-AvaMultilingualNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Ava 2 (free Microsoft en-US, -3%, +0Hz)"
+  },
+  "impact-desk": {
+   "id": "en-US-ChristopherNeural",
+   "rate": "+2%",
+   "pitch": "+0Hz",
+   "name": "Christopher (free Microsoft en-US, +2%, +0Hz)"
+  },
+  "sketchy-money": {
+   "id": "en-US-EmmaMultilingualNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Emma 2 (free Microsoft en-US, -3%, +0Hz)"
+  },
+  "real-vice": {
+   "id": "en-US-GuyNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Guy (free Microsoft en-US, -3%, +0Hz)"
+  },
+  "closed-doors": {
+   "id": "en-US-MichelleNeural",
+   "rate": "-6%",
+   "pitch": "+0Hz",
+   "name": "Michelle (free Microsoft en-US, -6%, +0Hz)"
+  },
+  "real-story-behind": {
+   "id": "en-US-EricNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Eric (free Microsoft en-US, -3%, +0Hz)"
+  },
+  "unmade": {
+   "id": "en-US-AriaNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Aria (free Microsoft en-US, -3%, +0Hz)"
+  },
+  "scene-breakdown": {
+   "id": "en-CA-LiamNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Liam (free Microsoft en-CA, -3%, +0Hz)"
+  },
+  "box-office-brief": {
+   "id": "en-US-JennyNeural",
+   "rate": "+2%",
+   "pitch": "+0Hz",
+   "name": "Jenny (free Microsoft en-US, +2%, +0Hz)"
+  },
+  "streaming-wars": {
+   "id": "en-US-BrianNeural",
+   "rate": "+2%",
+   "pitch": "+0Hz",
+   "name": "Brian (free Microsoft en-US, +2%, +0Hz)"
+  },
+  "studio-ink": {
+   "id": "en-US-AvaNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Ava (free Microsoft en-US, -3%, +0Hz)"
+  },
+  "hallyu-desk": {
+   "id": "en-GB-OliverNeural",
+   "rate": "+2%",
+   "pitch": "+0Hz",
+   "name": "Oliver (free Microsoft en-GB, +2%, +0Hz)"
+  },
+  "track-record": {
+   "id": "en-GB-SoniaNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Sonia (free Microsoft en-GB, -3%, +0Hz)"
+  },
+  "golden-reels": {
+   "id": "en-US-AndrewMultilingualNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Andrew 2 (free Microsoft en-US, -3%, +0Hz)"
+  },
+  "cost-per-episode": {
+   "id": "en-US-EmmaNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Emma (free Microsoft en-US, -3%, +0Hz)"
+  },
+  "dead-formats": {
+   "id": "en-CA-ClaraNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Clara (free Microsoft en-CA, -3%, +0Hz)"
+  },
+  "final-sale": {
+   "id": "en-US-RogerNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Roger (free Microsoft en-US, -3%, +0Hz)"
+  },
+  "period-accurate": {
+   "id": "en-GB-HollieNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Hollie (free Microsoft en-GB, -3%, +0Hz)"
+  },
+  "hikayat-al-aflam": {
+   "id": "ar-SA-HamedNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Hamed (free Microsoft ar-SA, -3%, +0Hz)"
+  },
+  "haqiqat-al-musalsal": {
+   "id": "ar-SA-ZariyahNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Zariyah (free Microsoft ar-SA, -3%, +0Hz)"
+  },
+  "cine-real": {
+   "id": "es-US-AlonsoNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Alonso (free Microsoft es-US, -3%, +0Hz)"
+  },
+  "taquilla": {
+   "id": "es-US-PalomaNeural",
+   "rate": "+2%",
+   "pitch": "+0Hz",
+   "name": "Paloma (free Microsoft es-US, +2%, +0Hz)"
+  },
+  "ultimo-aliento": {
+   "id": "es-MX-JorgeNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Jorge (free Microsoft es-MX, -3%, +0Hz)"
+  },
+  "death-zone": {
+   "id": "en-US-SteffanNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Steffan (free Microsoft en-US, -3%, +0Hz)"
+  },
+  "al-najat": {
+   "id": "ar-JO-TaimNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Taim (free Microsoft ar-JO, -3%, +0Hz)"
+  },
+  "ueberleben": {
+   "id": "de-DE-ConradNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Conrad (free Microsoft de-DE, -3%, +0Hz)"
+  },
+  "sobreviventes": {
+   "id": "pt-BR-AntonioNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Antonio (free Microsoft pt-BR, -3%, +0Hz)"
+  },
+  "over-the-wall": {
+   "id": "en-IE-ConnorNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Connor (free Microsoft en-IE, -3%, +0Hz)"
+  },
+  "selamat": {
+   "id": "id-ID-GadisNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Gadis (free Microsoft id-ID, -3%, +0Hz)"
+  },
+  "hayatta-kalanlar": {
+   "id": "tr-TR-AhmetNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Ahmet (free Microsoft tr-TR, -3%, +0Hz)"
+  },
+  "bachar-golpo": {
+   "id": "bn-BD-PradeepNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Pradeep (free Microsoft bn-BD, -3%, +0Hz)"
+  },
+  "terra-estranha": {
+   "id": "pt-BR-FranciscaNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Francisca (free Microsoft pt-BR, -3%, +0Hz)"
+  },
+  "ajaib-al-ard": {
+   "id": "ar-AE-FatimaNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Fatima (free Microsoft ar-AE, -3%, +0Hz)"
+  },
+  "garip-dunya": {
+   "id": "tr-TR-EmelNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Emel (free Microsoft tr-TR, -3%, +0Hz)"
+  },
+  "terre-etrange": {
+   "id": "fr-FR-YvetteNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Yvette (free Microsoft fr-FR, -3%, +0Hz)"
+  },
+  "raetselhafte-erde": {
+   "id": "de-DE-TanjaNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Tanja (free Microsoft de-DE, -3%, +0Hz)"
+  },
+  "ajob-prithibi": {
+   "id": "bn-BD-NabanitaNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Nabanita (free Microsoft bn-BD, -3%, +0Hz)"
+  },
+  "maquinas-colosales": {
+   "id": "es-CO-SalomeNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Salome (free Microsoft es-CO, -3%, +0Hz)"
+  },
+  "giganten": {
+   "id": "de-DE-ChristophNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Christoph (free Microsoft de-DE, -3%, +0Hz)"
+  },
+  "alaat-amlaqa": {
+   "id": "ar-KW-FahedNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Fahed (free Microsoft ar-KW, -3%, +0Hz)"
+  },
+  "tiny-engineering": {
+   "id": "en-AU-NatashaNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Natasha (free Microsoft en-AU, -3%, +0Hz)"
+  },
+  "mesin-raksasa": {
+   "id": "id-ID-ArdiNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Ardi (free Microsoft id-ID, -3%, +0Hz)"
+  },
+  "unfinished": {
+   "id": "en-US-BrianMultilingualNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Brian 2 (free Microsoft en-US, +0%, -6Hz)"
+  },
+  "built-big": {
+   "id": "en-US-AvaMultilingualNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Ava 2 (free Microsoft en-US, +0%, -6Hz)"
+  },
+  "rail-giants": {
+   "id": "en-US-ChristopherNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Christopher (free Microsoft en-US, +0%, -6Hz)"
+  },
+  "ancient-engineers": {
+   "id": "en-US-EmmaMultilingualNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Emma 2 (free Microsoft en-US, +0%, -6Hz)"
+  },
+  "black-box": {
+   "id": "en-US-GuyNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Guy (free Microsoft en-US, +0%, -6Hz)"
+  },
+  "deep-hull": {
+   "id": "en-US-MichelleNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Michelle (free Microsoft en-US, +0%, -6Hz)"
+  },
+  "airline-ledger": {
+   "id": "en-US-EricNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Eric (free Microsoft en-US, +0%, -6Hz)"
+  },
+  "signal-failure": {
+   "id": "en-US-AriaNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Aria (free Microsoft en-US, +0%, -6Hz)"
+  },
+  "abandoned-atlas": {
+   "id": "en-CA-LiamNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Liam (free Microsoft en-CA, +0%, -6Hz)"
+  },
+  "under-ground": {
+   "id": "en-US-JennyNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Jenny (free Microsoft en-US, +0%, -6Hz)"
+  },
+  "verlassene-orte": {
+   "id": "de-AT-IngridNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Ingrid (free Microsoft de-AT, -3%, +0Hz)"
+  },
+  "lugares-abandonados": {
+   "id": "es-CO-GonzaloNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Gonzalo (free Microsoft es-CO, -3%, +0Hz)"
+  },
+  "abyssal": {
+   "id": "en-US-BrianNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Brian (free Microsoft en-US, +0%, -6Hz)"
+  },
+  "lost-giants": {
+   "id": "en-US-AvaNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Ava (free Microsoft en-US, +0%, -6Hz)"
+  },
+  "ordinary-ancients": {
+   "id": "en-GB-OliverNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Oliver (free Microsoft en-GB, +0%, -6Hz)"
+  },
+  "food-origins": {
+   "id": "en-GB-SoniaNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Sonia (free Microsoft en-GB, +0%, -6Hz)"
+  },
+  "declassified": {
+   "id": "en-US-AndrewMultilingualNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Andrew 2 (free Microsoft en-US, +0%, -6Hz)"
+  },
+  "lost-treasure": {
+   "id": "en-US-EmmaNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Emma (free Microsoft en-US, +0%, -6Hz)"
+  },
+  "vanished": {
+   "id": "en-CA-ClaraNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Clara (free Microsoft en-CA, +0%, -6Hz)"
+  },
+  "stolen-canvas": {
+   "id": "en-US-RogerNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Roger (free Microsoft en-US, +0%, -6Hz)"
+  },
+  "asrar-ghamida": {
+   "id": "ar-JO-SanaNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Sana (free Microsoft ar-JO, -3%, +0Hz)"
+  },
+  "factory-floor": {
+   "id": "en-GB-HollieNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Hollie (free Microsoft en-GB, +0%, -6Hz)"
+  },
+  "price-explained": {
+   "id": "en-US-SteffanNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Steffan (free Microsoft en-US, +0%, -6Hz)"
+  },
+  "hidden-fees": {
+   "id": "en-IE-ConnorNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Connor (free Microsoft en-IE, +0%, -6Hz)"
+  },
+  "por-que-cuesta": {
+   "id": "es-PE-CamilaNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Camila (free Microsoft es-PE, -3%, +0Hz)"
+  },
+  "orbit-daily": {
+   "id": "en-AU-NatashaNeural",
+   "rate": "+5%",
+   "pitch": "-6Hz",
+   "name": "Natasha (free Microsoft en-AU, +5%, -6Hz)"
+  },
+  "ev-shift": {
+   "id": "en-US-BrianMultilingualNeural",
+   "rate": "+0%",
+   "pitch": "+5Hz",
+   "name": "Brian 2 (free Microsoft en-US, +0%, +5Hz)"
+  },
+  "longevity-lab": {
+   "id": "en-US-AvaMultilingualNeural",
+   "rate": "+0%",
+   "pitch": "+5Hz",
+   "name": "Ava 2 (free Microsoft en-US, +0%, +5Hz)"
+  },
+  "future-built": {
+   "id": "en-US-ChristopherNeural",
+   "rate": "-5%",
+   "pitch": "+5Hz",
+   "name": "Christopher (free Microsoft en-US, -5%, +5Hz)"
+  },
+  "sleepy-history": {
+   "id": "en-US-EmmaMultilingualNeural",
+   "rate": "-20%",
+   "pitch": "+5Hz",
+   "name": "Emma 2 (free Microsoft en-US, -20%, +5Hz)"
+  },
+  "sleepy-cosmos": {
+   "id": "en-US-GuyNeural",
+   "rate": "-20%",
+   "pitch": "+5Hz",
+   "name": "Guy (free Microsoft en-US, -20%, +5Hz)"
+  },
+  "sleepy-earth": {
+   "id": "en-US-MichelleNeural",
+   "rate": "-20%",
+   "pitch": "+5Hz",
+   "name": "Michelle (free Microsoft en-US, -20%, +5Hz)"
+  },
+  "sleepy-folktales": {
+   "id": "en-US-EricNeural",
+   "rate": "-20%",
+   "pitch": "+5Hz",
+   "name": "Eric (free Microsoft en-US, -20%, +5Hz)"
+  },
+  "fallen-empires": {
+   "id": "en-US-AriaNeural",
+   "rate": "-5%",
+   "pitch": "+5Hz",
+   "name": "Aria (free Microsoft en-US, -5%, +5Hz)"
+  },
+  "chokepoint": {
+   "id": "en-CA-LiamNeural",
+   "rate": "+0%",
+   "pitch": "+5Hz",
+   "name": "Liam (free Microsoft en-CA, +0%, +5Hz)"
+  },
+  "one-good-question": {
+   "id": "en-US-JennyNeural",
+   "rate": "-5%",
+   "pitch": "+5Hz",
+   "name": "Jenny (free Microsoft en-US, -5%, +5Hz)"
+  },
+  "crescent-cities": {
+   "id": "en-US-BrianNeural",
+   "rate": "-5%",
+   "pitch": "+5Hz",
+   "name": "Brian (free Microsoft en-US, -5%, +5Hz)"
+  },
+  "boundary-line": {
+   "id": "en-US-AvaNeural",
+   "rate": "-5%",
+   "pitch": "+5Hz",
+   "name": "Ava (free Microsoft en-US, -5%, +5Hz)"
+  },
+  "tarikh-al-hadarat": {
+   "id": "ar-AE-HamdanNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Hamdan (free Microsoft ar-AE, -3%, +0Hz)"
+  },
+  "imperios": {
+   "id": "es-PE-AlexNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Alex (free Microsoft es-PE, -3%, +0Hz)"
+  },
+  "itihasher-golpo": {
+   "id": "bn-IN-BashkarNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz",
+   "name": "Bashkar (free Microsoft bn-IN, -3%, +0Hz)"
+  },
+  "sejarah-kelam": {
+   "id": "id-ID-GadisNeural",
+   "rate": "+0%",
+   "pitch": "-6Hz",
+   "name": "Gadis (free Microsoft id-ID, +0%, -6Hz)"
+  },
+  "secretos-de-familia": {
+   "id": "es-CR-MariaNeural",
+   "rate": "-6%",
+   "pitch": "+0Hz",
+   "name": "Maria (free Microsoft es-CR, -6%, +0Hz)"
+  },
+  "bayt-al-asrar": {
+   "id": "ar-QA-AmalNeural",
+   "rate": "-6%",
+   "pitch": "+0Hz",
+   "name": "Amal (free Microsoft ar-QA, -6%, +0Hz)"
+  },
+  "kisah-keluarga": {
+   "id": "id-ID-ArdiNeural",
+   "rate": "-3%",
+   "pitch": "-6Hz",
+   "name": "Ardi (free Microsoft id-ID, -3%, -6Hz)"
+  },
+  "aile-sirlari": {
+   "id": "tr-TR-AhmetNeural",
+   "rate": "-3%",
+   "pitch": "-6Hz",
+   "name": "Ahmet (free Microsoft tr-TR, -3%, -6Hz)"
+  }
+ }
+}
