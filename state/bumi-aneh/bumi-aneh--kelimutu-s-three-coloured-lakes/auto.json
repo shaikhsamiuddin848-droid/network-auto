@@ -40,8 +40,8 @@
   "voice": {
    "status": "running",
    "error": null,
-   "started": "2026-12-29T08:37:24.557Z",
-   "at": "2026-12-29T08:37:24.559Z"
+   "started": "2026-12-29T08:38:51.218Z",
+   "at": "2026-12-29T08:38:51.220Z"
   },
   "photos": {
    "status": "todo"
@@ -110,5 +110,5 @@
    "note": "approved online: automatic approval"
   }
  ],
- "updated": "2026-12-29T08:37:24.559Z"
+ "updated": "2026-12-29T08:38:51.220Z"
 }
