@@ -950,5 +950,15 @@
   "url": "https://youtu.be/wZZvZyu7_pE",
   "at": "2026-12-29T17:13:11.889Z",
   "from": "network-hq"
+ },
+ {
+  "id": "24e0c5be-536d-4827-ad4f-ce4579b932ee",
+  "type": "approve",
+  "slug": "crooked-borders--baarle-the-town-with-a-border-through-its-front",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-29T17:45:44.658Z",
+  "from": "network-hq"
  }
 ]
