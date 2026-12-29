@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:36:33.345Z",
+ "updated": "2026-12-29T21:36:44.745Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -1623,7 +1623,7 @@
    "slug": "haqiqat-al-musalsal--antarah-ibn-shaddad-poet-and-warrior",
    "channel": "haqiqat-al-musalsal",
    "topic": "Antarah ibn Shaddad: poet and warrior",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-22",
    "youtube": null,
    "uploadedAt": null,
@@ -1637,20 +1637,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-29T17:43:34.551Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "عنترة بن شداد: ما يثبته التاريخ وما أضافته السيرة",
-   "updated": "2026-12-29T17:43:34.551Z",
+   "updated": "2026-12-29T21:35:21.857Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-haqiqat-al-musalsal--antarah-ibn-shaddad-poet-and-warrior/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-haqiqat-al-musalsal--antarah-ibn-shaddad-poet-and-warrior/haqiqat-al-musalsal--antarah-ibn-shaddad-poet-and-warrior.mp4"
   },
   {
    "slug": "sobreviventes--antonio-sena-36-days-in-the-amazon-after-a-crash",
