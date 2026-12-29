@@ -97,17 +97,42 @@
    "seconds": 2593
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-29T17:04:28.482Z"
+   "status": "done",
+   "at": "2026-12-29T20:52:40.456Z",
+   "note": "approved online: automatic approval",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T20:52:40.484Z",
+   "at": "2026-12-29T21:26:45.605Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/52611627425"
+   },
+   "seconds": 2043
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/track-record--bohemian-rhapsody-the-song-the-label-did-not-wan.mp4"
+   },
+   "at": "2026-12-29T21:26:45.605Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T21:26:45.606Z",
+   "at": "2026-12-29T21:27:03.166Z",
+   "result": {
+    "descriptionChars": 2418,
+    "chapters": 8,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 16
   }
  },
  "log": [
@@ -145,7 +170,17 @@
    "at": "2026-12-29T16:10:43.278Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 100 shots · 11.9 min · real 71% · AI 0% · graphics 17% · stock 12% · 7 video clips (real ≥ 10% required)"
+  },
+  {
+   "at": "2026-12-29T20:52:40.456Z",
+   "stage": "approve_draft",
+   "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-29T21:26:45.605Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-29T17:04:28.482Z"
+ "updated": "2026-12-29T21:27:03.166Z"
 }
