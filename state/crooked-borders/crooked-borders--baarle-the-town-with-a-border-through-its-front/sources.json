@@ -1,0 +1,26 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Baarle",
+  "url": "https://en.wikipedia.org/wiki/Baarle",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Baarle-Hertog",
+  "url": "https://en.wikipedia.org/wiki/Baarle-Hertog",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Baarle-Nassau",
+  "url": "https://en.wikipedia.org/wiki/Baarle-Nassau",
+  "file": "wiki-en-3.txt"
+ }
+]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:51:09.639Z",
+ "updated": "2026-12-29T12:59:26.944Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3531,6 +3531,39 @@
    "title": "La Cueva de los Cristales: el misterio bajo Naica",
    "updated": "2026-12-29T10:14:45.898Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--the-cave-of-the-crystals-naica/draft-preview.mp4",
+   "final": null
+  },
+  {
+   "slug": "crooked-borders--baarle-the-town-with-a-border-through-its-front",
+   "channel": "crooked-borders",
+   "topic": "Baarle: the town with a border through its front doors",
+   "status": "active",
+   "added": "2026-12-29",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-29T12:59:20.283Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-29T12:59:20.283Z",
+   "preview": null,
    "final": null
   }
  ]
