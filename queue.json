@@ -851,9 +851,10 @@
    "slug": "crooked-borders--baarle-the-town-with-a-border-through-its-front",
    "channel": "crooked-borders",
    "topic": "Baarle: the town with a border through its front doors",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-29",
-   "started": "2026-12-29T12:55:43.906Z"
+   "started": "2026-12-29T12:55:43.906Z",
+   "doneAt": "2026-12-30"
   },
   {
    "slug": "crooked-borders--why-point-roberts-is-american-but-you-drive-thro",

@@ -98,17 +98,42 @@
    "seconds": 2256
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-30T00:51:51.335Z"
+   "status": "done",
+   "at": "2026-12-30T00:54:46.435Z",
+   "note": "approved online",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T00:54:46.462Z",
+   "at": "2026-12-30T01:08:31.321Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/52650030731"
+   },
+   "seconds": 823
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/crooked-borders--baarle-the-town-with-a-border-through-its-front.mp4"
+   },
+   "at": "2026-12-30T01:08:31.320Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T01:08:31.321Z",
+   "at": "2026-12-30T01:08:35.306Z",
+   "result": {
+    "descriptionChars": 2066,
+    "chapters": 6,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 3
   }
  },
  "log": [
@@ -181,7 +206,17 @@
    "at": "2026-12-29T23:42:28.126Z",
    "stage": "draft",
    "note": "99 real Baarle photos and 5 real clips added, wrong stock clips removed (Claude)"
+  },
+  {
+   "at": "2026-12-30T00:54:46.435Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-30T01:08:31.320Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-30T00:51:51.335Z"
+ "updated": "2026-12-30T01:08:35.306Z"
 }

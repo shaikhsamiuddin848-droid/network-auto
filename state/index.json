@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:06:19.290Z",
+ "updated": "2026-12-30T01:09:24.740Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3537,7 +3537,7 @@
    "slug": "crooked-borders--baarle-the-town-with-a-border-through-its-front",
    "channel": "crooked-borders",
    "topic": "Baarle: the town with a border through its front doors",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-29",
    "youtube": null,
    "uploadedAt": null,
@@ -3551,20 +3551,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-30T00:51:51.335Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Baarle: The Town Divided by a Front Door",
-   "updated": "2026-12-30T00:51:51.335Z",
+   "updated": "2026-12-30T01:08:35.306Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--baarle-the-town-with-a-border-through-its-front/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--baarle-the-town-with-a-border-through-its-front/crooked-borders--baarle-the-town-with-a-border-through-its-front.mp4"
   },
   {
    "slug": "crooked-borders--why-point-roberts-is-american-but-you-drive-thro",
