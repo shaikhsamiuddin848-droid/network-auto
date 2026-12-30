@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:34:42.825Z",
+ "updated": "2026-12-30T12:53:13.600Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3695,7 +3695,7 @@
    "error": null,
    "title": "Pulau Komodo: Saat Naga Dianggap Saudara Kembar",
    "updated": "2026-12-30T11:27:29.711Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--komodo-island/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -3907,8 +3907,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3919,13 +3919,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T12:34:35.572Z",
-   "stage": "factcheck",
+   "since": "2026-12-30T12:52:07.349Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-30T12:34:35.572Z",
+   "title": "The Jute Field Inside Three Countries",
+   "updated": "2026-12-30T12:52:15.235Z",
    "preview": null,
    "final": null
   }

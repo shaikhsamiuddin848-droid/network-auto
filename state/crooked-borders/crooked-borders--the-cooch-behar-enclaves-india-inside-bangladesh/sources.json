@@ -10,17 +10,22 @@
  {
   "id": "S2",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Cooch Behar district",
-  "url": "https://en.wikipedia.org/wiki/Cooch_Behar_district",
-  "file": "wiki-en-2.txt"
+  "title": "Tin Bigha Corridor",
+  "url": "https://en.wikipedia.org/wiki/Tin_Bigha_Corridor",
+  "file": "more-5.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Cooch Behar Palace",
-  "url": "https://en.wikipedia.org/wiki/Cooch_Behar_Palace",
-  "file": "wiki-en-3.txt"
+  "title": "Dahagram–Angarpota",
+  "url": "https://en.wikipedia.org/wiki/Dahagram%E2%80%93Angarpota",
+  "file": "more-6.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "title": "List of enclaves and exclaves",
+  "url": "https://en.wikipedia.org/wiki/List_of_enclaves_and_exclaves",
+  "file": "more-14.txt"
  }
 ]
