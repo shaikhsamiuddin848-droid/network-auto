@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:52:49.567Z",
+ "updated": "2026-12-30T16:58:40.137Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3959,6 +3959,39 @@
    "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "Rahasia Gelap di Balik Indahnya Kepulauan Derawan",
    "updated": "2026-12-30T16:41:46.029Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "bumi-aneh--tana-toraja-s-cliff-graves",
+   "channel": "bumi-aneh",
+   "topic": "Tana Toraja's cliff graves",
+   "status": "active",
+   "added": "2026-12-30",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-30T16:58:33.197Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-30T16:58:33.197Z",
    "preview": null,
    "final": null
   }
