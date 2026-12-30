@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:36:31.728Z",
+ "updated": "2026-12-30T03:42:32.978Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3679,8 +3679,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3688,13 +3688,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-30T03:42:24.154Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Pulau Komodo: Tangga Ketakutan dari Mitos hingga Pengusiran",
-   "updated": "2026-12-30T03:24:29.130Z",
+   "updated": "2026-12-30T03:42:24.154Z",
    "preview": null,
    "final": null
   },
