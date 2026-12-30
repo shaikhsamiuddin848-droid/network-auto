@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:29:57.966Z",
+ "updated": "2026-12-30T14:31:05.218Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3646,8 +3646,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3655,13 +3655,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-30T14:30:52.664Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "El río de los cinco colores que brota de la piedra",
-   "updated": "2026-12-30T14:04:40.500Z",
+   "updated": "2026-12-30T14:30:52.664Z",
    "preview": null,
    "final": null
   },
