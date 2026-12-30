@@ -25,16 +25,16 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "done",
-   "at": "2026-12-30T02:34:23.848Z",
+   "status": "waiting",
+   "at": "2026-12-30T15:58:21.197Z",
    "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 1911 words",
-   "request": null,
+   "request": "Tell the story of the Pink Beach itself: where it is, why the sand is pink (tiny red organisms called foraminifera), the sea and its currents, the people and what threatens the beach. No lists of numbers, hotels or tourist places. Never talk about lists, coordinates or missing records. Everyday spoken Indonesian, with the fear ladder from level 1 to 10.",
    "error": null
   },
   "approve_script": {
-   "status": "done",
-   "at": "2026-12-30T14:51:35.109Z",
-   "note": "approved online: automatic approval",
+   "status": "rejected",
+   "at": "2026-12-30T15:58:21.167Z",
+   "note": "Tell the story of the Pink Beach itself: where it is, why the sand is pink (tiny red organisms called foraminifera), the sea and its currents, the people and what threatens the beach. No lists of numbers, hotels or tourist places. Never talk about lists, coordinates or missing records. Everyday spoken Indonesian, with the fear ladder from level 1 to 10.",
    "error": null
   },
   "voice": {
@@ -130,7 +130,12 @@
    "at": "2026-12-30T14:54:21.699Z",
    "stage": "voice",
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
+  },
+  {
+   "at": "2026-12-30T15:58:21.167Z",
+   "stage": "approve_script",
+   "note": "Tell the story of the Pink Beach itself: where it is, why the sand is pink (tiny red organisms called foraminifera), the sea and its currents, the people and what threatens the beach. No lists of numbers, hotels or tourist places. Never talk about lists, coordinates or missing records. Everyday spoken Indonesian, with the fear ladder from level 1 to 10."
   }
  ],
- "updated": "2026-12-30T15:57:21.107Z"
+ "updated": "2026-12-30T15:58:21.197Z"
 }

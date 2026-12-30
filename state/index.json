@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:57:43.633Z",
+ "updated": "2026-12-30T15:58:55.397Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3775,8 +3775,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "done",
-    "approve_script": "done",
+    "factcheck": "waiting",
+    "approve_script": "rejected",
     "voice": "done",
     "photos": "done",
     "renders": "failed",
@@ -3787,13 +3787,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T15:57:21.107Z",
-   "stage": "renders",
-   "stageStatus": "failed",
-   "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "since": "2026-12-30T15:58:21.197Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
    "title": "Pantai Merah Komodo: Tangga Ketakutan di Ujung Daftar Wisata",
-   "updated": "2026-12-30T15:57:21.107Z",
+   "updated": "2026-12-30T15:58:21.197Z",
    "preview": null,
    "final": null
   },
