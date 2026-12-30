@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:28:43.955Z",
+ "updated": "2026-12-30T21:40:03.752Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3570,10 +3570,10 @@
    "slug": "crooked-borders--why-point-roberts-is-american-but-you-drive-thro",
    "channel": "crooked-borders",
    "topic": "Why Point Roberts is American but you drive through Canada",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-29",
-   "youtube": null,
-   "uploadedAt": null,
+   "youtube": "https://youtu.be/WEGGRACLC18",
+   "uploadedAt": "2026-12-30",
    "stages": {
     "research": "done",
     "script": "done",
