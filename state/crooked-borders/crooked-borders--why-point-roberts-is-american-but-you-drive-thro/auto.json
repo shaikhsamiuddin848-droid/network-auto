@@ -26,46 +26,50 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-29T19:37:19.097Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 1739 words",
+   "at": "2026-12-30T12:48:39.442Z",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-30T09:31:15.487Z",
-   "note": "approved online: automatic approval",
-   "error": null
+   "at": "2026-12-30T12:48:39.445Z",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it",
+   "error": null,
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2026-12-30T09:33:32.511Z",
-   "at": "2026-12-30T09:34:53.273Z",
-   "note": "run on the PC (repo secret AI33_API_KEY missing)",
+   "at": "2026-12-30T12:48:39.447Z",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it",
    "result": {
     "credits": 0,
     "minutes": 11.5
    },
-   "seconds": 81
+   "seconds": 81,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2026-12-30T09:42:14.310Z",
-   "at": "2026-12-30T10:06:41.119Z",
+   "at": "2026-12-30T12:48:39.449Z",
    "result": {
     "photos": 140,
     "searched": 53
    },
-   "seconds": 1464
+   "seconds": 1464,
+   "request": null,
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2026-12-30T10:08:54.526Z",
-   "at": "2026-12-30T10:19:19.056Z",
-   "note": "run on the PC (no Kaggle login in the cloud)",
+   "at": "2026-12-30T12:48:39.452Z",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it",
    "result": {
     "ai": 25,
     "real": 153,
@@ -73,41 +77,40 @@
     "skipped": null,
     "clips": 13
    },
-   "seconds": 625
+   "seconds": 625,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-30T11:10:44.060Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 85 shots · 11.5 min · real 50% · AI 1% · graphics 19% · stock 30% · 19 video clips (real ≥ 33% required)",
+   "at": "2026-12-30T12:48:39.454Z",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2026-12-30T11:42:46.301Z",
-   "at": "2026-12-30T12:24:49.373Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--why-point-roberts-is-american-but-you-drive-thro/draft-preview.mp4",
-    "realPct": 50,
-    "aiPct": 1,
-    "warnings": 26,
-    "summary": "85 shots · 11.5 min · real 50% · AI 1% · graphics 19% · stock 30% · 19 video clips · 8 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 2522
+   "at": "2026-12-30T12:48:39.458Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-30T12:24:49.374Z"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-30T12:48:39.460Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-30T12:48:39.461Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-30T12:48:39.463Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-30T12:48:39.465Z"
   }
  },
  "log": [
@@ -160,7 +163,37 @@
    "at": "2026-12-30T11:10:44.060Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 85 shots · 11.5 min · real 50% · AI 1% · graphics 19% · stock 30% · 19 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-30T12:48:39.442Z",
+   "stage": "factcheck",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T12:48:39.445Z",
+   "stage": "approve_script",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T12:48:39.447Z",
+   "stage": "voice",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T12:48:39.449Z",
+   "stage": "photos",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T12:48:39.452Z",
+   "stage": "renders",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T12:48:39.454Z",
+   "stage": "plan",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
   }
  ],
- "updated": "2026-12-30T12:24:49.374Z"
+ "updated": "2026-12-30T12:48:39.465Z"
 }
