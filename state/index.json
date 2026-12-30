@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:52:22.215Z",
+ "updated": "2026-12-30T01:05:43.893Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3431,7 +3431,7 @@
    "error": null,
    "title": "El cementerio de trenes de Uyuni: gigantes de acero olvidados",
    "updated": "2026-12-30T00:22:52.362Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--uyuni-s-train-cemetery/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -3709,8 +3709,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3721,13 +3721,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T21:47:14.901Z",
-   "stage": "factcheck",
+   "since": "2026-12-30T01:04:22.582Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-29T21:47:14.901Z",
+   "title": "El relámpago que no calla: Catatumbo, la tormenta eterna",
+   "updated": "2026-12-30T01:05:38.669Z",
    "preview": null,
    "final": null
   },
