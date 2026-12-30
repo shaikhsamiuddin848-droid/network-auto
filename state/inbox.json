@@ -1255,5 +1255,15 @@
   "url": "",
   "at": "2026-12-30T15:53:22.231Z",
   "from": "network-hq"
+ },
+ {
+  "id": "b9fc20ef-418b-415e-9f01-1289121f00dd",
+  "type": "approve",
+  "slug": "bumi-aneh--raja-ampat",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2026-12-30T16:21:00.839Z",
+  "from": "network-hq"
  }
 ]
