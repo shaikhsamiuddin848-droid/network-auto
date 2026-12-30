@@ -1,0 +1,349 @@
+You are the picture editor for the faceless YouTube channel BUMI ANEH (Indonesian, engine E1 Doc-VO). Video: "Rahasia Gelap di Balik Indahnya Kepulauan Derawan".
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "FEAR LADDER": places climb a 1-10 scariness ladder; scariest last
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Indonesian): ladder (TANGGA KETAKUTAN), counter (LEVEL).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Indonesian):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: theothersideofthedoor, eastminster, unseenhorrors, redletter.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Indonesian that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | RUS-2016-Aerial-SPB-Krestovsky Stadium 01.jpg | The Krestovsky Stadium, Krestovsky Island, Saint Petersburg, Russia. | 2016-07-14 | scene 1
+c002 | real | Derawan islands.jpg | pulau derawan | 2016-05-07 | scene -
+c003 | real | Landmark Pulau Derawan.jpg | Derawan Island Landmark | 2025-04-20 | scene -
+c004 | real | Aerial of Derawan 2017-09-16.jpg | DCIM\100MEDIA\DJI_0050.JPG | 2017-09-17 | scene -
+c005 | real | Manimbora Island.jpg | Sea and Horizon View form Manimbora Island, Small and uninhabited Island on East Kalimantan | 2018-09-09 | scene -
+c006 | real | Halichoeres scapularise45.jpg | Halichoeres scapularis in Maratua, Borneo, Indonesia. | 2015-07-01 | scene -
+c007 | real | Peta Kampung Pulau Derawan.png | Peta Kampung Pulau Derawan di Kecamatan Pulau Derawan | 2025-03-11 | scene -
+c008 | real | Peta Kampung di Kecamatan Pulau Derawan.png | Peta Kampung di Kecamatan Pulau Derawan | 2025-03-11 | scene -
+c009 | real | Peta Kecamatan Pulau Derawan.png | Map of Pulau Derawan | 2024-04-30 | scene -
+c010 | real | Fajar di Pulau Derawan.jpg | Kidung Penjaga Pulau Derawan | 2026-07-03 | scene -
+c011 | real | Pulau derawan.jpg | Butuh waktu 2 jam perjalanan darat dan 30 menit perjalanan menggunakan speedboat untuk sampai ke tempat ini, derawan kin | 2018-08-17 | scene -
+c012 | real | Penyu Hijau Pulau Derawan.jpg | DCIM\100GOPRO\G0218901.JPG | 2016-02-29 | scene -
+c013 | real | Tukik Penyu Hijau Dari Pulau Derawan.jpg | DCIM\100GOPRO\G0739865.JPG | 2024-07-10 | scene -
+c014 | real | Lumba-lumba di perairan Kepulauan Derawan.jpg | Lumba-lumba hidung botol Indo-Pasifik (Tursiops aduncus) muncul ke permukaan perairan Kepulauan Derawan untuk bernapas. | 2026-07-03 | scene -
+c015 | real | Palau stingless jellyfish.jpg | Catostylus species. Stingless jellyfish from Palau, Micronesia. Photo by Lee R. Berger. | 1 August 2 | scene 1
+c016 | real | Trees during the sunset in Gulf Islands National Park Reserve, Sidney Island, BC | Trees (Arbutus on the left) during the sunset in Gulf Islands National Park Reserve, Sidney Island, British Columbia, Ca | 2018-06-02 | scene 2
+c017 | real | Pantai Tanjung Bira.jpg | Bira Village, Bonto Bahari, Bulukumba Regency | 2018-08-15 | scene 2
+c018 | real | Beach plastic waste 3.jpg | Volunteers collecting plastic waste during a beach cleanup exercise in Ghana | 2022-06-04 | scene 3
+c019 | real | Trace de tortue marine sur la plage (Ifremer 00568-67967).jpg | This photograph was taken on a beach in the Glorieuses Islands. We can see traces made in the sand by a sea turtle, prob | 1 January  | scene 3
+c020 | real | Hippocampus satomiae type specimen.jpg | A photograph of the type specimen of Hippocampus satomiae | 2009-06-08 | scene 5
+c021 | real | Coconut Crab (Birgus latro), Guam.jpg | Coconut Crab (Birgus latro), Guam | 2016-11-29 | scene 6
+c022 | real | Coconut crab on Palmyra Atoll (54341933093).jpg | A coconut crab shows off its impressive size and powerful pincers on Palmyra Atoll National Wildlife Refuge about 1,000  | Taken on 2 | scene 6
+c023 | real | Giant Manta AdF.jpg | Front of a giant manta ray (Manta birostris) filter feeding. These huge animals (with a wingspan of up to 7 meters) swim | Taken on 2 | scene 7
+c024 | real | Whale Shark and Freediver.jpg | A free diver expresses the massive size of the shark with her outstretched hands as she swims above it | 2014-10-12 | scene 7
+c025 | real | NOAA diver lays transect on reef Tutuila 2023.png | A scientist from the National Oceanic and Atmospheric Administration survey ship NOAAS Rainier (S 221) lays a transect l | 2023 | scene 10
+c026 | real | Feet disappearing into hole in a cave.jpg | The legs of a spelunker disappear into darkness as they enter into a narrow tunnel deep inside a cave | 2020-01-03 | scene 14
+c027 | real | Sunset over the ice of Brofjorden 1.jpg | Sunset over the ice of Brofjorden in Sandvik, Brastad, Lysekil Municipality, Sweden. HDR. | 2021-01-28 | scene 15
+c028 | real | Halichoeres scapularis34342.jpg | Halichoeres scapularis and Thalassoma jansenii in Maratua, Borneo, Indonesia. | 2015-07-01 | scene -
+c029 | real | Penyu Hijau Dari Pulau Derawan.jpg | DCIM\100GOPRO\G0178865.JPG | 2016-02-29 | scene -
+c030 | real | Derawan banner.jpg | School of fish in the reef of Maratua, Derawan archipielago, East Kalimantan, Borneo, Indonesia. | 2015-07-01 | scene -
+c031 | real | US Air Force A-10 Thunderbolt II formation flight over Wake Island - June 2025.j | U.S. Air Force A-10 Thunderbolt II from the 25th Fighter Squadron, Osan Air Force Base, South Korea, fly in formation ov | 2025-06-07 | scene 1
+c032 | real | 1580 Zelandicarum v Deventer.jpg | Zelandicarum Insularum Exactissima Et Nova Descriptio, Auctore D. Iacobo A Daventria (“New and highly exact description  | 1580 | scene 2
+c033 | real | Beach plastic waste 2.jpg | A man, collecting plastic waste at the beach during cleanup exercise in Ghana | 2022-06-04 | scene 3
+c034 | real | HSatomiaeJohnSear.jpg | A photograph of Hippocampus satomiae on some coral | 2001 | scene 5
+c035 | real | Coconut Crab (Birgus latro), Guam (2).jpg | Coconut Crab (Birgus latro), Guam | 2016-11-29 | scene 6
+c036 | real | Coconut crab on Palmyra Atoll (54340807542).jpg | A coconut crab shows off its impressive size and powerful pincers on Palmyra Atoll National Wildlife Refuge about 1,000  | Taken on 2 | scene 6
+c037 | real | Yellow papillae flatworm (Thysanozoon nigropapillosum).jpg | Yellow papillae flatworm (Thysanozoon nigropapillosum) swimming at 40 ft (12 m) depth, Manta Ray Bay, Yap, Federated Sta | 2005-06-23 | scene 7
+c038 | real | サカサクラゲ.jpg | サカサクラゲの写真です。 | 2022-04-29 | scene 11
+c039 | real | Mastigia papua.png | A young wild-caught Mastigias papua in an aquarium at Exotic Aquaculture | 2024-01-29 | scene 11
+c040 | real | Joseph Conrad Gabriel Feninger.jpg | Joseph Conrad Gabriel Feninger als Feldarzt um ca. 1813 | circa 1813 | scene 13
+c041 | real | Stormy sunset over Waimakariri River basin, New Zealand.jpg | Stormy sunset over Waimakariri river basin, New Zealand. The picture was taken from Black Range | 2019-10-13 | scene 15
+c042 | real | RUS-2016-Aerial-SPB-Peter and Paul Fortress 03 (partial).jpg | Aerial view of the Vasilyevskaya Curtain, Peter and Paul Fortress, and the Military Archive, both on Zayachy Island, Sai | 2016-07-14 | scene 1
+c043 | real | Snorkeling with Jellyfish.jpg | A swimmer in Jellyfish Lake, Palau. | 2008-06-11 | scene 1
+c044 | real | Green Sea Turtle Nesting - DPLA - 7e637169308cbc1d577027e8546b96ee.jpg | Note: Some of the following information may have arrived from the agency cut off or incomplete. Alternative Title: Chelo | scene 3
+c045 | real | Beach plastic waste 9.jpg | A woman and a boy collecting plastic waste at the beach during cleanup exercise | 2022-06-04 | scene 3
+c046 | real | Coconut Crab Birgus latro.jpg | Diego Garcia (Chagos Archipelago), British Indian Ocean Territory | 2009-06-21 | scene 6
+c047 | real | Female coconut crab in bajo.jpg | coconut crab is the largest in the crab family, it can be found in labuhan bajo togian island in indonesia | 2015-05-08 | scene 6
+c048 | real | Pink anemonefish BWP.jpg | Pink anemonefish (Amphiprion perideraion). Photo taken underwater at about 40 ft (12 m) deep at Manta Ray Bay, Yap in th | 2005-06-16 | scene 7
+c049 | real | Seamounts and Abyssal Hills Mapped From Space (154078 - seir swot 2024 2160p).jp | There are better maps of the Moon’s surface than of the bottom of Earth’s ocean. Researchers have been working for decad | 1 April 20 | scene 10
+c050 | real | The Golden Jellyfish.jpg | OLYMPUS DIGITAL CAMERA | 2021-11-16 | scene 11
+c051 | real | Joseph Conrad, by Jacob Epstein.jpg | Bust of Joseph Conrad, by Jacob Epstein, 1924, at National Portrait Gallery, London | 2018-06-06 | scene 13
+c052 | real | Sunset over Hanoi After the Rain.jpg | Sunset over Hanoi, Vietnam, after a short but strong storm. | 2015-06-03 | scene 15
+c053 | real | Male-total.jpg | Malé, capital of Maldives | Taken on 1 | scene 1
+c054 | real | Aerial view of Midway Atoll in 1953.jpg | Aerial view of Midway Atoll in 1953. | 1953 | scene 15
+c055 | real | Calm sea - Willem van de Velde de Jonge.jpg |  | second hal | scene 15
+c056 | real | 1000 Islands Tower view July 2015 panorama 5.jpg | Eleven-segment panoramic view to the northwest from the 1000 Islands Tower, Hill Island, Ontario. | 2015-07-03 | scene 2
+c057 | real | Green sea turtle FWS 12029.JPG | Green sea turtle nesting | 2005-08-01 | scene 3
+c058 | real | Beach Plastic waste 2.jpg | A man carrying collected of plastic waste at the beach in Ghana | 2022-06-23 | scene 3
+c059 | real | Coconut Crab Birgus latro (3125601642).jpg | Diego Garcia B.I.O.T | 2007-02-18 | scene 6
+c060 | real | Giant oceanic manta ray.jpg | Giant oceanic manta ray | 2014-04-05 | scene 7
+c061 | real | Banco de gran barracudas (Sphyraena barracuda), parque nacional Ras Muhammad, Eg | School of great barracudas (Sphyraena barracuda), Ras Muhammad National Park, Egypt | 2022-03-27 | scene 7
+c062 | real | MastigiasPapuaComparison.jpg | left image: golden jellyfish (Mastigias cf. papua etpisoni) in Jellyfish Lake, Palau. right image: spotted jellyfish (Ma | 2009-09-12 | scene 11
+c063 | real | Bust of Joseph Conrad, NPG London.jpg | Bronze bust of Joseph Conrad by Jacob Epstein in the National Portrait Gallery, London | 2023-09-09 | scene 13
+c064 | real | Stormy sunset over La Gomera.jpg | Panoramic view of a stormy sunset over La Gomera viewed from the Mirador Archipenque. | Taken on 2 | scene 15
+c065 | real | Aerial view of Midway Atoll on 24 November 1941 (80-G-451086).jpg | Aerial photograph of Midway Atoll, looking just south of west across the southern side of the atoll, 24 November 1941. E | 24 Novembe | scene 15
+c066 | real | Sunrise at Kramat village beach.jpg | sunrise with reflections on calm sea water and silhouettes of ships | 2024-11-04 | scene 15
+c067 | real | Sta. Cruz Sand Bar.jpg | Aerial Panorama shot of Sta. Cruz Island Sand Bar, Zamboanga City. Tucked away on the coast of the Philippines lies Zamb | 2023-08-23 | scene 1
+c068 | real | Green Sea Turtle nesting at sunrise.jpg | As the sun rises over the Coral Sea, a female Green Sea Turtle nests at Shark Bay, Heron Island. Sea turtles nest annual | 2017-01-22 | scene 3
+c069 | real | Beach plastic waste.jpg | A man, collecting plastic waste at the beach during cleanup exercise in Ghana | 2022-06-04 | scene 3
+c070 | real | Coconut Crab - Birgus latro (4090669383).jpg | Juvenile in shell Diego Garcia (Chagos Archipelago) British Indian Ocean Territory | 2009-06-21 | scene 6
+c071 | real | Manta Ray Swimming Upside Down.jpg | Was swimming with manta rays, and got this beautiful shot of a manta ray swimming updside down in the water. | 2023-02-21 | scene 7
+c072 | real | Banco de gran barracudas (Sphyraena barracuda), parque nacional Ras Muhammad, Eg | School of great barracudas (Sphyraena barracuda), Ras Muhammad National Park, Egypt | 2022-03-27 | scene 7
+c073 | real | Conrad & Kipling, National Portrait Gallery 02.jpg | Busts of Joseph Conrad by Jacob Epstein and of Rudyard Kipling by Ginette Bingguely-Lejeune in the National Portrait Gal | 2023-09-09 | scene 13
+c074 | real | 2018 - Nyhavn on sunset.jpg | in the Heritage Agency of Denmark database for Listed Buildings. | 2018-04-28 | scene 15
+c075 | real | Calm sea.jpg | Trincomalee beach side | 2018-04-19 | scene 15
+c076 | real | Grand Island, Nebraska aerial 2026.jpg | Aerial view of Grand Island, Nebraska in 2026 | 2026-07-28 | scene 1
+c077 | real | Statia Zeelandia Turtle Sign 2012.jpg | Sea turtle nesting sign, Zeelandia Beach, Statia, Jan 2012. | 2012-01-13 | scene 3
+c078 | real | Plastic waste 6.jpg | A lady collecting plastic waste at the beach during cleanup exercise in Ghana | 2022-06-04 | scene 3
+c079 | real | Coconut Crab - Birgus latro 7 (4091446580).jpg | Juvenile in coconut shell Diego Garcia (Chagos Archipelago) British Indian Ocean Territory | 2009-06-21 | scene 6
+c080 | real | 1965 Plymouth Barracuda, right side, Carmody Middle School Car Show 2026-09-17.j | 1965 Plymouth Barracuda, right side, Carmody Middle School Car Show (2026) | 2026-09-17 | scene 7
+c081 | real | Side view, Mastigias sp. papua etpisoni, Jellyfish Lake.jpg | Side view of the jellyfish Mastigias sp. papua etpisoni of Jellyfish Lake in Palau. | 2008-03-10 | scene 11
+c082 | real | Conrad & Kipling, National Portrait Gallery 01.jpg | Busts of Joseph Conrad by Jacob Epstein and of Rudyard Kipling by Ginette Bingguely-Lejeune in the National Portrait Gal | 2023-09-09 | scene 13
+c083 | real | Sunset over Trommekilen from Norrkila 6.jpg | Sunset over Trommekilen, a part of Brofjorden, as seen from Norrkila, Lysekil Municipality, Sweden. In the background is | Taken on 8 | scene 15
+c084 | real | Warm and calm sea in Anawangin, Zambales.jpg | One of the reasons why a lot of tourists come here is the sea is so calm and warm. It is always low-tide here so you can | 2020-05-12 | scene 15
+c085 | real | Green sea turtle nesting on beach sand chelonia mydas.jpg | Image title: Green sea turtle nesting on beach sand chelonia mydas Image from Public domain images website, https://www. | Not given  | scene 3
+c086 | real | Plastic waste 11.jpg | A lady collecting plastic waste at the beach in Ghana | 2022-06-23 | scene 3
+c087 | real | Coconut Crab - Birgus latro 1 (4091437676).jpg | Diego Garcia (Chagos Archipelago) British Indian Ocean Territory | 2009-06-21 | scene 6
+c088 | real | Manta Ray 1.jpg | Manta ray among under the water and light rays. | 2026-04-08 | scene 7
+c089 | real | School of Blackfin Barracuda.jpg | Barracudas aggregate in schools as protection against larger predators. | 2015-06-30 | scene 7
+c090 | real | Jellyfish Lake, size comparison of Mastigias sp. papua etpisoni.jpg | Representative of the jellyfish species Mastigias sp. papua etpisoni of Jellyfish Lake, Palau. While jellies seen in the | 2008-03-10 | scene 11
+c091 | real | Joseph Conrad by Jacob Epstein 01.jpg | Bronze bust of author Joseph Conrad by Jacob Epstein, dated 1924, in the National Portrait Gallery, London | 2023-06-24 | scene 13
+c092 | real | Sunset of Mykonos.jpg | Sunset of Mykonos, Greece. | 2013-09-04 | scene 15
+c093 | real | Aerial view of Midway Atoll, in late 1942 (314281627).jpg | Aerial view of Midway Atoll, in late 1942. The U.S. Army Air Forces 307th Bombardement Group attacked Wake Island with C | late 1942d | scene 15
+c094 | real | Sunset On Calm Sea.png | Silhouette of the yacht and dinghy at orange sunset on the calm blue sea. | 2020-05-09 | scene 15
+c095 | real | Dursey Island aerial view.jpg | Aerial view from the east on Dursey Island | 2025-09-28 | scene 1
+c096 | real | Birdhouses on Sidney Spit, Sidney Island, British Columbia, Canada 05.jpg | Birdhouses on wooden columns. Picture taken during low tide - during high tide the bottom parts are under water. Sidney  | 2018-06-02 | scene 2
+c097 | real | Green Sea Turtle. (17219615561).jpg | Green turtles are found throughout the world, occurring primarily in tropical, and to a lesser extent, subtropical water | Taken on 1 | scene 3
+c098 | real | Plastic waste 4.jpg | Little girl getting ready to collect plastic waste at the beach during cleanup exercise in Ghana | 2022-06-04 | scene 3
+c099 | real | Tatus.jpg | “Tatus”, locally known in Caluya (Antique, Philippines), refers to the coconut crab (Birgus latro)—the largest land-livi | 2024-12-11 | scene 6
+c100 | real | Raie manta océanique (Manta birostris) (Ifremer 00618-73051 - 28973).jpg | The oceanic manta ray, or giant manta ray, is a species of fish found in tropical, subtropical and temperate waters arou | 31 August  | scene 7
+c101 | real | School of blackfin barracuda (sphyraena qenie).JPG | School of blackfin barracuda (sphyraena qenie) at Elphinstone Reef in the Red Sea | 2010-11-26 | scene 7
+c102 | real | Jellyfish Lake Palau.jpg | A lake with Jellyfish in Palau | 2007-10 | scene 11
+c103 | real | Joseph Conrad by Jacob Epstein 02.jpg | Bronze bust of author Joseph Conrad by Jacob Epstein, dated 1924, in the National Portrait Gallery, London | 2023-06-24 | scene 13
+c104 | real | Le Grau-du-Roi - Sunset over the port's canal - 01.jpg | Le Grau-du-Roi (Gard, France) - Sunset over the port's canal, with a fishing boat arriving from the sea | 2025-01-31 | scene 15
+c105 | real | ISS006-E-5990 - View of the Midway Atoll.jpg | View of the Midway Atoll taken during ISS Expedition 6. | 2002-12-08 | scene 15
+c106 | real | Plastic waste 2.jpg | A young girl collecting plastic waste at the beach in Ghana | 2022-06-04 | scene 3
+c107 | real | Birgus latro juvenile with shell.jpg | Juvenile coconut crab (Birgus latro) "wearing" a shell for protection. | 2009-06-21 | scene 6
+c108 | real | Raie manta océanique (Manta birostris) (Ifremer 00618-73051 - 29056).jpg | The oceanic manta ray, or giant manta ray, is a species of fish found in tropical, subtropical and temperate waters arou | 31 August  | scene 7
+c109 | real | Waielbi 2021-08-07 La Gabinière 27.jpg | Yellowmouth barracudas (Sphyraena viridensis) in the Gabinière reserve, Port-Cros National Park, August 2021 | 2021-08-08 | scene 7
+c110 | real | Lagoon Jellyfish (Mastigias sp.) - GRB.jpg | Lagoon Jellyfish (Mastigias sp.) in Waikiki Aquarium | 2011-09-18 | scene 11
+c111 | real | Joseph Conrad by Jacob Epstein 03.jpg | Bronze bust of author Joseph Conrad by Jacob Epstein, dated 1924, in the National Portrait Gallery, London | 2023-06-24 | scene 13
+c112 | real | View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20 | View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland | Taken on 1 | scene 15
+c113 | real | ISS009-E-13655 - View of the Midway Atoll.jpg | View of the Midway Atoll taken during ISS Expedition 9. | 2004-07-02 | scene 15
+c114 | real | Havelock Island, Mangrove tree on the beach, Andaman Islands.jpg | Andaman archipelago is a juicy blend of tropical flavors, trees, sunny and exotic. Ethereal mangrove trees rising out of | 2009-11-21 | scene 2
+c115 | real | Green sea turtle hatchling at Rose Atoll (53548028230).jpg | A green sea turtle hatchling crosses the beach on Rose Atoll Marine National Monument and reaches the Pacific Ocean, Jan | Taken on 1 | scene 3
+c116 | real | Plastic waste 9.jpg | A man collecting plastic waste at the beach in Ghana | 2022-06-04 | scene 3
+c117 | real | Birgus latro 425613015.jpg | Coconut Crab (Birgus latro) in United States Minor Outlying Islands | 2024-08-25 | scene 6
+c118 | real | Raie manta océanique (Manta birostris) (Ifremer 00618-73051 - 28972).jpg | The oceanic manta ray, or giant manta ray, is a species of fish found in tropical, subtropical and temperate waters arou | 31 August  | scene 7
+c119 | real | Yellowtail Barracuda.jpg | School of Yellowtail Barracuda (Sphyraena flavicauda) in the Andaman Sea off Ko Lanta, Thailand | 2010-11-19 | scene 7
+c120 | real | Sunset over the Tumuli Park in Gyeongju Historic Site Wolseong District South Ko | Sunset over the Tumuli Park. Pond, forest and mountains. Contre-jour view from a hill, in Gyeongju Historic Site Wolseon | 2024-06-09 | scene 15
+c121 | real | Sunset over the North Sea in Ostend.jpg | Sunset view over the beach and the North Sea in Ostend, Belgium, with calm waves and warm golden colors illuminating the | 2026-04-08 | scene 15
+c122 | real | Marine debris and plastic waste on beach.jpg | Plastic trash on a beach collects together and is slowly removed | 10 August  | scene 3
+c123 | real | Manta ray at Palmyra Atoll (53004279275).jpg | A manta ray train swims above the coral reef at the remote Palmyra Atoll National Wildlife Refuge, April 7, 2023. USFWS  | Taken on 7 | scene 7
+c124 | real | Mastigias papua - MBA - DSC07070.JPG | Exhibit in the Monterey Bay Aquarium, Monterey County, California, USA. | 2012-04-20 | scene 11
+c125 | real | Cumulonimbus sunset panorama, Albury NSW Australia.jpg | Cumulonimbus sunset panorama, Albury NSW Australia. Two 24mm images stitched with Hugin. | 2016-12-24 | scene 15
+c126 | real | Clouds, cloudscape over Lombok Strait, Bali Sea, Gili Islands, West Nusa Tenggar | Calm equatorial tropical thunderstorm clouds over the Lombok Strait, Gili Islands, Sunda Islands, West Nusa Tenggara, In | 2010-10-20 | scene 15
+c127 | real | New life hatches at Torii Station (9887192).jpg | Green sea turtle hatchlings made their way to the ocean at Torii Beach, Okinawa, Japan, Aug. 13, 2026. The green sea tur | Taken on 1 | scene 3
+c128 | real | Plastic wastes 4.jpg | Plastic wastes from the beach in Accra | 2022-06-22 | scene 3
+c129 | real | Birgus latro 317033272.jpg | Coconut Crab (Birgus latro) in Guam | 2023-09-04 | scene 6
+c130 | real | Manta ray at Palmyra Atoll (52922542711).jpg | A diver with the U.S. Fish and Wildlife Service waives at a manta ray swimming above the coral reef at Palmyra Atoll Nat | Taken on 1 | scene 7
+c131 | real | School of Blackfin Barracudas (Sphyraena qenie) (6130016709).jpg | Barracuda Point, Pulau Sipadan, Sabah, MALAYSIA | 2010-02-01 | scene 7
+c132 | real | Mastigias papua - MBA - DSC07064.JPG | Exhibit in the Monterey Bay Aquarium, Monterey County, California, USA. | 2012-04-20 | scene 11
+c133 | real | Olkhon Island, Capes, cliffs at sunset, Lake Baikal, Russia.jpg | Panoramic view of the northwestern capes of the Olkhon Island coast: Damnuriy, Khara-Under, Khoboy, seen from the cliffs | 2015-09-08 | scene 15
+c134 | real | ISS008-E-17096 - View of the Midway Atoll.jpg | View of the Midway Atoll taken during ISS Expedition 8. | 2004-02-22 | scene 15
+c135 | real | Black sea, black fog, sun&ice, polar sea.jpg | At the time when the fog is lifting and the sun comes down to a completely calm sea and the scenery is eery and dead qui | 2015-07-30 | scene 15
+c136 | real | New life hatches at Torii Station (9887193).jpg | Green sea turtle hatchlings made their way to the ocean at Torii Beach, Okinawa, Japan, Aug. 13, 2026. The green sea tur | Taken on 1 | scene 3
+c137 | real | Plastic wastes 2.jpg | Plastic wastes from the beach in Accra | 2022-06-22 | scene 3
+c138 | real | Birgus latro 334793400.jpg | Coconut Crab (Birgus latro) in Taiwan | 2023-11-11 | scene 6
+c139 | real | School of Blackfin Barracudas (Sphyraena qenie) (6124108112).jpg | Mabul Seaventure, Pulau Mabul, Sabah, MALAYSIA | 2010-01-30 | scene 7
+c140 | real | Spotted-jellyfish-af.jpg | Spotted Jellyfish from Monterey Bay Aquarium. Photographed with a Nikon D300, f5.6, 1/50sec, 60mm (18-200mm VR), iso 100 | 2008-03-29 | scene 11
+v01 | VIDEO CLIP 10s, real | VIDEO CLIP: Plastic bottles pollution in the ocean.webm | PLASTIC BOTTLES rank in the TOP 10 WASTE ITEMS found on beaches! 🌊 ♻️ Surfrider Europe's Ocean Initiatives program has  | scene 3
+v02 | VIDEO CLIP 10s, real | VIDEO CLIP: Coconutcrab.ogv | Catching a coconut crab (Birgus latro) alive on Suwarrow Atoll in 2010. | scene 6
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sea cave and sunlit beach video | Golden sunlight shines through a sea cave onto a sandy beach as waves meet the shore. cave, beach, ocean, wave, sun, hor | scene 8
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Hanging Glasses in a Bar Video | Hanging glasses in a bar reflect light with soft blur and sparkling bokeh. glassware, wineglass, stemware, drinking-glas | scene 11
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Waves and sea cave from above Video | Aerial view of waves washing against a rocky coast and sea cave. coast, sea, ocean, sea cave, cave, waves, rocky, cliff, | scene 9
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sea turtle swimming underwater Video | A sea turtle swims above a rocky seabed in the clear waters of Curaçao. turtle, ocean, underwater, snorkeling, marine-li | scene 12
+v07 | VIDEO CLIP 6.8s, STOCK | VIDEO CLIP: Tropical waterfall in a lush forest video | A cascading waterfall flows over limestone rocks in a lush tropical forest. waterfall, cascade, rock, limestone, forest, | scene 14
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Tropical lagoon and overwater bungalow aerial video | Aerial drone view of overwater bungalows in a turquoise lagoon. tropical, island, lagoon, ocean, sea, overwater-bungalow | scene 15
+v09 | VIDEO CLIP 9s, STOCK | VIDEO CLIP: Jellyfish drifting in a blue aquarium video | Translucent jellyfish drift through blue water in a tranquil aquarium. jellyfish, underwater, ocean, blue, tentacles, sw | scene 1
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aquatic turtle swimming in a tank Video | An aquatic turtle swims slowly through a tank of still water. turtle, tortoise, reptile, sanctuary, animal, creature, na | scene 4
+v11 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Small crocodile in human hands Video | A small crocodile rests in human hands in a close-up shot. crocodile, crocodilian, reptile, animal, wildlife, scale, ski | scene 5
+v13 | VIDEO CLIP 8.16s, STOCK | VIDEO CLIP: Stormy ocean with lightning Video | Lightning flashes over rough ocean waves beneath dark storm clouds at night. storm, thunderstorm, ocean, sky, rain, wave | scene 10
+v12 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snorkeler swims beside a whale shark Video | A snorkeler swims beside a spotted whale shark in the deep blue waters of Saint Helena. whale shark, snorkeler, snorkeli | scene 7
+a01 | AI STILL | jellyfish-lake-glow | millions of golden jellyfish, glowing turquoise lake, sunlight rays, underwater | scene 1
+a02 | AI STILL | ancient-atoll-uplift | prehistoric coral atoll rising from the sea, dramatic tectonic movement, misty atmosphere | scene 2
+a03 | AI STILL | turtle-nest-plastic | a sea turtle nesting on a beach filled with plastic bottles, moonlight, silhouette | scene 3
+a04 | AI STILL | egg-smuggling-night | dark wooden boat, styrofoam boxes filled with white eggs, flashlight beam, night | scene 4
+a05 | AI STILL | tiny-seahorse-macro | microscopic seahorse on colorful coral, extreme close up, soft lighting | scene 5
+a06 | AI STILL | giant-crab-shadow | massive coconut crab with huge claws, dark jungle floor, moonlight shadows | scene 6
+a07 | AI STILL | manta-dance | giant manta rays circling in deep blue water, sunlight filtering through, majestic | scene 7
+a08 | AI STILL | blue-light-fissure | a narrow crack in the earth leading to a glowing blue underwater cavern, limestone walls | scene 8
+a09 | AI STILL | chimney-dive | silhouette of a diver descending a tight vertical rock chimney, dark water, blue light at bottom | scene 9
+a10 | AI STILL | barracuda-vortex | thousands of barracuda forming a spinning tornado, dark deep ocean, powerful current | scene 10
+a11 | AI STILL | upside-down-jellyfish | strange jellyfish resting on the lake floor with tentacles facing up, green algae background | scene 11
+a12 | AI STILL | bomb-explosion-underwater | massive underwater explosion, debris and bubbles, dark coral reef background | scene 12
+a13 | AI STILL | conrad-merchant-ship | 19th century steamship on a tropical river, thick jungle banks, morning mist | scene 13
+a14 | AI STILL | hidden-cave-abyss | a dark gaping hole in a limestone cliff, overgrown with vines, mysterious depth | scene 14
+a15 | AI STILL | derawan-abyss | deep dark ocean trench next to a bright coral reef, transition from light to dark | scene 15
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 47.8s)
+  0.40  Bayangkan sebuah danau yang terkurung di tengah pulau terpencil, tempat jutaan ubur-ubur hidup terkurung sejak dasar laut terangkat menjadi daratan.
+  8.53  Berbeda dengan kerabatnya, ubur-ubur di Pulau Kakaban, Kalimantan Timur ini telah berevolusi dengan sel penyengat yang sangat ringan dan tidak berbahaya bagi kulit manusia.
+  18.41  Keajaiban ini hanyalah satu kepingan dari misteri besar yang menyelimuti Kepulauan Derawan.
+  23.68  Di balik airnya yang jernih, tersimpan labirin gua yang belum terjamah dan perjuangan hidup mati satwa purba melawan keserakahan manusia.
+  31.69  Bagaimana mungkin sebuah tempat yang terlihat seperti surga bisa menyimpan ancaman yang begitu nyata?
+  37.29  Kita akan menelusuri sisi gelap dari pulau-pulau karang prasejarah ini, mulai dari tumpukan sampah yang menghimpit sarang penyu hingga ledakan bom yang menghancurkan kehidupan di dasar laut.
+SCENE 02 (length 58.5s)
+  0.40  Bagaimana pulau-pulau ini muncul?
+  3.04  Jauh sebelum ada manusia di sini, tempat ini hanyalah terumbu karang.
+  7.76  Bentuknya melingkar seperti cincin raksasa di tengah laut.
+  11.67  Orang menyebutnya atol.
+  14.00  Lalu bumi di bawahnya bergerak.
+  16.64  Pelan sekali, karang itu terdorong naik, sampai akhirnya muncul di atas permukaan air.
+  22.55  Jadi, kalau Anda berjalan di Pulau Kakaban atau Maratua, Anda sebenarnya sedang berjalan di atas karang yang dulu hidup di dasar laut.
+  30.65  Karena asalnya dari karang, tanah di sini tidak padat.
+  34.60  Batunya penuh lubang dan celah.
+  37.33  Air laut merembes masuk lewat celah itu, lalu keluar lagi, mengikuti pasang surut.
+  43.19  Pulau ini seperti bernapas.
+  45.81  Dan justru di lubang-lubang gelap itulah rahasianya disimpan.
+  49.78  Tapi sebelum turun ke sana, kita mulai dari pantainya dulu.
+  53.96  Dari luar, pantai itu terlihat seperti surga.
+SCENE 03 (chapter card: LEVEL I: SAMPAH DI SARANG PENYU) (length 52s)
+  0.40  Kita mulai di Level Satu, sebuah realitas pahit yang sering kali luput dari jepretan kamera wisatawan.
+  6.67  Kepulauan Derawan merupakan situs peneluran penyu hijau terbesar di Indonesia, namun habitat krusial ini kini sedang terkepung oleh polusi plastik yang masif.
+  15.56  Bayangkan seekor penyu raksasa yang harus bersusah payah merangkak di antara ribuan botol plastik dan sampah kiriman hanya untuk meletakkan telur-telurnya di pasir pantai.
+  24.28  Laporan lapangan menunjukkan bahwa limbah plastik ini tidak hanya merusak pemandangan, tetapi juga mengancam kesehatan penyu serta merusak ekosistem padang lamun yang menjadi sumber makanan utama mereka.
+  34.71  Meskipun pantai-pantai ini rutin dibersihkan, arus laut terus membawa limbah dari daratan utama dan aktivitas manusia di sekitarnya.
+  42.51  Ini adalah ancaman nyata yang menunjukkan betapa rapuhnya keseimbangan alam, di mana satwa purba harus berjuang melawan sisa-sisa gaya hidup modern kita.
+SCENE 04 (chapter card: LEVEL II: PENYELUNDUPAN RIBUAN TELUR) (length 51s)
+  0.40  Sayangnya, ancaman bagi penyu tidak berhenti pada sampah plastik.
+  5.06  Kita harus menghadapi sisi gelap lainnya: perburuan telur penyu yang masih marak.
+  10.17  Meski satwa ini sudah dilindungi, keserakahan manusia sering kali lebih kuat.
+  15.30  Banyak orang nekat mencuri telur-telur ini dari sarangnya untuk dijual ke pasar gelap.
+  20.34  Bayangkan, ribuan calon nyawa penyu bisa hilang hanya dalam satu malam demi keuntungan sesaat.
+  26.29  Jika dibiarkan, populasi penyu hijau dan penyu sisik di sini bisa punah sepenuhnya.
+  31.90  Untungnya, ada tim konservasi yang menjadi harapan terakhir.
+  36.31  Mereka rutin menyisir pantai setiap matahari terbenam untuk mengumpulkan telur-telur tersebut dan memindahkannya ke tempat yang aman.
+  43.38  Tanpa perlindungan ketat ini, mungkin kita tidak akan pernah lagi melihat penyu-penyu ini berenang bebas di perairan kita.
+SCENE 05 (chapter card: LEVEL III: MAKHLUK SEUKURAN KUKU) (length 52.2s)
+  0.40  Di Level Tiga, kita menemukan misteri dalam bentuk yang sangat kecil.
+  5.14  Satomi’s Pygmy Seahorse, atau kuda laut terkecil di dunia, ditemukan hidup di perairan Kepulauan Derawan.
+  12.63  Makhluk ini hanya memiliki panjang rata-rata tiga belas koma delapan milimeter, hampir tidak lebih besar dari kuku jari manusia.
+  19.92  Namanya diambil dari Satomi Onishi, seorang pemandu selam yang pertama kali mengumpulkan spesimennya.
+  26.19  Menemukan kuda laut ini di antara luasnya terumbu karang adalah tantangan yang nyaris mustahil bagi mata biasa.
+  32.43  Keberadaannya membuktikan bahwa Derawan menyimpan keajaiban mikroskopis yang sangat sensitif terhadap perubahan lingkungan.
+  39.18  Jika terumbu karang di sini rusak sedikit saja, makhluk sekecil ini akan menjadi yang pertama hilang, membawa pergi rahasia evolusi yang membuatnya terpilih sebagai salah satu spesies baru terbaik dunia pada tahun dua ribu sembilan.
+SCENE 06 (length 47.5s)
+  0.40  Beranjak ke daratan Pulau Kakaban dan Maratua, Level Empat membawa kita bertemu dengan Ketam Kelapa atau Birgus latro.
+  7.47  Ini adalah artropoda darat terbesar di dunia yang bisa tumbuh hingga ukuran yang sangat mengintimidasi.
+  13.58  Mereka adalah pemanjat pohon kelapa yang handal dan memiliki kekuatan capit yang mampu memecahkan tempurung kelapa yang keras.
+  20.46  Di Kepulauan Derawan, ketam ini adalah satwa yang sangat dilindungi karena populasinya yang terus menyusut akibat perburuan dan hilangnya habitat hutan kapur.
+  29.30  Melihat mereka merayap di kegelapan hutan pulau memberikan sensasi purba, seolah kita kembali ke masa di mana daratan dikuasai oleh makhluk-makhluk aneh.
+  37.79  Keberadaan mereka menjadi indikator kesehatan hutan di pulau-pulau atol ini, namun mereka tetap rentan terhadap gangguan manusia yang semakin masuk ke pedalaman pulau.
+SCENE 07 (length 53.1s)
+  0.40  Di Level Lima, kita kembali ke laut untuk menghadapi raksasa yang sebenarnya.
+  5.48  Di sekitar Pulau Sangalaki, Pari Manta Karang atau Mobula alfredi sering terlihat menari dalam kelompok besar.
+  12.33  Makhluk anggun dengan bentang sayap beberapa meter ini menjadikan perairan Derawan sebagai tempat mencari makan dan pembersihan diri.
+  19.36  Selain manta, paus dan lumba-lumba juga sering melintas di jalur migrasi sekitar Pulau Maratua.
+  25.79  Bahkan, hiu paus mulai sering terlihat di Pulau Miang, menjadikannya daya tarik baru.
+  31.84  Namun, kehadiran raksasa laut ini membawa risiko tersendiri bagi manusia.
+  37.12  Arus di sekitar tempat mereka berkumpul sering kali tidak terduga dan sangat kuat.
+  42.18  Menyelam bersama mereka membutuhkan ketenangan luar biasa, karena di balik keanggunannya, kekuatan samudra di sekitar pulau-pulau ini bisa menyeret siapa pun ke kedalaman dalam sekejap.
+SCENE 08 (chapter card: LEVEL VI: LABIRIN ASIN DI DALAM TANAH) (length 50s)
+  0.40  Level Enam membawa kita masuk ke bawah tanah Pulau Maratua yang menyimpan ratusan gua misterius.
+  6.06  Karena pulau ini terbentuk dari karang yang terangkat, air laut merembes masuk melalui celah-celah bebatuan, menciptakan saluran intrusi air asin di bawah daratan.
+  15.47  Hingga saat ini, baru sekitar tiga belas gua yang berhasil diidentifikasi, seperti Gua Kehe Kabok dan Gua Sukur.
+  23.22  Di dalamnya, Anda akan menemukan kolam air biru yang sangat jernih namun terasa asin, terhubung langsung dengan samudra melalui terowongan bawah tanah yang gelap.
+  32.34  Suasananya sangat sunyi dan mencekam, hanya ada suara tetesan air yang bergema di dinding batu kapur.
+  38.75  Masuk ke dalam gua-gua ini berarti memasuki labirin yang belum sepenuhnya dipetakan, di mana risiko tersesat atau terjebak dalam lorong sempit yang terisi air pasang selalu mengintai para penjelajah.
+SCENE 09 (chapter card: LEVEL VII: CEROBONG CAHAYA BIRU) (length 58s)
+  0.40  Level Tujuh.
+  2.41  Kita pindah ke Pulau Kakaban, ke sebuah gua bernama Blue Light Cave, Gua Cahaya Biru.
+  8.32  Pintu masuknya hanya retakan sempit, dekat sekali dengan permukaan laut.
+  13.09  Dari situ, penyelam harus turun lewat cerobong batu yang gelap.
+  17.66  Sempit, sampai tabung udara bisa bergesekan dengan dinding.
+  22.07  Turun terus, dan tiba-tiba dinding itu hilang.
+  25.64  Penyelam melayang di dalam ruangan raksasa yang gelap gulita.
+  29.44  Lalu di ujung sana, terlihat cahaya biru.
+  33.18  Itu cahaya matahari yang menembus laut, masuk lewat celah di dinding karang.
+  38.08  Indah sekali.
+  39.97  Tapi celah itu adalah jalan keluarnya, dan letaknya lebih dari empat puluh meter di bawah permukaan.
+  45.93  Di kedalaman seperti itu, udara di tabung habis jauh lebih cepat.
+  50.68  Kalau panik di tengah jalan, tidak ada permukaan di atas kepala.
+  55.08  Yang ada hanya batu.
+SCENE 10 (length 48.4s)
+  0.40  Level Delapan.
+  2.41  Kita keluar dari gua, dan sekarang musuhnya adalah air itu sendiri.
+  7.06  Di Kakaban ada dinding karang curam yang disebut Barracuda Point.
+  11.44  Arus di sini bisa berubah tiba-tiba.
+  14.51  Sebentar mendorong ke atas, sebentar menarik ke bawah, lalu berbalik arah.
+  19.59  Penyelam harus berpegangan pada tali yang dipasang di karang, supaya tidak terseret.
+  24.67  Lalu kenapa masih ada yang mau ke sini?
+  27.51  Karena arus ini membawa makanan.
+  30.35  Ikan kecil datang, dan di belakangnya datang para pemburu.
+  34.59  Ratusan barakuda berputar seperti tembok perak.
+  38.14  Hiu lewat di air yang biru gelap.
+  40.90  Manusia di sini cuma tamu yang bergelantungan pada seutas tali, sambil berharap arusnya tidak berubah pikiran.
+SCENE 11 (chapter card: LEVEL IX: DANAU YANG MENANTANG LOGIKA) (length 60.8s)
+  0.40  Level Sembilan.
+  2.45  Setelah arus yang liar, kita masuk ke tempat yang sangat tenang, danau di tengah Pulau Kakaban.
+  8.32  Airnya hangat dan agak payau.
+  11.00  Dan di dalamnya, ubur-ubur ada di mana-mana.
+  14.99  Nenek moyang mereka datang dari laut, lalu terkurung saat pulau ini naik.
+  19.77  Di laut, sengatan adalah senjata.
+  23.17  Di danau ini, hidupnya lain.
+  26.30  Banyak dari mereka mendapat makanan dari ganggang kecil yang tinggal di dalam tubuhnya.
+  31.18  Mereka cukup berjemur.
+  33.62  Ada yang berbaring terbalik di dasar danau, tentakelnya menghadap matahari.
+  38.55  Sengatan mereka sekarang begitu lemah, sampai kulit manusia hampir tidak merasakannya.
+  43.98  Jadi, apa yang menakutkan?
+  46.87  Kita.
+  48.62  Krim tabir surya di kulit, atau satu kibasan sepatu katak, bisa melukai makhluk selembut ini.
+  54.91  Di danau ini, yang berbahaya bukan ubur-uburnya, tapi tamunya.
+SCENE 12 (chapter card: LEVEL X: TEROR BOM DI BALIK TERUMBU) (length 52.1s)
+  0.40  Akhirnya, di Level Sepuluh, kita sampai pada ancaman paling mengerikan yang menghancurkan segalanya: bom ikan dan racun potasium.
+  8.75  Meskipun patroli telah ditingkatkan, praktik destruktif ini masih terjadi di sudut-sudut tersembunyi Kepulauan Derawan.
+  15.90  Pada Mei dua ribu dua puluh empat, tim patroli menemukan pemandangan yang memilukan: beberapa ekor penyu hijau ditemukan mati akibat ledakan bom ikan di perairan Pulau Panjang.
+  25.74  Ledakan ini tidak hanya membunuh ikan secara instan, tetapi juga menghancurkan struktur terumbu karang yang butuh waktu ratusan tahun untuk tumbuh.
+  33.75  Penggunaan potasium untuk menangkap ikan hidup juga meracuni seluruh ekosistem di sekitarnya.
+  39.45  Ini adalah teror nyata yang dilakukan oleh manusia terhadap alam, sebuah perang tersembunyi di bawah air yang meninggalkan jejak kematian dan kehancuran di tempat yang seharusnya menjadi perlindungan terakhir bagi biodiversitas dunia.
+SCENE 13 (length 53.8s)
+  0.40  Di balik ancaman yang menghancurkan tadi, perairan ini menyimpan kekayaan yang luar biasa.
+  6.16  Wilayah Berau adalah bagian dari Segitiga Terumbu Karang, pusat keanekaragaman hayati laut terkaya di dunia.
+  13.29  Bayangkan banyak sekali spesies ikan dan jenis karang hidup berdampingan, membentuk kota bawah air yang sangat rumit.
+  20.27  Kekayaan ini menempatkan Berau di posisi kedua setelah Raja Ampat sebagai kawasan dengan keanekaragaman hayati terumbu karang tertinggi di Indonesia, dan ketiga di dunia.
+  29.79  Setiap jengkal terumbu karang di sini adalah rumah bagi makhluk yang saling bergantung.
+  34.91  Keindahan ini bukan sekadar pemandangan, melainkan jantung dari ekosistem yang menopang kehidupan laut di seluruh kawasan.
+  41.99  Jika kita membiarkan kehancuran terus berlanjut, kita akan kehilangan warisan alam yang butuh waktu sangat lama untuk terbentuk.
+  49.36  Kita harus bertindak sebelum semuanya tinggal kenangan.
+SCENE 14 (length 54.2s)
+  0.40  Kita tidak bisa membiarkan kehancuran ini terus berlanjut.
+  4.36  Sekarang, sebuah tim khusus telah dibentuk untuk menjaga perairan Berau.
+  9.28  Ini adalah kerja sama antara pengawas perikanan, polisi air, dan angkatan laut.
+  15.35  Mereka bekerja bahu-membahu seperti satu kesatuan.
+  19.09  Mereka rutin berpatroli menyisir lautan untuk memburu pelaku bom ikan dan peracun terumbu karang.
+  24.63  Dengan bantuan teknologi modern, mereka melacak aktivitas mencurigakan di tengah laut.
+  30.35  Setiap kali mereka menangkap pelaku, itu adalah kemenangan kecil bagi alam.
+  35.28  Mereka menyita peralatan berbahaya dan memastikan hukum ditegakkan.
+  39.73  Usaha ini bukan sekadar menjaga ikan, tapi memastikan surga bawah laut ini tetap ada.
+  45.66  Kita berpacu dengan waktu untuk menghentikan keserakahan yang merusak, agar warisan alam ini tidak hilang selamanya bagi generasi mendatang.
+SCENE 15 (length 41.8s)
+  0.40  Kepulauan Derawan adalah bukti bahwa surga dan ancaman bisa hidup berdampingan dalam satu garis pantai yang indah.
+  6.98  Di sini, ubur-ubur menari tanpa sengat, sementara di bawah sana, bom ikan masih mengintai nyawa satwa purba.
+  14.82  Kita mungkin merasa telah mengenal tempat ini, namun ratusan gua gelap di Maratua mengingatkan bahwa masih banyak rahasia yang terkunci rapat di bawah tanah Kalimantan.
+  23.85  Alam telah menjaga tempat ini selama puluhan ribu tahun, dan sekarang giliran kita untuk memastikan keajaiban ini tetap ada.
+  31.03  Jangan biarkan suara ledakan bom menjadi akhir dari cerita panjang kepulauan ini.
+  36.18  Teruslah mencari tahu dan menjaga apa yang tersisa dari keajaiban dunia kita.
