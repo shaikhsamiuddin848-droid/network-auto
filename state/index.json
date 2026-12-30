@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:49:12.719Z",
+ "updated": "2026-12-30T16:52:49.567Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3603,7 +3603,7 @@
    "slug": "bumi-aneh--raja-ampat",
    "channel": "bumi-aneh",
    "topic": "Raja Ampat",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-29",
    "youtube": null,
    "uploadedAt": null,
@@ -3617,20 +3617,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-30T16:18:52.964Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Raja Ampat: Surga yang Terluka",
-   "updated": "2026-12-30T16:18:52.964Z",
+   "updated": "2026-12-30T16:47:35.164Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--raja-ampat/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--raja-ampat/bumi-aneh--raja-ampat.mp4"
   },
   {
    "slug": "planeta-extrano--cano-cristales-the-river-of-five-colours",

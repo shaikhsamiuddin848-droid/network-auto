@@ -102,24 +102,43 @@
    "seconds": 2935
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
-   "at": "2026-12-30T16:18:52.964Z"
+   "at": "2026-12-30T16:22:28.430Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "at": "2026-12-30T15:01:42.306Z"
+   "at": "2026-12-30T16:47:20.845Z",
+   "started": "2026-12-30T16:22:28.457Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/52791421057"
+   },
+   "seconds": 1491
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "at": "2026-12-30T15:01:42.310Z"
+   "at": "2026-12-30T16:47:20.845Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/bumi-aneh--raja-ampat.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "at": "2026-12-30T15:01:42.313Z"
+   "at": "2026-12-30T16:47:35.164Z",
+   "started": "2026-12-30T16:47:20.845Z",
+   "result": {
+    "descriptionChars": 2314,
+    "chapters": 6,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 13
   }
  },
  "log": [
@@ -227,7 +246,17 @@
    "at": "2026-12-30T15:01:42.295Z",
    "stage": "plan",
    "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T16:22:28.430Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-30T16:47:20.845Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-30T16:18:52.964Z"
+ "updated": "2026-12-30T16:47:35.164Z"
 }

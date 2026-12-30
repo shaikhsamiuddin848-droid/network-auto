@@ -875,9 +875,10 @@
    "slug": "bumi-aneh--raja-ampat",
    "channel": "bumi-aneh",
    "topic": "Raja Ampat",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-29",
-   "started": "2026-12-29T15:45:45.304Z"
+   "started": "2026-12-29T15:45:45.304Z",
+   "doneAt": "2026-12-30"
   },
   {
    "slug": "planeta-extrano--cano-cristales-the-river-of-five-colours",
