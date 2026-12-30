@@ -1103,5 +1103,15 @@
   "url": "",
   "at": "2026-12-30T03:05:44.061Z",
   "from": "network-hq"
+ },
+ {
+  "id": "6a45042e-8e41-47ea-bc7a-337f5f78911c",
+  "type": "approve",
+  "slug": "crooked-borders--why-point-roberts-is-american-but-you-drive-thro",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-30T09:30:43.747Z",
+  "from": "network-hq"
  }
 ]
