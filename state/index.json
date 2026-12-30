@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:50:01.494Z",
+ "updated": "2026-12-30T13:54:56.101Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3596,7 +3596,7 @@
    "error": null,
    "title": "The U.S. Town You Must Drive Through Canada To Reach",
    "updated": "2026-12-30T12:48:39.465Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--why-point-roberts-is-american-but-you-drive-thro/draft-preview.mp4",
    "final": null
   },
   {
@@ -3655,13 +3655,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T13:41:39.788Z",
+   "since": "2026-12-30T13:54:51.146Z",
    "stage": "voice",
    "stageStatus": "failed",
    "who": "auto",
-   "error": "node scripts/explainer.mjs voice planeta-extrano/planeta-extrano--cano-cristales-the-river-of-five-colours failed: ✗ edge-tts gave no audio for scene 11 (the free service sometimes refuses; the finished parts are kept, run it again, or a different voice in profile.json).\n",
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "El río de los cinco colores que brota de la piedra",
-   "updated": "2026-12-30T13:41:39.788Z",
+   "updated": "2026-12-30T13:54:51.146Z",
    "preview": null,
    "final": null
   },
