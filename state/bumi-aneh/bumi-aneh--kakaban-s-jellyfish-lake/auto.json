@@ -17,7 +17,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-30T09:42:16.727Z",
-   "at": "2026-12-30T10:01:28.339Z",
+   "at": "2026-12-30T16:09:45.034Z",
    "result": {
     "byClaude": true
    },
@@ -25,15 +25,15 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-30T15:53:59.470Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1949 words",
-   "request": "Tell it as a story in everyday spoken Indonesian, at most three numbers per scene, explain clearly why the jellyfish lost their sting and how the lake was cut off from the sea, with the fear ladder from level 1 to 10.",
+   "status": "done",
+   "at": "2026-12-30T16:09:56.355Z",
+   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1654 words",
+   "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "rejected",
-   "at": "2026-12-30T15:53:59.431Z",
+   "status": "waiting",
+   "at": "2026-12-30T16:09:45.037Z",
    "note": "Tell it as a story in everyday spoken Indonesian, at most three numbers per scene, explain clearly why the jellyfish lost their sting and how the lake was cut off from the sea, with the fear ladder from level 1 to 10."
   },
   "voice": {
@@ -84,7 +84,62 @@
    "at": "2026-12-30T15:53:59.431Z",
    "stage": "approve_script",
    "note": "Tell it as a story in everyday spoken Indonesian, at most three numbers per scene, explain clearly why the jellyfish lost their sting and how the lake was cut off from the sea, with the fear ladder from level 1 to 10."
+  },
+  {
+   "at": "2026-12-30T16:01:56.907Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-30T16:01:56.909Z",
+   "stage": "factcheck",
+   "note": "Claude: 1685 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-30T16:04:34.783Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-30T16:04:34.785Z",
+   "stage": "factcheck",
+   "note": "Claude: 1687 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-30T16:07:17.590Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-30T16:07:17.592Z",
+   "stage": "factcheck",
+   "note": "Claude: 1667 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-30T16:08:28.278Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-30T16:08:28.279Z",
+   "stage": "factcheck",
+   "note": "Claude: 1665 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-30T16:09:45.034Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-30T16:09:45.035Z",
+   "stage": "factcheck",
+   "note": "Claude: 1654 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-30T16:09:56.355Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1654 words"
   }
  ],
- "updated": "2026-12-30T15:53:59.470Z"
+ "updated": "2026-12-30T16:09:56.355Z"
 }
