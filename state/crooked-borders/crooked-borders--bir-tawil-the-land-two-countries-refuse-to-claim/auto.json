@@ -61,10 +61,11 @@
    "seconds": 2081
   },
   "renders": {
-   "status": "failed",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
-   "started": "2026-12-30T22:04:03.791Z",
-   "at": "2026-12-30T22:04:04.999Z"
+   "status": "running",
+   "error": null,
+   "started": "2026-12-30T22:08:21.950Z",
+   "at": "2026-12-30T22:08:21.951Z",
+   "note": "run on the PC (no Kaggle login in the cloud)"
   },
   "plan": {
    "status": "todo"
@@ -130,7 +131,12 @@
    "at": "2026-12-30T21:23:13.281Z",
    "stage": "voice",
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
+  },
+  {
+   "at": "2026-12-30T22:08:21.858Z",
+   "stage": "renders",
+   "note": "run on the PC (no Kaggle login in the cloud)"
   }
  ],
- "updated": "2026-12-30T22:04:04.999Z"
+ "updated": "2026-12-30T22:08:21.951Z"
 }

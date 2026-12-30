@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:04:27.818Z",
+ "updated": "2026-12-30T22:17:47.096Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3812,7 +3812,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3820,13 +3820,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T22:04:04.999Z",
+   "since": "2026-12-30T22:08:21.951Z",
    "stage": "renders",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "error": null,
    "title": "Bir Tawil: the land two countries refuse to claim",
-   "updated": "2026-12-30T22:04:04.999Z",
+   "updated": "2026-12-30T22:08:21.951Z",
    "preview": null,
    "final": null
   },
@@ -4006,8 +4006,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4018,13 +4018,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T19:03:48.819Z",
-   "stage": "factcheck",
+   "since": "2026-12-30T22:16:30.129Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-30T19:03:48.819Z",
+   "title": "Desa Bali di Mana Jenazah Dibiarkan Terbuka",
+   "updated": "2026-12-30T22:17:39.551Z",
    "preview": null,
    "final": null
   },
