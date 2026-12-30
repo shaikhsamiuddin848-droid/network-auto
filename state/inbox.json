@@ -1398,5 +1398,15 @@
   "url": "",
   "at": "2026-12-30T22:53:14.427Z",
   "from": "network-hq"
+ },
+ {
+  "id": "f59b7beb-d823-437d-a045-5cacd018efb3",
+  "type": "reject",
+  "slug": "bumi-aneh--trunyan-the-village-where-the-dead-lie-in-the-op",
+  "gate": "approve_script",
+  "note": "Everyday spoken Indonesian like a storyteller talking to a friend, short sentences. Fear ladder Level 1 to 10 in order, one new concrete story per level, scariest last, no idea repeated. Max three numbers per scene. Explain clearly why the custom exists. Respectful to the living community.",
+  "url": "",
+  "at": "2026-12-30T22:53:21.334Z",
+  "from": "network-hq"
  }
 ]
