@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:58:40.137Z",
+ "updated": "2026-12-30T17:02:46.042Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3874,8 +3874,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "rejected",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3886,13 +3886,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T16:22:11.568Z",
-   "stage": "factcheck",
+   "since": "2026-12-30T16:57:54.660Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": "Misteri Danau Kakaban: Penjara Evolusi di Kalimantan",
-   "updated": "2026-12-30T16:22:11.569Z",
+   "title": "Danau Kakaban: Terperangkap Bersama Ribuan Ubur-Ubur",
+   "updated": "2026-12-30T17:02:38.626Z",
    "preview": null,
    "final": null
   },
@@ -3942,7 +3942,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "running",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3952,13 +3952,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T16:41:46.029Z",
+   "since": "2026-12-30T16:43:12.895Z",
    "stage": "voice",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "Rahasia Gelap di Balik Indahnya Kepulauan Derawan",
-   "updated": "2026-12-30T16:41:46.029Z",
+   "updated": "2026-12-30T16:43:12.895Z",
    "preview": null,
    "final": null
   },

@@ -17,7 +17,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-30T09:42:16.727Z",
-   "at": "2026-12-30T16:09:45.034Z",
+   "at": "2026-12-30T16:57:54.657Z",
    "result": {
     "byClaude": true
    },
@@ -25,15 +25,15 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-30T16:22:11.568Z",
-   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1654 words",
-   "request": "Scene 1: open with a swimmer slipping into a lake full of jellyfish, and leave the question open why nobody is stung. Scenes 2 and 3 tell the same thing (how the lake was cut off): tell it once. The lost sting is explained once only, in its own level. Every scene tells something new, as a story in everyday spoken Indonesian, with the fear ladder from level 1 to 10.",
+   "status": "done",
+   "at": "2026-12-30T17:02:38.626Z",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1613 words",
+   "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "rejected",
-   "at": "2026-12-30T16:22:11.533Z",
+   "status": "waiting",
+   "at": "2026-12-30T16:57:54.660Z",
    "note": "Scene 1: open with a swimmer slipping into a lake full of jellyfish, and leave the question open why nobody is stung. Scenes 2 and 3 tell the same thing (how the lake was cut off): tell it once. The lost sting is explained once only, in its own level. Every scene tells something new, as a story in everyday spoken Indonesian, with the fear ladder from level 1 to 10."
   },
   "voice": {
@@ -144,7 +144,42 @@
    "at": "2026-12-30T16:22:11.533Z",
    "stage": "approve_script",
    "note": "Scene 1: open with a swimmer slipping into a lake full of jellyfish, and leave the question open why nobody is stung. Scenes 2 and 3 tell the same thing (how the lake was cut off): tell it once. The lost sting is explained once only, in its own level. Every scene tells something new, as a story in everyday spoken Indonesian, with the fear ladder from level 1 to 10."
+  },
+  {
+   "at": "2026-12-30T16:52:58.318Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-30T16:52:58.320Z",
+   "stage": "factcheck",
+   "note": "Claude: 1636 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-30T16:53:21.015Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-30T16:53:21.016Z",
+   "stage": "factcheck",
+   "note": "Claude: 1637 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-30T16:57:54.657Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-30T16:57:54.659Z",
+   "stage": "factcheck",
+   "note": "Claude: 1613 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-30T17:02:38.626Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1613 words"
   }
  ],
- "updated": "2026-12-30T16:22:11.569Z"
+ "updated": "2026-12-30T17:02:38.626Z"
 }
