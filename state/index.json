@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:46:23.781Z",
+ "updated": "2026-12-30T10:46:39.811Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3622,13 +3622,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T10:27:54.903Z",
+   "since": "2026-12-30T10:46:33.845Z",
    "stage": "voice",
    "stageStatus": "failed",
    "who": "auto",
-   "error": "node scripts/explainer.mjs voice bumi-aneh/bumi-aneh--raja-ampat failed: ",
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "Raja Ampat: Surga yang Terluka",
-   "updated": "2026-12-30T10:27:54.903Z",
+   "updated": "2026-12-30T10:46:33.845Z",
    "preview": null,
    "final": null
   },
