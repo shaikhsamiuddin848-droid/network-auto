@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:03:50.191Z",
+ "updated": "2026-12-30T17:03:56.875Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3942,7 +3942,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "running",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3952,13 +3952,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T16:43:12.895Z",
-   "stage": "voice",
-   "stageStatus": "running",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
    "error": null,
    "title": "Rahasia Gelap di Balik Indahnya Kepulauan Derawan",
-   "updated": "2026-12-30T16:43:12.895Z",
+   "updated": "2026-12-30T17:03:00.020Z",
    "preview": null,
    "final": null
   },
