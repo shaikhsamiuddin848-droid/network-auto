@@ -1,0 +1,34 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Roraima",
+  "url": "https://en.wikipedia.org/wiki/Roraima",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "es",
+  "title": "Roraima",
+  "url": "https://es.wikipedia.org/wiki/Roraima",
+  "file": "wiki-es-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Mount Roraima",
+  "url": "https://en.wikipedia.org/wiki/Mount_Roraima",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Roraima Airways",
+  "url": "https://en.wikipedia.org/wiki/Roraima_Airways",
+  "file": "wiki-en-4.txt"
+ }
+]
