@@ -26,7 +26,9 @@ export default async function photos(slug) {
   if (engineFor(chOf(slug)).realMin === 0) { log("fiction channel: no real photos"); return { photos: 0 }; }
   const foot = path.join(dir, "footage"); mkdirSync(foot, { recursive: true });
   const outline = readJson(path.join(dir, "research/outline.json"), { scenes: [] });
-  const names = namesOf(t.topic), Q = [...names, ...(t.photoQueries || [])].map((q) => [q, 0]);
+  // the topic itself ("Uyuni's train cemetery" → Uyuni train cemetery) finds the exact subject; the name alone found mostly the salt flat
+  const names = namesOf(t.topic), whole = String(t.topic).replace(/['’]s\b/g, "").replace(/[:,(].*$/, "").trim(), first = [...new Set([...(whole.split(/\s+/).length > 1 ? [whole] : []), ...names])];
+  const Q = [...first, ...(t.photoQueries || [])].map((q) => [q, 0]);
   for (const s of outline.scenes) for (const q of s.photoQueries || []) Q.push([q, s.n]);
   if (!Q.length) Q.push([t.topic, 0]);
   const exclude = t.photoExclude?.length ? new RegExp(t.photoExclude.join("|"), "i") : null;
@@ -34,7 +36,7 @@ export default async function photos(slug) {
   const seen = new Map();
   for (const [query, scene] of Q) {
     let j = {};
-    try { j = JSON.parse(curl(`https://api.wikimedia.org/core/v1/commons/search/page?q=${encodeURIComponent(query)}&limit=${names.includes(query) ? 100 : 30}`)); } catch (e) { log("· search failed:", query); continue; }
+    try { j = JSON.parse(curl(`https://api.wikimedia.org/core/v1/commons/search/page?q=${encodeURIComponent(query)}&limit=${first.includes(query) ? 100 : 30}`)); } catch (e) { log("· search failed:", query); continue; }
     let k = 0;
     for (const p of j.pages || []) if (/^File:.*\.(jpe?g|png|tiff?)$/i.test(p.title) && !SKIP.test(p.title) && !seen.has(p.title) && (!names.includes(query) || p.title.toLowerCase().includes(query.toLowerCase()))) seen.set(p.title, { query, scene, rank: k++ });
     log(`· "${query}" → ${k} new`);
@@ -42,7 +44,7 @@ export default async function photos(slug) {
   }
   // 2. order: best hits of every query first (round-robin by rank) so every scene gets pictures before the cap
   // photos of the place or person in the topic count eight times: with 50 searches the cap was full of water pipes and shopping streets, and only 8 of 46 Baarle photos came in
-  const turn = (m) => (names.includes(m.query) ? Math.floor(m.rank / 8) : m.rank);
+  const turn = (m) => (first.includes(m.query) ? Math.floor(m.rank / 8) : m.rank);
   const list = [...seen].sort((a, b) => turn(a[1]) - turn(b[1]) || a[1].scene - b[1].scene);
   const credits = readJson(path.join(foot, "credits.json"), []), index = readJson(path.join(foot, "index.json"), []);
   const have = new Set(index.map((x) => x.title));
