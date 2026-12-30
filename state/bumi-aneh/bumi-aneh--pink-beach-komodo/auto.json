@@ -25,16 +25,16 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-30T16:48:43.533Z",
+   "status": "done",
+   "at": "2026-12-30T02:34:23.848Z",
    "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 1911 words",
-   "request": "Tell the story of the Pink Beach itself: where it is, why the sand is pink (tiny red organisms called foraminifera), the sea and its currents, the people and what threatens the beach. No lists of numbers, hotels or tourist places. Never talk about lists, coordinates or missing records. Everyday spoken Indonesian, with the fear ladder from level 1 to 10.",
+   "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "rejected",
-   "at": "2026-12-30T15:58:21.167Z",
-   "note": "Tell the story of the Pink Beach itself: where it is, why the sand is pink (tiny red organisms called foraminifera), the sea and its currents, the people and what threatens the beach. No lists of numbers, hotels or tourist places. Never talk about lists, coordinates or missing records. Everyday spoken Indonesian, with the fear ladder from level 1 to 10.",
+   "status": "done",
+   "at": "2026-12-30T14:51:35.109Z",
+   "note": "approved online: automatic approval",
    "error": null
   },
   "voice": {
@@ -61,13 +61,23 @@
    "seconds": 1337
   },
   "renders": {
-   "status": "failed",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
-   "started": "2026-12-30T15:57:19.875Z",
-   "at": "2026-12-30T15:57:21.107Z"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T15:58:38.521Z",
+   "at": "2026-12-30T17:14:42.143Z",
+   "note": "run on the PC (no Kaggle login in the cloud)",
+   "result": {
+    "ai": 14,
+    "real": 154,
+    "sheets": 9,
+    "skipped": null,
+    "clips": 14
+   },
+   "seconds": 4564
   },
   "plan": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-30T17:14:42.145Z"
   },
   "draft": {
    "status": "todo"
@@ -132,10 +142,10 @@
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
   },
   {
-   "at": "2026-12-30T15:58:21.167Z",
-   "stage": "approve_script",
-   "note": "Tell the story of the Pink Beach itself: where it is, why the sand is pink (tiny red organisms called foraminifera), the sea and its currents, the people and what threatens the beach. No lists of numbers, hotels or tourist places. Never talk about lists, coordinates or missing records. Everyday spoken Indonesian, with the fear ladder from level 1 to 10."
+   "at": "2026-12-30T15:58:38.430Z",
+   "stage": "renders",
+   "note": "run on the PC (no Kaggle login in the cloud)"
   }
  ],
- "updated": "2026-12-30T16:48:43.533Z"
+ "updated": "2026-12-30T17:14:42.145Z"
 }
