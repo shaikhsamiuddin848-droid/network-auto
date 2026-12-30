@@ -3,32 +3,36 @@
   "id": "S1",
   "kind": "wikipedia",
   "lang": "en",
-  "title": "Roraima",
-  "url": "https://en.wikipedia.org/wiki/Roraima",
-  "file": "wiki-en-1.txt"
- },
- {
-  "id": "S2",
-  "kind": "wikipedia",
-  "lang": "es",
-  "title": "Roraima",
-  "url": "https://es.wikipedia.org/wiki/Roraima",
-  "file": "wiki-es-2.txt"
- },
- {
-  "id": "S3",
-  "kind": "wikipedia",
-  "lang": "en",
   "title": "Mount Roraima",
   "url": "https://en.wikipedia.org/wiki/Mount_Roraima",
   "file": "wiki-en-3.txt"
  },
  {
-  "id": "S4",
+  "id": "S2",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Roraima Airways",
-  "url": "https://en.wikipedia.org/wiki/Roraima_Airways",
-  "file": "wiki-en-4.txt"
+  "title": "Tepui",
+  "url": "https://en.wikipedia.org/wiki/Tepui",
+  "file": "more-5.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Pacaraima Mountains",
+  "url": "https://en.wikipedia.org/wiki/Pacaraima_Mountains",
+  "file": "more-8.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "explorationjunkie.com/mount-roraima-venezuela/",
+  "url": "https://explorationjunkie.com/mount-roraima-venezuela/",
+  "file": "more-17.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "oucc.org.uk/expeditions/expedition2005/roraima_2005/pips_article.htm",
+  "url": "http://www.oucc.org.uk/expeditions/expedition2005/roraima_2005/pips_article.htm",
+  "file": "more-20.md"
  }
 ]
