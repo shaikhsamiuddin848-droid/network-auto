@@ -1388,5 +1388,15 @@
   "topic": "Angel Falls",
   "at": "2026-12-30T22:45:43.888Z",
   "from": "network-hq"
+ },
+ {
+  "id": "eac4f054-8498-4bcc-a51e-1e6c270d2be1",
+  "type": "reject",
+  "slug": "bumi-aneh--tana-toraja-s-cliff-graves",
+  "gate": "approve_script",
+  "note": "Everyday spoken Indonesian like a storyteller talking to a friend, short sentences. Fear ladder Level 1 to 10 in order, one new concrete story per level, scariest last, no idea repeated. Max three numbers per scene. Explain clearly why the custom exists. Respectful to the living community.",
+  "url": "",
+  "at": "2026-12-30T22:53:14.427Z",
+  "from": "network-hq"
  }
 ]
