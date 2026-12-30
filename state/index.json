@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:22:12.379Z",
+ "updated": "2026-12-30T10:42:44.808Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3581,21 +3581,21 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
-    "plan": "todo",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T10:08:54.528Z",
-   "stage": "renders",
-   "stageStatus": "running",
-   "who": "auto",
+   "since": "2026-12-30T10:19:19.060Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
    "error": null,
    "title": "The U.S. Town You Must Drive Through Canada To Reach",
-   "updated": "2026-12-30T10:08:54.528Z",
+   "updated": "2026-12-30T10:19:19.060Z",
    "preview": null,
    "final": null
   },
@@ -3622,13 +3622,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T10:16:31.298Z",
+   "since": "2026-12-30T10:27:54.903Z",
    "stage": "voice",
    "stageStatus": "failed",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": "node scripts/explainer.mjs voice bumi-aneh/bumi-aneh--raja-ampat failed: ",
    "title": "Raja Ampat: Surga yang Terluka",
-   "updated": "2026-12-30T10:16:31.298Z",
+   "updated": "2026-12-30T10:27:54.903Z",
    "preview": null,
    "final": null
   },
@@ -3676,8 +3676,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3688,14 +3688,14 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T10:13:18.253Z",
-   "stage": "factcheck",
+   "since": "2026-12-30T10:28:22.012Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
    "title": "Pulau Komodo: Saat Naga Dianggap Saudara Kembar",
-   "updated": "2026-12-30T10:13:18.253Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--komodo-island/draft-preview.mp4",
+   "updated": "2026-12-30T10:28:31.072Z",
+   "preview": null,
    "final": null
   },
   {

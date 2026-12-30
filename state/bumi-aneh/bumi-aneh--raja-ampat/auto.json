@@ -39,9 +39,10 @@
   },
   "voice": {
    "status": "failed",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
-   "started": "2026-12-30T10:16:29.452Z",
-   "at": "2026-12-30T10:16:31.298Z"
+   "error": "node scripts/explainer.mjs voice bumi-aneh/bumi-aneh--raja-ampat failed: ",
+   "started": "2026-12-30T10:27:08.899Z",
+   "at": "2026-12-30T10:27:54.903Z",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)"
   },
   "photos": {
    "status": "todo"
@@ -118,7 +119,12 @@
    "at": "2026-12-30T10:16:29.417Z",
    "stage": "approve_script",
    "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-30T10:27:08.852Z",
+   "stage": "voice",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)"
   }
  ],
- "updated": "2026-12-30T10:16:31.298Z"
+ "updated": "2026-12-30T10:27:54.903Z"
 }
