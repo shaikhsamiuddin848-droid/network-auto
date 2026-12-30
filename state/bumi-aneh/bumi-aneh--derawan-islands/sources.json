@@ -26,16 +26,16 @@
  {
   "id": "S4",
   "kind": "wikipedia",
-  "title": "Berau Regency",
-  "url": "https://en.wikipedia.org/wiki/Berau_Regency",
-  "file": "more-10.txt"
+  "title": "Kakaban",
+  "url": "https://en.wikipedia.org/wiki/Kakaban",
+  "file": "more-13.txt"
  },
  {
   "id": "S5",
   "kind": "wikipedia",
-  "title": "Kakaban",
-  "url": "https://en.wikipedia.org/wiki/Kakaban",
-  "file": "more-13.txt"
+  "title": "Berau Regency",
+  "url": "https://en.wikipedia.org/wiki/Berau_Regency",
+  "file": "more-8.txt"
  },
  {
   "id": "S6",
@@ -47,8 +47,30 @@
  {
   "id": "S7",
   "kind": "web",
-  "title": "geohack.toolforge.org/geohack.php?pagename=Derawan_Islands&params=2_15_N_118_25_E_source:kolossus-frwiki",
-  "url": "https://geohack.toolforge.org/geohack.php?pagename=Derawan_Islands&params=2_15_N_118_25_E_source:kolossus-frwiki",
-  "file": "more-25.md"
+  "title": "A practical Guide to Derawan Islands, Indonesia - Time Travel Bee",
+  "url": "https://timetravelbee.com/places/guide-to-derawan-islands-indonesia/",
+  "file": "more-22.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "GC's Derawan Archipelago 2025 Annual Report - Global Conservation",
+  "url": "https://globalconservation.org/news/1wfraemnwswomirj4wetghup9nbm7r",
+  "file": "more-23.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "The First Annual GC Report for the Derawan Archipelago",
+  "url": "https://globalconservation.org/news/l43rkpyezvwzw0xc6345al9a06xo27",
+  "file": "more-24.md"
+ },
+ {
+  "id": "S10",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Jellyfish Lake",
+  "url": "https://en.wikipedia.org/wiki/Jellyfish_Lake",
+  "file": "answer-10.txt"
  }
 ]

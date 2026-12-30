@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:25:55.094Z",
+ "updated": "2026-12-30T16:33:15.365Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3940,8 +3940,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "rejected",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3952,13 +3952,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T16:22:31.050Z",
-   "stage": "factcheck",
+   "since": "2026-12-30T16:32:31.072Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": "Misteri Kepulauan Derawan: Labirin Gua dan Danau Purba",
-   "updated": "2026-12-30T16:22:31.050Z",
+   "title": "Rahasia Gelap di Balik Indahnya Kepulauan Derawan",
+   "updated": "2026-12-30T16:33:05.486Z",
    "preview": null,
    "final": null
   }

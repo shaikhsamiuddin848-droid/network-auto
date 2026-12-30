@@ -17,7 +17,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-30T14:13:45.747Z",
-   "at": "2026-12-30T14:25:43.695Z",
+   "at": "2026-12-30T16:32:31.069Z",
    "result": {
     "byClaude": true
    },
@@ -25,15 +25,15 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-30T16:22:31.050Z",
-   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1955 words",
-   "request": "This sounds like a tourist brochure. Leave out the airport, the jazz festival, awards, administration and lists of species. Tell stories in everyday spoken Indonesian: the turtles and their stolen eggs, the tiny seahorse, the dark caves of Maratua, the narrow chimney of Blue Light Cave, the currents, the lake of jellyfish. At most three numbers per scene, a clear fear ladder from level 1 to 10, no goodbye at the end.",
+   "status": "done",
+   "at": "2026-12-30T16:33:05.486Z",
+   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1775 words · ⚠ 1 unconfirmed points, see the fact check",
+   "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "rejected",
-   "at": "2026-12-30T16:22:30.996Z",
+   "status": "waiting",
+   "at": "2026-12-30T16:32:31.072Z",
    "note": "This sounds like a tourist brochure. Leave out the airport, the jazz festival, awards, administration and lists of species. Tell stories in everyday spoken Indonesian: the turtles and their stolen eggs, the tiny seahorse, the dark caves of Maratua, the narrow chimney of Blue Light Cave, the currents, the lake of jellyfish. At most three numbers per scene, a clear fear ladder from level 1 to 10, no goodbye at the end."
   },
   "voice": {
@@ -104,7 +104,62 @@
    "at": "2026-12-30T16:22:30.996Z",
    "stage": "approve_script",
    "note": "This sounds like a tourist brochure. Leave out the airport, the jazz festival, awards, administration and lists of species. Tell stories in everyday spoken Indonesian: the turtles and their stolen eggs, the tiny seahorse, the dark caves of Maratua, the narrow chimney of Blue Light Cave, the currents, the lake of jellyfish. At most three numbers per scene, a clear fear ladder from level 1 to 10, no goodbye at the end."
+  },
+  {
+   "at": "2026-12-30T16:27:40.447Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-30T16:27:40.449Z",
+   "stage": "factcheck",
+   "note": "Claude: 1831 words, 15 scenes"
+  },
+  {
+   "at": "2026-12-30T16:28:02.176Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-30T16:28:02.178Z",
+   "stage": "factcheck",
+   "note": "Claude: 1819 words, 15 scenes"
+  },
+  {
+   "at": "2026-12-30T16:29:02.619Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-30T16:29:02.621Z",
+   "stage": "factcheck",
+   "note": "Claude: 1786 words, 15 scenes"
+  },
+  {
+   "at": "2026-12-30T16:32:05.849Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-30T16:32:05.851Z",
+   "stage": "factcheck",
+   "note": "Claude: 1767 words, 15 scenes"
+  },
+  {
+   "at": "2026-12-30T16:32:31.069Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-30T16:32:31.070Z",
+   "stage": "factcheck",
+   "note": "Claude: 1775 words, 15 scenes"
+  },
+  {
+   "at": "2026-12-30T16:33:05.486Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1775 words · ⚠ 1 unconfirmed points, see the fact check"
   }
  ],
- "updated": "2026-12-30T16:22:31.050Z"
+ "updated": "2026-12-30T16:33:05.486Z"
 }
