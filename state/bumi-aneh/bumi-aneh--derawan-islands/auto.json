@@ -26,45 +26,48 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-30T16:33:05.486Z",
+   "at": "2026-12-30T22:52:29.303Z",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1775 words · ⚠ 1 unconfirmed points, see the fact check",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-30T16:41:44.127Z",
+   "at": "2026-12-30T22:52:29.309Z",
    "note": "approved online",
-   "error": null
+   "error": null,
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2026-12-30T16:43:12.893Z",
-   "at": "2026-12-30T17:03:00.020Z",
+   "at": "2026-12-30T22:52:29.312Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 13
    },
-   "seconds": 1187
+   "seconds": 1187,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2026-12-30T17:04:33.198Z",
-   "at": "2026-12-30T17:29:36.579Z",
+   "at": "2026-12-30T22:52:29.316Z",
    "result": {
     "photos": 140,
     "searched": 47
    },
-   "seconds": 1502
+   "seconds": 1502,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2026-12-30T17:33:18.558Z",
-   "at": "2026-12-30T18:42:54.738Z",
+   "at": "2026-12-30T22:52:29.319Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 15,
@@ -73,41 +76,45 @@
     "skipped": null,
     "clips": 13
    },
-   "seconds": 4176
+   "seconds": 4176,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-30T19:06:26.258Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 110 shots · 13.0 min · real 52% · AI 15% · graphics 9% · stock 24% · 23 video clips (real ≥ 33% required)",
+   "at": "2026-12-30T22:52:29.323Z",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: ",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2026-12-30T19:28:30.809Z",
-   "at": "2026-12-30T20:23:17.264Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--derawan-islands/draft-preview.mp4",
-    "realPct": 52,
-    "aiPct": 15,
-    "warnings": 12,
-    "summary": "110 shots · 13.0 min · real 52% · AI 15% · graphics 9% · stock 24% · 23 video clips · 14 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 3285
+   "request": null,
+   "at": "2026-12-30T22:52:29.326Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-30T20:23:17.266Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-30T22:52:29.329Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-30T22:52:29.332Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-30T22:52:29.335Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-30T22:52:29.338Z"
   }
  },
  "log": [
@@ -235,7 +242,62 @@
    "at": "2026-12-30T19:06:26.258Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 110 shots · 13.0 min · real 52% · AI 15% · graphics 9% · stock 24% · 23 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-30T22:35:38.032Z",
+   "stage": "plan",
+   "note": "Claude: 110 shots · 13.0 min · real 56% · AI 19% · graphics 1% · stock 24% · 25 video clips · 12 mood shots (real ≥ 33% required) · 13 warnings"
+  },
+  {
+   "at": "2026-12-30T22:35:41.859Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: "
+  },
+  {
+   "at": "2026-12-30T22:36:40.484Z",
+   "stage": "plan",
+   "note": "Claude: 110 shots · 13.0 min · real 56% · AI 19% · graphics 1% · stock 24% · 25 video clips · 12 mood shots (real ≥ 33% required) · 13 warnings"
+  },
+  {
+   "at": "2026-12-30T22:36:55.316Z",
+   "stage": "plan",
+   "note": "Claude: 110 shots · 13.0 min · real 58% · AI 17% · graphics 1% · stock 24% · 25 video clips · 11 mood shots (real ≥ 33% required) · 13 warnings"
+  },
+  {
+   "at": "2026-12-30T22:37:00.844Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: "
+  },
+  {
+   "at": "2026-12-30T22:41:34.516Z",
+   "stage": "plan",
+   "note": "Claude: 110 shots · 13.0 min · real 59% · AI 17% · graphics 2% · stock 22% · 23 video clips · 10 mood shots (real ≥ 33% required) · 13 warnings"
+  },
+  {
+   "at": "2026-12-30T22:41:47.061Z",
+   "stage": "plan",
+   "note": "Claude: 110 shots · 13.0 min · real 59% · AI 17% · graphics 2% · stock 22% · 23 video clips · 10 mood shots (real ≥ 33% required) · 13 warnings"
+  },
+  {
+   "at": "2026-12-30T22:41:50.093Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: "
+  },
+  {
+   "at": "2026-12-30T22:45:17.200Z",
+   "stage": "plan",
+   "note": "Claude: 110 shots · 13.0 min · real 60% · AI 17% · graphics 1% · stock 22% · 23 video clips · 10 mood shots (real ≥ 33% required) · 13 warnings"
+  },
+  {
+   "at": "2026-12-30T22:45:24.987Z",
+   "stage": "plan",
+   "note": "Claude: 110 shots · 13.0 min · real 60% · AI 17% · graphics 1% · stock 22% · 23 video clips · 10 mood shots (real ≥ 33% required) · 13 warnings"
+  },
+  {
+   "at": "2026-12-30T22:45:30.025Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: "
   }
  ],
- "updated": "2026-12-30T20:23:17.266Z"
+ "updated": "2026-12-30T22:52:29.338Z"
 }

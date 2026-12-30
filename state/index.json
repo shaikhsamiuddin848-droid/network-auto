@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:07:10.047Z",
+ "updated": "2026-12-30T23:11:46.471Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3946,20 +3946,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T20:23:17.266Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2026-12-30T22:52:29.326Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Rahasia Gelap di Balik Indahnya Kepulauan Derawan",
-   "updated": "2026-12-30T20:23:17.266Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--derawan-islands/draft-preview.mp4",
+   "updated": "2026-12-30T22:52:29.338Z",
+   "preview": null,
    "final": null
   },
   {

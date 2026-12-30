@@ -18,44 +18,15 @@
  {
   "id": "S3",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Baduy language",
-  "url": "https://en.wikipedia.org/wiki/Baduy_language",
-  "file": "wiki-en-3.txt"
+  "title": "Sunda Wiwitan",
+  "url": "https://en.wikipedia.org/wiki/Sunda_Wiwitan",
+  "file": "more-9.txt"
  },
  {
   "id": "S4",
-  "kind": "web",
-  "title": "TIME | Current & Breaking News | National & World Updates",
-  "url": "http://www.time.com/time/asia/features/ontheroad/indonesia.badui.html",
-  "file": "web-4.md"
- },
- {
-  "id": "S5",
-  "kind": "web",
-  "title": "Hal-hal yang Perlu Diperhatikan Sebelum Wisata ke Baduy",
-  "url": "https://travel.detik.com/travel-tips/d-3667409/hal-hal-yang-perlu-diperhatikan-sebelum-wisata-ke-baduy",
-  "file": "web-5.md"
- },
- {
-  "id": "S6",
-  "kind": "web",
-  "title": "Baduy language resources | Joshua Project",
-  "url": "https://joshuaproject.net/languages/bac",
-  "file": "web-6.md"
- },
- {
-  "id": "S7",
-  "kind": "web",
-  "title": "Potential Utilization of Durian Based Agroforestry in Lampar Village, Tamansari, Boyolali",
-  "url": "https://jurnal.uns.ac.id/jged/article/view/64561",
-  "file": "web-7.md"
- },
- {
-  "id": "S8",
-  "kind": "web",
-  "title": "Kearifan Lokal tentang Mitigasi Bencana pada Masyarakat Baduy",
-  "url": "https://scholarhub.ui.ac.id/hubsasia/vol15/iss1/7",
-  "file": "web-8.md"
+  "kind": "wikipedia",
+  "title": "Pikukuh Baduy",
+  "url": "https://en.wikipedia.org/wiki/Pikukuh_Baduy",
+  "file": "more-13.txt"
  }
 ]
