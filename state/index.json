@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:03:37.674Z",
+ "updated": "2026-12-30T14:07:25.569Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3596,7 +3596,7 @@
    "error": null,
    "title": "The U.S. Town You Must Drive Through Canada To Reach",
    "updated": "2026-12-30T12:48:39.465Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--why-point-roberts-is-american-but-you-drive-thro/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -3645,7 +3645,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3655,13 +3655,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T14:02:12.823Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "El río de los cinco colores que brota de la piedra",
-   "updated": "2026-12-30T14:02:12.823Z",
+   "updated": "2026-12-30T14:04:40.500Z",
    "preview": null,
    "final": null
   },
