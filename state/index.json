@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:13:18.033Z",
+ "updated": "2026-12-30T00:49:24.158Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3418,20 +3418,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T00:12:55.852Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2026-12-30T00:22:52.357Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "El cementerio de trenes de Uyuni: gigantes de acero olvidados",
-   "updated": "2026-12-30T00:12:55.852Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--uyuni-s-train-cemetery/draft-preview.mp4",
+   "updated": "2026-12-30T00:22:52.362Z",
+   "preview": null,
    "final": null
   },
   {
@@ -3563,7 +3563,7 @@
    "error": null,
    "title": "Baarle: The Town Divided by a Front Door",
    "updated": "2026-12-29T23:42:28.129Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--baarle-the-town-with-a-border-through-its-front/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {

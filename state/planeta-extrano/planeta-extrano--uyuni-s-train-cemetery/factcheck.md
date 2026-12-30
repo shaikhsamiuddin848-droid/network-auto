@@ -18,3 +18,7 @@
 - S4: Estatus de atracción turística y presencia de grafitis confirmada.
 
 Result: 2237 words (~15 min), 16 scenes, 4 chapters, 25 AI stills. Title: "El cementerio de trenes de Uyuni: gigantes de acero olvidados"
+
+
+## Corrections by Claude, 2026-12-30
+- S1: not only British steel (several engines are German Borsig works, see Commons descriptions); S2: founded 11 July 1889 (es.wikipedia); S7 + S12: rust comes from salt carried by the wind, the trains stand 3 km outside Uyuni, not on the salt crust.
