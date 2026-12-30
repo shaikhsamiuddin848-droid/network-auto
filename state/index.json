@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:36:30.126Z",
+ "updated": "2026-12-30T09:42:24.599Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3860,6 +3860,39 @@
    "error": null,
    "title": "Roraima: la isla en el cielo",
    "updated": "2026-12-30T05:50:46.002Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "bumi-aneh--kakaban-s-jellyfish-lake",
+   "channel": "bumi-aneh",
+   "topic": "Kakaban's jellyfish lake",
+   "status": "active",
+   "added": "2026-12-30",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-30T09:42:18.023Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-30T09:42:18.023Z",
    "preview": null,
    "final": null
   }
