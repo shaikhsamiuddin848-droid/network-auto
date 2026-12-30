@@ -26,41 +26,70 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-30T10:28:31.072Z",
-   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 2082 words",
+   "at": "2026-12-30T11:27:29.694Z",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it",
    "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-30T11:27:28.888Z"
+   "status": "done",
+   "at": "2026-12-30T11:27:29.697Z",
+   "error": null,
+   "request": null,
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
   },
   "voice": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "request": null,
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it",
+   "at": "2026-12-30T11:27:29.699Z"
   },
   "photos": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "request": null,
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it",
+   "at": "2026-12-30T11:27:29.700Z"
   },
   "renders": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "request": null,
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it",
+   "at": "2026-12-30T11:27:29.702Z"
   },
   "plan": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "request": null,
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it",
+   "at": "2026-12-30T11:27:29.703Z"
   },
   "draft": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-30T11:27:29.705Z"
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-30T11:27:29.706Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-30T11:27:29.708Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-30T11:27:29.709Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-30T11:27:29.711Z"
   }
  },
  "log": [
@@ -98,7 +127,37 @@
    "at": "2026-12-30T10:28:31.072Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 2082 words"
+  },
+  {
+   "at": "2026-12-30T11:27:29.694Z",
+   "stage": "factcheck",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T11:27:29.697Z",
+   "stage": "approve_script",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T11:27:29.699Z",
+   "stage": "voice",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T11:27:29.700Z",
+   "stage": "photos",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T11:27:29.702Z",
+   "stage": "renders",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T11:27:29.703Z",
+   "stage": "plan",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
   }
  ],
- "updated": "2026-12-30T11:27:28.888Z"
+ "updated": "2026-12-30T11:27:29.711Z"
 }

@@ -18,3 +18,12 @@
 - S4, S6: Penutupan pandemi 2020, pembatalan harga tiket 2022, status super-premium.
 
 Result: 2082 words (~14 min), 16 scenes, 6 chapters, 12 AI stills. Title: "Pulau Komodo: Saat Naga Dianggap Saudara Kembar"
+
+
+## Rewritten by Claude, 2026-12-30
+Whole script rewritten in plain spoken Indonesian (the first version had wrong words such as "kapal kris", "belas tujuh tahun", "solong 2050"). Corrected against S1-S5:
+- W. Douglas Burden coined the name "Komodo dragon" (S3), not the scientific name; the paper of 1912 is by Peter Ouwens.
+- Smuggling 2019: S3 says 41 young dragons, S5 says 45: script says "more than forty".
+- Venom: glands confirmed, serious effect on prey not proven (S3).
+- Relocation: 2019 plan, large protests, government seemed to back down by 2021 (S4); fee rise cancelled Dec 2022 (S4).
+- Removed: invented scene details, "governor's quote" wording not in the source, unsupported lines about villagers guarding deer.
