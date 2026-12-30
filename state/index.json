@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:20:48.036Z",
+ "updated": "2026-12-30T05:50:05.013Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3841,8 +3841,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3853,13 +3853,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T02:38:57.889Z",
-   "stage": "factcheck",
+   "since": "2026-12-30T05:48:42.267Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-30T02:38:57.889Z",
+   "title": "Roraima: la isla en el cielo",
+   "updated": "2026-12-30T05:49:58.567Z",
    "preview": null,
    "final": null
   }
