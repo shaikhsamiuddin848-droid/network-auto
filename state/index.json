@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:22:38.209Z",
+ "updated": "2026-12-30T16:25:55.094Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3669,10 +3669,10 @@
    "slug": "bumi-aneh--komodo-island",
    "channel": "bumi-aneh",
    "topic": "Komodo Island",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-29",
-   "youtube": null,
-   "uploadedAt": null,
+   "youtube": "https://youtu.be/NevgRPwBv48",
+   "uploadedAt": "2026-12-30",
    "stages": {
     "research": "done",
     "script": "done",
