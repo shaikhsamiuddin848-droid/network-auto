@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T20:07:48.631Z",
+   "at": "2026-12-30T21:10:35.582Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--catatumbo-lightning/draft-preview.mp4",
+    "realPct": 67,
+    "aiPct": 11,
+    "warnings": 50,
+    "summary": "118 shots · 16.9 min · real 67% · AI 11% · graphics 5% · stock 17% · 12 video clips · 20 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 3765
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-30T21:10:35.584Z"
   },
   "delivery": {
    "status": "todo"
@@ -140,5 +152,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 118 shots · 16.9 min · real 67% · AI 11% · graphics 5% · stock 17% · 12 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-30T19:49:57.187Z"
+ "updated": "2026-12-30T21:10:35.584Z"
 }

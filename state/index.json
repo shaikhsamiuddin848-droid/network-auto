@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:23:54.968Z",
+ "updated": "2026-12-30T21:11:17.088Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3715,20 +3715,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-30T21:10:35.584Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "El relámpago que no calla: Catatumbo, la tormenta eterna",
-   "updated": "2026-12-30T19:49:57.187Z",
-   "preview": null,
+   "updated": "2026-12-30T21:10:35.584Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--catatumbo-lightning/draft-preview.mp4",
    "final": null
   },
   {
