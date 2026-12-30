@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:56:07.506Z",
+ "updated": "2026-12-30T13:02:40.215Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3615,20 +3615,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T12:21:05.140Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Raja Ampat: Surga yang Terluka",
-   "updated": "2026-12-30T12:21:05.140Z",
+   "updated": "2026-12-30T12:32:27.273Z",
    "preview": null,
    "final": null
   },
