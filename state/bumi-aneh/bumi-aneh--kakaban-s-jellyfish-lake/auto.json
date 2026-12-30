@@ -33,7 +33,7 @@
   },
   "approve_script": {
    "status": "waiting",
-   "at": "2026-12-30T16:57:54.660Z",
+   "at": "2026-12-30T17:03:47.534Z",
    "note": "Scene 1: open with a swimmer slipping into a lake full of jellyfish, and leave the question open why nobody is stung. Scenes 2 and 3 tell the same thing (how the lake was cut off): tell it once. The lost sting is explained once only, in its own level. Every scene tells something new, as a story in everyday spoken Indonesian, with the fear ladder from level 1 to 10."
   },
   "voice": {
@@ -181,5 +181,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1613 words"
   }
  ],
- "updated": "2026-12-30T17:02:38.626Z"
+ "updated": "2026-12-30T17:03:47.534Z"
 }
