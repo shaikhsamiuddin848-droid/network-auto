@@ -18,20 +18,26 @@
  {
   "id": "S3",
   "kind": "wikipedia",
-  "lang": "en",
   "title": "Bali Aga",
   "url": "https://en.wikipedia.org/wiki/Bali_Aga",
-  "file": "wiki-en-3.txt"
+  "file": "more-9.txt"
  },
  {
   "id": "S4",
+  "kind": "wikipedia",
+  "title": "Excarnation",
+  "url": "https://en.wikipedia.org/wiki/Excarnation",
+  "file": "more-11.txt"
+ },
+ {
+  "id": "S5",
   "kind": "web",
   "title": "The Bali village with a magic tree - BBC",
   "url": "https://www.bbc.com/travel/article/20160606-the-village-that-sails-their-dead-to-rot",
   "file": "more-18.md"
  },
  {
-  "id": "S5",
+  "id": "S6",
   "kind": "web",
   "title": "Trunyan: Bali's Open-Air Burial Village | Confinity",
   "url": "https://www.confinity.com/culture/trunyan-open-air-burial",
