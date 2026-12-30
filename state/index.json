@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:06:50.186Z",
+ "updated": "2026-12-30T10:10:28.552Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3581,7 +3581,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3589,13 +3589,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T10:06:42.590Z",
+   "since": "2026-12-30T10:08:54.528Z",
    "stage": "renders",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "error": null,
    "title": "The U.S. Town You Must Drive Through Canada To Reach",
-   "updated": "2026-12-30T10:06:42.590Z",
+   "updated": "2026-12-30T10:08:54.528Z",
    "preview": null,
    "final": null
   },
@@ -3682,20 +3682,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T09:32:26.828Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2026-12-30T09:48:41.419Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
-   "title": "Pulau Komodo: Tangga Ketakutan dari Mitos hingga Pengusiran",
-   "updated": "2026-12-30T06:34:05.021Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--komodo-island/draft-preview.mp4",
+   "title": "Pulau Komodo: Saat Naga Dianggap Saudara Kembar",
+   "updated": "2026-12-30T09:48:41.422Z",
+   "preview": null,
    "final": null
   },
   {
@@ -3874,8 +3874,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3886,13 +3886,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T09:42:18.023Z",
-   "stage": "factcheck",
+   "since": "2026-12-30T10:01:28.341Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-30T09:42:18.023Z",
+   "title": "Misteri Danau Kakaban: Penjara Evolusi di Kalimantan",
+   "updated": "2026-12-30T10:09:51.831Z",
    "preview": null,
    "final": null
   }

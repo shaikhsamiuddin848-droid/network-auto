@@ -83,23 +83,14 @@
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2026-12-30T05:21:38.833Z",
-   "at": "2026-12-30T06:34:05.020Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--komodo-island/draft-preview.mp4",
-    "realPct": 79,
-    "aiPct": 6,
-    "warnings": 50,
-    "summary": "134 shots · 18.7 min · real 79% · AI 6% · graphics 0% · stock 15% · 16 video clips · 26 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 4345
+   "note": "script rewritten and checked, 67 real photos added, wrong pictures removed (Claude)",
+   "at": "2026-12-30T09:48:41.419Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-30T09:32:26.828Z",
-   "note": "held: wrong pictures and labels, a corrected version is being made (Claude)"
+   "status": "todo",
+   "at": "2026-12-30T09:48:41.422Z"
   },
   "delivery": {
    "status": "todo"
@@ -161,7 +152,12 @@
    "at": "2026-12-30T04:55:32.648Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 134 shots · 18.7 min · real 79% · AI 6% · graphics 0% · stock 15% · 16 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-30T09:48:41.419Z",
+   "stage": "draft",
+   "note": "script rewritten and checked, 67 real photos added, wrong pictures removed (Claude)"
   }
  ],
- "updated": "2026-12-30T06:34:05.021Z"
+ "updated": "2026-12-30T09:48:41.422Z"
 }

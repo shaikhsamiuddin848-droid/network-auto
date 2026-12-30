@@ -19,51 +19,50 @@
   "id": "S3",
   "kind": "wikipedia",
   "lang": "en",
-  "title": "Derawan Islands",
-  "url": "https://en.wikipedia.org/wiki/Derawan_Islands",
-  "file": "wiki-en-3.txt"
- },
- {
-  "id": "S4",
-  "kind": "wikipedia",
-  "lang": "en",
   "title": "Spotted jelly",
   "url": "https://en.wikipedia.org/wiki/Spotted_jelly",
   "file": "wiki-en-4.txt"
  },
  {
+  "id": "S4",
+  "kind": "wikipedia",
+  "title": "Derawan Islands",
+  "url": "https://en.wikipedia.org/wiki/Derawan_Islands",
+  "file": "more-10.txt"
+ },
+ {
   "id": "S5",
+  "kind": "wikipedia",
+  "title": "Marine lake",
+  "url": "https://en.wikipedia.org/wiki/Marine_lake",
+  "file": "more-11.txt"
+ },
+ {
+  "id": "S6",
   "kind": "web",
   "title": "Kehidupan Di Danau Kakaban",
   "url": "https://www.ykan.or.id/content/dam/tnc/nature/en/documents/ykan/infographic/iop/bahasa/Kehidupan-Di-Danau-Kakaban.pdf",
   "file": "web-5.md"
  },
  {
-  "id": "S6",
+  "id": "S7",
   "kind": "web",
   "title": "Pedoman Perilaku Berinteraksi Di Danau Kakaban",
   "url": "https://www.ykan.or.id/content/dam/tnc/nature/en/documents/ykan/infographic/iop/bahasa/Pedoman-Perilaku-Berinteraksi-Di-Danau-Kakaban.pdf",
   "file": "web-6.md"
  },
  {
-  "id": "S7",
-  "kind": "web",
-  "title": "\"Kakaban\" -wikipedia - Google Search",
-  "url": "https://www.google.com/search?tbm=nws&q=%22Kakaban%22+-wikipedia&tbs=ar:1",
-  "file": "web-7.md"
- },
- {
   "id": "S8",
   "kind": "web",
-  "title": "\"Kakaban\" - Google Search",
-  "url": "https://www.google.com/search?&q=%22Kakaban%22&tbs=bkt:s&tbm=bks",
-  "file": "web-8.md"
+  "title": "Kakaban Island and the jellyfish lake - ecosystem-guides.com",
+  "url": "https://www.ecosystem-guides.com/Kakaban-Island.html",
+  "file": "more-17.md"
  },
  {
   "id": "S9",
   "kind": "web",
-  "title": "GeoHack - Kakaban",
-  "url": "https://geohack.toolforge.org/geohack.php?pagename=Kakaban&params=2_08_42_N_118_32_09_E_type:isle_region:ID",
-  "file": "web-9.md"
+  "title": "Genetic Diversity and Differentiation in the Stingless Jellyfish ...",
+  "url": "https://e-journal.unair.ac.id/JIPK/article/view/89221",
+  "file": "more-18.md"
  }
 ]
