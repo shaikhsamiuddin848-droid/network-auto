@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:02:44.438Z",
+ "updated": "2026-12-30T13:25:07.889Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3405,10 +3405,10 @@
    "slug": "planeta-extrano--uyuni-s-train-cemetery",
    "channel": "planeta-extrano",
    "topic": "Uyuni's train cemetery",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-28",
-   "youtube": null,
-   "uploadedAt": null,
+   "youtube": "https://youtu.be/4fnJkElQZiY",
+   "uploadedAt": "2026-12-30",
    "stages": {
     "research": "done",
     "script": "done",

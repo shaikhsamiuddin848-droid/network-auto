@@ -814,10 +814,12 @@
    "slug": "planeta-extrano--uyuni-s-train-cemetery",
    "channel": "planeta-extrano",
    "topic": "Uyuni's train cemetery",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-28",
    "started": "2026-12-28T11:55:43.970Z",
-   "doneAt": "2026-12-30"
+   "doneAt": "2026-12-30",
+   "uploadedAt": "2026-12-30",
+   "youtube": "https://youtu.be/4fnJkElQZiY"
   },
   {
    "slug": "bumi-aneh--kelimutu-s-three-coloured-lakes",
