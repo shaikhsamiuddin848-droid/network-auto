@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:03:54.348Z",
+ "updated": "2026-12-30T19:23:51.428Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3713,7 +3713,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3721,13 +3721,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T18:33:18.084Z",
+   "since": "2026-12-30T19:23:41.707Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "El relámpago que no calla: Catatumbo, la tormenta eterna",
-   "updated": "2026-12-30T18:33:18.084Z",
+   "updated": "2026-12-30T19:23:41.707Z",
    "preview": null,
    "final": null
   },
