@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:45:24.504Z",
+ "updated": "2026-12-30T14:49:49.820Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3682,20 +3682,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T12:55:22.658Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2026-12-30T14:17:34.748Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Pulau Komodo: Saat Naga Dianggap Saudara Kembar",
-   "updated": "2026-12-30T12:55:22.658Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--komodo-island/draft-preview.mp4",
+   "updated": "2026-12-30T14:17:34.761Z",
+   "preview": null,
    "final": null
   },
   {

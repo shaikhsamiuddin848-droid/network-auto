@@ -26,14 +26,14 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-30T11:27:29.694Z",
+   "at": "2026-12-30T14:17:34.724Z",
    "note": "script rewritten + checked by Claude, voice and picture plan made from it",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-30T11:27:29.697Z",
+   "at": "2026-12-30T14:17:34.731Z",
    "error": null,
    "request": null,
    "note": "script rewritten + checked by Claude, voice and picture plan made from it"
@@ -43,62 +43,53 @@
    "error": null,
    "request": null,
    "note": "script rewritten + checked by Claude, voice and picture plan made from it",
-   "at": "2026-12-30T11:27:29.699Z"
+   "at": "2026-12-30T14:17:34.734Z"
   },
   "photos": {
    "status": "done",
    "error": null,
    "request": null,
    "note": "script rewritten + checked by Claude, voice and picture plan made from it",
-   "at": "2026-12-30T11:27:29.700Z"
+   "at": "2026-12-30T14:17:34.737Z"
   },
   "renders": {
    "status": "done",
    "error": null,
    "request": null,
    "note": "script rewritten + checked by Claude, voice and picture plan made from it",
-   "at": "2026-12-30T11:27:29.702Z"
+   "at": "2026-12-30T14:17:34.742Z"
   },
   "plan": {
    "status": "done",
    "error": null,
    "request": null,
    "note": "script rewritten + checked by Claude, voice and picture plan made from it",
-   "at": "2026-12-30T11:27:29.703Z"
+   "at": "2026-12-30T14:17:34.745Z"
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "at": "2026-12-30T12:55:22.657Z",
-   "started": "2026-12-30T11:59:49.671Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--komodo-island/draft-preview.mp4",
-    "realPct": 99,
-    "aiPct": 0,
-    "warnings": 1,
-    "summary": "175 shots · 14.0 min · real 99% · AI 0% · graphics 1% · 28 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 3331
+   "at": "2026-12-30T14:17:34.748Z"
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "todo",
    "error": null,
-   "at": "2026-12-30T12:55:22.658Z"
+   "at": "2026-12-30T14:17:34.752Z"
   },
   "delivery": {
    "status": "todo",
    "error": null,
-   "at": "2026-12-30T11:27:29.708Z"
+   "at": "2026-12-30T14:17:34.755Z"
   },
   "mix": {
    "status": "todo",
    "error": null,
-   "at": "2026-12-30T11:27:29.709Z"
+   "at": "2026-12-30T14:17:34.757Z"
   },
   "finish": {
    "status": "todo",
    "error": null,
-   "at": "2026-12-30T11:27:29.711Z"
+   "at": "2026-12-30T14:17:34.761Z"
   }
  },
  "log": [
@@ -166,7 +157,37 @@
    "at": "2026-12-30T11:27:29.703Z",
    "stage": "plan",
    "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T14:17:34.724Z",
+   "stage": "factcheck",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T14:17:34.731Z",
+   "stage": "approve_script",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T14:17:34.734Z",
+   "stage": "voice",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T14:17:34.737Z",
+   "stage": "photos",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T14:17:34.742Z",
+   "stage": "renders",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T14:17:34.745Z",
+   "stage": "plan",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
   }
  ],
- "updated": "2026-12-30T12:55:22.658Z"
+ "updated": "2026-12-30T14:17:34.761Z"
 }
