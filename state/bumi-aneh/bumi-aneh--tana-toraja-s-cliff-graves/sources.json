@@ -26,44 +26,22 @@
  {
   "id": "S4",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Burial",
-  "url": "https://en.wikipedia.org/wiki/Burial",
-  "file": "wiki-en-4.txt"
+  "title": "Tau tau",
+  "url": "https://en.wikipedia.org/wiki/Tau_tau",
+  "file": "more-10.txt"
  },
  {
   "id": "S5",
-  "kind": "web",
-  "title": "Making-up the Toraja? The Appropriation of Tourism, Anthropology, and Museums for Politics in Upland Sulawesi, Indonesia",
-  "url": "https://ecommons.luc.edu/anthropology_facpubs/6",
-  "file": "web-5.md"
+  "kind": "wikipedia",
+  "title": "Tana Toraja Regency",
+  "url": "https://en.wikipedia.org/wiki/Tana_Toraja_Regency",
+  "file": "more-11.txt"
  },
  {
   "id": "S6",
   "kind": "web",
-  "title": "Mysterious Hanging Coffins of the Bo",
-  "url": "http://www.china.org.cn/english/culture/55407.htm",
-  "file": "web-6.md"
- },
- {
-  "id": "S7",
-  "kind": "web",
-  "title": "The Hanging Coffins of Sagada: A dying Igorot tradition",
-  "url": "http://outoftownblog.com/hanging-coffins-of-sagada-a-dying-igorot-tradition/",
-  "file": "web-7.md"
- },
- {
-  "id": "S8",
-  "kind": "web",
-  "title": "Killing a Buffalo for the Ancestors [Don-lan in northwestern Guan-xi (p",
-  "url": "http://texts.00.gs/Zhuang_Cosmological_text,_1.htm",
-  "file": "web-8.md"
- },
- {
-  "id": "S9",
-  "kind": "web",
-  "title": "Bo People Hanging Coffin of Doushaguan in Yanjin County, Zhaotong",
-  "url": "https://www.yunnanexploration.com/bo-people-hanging-coffin-of-doushaguan-in-yanjin-county-zhaotong.html",
-  "file": "web-9.md"
+  "title": "australianmuseum.net.au/image/Tau-tau-gallery-at-Toraja-burial-site/",
+  "url": "http://australianmuseum.net.au/image/Tau-tau-gallery-at-Toraja-burial-site/",
+  "file": "more-19.md"
  }
 ]
