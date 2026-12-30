@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T13:04:29.642Z",
+   "at": "2026-12-30T14:03:04.369Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--raja-ampat/draft-preview.mp4",
+    "realPct": 55,
+    "aiPct": 18,
+    "warnings": 29,
+    "summary": "113 shots · 13.4 min · real 55% · AI 18% · graphics 1% · stock 26% · 14 video clips · 12 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 3513
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-30T14:03:04.370Z"
   },
   "delivery": {
    "status": "todo"
@@ -175,5 +187,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 113 shots · 13.4 min · real 55% · AI 18% · graphics 1% · stock 26% · 14 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-30T12:32:27.273Z"
+ "updated": "2026-12-30T14:03:04.370Z"
 }
