@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T23:15:45.355Z",
+   "at": "2026-12-30T00:12:55.847Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--uyuni-s-train-cemetery/draft-preview.mp4",
+    "realPct": 76,
+    "aiPct": 0,
+    "warnings": 42,
+    "summary": "90 shots · 15.0 min · real 76% · AI 0% · graphics 0% · stock 24% · 9 video clips · 14 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 3429
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-30T00:12:55.852Z"
   },
   "delivery": {
    "status": "todo"
@@ -175,5 +187,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 90 shots · 15.0 min · real 76% · AI 0% · graphics 0% · stock 24% · 9 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-29T22:54:16.561Z"
+ "updated": "2026-12-30T00:12:55.852Z"
 }
