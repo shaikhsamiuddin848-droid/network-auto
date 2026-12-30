@@ -33,7 +33,7 @@
   },
   "approve_script": {
    "status": "waiting",
-   "at": "2026-12-30T16:32:31.072Z",
+   "at": "2026-12-30T16:34:03.146Z",
    "note": "This sounds like a tourist brochure. Leave out the airport, the jazz festival, awards, administration and lists of species. Tell stories in everyday spoken Indonesian: the turtles and their stolen eggs, the tiny seahorse, the dark caves of Maratua, the narrow chimney of Blue Light Cave, the currents, the lake of jellyfish. At most three numbers per scene, a clear fear ladder from level 1 to 10, no goodbye at the end."
   },
   "voice": {
@@ -161,5 +161,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1775 words · ⚠ 1 unconfirmed points, see the fact check"
   }
  ],
- "updated": "2026-12-30T16:33:05.486Z"
+ "updated": "2026-12-30T16:34:03.146Z"
 }
