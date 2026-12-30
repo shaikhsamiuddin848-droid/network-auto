@@ -2,68 +2,78 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Padar, Indonesia",
-  "url": "https://en.wikipedia.org/wiki/Padar,_Indonesia",
-  "file": "wiki-en-1.txt"
+  "title": "Komodo National Park",
+  "url": "https://en.wikipedia.org/wiki/Komodo_National_Park",
+  "file": "more-10.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "lang": "id",
-  "title": "Pulau Padar",
-  "url": "https://id.wikipedia.org/wiki/Pulau_Padar",
-  "file": "wiki-id-2.txt"
+  "title": "Komodo dragon",
+  "url": "https://en.wikipedia.org/wiki/Komodo_dragon",
+  "file": "more-11.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Labuan Bajo",
-  "url": "https://en.wikipedia.org/wiki/Labuan_Bajo",
-  "file": "wiki-en-3.txt"
+  "title": "Flores",
+  "url": "https://en.wikipedia.org/wiki/Flores",
+  "file": "more-12.txt"
  },
  {
   "id": "S4",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "List of beaches in Indonesia",
-  "url": "https://en.wikipedia.org/wiki/List_of_beaches_in_Indonesia",
-  "file": "wiki-en-4.txt"
+  "title": "Labuan Bajo",
+  "url": "https://en.wikipedia.org/wiki/Labuan_Bajo",
+  "file": "more-14.txt"
  },
  {
   "id": "S5",
   "kind": "web",
-  "title": "Google Maps",
-  "url": "https://www.google.co.id/maps/place/Padar+Island/@-8.6551136,119.5618722,11z/data=!4m13!1m7!3m6!1s0x2db4f84ff6cd01ab:0xf7e6fd33b692a898!2sPadar+Island!3b1!8m2!3d-8.6489909!4d119.5832593!3m4!1s0x2db4f84ff6cd01ab:0xf7e6fd33b692a898!8m2!3d-8.6489909!4d119.5832593",
-  "file": "web-5.md"
+  "title": "wrm.org.uy/articles-from-the-wrm-bulletin/section1/indonesia-the-nature-conservancys-plans-in-komodo-national-park/",
+  "url": "https://wrm.org.uy/articles-from-the-wrm-bulletin/section1/indonesia-the-nature-conservancys-plans-in-komodo-national-park/",
+  "file": "more-23.md"
  },
  {
   "id": "S6",
   "kind": "web",
-  "title": "609.pdf",
-  "url": "https://whc.unesco.org/archive/advisory_body_evaluation/609.pdf",
-  "file": "web-6.md"
+  "title": "thejakartapost.com/travel/2019/01/21/komodo-national-park-to-be-closed-one-year-for-habitat-restoration.html",
+  "url": "https://www.thejakartapost.com/travel/2019/01/21/komodo-national-park-to-be-closed-one-year-for-habitat-restoration.html",
+  "file": "more-24.md"
  },
  {
   "id": "S7",
   "kind": "web",
-  "title": "Diving in Komodo island, Rinca, Sangeang, Montong and Banta (Nusa Tenggara, Indonesia): description of dive sites, maps, dive operators (Zub",
-  "url": "http://www.starfish.ch/dive/Komodo.html",
-  "file": "web-7.md"
+  "title": "thejakartapost.com/travel/2019/02/12/government-to-go-ahead-with-komodo-national-park-closure-in-2020.html",
+  "url": "https://www.thejakartapost.com/travel/2019/02/12/government-to-go-ahead-with-komodo-national-park-closure-in-2020.html",
+  "file": "more-25.md"
  },
  {
   "id": "S8",
   "kind": "web",
-  "title": "Labuan Bajo faces challenges with rising tourism",
-  "url": "https://www.thejakartapost.com/travel/2017/09/07/labuan-bajo-faces-challenges-with-rising-tourism.html",
-  "file": "web-8.md"
+  "title": "en.antaranews.com/news/265807/indonesia-cancels-decision-to-hike-komodo-national-park-entrance-fee",
+  "url": "https://en.antaranews.com/news/265807/indonesia-cancels-decision-to-hike-komodo-national-park-entrance-fee",
+  "file": "more-26.md"
  },
  {
   "id": "S9",
   "kind": "web",
-  "title": "Kenawa Island: A Hidden Paradise in Komodo National Park",
-  "url": "https://www.dragondivekomodo.com/kenawa-island-hidden-paradise-komodo/",
-  "file": "web-9.md"
+  "title": "thejakartapost.com/travel/2019/07/18/komodo-island-to-be-closed-in-2020-agency.html?src=mostviewed&pg=/",
+  "url": "https://www.thejakartapost.com/travel/2019/07/18/komodo-island-to-be-closed-in-2020-agency.html?src=mostviewed&pg=/",
+  "file": "more-28.md"
+ },
+ {
+  "id": "S10",
+  "kind": "web",
+  "title": "en.antaranews.com/news/155038/komodo-national-park-labuan-bajo-reopen-to-domestic-tourists-expats",
+  "url": "https://en.antaranews.com/news/155038/komodo-national-park-labuan-bajo-reopen-to-domestic-tourists-expats",
+  "file": "more-29.md"
+ },
+ {
+  "id": "S11",
+  "kind": "web",
+  "title": "geohack.toolforge.org/geohack.php?pagename=Komodo_National_Park&params=8_32_36_S_119_29_22_E_",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=Komodo_National_Park&params=8_32_36_S_119_29_22_E_",
+  "file": "more-30.md"
  }
 ]

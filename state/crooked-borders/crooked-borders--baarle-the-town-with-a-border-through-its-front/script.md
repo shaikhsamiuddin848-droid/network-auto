@@ -45,7 +45,7 @@ Format: written + checked by a free AI (not Claude) from the raw sources (Networ
 
 **VO:** Living in a town divided by a border means that even the most mundane tasks require coordination. Utilities are a prime example of this logistical challenge. In Baarle-Hertog, electricity is provided by the Belgian company Eandis, while in Baarle-Nassau, it comes from the Dutch company TenneT. Water is supplied by the Dutch company Brabant Water. Waste disposal is another complex issue; many streets are visited by a rubbish collector twice a week—once for the Dutch side and once for the Belgian side. The recycling centre on Smederijstraat is one of the few places that can be used by the entire population, regardless of which side of the border they live on, demonstrating how the two municipalities have learned to cooperate out of necessity.
 
-# THE FRONT DOOR RULE
+# SHARED SERVICES
 
 ## Scene 8: Emergency Services
 **VISUAL:** real: Joint fire station building · police station sign · emergency vehicle · joint library entrance | AI: emergency-cooperation
@@ -57,7 +57,7 @@ Format: written + checked by a free AI (not Claude) from the raw sources (Networ
 
 **VO:** The differences in legislation between the two countries have historically turned the town into a hub for smuggling and cross-border shopping. In the past, Dutch laws on restaurant closing times were stricter than those in Belgium, leading customers to simply move their tables to the Belgian side of the establishment to continue their evening. Similarly, differences in taxes and regulations have long encouraged smuggling. After the Second World War, butter was a common item smuggled from the Netherlands into Belgium. Today, the trade has shifted to items like fireworks, which are legal to sell in Belgium year-round but heavily restricted in the Netherlands. This has made Baarle a destination for Dutch tourists looking to bypass their own country's stricter regulations.
 
-# THE SMUGGLERS
+# THE WAR YEARS
 
 ## Scene 10: The WWI Exception
 **VISUAL:** real: WWI era archival photo · refugees in a camp · old radio transmitter · historical border fence | AI: wartime-enclave

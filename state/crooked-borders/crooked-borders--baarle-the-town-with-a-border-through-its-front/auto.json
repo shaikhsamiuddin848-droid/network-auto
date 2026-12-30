@@ -83,22 +83,14 @@
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2026-12-29T22:32:20.153Z",
-   "at": "2026-12-29T23:07:27.398Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--baarle-the-town-with-a-border-through-its-front/draft-preview.mp4",
-    "realPct": 52,
-    "aiPct": 3,
-    "warnings": 25,
-    "summary": "78 shots · 11.0 min · real 52% · AI 3% · graphics 12% · stock 33% · 23 video clips · 12 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 2106
+   "note": "99 real Baarle photos and 5 real clips added, wrong stock clips removed (Claude)",
+   "at": "2026-12-29T23:42:28.126Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-29T23:07:27.399Z"
+   "status": "todo",
+   "at": "2026-12-29T23:42:28.129Z"
   },
   "delivery": {
    "status": "todo"
@@ -175,7 +167,12 @@
    "at": "2026-12-29T22:12:58.015Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 78 shots · 11.0 min · real 52% · AI 3% · graphics 12% · stock 33% · 23 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-29T23:42:28.126Z",
+   "stage": "draft",
+   "note": "99 real Baarle photos and 5 real clips added, wrong stock clips removed (Claude)"
   }
  ],
- "updated": "2026-12-29T23:07:27.399Z"
+ "updated": "2026-12-29T23:42:28.129Z"
 }
