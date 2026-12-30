@@ -1,0 +1,62 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Cerro Sarisariñama",
+  "url": "https://en.wikipedia.org/wiki/Cerro_Sarisari%C3%B1ama",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "es",
+  "title": "Sarisariñama",
+  "url": "https://es.wikipedia.org/wiki/Sarisari%C3%B1ama",
+  "file": "wiki-es-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Sinkhole",
+  "url": "https://en.wikipedia.org/wiki/Sinkhole",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Sima Humboldt",
+  "url": "https://en.wikipedia.org/wiki/Sima_Humboldt",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "GeoHack - Cerro Sarisariñama",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=Cerro_Sarisari%C3%B1ama&params=4_33_N_64_14_W_type:landmark",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Sinkholes",
+  "url": "https://www.usgs.gov/special-topic/water-science-school/science/sinkholes?qt-science_center_objects=0#qt-science_center_objects",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "report.pdf",
+  "url": "https://pubs.usgs.gov/circ/1987/0968/report.pdf",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Microsoft Word - Cover_B&W",
+  "url": "https://pubs.usgs.gov/sir/2008/5023/pdf/SIR2008-5023.pdf",
+  "file": "web-8.md"
+ }
+]

@@ -1,0 +1,63 @@
+{
+ "slug": "planeta-extrano--the-sarisarinama-sinkholes",
+ "channel": "planeta-extrano",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T20:01:18.373Z",
+   "at": "2026-12-30T20:03:28.073Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 128
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T20:03:28.074Z",
+   "at": "2026-12-30T20:03:29.462Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-30T20:03:29.463Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-30T20:03:29.463Z"
+}
