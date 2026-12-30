@@ -26,15 +26,15 @@
  {
   "id": "S4",
   "kind": "wikipedia",
-  "title": "Tau tau",
-  "url": "https://en.wikipedia.org/wiki/Tau_tau",
+  "title": "Tana Toraja Regency",
+  "url": "https://en.wikipedia.org/wiki/Tana_Toraja_Regency",
   "file": "more-10.txt"
  },
  {
   "id": "S5",
   "kind": "wikipedia",
-  "title": "Tana Toraja Regency",
-  "url": "https://en.wikipedia.org/wiki/Tana_Toraja_Regency",
+  "title": "Tau tau",
+  "url": "https://en.wikipedia.org/wiki/Tau_tau",
   "file": "more-11.txt"
  },
  {
@@ -42,6 +42,6 @@
   "kind": "web",
   "title": "australianmuseum.net.au/image/Tau-tau-gallery-at-Toraja-burial-site/",
   "url": "http://australianmuseum.net.au/image/Tau-tau-gallery-at-Toraja-burial-site/",
-  "file": "more-19.md"
+  "file": "more-22.md"
  }
 ]

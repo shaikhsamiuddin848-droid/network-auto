@@ -76,8 +76,11 @@
    "seconds": 3288
   },
   "plan": {
-   "status": "waiting",
-   "at": "2026-12-30T19:39:53.076Z"
+   "status": "done",
+   "at": "2026-12-30T19:49:57.187Z",
+   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 118 shots · 16.9 min · real 67% · AI 11% · graphics 5% · stock 17% · 12 video clips (real ≥ 33% required)",
+   "request": null,
+   "error": null
   },
   "draft": {
    "status": "todo"
@@ -125,7 +128,17 @@
    "at": "2026-12-30T18:33:18.005Z",
    "stage": "renders",
    "note": "run on the PC (no Kaggle login in the cloud)"
+  },
+  {
+   "at": "2026-12-30T19:49:49.236Z",
+   "stage": "plan",
+   "note": "Claude: 118 shots · 16.9 min · real 67% · AI 11% · graphics 5% · stock 17% · 12 video clips (real ≥ 33% required) · 50 warnings"
+  },
+  {
+   "at": "2026-12-30T19:49:57.187Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 118 shots · 16.9 min · real 67% · AI 11% · graphics 5% · stock 17% · 12 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-30T19:39:53.076Z"
+ "updated": "2026-12-30T19:49:57.187Z"
 }
