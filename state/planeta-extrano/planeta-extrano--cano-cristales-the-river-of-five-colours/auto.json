@@ -26,45 +26,48 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-29T22:34:57.379Z",
+   "at": "2026-12-30T23:28:49.413Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 2125 words",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-30T13:26:56.458Z",
+   "at": "2026-12-30T23:28:49.415Z",
    "note": "approved online: automatic approval",
-   "error": null
+   "error": null,
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2026-12-30T14:04:38.151Z",
-   "at": "2026-12-30T14:04:40.499Z",
+   "at": "2026-12-30T23:28:49.417Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 13.5
    },
-   "seconds": 2
+   "seconds": 2,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2026-12-30T14:08:43.768Z",
-   "at": "2026-12-30T14:30:50.942Z",
+   "at": "2026-12-30T23:28:49.418Z",
    "result": {
     "photos": 140,
     "searched": 16
    },
-   "seconds": 1325
+   "seconds": 1325,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2026-12-30T14:33:42.239Z",
-   "at": "2026-12-30T14:40:22.647Z",
+   "at": "2026-12-30T23:28:49.420Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 25,
@@ -73,29 +76,45 @@
     "skipped": null,
     "clips": 12
    },
-   "seconds": 400
+   "seconds": 400,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-30T22:50:51.404Z",
+   "at": "2026-12-30T23:28:49.421Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: ",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-30T23:28:49.423Z"
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-30T23:28:49.425Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-30T23:28:49.426Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-30T23:28:49.428Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-30T23:28:49.429Z"
   }
  },
  "log": [
@@ -190,5 +209,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: "
   }
  ],
- "updated": "2026-12-30T22:50:51.404Z"
+ "updated": "2026-12-30T23:28:49.429Z"
 }
