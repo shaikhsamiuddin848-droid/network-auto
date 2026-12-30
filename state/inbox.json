@@ -1084,5 +1084,14 @@
   "url": "",
   "at": "2026-12-30T01:38:10.605Z",
   "from": "network-hq"
+ },
+ {
+  "id": "43a5a1f0-9d3d-4eef-b45e-d7a941f13122",
+  "type": "start",
+  "slug": "planeta-extrano--roraima-the-island-in-the-sky",
+  "channel": "planeta-extrano",
+  "topic": "Roraima: the island in the sky",
+  "at": "2026-12-30T02:35:45.289Z",
+  "from": "network-hq"
  }
 ]
