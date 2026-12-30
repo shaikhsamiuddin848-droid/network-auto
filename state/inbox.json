@@ -1245,5 +1245,15 @@
   "url": "",
   "at": "2026-12-30T15:53:17.311Z",
   "from": "network-hq"
+ },
+ {
+  "id": "43063a70-ff6b-431c-8d11-49e3b21cd57c",
+  "type": "reject",
+  "slug": "bumi-aneh--kakaban-s-jellyfish-lake",
+  "gate": "approve_script",
+  "note": "Tell it as a story in everyday spoken Indonesian, at most three numbers per scene, explain clearly why the jellyfish lost their sting and how the lake was cut off from the sea, with the fear ladder from level 1 to 10.",
+  "url": "",
+  "at": "2026-12-30T15:53:22.231Z",
+  "from": "network-hq"
  }
 ]
