@@ -1,6 +1,6 @@
 You are the picture editor for the faceless YouTube channel CROOKED BORDERS (English, engine E1 Doc-VO). Video: "Bir Tawil: the land two countries refuse to claim".
 I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
-FORMAT "BOTH SIDES": this side vs that side: what each country says or does on its side of the line (the map is only shown, never mention a map or a line being drawn)
+FORMAT "BOTH SIDES": the map line is drawn live; this side vs that side
 SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): card (THE LINE), dateline (DRAWN IN), versus (THIS SIDE / THAT SIDE).
 
 YOUR JOB: choose the picture for every sentence and return the edit plan.

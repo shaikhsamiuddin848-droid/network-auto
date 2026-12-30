@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:05:38.465Z",
+ "updated": "2026-12-30T23:07:10.047Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3662,8 +3662,8 @@
    "error": null,
    "title": "El río de los cinco colores que brota de la piedra",
    "updated": "2026-12-30T22:50:51.404Z",
-   "preview": null,
-   "final": null
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/draft-preview.mp4",
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/planeta-extrano--cano-cristales-the-river-of-five-colours.mp4"
   },
   {
    "slug": "bumi-aneh--komodo-island",
@@ -3728,7 +3728,7 @@
    "error": null,
    "title": "El relámpago que no calla: Catatumbo, la tormenta eterna",
    "updated": "2026-12-30T22:49:58.149Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--catatumbo-lightning/draft-preview.mp4",
    "final": null
   },
   {
@@ -3820,13 +3820,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T22:54:53.106Z",
+   "since": "2026-12-30T23:07:00.707Z",
    "stage": "plan",
    "stageStatus": "waiting",
    "who": "claude",
    "error": null,
    "title": "Bir Tawil: the land two countries refuse to claim",
-   "updated": "2026-12-30T22:54:53.106Z",
+   "updated": "2026-12-30T23:07:00.707Z",
    "preview": null,
    "final": null
   },
