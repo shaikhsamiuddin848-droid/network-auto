@@ -177,7 +177,7 @@ export async function sync() {
   engine(); git("add", "-A", "engine");
   if (git("status", "--porcelain", "engine").trim()) { git("commit", "-q", "-m", "engine update from the PC"); pushRetry(); console.log("pushed engine"); }
   else if (+git("rev-list", "--count", "origin/main..HEAD").trim()) { pushRetry(); console.log("pushed code changes"); } // commits made on this PC
-  if (cfg.runIn !== "pc") { await pcVoice(); console.log("cloud mode: videos run in GitHub Actions"); return; }
+  if (cfg.runIn !== "pc") { if (!process.argv.includes("code")) await pcVoice(); console.log("cloud mode: videos run in GitHub Actions"); return; }
   await loadPacket();
   const go = await applyInbox();
   for (const t of loadQueue().videos.filter((t) => t.status === "active")) {
