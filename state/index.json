@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:27:47.299Z",
+ "updated": "2026-12-30T11:41:36.488Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3582,20 +3582,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T10:45:36.809Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "The U.S. Town You Must Drive Through Canada To Reach",
-   "updated": "2026-12-30T10:45:36.809Z",
+   "updated": "2026-12-30T11:10:44.060Z",
    "preview": null,
    "final": null
   },
@@ -3694,8 +3694,8 @@
    "who": "user",
    "error": null,
    "title": "Pulau Komodo: Saat Naga Dianggap Saudara Kembar",
-   "updated": "2026-12-30T11:27:28.888Z",
-   "preview": null,
+   "updated": "2026-12-30T10:28:31.072Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--komodo-island/draft-preview.mp4",
    "final": null
   },
   {
