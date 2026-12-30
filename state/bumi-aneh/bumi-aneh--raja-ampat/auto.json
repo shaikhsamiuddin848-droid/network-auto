@@ -26,46 +26,50 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-29T21:35:34.396Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1747 words",
+   "at": "2026-12-30T15:01:42.276Z",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-30T10:16:29.417Z",
-   "note": "approved online: automatic approval",
-   "error": null
+   "at": "2026-12-30T15:01:42.282Z",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it",
+   "error": null,
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2026-12-30T10:50:29.461Z",
-   "at": "2026-12-30T11:04:13.862Z",
-   "note": "run on the PC (repo secret AI33_API_KEY missing)",
+   "at": "2026-12-30T15:01:42.285Z",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it",
    "result": {
     "credits": 0,
     "minutes": 13.4
    },
-   "seconds": 824
+   "seconds": 824,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2026-12-30T11:08:01.669Z",
-   "at": "2026-12-30T11:50:03.047Z",
+   "at": "2026-12-30T15:01:42.289Z",
    "result": {
     "photos": 140,
     "searched": 52
    },
-   "seconds": 2520
+   "seconds": 2520,
+   "request": null,
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2026-12-30T11:53:45.718Z",
-   "at": "2026-12-30T12:01:24.719Z",
-   "note": "run on the PC (no Kaggle login in the cloud)",
+   "at": "2026-12-30T15:01:42.292Z",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it",
    "result": {
     "ai": 18,
     "real": 151,
@@ -73,41 +77,40 @@
     "skipped": null,
     "clips": 11
    },
-   "seconds": 459
+   "seconds": 459,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-30T12:32:27.273Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 113 shots · 13.4 min · real 55% · AI 18% · graphics 1% · stock 26% · 14 video clips (real ≥ 33% required)",
+   "at": "2026-12-30T15:01:42.295Z",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2026-12-30T13:04:29.642Z",
-   "at": "2026-12-30T14:03:04.369Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--raja-ampat/draft-preview.mp4",
-    "realPct": 55,
-    "aiPct": 18,
-    "warnings": 29,
-    "summary": "113 shots · 13.4 min · real 55% · AI 18% · graphics 1% · stock 26% · 14 video clips · 12 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 3513
+   "at": "2026-12-30T15:01:42.300Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-30T14:03:04.370Z"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-30T15:01:42.303Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-30T15:01:42.306Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-30T15:01:42.310Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-30T15:01:42.313Z"
   }
  },
  "log": [
@@ -185,7 +188,37 @@
    "at": "2026-12-30T12:32:27.273Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 113 shots · 13.4 min · real 55% · AI 18% · graphics 1% · stock 26% · 14 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-30T15:01:42.276Z",
+   "stage": "factcheck",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T15:01:42.282Z",
+   "stage": "approve_script",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T15:01:42.285Z",
+   "stage": "voice",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T15:01:42.289Z",
+   "stage": "photos",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T15:01:42.292Z",
+   "stage": "renders",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T15:01:42.295Z",
+   "stage": "plan",
+   "note": "script rewritten + checked by Claude, voice and picture plan made from it"
   }
  ],
- "updated": "2026-12-30T14:03:04.370Z"
+ "updated": "2026-12-30T15:01:42.313Z"
 }

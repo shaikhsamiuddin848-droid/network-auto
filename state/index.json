@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:59:21.774Z",
+ "updated": "2026-12-30T15:29:09.214Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3616,20 +3616,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T14:03:04.370Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2026-12-30T15:01:42.300Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Raja Ampat: Surga yang Terluka",
-   "updated": "2026-12-30T14:03:04.370Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--raja-ampat/draft-preview.mp4",
+   "updated": "2026-12-30T15:01:42.313Z",
+   "preview": null,
    "final": null
   },
   {

@@ -26,3 +26,12 @@ Changes from draft:
 - Left out: specific district names (24 districts), exact coordinates, full king lists, all liveaboard names, specific resort names, detailed colonial admin structure, all ethnic sub-groups, all language names, all university names, all mining company details beyond Gag/Kawe/Manuran, all infrastructure project details, all festival details beyond Suling Tambur basics.
 
 Result: 1747 words (~12 min), 15 scenes, 6 chapters, 18 AI stills. Title: "Raja Ampat: Surga yang Terluka"
+
+
+## Rewritten by Claude, 2026-12-30
+Whole script rewritten in plain spoken Indonesian from S1-S9. The first version told 2017 news as if it were today, was a list of numbers, and had "bajak laut" (pirates) without a source.
+Newer facts checked on the web:
+- 10 June 2025: permits of four of five nickel companies revoked, PT Gag Nikel stays (setkab.go.id, mongabay.com 2025/06, Jakarta Post).
+- 62 zebra sharks released by January 2026 (visitsealife.com Sydney update, March 2026).
+- Later joint survey: more than 18,000 m2 of reef damaged (Jakarta Post 22 March 2017); insurer to pay (Jakarta Post 27 June 2017); restoration on hold (mongabay.com 2017/06). The final amount paid was not found, so the script does not name one.
+- Hand prints: "about 50,000 years" is one estimate (S2), said as uncertain.
