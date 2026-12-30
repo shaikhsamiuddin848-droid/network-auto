@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:34:52.791Z",
+ "updated": "2026-12-30T01:36:47.788Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3418,19 +3418,19 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T00:22:52.357Z",
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-30T01:36:14.563Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "El cementerio de trenes de Uyuni: gigantes de acero olvidados",
-   "updated": "2026-12-30T00:22:52.362Z",
+   "updated": "2026-12-30T01:36:14.563Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--uyuni-s-train-cemetery/draft-preview.mp4",
    "final": null
   },

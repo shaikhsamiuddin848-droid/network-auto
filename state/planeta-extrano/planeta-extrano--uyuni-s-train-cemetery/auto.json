@@ -83,14 +83,23 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "note": "real train cemetery photos added, wrong clips removed, 4 script lines and voices corrected (Claude)",
-   "at": "2026-12-30T00:22:52.357Z"
+   "at": "2026-12-30T01:36:14.563Z",
+   "started": "2026-12-30T00:50:35.684Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--uyuni-s-train-cemetery/draft-preview.mp4",
+    "realPct": 99,
+    "aiPct": 0,
+    "warnings": 0,
+    "summary": "161 shots · 14.9 min · real 99% · AI 0% · graphics 0% · stock 1% · 1 video clips · 10 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 2738
   },
   "approve_draft": {
-   "status": "todo",
-   "at": "2026-12-30T00:22:52.362Z"
+   "status": "waiting",
+   "at": "2026-12-30T01:36:14.563Z"
   },
   "delivery": {
    "status": "todo"
@@ -184,5 +193,5 @@
    "note": "real train cemetery photos added, wrong clips removed, 4 script lines and voices corrected (Claude)"
   }
  ],
- "updated": "2026-12-30T00:22:52.362Z"
+ "updated": "2026-12-30T01:36:14.563Z"
 }
