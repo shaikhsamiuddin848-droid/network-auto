@@ -1351,5 +1351,15 @@
   "topic": "The Sarisariñama sinkholes",
   "at": "2026-12-30T20:00:44.067Z",
   "from": "network-hq"
+ },
+ {
+  "id": "582ab754-b20d-40e4-8072-7e505333202d",
+  "type": "approve",
+  "slug": "crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-30T21:20:46.627Z",
+  "from": "network-hq"
  }
 ]
