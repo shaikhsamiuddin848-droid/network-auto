@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:41:12.639Z",
+ "updated": "2026-12-30T15:47:56.489Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3629,7 +3629,7 @@
    "error": null,
    "title": "Raja Ampat: Surga yang Terluka",
    "updated": "2026-12-30T15:01:42.313Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--raja-ampat/draft-preview.mp4",
    "final": null
   },
   {
@@ -3682,20 +3682,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T14:17:34.748Z",
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-30T15:47:21.885Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Pulau Komodo: Saat Naga Dianggap Saudara Kembar",
-   "updated": "2026-12-30T14:17:34.761Z",
-   "preview": null,
+   "updated": "2026-12-30T15:47:21.885Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--komodo-island/draft-preview.mp4",
    "final": null
   },
   {

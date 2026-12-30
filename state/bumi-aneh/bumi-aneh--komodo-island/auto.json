@@ -67,14 +67,23 @@
    "at": "2026-12-30T14:17:34.745Z"
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "at": "2026-12-30T14:17:34.748Z"
+   "at": "2026-12-30T15:47:21.884Z",
+   "started": "2026-12-30T14:50:41.292Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--komodo-island/draft-preview.mp4",
+    "realPct": 99,
+    "aiPct": 0,
+    "warnings": 1,
+    "summary": "175 shots · 14.0 min · real 99% · AI 0% · graphics 1% · 28 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 3399
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
-   "at": "2026-12-30T14:17:34.752Z"
+   "at": "2026-12-30T15:47:21.885Z"
   },
   "delivery": {
    "status": "todo",
@@ -189,5 +198,5 @@
    "note": "script rewritten + checked by Claude, voice and picture plan made from it"
   }
  ],
- "updated": "2026-12-30T14:17:34.761Z"
+ "updated": "2026-12-30T15:47:21.885Z"
 }
