@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:40:03.752Z",
+ "updated": "2026-12-30T22:04:27.818Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3811,8 +3811,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3820,13 +3820,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-30T22:04:04.999Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Bir Tawil: the land two countries refuse to claim",
-   "updated": "2026-12-30T21:28:21.491Z",
+   "updated": "2026-12-30T22:04:04.999Z",
    "preview": null,
    "final": null
   },
