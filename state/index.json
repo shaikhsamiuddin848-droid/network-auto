@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:54:49.531Z",
+ "updated": "2026-12-30T02:34:29.447Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3775,8 +3775,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3787,13 +3787,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-29T23:12:59.697Z",
-   "stage": "factcheck",
+   "since": "2026-12-30T02:34:21.899Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-29T23:12:59.697Z",
+   "title": "Pantai Merah Komodo: Tangga Ketakutan di Ujung Daftar Wisata",
+   "updated": "2026-12-30T02:34:23.848Z",
    "preview": null,
    "final": null
   },

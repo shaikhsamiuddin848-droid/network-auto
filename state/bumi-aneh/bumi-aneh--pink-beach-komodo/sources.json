@@ -9,71 +9,50 @@
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "Komodo dragon",
-  "url": "https://en.wikipedia.org/wiki/Komodo_dragon",
-  "file": "more-11.txt"
+  "title": "Labuan Bajo",
+  "url": "https://en.wikipedia.org/wiki/Labuan_Bajo",
+  "file": "more-16.txt"
  },
  {
   "id": "S3",
-  "kind": "wikipedia",
-  "title": "Flores",
-  "url": "https://en.wikipedia.org/wiki/Flores",
-  "file": "more-12.txt"
+  "kind": "web",
+  "title": "wrm.org.uy/articles-from-the-wrm-bulletin/section1/indonesia-the-nature-conservancys-plans-in-komodo-national-park/",
+  "url": "https://wrm.org.uy/articles-from-the-wrm-bulletin/section1/indonesia-the-nature-conservancys-plans-in-komodo-national-park/",
+  "file": "more-24.md"
  },
  {
   "id": "S4",
-  "kind": "wikipedia",
-  "title": "Labuan Bajo",
-  "url": "https://en.wikipedia.org/wiki/Labuan_Bajo",
-  "file": "more-14.txt"
+  "kind": "web",
+  "title": "thejakartapost.com/travel/2019/01/21/komodo-national-park-to-be-closed-one-year-for-habitat-restoration.html",
+  "url": "https://www.thejakartapost.com/travel/2019/01/21/komodo-national-park-to-be-closed-one-year-for-habitat-restoration.html",
+  "file": "more-25.md"
  },
  {
   "id": "S5",
   "kind": "web",
-  "title": "wrm.org.uy/articles-from-the-wrm-bulletin/section1/indonesia-the-nature-conservancys-plans-in-komodo-national-park/",
-  "url": "https://wrm.org.uy/articles-from-the-wrm-bulletin/section1/indonesia-the-nature-conservancys-plans-in-komodo-national-park/",
-  "file": "more-23.md"
+  "title": "thejakartapost.com/travel/2019/02/12/government-to-go-ahead-with-komodo-national-park-closure-in-2020.html",
+  "url": "https://www.thejakartapost.com/travel/2019/02/12/government-to-go-ahead-with-komodo-national-park-closure-in-2020.html",
+  "file": "more-26.md"
  },
  {
   "id": "S6",
   "kind": "web",
-  "title": "thejakartapost.com/travel/2019/01/21/komodo-national-park-to-be-closed-one-year-for-habitat-restoration.html",
-  "url": "https://www.thejakartapost.com/travel/2019/01/21/komodo-national-park-to-be-closed-one-year-for-habitat-restoration.html",
-  "file": "more-24.md"
+  "title": "en.antaranews.com/news/265807/indonesia-cancels-decision-to-hike-komodo-national-park-entrance-fee",
+  "url": "https://en.antaranews.com/news/265807/indonesia-cancels-decision-to-hike-komodo-national-park-entrance-fee",
+  "file": "more-27.md"
  },
  {
   "id": "S7",
   "kind": "web",
-  "title": "thejakartapost.com/travel/2019/02/12/government-to-go-ahead-with-komodo-national-park-closure-in-2020.html",
-  "url": "https://www.thejakartapost.com/travel/2019/02/12/government-to-go-ahead-with-komodo-national-park-closure-in-2020.html",
-  "file": "more-25.md"
+  "title": "thejakartapost.com/travel/2019/07/18/komodo-island-to-be-closed-in-2020-agency.html?src=mostviewed&pg=/",
+  "url": "https://www.thejakartapost.com/travel/2019/07/18/komodo-island-to-be-closed-in-2020-agency.html?src=mostviewed&pg=/",
+  "file": "more-29.md"
  },
  {
   "id": "S8",
   "kind": "web",
-  "title": "en.antaranews.com/news/265807/indonesia-cancels-decision-to-hike-komodo-national-park-entrance-fee",
-  "url": "https://en.antaranews.com/news/265807/indonesia-cancels-decision-to-hike-komodo-national-park-entrance-fee",
-  "file": "more-26.md"
- },
- {
-  "id": "S9",
-  "kind": "web",
-  "title": "thejakartapost.com/travel/2019/07/18/komodo-island-to-be-closed-in-2020-agency.html?src=mostviewed&pg=/",
-  "url": "https://www.thejakartapost.com/travel/2019/07/18/komodo-island-to-be-closed-in-2020-agency.html?src=mostviewed&pg=/",
-  "file": "more-28.md"
- },
- {
-  "id": "S10",
-  "kind": "web",
   "title": "en.antaranews.com/news/155038/komodo-national-park-labuan-bajo-reopen-to-domestic-tourists-expats",
   "url": "https://en.antaranews.com/news/155038/komodo-national-park-labuan-bajo-reopen-to-domestic-tourists-expats",
-  "file": "more-29.md"
- },
- {
-  "id": "S11",
-  "kind": "web",
-  "title": "geohack.toolforge.org/geohack.php?pagename=Komodo_National_Park&params=8_32_36_S_119_29_22_E_",
-  "url": "https://geohack.toolforge.org/geohack.php?pagename=Komodo_National_Park&params=8_32_36_S_119_29_22_E_",
   "file": "more-30.md"
  }
 ]
