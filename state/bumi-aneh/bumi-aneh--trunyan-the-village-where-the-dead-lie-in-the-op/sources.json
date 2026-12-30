@@ -26,22 +26,37 @@
  {
   "id": "S4",
   "kind": "wikipedia",
-  "title": "Excarnation",
-  "url": "https://en.wikipedia.org/wiki/Excarnation",
-  "file": "more-15.txt"
+  "lang": "en",
+  "title": "Mount Batur",
+  "url": "https://en.wikipedia.org/wiki/Mount_Batur",
+  "file": "wiki-en-4.txt"
  },
  {
   "id": "S5",
-  "kind": "web",
-  "title": "The Bali village with a magic tree - BBC",
-  "url": "https://www.bbc.com/travel/article/20160606-the-village-that-sails-their-dead-to-rot",
-  "file": "more-17.md"
+  "kind": "wikipedia",
+  "title": "Lake Batur",
+  "url": "https://en.wikipedia.org/wiki/Lake_Batur",
+  "file": "more-10.txt"
  },
  {
   "id": "S6",
+  "kind": "wikipedia",
+  "title": "Excarnation",
+  "url": "https://en.wikipedia.org/wiki/Excarnation",
+  "file": "more-14.txt"
+ },
+ {
+  "id": "S7",
+  "kind": "wikipedia",
+  "title": "Bangli Regency",
+  "url": "https://en.wikipedia.org/wiki/Bangli_Regency",
+  "file": "more-15.txt"
+ },
+ {
+  "id": "S8",
   "kind": "web",
-  "title": "Trunyan: Bali's Open-Air Burial Village | Confinity",
-  "url": "https://www.confinity.com/culture/trunyan-open-air-burial",
-  "file": "more-18.md"
+  "title": "geohack.toolforge.org/geohack.php?pagename=Lake_Batur&params=08_15_30_S_115_24_30_E_type:waterbody_region:CM",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=Lake_Batur&params=08_15_30_S_115_24_30_E_type:waterbody_region:CM",
+  "file": "more-19.md"
  }
 ]
