@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:42:24.599Z",
+ "updated": "2026-12-30T10:06:50.186Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3580,8 +3580,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3589,13 +3589,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-30T10:06:42.590Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "The U.S. Town You Must Drive Through Canada To Reach",
-   "updated": "2026-12-30T09:34:53.273Z",
+   "updated": "2026-12-30T10:06:42.590Z",
    "preview": null,
    "final": null
   },
