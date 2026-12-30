@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:07:04.628Z",
+ "updated": "2026-12-30T20:14:39.580Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3973,8 +3973,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3985,13 +3985,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T16:58:33.197Z",
-   "stage": "factcheck",
+   "since": "2026-12-30T20:13:21.323Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-30T16:58:33.197Z",
+   "title": "Makam Tebing Tana Toraja",
+   "updated": "2026-12-30T20:14:32.322Z",
    "preview": null,
    "final": null
   },
