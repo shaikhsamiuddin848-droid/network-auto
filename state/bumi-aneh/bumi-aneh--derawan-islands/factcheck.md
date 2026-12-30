@@ -15,3 +15,7 @@
 - Perubahan dari draft: Menghapus detail tentang bandara Maratua, festival jazz, dan daftar administratif sesuai permintaan pemilik channel untuk fokus pada cerita alam dan ancaman (fear ladder). Menyesuaikan Level 1-10 untuk membangun ketegangan dari masalah lingkungan hingga ancaman bom ikan dan misteri gua yang belum terjamah.
 
 Result: 1775 words (~12 min), 15 scenes, 7 chapters, 15 AI stills. Title: "Rahasia Gelap di Balik Indahnya Kepulauan Derawan"
+
+
+## Corrected by Claude (2026-12-30)
+Scenes 1, 2, level 7 (Blue Light Cave, S1), level 8 (Barracuda Point, S1), level 9: removed the unsupported 'Pacific plate' and 'no predators' claims (Kakaban's anemone Entacmaea medusivora eats jellyfish).
