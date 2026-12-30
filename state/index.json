@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:15:22.977Z",
+ "updated": "2026-12-30T01:34:52.791Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3537,10 +3537,10 @@
    "slug": "crooked-borders--baarle-the-town-with-a-border-through-its-front",
    "channel": "crooked-borders",
    "topic": "Baarle: the town with a border through its front doors",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-29",
-   "youtube": null,
-   "uploadedAt": null,
+   "youtube": "https://youtu.be/HqkhepmKW94",
+   "uploadedAt": "2026-12-30",
    "stages": {
     "research": "done",
     "script": "done",
