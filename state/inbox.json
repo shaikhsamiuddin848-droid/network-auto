@@ -1205,5 +1205,15 @@
   "topic": "Derawan islands",
   "at": "2026-12-30T14:10:44.488Z",
   "from": "network-hq"
+ },
+ {
+  "id": "f62215b8-166c-4f69-926a-5bbb9113d83e",
+  "type": "approve",
+  "slug": "crooked-borders--why-point-roberts-is-american-but-you-drive-thro",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2026-12-30T14:31:09.713Z",
+  "from": "network-hq"
  }
 ]
