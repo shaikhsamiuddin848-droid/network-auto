@@ -1,0 +1,63 @@
+{
+ "slug": "crooked-borders--the-cooch-behar-enclaves-india-inside-bangladesh",
+ "channel": "crooked-borders",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T12:31:48.600Z",
+   "at": "2026-12-30T12:34:34.267Z",
+   "result": {
+    "sources": 3,
+    "facts": false
+   },
+   "seconds": 164
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T12:34:34.268Z",
+   "at": "2026-12-30T12:34:35.571Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-30T12:34:35.572Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-30T12:34:35.572Z"
+}

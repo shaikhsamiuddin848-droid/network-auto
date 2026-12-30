@@ -1,0 +1,26 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Bangladesh–India enclaves",
+  "url": "https://en.wikipedia.org/wiki/Bangladesh%E2%80%93India_enclaves",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Cooch Behar district",
+  "url": "https://en.wikipedia.org/wiki/Cooch_Behar_district",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Cooch Behar Palace",
+  "url": "https://en.wikipedia.org/wiki/Cooch_Behar_Palace",
+  "file": "wiki-en-3.txt"
+ }
+]
