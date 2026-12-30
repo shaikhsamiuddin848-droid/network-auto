@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:47:56.489Z",
+ "updated": "2026-12-30T15:54:04.460Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3874,8 +3874,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "done",
-    "approve_script": "waiting",
+    "factcheck": "waiting",
+    "approve_script": "rejected",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3886,13 +3886,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T10:11:34.916Z",
-   "stage": "approve_script",
+   "since": "2026-12-30T15:53:59.470Z",
+   "stage": "factcheck",
    "stageStatus": "waiting",
-   "who": "user",
+   "who": "claude",
    "error": null,
    "title": "Misteri Danau Kakaban: Penjara Evolusi di Kalimantan",
-   "updated": "2026-12-30T10:11:34.916Z",
+   "updated": "2026-12-30T15:53:59.470Z",
    "preview": null,
    "final": null
   },

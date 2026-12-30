@@ -25,15 +25,16 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "done",
-   "at": "2026-12-30T10:09:51.831Z",
+   "status": "waiting",
+   "at": "2026-12-30T15:53:59.470Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1949 words",
-   "request": null,
+   "request": "Tell it as a story in everyday spoken Indonesian, at most three numbers per scene, explain clearly why the jellyfish lost their sting and how the lake was cut off from the sea, with the fear ladder from level 1 to 10.",
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-30T10:11:34.916Z"
+   "status": "rejected",
+   "at": "2026-12-30T15:53:59.431Z",
+   "note": "Tell it as a story in everyday spoken Indonesian, at most three numbers per scene, explain clearly why the jellyfish lost their sting and how the lake was cut off from the sea, with the fear ladder from level 1 to 10."
   },
   "voice": {
    "status": "todo"
@@ -78,7 +79,12 @@
    "at": "2026-12-30T10:09:51.831Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1949 words"
+  },
+  {
+   "at": "2026-12-30T15:53:59.431Z",
+   "stage": "approve_script",
+   "note": "Tell it as a story in everyday spoken Indonesian, at most three numbers per scene, explain clearly why the jellyfish lost their sting and how the lake was cut off from the sea, with the fear ladder from level 1 to 10."
   }
  ],
- "updated": "2026-12-30T10:11:34.916Z"
+ "updated": "2026-12-30T15:53:59.470Z"
 }
