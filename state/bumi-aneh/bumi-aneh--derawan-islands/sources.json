@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Derawan Islands",
+  "url": "https://en.wikipedia.org/wiki/Derawan_Islands",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "id",
+  "title": "Kepulauan Derawan",
+  "url": "https://id.wikipedia.org/wiki/Kepulauan_Derawan",
+  "file": "wiki-id-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "List of islands of Indonesia",
+  "url": "https://en.wikipedia.org/wiki/List_of_islands_of_Indonesia",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Satomi's pygmy seahorse",
+  "url": "https://en.wikipedia.org/wiki/Satomi%27s_pygmy_seahorse",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "13 Prehistoric Caves Await Cavers in Derawan Islands",
+  "url": "http://en.tempo.co/read/news/2015/08/26/199695050/13-Prehistoric-Caves-Await-Cavers-in-Derawan-Islands",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "GeoHack - Derawan Islands",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=Derawan_Islands&params=2_15_N_118_25_E_source:kolossus-frwiki",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "\"Derawan Islands\" -wikipedia - Google Search",
+  "url": "https://www.google.com/search?as_eq=wikipedia&q=%22Derawan+Islands%22",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Search results | JSTOR",
+  "url": "https://www.jstor.org/action/doBasicSearch?Query=%22Derawan+Islands%22&acc=on&wc=on",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Latest Indonesia News - ANTARA News",
+  "url": "http://www.antara.co.id/en/arc/2007/5/17/indonesia-counts-its-islands-before-its-too-late/",
+  "file": "web-9.md"
+ }
+]

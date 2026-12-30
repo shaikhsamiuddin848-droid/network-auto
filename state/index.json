@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:08:00.784Z",
+ "updated": "2026-12-30T14:13:53.994Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3596,7 +3596,7 @@
    "error": null,
    "title": "The U.S. Town You Must Drive Through Canada To Reach",
    "updated": "2026-12-30T12:48:39.465Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--why-point-roberts-is-american-but-you-drive-thro/draft-preview.mp4",
    "final": null
   },
   {
@@ -3926,6 +3926,39 @@
    "error": null,
    "title": "The Jute Field Inside Three Countries",
    "updated": "2026-12-30T12:55:33.280Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "bumi-aneh--derawan-islands",
+   "channel": "bumi-aneh",
+   "topic": "Derawan islands",
+   "status": "active",
+   "added": "2026-12-30",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-30T14:13:47.457Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-30T14:13:47.457Z",
    "preview": null,
    "final": null
   }
