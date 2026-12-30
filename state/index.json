@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:34:13.785Z",
+ "updated": "2026-12-30T15:41:01.218Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3648,20 +3648,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T14:59:07.357Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "El río de los cinco colores que brota de la piedra",
-   "updated": "2026-12-30T14:59:07.357Z",
+   "updated": "2026-12-30T15:11:23.718Z",
    "preview": null,
    "final": null
   },
