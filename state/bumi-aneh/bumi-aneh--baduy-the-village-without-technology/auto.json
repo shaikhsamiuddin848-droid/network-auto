@@ -1,0 +1,63 @@
+{
+ "slug": "bumi-aneh--baduy-the-village-without-technology",
+ "channel": "bumi-aneh",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T22:36:41.658Z",
+   "at": "2026-12-30T22:38:17.756Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 95
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T22:38:17.757Z",
+   "at": "2026-12-30T22:38:18.976Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-30T22:38:18.977Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-30T22:38:18.977Z"
+}
