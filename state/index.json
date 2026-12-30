@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:51:43.549Z",
+ "updated": "2026-12-30T14:58:00.211Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3647,21 +3647,21 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
-    "plan": "todo",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T14:30:52.664Z",
-   "stage": "renders",
-   "stageStatus": "failed",
-   "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "since": "2026-12-30T14:40:22.649Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
    "title": "El río de los cinco colores que brota de la piedra",
-   "updated": "2026-12-30T14:30:52.664Z",
+   "updated": "2026-12-30T14:40:22.649Z",
    "preview": null,
    "final": null
   },
@@ -3695,7 +3695,7 @@
    "error": null,
    "title": "Pulau Komodo: Saat Naga Dianggap Saudara Kembar",
    "updated": "2026-12-30T14:17:34.761Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--komodo-island/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -3777,7 +3777,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "running",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3787,13 +3787,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T14:51:36.643Z",
+   "since": "2026-12-30T14:54:21.794Z",
    "stage": "voice",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "Pantai Merah Komodo: Tangga Ketakutan di Ujung Daftar Wisata",
-   "updated": "2026-12-30T14:51:36.644Z",
+   "updated": "2026-12-30T14:54:21.794Z",
    "preview": null,
    "final": null
   },
