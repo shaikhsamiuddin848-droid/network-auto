@@ -1225,5 +1225,15 @@
   "url": "",
   "at": "2026-12-30T14:50:44.595Z",
   "from": "network-hq"
+ },
+ {
+  "id": "00079094-815e-40d1-94d4-32db6b2c9372",
+  "type": "approve",
+  "slug": "bumi-aneh--komodo-island",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2026-12-30T15:52:32.510Z",
+  "from": "network-hq"
  }
 ]
