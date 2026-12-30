@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Angel Falls",
+  "url": "https://en.wikipedia.org/wiki/Angel_Falls",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "es",
+  "title": "Salto Ángel",
+  "url": "https://es.wikipedia.org/wiki/Salto_%C3%81ngel",
+  "file": "wiki-es-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Jimmie Angel",
+  "url": "https://en.wikipedia.org/wiki/Jimmie_Angel",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Tugela Falls",
+  "url": "https://en.wikipedia.org/wiki/Tugela_Falls",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Hugo Chávez renames Angel Falls",
+  "url": "https://www.theguardian.com/world/2009/dec/21/chavez-renames-angel-falls-waterfall",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "VIAF",
+  "url": "https://viaf.org/viaf/315134318",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Kerepakupai Merú,  Venezuela - World Waterfall Database",
+  "url": "https://www.worldwaterfalldatabase.com/index.php/waterfall/1",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "GeoHack - Angel Falls",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=Angel_Falls&params=5_58_03_N_62_32_08_W_type:waterbody_scale:50000",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Jimmie Angel and Angel Falls - The truth behind the legend",
+  "url": "http://www.venezuelanodyssey.blogspot.com/2007/11/jimmie-angel-and-angel-falls-truth.html",
+  "file": "web-9.md"
+ }
+]

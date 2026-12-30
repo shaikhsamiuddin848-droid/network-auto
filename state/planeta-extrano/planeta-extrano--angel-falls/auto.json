@@ -1,0 +1,63 @@
+{
+ "slug": "planeta-extrano--angel-falls",
+ "channel": "planeta-extrano",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T22:46:15.806Z",
+   "at": "2026-12-30T22:47:43.423Z",
+   "result": {
+    "sources": 9,
+    "facts": false
+   },
+   "seconds": 86
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T22:47:43.424Z",
+   "at": "2026-12-30T22:47:44.607Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-30T22:47:44.608Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-30T22:47:44.608Z"
+}
