@@ -891,9 +891,10 @@
    "slug": "bumi-aneh--komodo-island",
    "channel": "bumi-aneh",
    "topic": "Komodo Island",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-29",
-   "started": "2026-12-29T21:05:44.371Z"
+   "started": "2026-12-29T21:05:44.371Z",
+   "doneAt": "2026-12-30"
   },
   {
    "slug": "planeta-extrano--catatumbo-lightning",

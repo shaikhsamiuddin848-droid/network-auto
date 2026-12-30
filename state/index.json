@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:10:48.167Z",
+ "updated": "2026-12-30T16:12:29.438Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3669,7 +3669,7 @@
    "slug": "bumi-aneh--komodo-island",
    "channel": "bumi-aneh",
    "topic": "Komodo Island",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-29",
    "youtube": null,
    "uploadedAt": null,
@@ -3683,20 +3683,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-30T15:47:21.885Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Pulau Komodo: Saat Naga Dianggap Saudara Kembar",
-   "updated": "2026-12-30T15:47:21.885Z",
+   "updated": "2026-12-30T16:11:29.026Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--komodo-island/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--komodo-island/bumi-aneh--komodo-island.mp4"
   },
   {
    "slug": "planeta-extrano--catatumbo-lightning",

@@ -81,24 +81,43 @@
    "seconds": 3399
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
-   "at": "2026-12-30T15:47:21.885Z"
+   "at": "2026-12-30T15:53:43.249Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "at": "2026-12-30T14:17:34.755Z"
+   "at": "2026-12-30T16:11:21.825Z",
+   "started": "2026-12-30T15:53:43.274Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/52786278917"
+   },
+   "seconds": 1057
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "at": "2026-12-30T14:17:34.757Z"
+   "at": "2026-12-30T16:11:21.824Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/bumi-aneh--komodo-island.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "at": "2026-12-30T14:17:34.761Z"
+   "at": "2026-12-30T16:11:29.026Z",
+   "started": "2026-12-30T16:11:21.825Z",
+   "result": {
+    "descriptionChars": 1887,
+    "chapters": 6,
+    "pinnedComments": 3,
+    "thumbs": 3
+   },
+   "seconds": 6
   }
  },
  "log": [
@@ -196,7 +215,17 @@
    "at": "2026-12-30T14:17:34.745Z",
    "stage": "plan",
    "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T15:53:43.249Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-30T16:11:21.824Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-30T15:47:21.885Z"
+ "updated": "2026-12-30T16:11:29.026Z"
 }
