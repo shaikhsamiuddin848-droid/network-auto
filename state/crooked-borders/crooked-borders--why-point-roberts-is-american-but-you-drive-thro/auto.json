@@ -102,24 +102,43 @@
    "seconds": 2302
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
-   "at": "2026-12-30T14:29:06.321Z"
+   "at": "2026-12-30T14:31:55.825Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "at": "2026-12-30T12:48:39.461Z"
+   "at": "2026-12-30T14:44:19.709Z",
+   "started": "2026-12-30T14:31:55.855Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/52770877170"
+   },
+   "seconds": 742
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "at": "2026-12-30T12:48:39.463Z"
+   "at": "2026-12-30T14:44:19.709Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/crooked-borders--why-point-roberts-is-american-but-you-drive-thro.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "at": "2026-12-30T12:48:39.465Z"
+   "at": "2026-12-30T14:44:24.664Z",
+   "started": "2026-12-30T14:44:19.710Z",
+   "result": {
+    "descriptionChars": 1730,
+    "chapters": 5,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 3
   }
  },
  "log": [
@@ -202,7 +221,17 @@
    "at": "2026-12-30T12:48:39.454Z",
    "stage": "plan",
    "note": "script rewritten + checked by Claude, voice and picture plan made from it"
+  },
+  {
+   "at": "2026-12-30T14:31:55.825Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-30T14:44:19.709Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-30T14:29:06.321Z"
+ "updated": "2026-12-30T14:44:24.664Z"
 }
