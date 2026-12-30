@@ -1304,5 +1304,14 @@
   "url": "",
   "at": "2026-12-30T16:41:14.003Z",
   "from": "network-hq"
+ },
+ {
+  "id": "6b11b9bb-2936-41c8-8341-b9ee0bc04a28",
+  "type": "start",
+  "slug": "bumi-aneh--tana-toraja-s-cliff-graves",
+  "channel": "bumi-aneh",
+  "topic": "Tana Toraja's cliff graves",
+  "at": "2026-12-30T16:55:46.804Z",
+  "from": "network-hq"
  }
 ]
