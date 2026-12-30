@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:31:21.731Z",
+ "updated": "2026-12-30T09:36:19.047Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3579,7 +3579,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3589,13 +3589,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T09:31:16.880Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "The U.S. Town You Must Drive Through Canada To Reach",
-   "updated": "2026-12-30T09:31:16.880Z",
+   "updated": "2026-12-30T09:34:53.273Z",
    "preview": null,
    "final": null
   },
@@ -3688,7 +3688,7 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T06:37:22.804Z",
+   "since": "2026-12-30T09:32:26.828Z",
    "stage": "approve_draft",
    "stageStatus": "waiting",
    "who": "user",
