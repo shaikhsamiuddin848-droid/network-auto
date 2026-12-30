@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:49:52.947Z",
+ "updated": "2026-12-30T14:51:43.549Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3695,7 +3695,7 @@
    "error": null,
    "title": "Pulau Komodo: Saat Naga Dianggap Saudara Kembar",
    "updated": "2026-12-30T14:17:34.761Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--komodo-island/draft-preview.mp4",
    "final": null
   },
   {
@@ -3776,8 +3776,8 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
-    "voice": "todo",
+    "approve_script": "done",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3787,13 +3787,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T02:35:40.179Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
-   "error": null,
+   "since": "2026-12-30T14:51:36.643Z",
+   "stage": "voice",
+   "stageStatus": "failed",
+   "who": "auto",
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "Pantai Merah Komodo: Tangga Ketakutan di Ujung Daftar Wisata",
-   "updated": "2026-12-30T02:35:40.179Z",
+   "updated": "2026-12-30T14:51:36.644Z",
    "preview": null,
    "final": null
   },
