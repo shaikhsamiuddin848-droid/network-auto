@@ -103,16 +103,36 @@
    "error": null
   },
   "delivery": {
-   "status": "failed",
-   "error": "cloud render failure: https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/52722165354",
-   "started": "2026-12-30T09:30:36.422Z",
-   "at": "2026-12-30T10:20:47.877Z"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T10:29:47.417Z",
+   "at": "2026-12-30T12:08:04.749Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/52731966123"
+   },
+   "seconds": 5896
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/sleepy-cosmos--a-slow-journey-from-earth-to-the-edge-of-the-uni.mp4"
+   },
+   "at": "2026-12-30T12:08:04.749Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T12:08:04.749Z",
+   "at": "2026-12-30T12:08:09.763Z",
+   "result": {
+    "descriptionChars": 2403,
+    "chapters": 10,
+    "pinnedComments": 3,
+    "thumbs": 3
+   },
+   "seconds": 4
   }
  },
  "log": [
@@ -155,7 +175,12 @@
    "at": "2026-12-29T19:46:21.092Z",
    "stage": "approve_draft",
    "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-30T12:08:04.749Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-30T10:20:47.877Z"
+ "updated": "2026-12-30T12:08:09.763Z"
 }
