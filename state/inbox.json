@@ -1332,5 +1332,15 @@
   "topic": "Trunyan: the village where the dead lie in the open",
   "at": "2026-12-30T19:00:44.317Z",
   "from": "network-hq"
+ },
+ {
+  "id": "1dbc1b4a-6827-4f2f-82a3-8cf3aef72e98",
+  "type": "approve",
+  "slug": "planeta-extrano--cano-cristales-the-river-of-five-colours",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-30T19:40:44.834Z",
+  "from": "network-hq"
  }
 ]
