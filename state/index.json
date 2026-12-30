@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:36:47.788Z",
+ "updated": "2026-12-30T01:54:49.531Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3405,7 +3405,7 @@
    "slug": "planeta-extrano--uyuni-s-train-cemetery",
    "channel": "planeta-extrano",
    "topic": "Uyuni's train cemetery",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-28",
    "youtube": null,
    "uploadedAt": null,
@@ -3419,20 +3419,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-30T01:36:14.563Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "El cementerio de trenes de Uyuni: gigantes de acero olvidados",
-   "updated": "2026-12-30T01:36:14.563Z",
+   "updated": "2026-12-30T01:54:14.800Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--uyuni-s-train-cemetery/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--uyuni-s-train-cemetery/planeta-extrano--uyuni-s-train-cemetery.mp4"
   },
   {
    "slug": "bumi-aneh--kelimutu-s-three-coloured-lakes",

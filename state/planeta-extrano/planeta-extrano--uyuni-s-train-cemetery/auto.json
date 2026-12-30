@@ -98,17 +98,42 @@
    "seconds": 2738
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-30T01:36:14.563Z"
+   "status": "done",
+   "at": "2026-12-30T01:38:53.339Z",
+   "note": "approved online",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T01:38:53.363Z",
+   "at": "2026-12-30T01:54:07.865Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/52656580566"
+   },
+   "seconds": 913
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/planeta-extrano--uyuni-s-train-cemetery.mp4"
+   },
+   "at": "2026-12-30T01:54:07.864Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T01:54:07.865Z",
+   "at": "2026-12-30T01:54:14.800Z",
+   "result": {
+    "descriptionChars": 1401,
+    "chapters": 5,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 6
   }
  },
  "log": [
@@ -191,7 +216,17 @@
    "at": "2026-12-30T00:22:52.357Z",
    "stage": "draft",
    "note": "real train cemetery photos added, wrong clips removed, 4 script lines and voices corrected (Claude)"
+  },
+  {
+   "at": "2026-12-30T01:38:53.339Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-30T01:54:07.864Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-30T01:36:14.563Z"
+ "updated": "2026-12-30T01:54:14.800Z"
 }
