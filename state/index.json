@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:07:04.370Z",
+ "updated": "2026-12-30T18:23:53.204Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3944,7 +3944,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3952,13 +3952,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T17:33:18.560Z",
+   "since": "2026-12-30T18:23:43.912Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Rahasia Gelap di Balik Indahnya Kepulauan Derawan",
-   "updated": "2026-12-30T17:33:18.560Z",
+   "updated": "2026-12-30T18:23:43.912Z",
    "preview": null,
    "final": null
   },
