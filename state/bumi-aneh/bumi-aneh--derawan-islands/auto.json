@@ -25,15 +25,16 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "done",
-   "at": "2026-12-30T14:26:21.589Z",
+   "status": "waiting",
+   "at": "2026-12-30T16:22:31.050Z",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1955 words",
-   "request": null,
+   "request": "This sounds like a tourist brochure. Leave out the airport, the jazz festival, awards, administration and lists of species. Tell stories in everyday spoken Indonesian: the turtles and their stolen eggs, the tiny seahorse, the dark caves of Maratua, the narrow chimney of Blue Light Cave, the currents, the lake of jellyfish. At most three numbers per scene, a clear fear ladder from level 1 to 10, no goodbye at the end.",
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-30T14:27:09.682Z"
+   "status": "rejected",
+   "at": "2026-12-30T16:22:30.996Z",
+   "note": "This sounds like a tourist brochure. Leave out the airport, the jazz festival, awards, administration and lists of species. Tell stories in everyday spoken Indonesian: the turtles and their stolen eggs, the tiny seahorse, the dark caves of Maratua, the narrow chimney of Blue Light Cave, the currents, the lake of jellyfish. At most three numbers per scene, a clear fear ladder from level 1 to 10, no goodbye at the end."
   },
   "voice": {
    "status": "todo"
@@ -98,7 +99,12 @@
    "at": "2026-12-30T14:26:21.589Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1955 words"
+  },
+  {
+   "at": "2026-12-30T16:22:30.996Z",
+   "stage": "approve_script",
+   "note": "This sounds like a tourist brochure. Leave out the airport, the jazz festival, awards, administration and lists of species. Tell stories in everyday spoken Indonesian: the turtles and their stolen eggs, the tiny seahorse, the dark caves of Maratua, the narrow chimney of Blue Light Cave, the currents, the lake of jellyfish. At most three numbers per scene, a clear fear ladder from level 1 to 10, no goodbye at the end."
   }
  ],
- "updated": "2026-12-30T14:27:09.682Z"
+ "updated": "2026-12-30T16:22:31.050Z"
 }
