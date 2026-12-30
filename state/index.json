@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:09:24.740Z",
+ "updated": "2026-12-30T01:12:33.450Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3794,6 +3794,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-29T23:12:59.697Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim",
+   "channel": "crooked-borders",
+   "topic": "Bir Tawil: the land two countries refuse to claim",
+   "status": "active",
+   "added": "2026-12-30",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-30T01:12:28.159Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-30T01:12:28.159Z",
    "preview": null,
    "final": null
   }
