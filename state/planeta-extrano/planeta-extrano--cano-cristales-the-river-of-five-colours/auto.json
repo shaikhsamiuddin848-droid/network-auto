@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T15:41:53.441Z",
+   "at": "2026-12-30T16:37:51.222Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/draft-preview.mp4",
+    "realPct": 63,
+    "aiPct": 9,
+    "warnings": 46,
+    "summary": "66 shots · 13.5 min · real 63% · AI 9% · graphics 10% · stock 18% · 5 video clips · 13 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 3356
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-30T16:37:51.223Z"
   },
   "delivery": {
    "status": "todo"
@@ -145,5 +157,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 66 shots · 13.5 min · real 63% · AI 9% · graphics 10% · stock 18% · 5 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-30T15:11:23.718Z"
+ "updated": "2026-12-30T16:37:51.223Z"
 }
