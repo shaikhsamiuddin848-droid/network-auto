@@ -93,6 +93,8 @@ function fillRow(row, st, dir, rel) {
   Object.assign(row, { stages: Object.fromEntries(STAGES.map((x) => [x.id, st.stages[x.id]?.status || "todo"])), since: cur ? st.stages[cur.id]?.at || st.stages[cur.id]?.started || null : null, stage: cur?.id || "done", stageStatus: cur ? st.stages[cur.id]?.status : "done", who: cur?.who || null, error: cur ? st.stages[cur.id]?.error?.slice(0, 300) || null : null,
     title: readJson(path.join(dir, "publish.json"), {}).title || null, updated: st.updated || null, preview: rel?.draftPreview || null, final: rel?.final || null });
 }
+const upMark = (slug) => path.join(dirOf(slug), "work/uploading");
+const uploading = (slug) => { try { return Date.now() - statSync(upMark(slug)).mtimeMs < 3 * 3600e3; } catch { return false; } };
 export function exportState() {
   mkdirSync(STATE, { recursive: true });
   const q = loadQueue(), index = [];
@@ -102,7 +104,7 @@ export function exportState() {
     index.push(row);
     // state/ is newer, or the only copy here (a cloud run holds just its own video; the PC may hold an old one): keep it, never overwrite it
     const old = sdir(t.slug), so = readJson(path.join(old, "auto.json"), null), mineF = path.join(dirOf(t.slug), "auto.json");
-    if (!existsSync(mineF) || (so && String(so.updated || "") > String(readJson(mineF, {}).updated || ""))) {
+    if (uploading(t.slug) || !existsSync(mineF) || (so && String(so.updated || "") > String(readJson(mineF, {}).updated || ""))) {
       if (so) fillRow(row, so, old, readJson(path.join(old, "release.json"), null));
       continue;
     }
@@ -279,12 +281,17 @@ export async function pcRenders(slug) {
 function release(slug) {
   return gh(`/releases/tags/${TAG(slug)}`) || gh("/releases", { method: "POST", body: { tag_name: TAG(slug), name: `${chOf(slug)}: ${slug.split("--")[1]}`, body: "Project + render files (made by Network Auto).", prerelease: true } });
 }
+// The new file is uploaded under another name first and only then takes the place of the old one: a long upload or a broken one never leaves the release without it.
 function uploadAsset(rel, file, name = path.basename(file)) {
-  const old = (gh(`/releases/${rel.id}/assets?per_page=100`) || []).find((a) => a.name === name);
-  if (old) gh(`/releases/assets/${old.id}`, { method: "DELETE" });
-  const a = gh(rel.upload_url.replace(/\{.*\}$/, "") + `?name=${encodeURIComponent(name)}`, { method: "POST", file, upload: true });
+  const list = () => gh(`/releases/${rel.id}/assets?per_page=100`) || [], drop = (n) => { for (const x of list().filter((x) => x.name === n)) gh(`/releases/assets/${x.id}`, { method: "DELETE" }); };
+  const tmp = "new-" + name;
+  drop(tmp);
+  const a = gh(rel.upload_url.replace(/\{.*\}$/, "") + `?name=${encodeURIComponent(tmp)}`, { method: "POST", file, upload: true });
+  if (a.size !== undefined && a.size !== statSync(file).size) throw new Error(`${name}: only ${a.size} of ${statSync(file).size} bytes arrived`);
+  drop(name);
+  const b = gh(`/releases/assets/${a.id}`, { method: "PATCH", body: { name } });
   console.log(`✓ uploaded ${name} (${(statSync(file).size / 1e6).toFixed(0)} MB)`);
-  return a;
+  return b;
 }
 function noteRelease(slug, patch) { const f = path.join(dirOf(slug), "work/release.json"); writeJson(f, { ...readJson(f, {}), ...patch, repo: REPO, tag: TAG(slug) }); }
 export function preview(slug) {
@@ -302,12 +309,17 @@ export function render(slug, quality = "delivery", only = []) {
   const tgz = path.join(dirOf(slug), "work/bundle.tgz");
   execFileSync("tar", ["-czf", "../bundle.tgz", "."], { cwd: tmp, stdio: "inherit" });
   const rel = release(slug);
-  uploadAsset(rel, tgz, "bundle.tgz");
-  const scenes = only.length ? only : readdirSync(path.join(ROOT, "graphics/compositions", slug)).filter((f) => /^scene-\d\d\.html$/.test(f)).map((f) => f.slice(6, 8));
+  const all = only.length ? only : readdirSync(path.join(ROOT, "graphics/compositions", slug)).filter((f) => /^scene-\d\d\.html$/.test(f)).map((f) => f.slice(6, 8));
+  // every scene was rendered from this same draft and only the join failed: join again, do not render hours again
+  const as = gh(`/releases/${rel.id}/assets?per_page=100`) || [], b0 = as.find((a) => a.name === "bundle.tgz"), draftAt = loadState(slug).stages.draft?.at || "9";
+  const old = readJson(path.join(dirOf(slug), "work/release.json"), {});
+  const reuse = !only.length && quality === "delivery" && old.quality === "delivery" && b0 && b0.updated_at > draftAt && all.every((n) => as.some((a) => a.name === `scene-${n}.mp4` && a.updated_at > b0.updated_at));
+  if (!reuse) uploadAsset(rel, tgz, "bundle.tgz");
+  const scenes = reuse ? [] : all;
   const started = new Date(Date.now() - 20000).toISOString(); // before the start: GitHub's created_at can be a second earlier than our clock and waitRender would then never find its run
   gh("/actions/workflows/render.yml/dispatches", { method: "POST", body: { ref: "main", inputs: { slug, quality, scenes: JSON.stringify(scenes) } } });
   noteRelease(slug, { renderStarted: started, quality });
-  console.log(`started cloud ${quality} render of ${slug} (${scenes.length} scenes)`);
+  console.log(`started cloud ${quality} render of ${slug} (${reuse ? "join only, scenes reused" : scenes.length + " scenes"})`);
 }
 export async function waitRender(slug, { maxHours = 5 } = {}) {
   const since = readJson(path.join(dirOf(slug), "work/release.json"), {}).renderStarted || new Date(Date.now() - 3600e3).toISOString();
@@ -337,8 +349,9 @@ function packProject(slug) {
   const parts = process.env.NA_CLOUD === "1" ? all : all.slice(0, 1); // from the PC (slow upload) only the project: draft, delivery and finish copy the pictures into graphics/ again (buildScenes)
   if (!parts.length) return;
   const tgz = path.join(ROOT, `project-${slug}.tgz`);
-  execFileSync("tar", ["-czf", path.basename(tgz), "--exclude=work/draft/*.mp4", "--exclude=work/delivery", "--exclude=work/bundle", "--exclude=*.tgz", "--exclude=work/kaggle-*", "--exclude=work/photos/t", ...parts], { cwd: ROOT, stdio: "inherit" });
-  uploadAsset(release(slug), tgz, "project.tgz");
+  if (!process.env.GITHUB_ACTIONS) { mkdirSync(path.dirname(upMark(slug)), { recursive: true }); writeFileSync(upMark(slug), ""); }
+  execFileSync("tar", ["-czf", path.basename(tgz), "--exclude=work/draft/*.mp4", "--exclude=work/delivery", "--exclude=work/uploading", "--exclude=work/bundle", "--exclude=*.tgz", "--exclude=work/kaggle-*", "--exclude=work/photos/t", ...parts], { cwd: ROOT, stdio: "inherit" });
+  try { uploadAsset(release(slug), tgz, "project.tgz"); } finally { rmSync(upMark(slug), { force: true }); }
   rmSync(tgz, { force: true });
 }
 function uploadOutputs(slug) {
