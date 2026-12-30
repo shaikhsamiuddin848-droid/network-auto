@@ -1196,5 +1196,14 @@
   "url": "",
   "at": "2026-12-30T14:01:29.619Z",
   "from": "network-hq"
+ },
+ {
+  "id": "7f004ac3-a293-4449-a198-096124f440de",
+  "type": "start",
+  "slug": "bumi-aneh--derawan-islands",
+  "channel": "bumi-aneh",
+  "topic": "Derawan islands",
+  "at": "2026-12-30T14:10:44.488Z",
+  "from": "network-hq"
  }
 ]
