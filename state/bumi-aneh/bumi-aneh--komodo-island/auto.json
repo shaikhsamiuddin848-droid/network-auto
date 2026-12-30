@@ -98,7 +98,8 @@
   },
   "approve_draft": {
    "status": "waiting",
-   "at": "2026-12-30T06:34:05.021Z"
+   "at": "2026-12-30T06:37:22.804Z",
+   "note": "held: wrong pictures and labels, a corrected version is being made (Claude)"
   },
   "delivery": {
    "status": "todo"
