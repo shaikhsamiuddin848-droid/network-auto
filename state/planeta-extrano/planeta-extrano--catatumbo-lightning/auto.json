@@ -77,28 +77,16 @@
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-30T19:49:57.187Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 118 shots · 16.9 min · real 67% · AI 11% · graphics 5% · stock 17% · 12 video clips (real ≥ 33% required)",
+   "at": "2026-12-30T22:49:58.149Z",
+   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: ",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
-   "error": null,
-   "started": "2026-12-30T20:07:48.631Z",
-   "at": "2026-12-30T21:10:35.582Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--catatumbo-lightning/draft-preview.mp4",
-    "realPct": 67,
-    "aiPct": 11,
-    "warnings": 50,
-    "summary": "118 shots · 16.9 min · real 67% · AI 11% · graphics 5% · stock 17% · 12 video clips · 20 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 3765
+   "status": "todo"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-30T21:10:35.584Z"
+   "status": "todo"
   },
   "delivery": {
    "status": "todo"
@@ -150,7 +138,67 @@
    "at": "2026-12-30T19:49:57.187Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 118 shots · 16.9 min · real 67% · AI 11% · graphics 5% · stock 17% · 12 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-30T22:37:47.043Z",
+   "stage": "plan",
+   "note": "Claude: 119 shots · 16.9 min · real 72% · AI 11% · graphics 4% · stock 13% · 8 video clips · 19 mood shots (real ≥ 33% required) · 49 warnings"
+  },
+  {
+   "at": "2026-12-30T22:38:01.016Z",
+   "stage": "plan",
+   "note": "Claude: 119 shots · 16.9 min · real 74% · AI 10% · graphics 4% · stock 12% · 6 video clips · 18 mood shots (real ≥ 33% required) · 49 warnings"
+  },
+  {
+   "at": "2026-12-30T22:38:04.704Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: "
+  },
+  {
+   "at": "2026-12-30T22:42:29.389Z",
+   "stage": "plan",
+   "note": "Claude: 119 shots · 16.9 min · real 82% · AI 4% · graphics 3% · stock 11% · 6 video clips · 25 mood shots (real ≥ 33% required) · 48 warnings"
+  },
+  {
+   "at": "2026-12-30T22:42:41.619Z",
+   "stage": "plan",
+   "note": "Claude: 119 shots · 16.9 min · real 81% · AI 4% · graphics 4% · stock 11% · 6 video clips · 25 mood shots (real ≥ 33% required) · 49 warnings"
+  },
+  {
+   "at": "2026-12-30T22:42:45.384Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: "
+  },
+  {
+   "at": "2026-12-30T22:46:18.939Z",
+   "stage": "plan",
+   "note": "Claude: 124 shots · 16.9 min · real 86% · AI 3% · graphics 4% · stock 7% · 5 video clips · 21 mood shots (real ≥ 33% required) · 47 warnings"
+  },
+  {
+   "at": "2026-12-30T22:46:30.331Z",
+   "stage": "plan",
+   "note": "Claude: 125 shots · 16.9 min · real 87% · AI 3% · graphics 3% · stock 7% · 5 video clips · 20 mood shots (real ≥ 33% required) · 45 warnings"
+  },
+  {
+   "at": "2026-12-30T22:46:34.150Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: "
+  },
+  {
+   "at": "2026-12-30T22:49:41.112Z",
+   "stage": "plan",
+   "note": "Claude: 139 shots · 16.9 min · real 86% · AI 4% · graphics 4% · stock 6% · 6 video clips · 14 mood shots (real ≥ 33% required) · 34 warnings"
+  },
+  {
+   "at": "2026-12-30T22:49:53.580Z",
+   "stage": "plan",
+   "note": "Claude: 139 shots · 16.9 min · real 87% · AI 4% · graphics 4% · stock 5% · 5 video clips · 13 mood shots (real ≥ 33% required) · 36 warnings"
+  },
+  {
+   "at": "2026-12-30T22:49:58.149Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: "
   }
  ],
- "updated": "2026-12-30T21:10:35.584Z"
+ "updated": "2026-12-30T22:49:58.149Z"
 }

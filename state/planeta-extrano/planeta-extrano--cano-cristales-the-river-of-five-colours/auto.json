@@ -77,62 +77,25 @@
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-30T15:11:23.718Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 66 shots · 13.5 min · real 63% · AI 9% · graphics 10% · stock 18% · 5 video clips (real ≥ 33% required)",
+   "at": "2026-12-30T22:50:51.404Z",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: ",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
-   "error": null,
-   "started": "2026-12-30T15:41:53.441Z",
-   "at": "2026-12-30T16:37:51.222Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/draft-preview.mp4",
-    "realPct": 63,
-    "aiPct": 9,
-    "warnings": 46,
-    "summary": "66 shots · 13.5 min · real 63% · AI 9% · graphics 10% · stock 18% · 5 video clips · 13 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 3356
+   "status": "todo"
   },
   "approve_draft": {
-   "status": "done",
-   "at": "2026-12-30T19:41:22.202Z",
-   "note": "approved online: automatic approval",
-   "error": null
+   "status": "todo"
   },
   "delivery": {
-   "status": "done",
-   "error": null,
-   "started": "2026-12-30T19:41:22.228Z",
-   "at": "2026-12-30T19:55:18.329Z",
-   "result": {
-    "where": "cloud",
-    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/52825980278"
-   },
-   "seconds": 835
+   "status": "todo"
   },
   "mix": {
-   "status": "done",
-   "note": "mixed in the cloud (-14 LUFS, no watermark)",
-   "result": {
-    "file": "output/<channel>/planeta-extrano--cano-cristales-the-river-of-five-colours.mp4"
-   },
-   "at": "2026-12-30T19:55:18.323Z"
+   "status": "todo"
   },
   "finish": {
-   "status": "done",
-   "error": null,
-   "started": "2026-12-30T19:55:18.339Z",
-   "at": "2026-12-30T19:55:25.328Z",
-   "result": {
-    "descriptionChars": 2292,
-    "chapters": 4,
-    "pinnedComments": 1,
-    "thumbs": 3
-   },
-   "seconds": 5
+   "status": "todo"
   }
  },
  "log": [
@@ -182,15 +145,50 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 66 shots · 13.5 min · real 63% · AI 9% · graphics 10% · stock 18% · 5 video clips (real ≥ 33% required)"
   },
   {
-   "at": "2026-12-30T19:41:22.202Z",
-   "stage": "approve_draft",
-   "note": "approved online: automatic approval"
+   "at": "2026-12-30T22:38:46.619Z",
+   "stage": "plan",
+   "note": "Claude: 69 shots · 13.5 min · real 68% · AI 11% · graphics 3% · stock 18% · 5 video clips · 13 mood shots (real ≥ 33% required) · 47 warnings"
   },
   {
-   "at": "2026-12-30T19:55:18.323Z",
-   "stage": "mix",
-   "note": "mixed in the cloud (-14 LUFS, no watermark)"
+   "at": "2026-12-30T22:38:49.159Z",
+   "stage": "plan",
+   "note": "Claude: 69 shots · 13.5 min · real 74% · AI 5% · graphics 4% · stock 17% · 4 video clips · 11 mood shots (real ≥ 33% required) · 47 warnings"
+  },
+  {
+   "at": "2026-12-30T22:38:57.060Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: "
+  },
+  {
+   "at": "2026-12-30T22:47:32.456Z",
+   "stage": "plan",
+   "note": "Claude: 71 shots · 13.5 min · real 77% · AI 4% · graphics 4% · stock 15% · 6 video clips · 10 mood shots (real ≥ 33% required) · 42 warnings"
+  },
+  {
+   "at": "2026-12-30T22:47:40.104Z",
+   "stage": "plan",
+   "note": "Claude: 71 shots · 13.5 min · real 78% · AI 5% · graphics 4% · stock 13% · 5 video clips · 10 mood shots (real ≥ 33% required) · 41 warnings"
+  },
+  {
+   "at": "2026-12-30T22:47:43.986Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: "
+  },
+  {
+   "at": "2026-12-30T22:50:41.536Z",
+   "stage": "plan",
+   "note": "Claude: 97 shots · 13.5 min · real 78% · AI 7% · graphics 3% · stock 12% · 9 video clips · 14 mood shots (real ≥ 33% required) · 20 warnings"
+  },
+  {
+   "at": "2026-12-30T22:50:45.061Z",
+   "stage": "plan",
+   "note": "Claude: 97 shots · 13.5 min · real 78% · AI 7% · graphics 3% · stock 12% · 9 video clips · 14 mood shots (real ≥ 33% required) · 20 warnings"
+  },
+  {
+   "at": "2026-12-30T22:50:51.404Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: "
   }
  ],
- "updated": "2026-12-30T19:55:25.328Z"
+ "updated": "2026-12-30T22:50:51.404Z"
 }
