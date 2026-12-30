@@ -1275,5 +1275,15 @@
   "url": "",
   "at": "2026-12-30T16:21:35.637Z",
   "from": "network-hq"
+ },
+ {
+  "id": "35212406-5ac1-4ecb-a1ba-4eba12910f5f",
+  "type": "reject",
+  "slug": "bumi-aneh--derawan-islands",
+  "gate": "approve_script",
+  "note": "This sounds like a tourist brochure. Leave out the airport, the jazz festival, awards, administration and lists of species. Tell stories in everyday spoken Indonesian: the turtles and their stolen eggs, the tiny seahorse, the dark caves of Maratua, the narrow chimney of Blue Light Cave, the currents, the lake of jellyfish. At most three numbers per scene, a clear fear ladder from level 1 to 10, no goodbye at the end.",
+  "url": "",
+  "at": "2026-12-30T16:21:39.903Z",
+  "from": "network-hq"
  }
 ]
