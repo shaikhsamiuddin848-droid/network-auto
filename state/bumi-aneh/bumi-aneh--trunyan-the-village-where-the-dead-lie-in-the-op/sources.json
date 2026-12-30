@@ -26,44 +26,22 @@
  {
   "id": "S4",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Mount Batur",
-  "url": "https://en.wikipedia.org/wiki/Mount_Batur",
-  "file": "wiki-en-4.txt"
+  "title": "Excarnation",
+  "url": "https://en.wikipedia.org/wiki/Excarnation",
+  "file": "more-15.txt"
  },
  {
   "id": "S5",
   "kind": "web",
-  "title": "Different cultural insights in Bali's Tenganan village",
-  "url": "http://www.thejakartapost.com/travel/2016/11/10/different-cultural-insights-in-balis-tenganan-village.html",
-  "file": "web-5.md"
+  "title": "The Bali village with a magic tree - BBC",
+  "url": "https://www.bbc.com/travel/article/20160606-the-village-that-sails-their-dead-to-rot",
+  "file": "more-17.md"
  },
  {
   "id": "S6",
   "kind": "web",
-  "title": "pdf",
-  "url": "https://journal.uinsgd.ac.id/index.php/Religious/article/download/24250/pdf",
-  "file": "web-6.md"
- },
- {
-  "id": "S7",
-  "kind": "web",
-  "title": "Indigo - Asian Textile Studies",
-  "url": "http://www.asiantextilestudies.com/indigo.html",
-  "file": "web-7.md"
- },
- {
-  "id": "S8",
-  "kind": "web",
-  "title": "Multi-level magma plumbing at Agung and Batur volcanoes increases risk of hazardous eruptions",
-  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6043508",
-  "file": "web-8.md"
- },
- {
-  "id": "S9",
-  "kind": "web",
-  "title": "GeoHack - Mount Batur",
-  "url": "https://geohack.toolforge.org/geohack.php?pagename=Mount_Batur&params=8_14_20_S_115_22_39_E_type:mountain_scale:100000",
-  "file": "web-9.md"
+  "title": "Trunyan: Bali's Open-Air Burial Village | Confinity",
+  "url": "https://www.confinity.com/culture/trunyan-open-air-burial",
+  "file": "more-18.md"
  }
 ]
