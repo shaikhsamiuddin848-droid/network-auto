@@ -32,12 +32,16 @@
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-30T16:41:01.913Z",
-   "note": "This sounds like a tourist brochure. Leave out the airport, the jazz festival, awards, administration and lists of species. Tell stories in everyday spoken Indonesian: the turtles and their stolen eggs, the tiny seahorse, the dark caves of Maratua, the narrow chimney of Blue Light Cave, the currents, the lake of jellyfish. At most three numbers per scene, a clear fear ladder from level 1 to 10, no goodbye at the end."
+   "status": "done",
+   "at": "2026-12-30T16:41:44.127Z",
+   "note": "approved online",
+   "error": null
   },
   "voice": {
-   "status": "todo"
+   "status": "failed",
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "started": "2026-12-30T16:41:44.149Z",
+   "at": "2026-12-30T16:41:46.029Z"
   },
   "photos": {
    "status": "todo"
@@ -159,7 +163,12 @@
    "at": "2026-12-30T16:33:05.486Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1775 words · ⚠ 1 unconfirmed points, see the fact check"
+  },
+  {
+   "at": "2026-12-30T16:41:44.127Z",
+   "stage": "approve_script",
+   "note": "approved online"
   }
  ],
- "updated": "2026-12-30T16:41:01.914Z"
+ "updated": "2026-12-30T16:41:46.029Z"
 }
