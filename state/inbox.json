@@ -1379,5 +1379,14 @@
   "topic": "Baduy: the village without technology",
   "at": "2026-12-30T22:35:44.161Z",
   "from": "network-hq"
+ },
+ {
+  "id": "6faf6fac-c852-480b-b509-b0bd2d73a546",
+  "type": "start",
+  "slug": "planeta-extrano--angel-falls",
+  "channel": "planeta-extrano",
+  "topic": "Angel Falls",
+  "at": "2026-12-30T22:45:43.888Z",
+  "from": "network-hq"
  }
 ]
