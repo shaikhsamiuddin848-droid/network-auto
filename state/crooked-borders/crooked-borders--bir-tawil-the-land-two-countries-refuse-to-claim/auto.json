@@ -17,18 +17,23 @@
    "status": "done",
    "error": null,
    "started": "2026-12-30T01:12:26.921Z",
-   "at": "2026-12-30T01:12:28.158Z",
+   "at": "2026-12-30T01:14:37.913Z",
    "result": {
     "byClaude": true
    },
-   "seconds": 0
+   "seconds": 0,
+   "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-30T01:12:28.159Z"
+   "status": "done",
+   "at": "2026-12-30T01:14:39.495Z",
+   "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 2291 words",
+   "request": null,
+   "error": null
   },
   "approve_script": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-30T01:14:37.916Z"
   },
   "voice": {
    "status": "todo"
@@ -58,6 +63,42 @@
    "status": "todo"
   }
  },
- "log": [],
- "updated": "2026-12-30T01:12:28.159Z"
+ "log": [
+  {
+   "at": "2026-12-30T01:13:56.915Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-30T01:13:56.916Z",
+   "stage": "factcheck",
+   "note": "Claude: 2286 words, 16 scenes"
+  },
+  {
+   "at": "2026-12-30T01:14:01.209Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-30T01:14:01.210Z",
+   "stage": "factcheck",
+   "note": "Claude: 2291 words, 16 scenes"
+  },
+  {
+   "at": "2026-12-30T01:14:37.913Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-30T01:14:37.915Z",
+   "stage": "factcheck",
+   "note": "Claude: 2291 words, 16 scenes"
+  },
+  {
+   "at": "2026-12-30T01:14:39.495Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 2291 words"
+  }
+ ],
+ "updated": "2026-12-30T01:14:39.495Z"
 }

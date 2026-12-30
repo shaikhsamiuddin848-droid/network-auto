@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:12:33.450Z",
+ "updated": "2026-12-30T01:14:44.681Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3431,7 +3431,7 @@
    "error": null,
    "title": "El cementerio de trenes de Uyuni: gigantes de acero olvidados",
    "updated": "2026-12-30T00:22:52.362Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--uyuni-s-train-cemetery/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -3808,8 +3808,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3820,13 +3820,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T01:12:28.159Z",
-   "stage": "factcheck",
+   "since": "2026-12-30T01:14:37.916Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-30T01:12:28.159Z",
+   "title": "Bir Tawil: the land two countries refuse to claim",
+   "updated": "2026-12-30T01:14:39.495Z",
    "preview": null,
    "final": null
   }
