@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:54:56.101Z",
+ "updated": "2026-12-30T14:02:20.032Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3655,13 +3655,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T13:54:51.146Z",
+   "since": "2026-12-30T14:02:12.823Z",
    "stage": "voice",
    "stageStatus": "failed",
    "who": "auto",
    "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "El río de los cinco colores que brota de la piedra",
-   "updated": "2026-12-30T13:54:51.146Z",
+   "updated": "2026-12-30T14:02:12.823Z",
    "preview": null,
    "final": null
   },
