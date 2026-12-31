@@ -1,0 +1,63 @@
+{
+ "slug": "final-sale--blockbuster-s-last-store",
+ "channel": "final-sale",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T21:41:15.639Z",
+   "at": "2026-12-31T21:41:57.709Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 41
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T21:41:57.709Z",
+   "at": "2026-12-31T21:41:59.023Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-31T21:41:59.024Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-31T21:41:59.024Z"
+}

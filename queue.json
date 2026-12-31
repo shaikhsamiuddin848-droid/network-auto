@@ -1066,6 +1066,14 @@
    "status": "active",
    "added": "2026-12-31",
    "started": "2026-12-31T21:15:41.673Z"
+  },
+  {
+   "slug": "final-sale--blockbuster-s-last-store",
+   "channel": "final-sale",
+   "topic": "Blockbuster's last store",
+   "status": "active",
+   "added": "2026-12-31",
+   "started": "2026-12-31T21:40:41.650Z"
   }
  ]
 }
