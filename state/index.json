@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:45:51.063Z",
+ "updated": "2026-12-31T06:32:49.546Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3907,8 +3907,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "done",
-    "approve_script": "waiting",
+    "factcheck": "waiting",
+    "approve_script": "rejected",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3919,13 +3919,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T12:55:33.280Z",
-   "stage": "approve_script",
+   "since": "2026-12-31T06:32:46.887Z",
+   "stage": "factcheck",
    "stageStatus": "waiting",
-   "who": "user",
+   "who": "claude",
    "error": null,
    "title": "The Jute Field Inside Three Countries",
-   "updated": "2026-12-30T12:55:33.280Z",
+   "updated": "2026-12-31T06:32:46.888Z",
    "preview": null,
    "final": null
   },
