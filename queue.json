@@ -950,9 +950,10 @@
    "slug": "bumi-aneh--kakaban-s-jellyfish-lake",
    "channel": "bumi-aneh",
    "topic": "Kakaban's jellyfish lake",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-30",
-   "started": "2026-12-30T09:35:43.943Z"
+   "started": "2026-12-30T09:35:43.943Z",
+   "doneAt": "2026-12-31"
   },
   {
    "slug": "crooked-borders--the-cooch-behar-enclaves-india-inside-bangladesh",

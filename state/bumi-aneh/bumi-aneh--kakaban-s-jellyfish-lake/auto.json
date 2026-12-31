@@ -102,28 +102,47 @@
    "seconds": 2182
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
-   "at": "2026-12-31T15:21:38.416Z",
-   "request": null
+   "at": "2026-12-31T15:30:00.930Z",
+   "request": null,
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "at": "2026-12-31T13:27:57.515Z",
-   "request": null
+   "at": "2026-12-31T15:41:33.319Z",
+   "request": null,
+   "started": "2026-12-31T15:30:00.969Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/52991111806"
+   },
+   "seconds": 691
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "at": "2026-12-31T13:27:57.519Z",
-   "request": null
+   "at": "2026-12-31T15:41:33.319Z",
+   "request": null,
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/bumi-aneh--kakaban-s-jellyfish-lake.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "at": "2026-12-31T13:27:57.522Z",
-   "request": null
+   "at": "2026-12-31T15:42:20.492Z",
+   "request": null,
+   "started": "2026-12-31T15:41:33.320Z",
+   "result": {
+    "descriptionChars": 2256,
+    "chapters": 8,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 46
   }
  },
  "log": [
@@ -276,7 +295,17 @@
    "at": "2026-12-31T09:37:28.100Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 101 shots · 11.4 min · real 56% · AI 10% · graphics 11% · stock 23% · 22 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-31T15:30:00.930Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-31T15:41:33.319Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-31T15:21:38.416Z"
+ "updated": "2026-12-31T15:42:20.492Z"
 }
