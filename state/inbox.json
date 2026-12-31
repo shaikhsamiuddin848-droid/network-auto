@@ -1437,5 +1437,15 @@
   "url": "",
   "at": "2026-12-31T00:49:30.110Z",
   "from": "network-hq"
+ },
+ {
+  "id": "86e218ac-9a3a-4a28-86e2-cf5b64e942fb",
+  "type": "reject",
+  "slug": "crooked-borders--the-northwest-angle-a-map-mistake-that-stuck",
+  "gate": "approve_script",
+  "note": "Rewrite as a person talking, not a report. Short sentences, few numbers. Open with the school bus that crosses a border four times a day, then ask why. Tell the map mistake simply. Boundary ends at the Strait of Georgia, not 'Strait of Washington'. Chapters must start where their subject starts: living there begins at the road and border kiosk, not in the last scene.",
+  "url": "",
+  "at": "2026-12-31T00:49:37.476Z",
+  "from": "network-hq"
  }
 ]
