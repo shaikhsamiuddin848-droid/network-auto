@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:35:35.710Z",
+ "updated": "2026-12-31T00:40:48.404Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3662,8 +3662,8 @@
    "error": null,
    "title": "El río de los cinco colores que brota de la piedra",
    "updated": "2026-12-30T23:28:49.429Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/draft-preview.mp4",
-   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/planeta-extrano--cano-cristales-the-river-of-five-colours.mp4"
+   "preview": null,
+   "final": null
   },
   {
    "slug": "bumi-aneh--komodo-island",
@@ -4041,7 +4041,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4051,13 +4051,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T00:35:30.901Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "Los sumideros de Sarisariñama: islas de vida en el tepuy",
-   "updated": "2026-12-31T00:35:30.901Z",
+   "updated": "2026-12-31T00:40:20.616Z",
    "preview": null,
    "final": null
   },
