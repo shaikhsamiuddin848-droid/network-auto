@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:27:31.062Z",
+ "updated": "2026-12-31T17:34:37.898Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3761,7 +3761,7 @@
    "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
    "updated": "2026-12-31T17:01:55.828Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-northwest-angle-a-map-mistake-that-stuck/draft-preview.mp4",
    "final": null
   },
   {
@@ -4025,7 +4025,7 @@
    "error": null,
    "title": "Trunyan: Kuburan Tanpa Tanah di Tepi Danau Batur",
    "updated": "2026-12-31T16:38:56.944Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--trunyan-the-village-where-the-dead-lie-in-the-op/draft-preview.mp4",
    "final": null
   },
   {
@@ -4157,6 +4157,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-31T17:07:13.097Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "final-sale--sears-the-store-that-sold-everything-even-houses",
+   "channel": "final-sale",
+   "topic": "Sears: the store that sold everything, even houses",
+   "status": "active",
+   "added": "2026-12-31",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-31T17:34:33.207Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-31T17:34:33.207Z",
    "preview": null,
    "final": null
   }

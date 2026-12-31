@@ -1,0 +1,63 @@
+{
+ "slug": "final-sale--sears-the-store-that-sold-everything-even-houses",
+ "channel": "final-sale",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T17:33:30.629Z",
+   "at": "2026-12-31T17:34:32.099Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 60
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T17:34:32.099Z",
+   "at": "2026-12-31T17:34:33.206Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-31T17:34:33.207Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-31T17:34:33.207Z"
+}

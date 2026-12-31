@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Sears",
+  "url": "https://en.wikipedia.org/wiki/Sears",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Willis Tower",
+  "url": "https://en.wikipedia.org/wiki/Willis_Tower",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Sears Canada",
+  "url": "https://en.wikipedia.org/wiki/Sears_Canada",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "The Incredible Shrinking Sears",
+  "url": "https://www.nytimes.com/2017/08/11/business/the-incredible-shrinking-sears.html",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Sears, Roebuck and Company | ULAN | Getty Vocabularies Online | Getty",
+  "url": "https://www.getty.edu/vow/ULANFullDisplay?find=&role=&nation=&subjectid=500231103",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Sears to Sell Card Portfolio To Citigroup For $3 Billion",
+  "url": "https://www.nytimes.com/2003/07/16/business/sears-to-sell-card-portfolio-to-citigroup-for-3-billion.html",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "THE MEDIA BUSINESS: ADVERTISING; On ABC, Sears Pays to Be Star Of New Series",
+  "url": "https://www.nytimes.com/2003/12/03/business/the-media-business-advertising-on-abc-sears-pays-to-be-star-of-new-series.html",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "SEARS TO OPEN IN PERU; To Form Subsidiary to Operate Its First Store in Lima",
+  "url": "https://timesmachine.nytimes.com/timesmachine/1953/12/22/92772185.html?pageNumber=48,",
+  "file": "web-8.md"
+ }
+]
