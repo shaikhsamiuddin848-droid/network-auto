@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:29:17.295Z",
+ "updated": "2026-12-31T13:29:21.997Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3662,7 +3662,7 @@
    "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "El río que se vuelve rojo cinco meses al año",
    "updated": "2026-12-31T13:28:47.486Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/draft-preview.mp4",
    "final": null
   },
   {
@@ -3844,8 +3844,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3853,13 +3853,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-31T13:29:13.257Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Roraima: seis días en la isla del cielo",
-   "updated": "2026-12-31T12:46:00.943Z",
+   "updated": "2026-12-31T13:29:13.257Z",
    "preview": null,
    "final": null
   },
