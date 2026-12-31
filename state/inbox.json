@@ -1607,5 +1607,14 @@
   "topic": "Valle de la Luna, Atacama",
   "at": "2026-12-31T21:15:41.673Z",
   "from": "network-hq"
+ },
+ {
+  "id": "2a1e0a99-b196-4091-abb0-f276e9e4ddf6",
+  "type": "start",
+  "slug": "final-sale--blockbuster-s-last-store",
+  "channel": "final-sale",
+  "topic": "Blockbuster's last store",
+  "at": "2026-12-31T21:40:41.650Z",
+  "from": "network-hq"
  }
 ]
