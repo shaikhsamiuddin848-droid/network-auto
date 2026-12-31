@@ -61,14 +61,23 @@
    "seconds": 1392
   },
   "renders": {
-   "status": "running",
+   "status": "done",
    "error": null,
    "started": "2026-12-31T13:14:07.696Z",
-   "at": "2026-12-31T13:14:07.704Z",
-   "note": "run on the PC (no Kaggle login in the cloud)"
+   "at": "2026-12-31T13:29:55.873Z",
+   "note": "run on the PC (no Kaggle login in the cloud)",
+   "result": {
+    "ai": 0,
+    "real": 152,
+    "sheets": 8,
+    "skipped": "Kaggle failed twice: node scripts/kaggle.mjs images crooked-borders/crooked-borders--the-northwest-angle-a-map-mistake-that-stuck failed: fil",
+    "clips": 12
+   },
+   "seconds": 948
   },
   "plan": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-31T13:29:55.875Z"
   },
   "draft": {
    "status": "todo"
@@ -163,5 +172,5 @@
    "note": "run on the PC (no Kaggle login in the cloud)"
   }
  ],
- "updated": "2026-12-31T13:14:07.704Z"
+ "updated": "2026-12-31T13:29:55.875Z"
 }

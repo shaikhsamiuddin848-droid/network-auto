@@ -1,0 +1,397 @@
+You are the picture editor for the faceless YouTube channel CROOKED BORDERS (English, engine E1 Doc-VO). Video: "The Piece of Minnesota Stuck Inside Canada".
+I am attaching 8 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "BOTH SIDES": this side vs that side: what each country says or does on its side of the line (the map is only shown, never mention a map or a line being drawn)
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): card (THE LINE), dateline (DRAWN IN), versus (THIS SIDE / THAT SIDE).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: scpx5xouterthoughts, granddarkwaltztrioallegro, mandeville, crusade.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Benjamin Franklin 1767.jpg | Benjamin Franklin, 1767, by David Martin | 1767date Q | scene 3
+c002 | real | Official Presidential portrait of Thomas Jefferson (by Rembrandt Peale, 1800).jp | Official Presidential portrait of Thomas Jefferson | 1800 | scene 5
+c003 | real | Northwest Angle, Minnesota (ASTER).jpg | The northern-most point in the continental United States is the ÔÇ£Northwest AngleÔÇØ in Minnesota. It is the only part  | Taken on 1 | scene -
+c004 | real | 022 NW Angle reporting booth at Jims Corner.jpg | Reporting booth at Jim's Corner, Northwest Angle | 27 August  | scene -
+c005 | real | Prunuslaanbrug - Schiebroek - Rotterdam - View of the bridge from the northwest  | Prunuslaanbrug - Schiebroek - Rotterdam - View of the bridge from the northwest - low angle | 2021-05-12 | scene -
+c006 | real | Bridge - Noord-Amerika - Bison - View of the bridge towards the northwest - low  | Bridge - Noord-Amerika - Bison - View of the bridge towards the northwest - low angle view | 2022-05-13 | scene -
+c007 | real | Buizengatbrug - Kralingen - Rotterdam - View of the bridge from the northwest -  | Buizengatbrug - Kralingen - Rotterdam - View of the bridge from the northwest - low angle | 2014-07-02 | scene -
+c008 | real | Museumtuinbrug - Dijkzigt - Centrum - Rotterdam - View of the bridge from the no | Museumtuinbrug - Dijkzigt - Centrum - Rotterdam - View of the bridge from the northwest - low angle | 2014-08-01 | scene -
+c009 | real | Bridge D75 - Schiebroeksepark - Schiebroek - Rotterdam - View of the bridge from | Bridge D75 - Schiebroeksepark - Schiebroek - Rotterdam - View of the bridge from the northwest - low angle | 2021-05-18 | scene -
+c010 | real | Northwest Crown Fire Experiment.jpg | Northwest Crown Fire Experiment, Northwest Territories, Canada | Published: | scene -
+c011 | real | EMT at staging area July 29 -2026 Fire Season in the Forest Service Pacific Nort | 2026 Fire Season in the Forest Service Pacific Northwest Region | 2026-10-21 | scene -
+c012 | real | Northwest Missouri Bearcat Stadium Oct31of2026.jpg | Bearcat Stadium at Northwest Missouri State University during a Northwest Missouri State vs. Emporia State University fo | 2026-10-31 | scene -
+c013 | real | Skidgen Mopping Up Spots -2026 Fire Season in the Forest Service Pacific Northwe | 2026 Fire Season in the Forest Service Pacific Northwest Region | 2026-10-21 | scene -
+c014 | real | Northwest University Sokoto Gate.jpg | Gate of Northwest University Sokoto | 2025-10-13 | scene -
+c015 | real | Photo 20260730 Pink Car 000587 -2026 Fire Season in the Forest Service Pacific N | 2026 Fire Season in the Forest Service Pacific Northwest Region | 2026-10-21 | scene -
+c016 | real | Azadi Tower at night in low angle.jpg | Azadi Tower at night, Tehran , Iran. | 2017-03-04 | scene -
+c017 | real | ISS035-E-007148 Nile - Sinai - Dead Sea - Wide Angle View.jpg | (left -) Egypt and the river Nile, northerly: the mediterranean sea, northerly again: parts of south Greece, Armenia, Tu | 2013-03-20 | scene -
+c018 | real | Open wing moisture sucking position of Darpa pteria Hewitson, 1868 - Snowy Angle | Open wing of Snowy Angle (Darpa pteria) | 2022-10-04 | scene -
+c019 | real | West Low Angle of Arc de Triomphe, Paris.jpg | West low angle of Arc de Triomphe, Paris This building is indexed in the base Mérimée, a database of architectural herit | 2026-07-02 | scene -
+c020 | real | Jardiance 10mg box, angle view.jpg | A box of Jardiance (empagliflozin) 10mg tablets, seen at an angle. | 10 January | scene -
+c021 | real | Red Lake Ojibwa Reservation, Northwest Angle, Minnesota (42165574850).jpg | The Red Lake Indian Reservation (Ojibwe: Miskwaagamiiwi-zaaga'igan) covers 1,259 sq mi (3,260 km2; 806,000 acres) in par | 2018-08-10 | scene 1
+c022 | real | Most Northerly P.O. in Contiguous US, Angle Inlet MN.jpg | Most Northerly P.O. in Contiguous US, Angle Inlet, Minnesota | 2018-12-26 | scene 1
+c023 | real | Lake-of-the-woods-indiana-from-above.jpg |  | scene 1
+c024 | real | Lake of the Woods CHS-03.jpg | Lake of the Woods Museum, Baudette, Minnesota, United States. Operated by the Lake of the Woods County Historical Societ | 2020-01-29 | scene 2
+c025 | real | Natural vegetation in the Karang Island in the middle of the Loktak Lake (alias  | Natural vegetation in the Karang Island located in the middle of the Loktak Lake alias Meitei Sea (Loktaak Paat / Loktak | 2023-02-04 | scene 2
+c026 | real | Northernmost Point in the Contiguous US.jpg | Northernmost Point marker in the Contiguous US, Angle Inlet, Minnesota | Taken on 2 | scene 2
+c027 | real | Mitchell Map (1755) Section - New Brunswick Magazine.png | Section of the 1755 Mitchell Map centered on St. John, New Brunswick | 1755 | scene 3
+c028 | real | US-Canadian border along the 49th parallel.png | Depiction of the US-Canadian border that is ostensibly along the 49th parallel. Specifically, this covers from 123.5 deg | 2023-11-23 | scene 5
+c029 | real | Camp of the Woods 02.jpg | The beachfront and wooded shoreline of Camp of the Woods in Speculator, New York | 2026-07-12 | scene 6
+c030 | real | HP Pavilion (angle).jpg | The HP Pavilion is a sports venue in San Jose, California, best known as the home of the San Jose Sharks (pro hockey), b | 2008-04-30 | scene -
+c031 | real | Esther Bubley - An instructor of the Capitol Transit Company teaching a woman to | 'Washington, D.C. An instructor of the Capitol Transit Company teaching a woman to operate a one-man streetcar.' Negativ | 1943-06 | scene 13
+c032 | real | David Thompson Highway (148265545).jpeg | 500px provided description: David Thompson Highway [#trees ,#canada ,#sky ,#lake ,#forest ,#beauty ,#mountains ,#water , | 2 April 20 | scene 6
+c033 | real | Wood Ducks Owens Bay Lake Andes National Wildlife Refuge South Dakota (528149116 | Wood Ducks fly over Owens Bay at Lake Andes National Wildlife Refuge in South Dakota. Photo Credit: Liz Julian/USFWS | Taken on 7 | scene 6
+c034 | real | Theodolite 1.jpg | Presented by the Surveyor General of India in 1916, the Theodolite is a massive surveying tool used to measure vertical  | 2026-03-31 | scene 7
+c035 | real | Boundary Line Wayside Exhibit (2023) (55460451885).jpg | In 1845, the border between the United States and British North America ended at the Rocky Mountains (Canada didn’t exis | Taken on 1 | scene 8
+c036 | real | Ojibwe Chippewa The Delegation Before President Lincoln 1862.jpg | * Ah-moose, or "Little Bee," from Lac Flambeau reservation Kish-ke-taw-ug, or "Cut Ear," Bad River reservation Ba-quas,  | 1862-02-01 | scene 9
+c037 | real | George Catlin Ojibwe Wild Rice & Hunting NYPL Digital Collections 1850.png | Ojibwe harvesting wild rice in a marsh. | 1850 | scene 9
+c038 | real | Red Lake Nation water tower on the Red Lake Reservation in Minnesota.jpg | Red Lake Nation water tower on the Red Lake Reservation in Minnesota. Photo by Lorie Shaull. | 2023-08-01 | scene 9
+c039 | real | Warroad–Sprague Border Crossing, Minnesota (30105841528).jpg | The Warroad–Sprague Border Crossing connects the city of Warroad, Minnesota and community of Sprague, Manitoba on the Ca | 2018-08-10 | scene 11
+c040 | real | Garrison Dam NFH walleye eggs.png | Walleye (Sander vitreus) eggs at the Garrison Dam National Fish Hatchery in North Dakota in the United States. | Unknown da | scene 12
+c041 | real | LowerRedLake, Minnesota.jpg | Lower Red Lake, Minnesota | 2010-07-02 | scene 13
+c042 | real | Russia. Moscow Region. Winter pine wood, lake Kratovskoe area.JPG | Russia. Moscow Region. Ramensky area, Winter pine wood, lake Kratovskoe area | Taken on 9 | scene 14
+c043 | real | Lake of the Woods, Sunset Campground - DPLA - 41f907e1b8ac80975053b259630478ad.j | Lake of the Woods from the Sunset Campground area. | 10 Septemb | scene 15
+c044 | real | Pleasant Dale-Watson Schoolhouse, Fountain, MN-Front.jpg | Pleasant Dale-Watson Schoolhouse #78, Fountain, Minnesota, USA. The schoolhouse was moved to the grounds of the Fillmore | 2019-09-30 | scene 15
+c045 | real | Bridge D81 - Schiebroeksepark - Schiebroek - Rotterdam - View of the bridge from | Bridge D81 - Schiebroeksepark - Schiebroek - Rotterdam - View of the bridge from the northwest - low angle | 2021-05-18 | scene -
+c046 | real | 4e V.O.C. Schiebroekseparkbrug - Schiebroeksepark - Rotterdam - View of the brid | 4e V.O.C. Schiebroekseparkbrug - Schiebroeksepark - Rotterdam - View of the bridge from the northwest - low angle | 2021-05-12 | scene -
+c047 | real | Bridge G1 - Witte brug - Park Zestienhoven - Overschie - Rotterdam - View of the | Bridge G1 - Witte brug - Park Zestienhoven - Overschie - Rotterdam - View of the bridge from the northwest - low angle | 2014-05-05 | scene -
+c048 | real | Sign, Red Lake Ojibwa Reservation, Northwest Angle, Minnesota.jpg | Red Lake Ojibwa Reservation, Northwest Angle, Minnesota The Red Lake Indian Reservation (Ojibwe: Miskwaagamiiwi-zaaga'ig | 2018-08-10 | scene -
+c049 | real | Central Pacific Northwest Coastal Forests Ecoregion - Relief Map Angle.png | This map depicts the boundaries of the Central Pacific Northwest Coastal Forests Ecoregion. The relief map was sourced f | 2025-02-13 | scene -
+c050 | real | Welcome sign to the Northwest Angle and Islands, Northwest Angle, Minnesota.jpg | Welcome signs at the border of the Northwest Angle, Minnesota | 2018-12-26 | scene -
+c051 | real | Border Patrol on Lake of the Woods (29068930338).jpg | U.S. Border Patrol agents assigned to the Warroad, MN, station patrol the Northwest Angle on Lake of the Woods in Warroa | Taken on 1 | scene -
+c052 | real | Photos 20260802 Heli 1 000587 -2026 Fire Season in the Forest Service Pacific No | 2026 Fire Season in the Forest Service Pacific Northwest Region | 2026-10-21 | scene -
+c053 | real | 20260803 Crew Water 3 000587 -2026 Fire Season in the Forest Service Pacific Nor | 2026 Fire Season in the Forest Service Pacific Northwest Region | 2026-10-21 | scene -
+c054 | real | Photos 20260826 Operations 000531 - 2026 Fire Season in the Forest Service Pacif | 2026 Fire Season in the Forest Service Pacific Northwest Region | 2026-08-26 | scene -
+c055 | real | Northwest passage.jpg |  | scene -
+c056 | real | Photos 20260803 Mop Up Log 000587 -2026 Fire Season in the Forest Service Pacifi | 2026 Fire Season in the Forest Service Pacific Northwest Region | 2026-10-21 | scene -
+c057 | real | Kurt Angle 2005-08-21.jpg | TNA wrestler Kurt Angle | 2005-08-21 | scene -
+c058 | real | West Façade of North Leg, Low Angle, Arc de Triomphe, Paris.jpg | West façade of north leg, low angle, Arc de Triomphe, Paris This building is indexed in the base Mérimée, a database of  | 2026-07-02 | scene -
+c059 | real | Lake Forest and Laguna Hills Photo Don Ramey Logan.jpg | Lake Forest and Laguna Hills Photo Don Ramey Logan | 2013-12-27 | scene 1
+c060 | real | Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg | A painting of Benjamin Franklin ca. 1785 | circa 1785 | scene 3
+c061 | real | Scene on Lake of the Woods, Minnesota - DPLA - c759db38a1e48c168349acd7e0bdaf92. | A view of a cabin on the shore of Lake of the Woods. The trees reflect on the lake. | 1905 - 192 | scene 2
+c062 | real | Natural vegetation in the Karang Island in the middle of the Loktak Lake (alias  | Natural vegetation in the Karang Island located in the middle of the Loktak Lake alias Meitei Sea (Loktaak Paat / Loktak | 2023-02-04 | scene 2
+c063 | real | 2 Northernmost Point in the Contiguous US.jpg | Northernmost Point marker in the Contiguous US, Angle Inlet, Minnesota | 2018-12-26 | scene 2
+c064 | real | Mitchell Map-06full2 compressed.jpg | Mitchell Map - A map of the British and French dominions in North America,...; 1757. A more heavily-compressed version o | circa 1757 | scene 3
+c065 | real | Mississippi Headwaters at Lake Itasca.jpg | Mississippi Headwaters at Lake Itasca, Itasca State Park. | 2020-09-27 | scene 4
+c066 | real | LouisianaPurchase.png | The Louisiana Purchase of 1803 | 2004-10-12 | scene 5
+c067 | real | Border between Canada and the USA at the 49th parallel (53023778470).jpg | Contains modified Copernicus Sentinel data [2023], processed by Sentinel Hub/Pierre Markuse Border between Canada and th | Taken on 3 | scene 5
+c068 | real | Camp of the Woods 03.jpg | The beachfront and wooded shoreline of Camp of the Woods in Speculator, New York | 2026-07-12 | scene 6
+c069 | real | Wood Ducks Owens Bay Lake Andes National Wildlife Refuge South Dakota (528149545 | Wood Ducks fly over Owens Bay at Lake Andes National Wildlife Refuge in South Dakota. Photo Credit: Liz Julian/USFWS | Taken on 7 | scene 6
+c070 | real | Theodolite 2.jpg | Presented by the Surveyor General of India in 1916, the Theodolite is a massive surveying tool used to measure vertical  | 2026-03-31 | scene 7
+c071 | real | RedlakeIRmap.png |  | scene 9
+c072 | real | Wild rice harvest on Mud Lake.jpg | Members of the Leech Lake Band of the Ojibwe Tribe harvest rice on Mud Lake, located on the Leech River, 17 miles downst | 2015-09-03 | scene 9
+c073 | real | "Red Lake Nation" graffiti on Red Lake Reservation building in Minnesota.jpg | "Red Lake Nation" graffiti on Red Lake Reservation building in Minnesota Photo by Lorie Shaull. | 2023-08-01 | scene 9
+c074 | real | Warroad–Sprague Border Crossing, Minnesota (30105840848).jpg | The Warroad–Sprague Border Crossing connects the city of Warroad, Minnesota and community of Sprague, Manitoba on the Ca | 2018-08-10 | scene 11
+c075 | real | Valley City NFH walleye harvest 29 November 2021.png | Harvesting walleye (Sander vitreus) at the Valley City National Fish Hatchery in North Dakota in the United States. | 2021-11-29 | scene 12
+c076 | real | 20190227-PJK-OSEC-476 TONED.jpg | (L to R) House Agriculture Committee Chairman Collin Peterson (D-MN-07) talks with U.S. Department of Agriculture (USDA) | Taken on 2 | scene 13
+c077 | real | Red Lake River.jpg | View of the Clearwater River in Red Lake Falls, Minnesota (September 9th, 2021). Photo by Peter Rimar. | 2021-09-09 | scene 13
+c078 | real | LAKE OF THE WOODS WINTER FREMONT WINEMA (23825545602).jpg | Winter scene at the Lake of the Woods on the Fremont Winema National Forest in Southern Oregon | 2011-06-09 | scene 14
+c079 | real | Lake of the Woods, Sunset Campground - DPLA - 6f616fde8ac34930951de045426a07c2.j | Lake of the Woods from the Sunset Campground area. | 10 Septemb | scene 15
+c080 | real | Pleasant Dale-Watson Schoolhouse, Fountain, MN-back.jpg | Pleasant Dale-Watson Schoolhouse, Fountain, Minnesota, USA. Back of building. The schoolhouse was moved to the grounds o | 2019-09-30 | scene 15
+c081 | real | Border Patrol on Lake of the Woods (41131022650).jpg | U.S. Border Patrol agents assigned to the Warroad, MN, station patrol the Northwest Angle on Lake of the Woods in Warroa | Taken on 1 | scene -
+c082 | real | Border Patrol on Lake of the Woods (42892398832).jpg | U.S. Border Patrol agents assigned to the Warroad, MN, station patrol the Northwest Angle on Lake of the Woods in Warroa | Taken on 1 | scene -
+c083 | real | Border Patrol on Lake of the Woods (29068926938).jpg | U.S. Border Patrol agents assigned to the Warroad, MN, station patrol the Northwest Angle on Lake of the Woods in Warroa | Taken on 2 | scene -
+c084 | real | Border Patrol on Lake of the Woods (42942003971).jpg | U.S. Border Patrol agents assigned to the Warroad, MN, station patrol the Northwest Angle on Lake of the Woods in Warroa | Taken on 1 | scene -
+c085 | real | Border Patrol on Lake of the Woods (29068928658).jpg | U.S. Border Patrol agents assigned to the Warroad, MN, station patrol the Northwest Angle on Lake of the Woods in Warroa | Taken on 1 | scene -
+c086 | real | Border Patrol on Lake of the Woods (29068925838).jpg | U.S. Border Patrol agents assigned to the Warroad, MN, station patrol the Northwest Angle on Lake of the Woods in Warroa | Taken on 1 | scene -
+c087 | real | Border Patrol on Lake of the Woods (41131023870).jpg | U.S. Border Patrol agents assigned to the Warroad, MN, station patrol the Northwest Angle on Lake of the Woods in Warroa | Taken on 1 | scene -
+c088 | real | Border Patrol on Lake of the Woods (29068929198).jpg | U.S. Border Patrol agents assigned to the Warroad, MN, station patrol the Northwest Angle on Lake of the Woods in Warroa | Taken on 1 | scene -
+c089 | real | Plan of the SE Angle of Asseerghur.jpg | Plan of the SE Angle of Asseerghur | 1825 | scene -
+c090 | real | Man wearing okpu Agu - shot from the back angle.jpg | Man wearing okpu Agu - shot from the back angle | 2026-07-18 | scene -
+c091 | real | Bremen-lake-indiana.jpg |  | scene 1
+c092 | real | Mitchell map michigan.jpg | Excerpt from the Mitchell Map, a circa 1757 map of the United States by botanist and cartographer John Mitchell, centere | between 17 | scene 3
+c093 | real | Benjamin Franklin after Joseph Siffred Duplessis.jpg |  | between ci | scene 3
+c094 | real | C. 1783 United States.jpg | Map of the United States of America following the Treaty of Paris 1783 CE | between 18 | scene 3
+c095 | real | Mountains sketched by David Thompson.png | Mountains sketched by David Thompson (1770-1857) during his explorations in Canada and Montana as an employee of the fur | 1916 | scene 4
+c096 | real | Thomas Jefferson portrait on two dollar bill.png |  | scene 5
+c097 | real | Wood Ducks & Green-winged Teal Owens Bay Lake Andes National Wildlife Refuge Sou | Wood ducks &amp; green-winged teal fly in for spring migration at Owens Bay on Lake Andes National Wildlife Refuge in So | Taken on 6 | scene 6
+c098 | real | The Great Theodolite. National Geo-spatial Information Office..JPG | This enormous 36 inch Great Theodolite is one of only 5 ever built and was used for the cataloguing of stars in the Sout | 2012-09-13 | scene 7
+c099 | real | 2015XXXX-FS-RV-011 (54087873303).jpg | Sand Point borders inland wetlands that have been used for hundreds of years by the Ojibwe people to cultivate wild rice | Taken on 2 | scene 9
+c100 | real | Charles Goodwin, who made the first legal purchase spoke with media.jpg | Red Lake band member Charles Goodwin, who made the first legal purchase spoke with media before entering the dispensary  | 2023-08-01 | scene 9
+c101 | real | Sprague banner.jpg | Sprague is a community within the Rural Municipality of Piney in the Canadian province of Manitoba. The community is loc | 2018-08-10 | scene 11
+c102 | real | Stocking Walleye Fry (51281648536).jpg | Walleye fry, hatched at Gavins Point National Fish Hatchery, are stocked as game fish (April 2018). Video: Sam Stukel/US | Taken on 3 | scene 12
+c103 | real | 20190227-PJK-OSEC-641 TONED.jpg | House Agriculture Committee Chairman Collin Peterson (D-MN-07) gets the ear of U.S. Department of Agriculture (USDA) Sec | Taken on 2 | scene 13
+c104 | real | The dock on a winter day in Scriber Lake Park.jpg | Walking along the trail system and dock of Scriber Lake Park in Lynnwood, Washington. It is a winter day in February, wh | 2024-02-18 | scene 14
+c105 | real | Lake of the Woods, Sunset Campground - DPLA - 5e4cdc8b9caef5e51c26e06a9604987f.j | Lake of the Woods from the Sunset Campground area. | 10 Septemb | scene 15
+c106 | real | Pleasant Hills Schoolhouse-District 33-back.jpg | Back of the Pleasant Hills Schoolhouse, School District #33, Pope County, Minnesota, United States. This one-room school | 2017-05-08 | scene 15
+c107 | real | Slideshow for Child to Work Day C1 Office (29068927558).jpg | U.S. Border Patrol agents assigned to the Warroad, MN, station patrol the Northwest Angle on Lake of the Woods in Warroa | Taken on 1 | scene -
+c108 | real | Airefu The low-angle shot of the NW corner Maizuru 2-chōme Chūō-ku Fukuoka 20250 | Fukuoka City Health Promotion Support Center Multi-purpose Building (Airefu): The low-angle shot of the northwest corner | 2025-07-17 | scene -
+c109 | real | You are entering the Northwest Angle, Minnesota.jpg | You are entering the Northwest Angle, Minnesota sign | 2018-12-26 | scene -
+c110 | real | Buizengatbrug - Kralingen - Rotterdam - View of the bridge from the northwest -  | Buizengatbrug - Kralingen - Rotterdam - View of the bridge from the northwest - even lower angle | 2014-07-02 | scene -
+c111 | real | Top of the Nation, Northwest Angle, Minnesota (30105925278).jpg | The Northwest Angle, known simply as the Angle by locals, and coextensive with Angle Township, is a part of northern Lak | 2018-08-10 | scene -
+c112 | real | Bridge - Chinese garden - Diergaarde Blijdorp - Rotterdam - Smaller bridge - sid | Bridge - Chinese garden - Diergaarde Blijdorp - Rotterdam - Smaller bridge - side view - towards the northwest - in wint | 2014-12-27 | scene -
+c113 | real | Northwest Angle, Minnesota (43069002435).jpg | The Northwest Angle, known simply as the Angle by locals, and coextensive with Angle Township, is a part of northern Lak | 2018-08-10 | scene -
+c114 | real | View of Washington City - 1871 - "Entered according to Act of Congress in the ye | Low-angle bird's-eye view of central Washington toward the west and northwest with The Capitol in foreground. "Entered a | 1871-01-01 | scene -
+c115 | real | Lake near Wood Islands, PEI (28333978255).jpg | July 15, 2016 | 2016-07-15 | scene 2
+c116 | real | The southeastern part of the present United States. From the Mitchell map of 175 | Maps from Early History of the Creek Nation and Their Neighbors (1922) | 1922 | scene 3
+c117 | real | Treaty of Paris 1783 - first page (hi-res).jpg | The first page of the 1783 Treaty of Paris. | 1783-09-03 | scene 3
+c118 | real | Mitchell Map-06full2.jpg | Mitchell Map - A map of the British and French dominions in North America,...; 1757 | between 17 | scene 3
+c119 | real | Detail map of the upper Mississippi River from Minneapolis, Minnesota to Lake It | Survey of the Mississippi River; made under the direction of the Mississippi River Commission. Contains Charts 241-278.  | 1898 - 190 | scene 4
+c120 | real | Fowl strut freely on the grounds of the Louisiana Purchase Gardens and Zoo in Mo | Fowl strut freely on the grounds of the Louisiana Purchase Gardens and Zoo in Monroe, Louisiana | 2020-10-24 | scene 5
+c121 | real | US-Canada border counties.png | Counties on the US-Canada border | 12/7/2007 | scene 5
+c122 | real | Road to Lake of the Woods - Zippel Bay State Park, Minnesota (37582545771).jpg | A road between Birch Campground and Ridge Campground at Zippel Bay State Park, Minnesota. | 2017-10-06 | scene 6
+c123 | real | Preparing wild rice (4974243621).jpg | Mushkooub Aubid scorches wild rice with paddle. Photo by Tina Shaw/USFWS | Taken on 2 | scene 9
+c124 | real | Sprague, Manitoba (43068971985).jpg | Sprague is a community within the Rural Municipality of Piney in the Canadian province of Manitoba. The community is loc | 2018-08-10 | scene 11
+c125 | real | Walleye Harvesting at Baldhill Dam subunit of the Valley City National Fish Hatc | Walleye harvesting at the Baldhill Dam subunit of the Valley City National Fish Hatchery in North Dakota with USFWS staf | Taken on 1 | scene 12
+c126 | real | 20190227-PJK-OSEC-492 TONED.jpg | (L to R) House Agriculture Committee Chairman Collin Peterson (D-MN-07), U.S. Department of Agriculture (USDA) Secretary | Taken on 2 | scene 13
+c127 | real | Red Lake by Sentinel-2.jpg | Date: 2018-09-05 Sensor: MSI on Sentinel-2A Resolution: 10m RGB Composites: True color, Band 4-3-2 | 2018-09-05 | scene 13
+c128 | real | Lake of the Woods, Sunset Campground - DPLA - a995461c2f7c32be6aa8fa557a94dbc6.j | Lake of the Woods from the Sunset Campground area. | 10 Septemb | scene 15
+c129 | real | Pleasant Hills Schoolhouse-District 33-front.jpg | Pleasant Hills Schoolhouse, School District #33, Pope County, Minnesota, United States. This one-room school was built i | 2017-05-08 | scene 15
+c130 | real | Welcome to the United States - You are entering the Northwest Angle, Minnesota ( | A sign marks the entrance to the Northwest Angle of Minnesota, from rural Manitoba, Canada. | 2017-07-31 | scene -
+c131 | real | Northwest Angle sign.jpg | Northwest Angle highway sign | 2018-12-26 | scene -
+c132 | real | Northwest Angle 1912.jpg | This point lies at the corner of the Northwest Angle of Minnesota and is thus the northernmost point in the lower 48 Uni | 1912-11-05 | scene -
+c133 | real | Jonkersbrug - Rotterdam - View of the bridge from the northwest (low angle).jpg | Jonkersbrug - Rotterdam - View of the bridge from the northwest (low angle) | 2013-07-29 | scene -
+c134 | real | Northwest ridge of K2 (DLR 3f3b3f80).jpg | The US satellite Worldview 2 was programmed to look at the ridges and peaks of K2 from three different angles. From thes | 24 August  | scene -
+c135 | real | Tenjin Bashi the high-angle shot Nishi-nakasu and Tenjin 1-chōme Chūō-ku Fukuoka | Tenjin Bashi, the high-angle shot (Address: Nishi-nakasu and Tenjin 1-chōme, Chūō-ku, Fukuoka City, Japan) | 2025-07-21 | scene -
+c136 | real | Welcome to the United States, Northwest Angle, Minnesota (30105926598).jpg | The Northwest Angle, known simply as the Angle by locals, and coextensive with Angle Township, is a part of northern Lak | 2018-08-10 | scene -
+c137 | real | Kenora, Ontario.jpg | Aerial view of downtown Kenora, Ontario, a city of 14,967 residents on Lake of the Woods that developed as a railway and | 2026-08-20 | scene 1
+c138 | real | Lake of the Woods CHS-02.jpg | Lake of the Woods Museum, Baudette, Minnesota, United States. Operated by the Lake of the Woods County Historical Societ | 2020-01-29 | scene 2
+c139 | real | Mississippi Headwaters fItasca State Park MinnesotaPark Rapids MN 22.jpg | The begining of the mighty Mississippi | 2008-09-03 | scene 4
+c140 | real | David Thompson (City of Westminster).jpg | Green plaque erected by City of Westminster and Grey Coat Hospital Foundation at The Grey Coat Hospital, Greycoat Place, | 2018-08-19 | scene 4
+v01 | VIDEO CLIP 10s, real | VIDEO CLIP: Princess Rajah dance - Louisiana Purchase Exposition (1904).webm | "An Oriental dance which was one of the features of "Mysterious Asia," a Concession on the Pike, St. Louis Exposition. L | scene 5
+v02 | VIDEO CLIP 10s, real | VIDEO CLIP: Looking Northward along the West Shoreline of Wood Lake BC in Summer | Looking northward along the west shoreline of Wood Lake, in British Columbia, Canada, in summer. The haze in the sky is  | scene 6
+v03 | VIDEO CLIP 10s, real | VIDEO CLIP: Spawning walleye on Lake Sakakawea (35295587564).webm | Walleye spawning on Lake Sakakawea provides eggs for recreational fishing programs at the Garrison Dam NFH | scene 12
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Bonn’s Glass Post Tower Video | Low-angle view of Bonn’s glass Post Tower beneath an overcast sky. skyscraper, office-building, architecture, modern, gl | scene 10
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Illuminated Empire State Building aerial video | Aerial night view of the illuminated Empire State Building above Manhattan streets. empire state building, new york, sky | scene 13
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Traditional wooden Zille boat on Lake Hallstatt Video | A man travels in a traditional wooden Zille boat across Lake Hallstatt in the Austrian Alps. boat, wooden-boat, man, fis | scene 2
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Clouds over Swiss mountains timelapse Video | Timelapse of clouds over forested mountains by Lake Maggiore in Ticino, Switzerland. timelapse, cumulus cloud, cloud, mo | scene 15
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snowy mountain landscape from above Video | Aerial view of a snowy mountain landscape, frozen lake, forest, and remote cabin. aerial, drone, bird's-eye-view, winter | scene 14
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sheet of hundred-dollar bills Video | Sheets of hundred-dollar bills show a repeating pattern of US currency in close-up. US dollar, banknote, cash, currency, | scene 3
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Ripe rice plants in sunlight Video | Close-up of ripe rice panicles among green leaves in warm sunlight. rice, rice plant, rice paddy, rice grain, panicle, c | scene 9
+v12 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial view of lakes and forests in Masuria Video | Aerial view of lakes, forests and green countryside in Poland’s Masurian Lake District. lake, forest, aerial-view, drone | scene 1
+v11 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunlit forest road Video | A sunlit forest road winds beneath green trees with early autumn leaves. forest, forest path, gravel road, dirt road, de | scene 11
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 48.3s)
+  0.40  At five in the morning, a few children in Minnesota set off for school.
+  5.02  Their bus rolls down a gravel road, and leaves the United States.
+  9.60  It drives through the forests of Manitoba, in Canada.
+  13.41  Then it enters the United States again, and drops them off at a school in Minnesota.
+  18.75  In the afternoon, they do it all in reverse.
+  21.88  That is four border crossings a day, just to get to class.
+  25.94  Reporters who visited in twenty seventeen heard it was one of the longest school bus rides in North America.
+  32.46  These children have not moved abroad.
+  35.05  They live in the same state as their school.
+  37.78  But their home is a piece of the United States that got stuck on the wrong side.
+  42.72  So who put it there?
+  44.54  And why has nobody ever fixed it?
+SCENE 02 (length 50.5s)
+  0.40  It is called the Northwest Angle.
+  2.83  The people who live there just say the Angle.
+  5.58  Look at the top of Minnesota, and you will see a little chimney sticking up into Canada.
+  11.07  That is it.
+  12.44  No other part of the lower forty-eight states is as far north.
+  16.47  On three sides there is water, the enormous Lake of the Woods.
+  20.80  On the fourth side there is land, and that land is Canada.
+  24.97  In the census of twenty twenty, a hundred and forty-nine people lived here.
+  29.94  There is a tiny post office, whose sign says it is the most northerly one in the contiguous United States.
+  36.92  There is a church, a store, and a lot of fishing boats.
+  41.00  To drive here from the rest of Minnesota takes about sixty miles, a hundred kilometers, and almost all of them are in another country.
+SCENE 03 (chapter card: THE MISTAKE) (length 51.6s)
+  0.40  The story starts in Paris, in seventeen eighty-three.
+  4.28  The American Revolution is over.
+  6.91  Benjamin Franklin and the other negotiators have to agree on where the new country stops.
+  12.54  In the east, that is hard enough.
+  15.09  In the northwest, it is nearly impossible, because nobody in the room has been there.
+  20.75  What they have is a chart by a man named John Mitchell.
+  24.07  It shows Lake of the Woods as a neat oval, a bit like an egg.
+  28.11  An egg has an obvious top left corner.
+  31.10  So they write it into the treaty.
+  33.31  The border will run through the lake to its northwesternmost point.
+  37.16  From there, it will go straight west until it meets the Mississippi River.
+  41.76  It is a clear, sensible sentence.
+  44.73  There are only two things wrong with it.
+  47.22  One is the lake.
+  48.84  The other is the river.
+SCENE 04 (length 48.3s)
+  0.40  Mitchell did not know where the Mississippi began.
+  3.52  Most people guessed that it came from somewhere far to the north and west.
+  7.88  About fifteen years after the treaty, an explorer named David Thompson went to find out.
+  13.64  He found its northernmost source, and worked out where he was.
+  17.78  And it turned out that the river starts well to the south of Lake of the Woods.
+  22.34  So go back to that sentence in the treaty.
+  25.19  Stand at the corner of the lake, and walk straight west until you reach the Mississippi.
+  30.42  You will be walking for a very long time.
+  33.15  You will cross the prairies, and the Rockies, and end up in the Pacific Ocean.
+  38.42  You will never meet the river.
+  40.46  On this side, the Americans had a border that led nowhere.
+  44.55  On that side, so did the British.
+SCENE 05 (length 53.8s)
+  0.40  In eighteen oh seven, the British proposed something simple.
+  4.18  Forget the corner of the lake.
+  6.27  Let the border follow the forty-ninth parallel, that is, one steady line of latitude, and be done with it.
+  13.48  If the Americans had said yes, there would be no chimney today.
+  17.82  They said no.
+  19.28  Their reason had nothing to do with land or fish.
+  22.69  The corner of the lake was in the treaty that had made them independent.
+  26.75  Change one sentence of that, they felt, and what else might be changed?
+  31.46  So the lake stayed in.
+  33.24  In eighteen eighteen, the two sides finally made a deal.
+  37.29  The border would start at the northwesternmost point of the lake, wherever that turned out to be.
+  42.87  Then it would go straight south, or north if need be, to the forty-ninth parallel.
+  48.31  Nobody knew yet which of those it was.
+  51.08  They signed anyway.
+SCENE 06 (chapter card: THE CORNER) (length 52.5s)
+  0.40  Now somebody had to go and find the corner.
+  3.61  And here the egg fell apart.
+  5.83  The real Lake of the Woods is not an oval.
+  8.68  It is a maze.
+  10.31  It has more than fourteen thousand islands, and a shoreline that twists into bays, and bays inside those bays.
+  17.90  Where is the top left corner of that?
+  20.38  A first team went out in eighteen twenty-two, and came back without an answer.
+  25.33  Two years later came David Thompson, the same man who had found the start of the Mississippi.
+  30.95  He produced the first detailed chart of the lake.
+  34.03  And he reported that there were four places that could be the northwesternmost point.
+  38.87  Four.
+  40.00  An international border was waiting for one.
+  42.97  It is one thing to be lost in a forest.
+  45.98  It is another to have measured the whole forest carefully, and still not know where you are.
+SCENE 07 (length 54.6s)
+  0.40  In eighteen twenty-five, the British sent an astronomer, Johann Ludwig Tiarks.
+  5.74  He did not need another year in a canoe.
+  8.38  He needed a rule.
+  10.00  Take a straight edge, he reasoned, and lay it across the lake at a slant, from southwest to northeast.
+  16.51  Now slide it up toward the northwest.
+  19.38  The last bit of water it touches is the corner.
+  22.51  Everything else lies behind it.
+  24.92  It is so simple that you could do it at a kitchen table.
+  28.32  When he had finished, only one place passed the test.
+  32.39  It was not a cape, or a cliff, or a great bay.
+  36.41  It was the edge of a pond, at the end of a swampy channel called Angle Inlet.
+  41.54  And from that pond, the border turned straight south, and cut off everything to the east.
+  47.27  In eighteen forty-two, both countries put it in a treaty.
+  51.26  The mistake was now official.
+SCENE 08 (length 53s)
+  0.40  Fifty years later, survey crews went back to mark the whole thing on the ground.
+  5.06  By now everyone could see how silly it was.
+  8.23  A bit of America, cut off by water, hanging on to the side of Canada.
+  13.52  So Britain and Canada tried again.
+  16.15  They offered to buy it.
+  17.91  The Americans knew very well that the Angle was not worth much.
+  22.14  It was forest, swamp, and water.
+  25.05  And still they refused.
+  27.05  It was the same reason as before.
+  29.54  This border came from the treaty of independence, and they would not touch it.
+  34.21  So here is the thing about the famous mistake.
+  37.30  The mistake was made in seventeen eighty-three.
+  40.55  But it was offered a way out, at least twice, and turned it down.
+  45.10  On that side, it was an error to be corrected.
+  48.55  On this side, it had become a matter of principle.
+SCENE 09 (chapter card: THE PEOPLE) (length 52.7s)
+  0.40  All this time, two governments had been discussing a place where other people already lived and traveled.
+  6.35  The Ojibwe knew these waters long before any treaty in Paris.
+  10.56  The French came in seventeen thirty-two, and built a small fort on an island nearby.
+  16.09  Settlers arrived much later, and many of them gave up.
+  19.96  In nineteen forty-five, the United States gave most of the land back to the Red Lake Band of Ojibwe.
+  26.65  According to its chairman, that was because homesteaders had not wanted it.
+  31.17  Today, about seventy percent of the Angle is held in trust for Red Lake.
+  36.16  Hardly anyone lives on that part.
+  38.69  Band members have come in season, to hunt and to pick berries.
+  43.15  So when you hear about the Americans stuck in Canada, remember that.
+  47.47  Most of this famous piece of Minnesota is Ojibwe land.
+SCENE 10 (length 57.7s)
+  0.40  Some settlers did stay.
+  2.44  Drought and hard times had pushed many of them out of the states nearby.
+  7.03  They cut timber, lived off the land, and ran small resorts.
+  11.67  What they needed, they built.
+  13.69  A church.
+  15.06  A school.
+  16.35  A log post office about ten feet square.
+  19.49  We thought we were awful poor, the postmaster once told a radio reporter, which everybody was up here.
+  26.07  For decades there was no year-round road.
+  28.93  In summer you came by boat, from the town of Warroad.
+  32.63  The road was finished in the nineteen seventies.
+  35.84  Telephones reached the mainland part in the nineties.
+  39.35  Before that, people talked over marine radio, and everybody knew that everybody else might be listening.
+  45.92  At night, at somebody's house, there were dances, and whoever had an instrument played.
+  51.88  They were poor, the postmaster said, but he did not think it hurt anybody.
+SCENE 11 (length 53.4s)
+  0.40  So how do you cross into the Angle?
+  2.88  You leave Minnesota at Warroad and show your passport to a Canadian officer.
+  7.80  You drive north through Manitoba, and the pavement turns to gravel.
+  12.27  Then, somewhere in the trees, you pass back into the United States, and nobody is there.
+  18.21  No gate.
+  19.57  No guard.
+  20.89  You keep going until you reach a small shed at a crossroads, called Jim's Corner.
+  25.88  Inside is a screen.
+  27.78  You call an officer far away, hold up your passport, and explain yourself.
+  33.10  One visitor did all this while fighting off a swarm of giant flies.
+  37.72  When the officer is satisfied, you get a number.
+  41.09  Keep it.
+  42.23  If you forget to report, the fine for entering has been as high as five thousand dollars.
+  48.07  And when you leave, you stop at the same corner, and call Canada.
+SCENE 12 (chapter card: THE FIGHT) (length 51.4s)
+  0.40  Life here runs on one fish, the walleye.
+  3.40  People come from all over to catch it, and the small resorts live on them.
+  7.88  But most of the good water is Canadian.
+  10.60  In the nineteen nineties, Ontario made a rule.
+  13.89  If you were a visitor sleeping at a Canadian resort, you could keep your fish.
+  18.53  If you were sleeping at an American one, you had to throw them back.
+  22.84  On that side of the lake, it was conservation.
+  26.24  On this side, it was ruin.
+  28.64  One resort owner ran a restaurant called Grumpy's.
+  32.03  If those two situations are equal and fair, he told a reporter, my name's Grumpy.
+  37.49  Nobody in Washington seemed to be listening.
+  40.39  So the people of the Angle looked for something that would make them listen.
+  44.36  And they found it.
+  45.95  They said they wanted to leave the United States, and join Canada.
+SCENE 13 (length 54.8s)
+  0.40  It was mostly a stunt, and it worked better than anyone expected.
+  4.77  Television crews turned up.
+  7.10  In nineteen ninety-eight, their congressman, Collin Peterson, brought a proposal to Congress that would let the Angle vote on leaving.
+  15.07  But he had forgotten to ask somebody.
+  17.64  The Red Lake Band heard about it like everyone else.
+  21.05  We were the primary stakeholders of the area, said their chairman, Bobby Whitefeather, and we were not considered.
+  27.93  The people with the most land had not even been told.
+  31.49  In the end, nobody left.
+  33.97  Minnesota threatened to charge Canada's national railway for crossing the state.
+  38.88  Canada dropped the fishing rule.
+  41.14  The two sides agreed on limits, and the Walleye War was over.
+  45.61  For the first time in about two hundred years, the mistake had been useful.
+  50.47  It was so strange that people could not ignore it.
+SCENE 14 (length 53.8s)
+  0.40  Then, in twenty twenty, the pandemic closed the border.
+  4.59  Think about what that meant here.
+  6.78  The only road to the Angle goes through Canada.
+  9.87  Suddenly, Americans could not drive to a part of America.
+  13.83  The resorts lost their guests.
+  16.18  So the locals did what they had always done, and built what they needed.
+  20.67  In January of twenty twenty-one, they opened a road across the frozen lake.
+  25.68  It ran for twenty-two miles, thirty-five kilometers, over nothing but ice, and it never left the United States.
+  33.50  Drivers paid a toll to use it.
+  35.93  The next winter they did it again, and made it even longer.
+  39.92  It lasted until the ice went soft.
+  42.87  And in spring and late fall, when the lake is neither water nor road, there is only one way to reach the Angle without leaving the country.
+  51.15  You have to fly.
+SCENE 15 (length 33.7s)
+  0.40  The Angle still has a one-room school, the last public one in Minnesota.
+  5.24  The youngest children learn there, all ages together.
+  8.81  When they are old enough, they get on the bus.
+  11.80  Nobody planned any of this.
+  14.00  A mapmaker guessed at the shape of a lake.
+  16.70  Some men in Paris believed him.
+  19.13  An astronomer followed the rules, and found a pond.
+  22.71  And each time someone offered to put it right, the answer was no.
+  26.96  By now, it is hard to call it a mistake at all.
+  30.48  It is where the bus starts.
