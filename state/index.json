@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:44:07.508Z",
+ "updated": "2026-12-31T14:53:24.495Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3662,7 +3662,7 @@
    "error": null,
    "title": "El río que se vuelve rojo cinco meses al año",
    "updated": "2026-12-31T13:36:56.186Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -3780,21 +3780,21 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T14:27:38.347Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": "2026-12-31T00:34:43.086Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
-   "updated": "2026-12-31T14:27:38.348Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
+   "updated": "2026-12-31T14:29:49.580Z",
+   "preview": null,
    "final": null
   },
   {
@@ -3827,7 +3827,7 @@
    "error": null,
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
    "updated": "2026-12-31T12:16:16.692Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -3845,21 +3845,21 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
-    "plan": "todo",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T14:24:10.172Z",
-   "stage": "renders",
-   "stageStatus": "failed",
-   "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "since": "2026-12-31T14:38:30.890Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
    "title": "Roraima: seis días en la isla del cielo",
-   "updated": "2026-12-31T14:24:10.172Z",
+   "updated": "2026-12-31T14:38:30.890Z",
    "preview": null,
    "final": null
   },
@@ -3893,7 +3893,7 @@
    "error": null,
    "title": "Danau Kakaban: Terperangkap Bersama Ribuan Ubur-Ubur",
    "updated": "2026-12-31T13:27:57.522Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--kakaban-s-jellyfish-lake/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {

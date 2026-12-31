@@ -1,0 +1,363 @@
+You are the picture editor for the faceless YouTube channel PLANETA EXTRAÑO (Spanish, engine E1 Doc-VO). Video: "Roraima: seis días en la isla del cielo".
+I am attaching 8 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "EXPEDITION": GPS title cards; route line; 'expedition day' chapters
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Spanish): card (COORDENADAS), dateline (RUTA).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Spanish):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: vulcan, partingofthewayspart1, perigrinegrandeur, lamentation.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Spanish that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Quartz, Tibet.jpg | Quartz, Tibet. | 2009-02-02 | scene 11
+c002 | real | Kukenan Roraima GS.jpg | Morning view of Kukenan and Roraima tepuis, from Tëk river camp (river visible in the image), in Gran Sabana, Venezuela. | 2010-12-20 | scene -
+c003 | real | Calango (Tropidurus hispidus) em tronco de árvore, Caroebe, Roraima, Brasil.jpg | Individual Neotropical lava lizard (Tropidurus hispidus, member of the Tropidurus torquatus species group) seen in later | scene -
+c004 | real | Monte Roraima Futebol.png | Monte Roraima Futebol-BRA's logo | 2023 | scene -
+c005 | real | Roraima-panorama.jpg | Roraima-panorama | 24 October | scene -
+c006 | real | Hypocnemis flavescens Imeri Warbling Antbird; Caracaraí, Roraima, Brazil.jpg | Imeri Warbling Antbird; Caracaraí, Roraima, Brazil | 2026-01-23 | scene -
+c007 | real | Roraima pano big.jpg |  | scene -
+c008 | real | Oreophrynella quelchii 377211982.jpg | Roraima Bush Toad (Oreophrynella quelchii) in Guyana | 2018-11-20 | scene 1
+c009 | real | Tepui in Gran Sabana.jpg | Tepui in Gran Sabana | 2010-02-26 | scene 2
+c010 | real | Kukenan tepui.jpg | La vista del Kukenán desde Paraitepui. | 2015-03-27 | scene 2
+c011 | real | Gran Sabana, Venezuela 01.jpg | Gran Sabana, Venezuela | 2014-12-22 | scene 3
+c012 | real | PARAITEPUY RORAIMA 2012.JPG | EXCURSIÓN AL RORAIMA | 2012-09-04 | scene 3
+c013 | real | Roraima Trek Day 3.jpg | Mount Roraima, Venezuela | 2010-07-25 | scene 3
+c014 | real | Sir Walter Ralegh by 'H' monogrammist.jpg |  | 1588date Q | scene 5
+c015 | real | Río Kukenan.jpg | Camino a Roraima. Bolívar, Venezuela. | 2011-04-19 | scene 5
+c016 | real | Gedenktafel für Robert Hermann und Moritz Richard Schomburgk, Freyburg.jpg | Gedenktafel für Robert Hermann Schomburgk und Moritz Richard Schomburgk, Freyburg. | 2017-08-21 | scene 6
+c017 | real | Everard Ferdinand Im Thurn - Norton - btv1b8453038t (1 of 2).jpg | Sujet : Im Thurn, Everard Ferdinand (1852-1932) -- Portraits Appartient à l’ensemble documentaire : PhoPortr1 Langue : s | 1885date Q | scene 7
+c018 | real | -unidentified Pyralidae.jpg | Venezuela: Bolivar, Mount Roraima summit, near La Ventana, alt. 2700 m Hundreds of these moths were seen throughout the  | 2016-03-26 | scene 9
+c019 | real | Fotoreproductie van een tekening van de berg Roraima met mensen ervoor Roraima a | IdentificatieTitel(s): Fotoreproductie van een tekening van de berg Roraima met mensen ervoor. Roraima a Range of Sandst | ca. 1856 - | scene 10
+c020 | real | El valle de los cristales - detalle.JPG | Detail quartz in the "Valley of Cristals" in the Roraima Tepuy | 2008-01-09 | scene 11
+c021 | real | The Celestial Lake, page 299 (The Lost World, 1912).jpg | The Celestial Lake.(Reconstructed by Mr. Pat L. Forbes from sketch of E. D. Malone). | 1912 | scene 13
+c022 | real | Cyathea akawaiorum P J Edwards in Holttum & P J Edwards nmnhbotany 2077738 NMNH- | Smithsonian NMNH - Botany Dept. Name: Cyathea akawaiorum P.J. Edwards in Holttum &amp; P.J. Edwards Taxonomy: Plantae Pt | 27 Mar 197 | scene 14
+c023 | real | Cima del Roraima.jpg | El Tepuy Roraima visto desde la ruta de trekking hacia el campamento base en el parque nacional Canaima en Venezuela. | 2018-01-01 | scene 15
+c024 | real | Sunset Roraima.jpg | Amazing | 2009-01-19 | scene 15
+c025 | real | Haetera piera - Ptari tepuy - Gran Sabana.jpg | Haetera piera piera in Canaima National Park, on the base between Ptarí tepuy and Sororopán tepuy. | 2011-12-23 | scene 15
+c026 | real | Roraima panorama hi-sky.jpg |  | scene -
+c027 | real | Mapa Focos de queimadas - Roraima 2024.jpg | Mapa dos Focos de Queimadas no estado de Roraima (BR) entre os dias 01/01/2024 a 19/02/2024 com base nos dados do BD Que | 2024-02-19 | scene -
+c028 | real | Cercomacra carbonaria Rio Branco Antbird (male); Caracaraí, Roraima, Brazil.jpg | Rio Branco Antbird (male); Caracaraí, Roraima, Brazil | 2026-01-24 | scene -
+c029 | real | Brocchinia reducta (Roraima tepui).jpg | Brocchinia sp. on Roraima-Tepui, Venezuela (edited by uploader) | 2006-09 | scene 1
+c030 | real | Vista-desde-Maverick-Punto-Mas-Alto-Tepuy-Roraima-Bolivar-Venezuela.JPG | Vista-desde-Maverick-Punto-Mas-Alto-Tepuy-Roraima-Bolivar-Venezuela | 2010-01-07 | scene 2
+c031 | real | Kukenan Tepui & Gran Sabana.jpg | Tomada desde la cumbre del Tepui Roraima | 2011-04-20 | scene 2
+c032 | real | Monte Roraima e Kukenan Tepui com sol radiante.jpg | Monte Roraima e Kukenan Tepui ao amanhecer, com sol radiante. | 2016-03-21 | scene 2
+c033 | real | Gran Sabana, Venezuela 02.jpg | Gran Sabana, Venezuela | 2014-12-23 | scene 3
+c034 | real | Tepuy Roraima visto desde comunidad indígena de Paraitepuy en Canaima.jpg | El Tepuy Roraima visto desde Paraitepuy en Canaima. | 2018-01-01 | scene 3
+c035 | real | Tepuy Roraima ruta trekking Parque Nacional Canaima Venezuela.jpg | El Tepuy Roraima visto desde la ruta de trekking hacia el campamento base en el Parque Nacional Canaima en Venezuela. | 2018-01-01 | scene 3
+c036 | real | Niña pemón - La Gran Sabana - Estado Bolívar.JPG | Niña pemón - La Gran Sabana - Estado Bolívar | 2014-05-24 | scene 4
+c037 | real | Roraima y Kukenan.JPG | Estado Bolivar | 2013-03-24 | scene 4
+c038 | real | Sir Walter Raleigh by Simon van de Passe (1617).jpg | The plate was used as the frontispiece to the third edition of Raleigh's History of the World in 1617, but was also sepa | 1617date Q | scene 5
+c039 | real | RIO KUKENAN.JPG | VIAJE A RORAIMA | 2012-09-05 | scene 5
+c040 | real | Gedenktafel für Robert Hermann und Moritz Richard Schomburgk, Freyburg (Detail). | Gedenktafel für Robert Hermann Schomburgk und Moritz Richard Schomburgk, Freyburg. | 2017-08-21 | scene 6
+c041 | real | Unter den tropen (12306278445).jpg | C . F. Appun del. Gruppe von Itapalmen und Kayenala's in der Xähe yon Pirära. | 1871 | scene 6
+c042 | real | Everard Ferdinand Im Thurn - Norton - btv1b8453038t (2 of 2).jpg | Sujet : Im Thurn, Everard Ferdinand (1852-1932) -- Portraits Appartient à l’ensemble documentaire : PhoPortr1 Langue : s | 1885date Q | scene 7
+c043 | real | -unidentified Pyralidae 2.jpg | Venezuela: Bolivar, Mount Roraima summit, near La Ventana, alt. 2700 m Hundreds of these moths were seen throughout the  | 2016-03-26 | scene 9
+c044 | real | Roraima DPZ.JPG | Rock formations of mount Roraima in Canaima National Park, Venezuela | 2008-06-21 | scene 9
+c045 | real | Schomburgk Twelve Views Roraima.jpg | "Roraima, A Remarkable Range of Sandstone Mountains in Guiana", After Charles Bentley and Robert H. Schomburgk - Views i | published  | scene 10
+c046 | real | Roraima Rampa.jpg | La Rampa, Mount Roraima, Venezuela | 2006-07-04 | scene 10
+c047 | real | Mount Roraima, Venezuela (12372225505).jpg | Mount Roraima, Venezuela | 2014-02-03 | scene 11
+c048 | real | Geode-with-encrustation-of-quartz-crystals-on-a-base-of-limonite-01.jpg | A geode with Prehnite-Laumontite crystals Note: The provenance and correct determination of this mineral is disputed. Ac | 2016-11-12 | scene 11
+c049 | real | 1913 Arthur Conan Doyle (cropped).jpg | Title: Conan Doyle Abstract/medium: 1 negative : glass ; 5 x 7 in. or smaller. | 1913-01-27 | scene 13
+c050 | real | General view of plateau from top of gingho tree, page 225 (The Lost World, 1912) | General view of plateau from top of gingho tree.(Constructed by Mr. Pat L. Forbes from Mr. Malone's rough sketch). | 1912 | scene 13
+c051 | real | Atardecer en Roraima.JPG | El Color de las paredes del tepui Roraima cambia a un tono mas rojizo al caer el atardecer. | 2013-05-15 | scene 15
+c052 | real | Moonlight Canaima Lagoon.jpg | Full moon at the Canaima Lagoon, Canaima National Park, Venezuela. | 2018-02-02 | scene 15
+c053 | real | Boa Vista Roraima Brazil.jpg | Boa Vista, the capital of the Brazilian state of Roraima. | 2018-03-20 | scene -
+c054 | real | 2º turno Roraima 1994.png | Mapa do 2º turno das eleições para o governo de Roraima realizadas em 1994 | 2026-11-02 | scene -
+c055 | real | Myrmelastes caurensis habitat, Mucajai, Roraima, Brazil.jpg | Caura Antbird habitat, Mucajai, Roraima, Brazil | 2026-01-25 | scene -
+c056 | real | 1º Turno Roraima 1994.png | Mapa do 1º turno das eleições para o governo de Roraima realizadas em 1994 | 2026-11-02 | scene -
+c057 | real | Formicivora grisea White-fringed Antwren (female), Virua National Park, Roraima, | White-fringed Antwren (female), Virua National Park, Roraima, Brazil | 2026-01-22 | scene -
+c058 | real | Oreophrynella quelchii 111466589.jpg | Roraima Bush Toad (Oreophrynella quelchii) in Venezuela | 2010-11-27 | scene 1
+c059 | real | Imagem de satélite de Boa Vista, Roraima em 2017.jpg | Satélite / Satellite: CBERS-4 Sensor: PAN 10m Data / Date: 11-10-2016 / 10-11-2016 Bandas / Bands: R3-G4-B2 Onde / Where | 2017-08-01 | scene 2
+c060 | real | GranSabana Kuravaina-Kusari.jpg | Gran Sabana landscape with view to the Kuravaina and Kusari tepuis | 2023-04-19 | scene 2
+c061 | real | Monte Roraima e Kukenan Tepui ao amanhecer.jpg | Monte Roraima e Kukenan Tepui ao amanhecer. | 2016-03-21 | scene 2
+c062 | real | Gran Sabana, Venezuela 03.jpg | Gran Sabana, Venezuela | 2014-12-23 | scene 3
+c063 | real | Tepuy Roraima y Kunenan desde comunidad de Paraitepuy en Canaima.jpg | El Tepuy Roraima y Kukenan visto desde la comunidad indígena de Paraitepuy ubicada en el Parque Nacional Canaima. | 2018-01-01 | scene 3
+c064 | real | Tepuy Roraima ruta trekking parque nacional Canaima Venezuela.jpg | El Tepuy Roraima visto desde la ruta de trekking hacia el campamento base en el Parque Nacional Canaima en Venezuela. | 2018-01-01 | scene 3
+c065 | real | Roraima e kukenan.jpg | panoramica dos montes roraima e kukenan | 2013-10-22 | scene 4
+c066 | real | Rio Kukenan.JPG | Rio Kukenan | 2015-02-16 | scene 5
+c067 | real | Unter den tropen (12306888726).jpg | C. F. Appun del. Vegetation am Flusse Zuappi in der Nähe des Humirida-Gebirgres. | 1871 | scene 6
+c068 | real | Fig 40 Current ripple marks.jpg | Fig 40 Current ripple marks | 1954-01-04 | scene 10
+c069 | real | Vale dos Cristais.jpg | Parte dos 5% do Monte Roraima que pertence ao Brasil é uma das mais bonitas do topo da montanha porque a vegetação e for | 2012-12-28 | scene 11
+c070 | real | Tetrahedrite - Black Pine mine, Granite Co., Montana, USA.jpg | Crystals of tetrahedrite up to 2.2 cm in size forming a cluster (3.5 × 2.5 × 2.5 cm) with quartz and micro mimetite. Fou | 2021-02-05 | scene 11
+c071 | real | Drosera Roraimae.JPG | es una planta carnívora diminuta que se puede encontrar solo en los tepuyes Venezolanos. es autóctona de la region | 2012-09-03 | scene 12
+c072 | real | Conan doyle.jpg | Arthur Conan Doyle | 1914-06-01 | scene 13
+c073 | real | Page 161 (The Lost World, 1912).jpg | A page scan of a book The Lost World by Arthur Conan Doyle | 1912 | scene 13
+c074 | real | Kukenan Tepuy at Sunset.jpg | Kukenan Tepuy in Gran Sabana National Park, Venezuela. Photo taken from Tëk River Camp at 5:20 p.m. Tepuy height: 2700-2 | 2010-12-24 | scene 2
+c075 | real | Povoação de Nossa Senhora do Monte do Carmo (Roraima).jpg | Ilustração em Viagem Filosófica pelas capitanias do Grão Pará, Rio Negro, Mato Grosso e Cuiabá. | between 17 | scene 14
+c076 | real | Atardecer Roraima.JPG | Estado Bolivar | 2013-03-25 | scene 15
+c077 | real | Danta en Canaima.jpg | Danta o tapir (Tapirus terrestris) en la Laguna de Canaima, Venezuela. | 2023-04-19 | scene 15
+c078 | real | Cabassous unicinctus - Mucajai Roraima - Whaldener Endo - iNaturalist 303120769. | Armadillo de cola desnuda amazónico (Cabassous unicinctus) en el suelo del bosque, en Mucajaí, Roraima, Brasil. | 2023-07-18 | scene -
+c079 | real | Mt Kukenan from Mt Roraima in Guyana HighLand 001.JPG |  | scene -
+c080 | real | Myrmelastes caurensis Caura Antbird (male); Mucajai, Roraima, Brazil.jpg | Caura Antbird (male); Mucajai, Roraima, Brazil | 2026-01-25 | scene -
+c081 | real | Campylorhynchus griseus Bicolored Wren; Boa Vista, Roraima, Brazil.jpg | Bicolored Wren; Boa Vista, Roraima, Brazil | 2026-01-20 | scene -
+c082 | real | Euphonia finschi Finsch's Euphonia (male), Mucajai, Roraima, Brazil 2.jpg | Finsch's Euphonia (male), Mucajai, Roraima, Brazil | 2026-01-25 | scene -
+c083 | real | Tepuy Gran Sabana.jpg | Ptari-tepui, Gran Sabana Venezuela | 2011-03 | scene 2
+c084 | real | PARAITEPUY.JPG | VIAJE AL RORAIMA | 2012-09-04 | scene 3
+c085 | real | Tepuy Yuruaní (20561438491).jpg | Yuruaní-tepui, also known by the Pemón name Iwalkarima, Iwalecalima or Iwarkárima, is a tepui of the Eastern Tepuis chai | 2015-08-07 | scene 4
+c086 | real | RORAIMA Y KUKENAN.JPG | VIAJE A RORAIMA | 2012-09-04 | scene 4
+c087 | real | Cruce del Río Kukenan.jpg | Camino a Roraima. Bolívar, Venezuela. | 2011-04-19 | scene 5
+c088 | real | Unter den tropen (12306884866).jpg | C. F. Appun dcl. Auf dem Passe über den Berg- Marima im Roräima- Gebirge. | 1871 | scene 6
+c089 | real | Symmetrical ripple marks (Berea Sandstone, Upper Devonian or Lower Mississippian | Symmetrically-rippled sandstone from the Devonian of Ohio, USA. (public display, Geology Department, Wittenberg Universi | 2018-03-24 | scene 10
+c090 | real | QUEBRADA RORAIMA.JPG | EXCURSIÓN AL RORAIMA | 2012-09-07 | scene 10
+c091 | real | Obłazowa Cave Mammoth Tusk Boomerang.jpg | In July 1985, during the first season of excavation works in the Obłazowa Cave in the Białki Gorge Nature Reserve near K | 2020-02-04 | scene 11
+c092 | real | VALLE DE CUARZO.JPG | VIAJE AL RORAIMA | 2012-09-08 | scene 11
+c093 | real | Kew.gardens.pitcher.plant.heliamphora.arp.jpg |  | scene 12
+c094 | real | Page 195 (The Lost World, 1912).jpg | A page scan of a book The Lost World by Arthur Conan Doyle | 1912 | scene 13
+c095 | real | Monte Roraima, Uiramutã - RR.jpg | Satélite / Satellite: CBERS-4 Sensor: PAN10m Data / Date: 03-11-2016 / 11-03-2016 Bandas / Bands: R4-G3-B2 Onde / Where: | 2018-04-20 | scene 14
+c096 | real | Roraima, madre de todas las aguas.JPG | Desde Paraitepui, un atardecer suaviza el Roraima | 2014-04-12 | scene 15
+c097 | real | Venezuela 037.jpg |  | scene 15
+c098 | real | Sporophila fringilloides White-naped Seedeater; Virua National Park, Caracarai,  | White-naped Seedeater; Virua National Park, Caracarai, Roraima, Brazil | 2026-01-21 | scene -
+c099 | real | Roraima3 (79).JPG | Clear morning at Mount Roraima, as seen from the road leading there from Paraitepuy pemon community, in Gran Sabana Vene | 2010-12-25 | scene -
+c100 | real | MMoulardNoticeMuseeRoraima.jpg | Notice Musee Roraima | 2025-01-01 | scene -
+c101 | real | Fluvicola pica Pied Water-Tyrant; habitat, Amajari, Roraima, Brazil.jpg | Pied Water-Tyrant; habitat, Amajari, Roraima, Brazil | 2026-01-26 | scene -
+c102 | real | Roraima-Tepui.JPG | Maverick Rock (left), highest point of Mount Roraima and Venezuela with an altitude of 2810 m. | 2011-04-21 | scene 1
+c103 | real | Ptarí and Sororopán tepuis panoramic view.jpg | Panoramic view of Ptarí and Sororopán tepuis in Gran Sabana, Venezuela. | 2011-12-22 | scene 2
+c104 | real | Kukenan a partir do Rio Kukenan 02.jpg | Kukenan Tepui visto a partir do Rio Kukenan, próximo ao pé do Monte Roraima. | 2016-03-13 | scene 2
+c105 | real | Gran Sabana, Venezuela..jpg | Parque Nacional Canaima, Venezuela. | 2014-05-31 | scene 3
+c106 | real | CAMINO HACIA PARAITEPUY.JPG | EXCURSIÓN A RORAIMA | 2012-09-04 | scene 3
+c107 | real | Roraima rock5.jpg | Mount Roraima, Venezuela | 2010-07-26 | scene 3
+c108 | real | Salto angel descubierto.jpg | El salto Ángel (en Pemón: "Kerepakupai-merú") es la catarata más alta del mundo, con una altura de 979 m (807 m de caída | 2008-12-12 | scene 4
+c109 | real | Sir Walter Raleigh Met DP886221.jpg |  | 1813–26 | scene 5
+c110 | real | Tepuy Kukenan rio Tek Canaima - Venezuela.jpg | El Tepuy Kukenan visto desde el campamanto rio Tek en el Parque Nacional Canaima, en la ruta de trekking al tepuy Roraim | 2018-01-01 | scene 5
+c111 | real | Schomburgk Map of Guiana.jpg | "Map of Guayana to illustrate the route of R. H. Schomburgk Esquire" | 1840 | scene 6
+c112 | real | Unter den tropen (12305912605).jpg | Carl F. Appitn del. Gruppe Ton Macanillapalmen. | 1871 | scene 6
+c113 | real | Asymmetrical ripple marks on sandstone (Holyoke, Hampden County, Massachusetts,  | Asymmetrical ripple marks in sandstone from Massachusetts, USA. The ridges on the rock shown above are asymmetrical ripp | 2018-03-24 | scene 10
+c114 | real | Caida del Roraima.jpg | Caída de agua desde la cumbre del Roraima | 2014-05-29 | scene 10
+c115 | real | Quartz Crystals on Rhyolite Tuff (55230345695).jpg | Quartz Crystals on Rhyolite Tuff | Taken on 2 | scene 11
+c116 | real | Heliamphora heterodoxa x nutans - Conservatory of Flowers - San Francisco, CA.jp | Heliamphora heterodoxa x nutans - Conservatory of Flowers - San Francisco, California, USA. | 5 June 202 | scene 12
+c117 | real | Page 142 (The Lost World, 1912).jpg | A page scan of a book The Lost World by Arthur Conan Doyle | 1912 | scene 13
+c118 | real | Laguna-de-Canaima.jpg | Canaima Lake and Ucaima Waterfalls (Canaima National Park, Venezuela) | 2023-01-28 | scene 15
+c119 | real | Monte Roraima e Kukenan Tepui no retorno a casa.jpg | Estrada de retorno a casa, olhando para trás, deixando o Monte Roraima e o Kukenan Tepui. | 2016-03-21 | scene -
+c120 | real | IOM workshop in FIER, Boa Vista, Roraima, Brazil, 29 January 2019 - Marcelo Tore | IOM workshop in FIER, Roraima, Brazil, 29 January 2019 - Marcelo Torelly, Vitoria Souza, Keyllen Nieto | 2019-01-29 | scene -
+c121 | real | South Face Roraima in 1948.jpg | Taken by R A Wilkins on Royal Geographical Society boundary verification expedition | 2012-01-04 | scene 1
+c122 | real | Venezuela - Gran Sabana - Vista de tepuys del este.jpg | Vista de algunos tepuys del este (entre las nubes, Wadaka-piapó, Yuruaní, y Kukenán tepui). Gran sabana, Venezuela | 2011-12-29 | scene 2
+c123 | real | CAMINO DE PARAITEPUY.JPG | VIAJE A RORAIMA | 2012-09-04 | scene 3
+c124 | real | Roraima rock10.jpg | Mount Roraima, Venezuela | 2010-07-25 | scene 3
+c125 | real | VISTA DEL RORAIMA Y KUKENAN.JPG | VIAJE A RORAIMA | 2012-09-05 | scene 4
+c126 | real | Rio Kukanan.jpg | Coragem amigo | 2013-12-26 | scene 5
+c127 | real | Unter den tropen (12306364504).jpg | Carl F. A ppun deh Erster Wasserfall des Caroni im Hinteigrunde der Roräima. | 1871 | scene 6
+c128 | real | Asymmetrical ripple marks on sandstone (Holyoke, Hampden County, Massachusetts,  | Asymmetrical ripple marks in sandstone from Massachusetts, USA. The ridges on the rock shown above are asymmetrical ripp | 2018-03-24 | scene 10
+c129 | real | Quartz Crystals on Rhyolite Tuff (55230089563).jpg | Quartz Crystals on Rhyolite Tuff | Taken on 2 | scene 11
+c130 | real | Heliamphora nutans (Habitus) edit.jpg | Heliamphora nutans (Habitus), at Mount Roraima, Venezuela | 2006-09 | scene 12
+c131 | real | Page 311 (The Lost World, 1912).jpg | A page scan of a book The Lost World by Arthur Conan Doyle | 1912 | scene 13
+c132 | real | Tepuy Kukenan visto desde Roraima en parque nacional Canaima Venezuela.jpg | Tepuy kukenan, visto al atardecer desde la cima del Tepuy Roraima ubicado en el Parque Nacional Canaima de Venezuela. | 2018-01-01 | scene 15
+c133 | real | Roraima 2 3.jpg | Roraima 3 | 2006-09 | scene -
+c134 | real | Roraima 2 1.JPG | Roraima 1 | 2006-09 | scene -
+c135 | real | Autoretrato en el abismo del roraima.jpg | autoretrato del fótografo venezolano y deportista extremo alexcocopro en el Roraima en unos de sus viajes de exploración | 2000-01-01 | scene -
+c136 | real | Roraima 2 4.jpg | Roraima 4 | 2006-09 | scene -
+c137 | real | Lavrado em Roraima.jpg | Passagem do fogo em área de lavrado, Roraima | 15/05/2026 | scene -
+c138 | real | Monte Roraima e Tepui Kukenán.jpg | Vista dos Montes Roraima e Kukenán | 2018-04-09 | scene 1
+c139 | real | Kuravaina-tepui.jpg | Kuravaina-tepui y vista al fondo del Kusari-tepui en La Gran Sabana, Venezuela | 2023-04-19 | scene 2
+c140 | real | Kukenan a partir do Rio Kukenan 01.jpg | Kukenan Tepui visto a partir do Rio Kukenan, próximo ao pé do Monte Roraima. | 2016-03-13 | scene 2
+a01 | AI STILL | black-rock-cliff-edge | The edge of a black sandstone plateau high above a sea of clouds, wet rock, small pools, dawn, photorealistic, no faces, | scene 1
+a02 | AI STILL | table-mountain-savanna | A vast flat-topped mountain with vertical walls rising from green savanna, clouds spilling over the rim, late light, pho | scene 2
+a03 | AI STILL | trail-through-savanna | A narrow earth trail winding through golden savanna toward two distant flat-topped mountains, big sky, photorealistic, n | scene 3
+a04 | AI STILL | giant-tree-stump-mountain | A colossal ancient tree stump the size of a mountain standing in flooded savanna, mythical, stormy light, photorealistic | scene 4
+a05 | AI STILL | river-crossing-boulders | A clear shallow river running over rounded boulders in savanna, a flat-topped mountain behind, morning, photorealistic,  | scene 5
+a06 | AI STILL | hot-air-balloon-cliff | A nineteenth century style hot air balloon tiny against an immense vertical sandstone cliff, mist, no people visible, ph | scene 6
+a07 | AI STILL | forest-ramp-on-cliff | A steep green forested ledge climbing diagonally across a giant wet sandstone wall, mist, ferns, photorealistic, no face | scene 7
+a08 | AI STILL | first-steps-black-labyrinth | A labyrinth of black eroded sandstone towers and shallow pools on a misty plateau, eerie, empty, photorealistic, no face | scene 8
+a09 | AI STILL | stone-shapes-in-fog | Strange animal-like black rock formations looming out of thick white fog on a wet plateau, photorealistic, no faces, no  | scene 9
+a10 | AI STILL | ripples-in-stone | Close view of ancient ripple marks preserved in pink sandstone, water film, low raking light, photorealistic, no faces,  | scene 10
+a11 | AI STILL | white-quartz-valley | A shallow gully on a dark plateau carpeted with white and pale pink quartz crystals, soft cloudy light, photorealistic,  | scene 11
+a12 | AI STILL | pitcher-plants-in-mist | A cluster of green and red trumpet-shaped pitcher plants filled with rainwater on black rock, mist drops, photorealistic | scene 12
+a13 | AI STILL | prehistoric-plateau-silhouette | Silhouette of a long-necked prehistoric reptile on a misty plateau at dusk, seen from very far, photorealistic, no faces | scene 13
+a14 | AI STILL | clouds-closing-over-plateau | Clouds closing over the rim of a dark table mountain at sunset, seen from the savanna below, photorealistic, no faces, n | scene 15
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 50.1s)
+  0.40  En la cima de una montaña de Sudamérica vive un sapo negro del tamaño de una moneda.
+  6.03  Tiene una costumbre rara: se deja rodar por la roca, como una piedrita.
+  11.43  Este sapo existe en esa cima, en otra cima vecina, y en ningún otro lugar conocido del planeta.
+  18.33  A su alrededor hay paredes de roca de cientos de metros.
+  22.38  Abajo está la sabana, y casi siempre no se ve, porque la tapan las nubes.
+  28.03  La montaña se llama Roraima.
+  30.81  Durante siglos, los exploradores la miraron desde abajo y dijeron lo mismo: ahí no se puede subir.
+  37.63  Uno propuso intentarlo en globo.
+  40.36  Hoy se llega caminando, en tres días.
+  43.83  Por dónde?
+  45.43  Y qué encontraron los primeros que se asomaron allá arriba?
+SCENE 02 (length 51.6s)
+  0.40  El Roraima no termina en punta.
+  3.06  Termina en una mesa.
+  5.34  Es un tepuy, una montaña de paredes verticales y cima plana, y en esta región hay más de cien.
+  11.98  En la lengua de los pemones, el pueblo que vive aquí, la palabra tepuy se suele traducir como casa de los dioses.
+  19.31  El Roraima es el más alto de su cadena, con dos mil ochocientos diez metros.
+  24.95  Su cima mide unos diez kilómetros de largo, y allá arriba se juntan tres países.
+  30.90  La mayor parte es de Venezuela.
+  33.67  Una parte es de Guyana.
+  36.13  Y una franja pequeña es de Brasil.
+  39.04  Desde Guyana y desde Brasil solo se llega tras días de selva, y luego hay que escalar la pared.
+  45.23  Desde Venezuela hay un camino.
+  48.02  Ese es el que vamos a seguir.
+SCENE 03 (chapter card: DÍA DE EXPEDICIÓN I) (length 50.4s)
+  0.40  El camino empieza en Paraitepuy, un pueblo pemón al final de una pista de tierra.
+  5.87  Hasta aquí llegan los vehículos.
+  8.65  Desde aquí, todo es a pie, y con un guía indígena.
+  13.06  El primer día son unas cuatro horas de colinas suaves y pasto alto, bajo un sol que no perdona.
+  19.38  No hay sombra.
+  21.21  Pero hay algo enfrente que no deja de mirarte.
+  24.56  Son dos mesas enormes, una junto a la otra.
+  28.36  La de la izquierda es el Kukenán, que los pemones consideran el lugar de los muertos.
+  34.00  La de la derecha es el Roraima.
+  36.76  Al caer la tarde se acampa junto al río Tek.
+  40.27  Y desde la carpa se ve la pared entera, encendida de naranja.
+  44.92  Parece cerca.
+  46.88  Todavía faltan dos días.
+SCENE 04 (length 50.4s)
+  0.40  Los pemones cuentan cómo nació esta montaña.
+  3.70  En otro tiempo existía el árbol del mundo.
+  6.98  Lo encontró Makunaima, el gran héroe de sus relatos, hijo del Sol, y lo cortó.
+  12.94  La caída fue una catástrofe.
+  15.77  Vinieron la inundación y el fuego, y hubo que crear de nuevo a los seres humanos.
+  21.32  El tocón se quedó donde estaba, y es el Roraima.
+  25.20  Mira otra vez la montaña desde el río, tan ancha, tan plana, cortada de un solo golpe.
+  32.06  Cuesta no ver un tocón.
+  34.21  En estas cimas, dicen, viven los mawari, los espíritus de los antepasados.
+  40.23  Por eso, según la tradición, no eran un lugar para los vivos.
+  44.97  Recuerda este detalle, porque más adelante va a importar.
+SCENE 05 (chapter card: DÍA DE EXPEDICIÓN II) (length 48.1s)
+  0.40  El segundo día empieza cruzando ríos, primero el Tek y después el Kukenán.
+  5.74  Con lluvia pueden crecer en pocas horas, y entonces toca esperar.
+  10.43  Hace más de cuatro siglos, otro viajero andaba por estas tierras con prisa.
+  15.76  Era el inglés Walter Raleigh.
+  18.32  Había caído en desgracia ante la reina Isabel, y en mil quinientos noventa y cinco vino a buscar oro para recuperar su favor.
+  26.13  No encontró la ciudad de El Dorado.
+  29.06  Pero escribió sobre una montaña de cristal, de la que caían aguas sin medida.
+  34.39  Muchos creen que hablaba del Roraima, aunque no es seguro que llegara a verlo de cerca.
+  39.93  Raleigh también contó que en la región vivían hombres sin cabeza.
+  44.24  Así que conviene leerlo con cuidado.
+SCENE 06 (length 48.4s)
+  0.40  En mil ochocientos treinta y ocho llegó el alemán Robert Schomburgk, enviado por la Real Sociedad Geográfica de Londres.
+  8.14  Miró la pared y volvió años después para estudiar las plantas.
+  12.55  Su conclusión fue que la cima parecía inaccesible.
+  16.37  En los años sesenta de ese siglo vinieron otros dos, un naturalista y un geólogo.
+  22.21  Observaron la montaña desde el sureste, y propusieron una idea magnífica: subir en globo.
+  28.69  Y mientras tanto, en Europa, la imaginación trabajaba.
+  33.29  Si nadie podía subir, y nada podía bajar, ¿qué habría quedado allá arriba, encerrado desde el principio de los tiempos?
+  41.65  El segundo día termina al pie de esa misma pared, a unos dos mil metros de altura.
+SCENE 07 (chapter card: DÍA DE EXPEDICIÓN III) (length 58.6s)
+  0.40  Visto desde el campamento, el muro no tiene fallas.
+  4.63  Pero hay una línea verde que lo cruza en diagonal.
+  8.11  Es una cornisa cubierta de bosque, pegada a la pared como una escalera.
+  13.31  Hoy se llama, sencillamente, La Rampa.
+  16.93  Un estudioso de las aves, Henry Whiteley, fue quien avisó de que por el sur quizá se podía.
+  23.19  En diciembre de mil ochocientos ochenta y cuatro, lo intentó Everard im Thurn.
+  28.27  Tenía treinta y dos años, había dirigido un museo en la Guayana Británica, y lo acompañaba el topógrafo Harry Perkins.
+  36.43  Buscaron esa cornisa, y por ella treparon.
+  40.14  Quien sube hoy tiene que cruzar, además, bajo dos saltos de agua que caen desde el borde.
+  46.52  Llegan abajo convertidos en gotas, como si la pared llorara.
+  51.15  Por eso ese tramo se llama Paso de las Lágrimas.
+  54.87  Es el más exigente del camino.
+SCENE 08 (length 49s)
+  0.40  El dieciocho de diciembre salieron por arriba.
+  3.63  Se contó como la primera ascensión del Roraima.
+  7.10  Pero ¿fue la primera?
+  9.09  La expedición conoció a los pemones, y es posible que alguno de ellos hubiera estado en la cima mucho antes.
+  15.96  Los exploradores prefirieron creer que nadie había pisado jamás aquel suelo.
+  21.08  Y aquí vuelve el detalle de antes.
+  24.15  Para los pemones, esas cumbres eran la casa de los espíritus.
+  28.80  Tal vez algunos subieron.
+  31.17  Tal vez muchos sabían cómo hacerlo, y tenían una buena razón para no ir.
+  36.30  No lo sabemos.
+  38.28  Lo que sí sabemos es que Im Thurn había resuelto el gran problema de la montaña.
+  43.29  Y que el camino estaba ahí, a la vista, cubierto de árboles.
+SCENE 09 (chapter card: DÍA DE EXPEDICIÓN IV) (length 47.6s)
+  0.40  El cuarto día es para la cima.
+  3.13  Lo primero que sorprende es el color.
+  6.11  Todo es negro.
+  8.09  La roca es arenisca clara, casi puro cuarzo, pero está cubierta por una piel oscura de algas, líquenes y bacterias.
+  16.29  Lo segundo es la forma.
+  18.61  No hay una llanura, sino un laberinto de torres, grietas y figuras que parecen animales.
+  25.16  Muchos rincones ya tienen nombre: el Zoológico, el Anfiteatro, la Catedral de Piedra.
+  31.48  Perderse es muy fácil.
+  33.87  Los senderos se borran sobre la roca, y la niebla entra en minutos y se lleva cualquier referencia.
+  40.01  Aquí arriba, el guía deja de ser un acompañante.
+  44.00  Es la persona que sabe volver.
+SCENE 10 (length 55s)
+  0.40  Quién esculpió todo esto?
+  2.85  La lluvia, con muchísima paciencia.
+  6.18  La arena que forma esta roca se depositó hace entre mil setecientos y dos mil millones de años.
+  12.73  En aquel tiempo no había animales, ni plantas, ni un solo hueso en todo el planeta.
+  18.82  Después, esas capas formaron una meseta inmensa, que cubría buena parte de esta región.
+  25.30  El agua la fue cortando, y se llevó casi todo.
+  29.14  Los tepuyes son los pedazos que quedaron en pie.
+  32.47  Es decir, la montaña no creció.
+  35.57  Lo que bajó fue el mundo a su alrededor.
+  38.72  Y la lluvia sigue trabajando.
+  41.38  Se mete por las grietas, corre por dentro, y sale por la pared convertida en cascadas.
+  47.71  Los pemones le dieron al Roraima un nombre que lo explica muy bien: la madre de todas las aguas.
+SCENE 11 (length 49.9s)
+  0.40  Bajo los pies hay otro laberinto.
+  3.18  Exploradores de cuevas de Venezuela y de la Universidad de Oxford encontraron aquí galerías que suman más de quince kilómetros.
+  11.03  En la superficie, el cuarzo aparece en cristales blancos y rosados, y hay hondonadas que se conocen como los Valles de los Cristales.
+  19.62  Quizá algún relato así llegó a oídos de Raleigh, y de ahí salió su montaña de cristal.
+  25.77  Quizá no.
+  27.42  También hay pozas de agua transparente con el fondo de cuarzo.
+  31.55  Los caminantes las llaman los Jacuzzis, y es una broma.
+  35.70  El agua está entre cinco y diez grados.
+  39.02  Los cristales, por cierto, se miran y se dejan donde están.
+  43.87  Tardaron muchísimo en formarse, y caben demasiado fácil en un bolsillo.
+SCENE 12 (length 50.5s)
+  0.40  Aquí casi no hay tierra.
+  2.84  La lluvia se lleva los nutrientes antes de que nadie los use.
+  6.95  Así que algunas plantas cambiaron de menú, y comen insectos.
+  11.43  La Heliamphora tiene forma de trompeta, se llena de agua, y espera.
+  16.55  La Drosera brilla como si tuviera rocío, pero es pegamento.
+  21.05  Y entre las rocas camina nuestro sapo.
+  24.15  Mide poco más de dos centímetros, es negro, y tiene el vientre manchado de amarillo o naranja.
+  31.04  Sus dedos se oponen, como los de una mano, y con ellos se agarra a la piedra mojada.
+  37.06  Tampoco tiene renacuajos que naden.
+  40.03  Del huevo sale un sapito ya formado.
+  43.29  En un lugar así, donde el agua desaparece por una grieta, parece una decisión sensata.
+SCENE 13 (length 56.3s)
+  0.40  En Londres, los relatos de aquellas expediciones cayeron en manos de un escritor.
+  5.99  Era Arthur Conan Doyle, el padre de Sherlock Holmes.
+  10.12  En mil novecientos doce publicó El mundo perdido, donde unos exploradores suben a una meseta aislada de Sudamérica y encuentran dinosaurios vivos.
+  19.52  La idea parecía casi razonable: si nada entra y nada sale, el tiempo se detiene.
+  26.00  Durante décadas, muchos científicos pensaron algo parecido, aunque sin dinosaurios.
+  32.12  Creían que las especies de las cimas eran náufragas, separadas cuando la gran meseta se rompió.
+  38.37  Entonces alguien estudió la historia familiar de unas ranas arborícolas de los tepuyes.
+  43.98  Y resultó que eran más jóvenes que las montañas.
+  47.70  Sus antepasados habían subido desde abajo.
+  51.29  La isla, después de todo, recibía visitas.
+SCENE 14 (length 42.6s)
+  0.40  Hacia el norte de la meseta hay un pequeño monumento de piedra.
+  4.61  Marca el punto donde se tocan Venezuela, Brasil y Guyana.
+  9.04  Puedes dar la vuelta caminando y visitar tres países en unos segundos, sin que nadie te pida un papel.
+  15.90  Más allá, el lado de Guyana termina en una punta que llaman La Proa, porque parece un barco que avanza sobre la selva.
+  23.46  Desde el borde, cuando se abren las nubes, se entiende todo de golpe.
+  28.55  Los ríos que nacen aquí se reparten hacia tres cuencas distintas: el Orinoco, el Esequibo y el Amazonas.
+  36.04  Una misma nube puede descargar en esta mesa y terminar en tres lugares muy lejanos entre sí.
+SCENE 15 (chapter card: DÍAS DE EXPEDICIÓN V Y VI) (length 54.4s)
+  0.40  Bajar toma dos días, y las rodillas los recuerdan.
+  4.47  La montaña soporta hoy algo que nunca tuvo: gente.
+  8.70  El sapo negro sigue siendo común en la cima, pero solo tiene esa cima y la de al lado.
+  14.57  Si algo saliera mal aquí, no hay otro sitio de donde traerlo.
+  19.35  Por eso todo lo que sube tiene que bajar, y la basura también.
+  23.80  Al sexto día, el camino vuelve a Paraitepuy.
+  27.71  Te das la vuelta, y la pared ya no está.
+  31.04  Se la han tragado las nubes.
+  33.71  Durante casi trescientos años, los de afuera preguntaron cómo se subía al Roraima.
+  39.28  Los que vivían al pie quizá se hacían otra pregunta: para qué.
+  43.71  Allá arriba, en este momento, está lloviendo casi seguro.
+  48.52  Y un sapo del tamaño de una moneda se agarra a su roca, y no se cae.
