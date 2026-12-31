@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:51:38.244Z",
+ "updated": "2026-12-31T06:52:28.896Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3808,7 +3808,7 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "todo",
+    "factcheck": "waiting",
     "approve_script": "todo",
     "voice": "todo",
     "photos": "todo",
@@ -3820,13 +3820,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T06:31:50.648Z",
+   "since": "2026-12-31T06:52:16.630Z",
    "stage": "factcheck",
-   "stageStatus": "todo",
+   "stageStatus": "waiting",
    "who": "claude",
    "error": null,
    "title": "Bir Tawil: the land two countries refuse to claim",
-   "updated": "2026-12-31T06:31:50.669Z",
+   "updated": "2026-12-31T06:52:16.630Z",
    "preview": null,
    "final": null
   },
