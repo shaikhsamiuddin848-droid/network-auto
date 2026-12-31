@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:53:01.716Z",
+ "updated": "2026-12-31T12:55:01.998Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3655,13 +3655,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T11:53:32.216Z",
+   "since": "2026-12-31T12:54:37.959Z",
    "stage": "approve_script",
    "stageStatus": "waiting",
    "who": "user",
    "error": null,
    "title": "El río de los cinco colores que brota de la piedra",
-   "updated": "2026-12-31T11:53:32.216Z",
+   "updated": "2026-12-31T12:54:37.959Z",
    "preview": null,
    "final": null
   },
@@ -3827,7 +3827,7 @@
    "error": null,
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
    "updated": "2026-12-31T12:16:16.692Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
    "final": null
   },
   {
@@ -3893,7 +3893,7 @@
    "error": null,
    "title": "Danau Kakaban: Terperangkap Bersama Ribuan Ubur-Ubur",
    "updated": "2026-12-31T11:27:00.873Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--kakaban-s-jellyfish-lake/draft-preview.mp4",
    "final": null
   },
   {
