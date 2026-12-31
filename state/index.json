@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:53:28.171Z",
+ "updated": "2026-12-31T17:54:11.518Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -204,10 +204,10 @@
    "slug": "price-explained--why-insulin-costs-so-much-in-the-us",
    "channel": "price-explained",
    "topic": "Why insulin costs so much in the US",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-22",
-   "youtube": null,
-   "uploadedAt": null,
+   "youtube": "https://youtu.be/xXsdqUu-Qew",
+   "uploadedAt": "2026-12-31",
    "stages": {
     "research": "done",
     "script": "done",
@@ -3761,7 +3761,7 @@
    "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
    "updated": "2026-12-31T17:01:55.828Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-northwest-angle-a-map-mistake-that-stuck/draft-preview.mp4",
    "final": null
   },
   {
@@ -3794,7 +3794,7 @@
    "error": null,
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
    "updated": "2026-12-31T17:27:52.422Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
    "final": null
   },
   {
@@ -4025,7 +4025,7 @@
    "error": null,
    "title": "Trunyan: Kuburan Tanpa Tanah di Tepi Danau Batur",
    "updated": "2026-12-31T16:38:56.944Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--trunyan-the-village-where-the-dead-lie-in-the-op/draft-preview.mp4",
    "final": null
   },
   {
