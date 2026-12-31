@@ -2,58 +2,64 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Mount Roraima",
+  "title": "Mount Roraima, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Mount_Roraima",
   "file": "wiki-en-3.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "Tepui",
-  "url": "https://en.wikipedia.org/wiki/Tepui",
-  "file": "more-5.txt"
+  "title": "Monte Roraima, Wikipedia en español",
+  "url": "https://es.wikipedia.org/wiki/Monte_Roraima",
+  "file": "ror-es.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "title": "Pacaraima Mountains",
-  "url": "https://en.wikipedia.org/wiki/Pacaraima_Mountains",
-  "file": "more-9.txt"
+  "title": "Tepui, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tepui",
+  "file": "more-5.txt"
  },
  {
   "id": "S4",
-  "kind": "web",
-  "title": "Mount Roraima: The 'lost world' isolated for millions of years that ...",
-  "url": "https://www.livescience.com/planet-earth/geology/mount-roraima-the-lost-world-isolated-for-millions-of-years-that-indigenous-people-call-the-house-of-the-gods",
-  "file": "more-20.md"
+  "kind": "wikipedia",
+  "title": "Pemon, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pemon",
+  "file": "more-8.txt"
  },
  {
   "id": "S5",
-  "kind": "web",
-  "title": "Mount Roraima, Venezuela: The Flat-Topped Mountain That Inspired \"The ...",
-  "url": "https://discoverwildscience.com/mount-roraima-venezuela-the-flat-topped-mountain-that-inspired-the-lost-world-4-338200/",
-  "file": "more-21.md"
+  "kind": "wikipedia",
+  "title": "Everard im Thurn, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Everard_im_Thurn",
+  "file": "ror-thurn.txt"
  },
  {
   "id": "S6",
-  "kind": "web",
-  "title": "Mount Roraima Tepui Guide: The Lost World, Geology, Endemic Species ...",
-  "url": "https://geographyworlds.com/blog/roraima-tepui-guide/",
-  "file": "more-22.md"
+  "kind": "wikipedia",
+  "title": "Oreophrynella quelchii, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Oreophrynella_quelchii",
+  "file": "ror-toad.txt"
  },
  {
   "id": "S7",
-  "kind": "web",
-  "title": "Mount Roraima or Roraima Tepui | Geology, Formation",
-  "url": "https://geologyscience.com/gallery/geological-wonders/mount-roraima-venezuela/",
-  "file": "more-23.md"
+  "kind": "wikipedia",
+  "title": "Oreophrynella, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Oreophrynella",
+  "file": "ror-genus.txt"
  },
  {
   "id": "S8",
-  "kind": "web",
-  "title": "Expedition to Guyana - exploring Mount Roraima - BBC",
-  "url": "https://www.bbc.co.uk/programmes/p015qbhd",
-  "file": "more-24.md"
+  "kind": "wikipedia",
+  "title": "The Discovery of Guiana, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/The_Discovery_of_Guiana",
+  "file": "ror-raleigh.txt"
+ },
+ {
+  "id": "S9",
+  "kind": "wikipedia",
+  "title": "Canaima National Park, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Canaima_National_Park",
+  "file": "more-7.txt"
  }
 ]

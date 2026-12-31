@@ -26,15 +26,16 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T12:23:08.394Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1683 words",
+   "at": "2026-12-31T12:32:38.173Z",
+   "note": "rewritten from the sources",
    "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-31T12:26:35.459Z",
-   "note": "Rewrite as a person talking, not an encyclopedia. Short sentences, one idea each, max one number per scene. Open on the wall and the climb, not on borders and altitudes. Tell the 1884 first climb as a story. Each expedition day says what the walker sees and feels. No 'suscríbete', no list of Latin names, keep the rolling toad. Correct Spanish grammar."
+   "status": "done",
+   "at": "2026-12-31T12:32:38.179Z",
+   "note": "read and approved",
+   "error": null
   },
   "voice": {
    "status": "todo"
@@ -119,7 +120,17 @@
    "at": "2026-12-31T12:23:08.394Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1683 words"
+  },
+  {
+   "at": "2026-12-31T12:32:38.173Z",
+   "stage": "factcheck",
+   "note": "rewritten from the sources"
+  },
+  {
+   "at": "2026-12-31T12:32:38.179Z",
+   "stage": "approve_script",
+   "note": "read and approved"
   }
  ],
- "updated": "2026-12-31T12:26:35.459Z"
+ "updated": "2026-12-31T12:32:38.180Z"
 }
