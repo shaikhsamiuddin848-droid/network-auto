@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:25:52.230Z",
+ "updated": "2026-12-31T00:28:47.297Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3662,8 +3662,8 @@
    "error": null,
    "title": "El río de los cinco colores que brota de la piedra",
    "updated": "2026-12-30T23:28:49.429Z",
-   "preview": null,
-   "final": null
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/draft-preview.mp4",
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/planeta-extrano--cano-cristales-the-river-of-five-colours.mp4"
   },
   {
    "slug": "bumi-aneh--komodo-island",
@@ -3715,20 +3715,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T23:11:54.487Z",
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-31T00:28:26.918Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "El relámpago que no calla: Catatumbo, la tormenta eterna",
-   "updated": "2026-12-30T23:11:54.492Z",
-   "preview": null,
+   "updated": "2026-12-31T00:28:26.918Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--catatumbo-lightning/draft-preview.mp4",
    "final": null
   },
   {
