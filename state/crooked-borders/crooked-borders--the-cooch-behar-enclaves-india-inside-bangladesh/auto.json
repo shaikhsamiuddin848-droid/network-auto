@@ -26,15 +26,16 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T11:12:13.597Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1861 words",
+   "at": "2026-12-31T12:06:13.049Z",
+   "note": "rewritten from the sources",
    "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-31T11:19:12.046Z",
-   "note": "Never say that a map line is drawn. Everyday spoken language, one story per scene, max three numbers per scene."
+   "status": "done",
+   "at": "2026-12-31T12:06:13.055Z",
+   "note": "read and approved",
+   "error": null
   },
   "voice": {
    "status": "todo"
@@ -149,7 +150,17 @@
    "at": "2026-12-31T11:12:13.597Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1861 words"
+  },
+  {
+   "at": "2026-12-31T12:06:13.049Z",
+   "stage": "factcheck",
+   "note": "rewritten from the sources"
+  },
+  {
+   "at": "2026-12-31T12:06:13.055Z",
+   "stage": "approve_script",
+   "note": "read and approved"
   }
  ],
- "updated": "2026-12-31T11:19:12.046Z"
+ "updated": "2026-12-31T12:06:13.055Z"
 }

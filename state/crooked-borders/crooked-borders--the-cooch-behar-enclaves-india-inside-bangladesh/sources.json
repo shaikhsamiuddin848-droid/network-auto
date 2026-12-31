@@ -2,57 +2,42 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Bangladesh–India enclaves",
+  "title": "Bangladesh–India enclaves, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Bangladesh%E2%80%93India_enclaves",
   "file": "wiki-en-1.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "Tin Bigha Corridor",
+  "title": "Tin Bigha Corridor, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Tin_Bigha_Corridor",
   "file": "more-5.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "title": "Dahagram–Angarpota",
+  "title": "Dahagram–Angarpota, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Dahagram%E2%80%93Angarpota",
   "file": "more-6.txt"
  },
  {
   "id": "S4",
   "kind": "wikipedia",
-  "title": "Radcliffe Line",
+  "title": "Radcliffe Line, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Radcliffe_Line",
   "file": "more-24.txt"
  },
  {
   "id": "S5",
-  "kind": "wikipedia",
-  "title": "List of enclaves and exclaves",
-  "url": "https://en.wikipedia.org/wiki/List_of_enclaves_and_exclaves",
-  "file": "more-29.txt"
- },
- {
-  "id": "S6",
   "kind": "web",
-  "title": "dnaindia.com/india/report-why-narendra-modi-made-a-u-turn-on-land-boundary-agreement-2040135",
-  "url": "http://www.dnaindia.com/india/report-why-narendra-modi-made-a-u-turn-on-land-boundary-agreement-2040135",
-  "file": "more-36.md"
- },
- {
-  "id": "S7",
-  "kind": "web",
-  "title": "scroll.in/article/725804/india-bangla-land-swap-how-the-worlds-strangest-border-was-created-by-a-game-of-chess",
+  "title": "Was the world's strangest border created by a game of chess? Scroll.in, 2015",
   "url": "http://scroll.in/article/725804/india-bangla-land-swap-how-the-worlds-strangest-border-was-created-by-a-game-of-chess",
   "file": "more-37.md"
  },
  {
-  "id": "S8",
+  "id": "S6",
   "kind": "web",
-  "title": "ndtv.com/india-news/hope-for-indo-bangladesh-enclaves-467347",
+  "title": "Hope for Indo-Bangladesh enclaves, NDTV, 2011",
   "url": "http://www.ndtv.com/india-news/hope-for-indo-bangladesh-enclaves-467347",
   "file": "more-38.md"
  }

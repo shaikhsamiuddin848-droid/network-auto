@@ -16,3 +16,7 @@
 - All numbers, dates, and historical facts strictly checked against Wikimedia sources (S1-S5) and journalistic sources (S6-S8). No external facts or figures introduced. Format and stylistic rules followed strictly.
 
 Result: 1861 words (~12 min), 17 scenes, 3 chapters, 17 AI stills. Title: "The Jute Field Inside Three Countries"
+
+
+## Rewrite by Claude, 2026-12-31
+Counts from S1 (111 and 51 exchanged, 2010 census 51,549 people); field owner S1; legend and the 1713 war S1, S5; policemen and the 1965 fight S5; Aziz and the hospital story S6 (NDTV, 2011); corridor S2, S3 (23 or 24 hours a day, sources differ, so 'almost around the clock'); choice and transfer S1. DNA India page removed as a source: the saved copy has no article text.

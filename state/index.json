@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:05:36.078Z",
+ "updated": "2026-12-31T12:07:00.878Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3908,7 +3908,7 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
+    "approve_script": "done",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3919,13 +3919,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T11:19:12.046Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "voice",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
-   "title": "The Jute Field Inside Three Countries",
-   "updated": "2026-12-31T11:19:12.046Z",
+   "title": "India Inside Bangladesh Inside India Inside Bangladesh",
+   "updated": "2026-12-31T12:06:13.055Z",
    "preview": null,
    "final": null
   },

@@ -2,117 +2,100 @@
 
 Channel: Crooked Borders (crooked-borders) · engine E1 Doc-VO · 12–16 min (1656–2448 words) · English
 Rules: channels/crooked-borders/rules.md
-Title: The Jute Field Inside Three Countries
-Alt titles: "The World's Only Third-Order Enclave" · "Why India and Bangladesh Swapped 162 Villages" · "The Cooch Behar Border Paradox"
-Format: written + checked by a free AI (not Claude) from the raw sources (Network Auto), see factcheck.md
+Title: India Inside Bangladesh Inside India Inside Bangladesh
+Alt titles: "The Border That Trapped 50,000 People" · "The Jute Field Inside Three Countries" · "The Strangest Border on Earth Had 162 Islands"
+Format: rewritten by Claude from the saved sources, see factcheck.md
 
-## Scene 1: The Jute Field Paradox
-**VISUAL:** real: Cooch Behar district map · jute field West Bengal · India Bangladesh border sign | AI: jute-field-layers
+## Scene 1: The field
+**VISUAL:** real: jute field Bangladesh · jute cultivation Bengal · Cooch Behar district | AI: jute-field-from-above
 
-**VO:** Dahala Khagrabari was once the only place on earth where you could stand in a jute field belonging to India while being entirely surrounded by a village belonging to Bangladesh. That Bangladeshi village was itself an enclave sitting inside a larger piece of India, which was completely surrounded by the main body of Bangladesh. This nesting doll of sovereignty formed the world's only third-order enclave. To walk from that single patch of green to the Indian mainland, you had to cross an international boundary four separate times. On this side, the ground was governed by Indian law. On that side, just steps away, you stepped into a different country altogether. How did such an impossible puzzle of land come to exist in the first place?
+**VO:** Picture a farmer in a village in Bangladesh. One morning he walks out of his house, crosses the edge of the village, and starts work in his own jute field. Without a gate, a guard, or a stamp, he has just gone abroad. The field is in India. His village, though, is not on the border. It sits inside a larger piece of India. And that piece of India sits inside Bangladesh. The field had a name, Dahala Khagrabari. It was less than two and a half acres. To walk from there to the rest of India, you had to cross an international border four times. It was the only place like it in the world. How does anybody end up with a border like that? And what happens to the people who have to live in it?
 
-## Scene 2: Royal Legends
-**VISUAL:** real: Raja of Koch Bihar portrait · Maharaja of Rangpur portrait · vintage chess set | AI: royal-gamblers
+## Scene 2: The kings who played chess
+**VISUAL:** real: Cooch Behar Palace · Maharaja of Cooch Behar · antique Indian chess set | AI: ivory-chess-by-lamp
 
-**VO:** Local legend says these borders were created not by surveyors, but by kings playing games. Stories passed down through generations claim that centuries ago, the Raja of Koch Bihar and the Maharaja of Rangpur spent their nights playing chess or a card game called Pasha. When they ran out of gold and jewels, the rulers reportedly began wagering their own villages. A single turn of the board could transfer a farming community from one kingdom to the other, scattering tiny islands of land deep inside enemy territory. While historians have found no written records of these royal wagers, the popular nickname stuck. On this side of the folklore, people remember a carefree game among monarchs. On that side, the reality was a collection of isolated villages stranded far from home.
+**VO:** If you ask in the villages, you may hear about two kings. One was the Raja of Koch Bihar. The other ruled Rangpur, next door. They liked to play chess, the story goes, or cards. And when they played, they bet villages. Tonight I lose this one to you. Tomorrow I win two of yours. After enough evenings, each king owned little pieces of the other king's land. It is a wonderful story. It even gave the place a nickname, the Pasha enclaves, after the game. There is just one problem. The written records point somewhere else. They point to a war, and to an ending that nobody bothered to tidy up.
 
-## Scene 3: The 1713 Treaty
-**VISUAL:** real: Mughal Empire map 1700s · Cooch Behar Palace · historical treaty document | AI: treaty-parchment
+## Scene 3: The war nobody tidied up
+**VISUAL:** real: Mughal Empire army painting · Mughal Bengal · Koch dynasty | AI: mud-fort-in-rice-fields
 
-**VO:** The truth is less playful than a board game. Three centuries ago, two rival kingdoms signed a peace treaty to end a long, exhausting war. When the fighting stopped, the rulers simply failed to draw a clear line on the map. Soldiers from both sides stayed exactly where they were, holding onto their little outposts deep inside enemy territory. For generations, this legal mess didn't really matter. The kings were more interested in collecting taxes from their subjects than checking who lived on which side of a border. They left the land as a patchwork of disconnected islands. It was a bureaucratic oversight that turned into a permanent puzzle, waiting for a future that would finally force a change.
+**VO:** About three hundred years ago, the Mughal Empire was pushing into Koch Bihar. In seventeen thirteen, the two sides made peace. The Mughals had mostly won. But some local lords inside the conquered land were too strong to throw out, so they stayed, still loyal to Koch Bihar. And on the other side, some Mughal soldiers were sitting on estates deep in the kingdom, and the king could not remove them either. So the peace simply froze everything where it stood. At the time, this was no disaster. An empire then cared about who paid tribute, and to whom. A farmer in one of these pockets could walk to market, marry his neighbor, and visit his cousin. The pieces had a local name, chhits. It means fragments.
 
-## Scene 4: The Radcliffe Line
-**VISUAL:** real: Partition of India 1947 map · Sir Cyril Radcliffe photo · 1947 refugees | AI: radcliffe-desk
+# THE SPLIT
 
-**VO:** That change finally arrived with the partition of the subcontinent. When the new national border was drawn, it was done with a ruler, not a heart. The line did not bend to respect the old kingdoms or their scattered villages. Instead, it sliced straight through the landscape. One region joined India, while the neighbor became part of East Pakistan. Suddenly, ancient feudal fragments found themselves on the wrong side of the divide. Indian territory was now peppered with plots belonging to its neighbor. Conversely, East Pakistan found its own soil holding tiny, isolated pockets of foreign land. It was a messy, permanent split that left families stranded, turning their homes into islands of confusion in a sea of someone else’s country.
+## Scene 4: Nineteen forty-seven
+**VISUAL:** real: Cyril Radcliffe · Partition of India 1947 · Partition of Bengal refugees | AI: dividing-dusty-road
 
-# ROYAL LEGENDS
+**VO:** Then the British left. In nineteen forty-seven, a lawyer named Cyril Radcliffe had to divide British India into two countries. But Koch Bihar, by now spelled Cooch Behar, was not British India. It was a princely state with its own ruler. So Radcliffe did not touch its scattered pieces. Two years later, Cooch Behar joined India. And with that, the fragments of an old war turned into something much more serious. On this side, more than a hundred bits of India were now inside East Pakistan. On that side, dozens of bits of Pakistan were inside India. Nobody had moved. The same people were in the same houses. But the walk to the market now went through a foreign country, and so did the walk back.
 
-## Scene 5: The Map of Chaos
-**VISUAL:** real: cooch behar district map · bangladesh rangpur division map · satellite enclave view | AI: map-drawing-enclaves
+## Scene 5: Pieces inside pieces
+**VISUAL:** real: India Bangladesh border fence · Lalmonirhat district · Cooch Behar village
 
-**VO:** The resulting map turned out completely mad. Villages ended up trapped inside other villages like nesting dolls. If you stood in an Indian village, you were actually surrounded by a Bangladeshi village. But that Bangladeshi village sat inside a larger piece of India. That larger piece was completely surrounded by the main body of Bangladesh. Across the primary border, more foreign pockets sat inside the mainland. To the governments, these places were just difficult dots on a page. To the people living there, the lines meant something else entirely. You could stand on this side of a narrow field boundary and be in one country. Take just a few steps across the line, and you were in a completely foreign state.
+**VO:** How tangled was it? By the final count, there were a hundred and two pieces of India inside Bangladesh. Inside those, there were twenty-one pieces of Bangladesh. And inside one of those was the jute field. Then turn it around. India had seventy-one pieces of Bangladesh in it, and three of those had a bit of India inside. Some were the size of a small town. The smallest, by one count, was about fifty-three square meters. That is roughly the size of a city apartment, and it was a separate piece of a foreign country. Here is the surprising part. The two governments never disagreed about any of this. Both sides knew exactly where every fragment was. It was the most confusing border in the world, and almost nobody was arguing about where it ran.
 
-## Scene 6: Life in Limbo
-**VISUAL:** real: rural village bangladesh · makeshift school enclave · rural health clinic | AI: abandoned-clinic
+## Scene 6: No country, no papers
+**VISUAL:** real: Mashaldanga · village school West Bengal · rural Cooch Behar village | AI: house-with-oil-lamp
 
-**VO:** Living in this state of perpetual suspension meant existing without a recognized identity. For the people stranded in these fragments, the most profound challenge was not just the physical isolation, but the psychological weight of being invisible to the world. They possessed no government-issued identification cards, rendering them ghosts in the eyes of the state. Without papers to prove their citizenship, residents could not vote, open bank accounts, or register property, leaving them in a permanent bureaucratic limbo. They were people without a country, caught in a void where they belonged to neither the surrounding nation nor the one they claimed as home. This lack of legal standing turned every interaction with the outside world into a struggle for basic recognition.
+**VO:** The trouble was life inside. To reach you, your own government had to cross another country, so mostly it did not come. The country around you could have come easily. But you were a foreigner. In twenty eleven, reporters met a man of forty-four named Mohd Aziz. He was born in Mashaldanga, a piece of Bangladesh inside India, and had lived there all his life. He had no passport, and nothing else to prove who he was. Nobody around him did. They had no electricity from the state, no water supply, no school. On this side of a footpath, a village could have power lines and a clinic. On that side, a few steps away, there was an oil lamp. And to go anywhere at all, you had to step into a country where, on paper, you had no right to be.
 
-## Scene 7: The Nehru-Noon Agreement
-**VISUAL:** real: Jawaharlal Nehru photo · Feroz Khan Noon portrait · Supreme Court of India | AI: court-chamber
+## Scene 7: The boy without a certificate
+**VISUAL:** real: Dinhata Cooch Behar · hospital Cooch Behar · West Bengal rural hospital | AI: hospital-corridor-night
 
-**VO:** Governments tried to solve this mess early on. Leaders signed an agreement to trade the trapped villages and finally straighten the border. It seemed like a simple fix. But the plan hit a wall in the courtroom. Judges ruled that the government could not just hand over land without changing the country’s highest law. This was a complicated process that took time. Before the politicians could make the necessary changes, relations between the two countries soured and turned into war. The border stayed exactly as it was. For decades, the map remained frozen, leaving the people in those villages stuck in the same impossible situation.
+**VO:** One woman from Mashaldanga learned what that means on the day her son was born. She was in labor, and the nearest hospital was Indian. The doctors would not admit her. She was a foreigner. So her whole village came. They stood at the hospital and protested, until the doors opened and she was let in. Her baby arrived safely. Then the hospital refused to write a birth certificate, because the parents were Bangladeshi. The boy had been born in India, and his home was surrounded by India. But according to the paperwork, it was hard to say that he had been born anywhere. When reporters visited, the family was still fighting for that one sheet of paper.
 
-## Scene 8: The 1974 Accord
-**VISUAL:** real: Indira Gandhi portrait · Sheikh Mujibur Rahman photo · Land Boundary Agreement | AI: corridor-sketch
+# THE PROMISE
 
-**VO:** Even after the deal was signed, nothing actually changed on the ground. The politicians were tied up in endless debates, unable to finalize the legal steps needed to move forward. While they argued in parliament, the people in the enclaves were left hanging. They could not get basic services like schools or hospitals because no one knew who was truly in charge. Years turned into decades of waiting. Life became a constant struggle without any official recognition. They were stuck in a legal void, watching their neighbors move forward while their own lives remained at a complete standstill.
+## Scene 8: A game of tag with rifles
+**VISUAL:** real: Dahagram Angarpota · Tin Bigha · Teesta River | AI: river-bank-watchtower
 
-# THE CORRIDOR
+**VO:** One fragment was different. Dahagram was big, and it lay less than two hundred meters from the rest of its own country. Before Bangladesh existed, this was Pakistan's, and Pakistan kept policemen there, with India's permission. When things were tense, India said no. So the policemen ran. They sprinted across that narrow strip of India, sometimes under fire, until they were home again on the other side. In nineteen sixty-five, the two countries fought over this one place for two weeks. In the end, there was a ceasefire, and the villagers were allowed to come back. It is easy to smile at a game of tag between grown men. But the people of Dahagram had to make that same crossing for a doctor.
 
-## Scene 9: The Tin Bigha Corridor
-**VISUAL:** real: Tin Bigha Corridor gate · Border Security Force soldiers · Bangladesh flag gate | AI: gate-at-dawn
+## Scene 9: The first deal
+**VISUAL:** real: Jawaharlal Nehru 1958 · Feroz Khan Noon · Supreme Court of India
 
-**VO:** One specific part of the nineteen seventy-four agreement addressed the largest Bangladeshi enclave, which was completely cut off from its mainland. To solve this, India agreed to lease a narrow strip of land known as the Tin Bigha Corridor in perpetuity, giving residents a road to travel home. For many years, the gate to this corridor remained open for only twelve daylight hours, stranding the enclave population during the night. On this side of the gate, Indian border guards controlled access strictly. On that side, residents rushed to cross before the evening lockup. It was not until twenty-eleven that the corridor's hours were expanded to twenty-three hours a day, closing for just one hour so guards could raise the flag.
+**VO:** And the solution was obvious to everybody. Just swap. Each country keeps the fragments that lie inside it, and the people get a normal border. In nineteen fifty-eight, the prime ministers of India and Pakistan agreed to do exactly that. Then somebody took it to court. India's Supreme Court said a government cannot give away a piece of the country with a signature. It has to change the constitution first. So India tried, and got stuck, because people in one of the places to be handed over did not want to go. Then came the war of nineteen sixty-five. After that, no politician in India wanted to be seen giving land to Pakistan. The swap was put away. A child born in a fragment the year of that first deal would be fifty-seven before anything changed.
 
-## Scene 10: The Largest Enclave
-**VISUAL:** real: Teesta River aerial view · Dahagram village landscape · river bank rural scene | AI: river-border
+## Scene 10: The second deal
+**VISUAL:** real: Indira Gandhi 1974 · Sheikh Mujibur Rahman · Indira Gandhi Sheikh Mujib
 
-**VO:** Beyond the access provided by the Tin Bigha Corridor, the geography of the Dahagram-Angarpota enclave presented its own set of unforgiving challenges. While the corridor offered a narrow lifeline to the Bangladeshi mainland, the enclave’s western edge was defined by the Teesta River. This waterway served as a formidable natural boundary, further complicating the movement of people and goods. For the twenty thousand residents living within this exclave, the river was not just a scenic feature but a significant physical obstacle that reinforced their isolation. Surrounded by the Indian district of Cooch Behar on other sides, the community found itself hemmed in by both political lines and the river’s currents, making every journey outside their borders a complex logistical undertaking.
+**VO:** In nineteen seventy-one, East Pakistan broke away and became Bangladesh, with India's help. Now the neighbors were friends. Surely this was the moment. In nineteen seventy-four, Indira Gandhi and Sheikh Mujibur Rahman signed a new agreement. Swap the fragments. Leave Dahagram with Bangladesh, and give its people a road out. Bangladesh approved it the same year. India did not. The problem was simple arithmetic. The Indian pieces were larger, so India would come out about fifteen square miles smaller, forty square kilometers. That is tiny. But no one wins an election by losing land. As late as twenty eleven, a politician in Assam promised that not an inch would be handed over. So on this side, the deal was law. On that side, it was a piece of paper. It stayed that way for forty years.
 
-## Scene 11: The 2011 Breakthrough
-**VISUAL:** real: Tin Bigha road · people crossing border gate · Indian and Bangladeshi officials | AI: twenty-four-hour-gate
+## Scene 11: A road eighty-five meters wide
+**VISUAL:** real: Tin Bigha Corridor · Tin Bigha Corridor gate · Border Security Force India | AI: closed-gate-at-night
 
-**VO:** The governments finally agreed on a way to untangle the messy borders. They created a plan to trade these pieces of land. The most important part was giving the people a real voice in their own future. Residents were granted a free choice of nationality. They could stay in their homes and become citizens of the country that physically surrounded them. Or, they could choose to pack up their belongings and move across the border to keep their original citizenship. It was a simple, human solution to a massive, decades-old puzzle that had left so many people stranded in limbo.
+**VO:** One part did move. In nineteen ninety-two, a little road opened between Dahagram and the rest of Bangladesh. It is called the Tin Bigha Corridor. It is less than two hundred meters long, and it runs through India. At each end there is a gate, and Indian guards keep the key. At first it was open only in the daytime, twelve hours. After that, the gates closed, and Dahagram became an island again until morning. The place had no hospital. So if your father had a stroke after sunset, or your wife went into labor, the distance to help was a two-minute walk, and it might as well have been an ocean. Only in twenty eleven did the road begin to stay open almost around the clock.
 
-## Scene 12: The Hundredth Amendment
-**VISUAL:** real: Narendra Modi photo · Sheikh Hasina portrait · Parliament of India building | AI: parliament-vote
+# THE CHOICE
 
-**VO:** To make this plan real, the government had to change the country’s highest law. Some politicians fought back, worried that giving up any land was a defeat. They argued that the country would be smaller, losing a patch of territory about the size of a large city. But the Prime Minister threw his full support behind the deal. He insisted that a clear, safe border was worth the trade. With his backing, the parliament finally passed the amendment, clearing the way to redraw the map. The legal hurdles were gone, and the long-awaited change could finally begin.
+## Scene 12: A promise people had heard before
+**VISUAL:** real: Manmohan Singh Sheikh Hasina 2011 · Parliament of India · Narendra Modi Sheikh Hasina 2015
 
-# THE FINAL VOTE
+**VO:** That same year, the two countries promised once more to swap everything, a hundred and sixty-two fragments in all. In Mashaldanga, Mohd Aziz had heard it before. Unless things change on the ground, he told reporters, I am not convinced. He had a point. It took four more years. Then, in May of twenty fifteen, India's parliament finally voted to change the constitution. Prime Minister Narendra Modi argued that a clean border would be easier to manage. In June, he flew to Dhaka, and the last papers were signed. After sixty years of agreements, there was a date. And there was one more thing in the deal, something that people on borders are almost never offered. Everyone would be asked which country they wanted.
 
-## Scene 13: The Choice of Fifty Thousand
-**VISUAL:** real: joint census workers · enclave resident ID card · field survey team | AI: census-paperwork
+## Scene 13: Which country do you choose?
+**VISUAL:** real: Bangladesh village meeting · enclave residents India Bangladesh · rural Bangladesh family | AI: two-clipboards-on-table
 
-**VO:** With the law finally changed, the real work began on the ground. Teams of officials fanned out across the dusty paths of the enclaves. They went door-to-door with a single, life-altering question: "Which country do you choose?" It was a moment of profound relief for families who had lived as ghosts for generations. The results were telling. In the enclaves surrounded by India, not a single person wanted to leave; they all chose to become Indian citizens. On the other side, in the enclaves inside Bangladesh, almost everyone decided to stay and become Bangladeshi. Only about a thousand people chose to pack up their lives and move. For the rest, the soil beneath their feet mattered more than any distant capital.
+**VO:** In July of twenty fifteen, seventy-five teams went out to the fragments. Each team had two people, one Indian and one Bangladeshi. They went from house to house, asking a question most of us never hear in our lives. Which country do you choose? There were more than fifty thousand people to ask. In the Bangladeshi pieces inside India, the answer was the same at every door. All of them, about fourteen thousand people, chose India. Not one asked to move to Bangladesh. In the Indian pieces inside Bangladesh, about thirty-six thousand chose Bangladesh. Look at what they had in common. Nearly all of them picked the country that was already around them. They were not choosing a flag. They were choosing to stay home.
 
-## Scene 14: Midnight at the Border
-**VISUAL:** real: midnight celebration enclaves · candles in village · Indian flag raising | AI: midnight-candles
+## Scene 14: Midnight
+**VISUAL:** real: India Bangladesh enclaves 31 July 2015 · enclave celebration 2015 · candles village night Bangladesh | AI: candles-along-path
 
-**VO:** The waiting finally ended at the stroke of midnight. The tangled, messy lines that had trapped villages for generations simply dissolved. Those tiny islands of land were no longer isolated pockets. They were finally absorbed into the soil surrounding them. It felt like a map being redrawn in real-time. One moment, a village was a foreign place. The next, it was just another part of the country. The confusion of who owned what ground vanished. A single, clear border replaced the old puzzle. People woke up in a new reality, finally belonging to the nation they called home.
+**VO:** The swap was set for midnight, on the last day of July. The jute fields looked the same at one minute to twelve and at one minute past. No soldiers marched in. Nobody's house moved. But at midnight, a hundred and eleven pieces of India became Bangladesh, and fifty-one pieces of Bangladesh became India. The border that had puzzled lawyers for almost seventy years was gone, and the people who went to bed as foreigners woke up as citizens. On the first of August, their new nationality began. Dahala Khagrabari went to Bangladesh with all the rest. The farmer's field was finally in the same country as his front door.
 
-## Scene 15: The Final Move
-**VISUAL:** real: families moving across border · luggage on carts · new citizenship documents | AI: crossing-the-line
+## Scene 15: The thousand who left
+**VISUAL:** real: India Bangladesh border crossing people · Haldibari · Cooch Behar resettlement camp | AI: loaded-cart-at-dawn
 
-**VO:** For the small minority of residents who chose to retain their Indian citizenship and relocate, the transition required profound upheaval. Leaving behind the homes and farms their families had worked for generations, these households packed their belongings onto carts and trucks. They began an arduous journey across the newly established border to reach the Indian mainland before the end of the year. On this side of the migration, families faced an uncertain future in unfamiliar territory. On that side, their former villages were fully absorbed into the surrounding state. Logistics and paperwork tested the resilience of every person making the trek.
+**VO:** Not everyone stayed. About a thousand people in the Indian pieces decided they would rather be Indian in India. For them, choosing a country meant leaving a home. They had until the end of November. Think about what that asks of a family. You take what fits. You leave the field, the trees, the well, and the graves of your parents. You cross a border that no longer touches your village. And on that side, you start again. For everyone else, the change was quieter. It was a card with a name on it. Something to show at a hospital, at a school, at a polling station. For most people, that is the dullest object in their wallet.
 
-## Scene 16: A Simplified Map
-**VISUAL:** real: simplified border map · border fence West Bengal · new village road | AI: erased-borders
+## Scene 16: The last island
+**VISUAL:** real: Dahagram Union · Tin Bigha Corridor road · Teesta river Bangladesh | AI: morning-road-open-gate
 
-**VO:** For the families who stayed, the change was like waking up from a long, dark dream. Suddenly, they were no longer ghosts. They held official papers in their hands for the first time. With these, they could finally vote and access basic services like schools and clinics. Where there were once only dusty, isolated paths, the government quickly built paved roads. Trade flourished because nobody had to fear crossing an illegal line anymore. It was a simple, profound shift. They were no longer trapped in a void. They were finally citizens of the nation they had always claimed.
-
-## Scene 17: The Quiet End
-**VISUAL:** real: Dahala Khagrabari today · peaceful rural landscape · border pillar | AI: quiet-field
-
-**VO:** The world's most crooked border was finally settled not by a royal chess match, but by a constitutional amendment. Today, children in those villages go to school with a single country to call their own, and the famous jute field at Dahala Khagrabari is just a quiet patch of green. Some lines are meant to be broken. Subscribe for more stories of the world's strangest borders.
+**VO:** One fragment is still there. Dahagram was never part of the swap. It is a piece of Bangladesh inside India to this day, with some seventeen thousand people in twenty fourteen, a small hospital now, and one narrow road home. Every day, Indian guards raise their flag beside that road, and Bangladeshis walk past it to go shopping in their own country. As for the jute field, it is just a piece of Bangladesh now. It took a war, three hundred years, and a change in a constitution to make it what it is now. An ordinary field.
 
 ## Sources
-- Bangladesh–India enclaves — Wikipedia: https://en.wikipedia.org/wiki/Bangladesh%E2%80%93India_enclaves
-- Tin Bigha Corridor — Wikipedia: https://en.wikipedia.org/wiki/Tin_Bigha_Corridor
-- Dahagram–Angarpota — Wikipedia: https://en.wikipedia.org/wiki/Dahagram%E2%80%93Angarpota
-- Radcliffe Line — Wikipedia: https://en.wikipedia.org/wiki/Radcliffe_Line
-- List of enclaves and exclaves — Wikipedia: https://en.wikipedia.org/wiki/List_of_enclaves_and_exclaves
-- Why Narendra Modi made a U-turn on Land Boundary Agreement — DNA India, 2014: http://www.dnaindia.com/india/report-why-narendra-modi-made-a-u-turn-on-land-boundary-agreement-2040135
-- India-Bangla land swap: was the world's strangest border created by a game of chess? — Scroll.in, 2015: http://scroll.in/article/725804/india-bangla-land-swap-how-the-worlds-strangest-border-was-created-by-a-game-of-chess
-- Hope for Indo-Bangladesh enclaves — NDTV, 2011: http://www.ndtv.com/india-news/hope-for-indo-bangladesh-enclaves-467347
-
-## Research files
-- S1 Bangladesh–India enclaves: https://en.wikipedia.org/wiki/Bangladesh%E2%80%93India_enclaves
-- S2 Tin Bigha Corridor: https://en.wikipedia.org/wiki/Tin_Bigha_Corridor
-- S3 Dahagram–Angarpota: https://en.wikipedia.org/wiki/Dahagram%E2%80%93Angarpota
-- S4 Radcliffe Line: https://en.wikipedia.org/wiki/Radcliffe_Line
-- S5 List of enclaves and exclaves: https://en.wikipedia.org/wiki/List_of_enclaves_and_exclaves
-- S6 dnaindia.com/india/report-why-narendra-modi-made-a-u-turn-on-land-boundary-agreement-2040135: http://www.dnaindia.com/india/report-why-narendra-modi-made-a-u-turn-on-land-boundary-agreement-2040135
-- S7 scroll.in/article/725804/india-bangla-land-swap-how-the-worlds-strangest-border-was-created-by-a-game-of-chess: http://scroll.in/article/725804/india-bangla-land-swap-how-the-worlds-strangest-border-was-created-by-a-game-of-chess
-- S8 ndtv.com/india-news/hope-for-indo-bangladesh-enclaves-467347: http://www.ndtv.com/india-news/hope-for-indo-bangladesh-enclaves-467347
+- Bangladesh–India enclaves, Wikipedia: https://en.wikipedia.org/wiki/Bangladesh%E2%80%93India_enclaves
+- Tin Bigha Corridor, Wikipedia: https://en.wikipedia.org/wiki/Tin_Bigha_Corridor
+- Dahagram–Angarpota, Wikipedia: https://en.wikipedia.org/wiki/Dahagram%E2%80%93Angarpota
+- Radcliffe Line, Wikipedia: https://en.wikipedia.org/wiki/Radcliffe_Line
+- Was the world's strangest border created by a game of chess? Scroll.in, 2015: http://scroll.in/article/725804/india-bangla-land-swap-how-the-worlds-strangest-border-was-created-by-a-game-of-chess
+- Hope for Indo-Bangladesh enclaves, NDTV, 2011: http://www.ndtv.com/india-news/hope-for-indo-bangladesh-enclaves-467347
