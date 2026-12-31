@@ -4,7 +4,7 @@ Channel: Crooked Borders (crooked-borders) · engine E1 Doc-VO · 12–16 min (1
 Rules: channels/crooked-borders/rules.md
 Title: The US Map Mistake That Stuck
 Alt titles: "Why This US Town Is Stuck Inside Canada" · "The Strange Story of the Northwest Angle" · "How a Cartography Error Created an Exclave"
-Format: written + fact-checked by Claude from the raw sources (Network Auto), see factcheck.md
+Format: written + checked by a free AI (not Claude) from the raw sources (Network Auto), see factcheck.md
 
 ## Scene 1: The Chimney of Minnesota
 **VISUAL:** real: Northwest Angle map · Lake of the Woods aerial · Minnesota border map | AI: lonely-chimney-map

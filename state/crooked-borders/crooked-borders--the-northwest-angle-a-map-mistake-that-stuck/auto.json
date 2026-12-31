@@ -25,15 +25,15 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-31T11:21:26.660Z",
-   "note": "Claude: 2054 words, 13 scenes",
-   "request": "Rewrite as a person talking, not a report. Short sentences, few numbers. Open with the school bus that crosses a border four times a day, then ask why. Tell the map mistake simply. Boundary ends at the Strait of Georgia, not 'Strait of Washington'. Chapters must start where their subject starts: living there begins at the road and border kiosk, not in the last scene.",
+   "status": "done",
+   "at": "2026-12-31T11:23:05.653Z",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 2054 words",
+   "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "todo",
-   "at": "2026-12-31T11:21:26.662Z",
+   "status": "waiting",
+   "at": "2026-12-31T11:23:05.654Z",
    "note": "Rewrite as a person talking, not a report. Short sentences, few numbers. Open with the school bus that crosses a border four times a day, then ask why. Tell the map mistake simply. Boundary ends at the Strait of Georgia, not 'Strait of Washington'. Chapters must start where their subject starts: living there begins at the road and border kiosk, not in the last scene."
   },
   "voice": {
@@ -114,7 +114,12 @@
    "at": "2026-12-31T11:21:26.655Z",
    "stage": "factcheck",
    "note": "Claude: 2054 words, 13 scenes"
+  },
+  {
+   "at": "2026-12-31T11:23:05.653Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 2054 words"
   }
  ],
- "updated": "2026-12-31T11:21:26.662Z"
+ "updated": "2026-12-31T11:23:05.654Z"
 }

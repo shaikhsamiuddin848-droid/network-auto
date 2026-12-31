@@ -1,4 +1,6 @@
-# Script + fact check: crooked-borders--the-northwest-angle-a-map-mistake-that-stuck (Claude, 2026-12-31)
+🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude
+
+# Script + fact check: crooked-borders--the-northwest-angle-a-map-mistake-that-stuck (free AI, 2026-12-31)
 
 - S1: Northwest Angle population 149 in 2020 (up from 119 in 2010), area 596.3 sq mi (79.36% water), 70% of land held in trust by Red Lake Indian Reservation, northernmost place in contiguous US, northernmost point along 49th parallel.
 - S1, S2: Mitchell Map drawn by John Mitchell, 1783 Treaty of Paris, Mississippi River source actually Lake Itasca (south of lake), David Thompson expedition in 1797, Jay Treaty 1794, Treaty of Ghent 1814, Richard Rush Secretary of State in 1817, Anglo-American Convention 1818.
