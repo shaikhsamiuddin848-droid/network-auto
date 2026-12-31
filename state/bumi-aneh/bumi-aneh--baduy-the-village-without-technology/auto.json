@@ -61,13 +61,23 @@
    "seconds": 1875
   },
   "renders": {
-   "status": "failed",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
-   "started": "2026-12-31T12:24:24.046Z",
-   "at": "2026-12-31T12:24:25.476Z"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T11:34:47.452Z",
+   "at": "2026-12-31T12:43:10.323Z",
+   "note": "run on the PC (no Kaggle login in the cloud)",
+   "result": {
+    "ai": 10,
+    "real": 152,
+    "sheets": 9,
+    "skipped": "Kaggle failed twice: node scripts/kaggle.mjs get bumi-aneh/bumi-aneh--baduy-the-village-without-technology failed: .L4vGq6e6B3VtGvhwNSbg3g.Y4",
+    "clips": 12
+   },
+   "seconds": 4103
   },
   "plan": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-31T12:43:10.325Z"
   },
   "draft": {
    "status": "todo"
@@ -150,7 +160,12 @@
    "at": "2026-12-31T09:36:09.333Z",
    "stage": "voice",
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
+  },
+  {
+   "at": "2026-12-31T11:34:45.371Z",
+   "stage": "renders",
+   "note": "run on the PC (no Kaggle login in the cloud)"
   }
  ],
- "updated": "2026-12-31T12:24:25.476Z"
+ "updated": "2026-12-31T12:43:10.325Z"
 }

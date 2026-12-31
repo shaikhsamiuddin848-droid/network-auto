@@ -1,0 +1,442 @@
+You are the picture editor for the faceless YouTube channel BUMI ANEH (Indonesian, engine E1 Doc-VO). Video: "Baduy: Desa yang Menolak Masa Depan".
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "FEAR LADDER": places climb a 1-10 scariness ladder; scariest last
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Indonesian): ladder (TANGGA KETAKUTAN), counter (LEVEL).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Indonesian):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: theothersideofthedoor, eastminster, unseenhorrors, redletter.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Indonesian that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Rumah Tradisional Warga Baduy Luar 3.jpg | The Baduy tribe, the original tribe of the Banten community, is located in the mountains and live in Sulah Nyanda's trad | 2013-06-30 | scene -
+c002 | real | Bangunan Lumbung Padi Tradisional Warga Baduy.jpg | Baduy residents store the grain from the huma rice harvest in the barn for supplies because they consider it taboo to bu | 2013-06-30 | scene -
+c003 | real | Kain tenun baduy.jpg | Kain tenun baduy dibuat secara tradisional menggunakan alat tenun tradisonal, corak teun baduy beraneka ragam, untuk mem | 2018-08-11 | scene -
+c004 | real | Leuit suku baduy.jpg | Tempat masyarakat suku baduy menyimpan padi | 2026-09-06 | scene -
+c005 | real | Rumah Tradisional Warga Baduy Luar 1.jpg | The Baduy tribe, the original tribe of the Banten community, is located in the mountains and live in Sulah Nyanda's trad | 2013-06-30 | scene -
+c006 | real | Baduy people monument.jpg | Baduy people monument in parking lot before entering Kanekes village | 2026-09-06 | scene -
+c007 | real | Jembatan penyeberangan suku baduy.jpg | Akses penyeberangan suku baduy | 2026-09-06 | scene -
+c008 | real | Bambo bridge to Kanekes village.jpg | One of bamboo bridges along the road to Kanekes village | 2026-09-05 | scene 1
+c009 | real | Mount Karang's Fern Forest.jpg | Scenery of the fern forest near the summit of Mount Karang, Banten | 2024-10-10 | scene 1
+c010 | real | Bahasa Sunda di Kabupaten Lebak.jpg | Language map in Lebak Regency, showing Rangkasbitung (Lebak) Sundanese and Baduy language. | 2026-02-05 | scene 2
+c011 | real | Церковь Параскевы Пятницы - 1.jpg | Old wooden bridge and Paraskeva Pyatnitsa Church in Leshino, Arkhangelsk Oblast, Russia | Taken on 1 | scene 3
+c012 | real | Baduy Dalam.jpg | Lokasi pengambilan foto : jalan di sekitar arah ke perkampungan Baduy Dalam, Lebak, Banten. | 2019-02-25 | scene 5
+c013 | real | Kriya Khas Suku Baduy Luar.jpg | Kriya tersebut dijajahkan kepada wisatawan yang berkunjung. | 2018-07-07 | scene 7
+c014 | real | Under the thatched roof, Nagase House, Ogimachi, Shirakawa.jpg | Under the thatched roof, Nagase House, Ogimachi, Shirakawa | 2016-04-01 | scene 7
+c015 | real | River in Banten Province, Java Island, Indonesia.jpg | Gambar ini saya ambil, pada saat saya melakukan perjalanan ke daerah pedalaman suku Baduy, kanekes, Banten, Indonesia. G | 2023-02-03 | scene 8
+c016 | real | Wooden bench swing and wicker hammocks on a bamboo footbridge in paddy fields a  | Wooden bench swing and wicker hammocks on a temporary bamboo footbridge, in the wet paddy fields in front of mountains,  | 2020-06-21 | scene 8
+c017 | real | Bamboo trees near Ciujung River at Ciboleger.jpg | Bamboo trees near Ciujung River at Ciboleger | 2026-09-06 | scene 8
+c018 | real | Dülmen, Merfeld, Felder -- 2024 -- 0102.jpg | Field and Mühlenbach on the border between Börnste (Kirchspiel) and Merfeld, Dülmen, North Rhine-Westphalia, Germany | Taken on 1 | scene 11
+c019 | real | Kendeng - panoramio.jpg | Kendeng | Taken on 2 | scene 12
+c020 | real | Monastery of Rousanou in mist, Meteora, Greece.jpg | Atmospheric landscape showing Monastery of Rousanou and the surrounding sandstone pillars of Meteora partially veiled in | 2026-11-27 | scene 15
+c021 | real | Traditional hand-woven woolen belt for Serbian folk costume 04.jpg | Traditional hand-woven woolen belt (named "tkanica") for Serbian folk costume. | 2013-09-22 | scene 15
+c022 | real | Topi Khas Baduy.jpg | Topi khas Baduy yang biasa dipakai kaum wanita Baduy | 2026-09-05 | scene -
+c023 | real | Golok Baduy.jpg | Golok Baduy yang biasa dibawa orang Baduy yang di ikat di pinggang. | 2026-09-06 | scene -
+c024 | real | Rumah Tradisional Warga Baduy Luar 2.jpg | The Baduy tribe, the original tribe of the Banten community, is located in the mountains and live in Sulah Nyanda's trad | 2013-06-30 | scene -
+c025 | real | Seba Baduy Banten Kota Serang.jpg | Acara adat Seba Baduy dilakukan setiap tahunnya oleh Masyarakat Urang Kanekes di Perkampungan Baduy Ciboleger, Lebak, Ba | 2018-09-10 | scene -
+c026 | real | Kerajinan asli dari Baduy.jpg | Kerajinan tangan yang ada di Baduy dibuat sendiri oleh masyarakat Baduy setempat dan dijual langsung di teras rumah seba | 2026-09-05 | scene -
+c027 | real | Tiga Leuit di Kampung Gajeboh Baduy 06092026.jpg | Tiga buah Leuit, lumpung padi khas Baduy di Kampung Gajeboh Baduy | 2026-09-06 | scene -
+c028 | real | Baduy van de residentie Banten, West-Java, Jannes Theodorus Bik (attributed to), | Baduy van de residentie Banten, een tjaloeng bespelend. De tjaloeng [calung] komt alleen in West-Java voor (de benaming  | c. 1816 -  | scene -
+c029 | real | Rumah adat Sulah Nyanda BADUY.jpg | Pembuatan rumah adat Sulah Nyanda dilakukan dengan cara gotong royong menggunakan bahan baku yang berasal dari alam. Bah | 2021-10-16 | scene 1
+c030 | real | Scene in Kanekes village.jpg | Scene in Kanekes Village, place where Baduy tribe stay | 2026-09-05 | scene 1
+c031 | real | Banten Province Map.png | Administrative Map of Banten Province: Regencies/Cities &amp; Districts | 2021-07-09 | scene 2
+c032 | real | Bendungan Lama Pamarayan (18).jpg | Bendungan Lama Pamarayan merupakan bendungan bersejarah yang melintasi Sungai Ciujung di perbatasan Desa Pamarayan dan D | 2026-04-09 | scene 2
+c033 | real | Wooden Bridge Stowe Gardens 2025 01.jpg | The Wooden Bridge in Stowe Gardens in Buckinghamshire, England. | 2025-05-05 | scene 3
+c034 | real | Anak Suku Dalam Baduy.jpg | Anak suku Baduy ini sedang menemani ayahnya yang menjadi porter bagi wisatawan yang ingin berkunjung ke desa suku Baduy  | 2018-07-07 | scene 5
+c035 | real | Lithuanian military cadets, U S Troopers build homes for birds (6555699).jpg | Spc. Dominic Daniels, a supply specialist assigned 2nd Battalion, 8th Cavalry Regiment, stretches with a wooden pole to  | Taken on 1 | scene 7
+c036 | real | Charming Village House with Thatched Roof.jpg | Charming Village House with Thatched Roof | 2026-04-11 | scene 7
+c037 | real | Leuit.jpg | Leuit is a place to save the rice | 2012-12-07 | scene 9
+c038 | real | Westminster Road at Lake Success Village Border, University Gardens, NY August 2 | Westminster Road, at the border between University Gardens and the Village of Lake Success, NY, as seen from the Univers | 2024-08-23 | scene 11
+c039 | real | Gunung Binangun Bagian Pegunungan Kendeng Banyumas.jpg | Pegunungan Kendeng Banyumas sebagai bagian dari Jajaran Pegunungan Serayu Selatan. | 2018-08-03 | scene 12
+c040 | real | Misty mountains in the Cairngorms.jpg | Misty mountains in the Cairngorms, unsaturated photograph | 2024-07-22 | scene 15
+c041 | real | Traditional hand-woven woolen belt for Serbian folk costume 05.jpg | Traditional hand-woven woolen belt (named "tkanica") for Serbian folk costume. | 2013-09-22 | scene 15
+c042 | real | Seorang perempuan Baduy Luar sedang Menenun Kain di Kampung Marengo 06092026.jpg | Seorang perempuan Baduy Luar sedang menenun kain khas Baduy di Kampung Marengo | 2026-09-05 | scene -
+c043 | real | Seorang Anak Baduy Dalam di Kampung Marengo 06092026.jpg | Seorang Anak Baduy Dalam di Kampung Marengo sedang memegang puzzle Kayu berisi informasi mengenai masyarakat Baduy | 2026-09-06 | scene -
+c044 | real | Dari Balik Jendela Rumah Tradisional Warga Baduy Luar 2.jpg | The Baduy tribe, the original tribe of the Banten community, is located in the mountains and lives in the Sulah Nyanda t | 2013-06-30 | scene -
+c045 | real | Dari Balik Jendela Rumah Tradisional Warga Baduy Luar 1.jpg | The Baduy tribe, the original tribe of the Banten community, is located in the mountains and lives in the Sulah Nyanda t | 2013-06-30 | scene -
+c046 | real | Suasana di kampung baduy.jpg | Suasana di kampung baduy saat pagi hari | 2026-09-06 | scene -
+c047 | real | Baduy (8).jpg | The landscape and cultural life of the Baduy community in Lebak, Banten. | 2026-05-23 | scene -
+c048 | real | Baduy (1).jpg | The landscape and cultural life of the Baduy community in Lebak, Banten. | 2026-05-24 | scene -
+c049 | real | Kain Tenun Baduy Lebak Banten Indonesia.jpg | Kain Tenun Baduy Lebak Banten Indonesia | 8 Septembe | scene -
+c050 | real | Bamboo bridge in Gajeboh 3.jpg | Iconic bamboo bridge in Gajeboh, Kanekes village; place where Baduy people live | 2026-09-06 | scene 1
+c051 | real | Road to Kanekes village.jpg | One of the road to Kanekes village, place where Baduy people live. | 2026-09-06 | scene 1
+c052 | real | AMH-4604-NA Map of the city of Bantam.jpg | According to the Leupe catalogue (NA), the original title reads: Platte grond als voren, met zyne wallen en bolwerken en | between 16 | scene 2
+c053 | real | Bendungan Lama Pamarayan (6).jpg | Bendungan Lama Pamarayan merupakan bendungan bersejarah yang melintasi Sungai Ciujung di perbatasan Desa Pamarayan dan D | 09 April 2 | scene 2
+c054 | real | Japan - Volume 5 - Wooden Bridge at Iwakuni.jpg | Wooden Bridge at Iwakuni | 1902 | scene 3
+c055 | real | Anak-Anak Suku Baduy Dalam.jpg | Anak-anak suku Baduy ini sedang menemani ayahnya yang menjadi porter bagi wisatawan yang ingin berkunjung ke desa suku B | 2018-07-07 | scene 5
+c056 | real | 2by2 timber wood for roofing.jpg | These wooden poles are used to build the skeleton that holds the roofing sheets in place to cover the house. | 2026-04-21 | scene 7
+c057 | real | Thatched roof Johnswell.png | Partly thatched roof on a cottage in the townland of Johnswell. Thatched by the owner himself. | 2023-04-02 | scene 7
+c058 | real | Center of the village of Milik, Lesser Poland, border with Slovakia, Poland.jpg | Center of the village of Milik, Lesser Poland, border with Slovakia, Poland | 2026-02-06 | scene 11
+c059 | real | Kendeng 2 - panoramio.jpg | Kendeng 2 | Taken on 2 | scene 12
+c060 | real | Misty mountains with ferns around Loch Morlich.jpg | Misty mountains with ferns around Loch Morlich | 2024-07-22 | scene 15
+c061 | real | Traditional hand-woven woolen belt for Serbian folk costume 06.jpg | Traditional hand-woven woolen belt (named "tkanica") for Serbian folk costume. | 2013-09-22 | scene 15
+c062 | real | Baduy (16).jpg | The landscape and cultural life of the Baduy community in Lebak, Banten. | 2026-05-24 | scene -
+c063 | real | Wanita-baduy-luar.jpg | Wanita cantik Baduy Luar | 2026-09-05 | scene -
+c064 | real | Baduy (4).jpg | The landscape and cultural life of the Baduy community in Lebak, Banten. | 2026-05-23 | scene -
+c065 | real | Warga lokal berjalan di Baduy luar.jpg | Warga berjalan di Baduy luar | 2026-09-05 | scene -
+c066 | real | Baduy (12).jpg | The landscape and cultural life of the Baduy community in Lebak, Banten. | 2026-05-24 | scene -
+c067 | real | Baduy (11).jpg | The landscape and cultural life of the Baduy community in Lebak, Banten. | 2026-05-24 | scene -
+c068 | real | Baduy-ciboleger6526.jpg | Berfoto bersama orang Baduy Luar di Ciboleger, Lebak | 2026-09-06 | scene -
+c069 | real | Rumah Kampung Baduy Ciboleger.jpg | Rumah kampung Baduy Luar di Ciboleger | 2026-09-06 | scene -
+c070 | real | Seba Ke Bapa Gede.jpg | Hasil flora/tanaman yang paling sering di bawa oleh warga Suku Baduy dalam ritual Seba Baduy adalah padi, pisang, nanas, | 2019-05-04 | scene 1
+c071 | real | Scene in Kanekes village 2.jpg | Scene in Kanekes village, which shows the traditional house of Baduy tribe and a road around the houses. | 2026-09-05 | scene 1
+c072 | real | Batrachostomus javensis - Forest Botial-Jarvis - 627846583.jpeg | Batrachostomus javensis, Pandeglang Regency, Banten, Indonesia, 2026-02-07 (iNaturalist). | 2026-02-07 | scene 1
+c073 | real | Anak Suku Dalam Baduy Sedang Meminum Kopi.jpg | Anak suku Baduy ini sedang menemani ayahnya yang menjadi porter bagi wisatawan yang ingin berkunjung ke desa suku Baduy  | 2018-07-07 | scene 5
+c074 | real | P16736coll5 14 full.jpg | Horizontal color, misaligned lithograph. Three quarter view of one story house, spanish style roof. Street on left is up | 1912 | scene 7
+c075 | real | Bamboo bridge in a village.jpg | Bamboo bridge in Dhalpur village of Lakhimpur district | 2024-10-22 | scene 8
+c076 | real | Schwanenstein, Lohme, Insel Rügen, 170422, ako (3).jpg | The so-called Schwanenstein, a glacial erratic near the village of Lohme on the island of Rügen, Germany. On 13 February | 2017-04-22 | scene 11
+c077 | real | Selatan Pegunungan Utara.jpg | Pegunungan kapur utara, biasa disebut 'Pegunungan Kendeng' yang membentang dari Kabupaten Pati, Jawa Tengah hingga Kabup | 2016-04-16 | scene 12
+c078 | real | Traditional hand-woven woolen belt for Serbian folk costume 02.jpg | Traditional hand-woven woolen belt (named "tkanica") for Serbian folk costume. | 2013-09-22 | scene 15
+c079 | real | Baduy (6).jpg | The landscape and cultural life of the Baduy community in Lebak, Banten. | 2026-05-23 | scene -
+c080 | real | People hiking to Baduy villages.jpg | Scene of people hiking to Baduy villages. | 2026-09-05 | scene -
+c081 | real | Baduy (17).jpg | The landscape and cultural life of the Baduy community in Lebak, Banten. | 2026-05-24 | scene -
+c082 | real | Leuit Baduy Kampung Gajeboh.jpg | Komplek leuit di kampung Gajeboh, Baduy Luar, Desa Kanekes | 2026-09-06 | scene -
+c083 | real | Dale Creek Bridge Union Pacific Railroad Company by Andrew J Russell.jpg | "Dale Creek Bridge," by photographer Andrew J. Russell, part of photographs taken during construction of the Union Pacif | between ci | scene 3
+c084 | real | Jalanan pemukiman warga lokal di Baduy luar.jpg | Jalanan pemukiman warga lokal di Baduy luar | 2026-09-05 | scene -
+c085 | real | Baduy (9).jpg | The landscape and cultural life of the Baduy community in Lebak, Banten. | 2026-05-24 | scene -
+c086 | real | Baduy (14).jpg | The landscape and cultural life of the Baduy community in Lebak, Banten. | 2026-05-24 | scene -
+c087 | real | Baduy (3).jpg | The landscape and cultural life of the Baduy community in Lebak, Banten. | 2026-05-23 | scene -
+c088 | real | Raiyani Muharramah-Pakaian badui luar DSCF2964.jpg | Baduy people tribeswoman clothes. | 2018-07-22 | scene 1
+c089 | real | Aethopyga mystacalis - Forest Botial-Jarvis - 627860514.jpeg | Aethopyga mystacalis, Pandeglang Regency, Banten, Indonesia, 2026-02-07 (iNaturalist). | 2026-02-07 | scene 1
+c090 | real | AMH-2649-NA Map of part of the coast near Bantam.jpg | According to the catalogue Leupe (NA), the original title reads: Kaart van een gedeelte van de Kust by Bantam. 'Bird's e | between 16 | scene 2
+c091 | real | Inner Rangkasbitung railway station.jpg | Rangkasbitung railway station (railway station in Lebak Regency, Indonesia) | 5 February | scene 2
+c092 | real | Tenun Baduy.jpg | Delisa (10 tahun), seorang anak yang tinggal di Suku Baduy Luar, Banten, Indonesia. Sedang mengerjakan sebuah Tenun Badu | 2018-08-04 | scene 5
+c093 | real | Traditional brick house with thatched roof, Harburg.jpg | Traditional brick house with thatched roof, Harburg | 2024-09-30 | scene 7
+c094 | real | Effect of flooding on the road along Bakin village a border between KWARA state  | Effect of flooding on the road | 2023-07-26 | scene 11
+c095 | real | Tourists posing at the National Monument of Scotland.jpg | Tourists posing at the National Monument of Scotland, in Edinburgh. | 2013-11-01 | scene 14
+c096 | real | "Gateway to the Misty Mountains, Where Nature Greets You with Silence and Clouds | "A doorway to dreams, where clouds kiss the pines and the mountains whisper welcome. 🌫️🌲🏔️ #MistyMornings #MountainMa | 2025-06-17 | scene 15
+c097 | real | Traditional hand-woven woolen belt for Serbian folk costume 01.jpg | Traditional hand-woven woolen belt (named "tkanica") for Serbian folk costume. | 2013-09-22 | scene 15
+c098 | real | Gubuk - Baduy Luar.jpg | Di balik rimbunnya hutan Baduy Luar, sebuah gubuk berdiri menyatu dengan alam. Kesederhanaan ini menjadi pengingat bahwa | 2025-11-16 | scene -
+c099 | real | Baduy (7).jpg | The landscape and cultural life of the Baduy community in Lebak, Banten. | 2026-05-23 | scene -
+c100 | real | Baduy (5).jpg | The landscape and cultural life of the Baduy community in Lebak, Banten. | 2026-05-23 | scene -
+c101 | real | Caping Baduy.jpg | Caping yang biasanya digunakan oleh masyarakat baduy, utamanya oleh perempuan saat bepergian atau ke ladang. | 2026-09-05 | scene -
+c102 | real | Sore hari di Baduy luar.jpg | Warga berjalan di Baduy luar | 2026-09-05 | scene -
+c103 | real | Porter Baduy Dalam.jpg | Seorang masyarakat baduy dalam menjadi porter barang pengunjung | 2026-09-05 | scene -
+c104 | real | Suasana alam kampung Baduy.jpg | Pemandangan alam di kampung Baduy | 2026-09-05 | scene -
+c105 | real | Raiyani muharramah- Wanita suku badui luar DSCF2861.jpg | Baduy people tribeswoman making clothes. | 2018-07-21 | scene 1
+c106 | real | Bamboo bridge in Gajeboh.jpg | Iconic bamboo bridge in Gajeboh, Kanekes village | 2026-09-06 | scene 1
+c107 | real | Western Java and Banten, Van den Bosch atlas plate III, 1818 (Rijksmuseum NG-936 | Engraved map of western Java. Its title names Bantam, Jacatra and Cheribon, historical forms of Banten, Jakarta and Cire | 1818 | scene 2
+c108 | real | Mirrored Universe (140793671).jpeg | 500px provided description: Follow Me &lt;a href="www.instagram.com/alpha.sco/"&gt;Instagram&lt;/a&gt; My personal accou | 6 April 20 | scene 2
+c109 | real | Bendungan Lama Pamarayan (3).jpg | Bendungan Lama Pamarayan merupakan bendungan bersejarah yang melintasi Sungai Ciujung di perbatasan Desa Pamarayan dan D | 09 April 2 | scene 2
+c110 | real | Wooden bridge in Dimiao, Boho.jpg | Wooden bridge in Dimiao | 2026-04-05 | scene 3
+c111 | real | The Wooden Shoe, The Home of Good Eats - restaurant in Mobile, Alabama crop.jpg | The Wooden Shoe, The Home of Good Eats - restaurant in Mobile, Alabama Notes: Exterior view of restaurant on Conti Stree | between 19 | scene 7
+c112 | real | Thatched roof detail of bamboo watchtower at Nausena Shaurya Vatika, Lucknow.jpg | Thatched roof detail of bamboo watchtower at Nausena Shaurya Vatika, Lucknow | 2026-12-06 | scene 7
+c113 | real | Wooden and bamboo facades of dwellings with sudare in a cobbled street of Gion,  | Wooden and bamboo facades of dwellings with sudare in the cobbled and picturesque pedestrian street leading to Gion Tats | 12 June 20 | scene 8
+c114 | real | Sundanese Leuit.jpg | Leuit is a place to save the rice for Sundanese people | 2012-12-07 | scene 9
+c115 | real | Swolszewice Małe, the eastern border of the village and the beginning of the dam | Swolszewice Małe, the eastern border of the village and the beginning of the dam on the Sulejów Reservoir, Łódź Voivodes | 2023-06-10 | scene 11
+c116 | real | Tourists feeding giraffes at the Zoo9.jpg | Tourists feeding giraffes at the Zoo7 | 2024-10-22 | scene 14
+c117 | real | Detail of Serbian folk costume - multicoloured pleated, wool hand-woven skirt.jp | Detail of Serbian folk costume - multicoloured pleated, wool hand-woven skirt. | 2017-04-18 | scene 15
+c118 | real | Rumah warga Baduy.jpg | Rumah warga lokal baduy. | 2026-09-05 | scene -
+c119 | real | Anak Baduy main bola.jpg | Dua anak Baduy sedang bermain bola | 2026-09-05 | scene -
+c120 | real | Baduy tribe.jpg | People from baduy | 2023-11-25 | scene -
+c121 | real | Baduy (15).jpg | The landscape and cultural life of the Baduy community in Lebak, Banten. | 2026-05-24 | scene -
+c122 | real | Baduy (2).jpg | The landscape and cultural life of the Baduy community in Lebak, Banten. | 2026-05-24 | scene -
+c123 | real | Baduy (10).jpg | The landscape and cultural life of the Baduy community in Lebak, Banten. | 2026-05-24 | scene -
+c124 | real | Baduy Village Road 2.jpg | A road at a Baduy village in Pandeglang regency, Banten province, Indonesia | 2019-09-16 | scene -
+c125 | real | Baduy Village House.jpg | A house at a Baduy village in Pandeglang regency, Banten province, Indonesia | 2019-09-16 | scene -
+c126 | real | Bamboo bridge in Gajeboh 2.jpg | Iconic bamboo bridge in Gajeboh, Kanekes village | 2026-09-06 | scene 1
+c127 | real | AMH-6038-NA Map of the coast near Bantam.jpg | Title in the Leupe catalogue (NA):Kaart van de Bogt van Bantam tot aan de tweede Versche Rivier.. &gt;From VOC 456. Form | between 15 | scene 2
+c128 | real | Mind Palace (140689179).jpeg | 500px provided description: First-timers as a travelers, i remember, I got no idea what i'm really doing, what i keep in | 13 July 20 | scene 2
+c129 | real | Wooden Bridge in Kolkata 1.jpg | A Wooden Bridge at Ganga Jowar in Kolkata | 20th April | scene 3
+c130 | real | Casa de madeira e colmo, Costume da Madeira - exemplar com fragmento de Entrada  | Wooden house with a thatched roof in Madeira. One man sits in front of the doorway and another in a waistcoat stands by  | Photograph | scene 7
+c131 | real | Thatched Roof Stone Cottage MET DP804297.jpg | Drawing ; Ornament and architecture; Drawings | late 19th– | scene 7
+c132 | real | A bamboo bridge over the Kushtia Main Canal in Chenchua.jpg | A bamboo bridge over the Kushtia Main Canal in Chenchua | 2026-01-24 | scene 8
+c133 | real | Jembatan Akar Baduy.jpg | The Baduy are one of several remote tribes in Indonesia that isolate themselves from modern civilization. The Baduy live | 2018-01-22 | scene 12
+c134 | real | Tourists feeding giraffes found in the zoo2.jpg | Tourists feeding giraffes found in the zoo | 2024-10-22 | scene 14
+c135 | real | Baduy (13).jpg | The landscape and cultural life of the Baduy community in Lebak, Banten. | 2026-05-24 | scene -
+c136 | real | Kucing - Kampung Marengo Baduy Luar.jpg | Bukan pemandangan megah, melainkan momen sederhana di Kampung Marengo, Baduy Luar. Seekor kucing menjadi bagian dari har | 2025-11-16 | scene -
+c137 | real | Jembatan Bambu di Kampung Gajeboh Baduy 06092026.jpg | Jembatan bambu di Kampung Gajeboh Baduy yang berkapasitas maksimal10 orang | 2026-09-06 | scene -
+c138 | real | Baduy Village Road.jpg | A road at a Baduy village in Pandeglang regency, Banten province, Indonesia | 2019-09-16 | scene -
+c139 | real | Tempat tungku masak Dodol Masyarakat Baduy, Kab. Lebak, Prov. Banten.jpg | Tempat tungku masak dodol Masyarakat Baduy | 2026-09-06 | scene -
+c140 | real | 2 gadis kecil Baduy.jpg | Dua gadis kecil Baduy | 2026-09-05 | scene -
+v01 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: People walking through a snowy forest Video | Two people walk along a snowy forest path as snow falls quietly. winter, snow, people, walking, strolling, landscape, wi | scene 1
+v02 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snowy Shirakawa-go Village at Night Video | Snowy Shirakawa-go village with traditional gassho-zukuri houses illuminated at night. snow, village, winter, traditiona | scene 3
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Children playing on a playground Video | Children play and climb on playground equipment at an outdoor park. children, playground, girl, boy, playing, swings, cl | scene 4
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Barefoot beach walk video | A barefoot person walks along a sandy beach beside gentle ocean waves. beach, feet, sand, walking, vacation, holidays, s | scene 6
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Architectural site plan review Video | A hand points to a detailed architectural site plan on paper. blueprint, architecture, building, construction, design, e | scene 7
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Forest stream and cascade video | A clear forest stream flows over rocks through a lush green ravine. river, stream, waterfall, trees, forest, mountain, l | scene 8
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Golden rice fields from above Video | Aerial drone view of golden rice fields across a rural landscape. countryside, rice field, paddy field, agriculture, far | scene 9
+v09 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Woman using a smartphone Video | Woman holds and uses a smartphone indoors, typing a message in close-up. woman, phone, smartphone, technology, mobile, t | scene 11
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Misty forested mountain ridge aerial video | Aerial footage glides past a lush mountain ridge surrounded by drifting clouds and fog. mountain, sky, fog, hills, aeria | scene 12
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Walk through Dürnstein castle ruins Video | Tourists walk through Dürnstein castle ruins overlooking the Danube and the Wachau valley. castle ruin, Dürnstein, Wacha | scene 14
+v11 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunrise over the Swiss Alps video | Sunrise over the Swiss Alps above a sea of clouds. sunrise, Tödi, Alps, mountain, range, mist, misty-landscape, sea-of-c | scene 15
+v12 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunset canal and city aerial video | Aerial drone view of a straight canal, bridges and homes beneath a glowing sunset. sunset, canal, cityscape, light, afte | scene 10
+a01 | AI STILL | no-change-rule | A wooden stick being held next to another, one is long and one is short, natural forest background, cinematic light | scene 1
+a02 | AI STILL | forest-vines | Thick, tangled jungle vines hanging from giant trees, deep forest interior, soft dappled light | scene 1
+a03 | AI STILL | forbidden-tech | A silhouette of a hand reaching for a glowing smartphone in a dark, primitive wooden hut, high contrast | scene 2
+a04 | AI STILL | hilly-landscape | A vast, steep, hilly landscape covered in dense, dark green rainforest, dramatic cloud shadows | scene 2
+a05 | AI STILL | white-headband | A close-up from behind of a person wearing a hand-woven white headband and white fabric, natural sunlight | scene 3
+a06 | AI STILL | bamboo-fence | A simple, hand-tied bamboo fence bordering a forest path, weathered texture, natural light | scene 3
+a07 | AI STILL | uneven-poles | The base of a traditional wooden house where the support poles are all different lengths to match the hilly ground, eart | scene 5
+a08 | AI STILL | secret-mortar | An ancient stone mortar hidden deep in a dark forest, filled with crystal clear rainwater, mystical atmosphere | scene 6
+a09 | AI STILL | shadow-exile | A silhouette of a person walking away from a bright village into the dark forest, representing exile, dramatic shadows | scene 8
+a10 | AI STILL | earthquake-spirit | A traditional wooden house standing firm while the ground around it cracks, silhouette style, moody lighting | scene 9
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 61.5s)
+  0.40  Sekitar seratus enam puluh kilometer dari Jakarta, ada sebuah desa yang mematikan masa depan.
+  6.35  Tidak ada listrik di sana.
+  8.72  Tidak ada motor.
+  10.70  Tidak ada sekolah.
+  12.72  Bahkan tidak ada sandal.
+  15.12  Bukan karena mereka miskin, dan bukan karena pemerintah lupa.
+  19.43  Mereka ditawari semuanya, dan mereka bilang: tidak.
+  23.85  Orang-orang ini dikenal sebagai Baduy, atau urang Kanekes.
+  28.35  Mereka punya satu aturan yang usianya jauh lebih tua dari negara ini.
+  32.76  Yang panjang tidak boleh dipotong.
+  35.44  Yang pendek tidak boleh disambung.
+  38.08  Artinya sederhana, tapi berat: jangan ubah apa pun.
+  42.62  Malam ini kita akan masuk, selangkah demi selangkah, lewat sepuluh tingkat larangan.
+  48.14  Makin ke dalam, makin ketat.
+  51.14  Dan di tingkat kesepuluh, ada satu tempat di atas gunung yang hampir tidak pernah dilihat oleh siapa pun.
+  57.21  Termasuk oleh sebagian besar orang Baduy sendiri.
+SCENE 02 (length 55.5s)
+  0.40  Perjalanan kita dimulai di Pegunungan Kendeng, di selatan Banten.
+  4.93  Jalan aspal berhenti.
+  7.33  Setelah itu, hanya ada jalan setapak, jembatan bambu, dan bukit yang naik turun seperti kain yang diremas.
+  14.64  Luas wilayahnya sekitar lima ribu hektare.
+  17.91  Di dalamnya ada puluhan kampung kecil, dan ribuan orang yang hidup dengan cara yang hampir sama seperti kakek buyut mereka.
+  24.97  Tapi jangan bayangkan satu desa yang seragam.
+  28.28  Wilayah ini seperti lingkaran di dalam lingkaran.
+  31.66  Di luar, ada Baduy Luar.
+  34.49  Mereka lebih longgar, dan lebih sering bertemu orang seperti kita.
+  38.85  Di tengah, ada Baduy Dalam.
+  41.80  Hanya tiga kampung: Cibeo, Cikartawana, dan Cikeusik.
+  47.20  Di situlah aturan paling keras berlaku.
+  50.18  Dan untuk sampai ke sana, kita harus melewati para penjaganya dulu.
+SCENE 03 (chapter card: LEVEL I: GERBANG MANUSIA) (length 55.4s)
+  0.40  Orang pertama yang kita temui memakai baju hitam atau biru gelap.
+  4.49  Mereka adalah orang Baduy Luar.
+  7.15  Mereka ramah.
+  9.02  Mereka menjual madu, tas dari kulit kayu, dan kain tenun.
+  13.88  Mereka mengenal uang, dan sebagian sudah mengenal ponsel.
+  18.07  Sekilas, tidak ada yang menakutkan di sini.
+  21.51  Tapi perhatikan letak kampung mereka.
+  24.44  Puluhan kampung, tersebar mengelilingi bagian tengah.
+  28.42  Seperti pagar, tapi pagarnya manusia.
+  31.96  Merekalah yang menerima tamu.
+  34.50  Merekalah yang lebih dulu berhadapan dengan dunia luar, supaya saudara mereka di dalam tidak perlu.
+  40.31  Setiap pengaruh baru harus melewati mereka.
+  43.45  Sebagian berhenti di situ, dan tidak pernah sampai ke tengah.
+  47.68  Jadi kalau kamu merasa sudah sampai di Baduy, sebenarnya belum.
+  52.15  Kamu baru sampai di pintunya.
+SCENE 04 (chapter card: LEVEL II: TANPA SEKOLAH) (length 64.5s)
+  0.40  Di tingkat kedua, kita mencari satu bangunan yang ada di hampir setiap desa di Indonesia.
+  6.18  Gedung sekolah.
+  8.18  Dan kita tidak menemukannya.
+  10.69  Pemerintah sudah menawarkannya, sejak zaman Presiden Soeharto.
+  15.23  Jawabannya tetap sama.
+  17.66  Tidak.
+  19.31  Bagi mereka, sekolah formal itu melanggar adat.
+  23.06  Akibatnya, banyak dari mereka tidak bisa membaca dan menulis.
+  27.53  Buat kita, itu terdengar mengerikan.
+  30.91  Tapi mereka tetap belajar, hanya caranya lain.
+  34.58  Anak-anak ikut ke ladang.
+  36.99  Mereka mendengar, melihat, lalu mencoba.
+  40.82  Hukum adat, sejarah, dan cerita leluhur, semuanya disimpan di kepala, bukan di kertas.
+  47.94  Coba pikirkan.
+  49.96  Kalau satu orang tua meninggal, bersama dia bisa hilang satu perpustakaan.
+  54.82  Karena itu mereka terus mengulang ceritanya.
+  57.89  Dan karena itu juga, tidak ada catatan yang bisa kita baca untuk tahu semua rahasia mereka.
+SCENE 05 (chapter card: LEVEL III: BAJU PUTIH) (length 57.3s)
+  0.40  Lalu, warnanya berubah.
+  3.28  Baju hitam menghilang, dan orang-orang yang kita temui sekarang memakai putih.
+  8.27  Ikat kepala putih.
+  10.38  Kain tenun buatan tangan.
+  12.75  Tidak ada kancing mewah, tidak ada merek, tidak ada celana jin.
+  17.36  Kita sudah masuk ke Baduy Dalam.
+  19.93  Warna putih itu tanda bahwa mereka masih memegang aturan sepenuhnya.
+  24.22  Jadi di sini, pakaian bukan soal gaya.
+  27.85  Pakaian adalah pengakuan.
+  30.40  Siapa pun bisa melihat, dari jarak seratus langkah, kamu berada di pihak mana.
+  35.86  Bayangkan hidup di tempat di mana satu kaus oblong saja bisa menimbulkan pertanyaan.
+  41.02  Bukan dari polisi, tapi dari ibumu sendiri, dari tetanggamu, dari semua orang yang kamu kenal sejak lahir.
+  48.37  Dan jumlah mereka sedikit sekali.
+  51.13  Hanya sekitar empat ratus orang.
+  53.80  Tidak ada tempat untuk bersembunyi.
+SCENE 06 (chapter card: LEVEL IV: KAKI TELANJANG) (length 56.1s)
+  0.40  Sekarang lihat ke bawah.
+  2.65  Tidak ada sepatu.
+  4.67  Tidak ada sandal.
+  6.68  Di jalan berbatu, di lumpur, di hutan yang ada ularnya, mereka berjalan dengan kaki telanjang.
+  13.54  Dan bukan hanya di kampung.
+  16.03  Orang Baduy Dalam juga dilarang naik kendaraan.
+  19.33  Jadi kalau mereka ingin mengunjungi seseorang di Jakarta, mereka berjalan.
+  24.19  Melewati truk, melewati pabrik, di atas aspal yang panas, selama berhari-hari.
+  30.05  Mungkin kamu pernah melihat mereka.
+  32.82  Beberapa orang berbaju putih, berjalan satu baris di pinggir jalan raya.
+  37.76  Orang mengira mereka tersesat.
+  40.26  Padahal mereka tahu persis ke mana mereka pergi.
+  43.49  Mereka hanya tidak mau sampai lebih cepat dengan cara yang dilarang.
+  47.51  Dan jarak seratus enam puluh kilometer itu, yang bagi kita cuma beberapa jam di jalan, bagi mereka adalah ujian kesetiaan.
+SCENE 07 (chapter card: LEVEL V: RUMAH MIRING) (length 55.9s)
+  0.40  Malam tiba, dan kita butuh tempat berlindung.
+  4.11  Rumah di sini terlihat aneh.
+  6.67  Tiang di satu sisi pendek, di sisi lain panjang.
+  10.40  Kenapa?
+  12.08  Karena tanahnya miring, dan tanah itu tidak boleh diratakan.
+  16.35  Bukan rumah yang menentukan bentuk tanah, tapi tanah yang menentukan bentuk rumah.
+  21.44  Dindingnya bambu.
+  23.57  Atapnya dari daun.
+  25.83  Di Baduy Dalam, paku dan gergaji tidak boleh dipakai, jadi semuanya diikat dan disambung.
+  32.08  Kedengarannya rapuh.
+  34.23  Tapi bambu yang diikat bisa bergoyang, dan sesuatu yang bisa bergoyang tidak mudah patah saat bumi berguncang.
+  40.73  Lalu matahari terbenam, dan kamu baru sadar apa artinya tidak ada listrik.
+  45.71  Gelapnya bukan gelap kota.
+  48.21  Kamu mengangkat tangan di depan wajahmu, dan kamu tidak melihatnya.
+  52.68  Yang terdengar hanya sungai.
+SCENE 08 (chapter card: LEVEL VI: SUNGAI TANPA SABUN) (length 47.1s)
+  0.40  Pagi hari, kamu turun ke sungai itu untuk mandi.
+  4.17  Dan di sinilah tamu paling sering melanggar aturan tanpa sadar.
+  8.11  Tidak boleh pakai sabun.
+  10.42  Tidak boleh sampo.
+  12.45  Tidak boleh pasta gigi.
+  14.71  Air di sini mengalir dari hutan yang mereka jaga, dan apa pun yang kamu masukkan ke dalamnya akan sampai ke orang di bawah sana.
+  21.69  Kamu mungkin ingin memotretnya.
+  24.23  Itu juga tidak boleh.
+  26.48  Sebelum masuk ke Baduy Dalam, ponsel dan kamera sebaiknya dimatikan.
+  31.21  Itulah sebabnya hampir tidak ada foto resmi dari dalam.
+  34.91  Coba hitung, berapa tempat di dunia yang belum pernah kamu lihat gambarnya di internet?
+  40.00  Di zaman ketika semua orang merekam semuanya, di sini ada kampung yang hanya bisa kamu simpan di ingatan.
+SCENE 09 (chapter card: LEVEL VII: TANAH TAK BOLEH LUKA) (length 63.3s)
+  0.40  Lalu bagaimana mereka makan?
+  2.81  Di hampir seluruh Jawa, bukit dipotong menjadi sawah bertingkat.
+  7.45  Di sini, itu terlarang.
+  10.29  Tanah tidak boleh dicangkul.
+  12.81  Tidak boleh dibajak.
+  14.97  Tidak boleh dibuat rata.
+  17.34  Mereka menanam padi di lereng, di ladang kering yang disebut huma.
+  21.74  Caranya, sebatang kayu runcing ditusukkan ke tanah.
+  25.75  Satu lubang kecil.
+  27.88  Beberapa butir padi.
+  30.18  Lalu melangkah lagi.
+  32.34  Ribuan kali.
+  34.29  Hasilnya disimpan di lumbung yang disebut leuit.
+  37.73  Dan ada hal yang membuat para peneliti penasaran.
+  41.09  Orang Baduy membuka ladang dengan membakar, tapi hutan mereka tidak ikut terbakar.
+  46.25  Rumah mereka dekat sungai, tapi mereka jarang kebanjiran.
+  50.47  Lereng mereka curam, tapi longsor hampir tidak tercatat.
+  54.57  Mungkin aturan yang kelihatannya aneh itu sebenarnya sebuah ingatan.
+  58.84  Ingatan tentang apa yang terjadi kalau tanah dilukai.
+SCENE 10 (chapter card: LEVEL VIII: DAFTAR LARANGAN) (length 57.1s)
+  0.40  Sejauh ini, kamu mungkin masih merasa sanggup.
+  4.11  Jadi mari kita lihat daftar yang lebih panjang.
+  7.36  Tidak boleh memakai wewangian.
+  9.99  Tidak boleh menerima emas atau perak.
+  12.83  Tidak boleh memelihara ternak besar.
+  15.65  Tidak boleh memotong rambut sesukanya.
+  18.48  Tidak boleh makan di malam hari.
+  21.01  Tidak boleh mabuk, tidak boleh berbohong, tidak boleh mencuri.
+  25.49  Larangan seperti ini disebut buyut, dan semuanya datang dari kepercayaan mereka, Sunda Wiwitan.
+  31.89  Perhatikan satu hal.
+  34.19  Beberapa larangan itu bisa kamu langgar tanpa ada yang tahu.
+  38.06  Tidak ada kamera.
+  40.06  Tidak ada polisi di dalam rumah.
+  42.62  Jadi siapa yang mengawasi?
+  45.04  Bagi mereka, leluhur mengawasi.
+  48.34  Dan orang yang percaya bahwa kakek buyutnya selalu melihat, tidak butuh penjara.
+  53.42  Tapi bukan berarti tidak ada hukuman.
+SCENE 11 (chapter card: LEVEL IX: PENGUSIRAN) (length 54.5s)
+  0.40  Hukumannya bukan dipukul.
+  2.82  Bukan dikurung.
+  4.75  Hukumannya lebih sunyi dari itu.
+  7.38  Kamu diminta pergi.
+  9.49  Orang Baduy Dalam yang melanggar adat bisa dikeluarkan ke Baduy Luar.
+  13.85  Yang menikah dengan orang luar kampung juga harus keluar.
+  17.45  Ada pula yang pergi karena keinginannya sendiri.
+  20.79  Di sana, hidup jadi lebih mudah.
+  24.07  Boleh memakai palu dan gergaji.
+  26.91  Boleh memakai celana jin.
+  29.36  Tidak ada yang menyakitinya.
+  31.73  Dan mungkin justru itu yang paling berat.
+  34.50  Rumah masa kecilnya hanya beberapa jam berjalan kaki.
+  38.25  Ia masih bisa melihat bukitnya.
+  40.87  Ia masih orang Baduy.
+  43.12  Tapi baju putih itu bukan miliknya lagi.
+  46.11  Sekarang bayangkan kamu berumur dua puluh tahun, dan kamu jatuh cinta pada orang yang salah.
+  51.55  Kamu pilih yang mana?
+SCENE 12 (chapter card: LEVEL X: ARCA DOMAS) (length 64.2s)
+  0.40  Dan akhirnya, tingkat kesepuluh.
+  3.54  Di atas Gunung Kendeng ada sebuah tempat bernama Arca Domas.
+  7.67  Kamu tidak boleh ke sana.
+  9.88  Saya tidak boleh ke sana.
+  12.20  Kebanyakan orang Baduy pun tidak boleh.
+  15.06  Menurut kepercayaan mereka, di situlah dunia dimulai.
+  19.19  Mula-mula ada setitik zat, sekecil butir nasi.
+  23.16  Ia mengeras.
+  25.09  Ia membesar.
+  26.93  Dan dari situ, lahirlah bumi.
+  30.09  Setahun sekali, Pu'un, pemimpin adat tertinggi, naik ke sana bersama beberapa orang terpilih.
+  37.10  Di tempat itu ada sebuah batu berlubang yang menampung air hujan.
+  41.38  Mereka melihat ke dalamnya.
+  43.84  Kalau airnya penuh dan jernih, tahun ini hujan akan cukup, dan panen akan baik.
+  49.39  Tapi kalau batunya kering, atau airnya keruh, itu pertanda gagal panen.
+  54.57  Lalu mereka turun, membawa jawabannya.
+  58.08  Seisi desa menunggu apa yang dilihat oleh segelintir orang, di dalam sebuah batu.
+SCENE 13 (length 62.2s)
+  0.40  Setelah semua itu, kamu mungkin mengira mereka membenci dunia luar.
+  4.95  Ternyata tidak.
+  6.92  Setahun sekali, mereka justru datang sendiri.
+  10.61  Namanya Seba.
+  12.62  Orang Baduy berjalan kaki keluar dari pegunungan, membawa padi, pisang, dan hasil ladang lain, untuk diserahkan kepada Bupati Lebak dan Gubernur Banten.
+  22.60  Bayangkan pemandangannya.
+  25.05  Barisan panjang baju putih dan hitam, tanpa alas kaki, berjalan di antara mobil dan papan iklan, menuju kantor pemerintah.
+  33.29  Mereka tidak datang untuk meminta.
+  36.08  Mereka datang untuk memberi, dan untuk menitipkan pesan: jagalah alam.
+  41.31  Jadi mereka mengakui negara.
+  43.96  Mereka hanya tidak mau diubah olehnya.
+  46.89  Ada yang bilang mereka keturunan bangsawan Pajajaran yang lari ke gunung ratusan tahun lalu.
+  52.15  Mereka sendiri menolak cerita itu.
+  54.92  Menurut mereka, mereka tidak lari dari siapa pun.
+  58.70  Mereka memang ditugaskan di sana.
+SCENE 14 (length 53.6s)
+  0.40  Tapi berapa lama pagar itu bisa bertahan?
+  3.44  Jalan makin dekat.
+  5.58  Wisatawan makin banyak, dan mereka membawa sampah plastik.
+  9.79  Anak muda di Baduy Luar sudah melihat dunia lewat layar kecil di tangan mereka.
+  14.49  Dan angkanya juga berbicara.
+  17.21  Pada tahun dua ribu tujuh belas, tercatat lebih dari sebelas ribu enam ratus orang Baduy.
+  22.70  Enam tahun kemudian, sekitar sembilan ribu lima ratus.
+  26.94  Kita tidak tahu pasti apa sebabnya.
+  29.78  Mungkin ada yang pindah.
+  32.05  Mungkin cara menghitungnya berbeda.
+  34.83  Tapi bagi kelompok sekecil ini, setiap orang yang pergi terasa.
+  39.17  Karena aturan mereka tidak ditulis di mana pun.
+  42.38  Aturan itu hanya hidup selama masih ada orang yang menjalankannya.
+  46.50  Dan sebuah desa bisa kalah tanpa satu pun tembakan.
+  50.14  Cukup satu generasi yang bosan.
+SCENE 15 (length 51.3s)
+  0.40  Sekarang kita berjalan keluar lagi.
+  3.24  Baju putih berganti hitam.
+  5.87  Jalan setapak berganti aspal.
+  8.65  Ponselmu mulai bergetar, dan semua pesan masuk sekaligus.
+  13.01  Dan mungkin di situlah pertanyaannya muncul.
+  16.13  Kita datang untuk melihat orang-orang aneh yang tidak mau berubah.
+  20.00  Tapi sungai mereka masih jernih.
+  22.66  Hutan mereka masih berdiri.
+  25.17  Sungai di kota kita, bagaimana?
+  28.32  Hidup mereka tidak mudah, dan tidak semua orang sanggup menjalaninya.
+  32.84  Mungkin kamu tidak.
+  35.00  Saya juga belum tentu.
+  37.32  Tapi di suatu tempat di Banten, malam ini, ada orang yang tidur dalam gelap, tanpa sandal di depan pintunya, dan merasa tidak kekurangan apa pun.
+  46.34  Kalau kamu suka tempat seperti ini, ikuti terus Bumi Aneh.
