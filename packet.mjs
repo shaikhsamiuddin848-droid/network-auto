@@ -114,7 +114,7 @@ function applyFactcheck(slug, ans) {
   if (S.lang !== "EN") { const latin = (all.match(/[A-Za-z]{3,}/g) || []).length / Math.max(1, words(all)); if (["UR", "AR", "HI", "BN"].includes(S.lang) && latin > 0.2) errs.push(`narration is ${Math.round(latin * 100)}% Latin-script words: write it in ${LANGS[S.lang].name} script`); }
   // the free editor once answered a whole scene in English (Bumi Aneh, 2026-12-29)
   if (S.lang !== "EN") for (const s of scenes) if (inEnglish(s.vo)) errs.push(`scene ${s.n} is in English: write it in ${LANGS[S.lang]?.name || S.lang}`);
-  const chapters = Object.fromEntries(sec("CHAPTERS").split("\n").map((l) => l.match(/^\s*(\d+)\s*[|:]\s*(.+)$/)).filter(Boolean).map((m) => [String(+m[1]).padStart(2, "0"), m[2].trim().slice(0, 40)]));
+  const chapters = Object.fromEntries(sec("CHAPTERS").split("\n").map((l) => l.match(/^\s*(\d+)\s*[|:]\s*(.+)$/)).filter(Boolean).map((m) => [String(+m[1]).padStart(2, "0"), m[2].trim().length > 60 ? m[2].trim().slice(0, 60).replace(/\s+\S*$/, "") : m[2].trim()]));
   const nCh = Object.keys(chapters).length; if (nCh < 3 || nCh > 9) errs.push(`${nCh} chapters (needs 4–8)`);
   if (chapters["01"]) delete chapters["01"];
   if (S.lang === "EN" || /^[\x00-\x7f]*$/.test(Object.values(chapters).join(""))) for (const k in chapters) chapters[k] = chapters[k].toUpperCase();

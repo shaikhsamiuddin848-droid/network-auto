@@ -13,7 +13,7 @@
 //      g:counter {counter:{label,value,note}} · g:title {title:{l1,l2}} · g:end
 //   extras on a picture: note · num {big,unit,note,to} · card {head,name,rows:[[k,v]]} · meter {label,value,text,kind} · counter {label,value}
 //      stamp "TEXT" or {text,color} · scan "LABEL" · pos "50% 20%"
-import { writeFileSync, mkdirSync, existsSync, copyFileSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync, copyFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import path from "node:path";
 import { ROOT, dirOf, readJson, chOf, spec, LANGS } from "./lib.mjs";
@@ -49,7 +49,12 @@ export function buildScenes(slug, only = []) {
   if (!plan || !edit) throw new Error("needs vo/plan.json and edit.json");
   const index = readJson(path.join(proj, "footage/index.json"), []), credits = readJson(path.join(proj, "footage/credits.json"), []);
   const outline = readJson(path.join(proj, "research/outline.json"), {}), pub = readJson(path.join(proj, "publish.json"), {});
-  const chapters = outline.chapters || {}, chapterNo = Object.fromEntries(Object.keys(chapters).sort().map((n, i) => [n, i + 1]));
+  const chapters = { ...(outline.chapters || {}) };
+  if (Object.values(chapters).filter((x) => /^LEVEL [IVX]+:/i.test(x)).length >= 3 && existsSync(path.join(dirOf(slug), "script.md"))) // a ladder shows every level, not only the ones the writer made a chapter of
+    for (const m of readFileSync(path.join(dirOf(slug), "script.md"), "utf8").matchAll(/^## Scene (\d+): (LEVEL [IVX]+: .+)$/gim)) chapters[m[1].padStart(2, "0")] ||= m[2].trim().toUpperCase();
+  const chapterNo = Object.fromEntries(Object.keys(chapters).sort().map((n, i) => [n, i + 1]));
+  { const R = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"], cut = (n) => { const m = chapters[n].match(/^\S[^:]*? ([IVX]+):\s*(.+)$/); return m && m[1] === R[chapterNo[n]] ? m[2] : null; }; // the card already says "LEVEL VII" in small letters
+    if (Object.keys(chapters).length && Object.keys(chapters).every(cut)) for (const n in chapters) chapters[n] = cut(n); }
   const keys = Object.keys(plan).sort(), last = keys.at(-1);
   const TONE = `<div style="position:absolute;inset:0;background:linear-gradient(0deg,${hexA(ink, .55)},${hexA(ink, 0)} 34%),linear-gradient(180deg,${hexA(ink, .3)},${hexA(ink, 0)} 22%)"></div>`;
   const CAMS = sleep ? [[{ scale: 1.02 }, { scale: 1.1 }], [{ scale: 1.08, x: 50 }, { scale: 1.08, x: -50 }], [{ scale: 1.1 }, { scale: 1.02 }]]
