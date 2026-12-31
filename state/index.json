@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:49:23.104Z",
+ "updated": "2026-12-31T14:02:38.943Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3979,20 +3979,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-31T14:01:49.206Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Tana Toraja: Saat yang Mati Masih Tinggal di Rumah",
-   "updated": "2026-12-31T12:11:14.654Z",
-   "preview": null,
+   "updated": "2026-12-31T14:01:49.206Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--tana-toraja-s-cliff-graves/draft-preview.mp4",
    "final": null
   },
   {
