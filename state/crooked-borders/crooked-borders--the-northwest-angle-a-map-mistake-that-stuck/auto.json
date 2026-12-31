@@ -26,45 +26,48 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T12:08:05.449Z",
+   "at": "2026-12-31T17:01:55.793Z",
    "note": "rewritten from the sources",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-31T12:08:05.455Z",
+   "at": "2026-12-31T17:01:55.798Z",
    "note": "read and approved",
-   "error": null
+   "error": null,
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T12:34:16.366Z",
-   "at": "2026-12-31T12:38:37.774Z",
+   "at": "2026-12-31T17:01:55.801Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 12.8
    },
-   "seconds": 261
+   "seconds": 261,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T12:41:30.607Z",
-   "at": "2026-12-31T13:04:43.752Z",
+   "at": "2026-12-31T17:01:55.805Z",
    "result": {
     "photos": 140,
     "searched": 48
    },
-   "seconds": 1392
+   "seconds": 1392,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T13:14:07.696Z",
-   "at": "2026-12-31T13:29:55.873Z",
+   "at": "2026-12-31T17:01:55.808Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 0,
@@ -73,41 +76,45 @@
     "skipped": "Kaggle failed twice: node scripts/kaggle.mjs images crooked-borders/crooked-borders--the-northwest-angle-a-map-mistake-that-stuck failed: fil",
     "clips": 12
    },
-   "seconds": 948
+   "seconds": 948,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-31T14:08:58.133Z",
+   "at": "2026-12-31T17:01:55.811Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 186 shots · 12.8 min · real 79% · AI 0% · graphics 7% · stock 14% · 33 video clips (real ≥ 33% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2026-12-31T14:32:53.720Z",
-   "at": "2026-12-31T15:23:10.503Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-northwest-angle-a-map-mistake-that-stuck/draft-preview.mp4",
-    "realPct": 84,
-    "aiPct": 0,
-    "warnings": 51,
-    "summary": "186 shots · 12.8 min · real 84% · AI 0% · graphics 4% · stock 12% · 29 video clips · 14 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 3015
+   "request": null,
+   "at": "2026-12-31T17:01:55.815Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-31T15:23:10.505Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T17:01:55.819Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T17:01:55.822Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T17:01:55.825Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T17:01:55.828Z"
   }
  },
  "log": [
@@ -207,5 +214,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 186 shots · 12.8 min · real 79% · AI 0% · graphics 7% · stock 14% · 33 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-31T15:23:10.505Z"
+ "updated": "2026-12-31T17:01:55.828Z"
 }
