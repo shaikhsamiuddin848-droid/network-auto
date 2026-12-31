@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:02:08.749Z",
+ "updated": "2026-12-31T01:03:25.377Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3814,20 +3814,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-31T01:02:42.115Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Bir Tawil: the land two countries refuse to claim",
-   "updated": "2026-12-30T23:50:49.698Z",
-   "preview": null,
+   "updated": "2026-12-31T01:02:42.115Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
    "final": null
   },
   {

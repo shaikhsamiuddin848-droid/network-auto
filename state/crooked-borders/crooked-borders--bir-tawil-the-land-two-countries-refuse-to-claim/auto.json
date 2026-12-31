@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T00:11:13.600Z",
+   "at": "2026-12-31T01:02:42.114Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
+    "realPct": 66,
+    "aiPct": 7,
+    "warnings": 25,
+    "summary": "140 shots · 16.0 min · real 66% · AI 7% · graphics 11% · stock 16% · 22 video clips · 17 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 3087
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-31T01:02:42.115Z"
   },
   "delivery": {
    "status": "todo"
@@ -175,5 +187,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 115 shots · 16.0 min · real 55% · AI 1% · graphics 24% · stock 20% · 23 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-30T23:50:49.698Z"
+ "updated": "2026-12-31T01:02:42.115Z"
 }
