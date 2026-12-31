@@ -1427,5 +1427,15 @@
   "url": "",
   "at": "2026-12-31T00:49:13.949Z",
   "from": "network-hq"
+ },
+ {
+  "id": "3f454303-2147-47ad-98da-d7ee1001ff09",
+  "type": "reject",
+  "slug": "planeta-extrano--roraima-the-island-in-the-sky",
+  "gate": "approve_script",
+  "note": "Rewrite as a person talking, not an encyclopedia. Short sentences, one idea each, max one number per scene. Open on the wall and the climb, not on borders and altitudes. Tell the 1884 first climb as a story. Each expedition day says what the walker sees and feels. No 'suscríbete', no list of Latin names, keep the rolling toad. Correct Spanish grammar.",
+  "url": "",
+  "at": "2026-12-31T00:49:30.110Z",
+  "from": "network-hq"
  }
 ]
