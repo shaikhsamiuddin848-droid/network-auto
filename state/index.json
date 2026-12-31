@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:24:48.187Z",
+ "updated": "2026-12-31T11:25:11.874Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4076,7 +4076,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4084,13 +4084,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T10:29:56.102Z",
+   "since": "2026-12-31T11:25:00.398Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Baduy: Desa yang Menolak Masa Depan",
-   "updated": "2026-12-31T10:29:56.102Z",
+   "updated": "2026-12-31T11:25:00.398Z",
    "preview": null,
    "final": null
   },
