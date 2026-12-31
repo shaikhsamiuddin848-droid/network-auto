@@ -1,0 +1,417 @@
+You are the picture editor for the faceless YouTube channel BUMI ANEH (Indonesian, engine E1 Doc-VO). Video: "Tana Toraja: Saat yang Mati Masih Tinggal di Rumah".
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "FEAR LADDER": places climb a 1-10 scariness ladder; scariest last
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Indonesian): ladder (TANGGA KETAKUTAN), counter (LEVEL).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Indonesian):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: theothersideofthedoor, eastminster, unseenhorrors, redletter.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Indonesian that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Cliffside Burial, Londa Nanggala 1414.jpg | Cliffside Burial. Londa Nanggala Village, Tana Toraja These hanging coffins are fixed beneath the overhang of the cliff- | 2008 | scene -
+c002 | real | Manene Tradisi Ganti Baju Mayat di Tana Toraja.jpg | Manene tradition of changing corpse clothes in Tana Toraja. The Manene tradition in Tana Toraja is more than just cleani | 2014-08-29 | scene -
+c003 | real | Rio de la Tana Tesa longa de la Tana Venezia notte.jpg | The Rio della Tana du Ponte de la Tana bridge in Venice. | 2016-04-19 | scene -
+c004 | real | Tana Bru.jpg | The brigde of Tana ("Tana bru") has been built in 1948 in the village called en:Tana bru. | 2012-03-13 | scene -
+c005 | real | Tupaia tana - Лариса Артемьева - 597004514.jpeg | Tupaia tana - Лахад-Дату, Сабах, Малайзия, 2025-10-06 (iNaturalist). | 2025-10-06 | scene -
+c006 | real | Tana bridge.JPG | Tana bru. Tana bridge over Tana river in the town of Tana, Norway., Tana. | 2010-08 | scene -
+c007 | real | Tanaelva River Bridge Tana.jpg | Bridge on River Tana at Tana bru, Tana commune, Norway | 2007-08 | scene -
+c008 | real | Tongkonan, Toraja houses.jpg | Rumah tongkonan di Toraja, Indonesia | 12 March 2 | scene -
+c009 | real | Tongkonan traditionnal Toraja house.jpg | A tongkonan in a toraja village near Rantepao, Sulawesi | 2017-07-25 | scene -
+c010 | real | Sawah in Tana Toraja, KITLV 177793.tiff | Title: Sawah in Tana TorajaAuthor/creator: Steijlen, Fridus.Shelfmark: KITLV 177793Subject (topical): LandscapesSawahSub | Unknown da | scene 1
+c011 | real | Details of Tongkonan in South Sulawesi Pavilion TMII (2025) - img 04.jpg | Details of Toraja patterns painted on the Tongkonan (Toraja house), in South Sulawesi Pavilion at TMII | 2025-05-05 | scene 1
+c012 | real | Lemo burial site.jpg | Lemo burial site in Toraja. Tau-tau, the statue representing the buried people, can be seen in niches on the cliff. | 2014-02-16 | scene 1
+c013 | real | Tana Toraja, Kete Kesu, tongkonan (6823113962).jpg | Tana Toraja, Ke'te Kesu, tongkonan | 2011-06-22 | scene 2
+c014 | real | Rautenstrauch-Joest-Museum - Reisspeicher-2497.jpg | Rice storehouse alang sembang, Pantanakan Lolo, Kesu' region, Sa'dan Toraja/Tana Toraja, South Sulawesi, Indonesia, Sout | 2011-09-19 | scene 2
+c015 | real | Detail of a Toraja wood carving (42120633951).jpg | I think this was a circa 1950s piece, from a temple table? Too bad I didn't snap the label. I didn't think this would co | 2018-05-13 | scene 2
+c016 | real | Residents around the village pay their respects to the funeral home during a fun | Residents around the village pay their respects to the funeral home during a funeral ceremony in Tokarau, Toraja | 2022-02-07 | scene 3
+c017 | real | Toraja Dancers.JPG | A group of professional dancers presenting a retual dance at a wake ceremony; Tana Toraja, 12 km from Rantepao | 2014-03-10 | scene 3
+c018 | real | Tana Toraja, Lemo, tau taus (6969212585).jpg | Tana Toraja, Lemo, tau taus | 2011-06-22 | scene 4
+c019 | real | Kubur Batu Alam Loko Mata Toraja.jpg | Loko Mata Stone Graveyard North Toraja | 2025-01-14 | scene 4
+c020 | real | Tau-Tau Toraja.jpg | Tau-tau adalah patung kayu yang dibuat menyerupai orang yang sudah meninggal. | 2007-10-15 | scene 5
+c021 | real | Cliffside Burial, Londa Nanggala 1409.jpg | Cliffside Burial. Londa Nanggala Village, Tana Toraja The burial paraphernalia here - biers, coffins, and tau-tau are no | 2008-08-13 | scene 5
+c022 | real | Toraja coffin.JPG | A group of Tpraja people carrying catafalque with a body of an old woman. Rantepao community, March 2014. | 2014-03-08 | scene 6
+c023 | real | Horbo (Batak) vs Tedong (Toraja).jpg | Bataknese and Torajanese have some similarity about using bufallo in their culture or ritual in daily life, They are bel | 2019-05-01 | scene 7
+c024 | real | Inside Londa Grave, Toraja.jpg | Inside Londa cave site, Tana Toraja, South Sulawesi, Indonesia. | 2011-08-20 | scene 8
+c025 | real | Tree Burial, Tana Toraja 1442.jpg | Tree Burial. Kambira Village, Tana Toraja This unusual form of burial was traditionally used in Toraja for babies who ha | 2008 | scene 8
+c026 | real | A.A. Cense (2e v.l.) voor een grot met Toradjagraven, KITLV 29738.tiff | Title: A.A. Cense (2e v.l.) voor een grot met ToradjagravenShelfmark: KITLV 29738Subject (topical): CavesEuropeanGravesS | circa 1935 | scene 8
+c027 | real | Baby graves Kambira village.jpg | Baby graves inside a tree trunk in Kambira Village, Tana Toraja. The wooden covers on this tree mark the graves of newbo | 2009-05-20 | scene 9
+c028 | real | Tree of baby graves. Tana Toraja, Sulawesi.jpg | Tree of baby graves. Tana Toraja, Sulawesi. | 2015-10-12 | scene 9
+c029 | real | Beech tree, Tarra Bulga N.P..jpg | Beech tree, Tarra-Bulga National Park Victoria Australia | 2007-12-19 | scene 9
+c030 | real | Tana Toraja, Salu funeral, buffalo fighting (6969234215).jpg | Tana Toraja, Salu funeral, buffalo fighting | 2011-06-22 | scene 10
+c031 | real | Albino water buffalo in Toraja, Indonesia (2).jpg | Kerbau albino di Toraja, Indonesia | 2019-03-12 | scene 10
+c032 | real | Indonesian funeral shroud, Toraja people, Honolulu Museum of Art 9995.1.JPG | Indonesian funeral shroud (Sekomandi/Porisitutu), Sulawesi, Rongkong region, Toraja people, 19th century, cotton, plain  | Taken in 2 | scene 11
+c033 | real | Toraja house-1.JPG | A traditional house in a Toraja village in a village, community of Rantepao. March 2014. | 2014-03-09 | scene 12
+c034 | real | Modern House, Macassar, Tana Toraja 1352.jpg | In this modern Torajan house, the ground floor is open, as is traditional in SE Asia, to accommodate the family animals  | 2008 | scene 12
+c035 | real | Destinasi wisata Ke'te Kesu.jpg | Ke'te Kesu burial site | 2024-01-14 | scene 13
+c036 | real | Gunung Sesean tanah Toraja.jpg | Gunung Sesean (tinggi sekitar 2100 mdpl) terletak di Kab. Tanah Toraja Sulawesi selatan, tepatnya di kecamatan Sesean, k | 2016-12-11 | scene 13
+c037 | real | Tana bru Nye.jpg | Nye Tana bru ved Tana | 2025-08-15 | scene -
+c038 | real | Map of the lower Tana territory. German protectorate.jpg | Denhardt's Land at the river Tana in East Africa. | 1887–1890 | scene -
+c039 | real | New Tana Bridge crossing Tana River in Tana, Troms og Finnmark, Norway, 2022 Aug | The new Tana Bridge crossing Tana River in Tana, Troms og Finnmark, Norway in 2022 August. | 2022-08-14 | scene -
+c040 | real | New Tana Bridge crossing Tana River in Tana, Troms og Finnmark, Norway, 2022 Aug | The new Tana Bridge crossing Tana River in Tana, Troms og Finnmark, Norway in 2022 August. | 2022-08-14 | scene -
+c041 | real | Lago tana, isola di entos eyesu, monastero, interno, pitture murali 05 flagellaz | Fresco of the Flagellation of Christ on the walls of Tana Haik Entons Eysus United Monastery | 2018-11-11 | scene -
+c042 | real | To’ Tombi, Negeri Di Atas Awan Toraja.jpg | Toraja Traditional House | 2025-06-28 | scene -
+c043 | real | Museum Pong Tiku Toraja Utara05.jpg | Koleksi baju tradisional Toraja | 2024-12-21 | scene -
+c044 | real | Gereja Toraja Jemaat Rantepao.jpg | Gereja Toraja Jemaat Rantepao | 2020 | scene -
+c045 | real | Sawah in Tana Toraja, KITLV 177662.tiff | Title: Sawah in Tana TorajaAuthor/creator: Steijlen, Fridus.Shelfmark: KITLV 177662Subject (topical): LandscapesSawahSub | Unknown da | scene 1
+c046 | real | Details of Tongkonan in South Sulawesi Pavilion TMII (2025) - img 03.jpg | Details of Toraja patterns painted on the Tongkonan (Toraja house), in South Sulawesi Pavilion at TMII | 2025-05-05 | scene 1
+c047 | real | Tana Toraja, Kete Kesu, tongkonan (6823189476).jpg | Tana Toraja, Ke'te Kesu, tongkonan | 2011-06-22 | scene 2
+c048 | real | Tana Toraja, working in the fields (6969754989).jpg | Tana Toraja, working in the fields | 2011-06-25 | scene 2
+c049 | real | A funeral ceremony in Tana Toraja.jpg | A funeral ceremony in Tana Toraja | 2019-09-17 | scene 3
+c050 | real | Combination of Makassar, Bugis, Mandar and Toraja dances.jpg | The 4 Ethnic traditional dance, combined ethnic Makassar, ethnic Bugis, ethnic Mandar and ethnic Toraja comes from Sulaw | 2018-09-29 | scene 3
+c051 | real | Tana Toraja, Lemo Overview.jpg | Tomb graves in Lemo | 2016-09-01 | scene 4
+c052 | real | Diorama Perlawanan Rakyat Tana Toraja di Bawah Pong Tiku (1906) di Monumen Manda | This photograph shows a diorama at the Mandala Monument, Makassar City, depicting the resistance of the Tana Toraja peop | 2026-10-11 | scene 4
+c053 | real | Tana Toraja, Tampangallo, coffins and tau taus (6823243058).jpg | Tana Toraja, Tampangallo, coffins and tau taus | 2011-06-24 | scene 5
+c054 | real | Porisitutu (hanging or shroud), Toraja people, Indonesia, Sulawesi, Rongkong are | Exhibit in the Textile Museum, George Washington University, Washington, DC, USA. Photography was permitted in the museu | 2015-03-26 | scene 6
+c055 | real | Moving coffin to the tomb, Tana Toraja, Indonesia.jpg | Moving coffin to the tomb, Tana Toraja, Indonesia | 2011-01-08 | scene 6
+c056 | real | Perayaan Upacara Rambu Solo.jpg | Solo Signs Ceremony is a Toraja Death Ceremony that comes from their Ancestral Religion (Alok Todolo). Although, Toraja  | 2015-12-28 | scene 7
+c057 | real | Tana Toraja, Londa Skull.jpg | Skull in the cave of Londa | 2016-09-01 | scene 8
+c058 | real | Kambira.jpg | Grave of babies in the a tree, at Rantepao, South Sulawesi - Indonesia. | 2011-08-20 | scene 9
+c059 | real | Fagus, Tarra Bulga N.P..jpg | Beech tree, Tarra-Bulga National Park, Victoria, Australia | 2007-12-19 | scene 9
+c060 | real | Teathered Buffalo, Tana Toraja 1423.jpg | Tikala Village, Tana Toraja The white buffalo shown here, seeming to rage against his fate, is cruelly tethered for the  | 2008-08-13 | scene 10
+c061 | real | Albino water buffalo in Toraja, Indonesia (3).jpg | Kerbau albino di Toraja, Indonesia | 2019-03-12 | scene 10
+c062 | real | Ma'Nene Ritual in Toraja.jpg | The Ma'nene ritual is a traditional ritual in Tana Toraja where the body of the Toraja family's ancestors will be replac | 2018-07-29 | scene 11
+c063 | real | Indonesian funeral shroud, Toraja people, Honolulu Museum of Art 9993.1.JPG | Indonesian funeral shroud (Sekomandi/Porisitutu), Sulawesi, Rongkong or Galumpang region, Toraja people, early 20th cent | Taken in 2 | scene 11
+c064 | real | Toraja house.jpg | house, Tongkonan Maisons typiques Toraja Dominique Kirsner 1976 Olympus OM2 | 30 August  | scene 12
+c065 | real | Toeristen bezoeken de veemarkt te Rantepao in Tana Toraja, KITLV 177740.tiff | Title: Toeristen bezoeken de veemarkt te Rantepao in Tana TorajaAuthor/creator: Steijlen, Fridus.Shelfmark: KITLV 177740 | Unknown da | scene 13
+c066 | real | Ke'te' Kesu' 1.jpg | Ke'te' Kesu' (Tana Toraja, Sulawesi, Indonesia) | 10 August  | scene 13
+c067 | real | Tana Schanzara, Skulptur auf dem Tana-Schanzara-Platz in Bochum.jpg | Foto der Skulptur der Bochumer Schauspielerin Tana Schanzara | 2026-11-21 | scene -
+c068 | real | Tana Schanzara, Skulptur auf dem Tana-Schanzara-Platz in Bochum Seitlich.jpg | Foto der Skulptur der Bochumer Schauspielerin Tana Schanzara | 2026-11-21 | scene -
+c069 | real | Stolperstein für Tana Schneck (Dresden).jpg | Stolperstein für Tana Schneck | 2025-04-29 | scene -
+c070 | real | Rowena Tana QSM (cropped).jpg | Rowena Tana, after being presented with the Queen's Service Medal, for services to the Māori community, at Government Ho | 2024-05-10 | scene -
+c071 | real | Toraja tumbs.jpg | Lemo, Tana Toraja, South Sulawesi, Indonesia | 1976 | scene -
+c072 | real | Traditional Toraja House.JPG | Traditional Toraja House in Kete Kesu Village, Tana Toraja - South Sulawesi, Indonesia (2011). | 2011-08-20 | scene -
+c073 | real | Bergen in Tana Toraja, KITLV 160897.tiff | Title: Bergen in Tana TorajaAuthor/creator: Steijlen, Fridus.Shelfmark: KITLV 160897Subject (topical): LandscapesMountai | Unknown da | scene 1
+c074 | real | Tongkonan, Toraja houses (3).jpg | Rumah tongkonan di Toraja, Indonesia | 2019-03-14 | scene 1
+c075 | real | Tongkonan (huis) in Tana Toraja, KITLV 177643.tiff | Title: Tongkonan (huis) in Tana TorajaAuthor/creator: Steijlen, Fridus.Shelfmark: KITLV 177643Subject (topical): HousesV | Unknown da | scene 2
+c076 | real | Rautenstrauch-Joest-Museum - Reisspeicher-2492.jpg | Reisspeicher im Rautenstrauch-Joest-Museum | 2011-09-19 | scene 2
+c077 | real | Old Toraja Sarita Batik Ceremonial Cloth.jpg | Section of an old Toraja Sarita ceremonial cloth that is usually a few meters long. Courtesy the Wovensouls collection,  | 2024-05-13 | scene 3
+c078 | real | Toraja traditional dance.jpg | One of Toraja dance movement on 4 ethnic traditional dance from Sulawesi, Indonesia. Stand and dance on top of the drum. | 2018-09-29 | scene 3
+c079 | real | Tana Toraja, Lemo (6969213671).jpg | Tana Toraja, Lemo | 2011-06-22 | scene 4
+c080 | real | Tebing Buntu Burake Tana Toraja.jpg | Stone hill at Buntu Burake | 2025-01-07 | scene 4
+c081 | real | Rotsgraven met tau-tau in Tana Toraja, KITLV 177767.tiff | Title: Rotsgraven met tau-tau in Tana TorajaAuthor/creator: Steijlen, Fridus.Shelfmark: KITLV 177767Subject (topical): G | Unknown da | scene 5
+c082 | real | Hanging coffins in Ke'te' Kesu'.jpg | Traditional Torajan coffins (erong) hanging on cliffs in Ke'te' Kesu' burial site. | 2014-02-15 | scene 6
+c083 | real | Moving coffin to the tomb Tana Toraja.jpg | Moving coffin to the tomb Tana Toraja | 2011-01-08 | scene 6
+c084 | real | Traditional Funeral, Tikala Village, Tana Toraja 1396.jpg | Traditional Funeral. Tikala Village, Tana Toraja This admittedly disturbing image should be understood in context. The b | 2008-08-12 | scene 10
+c085 | real | Albino water buffalo in Toraja, Indonesia.jpg | Kerbau albino di Toraja, Indonesia | 2019-03-12 | scene 10
+c086 | real | Tongkonan Ke'te Kesu'.jpg | Tongkonan merupakan rumah adat Toraja (Tanah Toraja dan Toraja Utara). Tongkonan ini biasanya di gunakan dalam prosesi r | 2021-09-14 | scene 11
+c087 | real | Toeristen bezoeken de veemarkt te Rantepao in Tana Toraja, KITLV 177741.tiff | Title: Toeristen bezoeken de veemarkt te Rantepao in Tana TorajaAuthor/creator: Steijlen, Fridus.Shelfmark: KITLV 177741 | Unknown da | scene 13
+c088 | real | Ke'te' Kesu' (50019430088).jpg | Ke'te' Kesu' (Tana Toraja, Sulawesi, Indonesia) | 10 August  | scene 13
+c089 | real | Tupaia tana J Smit.jpg | Tupaia tana variety chrysura | 1876 | scene -
+c090 | real | Foto-oleo portrait of Enrica Tana Dicang Lizares.jpg | Portrait of Enrica Tana Dicang Lizares at the National Museum of Fine Arts of the Philippines, on loan from the Balay ni | 2024-11-09 | scene -
+c091 | real | Tana - film.jpg | Tana - movie | 2025-11-26 | scene -
+c092 | real | Lake Tana 1935.jpg | Group of Ethiopians on Lake Tana 1935 | 1935 | scene -
+c093 | real | Tana TRACE plot.jpg | A photo of Tana Wood in the Puerto Rican tropical forest, which she studies. | 2018-05-29 | scene -
+c094 | real | Tana Church in Rustefjelbma, Tana, Troms og Finnmark, Norway, 2022 August.jpg | Tana Church in Rustefjelbma, Tana, Troms og Finnmark, Norway in 2022 August. | 2022-08-14 | scene -
+c095 | real | Rumah Adat Toraja.jpg | Toraja traditional house | 2021-06-27 | scene -
+c096 | real | Bergen in Tana Toraja, KITLV 160898.tiff | Title: Bergen in Tana TorajaAuthor/creator: Steijlen, Fridus.Shelfmark: KITLV 160898Subject (topical): LandscapesMountai | Unknown da | scene 1
+c097 | real | Tana Toraja, Palawa, painted front of a tongkonan (6823231508).jpg | Tana Toraja, Palawa | 2011-06-23 | scene 1
+c098 | real | Tongkonan (huizen) in een dorp in Tana Toraja, KITLV 177666.tiff | Title: Tongkonan (huizen) in een dorp in Tana TorajaAuthor/creator: Steijlen, Fridus.Shelfmark: KITLV 177666Subject (top | Unknown da | scene 2
+c099 | real | Rautenstrauch-Joest-Museum - Reisspeicher-2496.jpg |  | 2011-09-19 | scene 2
+c100 | real | Door from Sulawesi, Toraja, Honolulu Museum of Art.JPG | Door from Sulawesi, Toraja, 19th century, wood with traces of black paint, Honolulu Museum of Art | Taken in 2 | scene 2
+c101 | real | The tradition in the series of funerals in Toraja is holding a Manguru' event. T | Residents around the village pay their respects to the funeral home during a funeral ceremony in Tokarau, Toraja, South  | 2022-02-07 | scene 3
+c102 | real | Toraja Traditional Dance.jpg | Tari Tradisional Toraja dalam tari 4 Etnis Sulawesi Selatan | 2018-09-29 | scene 3
+c103 | real | GiorcesToraja 030.jpg | Lemo, Toraja, South Sulawesi | 2009-05-25 | scene 4
+c104 | real | Funerary Monoliths, Karassic Village, Tana Toraja 1425.jpg | Each monolith here memorializes a particular deceased person, although - since the standing stones are neither carved no | 2008 | scene 4
+c105 | real | Rotsgraven met tau-tau in Tana Toraja, KITLV 177768.tiff | Title: Rotsgraven met tau-tau in Tana TorajaAuthor/creator: Steijlen, Fridus.Shelfmark: KITLV 177768Subject (topical): G | Unknown da | scene 5
+c106 | real | Sacred hanging from Indonesia, Honolulu Museum of Art 10386.1.JPG | Sacred hanging (pio puang) from Indonesia, Sulawesi, Toraja people, late 19th-early 20th century, cotton, raw silk, pigm | Taken in 2 | scene 6
+c107 | real | Carrying the coffin to the burial site Tana Toraja.jpg | Carrying the coffin to the tomb Tana Toraja | 2011-01-08 | scene 6
+c108 | real | Calming buffalo before cutting his throat Tana Toraja Indonesia.jpg | Calming buffalo before cutting his throat, Tana Toraja Indonesia | 2011-01-07 | scene 10
+c109 | real | Water Buffalo Fight, Toraja, South Sulawesi.jpg | Silaga Tedong (adu kerbau) akan selalu hadir pada tiap kematian di Toraja, Sulawesi Selatan. Adegan ini bagian tak terpi | 2016-12-12 | scene 10
+c110 | real | Fall on Buffalo Horn Creek Custer Gallatin NF PXL 20230928 200905267 (5328154599 | View downstream on Buffalo Horn Creek on a pleasant late September day of trail work, from the Buffalo Horn Creek #1 tra | Taken on 2 | scene 10
+c111 | real | Ritual Rambu Solo.jpg | Ritual Pemakam Toraja | 2017-07-17 | scene 11
+c112 | real | Forever indebted (2931292998).jpg | This lovely lady is forever indebted to the family I stayed with in Toraja. Many years ago, she found herself in serious | 2008-09-25 | scene 12
+c113 | real | Gerbang Londa.jpg | Tana Toraja | 2022-08-27 | scene 13
+c114 | real | Ke'te' Kesu' (50020219452).jpg | Ke'te' Kesu' (Tana Toraja, Sulawesi, Indonesia) | 10 August  | scene 13
+c115 | real | Judge Tana Lin.png | Judicial nominee Tana Lin testifying before the U.S. Senate Judiciary Committee during her nomination hearing | 2021-06-09 | scene -
+c116 | real | Tana River Sunset- Kenya.jpg | Tana River Sunset- Kenya | 2015-09-15 | scene -
+c117 | real | Full Length foto-oleo portrait of Enrica Tana Dicang Lizares.jpg | Portrait of Enrica Tana Dicang Lizares at the National Museum of Fine Arts of the Philippines, on loan from the Balay ni | 2024-11-09 | scene -
+c118 | real | Rowena Tana QSM presentation.jpg | Rowena Tana (right), after being presented with the Queen's Service Medal, for services to the Māori community, by the g | 2024-05-10 | scene -
+c119 | real | Simin milongot tana'.jpg | Simin milongot tana' | 2020-05-23 | scene -
+c120 | real | Sawah in Tana Toraja, KITLV 177729.tiff | Title: Sawah in Tana TorajaAuthor/creator: Steijlen, Fridus.Shelfmark: KITLV 177729Subject (topical): LandscapesSawahSub | Unknown da | scene 1
+c121 | real | Details of Tongkonan in South Sulawesi Pavilion TMII (2025) - img 02.jpg | Details of Toraja patterns painted on the Tongkonan (Toraja house), in South Sulawesi Pavilion at TMII | 2025-05-05 | scene 1
+c122 | real | Tongkonan (woning) met rijstschuur te Bittuang in Tana Toraja, KITLV 177804.tiff | Title: Tongkonan (woning) met rijstschuur te Bittuang in Tana TorajaAuthor/creator: Steijlen, Fridus.Shelfmark: KITLV 17 | Unknown da | scene 2
+c123 | real | Rice bowl (dulang), Sulawesi, Toraja, Honolulu Museum of Art I.JPG | Rice bowl (dulang), Sulawesi, Toraja, 20th century, wood, Honolulu Museum of Art | Taken in 2 | scene 2
+c124 | real | Through the faith of mankind.jpg | The people of Tana Toraja believe that the more buffaloes are slaughtered at a funeral, the faster they will reach the a | 2024-03-01 | scene 3
+c125 | real | Ma"peliang.jpg | Ma'pe liang or burial in a rock burrow or cave for Toraja nobles is the final procession in the ritual for the funeral o | 2016-08-27 | scene 4
+c126 | real | Rotsgraven met tau-tau in Tana Toraja, KITLV 177770.tiff | Title: Rotsgraven met tau-tau in Tana TorajaAuthor/creator: Steijlen, Fridus.Shelfmark: KITLV 177770Subject (topical): G | Unknown da | scene 5
+c127 | real | Human skulls.JPG | Human skulls in Tana Toraja - Indonesia, common scenery in public graves (hanging graves). | 2011-08-20 | scene 6
+c128 | real | Rambusolo rites.jpg | the family leaned on ladders to insert the coffin into a hole in the rock cliff. The hole in the cliff was made using hu | 2017-01-11 | scene 6
+c129 | real | Heads of killed buffalos Tana Toraja.jpg | Heads of killed buffalos at a funeral in Tana Toraja | 2011-01-06 | scene 10
+c130 | real | PLAYING WITH TEDONG.jpg | Toraja Buffalo (Tedong) is a symbol of social status and wealth, as well as a primary component in the culture and Aluk  | 2011-09-14 | scene 10
+c131 | real | Ma'nene.jpg | he Ma'nene Ritual is a traditional ritual in Tana Toraja where the bodies of the Toraja family ancestors will be cleaned | 2016-08-25 | scene 11
+c132 | real | Toraja Grave.JPG | Grave in Ke'te Kesu' Village, Tana Toraja, South Sulawesi. Inside one such traditional grave, there may more than one pe | 2011-08-20 | scene 13
+c133 | real | Zadrak Tombeg Bupati Tana Toraja.png | Bupati Tana Toraja 2025-2030 | 2024-12-19 | scene -
+c134 | real | Portrait painting of Tana Rao (Bandhu Panth), circa late-19th century.png | Portrait painting of Tana Rao (Bandhu Panth), circa late-19th century. Source: [1] Miniature portrait painting of Tana R | circa late | scene -
+c135 | real | Nicholas Tana.jpg | Nicholas Tana is a writer, director, actor, and musician best known for the Hell's Kitty movie and web-series. | 2019-09-11 | scene -
+c136 | real | Front Tana IMO 9933640, Port of Rotterdam pic2.jpg | Front Tana IMO 9933640, Port of Rotterdam | 2025-05-05 | scene -
+c137 | real | Map by the US Army Map Service - Tana - norway - txu-pclmaps-oclc-6498109-tana-z | Tana - Sheet Z-3, 1:100,000 (3.9 MB) - Norway, Series M661, 1:100,000, U.S. Army Map Service, 1940- | scene -
+c138 | real | Bergen in Tana Toraja, KITLV 160899.tiff | Title: Bergen in Tana TorajaAuthor/creator: Steijlen, Fridus.Shelfmark: KITLV 160899Subject (topical): LandscapesMountai | Unknown da | scene 1
+c139 | real | Details of Tongkonan in South Sulawesi Pavilion TMII (2025) - img 01.jpg | Details of Toraja patterns painted on the Tongkonan (Toraja house), in South Sulawesi Pavilion at TMII | 2025-05-05 | scene 1
+c140 | real | Tongkonan (huis) in een dorp in Tana Toraja, KITLV 160853.tiff | Title: Tongkonan (huis) in een dorp in Tana TorajaAuthor/creator: Steijlen, Fridus.Shelfmark: KITLV 160853Subject (topic | Unknown da | scene 2
+v01 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Foggy cemetery with gravestones Video | A quiet cemetery emerges through dense morning fog, revealing rows of gravestones and bare trees. cemetery, graveyard, t | scene 9
+v02 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Farmer walking through green rice terraces Video | A farmer walks along a narrow path through lush green rice terraces in Bali. rice, farmer, field, rice-field, indonesia, | scene 2
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Buddhist cemetery and temple from above Video | Aerial drone view of a Buddhist cemetery, temple and densely arranged graves. cemetery, grave, tomb, Buddhist temple, st | scene 4
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Water buffalo in a Vietnamese lake Video | Aerial view of water buffalo in a lake surrounded by karst mountains in Vietnam. lake, water buffalo, Vietnam, countrysi | scene 10
+v06 | VIDEO CLIP 7s, STOCK | VIDEO CLIP: Multigenerational family talking at the table Video | Three generations of a family talk around the table in a bright, welcoming kitchen. family, generations, home, conversat | scene 12
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Worker cuts camouflage fabric with industrial machine Video | A worker cuts camouflage fabric with an industrial cutting machine. fabric, textile, camouflage, fabric-cutting, cutting | scene 7
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snowy Alpine peaks at sunset Video | Snowy Alpine peaks glow at sunset beneath drifting pink clouds. sunset, mountain, cloud, Tyrol, Austria, nature, landsca | scene 13
+a01 | AI STILL | toraja-highlands-fog | Mist rolling over steep limestone cliffs in the highlands of South Sulawesi, dramatic overcast lighting | scene 1
+a02 | AI STILL | village-tongkonan-night | Traditional Toraja curved-roof houses under a dark starry night sky, warm glowing window light | scene 2
+a03 | AI STILL | rante-ceremonial-field | A wide grassy ceremonial field surrounded by traditional wooden structures under a bright cloudy sky, open daylight | scene 3
+a04 | AI STILL | cliff-grave-balconies | Rows of square burial openings carved neatly into a sheer cliff wall, moody ambient light | scene 4
+a05 | AI STILL | ancestor-statues-cliff | Close-up of traditional wooden effigies with detailed carved features guarding a rock tomb, soft morning light | scene 5
+a06 | AI STILL | modern-tau-tau-carving | A realistic wooden statue of an ancestor wearing traditional clothes inside a rock shelter, soft indoor light | scene 5
+a07 | AI STILL | wooden-erong-coffins | Weathered wooden beams protruding from a vertical rock face supporting old coffins, harsh daylight | scene 6
+a08 | AI STILL | ancient-cliff-vault | Ancient wooden boat-shaped coffin resting inside a dark limestone cave high on a cliff, soft natural side light | scene 7
+a09 | AI STILL | empty-looted-niche | A dark, hollowed-out burial niche in a cliff face, scattered wooden debris and deep shadows, dramatic side lighting | scene 7
+a10 | AI STILL | tangdan-hilltop-tomb | A miniature traditional house-shaped burial structure perched on a grassy hilltop, panoramic view of green valleys, soft | scene 8
+a11 | AI STILL | family-tomb-interior | Dimly lit interior of an ancient stone burial cave showing layered coffins and bones, warm candlelight | scene 8
+a12 | AI STILL | living-tree-trunk | A massive green tree trunk in a shaded forest with a small sealed wooden opening, dappled sunlight | scene 9
+a13 | AI STILL | buffalo-horns-tongkonan | Column of old stacked water buffalo horns on the wooden front pillar of a traditional Toraja curved-roof house, overcast | scene 10
+a14 | AI STILL | ritual-textile-offering | Traditional woven fabric draped over a weathered stone ledge inside a cave, vibrant patterns, cinematic moody lighting | scene 11
+a15 | AI STILL | bamboo-drainage-system | Close-up of weathered bamboo pipes protruding from a damp stone ledge, mossy texture, soft natural light | scene 12
+a16 | AI STILL | spirit-house-cliff | A carved wooden balcony on a limestone cliff face holding ancestral effigies, overcast sky | scene 13
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 61.3s)
+  0.40  Di sebuah rumah di pegunungan Sulawesi, ada seseorang yang sudah lama tidak bangun.
+  5.65  Keluarganya tidak bilang dia meninggal.
+  8.61  Mereka punya kata lain: to masaki.
+  11.82  Artinya, orang sakit.
+  14.61  Atau to mamma, orang yang sedang tidur.
+  17.97  Dan dia bisa tidur di sana berminggu-minggu, berbulan-bulan, bahkan bertahun-tahun.
+  23.83  Ini Tana Toraja.
+  26.01  Di sini, kematian tidak datang dalam satu detik.
+  29.86  Kematian berjalan pelan-pelan, seperti orang yang sedang menempuh perjalanan jauh.
+  34.97  Ada peti yang digantung di tebing.
+  37.63  Ada bayi yang dimakamkan di dalam pohon yang masih hidup.
+  41.24  Ada patung kayu yang menatap lembah siang dan malam.
+  44.73  Hari ini kita naik sepuluh tingkat, dari yang paling tenang sampai yang paling sulit dibayangkan.
+  50.28  Dan di tingkat terakhir, kita akan kembali ke rumah ini.
+  54.11  Pertanyaannya cuma satu: kalau orang yang kamu sayangi pergi, berapa lama kamu sanggup menahannya di rumah?
+SCENE 02 (length 62.3s)
+  0.40  Nama Toraja berasal dari bahasa Bugis, to riaja.
+  4.59  Artinya kira-kira: orang dari dataran tinggi.
+  8.32  Dan selama berabad-abad, dataran tinggi itu memang jarang didatangi orang luar.
+  13.48  Belanda sudah berdagang di Sulawesi sejak abad ketujuh belas, tapi selama dua ratus tahun mereka hampir tidak peduli pada pegunungan ini.
+  21.15  Terlalu sulit dicapai.
+  23.51  Jadi Toraja tumbuh dengan aturannya sendiri.
+  26.86  Aturan itu disebut aluk.
+  29.35  Aluk itu agama, hukum, dan kebiasaan sekaligus.
+  34.03  Salah satu aturannya: upacara untuk kehidupan dan upacara untuk kematian tidak boleh dicampur.
+  39.97  Pusat setiap keluarga adalah tongkonan, rumah adat dengan atap besar yang melengkung ke langit.
+  45.57  Sekarang sebagian besar orang Toraja beragama Kristen.
+  49.37  Tapi hukum para leluhur, aluk to dolo, belum hilang.
+  53.78  Terutama di desa-desa, dan terutama ketika ada yang meninggal.
+  58.35  Kita mulai dari tempat semua orang berkumpul.
+SCENE 03 (chapter card: LEVEL I: LAPANGAN KEMATIAN) (length 66s)
+  0.40  Tingkat pertama kelihatan biasa saja.
+  3.40  Sebuah lapangan rumput yang luas.
+  6.18  Namanya rante.
+  8.18  Tapi lapangan ini hanya punya satu tugas: menunggu pesta kematian.
+  12.79  Keluarga membangun pondok-pondok untuk tamu di sini, khusus untuk upacara itu.
+  17.80  Kalau yang meninggal seorang bangsawan, yang datang bisa ribuan orang, dan upacaranya berlangsung berhari-hari.
+  24.60  Lalu malam turun.
+  26.69  Sekelompok laki-laki membentuk lingkaran dan mulai bernyanyi.
+  30.60  Nadanya sama, diulang terus, sepanjang malam.
+  34.87  Ini ma'badong, dan bagi banyak orang Toraja, inilah bagian terpenting dari seluruh upacara.
+  41.21  Di hari kedua, para penari perang masuk, dengan pedang, perisai dari kulit kerbau, dan tanduk di kepala.
+  48.70  Mereka memuji keberanian orang yang sudah tiada.
+  52.16  Belum ada yang menakutkan di sini.
+  54.89  Hanya suara nyanyian yang tidak mau berhenti.
+  58.11  Tapi setelah lagu selesai, jenazah harus dibawa ke suatu tempat.
+  62.62  Dan tempat itu ada di atas.
+SCENE 04 (chapter card: LEVEL II: RUMAH ARWAH) (length 63s)
+  0.40  Tingkat kedua: Lemo.
+  3.10  Orang sering menyebutnya rumah para arwah.
+  6.16  Dari jauh, tebing ini mirip gedung bertingkat.
+  9.88  Ada lubang-lubang persegi, berbaris di batu, jauh di atas kepala.
+  15.22  Tapi ini bukan jendela, dan tidak ada yang akan membukanya dari dalam.
+  20.01  Setiap lubang adalah makam, dipahat langsung ke dalam batu.
+  24.36  Pengerjaannya memakan waktu beberapa bulan, dan biayanya mahal.
+  28.96  Karena itu, dulu makam seperti ini biasanya milik keluarga kaya.
+  33.61  Di dalamnya, keluarga menaruh barang-barang yang akan dibutuhkan di alam sana.
+  38.72  Karena bagi orang Toraja, orang yang meninggal sedang pergi ke Puya, negeri para arwah, dan orang yang bepergian tentu butuh bekal.
+  46.67  Coba berdiri di bawah tebing ini sebentar.
+  49.77  Sepi sekali.
+  51.66  Lalu kamu sadar ada sesuatu yang aneh.
+  54.59  Di antara lubang-lubang itu, ada barisan orang yang berdiri di balkon.
+  59.27  Dan mereka semua sedang melihat ke arahmu.
+SCENE 05 (chapter card: LEVEL III: TAU TAU) (length 60.9s)
+  0.40  Tenang, mereka bukan manusia.
+  3.33  Mereka tau tau, patung kayu dari orang yang sudah meninggal.
+  7.47  Tau tau ikut mengantar jenazah dari rumah duka sampai ke makam.
+  11.64  Lalu dia tinggal di sana, menjaga yang mati, dan juga menjaga yang masih hidup.
+  17.18  Tau tau yang tua bentuknya sederhana, hampir seperti bayangan manusia.
+  22.12  Tapi yang lebih baru bisa sangat mirip dengan orang aslinya.
+  25.81  Bayangkan kamu datang ke tebing, mendongak, dan di atas sana ada wajah nenekmu sendiri.
+  31.65  Dulu, tau tau hanya dibuat untuk keluarga kaya.
+  35.71  Sekarang lebih banyak keluarga yang memilikinya, dan patung ini jadi tanda kedudukan.
+  41.16  Tapi menurut satu penjelasan, para penjaga ini juga punya tugas lain: membuat pencuri takut.
+  47.34  Itu berarti ada yang berani mencuri dari orang mati.
+  50.95  Sebelum sampai ke sana, kita harus melihat makam yang jauh lebih tua.
+  55.62  Makam yang tidak dipahat ke dalam batu, tapi digantung di luar.
+SCENE 06 (chapter card: LEVEL IV: PETI GANTUNG) (length 61.1s)
+  0.40  Tingkat keempat namanya liang tokek.
+  3.15  Artinya, makam gantung.
+  6.11  Petinya disebut erong, dan bentuknya seperti perahu.
+  10.12  Aneh, bukan?
+  12.43  Perahu, di tengah pegunungan.
+  15.39  Peti-peti ini selalu diletakkan di bawah bagian tebing yang menjorok, seperti di bawah atap batu.
+  21.28  Kalau atapnya tidak ada, orang Toraja memahatnya sendiri.
+  25.57  Tidak semua orang boleh dimakamkan di sini.
+  28.68  Tempat ini khusus untuk para pendiri desa.
+  31.80  Karena itu, peti di sini termasuk yang paling tua.
+  35.62  Ada yang diperkirakan berasal dari sekitar tahun tujuh ratus delapan puluh Masehi.
+  40.40  Lebih dari seribu dua ratus tahun yang lalu.
+  43.52  Coba bayangkan berapa banyak generasi yang sudah lewat di bawahnya sejak hari itu.
+  48.20  Tapi kenapa harus setinggi itu?
+  50.73  Kenapa tidak dikubur saja di tanah, seperti di banyak tempat lain?
+  55.06  Jawabannya bukan soal dewa.
+  57.75  Jawabannya soal manusia.
+SCENE 07 (chapter card: LEVEL V: PARA PENJARAH) (length 68.2s)
+  0.40  Dulu, sebelum abad ketujuh belas, banyak orang Toraja dimakamkan di kaki tebing.
+  6.18  Petinya indah, penuh ukiran, dan mudah dicapai.
+  10.57  Di dalamnya ada pusaka keluarga.
+  13.42  Dan semua orang tahu itu.
+  15.78  Lalu para penjarah datang.
+  18.23  Mereka membongkar peti dan mengambil pusakanya, di banyak tempat.
+  22.67  Coba pikirkan rasanya.
+  25.05  Kamu percaya leluhurmu sedang dalam perjalanan, dan seseorang baru saja merampok bekalnya.
+  30.83  Yang lebih mengerikan, arwah yang tidak dihormati dipercaya bisa menjadi arwah yang miskin dan tidak bahagia.
+  37.28  Dan arwah leluhur bisa melindungi, tapi bisa juga mencelakai.
+  41.98  Maka orang Toraja mengambil keputusan yang mengubah seluruh pemandangan ini.
+  46.48  Sejak itu, orang mati dibawa ke atas, ke lubang-lubang tinggi di dinding batu.
+  52.07  Makin sulit dicapai, makin aman.
+  55.47  Jadi tebing yang kita kagumi hari ini sebenarnya juga sebuah brankas.
+  59.99  Tapi tidak semua makam ada di dinding luar.
+  63.21  Sebagian ada di dalam, di tempat yang tidak kena cahaya.
+SCENE 08 (chapter card: LEVEL VI: GUA TANPA CAHAYA) (length 69.4s)
+  0.40  Tingkat keenam, kita masuk ke dalam gua.
+  3.67  Langkahmu bergema, udaranya lembap, dan senter hanya menerangi beberapa meter ke depan.
+  9.54  Di gua-gua pemakaman Toraja ada dua cara lama.
+  13.19  Yang pertama, liang erong: jenazah dibaringkan di dalam peti.
+  18.19  Yang kedua, liang sillik: tanpa peti sama sekali.
+  22.58  Hanya tubuh, dan batu.
+  25.43  Beberapa gua cukup besar untuk satu keluarga penuh.
+  28.93  Kakek, nenek, anak, cucu, semuanya di ruangan yang sama.
+  34.66  Mungkin kamu merasa ini menyeramkan.
+  37.54  Tapi lihat dari sisi mereka.
+  40.02  Di sini, tidak ada yang ditinggalkan sendirian.
+  43.75  Ada juga makam yang berdiri di luar, berbentuk rumah kecil.
+  48.02  Untuk bangsawan namanya tangdan, dan biasanya ada di puncak bukit.
+  52.72  Untuk rakyat biasa, namanya liang patane.
+  56.51  Jadi bahkan setelah mati, orang masih punya alamat.
+  60.47  Tapi ada satu kelompok yang tidak dibawa ke gua, tidak ke tebing, dan tidak ke bukit.
+  66.04  Mereka terlalu kecil untuk itu.
+SCENE 09 (chapter card: LEVEL VII: POHON BAYI) (length 63.7s)
+  0.40  Di Kambira, ada sebuah pohon dengan bekas-bekas lubang di batangnya.
+  5.14  Setiap lubang adalah makam seorang bayi.
+  8.28  Ini bukan untuk semua anak.
+  10.71  Hanya untuk bayi yang giginya belum tumbuh, kira-kira berumur enam bulan ke bawah.
+  15.77  Batang pohon dilubangi, lalu bayi itu diletakkan di dalamnya.
+  20.13  Dan pohonnya harus pohon yang hidup.
+  23.02  Itu syaratnya.
+  24.96  Nicolaus Pasassung, seorang ahli bahasa dari Toraja, menjelaskan alasannya kepada Museum Australia: saat pohon itu tumbuh, pohon itu melanjutkan hidup sang bayi.
+  35.46  Dia bercerita tentang ini sebagai kebiasaan masa lalu.
+  39.24  Jadi kalau kamu berdiri di depan pohon itu, kamu tidak sedang melihat kuburan biasa.
+  44.71  Kamu melihat orang tua yang tidak sanggup menyerahkan anaknya kepada tanah.
+  49.09  Mereka menyerahkannya kepada sesuatu yang masih bernapas.
+  53.03  Bagi saya, ini bukan tingkat yang paling menakutkan.
+  57.00  Tapi mungkin ini yang paling sunyi.
+  59.59  Setelah ini, tidak ada lagi yang sunyi.
+SCENE 10 (chapter card: LEVEL VIII: DARAH KERBAU) (length 72.5s)
+  0.40  Kembali ke lapangan rante.
+  2.85  Kali ini siang hari, dan kerbau-kerbau sudah menunggu.
+  6.89  Di Toraja, kerbau adalah ukuran kekayaan.
+  10.74  Dan orang yang meninggal membutuhkannya.
+  13.71  Mereka percaya, arwah perlu kerbau untuk perjalanan ke Puya.
+  18.14  Makin banyak kerbaunya, makin cepat dia sampai.
+  22.06  Untuk seorang bangsawan, upacaranya bisa berlangsung sampai tujuh hari, dan yang disembelih bisa lima puluh sampai seratus ekor.
+  29.74  Semuanya di depan para tamu.
+  32.37  Lalu anak-anak laki-laki berlari mendekat, membawa bambu panjang, untuk menampung darah yang memancar.
+  38.81  Setelah itu, kerbau-kerbau dibaringkan berjajar di lapangan, bersama kepalanya.
+  44.61  Seolah menunggu tuannya bangun.
+  47.29  Bagi orang luar, ini berat untuk dilihat.
+  50.74  Bagi keluarga, ini tanda hormat yang terakhir.
+  54.57  Dan juga utang.
+  56.61  Hewan yang dibawa tamu dicatat dengan teliti, karena suatu hari harus dibalas.
+  61.77  Setelah semua ini, kamu mungkin mengira perpisahan sudah selesai.
+  66.31  Belum.
+  67.93  Karena di sini, yang sudah pergi bisa keluar lagi.
+SCENE 11 (chapter card: LEVEL IX: MA'NENE) (length 68s)
+  0.40  Tingkat kesembilan namanya ma'nene.
+  3.27  Waktunya bulan Agustus.
+  5.78  Keluarga datang ke makam, dan membuka peti.
+  9.31  Orang yang mereka cintai diangkat keluar.
+  12.28  Tubuhnya dibersihkan.
+  14.58  Rambutnya dirapikan.
+  16.85  Lalu dia diberi baju baru.
+  19.31  Bayangkan sebentar.
+  21.47  Kamu memegang tangan kakek yang meninggal waktu kamu masih kecil.
+  25.36  Kamu mengganti kemejanya.
+  27.73  Di tempat lain, ini mungkin adegan film horor.
+  31.44  Di sini, ini kunjungan keluarga.
+  34.75  Ada kepercayaan di Toraja bahwa orang yang meninggal tidak langsung terpisah dari keluarganya.
+  40.12  Dia diharapkan membawa keberuntungan, dan sebagai gantinya, keluarga harus menghormatinya.
+  46.34  Bukan sebagai leluhur secara umum, tapi sebagai satu orang, dengan namanya sendiri.
+  52.17  Jadi yang membuat kita merinding bukan kebencian, dan bukan kutukan.
+  56.90  Yang membuat kita merinding adalah kasih sayang yang tidak mau berhenti.
+  61.18  Dan sekarang, tinggal satu pintu lagi.
+  64.48  Pintu rumah yang kita lihat di awal.
+SCENE 12 (chapter card: LEVEL X: ORANG YANG TIDUR) (length 73.6s)
+  0.40  Tingkat kesepuluh.
+  2.46  Tidak ada tebing.
+  4.41  Tidak ada darah.
+  6.39  Hanya sebuah rumah, dan seseorang yang belum dimakamkan.
+  10.61  Pesta kematian sangat mahal.
+  13.24  Keluarga harus mengumpulkan uang, membeli kerbau, dan menunggu semua saudara pulang.
+  18.97  Itu bisa makan waktu berbulan-bulan, kadang bertahun-tahun.
+  23.28  Dan selama itu, dia tetap di rumah.
+  26.63  Dulu, tubuhnya dibaringkan di atas tikar, di sebuah kamar khusus.
+  31.72  Di bawah lantai ada pipa bambu, untuk mengalirkan cairan yang keluar dari tubuhnya.
+  37.00  Sekarang, tubuhnya bisa disuntik formalin dan disimpan dalam peti kayu sementara.
+  42.37  Tapi sebutannya tetap sama.
+  44.96  Orang sakit.
+  46.87  Orang tidur.
+  48.75  Arwahnya dipercaya masih berada di sekitar desa, belum berangkat ke mana-mana.
+  53.75  Baru ketika upacara dimulai, namanya berubah.
+  57.68  Dia menjadi to mate: orang mati.
+  60.70  Jadi bukan jantung yang menentukan kapan seseorang meninggal.
+  64.57  Keluarganya yang menentukan.
+  67.07  Dan sampai hari itu tiba, malam demi malam, mereka tidur di bawah atap yang sama.
+SCENE 13 (length 62.5s)
+  0.40  Pada tahun seribu sembilan ratus tujuh puluh satu, hanya sekitar lima puluh orang Eropa yang datang ke sini.
+  6.55  Sampai tahun seribu sembilan ratus delapan puluh lima, sudah sekitar seratus lima puluh ribu orang asing yang datang.
+  13.22  Pemerintah menetapkan delapan belas desa dan makam sebagai tempat wisata, dan orang Toraja mendadak dilarang mengubah rumah dan makam mereka sendiri.
+  21.54  Tahun seribu sembilan ratus delapan puluh tujuh, desa Kete Kesu menutup pintunya untuk turis.
+  27.37  Tapi hanya beberapa hari.
+  29.79  Tanpa uang dari suvenir, hidup terlalu sulit.
+  33.37  Jadi sampai sekarang, orang dari seluruh dunia datang untuk melihat cara Toraja berpisah.
+  38.88  Mungkin karena kita sendiri tidak pandai melakukannya.
+  42.49  Kita menutup peti cepat-cepat, lalu diminta kuat.
+  46.22  Di Toraja, tidak ada yang buru-buru.
+  49.59  Malam ini, di sebuah rumah beratap lengkung, mungkin ada seseorang yang masih disebut sakit.
+  55.48  Lampunya masih menyala.
+  57.88  Dan keluarganya belum siap mengucapkan kata yang satu itu.
