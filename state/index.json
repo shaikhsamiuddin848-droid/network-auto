@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:02:36.805Z",
+ "updated": "2026-12-31T16:02:56.495Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3811,8 +3811,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3820,13 +3820,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T06:31:50.655Z",
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-31T16:02:23.913Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
-   "updated": "2026-12-31T15:33:56.798Z",
+   "updated": "2026-12-31T16:02:23.914Z",
    "preview": null,
    "final": null
   },
@@ -4058,7 +4058,7 @@
    "error": null,
    "title": "Los sumideros de Sarisariñama: islas de vida en el tepuy",
    "updated": "2026-12-31T15:26:31.673Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--the-sarisarinama-sinkholes/draft-preview.mp4",
    "final": null
   },
   {
@@ -4124,7 +4124,7 @@
    "error": null,
    "title": "El salto que nadie midió bien",
    "updated": "2026-12-31T14:44:08.469Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--angel-falls/draft-preview.mp4",
    "final": null
   }
  ]
