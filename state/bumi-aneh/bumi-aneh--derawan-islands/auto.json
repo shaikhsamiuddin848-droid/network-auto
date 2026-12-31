@@ -26,14 +26,14 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-30T22:52:29.303Z",
+   "at": "2026-12-31T00:33:06.579Z",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1775 words · ⚠ 1 unconfirmed points, see the fact check",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-30T22:52:29.309Z",
+   "at": "2026-12-31T00:33:06.582Z",
    "note": "approved online",
    "error": null,
    "request": null
@@ -42,7 +42,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-30T16:43:12.893Z",
-   "at": "2026-12-30T22:52:29.312Z",
+   "at": "2026-12-31T00:33:06.584Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
@@ -55,7 +55,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-30T17:04:33.198Z",
-   "at": "2026-12-30T22:52:29.316Z",
+   "at": "2026-12-31T00:33:06.587Z",
    "result": {
     "photos": 140,
     "searched": 47
@@ -67,7 +67,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-30T17:33:18.558Z",
-   "at": "2026-12-30T22:52:29.319Z",
+   "at": "2026-12-31T00:33:06.589Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 15,
@@ -81,7 +81,7 @@
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-30T22:52:29.323Z",
+   "at": "2026-12-31T00:33:06.591Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: ",
    "request": null,
    "error": null
@@ -90,40 +90,31 @@
    "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T00:14:14.600Z",
-   "started": "2026-12-30T23:12:37.144Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--derawan-islands/draft-preview.mp4",
-    "realPct": 60,
-    "aiPct": 17,
-    "warnings": 13,
-    "summary": "110 shots · 13.0 min · real 60% · AI 17% · graphics 1% · stock 22% · 23 video clips · 10 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 3696
+   "at": "2026-12-31T00:33:06.594Z"
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T00:14:14.601Z"
+   "at": "2026-12-31T00:33:06.596Z"
   },
   "delivery": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-30T22:52:29.332Z"
+   "at": "2026-12-31T00:33:06.598Z"
   },
   "mix": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-30T22:52:29.335Z"
+   "at": "2026-12-31T00:33:06.600Z"
   },
   "finish": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-30T22:52:29.338Z"
+   "at": "2026-12-31T00:33:06.603Z"
   }
  },
  "log": [
@@ -308,5 +299,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: "
   }
  ],
- "updated": "2026-12-31T00:14:14.601Z"
+ "updated": "2026-12-31T00:33:06.603Z"
 }
