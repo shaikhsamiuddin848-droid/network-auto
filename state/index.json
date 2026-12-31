@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:19:23.821Z",
+ "updated": "2026-12-31T09:21:41.709Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3662,7 +3662,7 @@
    "error": null,
    "title": "El río de los cinco colores que brota de la piedra",
    "updated": "2026-12-31T07:19:06.337Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/draft-preview.mp4",
    "final": null
   },
   {
@@ -4072,8 +4072,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4084,13 +4084,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T22:38:18.977Z",
-   "stage": "factcheck",
+   "since": "2026-12-31T09:21:05.889Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-30T22:38:18.977Z",
+   "title": "Baduy: Desa yang Menolak Masa Depan",
+   "updated": "2026-12-31T09:21:05.889Z",
    "preview": null,
    "final": null
   },
