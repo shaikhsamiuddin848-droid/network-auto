@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:06:02.826Z",
+ "updated": "2026-12-31T01:08:12.051Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3876,7 +3876,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3886,13 +3886,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T00:57:10.668Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": "2026-12-31T00:54:55.394Z",
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "Danau Kakaban: Terperangkap Bersama Ribuan Ubur-Ubur",
-   "updated": "2026-12-31T00:57:10.668Z",
+   "updated": "2026-12-31T01:07:38.313Z",
    "preview": null,
    "final": null
   },
@@ -3959,7 +3959,7 @@
    "error": null,
    "title": "Rahasia Gelap di Balik Indahnya Kepulauan Derawan",
    "updated": "2026-12-31T00:33:06.603Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--derawan-islands/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -4109,7 +4109,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4117,13 +4117,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T01:01:58.935Z",
+   "since": "2026-12-31T01:03:20.502Z",
    "stage": "renders",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "error": null,
    "title": "El salto que nadie midió bien",
-   "updated": "2026-12-31T01:01:58.935Z",
+   "updated": "2026-12-31T01:03:20.502Z",
    "preview": null,
    "final": null
   }
