@@ -87,16 +87,25 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T15:26:31.659Z"
+   "at": "2026-12-31T16:49:46.376Z",
+   "started": "2026-12-31T15:50:10.598Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--the-sarisarinama-sinkholes/draft-preview.mp4",
+    "realPct": 46,
+    "aiPct": 19,
+    "warnings": 37,
+    "summary": "152 shots · 13.9 min · real 46% · AI 19% · graphics 0% · stock 35% · 46 video clips · 18 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 3574
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
    "request": null,
-   "at": "2026-12-31T15:26:31.663Z"
+   "at": "2026-12-31T16:49:46.377Z"
   },
   "delivery": {
    "status": "todo",
@@ -194,5 +203,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 150 shots · 13.9 min · real 60% · AI 2% · graphics 0% · stock 38% · 47 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-31T15:26:31.673Z"
+ "updated": "2026-12-31T16:49:46.377Z"
 }
