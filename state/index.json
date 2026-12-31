@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:28:08.843Z",
+ "updated": "2026-12-31T14:31:59.427Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3747,20 +3747,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T13:49:13.685Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
-   "updated": "2026-12-31T13:49:13.685Z",
+   "updated": "2026-12-31T14:08:58.133Z",
    "preview": null,
    "final": null
   },
@@ -3793,8 +3793,8 @@
    "who": "claude",
    "error": null,
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
-   "updated": "2026-12-31T14:27:38.348Z",
-   "preview": null,
+   "updated": "2026-12-31T13:48:59.370Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
    "final": null
   },
   {
