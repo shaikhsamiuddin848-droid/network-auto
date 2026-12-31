@@ -25,47 +25,51 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "done",
-   "at": "2026-12-30T01:14:39.495Z",
+   "status": "todo",
+   "at": "2026-12-31T06:31:50.648Z",
    "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 2291 words",
-   "request": null,
+   "request": "Write a completely new script. The current one repeats whole sentences and reads instructions aloud. Every scene tells something new and concrete, in everyday spoken language like a storyteller talking to a friend; short sentences; max three numbers per scene; answer clearly why it is so. Never mention maps being drawn, sources or scenes.",
    "error": null
   },
   "approve_script": {
-   "status": "done",
-   "at": "2026-12-30T21:21:32.311Z",
-   "note": "approved online: automatic approval",
-   "error": null
+   "status": "todo",
+   "at": "2026-12-31T06:31:50.651Z",
+   "note": null,
+   "error": null,
+   "request": null
   },
   "voice": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-30T21:23:13.371Z",
-   "at": "2026-12-30T21:28:21.491Z",
-   "note": "run on the PC (repo secret AI33_API_KEY missing)",
+   "at": "2026-12-31T06:31:50.653Z",
+   "note": null,
    "result": {
     "credits": 0,
     "minutes": 16
    },
-   "seconds": 308
+   "seconds": 308,
+   "request": null
   },
   "photos": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-30T21:29:20.784Z",
-   "at": "2026-12-30T22:04:03.790Z",
+   "at": "2026-12-31T06:31:50.655Z",
    "result": {
     "photos": 140,
     "searched": 50
    },
-   "seconds": 2081
+   "seconds": 2081,
+   "request": null,
+   "note": null
   },
   "renders": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-30T22:08:21.950Z",
-   "at": "2026-12-30T22:54:53.104Z",
-   "note": "run on the PC (no Kaggle login in the cloud)",
+   "at": "2026-12-31T06:31:50.657Z",
+   "note": null,
    "result": {
     "ai": 19,
     "real": 152,
@@ -73,41 +77,50 @@
     "skipped": null,
     "clips": 12
    },
-   "seconds": 2791
+   "seconds": 2791,
+   "request": null
   },
   "plan": {
-   "status": "done",
-   "at": "2026-12-30T23:50:49.698Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 115 shots · 16.0 min · real 55% · AI 1% · graphics 24% · stock 20% · 23 video clips (real ≥ 33% required)",
+   "status": "todo",
+   "at": "2026-12-31T06:31:50.658Z",
+   "note": null,
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2026-12-31T00:11:13.600Z",
-   "at": "2026-12-31T01:02:42.114Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
-    "realPct": 66,
-    "aiPct": 7,
-    "warnings": 25,
-    "summary": "140 shots · 16.0 min · real 66% · AI 7% · graphics 11% · stock 16% · 22 video clips · 17 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 3087
+   "request": null,
+   "note": null,
+   "at": "2026-12-31T06:31:50.660Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-31T01:02:42.115Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-31T06:31:50.662Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-31T06:31:50.665Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-31T06:31:50.667Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-31T06:31:50.669Z"
   }
  },
  "log": [
@@ -187,5 +200,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 115 shots · 16.0 min · real 55% · AI 1% · graphics 24% · stock 20% · 23 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-31T01:02:42.115Z"
+ "updated": "2026-12-31T06:31:50.669Z"
 }
