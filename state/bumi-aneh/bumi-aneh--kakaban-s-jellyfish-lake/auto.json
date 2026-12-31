@@ -26,14 +26,14 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T11:27:00.857Z",
+   "at": "2026-12-31T13:27:57.480Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1613 words",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-31T11:27:00.860Z",
+   "at": "2026-12-31T13:27:57.487Z",
    "note": "approved by Claude after corrections",
    "error": null,
    "request": null
@@ -41,7 +41,7 @@
   "voice": {
    "status": "done",
    "error": null,
-   "at": "2026-12-31T11:27:00.861Z",
+   "at": "2026-12-31T13:27:57.491Z",
    "started": "2026-12-31T00:58:12.876Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
@@ -54,7 +54,7 @@
   "photos": {
    "status": "done",
    "error": null,
-   "at": "2026-12-31T11:27:00.863Z",
+   "at": "2026-12-31T13:27:57.495Z",
    "started": "2026-12-31T01:08:44.978Z",
    "result": {
     "photos": 140,
@@ -66,7 +66,7 @@
   "renders": {
    "status": "done",
    "error": null,
-   "at": "2026-12-31T11:27:00.865Z",
+   "at": "2026-12-31T13:27:57.499Z",
    "started": "2026-12-31T02:33:16.446Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
@@ -82,47 +82,38 @@
   "plan": {
    "status": "done",
    "error": null,
-   "at": "2026-12-31T11:27:00.867Z",
+   "at": "2026-12-31T13:27:57.504Z",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 101 shots · 11.4 min · real 56% · AI 10% · graphics 11% · stock 23% · 22 video clips (real ≥ 33% required)",
    "request": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "at": "2026-12-31T13:06:19.337Z",
-   "request": null,
-   "started": "2026-12-31T12:17:41.947Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--kakaban-s-jellyfish-lake/draft-preview.mp4",
-    "realPct": 78,
-    "aiPct": 14,
-    "warnings": 8,
-    "summary": "104 shots · 11.4 min · real 78% · AI 14% · graphics 3% · stock 5% · 5 video clips · 11 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 2916
+   "at": "2026-12-31T13:27:57.508Z",
+   "request": null
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "todo",
    "error": null,
-   "at": "2026-12-31T13:06:19.338Z",
+   "at": "2026-12-31T13:27:57.511Z",
    "request": null
   },
   "delivery": {
    "status": "todo",
    "error": null,
-   "at": "2026-12-31T11:27:00.871Z",
+   "at": "2026-12-31T13:27:57.515Z",
    "request": null
   },
   "mix": {
    "status": "todo",
    "error": null,
-   "at": "2026-12-31T11:27:00.872Z",
+   "at": "2026-12-31T13:27:57.519Z",
    "request": null
   },
   "finish": {
    "status": "todo",
    "error": null,
-   "at": "2026-12-31T11:27:00.873Z",
+   "at": "2026-12-31T13:27:57.522Z",
    "request": null
   }
  },
@@ -278,5 +269,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 101 shots · 11.4 min · real 56% · AI 10% · graphics 11% · stock 23% · 22 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-31T13:06:19.338Z"
+ "updated": "2026-12-31T13:27:57.522Z"
 }
