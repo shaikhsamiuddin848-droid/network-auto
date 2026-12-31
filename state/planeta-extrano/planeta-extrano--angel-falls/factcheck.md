@@ -1,4 +1,9 @@
-# Script + fact check: planeta-extrano--angel-falls (Claude, 2026-12-31)
+🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude
+
+## ⚠ 1 points are NOT confirmed by the sources: check them before you approve
+- Scene 9: Laime died in 1994. — Sources do not mention Laime's death year; S1, S2, S3, and S9 describe his explorations but not his death.
+
+# Script + fact check: planeta-extrano--angel-falls (free AI, 2026-12-31)
 
 - S1/S2: 979 m total height, 807 m free fall (Robertson 1949); coordinates 5.9675, -62.535556 (GeoHack S8); UNESCO 1994 (S2)
 - S1/S3: Jimmie Angel born Aug 1 1899 Missouri; first flight Nov 16 1933; crash landing Oct 9 1937; 11-day trek; plane recovered 1970; ashes scattered July 2 1960; died Dec 8 1956 Panama
@@ -14,4 +19,4 @@
 - Omitted: Walter Raleigh/El Dorado claims (S1 says "far-fetched"); Fernando de Berrío claims (disputed); specific book ISBNs; JAHP details; Pokemon/Mew reference; specific tourist operators; chain ladder details for Tugela; VIAF data (S6) not relevant to narrative
 - Changed: Rounded "3,212 ft" to "tres mil doscientos doce pies" spoken; used "novecientos setenta y nueve metros" not "979"; avoided "807 m (2,648 ft)" dual units; used "mil novecientos" for years per spoken Spanish convention
 
-Result: 1885 words (~13 min), 16 scenes, 5 chapters, 19 AI stills. Title: "El salto que nadie midió bien"
+Result: 1897 words (~13 min), 16 scenes, 5 chapters, 19 AI stills. Title: "El salto que nadie midió bien"
