@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:15:24.788Z",
+ "updated": "2026-12-31T00:15:29.784Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4106,7 +4106,7 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
+    "approve_script": "done",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4117,13 +4117,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T00:14:23.003Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "voice",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "El salto que nadie midió bien",
-   "updated": "2026-12-31T00:14:23.003Z",
+   "updated": "2026-12-31T00:15:23.331Z",
    "preview": null,
    "final": null
   }

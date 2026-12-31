@@ -26,14 +26,14 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T00:12:56.369Z",
+   "at": "2026-12-31T00:15:23.328Z",
    "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 1897 words · ⚠ 1 unconfirmed points, see the fact check",
    "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-31T00:14:23.003Z",
+   "status": "done",
+   "at": "2026-12-31T00:15:23.331Z",
    "error": null,
    "note": "approved by Claude after corrections"
   },
@@ -125,7 +125,12 @@
    "at": "2026-12-31T00:12:56.369Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 1897 words · ⚠ 1 unconfirmed points, see the fact check"
+  },
+  {
+   "at": "2026-12-31T00:15:23.331Z",
+   "stage": "approve_script",
+   "note": "approved by Claude after corrections"
   }
  ],
- "updated": "2026-12-31T00:14:23.003Z"
+ "updated": "2026-12-31T00:15:23.331Z"
 }

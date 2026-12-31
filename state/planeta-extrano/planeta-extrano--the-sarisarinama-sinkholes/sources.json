@@ -19,50 +19,44 @@
   "id": "S3",
   "kind": "wikipedia",
   "lang": "en",
+  "title": "Sinkhole",
+  "url": "https://en.wikipedia.org/wiki/Sinkhole",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
   "title": "Sima Humboldt",
   "url": "https://en.wikipedia.org/wiki/Sima_Humboldt",
   "file": "wiki-en-4.txt"
  },
  {
-  "id": "S4",
-  "kind": "wikipedia",
-  "title": "Sinkhole",
-  "url": "https://en.wikipedia.org/wiki/Sinkhole",
-  "file": "more-9.txt"
- },
- {
   "id": "S5",
-  "kind": "wikipedia",
-  "title": "Tepui",
-  "url": "https://en.wikipedia.org/wiki/Tepui",
-  "file": "more-10.txt"
+  "kind": "web",
+  "title": "GeoHack - Cerro Sarisariñama",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=Cerro_Sarisari%C3%B1ama&params=4_33_N_64_14_W_type:landmark",
+  "file": "web-5.md"
  },
  {
   "id": "S6",
   "kind": "web",
-  "title": "geohack.toolforge.org/geohack.php?pagename=Sima_Humboldt&params=4.6855_N_64.2185_W_",
-  "url": "https://geohack.toolforge.org/geohack.php?pagename=Sima_Humboldt&params=4.6855_N_64.2185_W_",
-  "file": "more-14.md"
+  "title": "Sinkholes",
+  "url": "https://www.usgs.gov/special-topic/water-science-school/science/sinkholes?qt-science_center_objects=0#qt-science_center_objects",
+  "file": "web-6.md"
  },
  {
   "id": "S7",
   "kind": "web",
-  "title": "geohack.toolforge.org/geohack.php?pagename=Sima_Humboldt&params=4.6855_N_64.2185_W_type:landmark",
-  "url": "https://geohack.toolforge.org/geohack.php?pagename=Sima_Humboldt&params=4.6855_N_64.2185_W_type:landmark",
-  "file": "more-15.md"
+  "title": "report.pdf",
+  "url": "https://pubs.usgs.gov/circ/1987/0968/report.pdf",
+  "file": "web-7.md"
  },
  {
   "id": "S8",
   "kind": "web",
-  "title": "geohack.toolforge.org/geohack.php?pagename=Sima_Martel&params=4.6776_N_64.2221_W_",
-  "url": "https://geohack.toolforge.org/geohack.php?pagename=Sima_Martel&params=4.6776_N_64.2221_W_",
-  "file": "more-16.md"
- },
- {
-  "id": "S9",
-  "kind": "web",
-  "title": "geohack.toolforge.org/geohack.php?pagename=Sima_Martel&params=4.6776_N_64.2221_W_type:landmark",
-  "url": "https://geohack.toolforge.org/geohack.php?pagename=Sima_Martel&params=4.6776_N_64.2221_W_type:landmark",
-  "file": "more-17.md"
+  "title": "Microsoft Word - Cover_B&W",
+  "url": "https://pubs.usgs.gov/sir/2008/5023/pdf/SIR2008-5023.pdf",
+  "file": "web-8.md"
  }
 ]
