@@ -1504,5 +1504,15 @@
   "url": "",
   "at": "2026-12-31T15:29:01.159Z",
   "from": "network-hq"
+ },
+ {
+  "id": "d0698ded-7d5d-4ac0-9073-6b454a5954ee",
+  "type": "approve",
+  "slug": "planeta-extrano--angel-falls",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2026-12-31T16:24:43.462Z",
+  "from": "network-hq"
  }
 ]
