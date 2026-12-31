@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:56:49.748Z",
+ "updated": "2026-12-31T10:59:55.794Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3975,7 +3975,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "running",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3985,13 +3985,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T10:44:38.032Z",
-   "stage": "voice",
-   "stageStatus": "running",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
    "error": null,
    "title": "Tana Toraja: Saat yang Mati Masih Tinggal di Rumah",
-   "updated": "2026-12-31T10:44:38.032Z",
+   "updated": "2026-12-31T10:58:29.642Z",
    "preview": null,
    "final": null
   },
