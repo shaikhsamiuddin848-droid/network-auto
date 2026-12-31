@@ -1,0 +1,63 @@
+{
+ "slug": "planeta-extrano--valle-de-la-luna-atacama",
+ "channel": "planeta-extrano",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T21:16:12.650Z",
+   "at": "2026-12-31T21:18:37.053Z",
+   "result": {
+    "sources": 9,
+    "facts": false
+   },
+   "seconds": 143
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T21:18:37.053Z",
+   "at": "2026-12-31T21:18:38.210Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-31T21:18:38.211Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-31T21:18:38.211Z"
+}

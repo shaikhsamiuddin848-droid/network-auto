@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:09:31.639Z",
+ "updated": "2026-12-31T21:18:44.975Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4289,6 +4289,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-31T21:01:40.078Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "planeta-extrano--valle-de-la-luna-atacama",
+   "channel": "planeta-extrano",
+   "topic": "Valle de la Luna, Atacama",
+   "status": "active",
+   "added": "2026-12-31",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-31T21:18:38.211Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-31T21:18:38.211Z",
    "preview": null,
    "final": null
   }
