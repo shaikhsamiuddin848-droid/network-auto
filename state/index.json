@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:55:58.522Z",
+ "updated": "2026-12-31T16:02:32.343Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3912,20 +3912,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T15:12:03.526Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "India Inside Bangladesh Inside India Inside Bangladesh",
-   "updated": "2026-12-31T15:12:03.526Z",
+   "updated": "2026-12-31T15:36:43.933Z",
    "preview": null,
    "final": null
   },
