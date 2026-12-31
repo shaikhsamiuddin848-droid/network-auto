@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:15:09.899Z",
+ "updated": "2026-12-31T23:51:30.414Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4172,8 +4172,8 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
-    "voice": "todo",
+    "approve_script": "done",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4183,13 +4183,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T23:15:07.042Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
-   "error": null,
+   "since": "2026-12-31T23:51:25.016Z",
+   "stage": "voice",
+   "stageStatus": "failed",
+   "who": "auto",
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "The Store That Sold Everything, Even Houses",
-   "updated": "2026-12-31T23:15:07.042Z",
+   "updated": "2026-12-31T23:51:25.016Z",
    "preview": null,
    "final": null
   },
