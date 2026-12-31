@@ -2,60 +2,43 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Bir Tawil",
+  "title": "Bir Tawil, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Bir_Tawil",
   "file": "wiki-en-1.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Attempts to claim Bir Tawil as a sovereign state",
+  "title": "Attempts to claim Bir Tawil as a sovereign state, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Attempts_to_claim_Bir_Tawil_as_a_sovereign_state",
   "file": "wiki-en-2.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Terra nullius",
+  "title": "Terra nullius, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Terra_nullius",
   "file": "wiki-en-3.txt"
  },
  {
   "id": "S4",
   "kind": "web",
-  "title": "Welcome to the land that no country wants",
+  "title": "Welcome to the land that no country wants, The Guardian, 2016",
   "url": "https://www.theguardian.com/world/2016/mar/03/welcome-to-the-land-that-no-country-wants-bir-tawil",
   "file": "web-4.md"
  },
  {
   "id": "S5",
   "kind": "web",
-  "title": "Ministry of Communications and Information Technology",
-  "url": "http://www.mcit.gov.eg/images/maps/Intl_Boundaries_map1.jpg",
-  "file": "web-5.md"
- },
- {
-  "id": "S6",
-  "kind": "web",
-  "title": "Bir Tawil Triangle",
+  "title": "Bir Tawil Triangle, Google Sightseeing, 2009",
   "url": "http://googlesightseeing.com/2009/11/bir-tawil-triangle/",
   "file": "web-6.md"
  },
  {
-  "id": "S7",
+  "id": "S6",
   "kind": "web",
-  "title": "Bir Tawil: Suyash Dixit declares ownership of land in north Africa",
+  "title": "Suyash Dixit declares ownership of land in north Africa, Business Insider, 2017",
   "url": "https://www.businessinsider.com/bir-tawil-suyash-dixit-declares-ownership-of-land-in-north-africa-2017-11",
   "file": "web-7.md"
- },
- {
-  "id": "S8",
-  "kind": "web",
-  "title": "GeoHack - Bir Tawil",
-  "url": "https://geohack.toolforge.org/geohack.php?pagename=Bir_Tawil&params=21_52_9_N_33_44_52_E_type:landmark",
-  "file": "web-8.md"
  }
 ]

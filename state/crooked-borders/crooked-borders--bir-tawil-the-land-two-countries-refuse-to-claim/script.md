@@ -2,106 +2,97 @@
 
 Channel: Crooked Borders (crooked-borders) · engine E1 Doc-VO · 12–16 min (1656–2448 words) · English
 Rules: channels/crooked-borders/rules.md
-Title: The Land Two Nations Refuse to Claim
-Alt titles: "The territory Egypt and Sudan both reject" · "Why no nation wants this patch of desert" · "The border glitch that created a no man's land"
-Format: written + checked by a free AI (not Claude) from the raw sources (Network Auto), see factcheck.md
+Title: Bir Tawil: The Land Two Countries Refuse to Own
+Alt titles: "Egypt Says It's Sudan's. Sudan Says It's Egypt's." · "Why Nobody Wants This Piece of Desert" · "The Desert That Belongs to No Country"
+Format: rewritten by Claude from the saved sources, see factcheck.md
 
-## Scene 1: The flag in the sand
-**VISUAL:** real: Bir Tawil desert landscape · flag planting in desert · empty desert horizon | AI: open-desert
+## Scene 1: A birthday present
+**VISUAL:** real: Bir Tawil · Bir Tawil desert · Nubian Desert | AI: flag-on-empty-plain
 
-**VO:** In June twenty fourteen, a thirty-nine-year-old farmer from Virginia named Jeremiah Heaton drove fourteen hours through Egyptian military checkpoints and remote canyons to plant a homemade flag in a place no government on Earth claims. His six-year-old daughter Emily had asked if she could ever be a real princess, and Heaton decided the answer lay in an eight-hundred-square-mile quadrilateral of desert named Bir Tawil, nestled between Egypt and Sudan. Both neighboring countries refuse to take it. The reason is a profound paradox: each nation claims that the other's preferred border line gives them a much larger and more valuable prize at the coast, so neither capital will touch the inland desert. The question is not why a father planted a flag in the dust. The question is why two sovereign states act as though a massive patch of land does not exist.
+**VO:** A little girl in Virginia once asked her father if she could ever be a real princess. For her birthday, he went looking for a kingdom. In June of twenty fourteen, Jeremiah Heaton, a farmer, spent fourteen hours crossing remote canyons in southern Egypt. Then he planted a homemade flag in the gravel, and declared his daughter Emily a princess. No army stopped him. No government sent him a bill, or a warning, or a lawyer. Because the ground under that flag belonged to nobody. On this side, Egypt says the land is Sudan's. On that side, Sudan says it is Egypt's. Countries go to war over smaller places than this one. So why are these two so determined not to own it?
 
-## Scene 2: What the land actually is
-**VISUAL:** real: Bir Tawil satellite view · Jabal Tawil mountain · Wadi Tawil dry riverbed | AI: mountain-peak
+## Scene 2: Eight hundred square miles of no
+**VISUAL:** real: Bir Tawil satellite · Eastern Desert Egypt mountains · Nubian Desert Sudan | AI: black-hills-gravel
 
-**VO:** Maybe the answer is just that this place is a furnace. Imagine a vast, empty stretch of gravel and jagged rock that goes on forever. There are no trees to hide under, and there is no water to drink. The sun beats down so hard that for most of the year, the heat climbs well over a hundred degrees. During the hottest months, it feels like the air itself is burning. Because the nearest sea is over a hundred miles away, the nights don't bring much relief, either. The temperature drops drastically when the sun goes down, leaving you shivering in the dark. It is a landscape of dry riverbeds and silent, rocky peaks where life struggles to hold on. It is a place that simply wants to be left alone.
+**VO:** The place is called Bir Tawil. It covers about eight hundred square miles, a little over two thousand square kilometers. People call it a triangle, but it has four sides. There is a mountain in the north and a higher one in the east. In the south there is a long dry valley. For roughly nine months of the year, the heat can pass a hundred and four degrees Fahrenheit, forty Celsius. In midsummer it goes higher still. And here is the odd part. The name means tall water well. Yet there is no surface water in Bir Tawil at all. No river. No spring. No town, no coast. If you wanted to design a place that nobody would fight over, you would design this. But that is not why nobody claims it.
 
-## Scene 3: The missing water well
-**VISUAL:** real: 1899 Anglo-Egyptian agreement map · 22nd parallel border marker · historical map Egypt Sudan | AI: straight-line
+# TWO DOCUMENTS
 
-**VO:** The name Bir Tawil translates from Arabic as tall water well, yet today no surface water exists anywhere in the territory. Rain falls so rarely that any moisture evaporates before it can pool, leaving only dry wadis and parched earth. Travelers who cross the region must carry all their own water in jerry cans strapped to the back of their vehicles. On rare occasions when flash floods sweep down from the rocky hills, water gathers briefly in low spots before vanishing entirely beneath the sand. For nomadic herders passing through, the absence of reliable wells means they can never stay long. They move constantly across the gravel plains, following ancient grazing routes while depending entirely on supplies brought in from outside the territory.
+## Scene 3: The straight border
+**VISUAL:** real: Anglo-Egyptian Sudan 1899 · Lord Cromer · Battle of Omdurman | AI: pen-and-ruler-desk
 
-# THE TWO LINES
+**VO:** To see the real reason, go back to January of eighteen ninety-nine. Britain and Egypt have just won a long war in Sudan. Tens of thousands of Sudanese are dead. Now London and Cairo sign an agreement about how Sudan will be run. On paper, the two of them will share it. In practice, Britain is in charge. The agreement needs to say where Sudan begins, and it gives the simplest answer possible. Everything south of the twenty-second parallel. That is a line of latitude. It runs dead straight across the desert, all the way to the Red Sea. It does not care about mountains, or wells, or who grazes animals where. Remember this document. It is the one Egypt still holds up today.
 
-## Scene 4: The 1899 line
-**VISUAL:** real: 1902 administrative boundary map · British colonial administration Sudan · tribal territories map | AI: jagged-line
+## Scene 4: The border that bends
+**VISUAL:** real: Ababda · Beja people Sudan · Halaib | AI: herders-and-camels
 
-**VO:** The reason those nomads move so freely is that the land itself is a victim of bad paperwork. The confusion started with maps drawn by colonial officials. A straight, simple border was drawn first. A few years later, another map created a jagged, irregular line to better match where local tribes actually lived. These lines did not match up. They created a messy overlap. The Halaib Triangle ended up on the wrong side depending on which map you used. Because that coastal region is valuable, both nations fight to claim it. This leaves the smaller, inland patch of desert—Bir Tawil—stuck in the middle. Neither country wants it. Claiming that empty land would mean giving up their legal right to the prize on the coast.
+**VO:** Three years later, the British look again. People actually live and travel across that straight border, and it does not suit them. Around a mountain just south of it, a nomadic tribe called the Ababda grazes its animals. The Ababda have their ties in Egypt, near Aswan. So a second document says Egypt should look after that patch. Farther east, north of the border, there is a much larger piece of land by the sea, called Halaib. The people there have closer ties to Sudan. So Halaib goes to the governor of Sudan. It is a sensible fix. Two neighbors swap the chores on two pieces of land. And because Britain runs both sides, nobody minds that there are now two borders. Remember this document too. It is the one Sudan holds up.
 
-## Scene 5: The 1902 line
-**VISUAL:** real: Halaib Triangle coastline · Halaib town Red Sea · Red Sea landscape | AI: coastal-view
+## Scene 5: One empire leaves
+**VISUAL:** real: Sudan independence 1956 · Khartoum 1950s · Ismail al-Azhari
 
-**VO:** The trouble began with a well-meaning attempt to be fair. Officials wanted a border that actually matched how local tribes lived and moved across the sand. They saw that the Ababda people grazed their herds in the inland desert, so they shifted that land toward Egypt. Meanwhile, the coastal area was tied to the culture of Sudan, so they assigned that to Khartoum. It was a noble idea, trying to draw a line that respected human lives instead of just geometry. But the result was a disaster. By following the winding, natural paths of the tribes rather than a clean, straight line, they created a messy overlap. The two different maps simply refused to fit together. This effort to respect the people on the ground accidentally left a patch of desert with no owner at all.
+**VO:** For half a century, nothing happens. Two world wars pass. The papers gather dust. Then, in nineteen fifty-six, Sudan becomes independent, and suddenly the question is real. Where does the new country end? On that side, Khartoum has its answer ready. The border is the one from the second document, the one that bends. That makes Halaib Sudanese. On this side, Cairo disagrees. The second document, Egypt says, was only about who does the paperwork. It never moved the border itself. The border is the straight one, from the first agreement. That makes Halaib Egyptian. Both governments have a real document, with a real date on it. Both are arguing about the land by the sea. And neither one says much about the other piece.
 
-## Scene 6: The coastal prize
-**VISUAL:** real: Ababda tribe nomads · Bishari tribe desert · Egyptian tribal grazing lands | AI: nomadic-camp
+## Scene 6: The trap
+**VISUAL:** real: Halaib Triangle map · Egypt Sudan border · Bir Tawil Halaib | AI: two-chairs-empty-table
 
-**VO:** Beyond those lines, the true value lies in the Halaib Triangle, which stands in stark contrast to the empty, desolate expanse of Bir Tawil. While the inland desert offers only gravel and heat, the triangle holds the only permanent settlement in the entire border zone: Halaib town. This coastal area is not merely a geographic point on a map; it is a prize defined by the promise of significant mineral wealth buried beneath its surface. For the nations involved, the town represents a tangible, populated center of activity, while the surrounding land offers potential economic resources that make it worth holding. Unlike the vast, uninhabited stretches of the west, this territory is a strategic asset, turning a simple border dispute into a question of long-term economic and social control.
+**VO:** Now look at what each document does to Bir Tawil. If the border is straight, as Egypt says, Halaib is Egyptian, and Bir Tawil is Sudanese. If the border bends, as Sudan says, Halaib is Sudanese, and Bir Tawil is Egyptian. You cannot have both. No version of this border gives one country the coast and the desert. So imagine you are an official in Cairo, and you announce that Bir Tawil is yours. You have just accepted the second document. And the second document hands Halaib to Sudan. Now imagine you are in Khartoum, and you make the same announcement. You have just accepted the straight border, and lost Halaib to Egypt. Whoever picks up the small prize drops the big one. So on Egyptian maps, Bir Tawil is in Sudan. On Sudanese maps, it is in Egypt.
 
-## Scene 7: Nobody's land
-**VISUAL:** real: Terra nullius legal document · International Court of Justice Western Sahara · legal archives | AI: legal-scrolls
+# THE BIG PRIZE
 
-**VO:** In international law, the Latin term terra nullius means nobody's land, referring to territory not under any recognized sovereign that could theoretically be acquired through occupation. The International Court of Justice ruled in nineteen seventy-five that territories inhabited by socially and politically organized peoples cannot be regarded as terra nullius. Yet Bir Tawil still appears on modern lists of possible unclaimed land alongside Antarctica and a few river pockets in Europe. Because both Egypt and Sudan reject the specific line that would assign Bir Tawil to them, the territory sits in a strange legal vacuum. It is used by nomads and miners, but claimed by no recognized state.
+## Scene 7: What Halaib has
+**VISUAL:** real: Halaib · Shalateen · Red Sea coast Egypt mountains | AI: red-sea-coast-hills
 
-# THE COASTAL PRIZE
+**VO:** What makes Halaib worth it? Start with the sea. It has a long stretch of Red Sea coast, and a town with people in it. It is also far larger than Bir Tawil. Then, in the early nineteen nineties, a Canadian oil company said it wanted to explore there. Now there might be money under the ground as well. Egypt sent in soldiers. Sudan protested fiercely, but Halaib has been under Egyptian control ever since. Sudan has not let go of its claim. In twenty ten, it even tried to organize voting there for its own election. So this is not an old quarrel that both sides forgot. It is alive. And as long as it is alive, a harmless patch of gravel to the west stays dangerous to touch.
 
-## Scene 8: The first king arrives
-**VISUAL:** real: Jeremiah Heaton Kingdom of North Sudan flag · Emily Heaton princess · Virginia farmer Egypt | AI: flag-sand
+## Scene 8: Nobody's land
+**VISUAL:** real: Western Sahara desert · International Court of Justice Peace Palace · Marie Byrd Land Antarctica
 
-**VO:** After obtaining paperwork from the Egyptian military, Jeremiah Heaton drove fourteen hours from Aswan to stand in the Bir Tawil gravel and plant his flag. He posted on social media that the territory was now the Kingdom of North Sudan, established as a sovereign monarchy with himself as head of state and his young daughter as an actual princess. He planned a crowdfunded nation and discussed a movie deal with Hollywood studios. His actions instantly triggered a massive wave of global media coverage. Yet what began as a father's fairy-tale gesture quickly collided with harsh realities. Commentators accused him of reenacting nineteenth-century colonialism, while local nomadic tribes made it clear they welcomed rare visitors but tolerated no foreign rulers.
+**VO:** Lawyers have an old Latin name for a place like this. Terra nullius. Nobody's land. It sounds innocent. It is not. For centuries, that idea helped powerful countries take land where people were already living, by saying there was nobody there who counted. In nineteen seventy-five, the International Court of Justice looked at the case of Western Sahara. It said that land where people live with their own social and political order is not nobody's land. True examples are rare today. A large part of Antarctica is unclaimed. So are a few small pockets along the Danube, where Croatia and Serbia disagree. And there is Bir Tawil, which people often call the last habitable place on Earth that no recognized country claims. Words like that travel fast on the internet. And they attract a certain kind of person.
 
-## Scene 9: More flags in the sand
-**VISUAL:** real: Suyash Dixit Bir Tawil · sunflower seeds desert · Kingdom of Dixit flag | AI: desert-seed
+# THE KINGS
 
-**VO:** Heaton’s stunt opened the floodgates. Soon, other travelers arrived to play king in the sand. One man planted sunflower seeds, hoping to grow a country. Another claimed the desert for a fantasy kingdom, while others set up fake charities or legal firms to fight pollution. They all treated the desert like a blank page for their own vanity. But the people who actually live there didn't find it funny. The local tribes, like the Ababda, move through this land with their herds. They don't care about internet declarations or flag-planting tourists. They see these outsiders as a nuisance. These tribes are armed and ready to defend their home. They make it clear that while they welcome rare visitors, they will not tolerate anyone trying to rule them.
+## Scene 9: The Kingdom of North Sudan
+**VISUAL:** real: Aswan desert road · Abingdon Virginia · Lake Nasser desert | AI: lone-car-desert-dust
 
-## Scene 10: The journalist who got there first
-**VISUAL:** real: Dmitry Zhikharev Middle Earth claim · Nadera Nassif Yellow Mountain · Dwain Coward Sudan | AI: distant-figure
+**VO:** Heaton found Bir Tawil online. To get there, he first needed papers from the Egyptian army, because the desert south of Aswan is restricted. Back home, he announced the Kingdom of North Sudan. He would be head of state. Emily would be a real princess. A local newspaper picked it up, and then hundreds of news outlets around the world did. He tried to raise two hundred and fifty thousand dollars from the public. There was talk of a Disney movie. He said he wanted to turn the desert into a center for farming and technology. Then came the other reaction. Critics did not see a loving father. They saw an American planting a flag in Africa and calling it empty. That had happened before, they pointed out, and it had not ended well for the people who lived there.
 
-**VO:** Years before the internet micronations appeared, a Guardian journalist and an Egyptian-British filmmaker named Omar decided to travel to Bir Tawil to shoot a documentary about arbitrary borders. Armed with sleeping bags, five energy bars, and almost no research, they flew to Khartoum only to discover their bank cards did not work in Sudan. To secure cash, they had to arrange an illicit currency trade on the city's outskirts. Carrying two thousand dollars in used banknotes, they accidentally drew the attention of undercover state security agents. While voters in the south were casting ballots for independence, the two filmmakers were locked in a military intelligence office being interrogated by armed officers who ultimately released them after deciding they were simply too incompetent to cause real trouble.
+## Scene 10: A crowded throne
+**VISUAL:** real: Abu Simbel desert · sunflower seeds · desert Egypt south road | AI: seeds-in-dry-sand
 
-## Scene 11: Who actually lives here
-**VISUAL:** real: Guardian journalist Bir Tawil 2011 · Khartoum street · Omar filmmaker Egypt | AI: city-street
+**VO:** He was not alone for long. In November of twenty seventeen, a young businessman from India, Suyash Dixit, rented a car near Abu Simbel and drove into the desert. He planted sunflower seeds and watered them. In early civilizations, he argued, you owned land by growing something on it. He called himself King Suyash the First, and made his father president. One day later, a Russian DJ announced that both kings were making it up. He had been there before Dixit, he said, and this was the Kingdom of Middle Earth. In twenty nineteen came the Kingdom of the Yellow Mountain, which had a prime minister, a polished website, and a king nobody would name. In twenty twenty-one, a barrister from London stepped forward. He wanted laws to protect the desert from mercury.
 
-**VO:** While internet visitors treat Bir Tawil as an empty joke, people do pass through the territory regularly. Members of the Ababda and Bishari tribes cross the region seasonally with their herds. Unregulated artisanal gold mining camps operate deep within the desert, where prospectors dig into the dry earth for precious metal. Tour groups occasionally arrive in rugged vehicles with military permission, reporting permanent mining settlements, armed guards, and mercenaries linked to regional conflicts. The local population has reacted very unfavorably to internet claims made by foreign visitors. They remain armed and ready to repel anyone attempting to occupy their traditional desert home.
+## Scene 11: The flag before the flag
+**VISUAL:** real: Khartoum street · Omdurman market · Atbara railway | AI: old-rucksack-flag-fabric
 
-# FLAGS IN THE SAND
+**VO:** Heaton believed that nobody had claimed the land in person before him. But three years earlier, a journalist living in Cairo and his friend Omar, a filmmaker, had set out with a flag of their own. They wanted to make a film about how silly borders can be. They landed in Khartoum with two sleeping bags, five energy bars, and bank cards that did not work in Sudan. They had a flag stitched in the market at Omdurman. Then a security agent noticed them, with two thousand dollars' worth of used banknotes in an old rucksack. They were held for almost an hour. The officer in charge went through their pictures, and sighed. Whatever these two were up to, he decided, they were too incompetent to be dangerous. That same week, people in the south of Sudan were voting to create a new country.
 
-## Scene 12: The world says nothing
-**VISUAL:** real: Ababda tribe armed · gold mining camps Sudan · unregulated mining Bir Tawil | AI: mining-tent
+# THE LOCALS
 
-**VO:** The United Nations refuses to intervene or recognize any of the micronation claims, noting that defining national borders falls outside its mandate. The embassies of Egypt and Sudan in Washington did not respond to media requests for comment on the territory. Both capitals maintain a careful diplomatic silence. Cairo insists its straight latitude line is correct, while Khartoum insists its administrative line reflects reality. Neither government wants to draw attention to Bir Tawil for fear of weakening its legal grip on the lucrative Halaib coastline. As a result, aspiring kings and eccentric travelers come and go, while the desert simply absorbs their flags.
+## Scene 12: Not empty
+**VISUAL:** real: artisanal gold mining Sudan · Ababda nomads · Bishari tribe | AI: mining-camp-at-dusk
 
-## Scene 13: The current state of play
-**VISUAL:** real: United Nations headquarters · Al Jazeera Egypt Sudan embassy · international law documents | AI: empty-chair
+**VO:** Here is what most of the kings left out. Bir Tawil has no government. It does have people. The Ababda still cross it, and so do the Bishari, another people of this desert. For them it was never a gap between two countries. It is ground they use, and pass through, with their animals. Then there is the gold. Across the region, miners dig without permits, and camps have spread into Bir Tawil. A tour company that went there in twenty nineteen, and again in twenty twenty-four, said some of those camps now look permanent. It also reported mercenaries and weapons dealers connected to the war in Sudan. Those are the company's own claims, and they are hard to check. But the picture is clear enough. The unclaimed desert is busier than it has been in a long time.
 
-**VO:** This diplomatic silence creates a complex geopolitical reality on the ground. Because neither Egypt nor Sudan asserts formal sovereignty, the territory lacks any state authority to manage the growing presence of mining operations. These camps represent a de facto occupation that neither capital can easily address. Any attempt by Cairo or Khartoum to regulate the activity or police the region risks undermining their respective legal arguments for the Halaib Triangle. Consequently, the mining camps persist in a jurisdictional vacuum, complicating the border dispute by establishing a physical, human presence in a place that both nations officially treat as empty. This creates a stubborn contradiction where the reality on the ground challenges the legal status of the border.
+## Scene 13: What the locals say
+**VISUAL:** real: Ababda people camel · Beja man · Nubian Desert camel caravan | AI: camel-saddle-by-fire
 
-## Scene 14: What we still do not know
-**VISUAL:** real: Young Pioneer Tours Bir Tawil · mercenaries Sudan civil war · Nubian desert expedition | AI: tire-tracks
+**VO:** So what do the people of this desert think of their many kings? They are not impressed. A visitor is one thing. Visitors are rare, and mostly welcome. A stranger on the internet who says he rules the place is something else. Some of the Ababda have made it known that they are well armed, and able to deal with anyone who comes to occupy the land. On this side, a person posts a photo of a flag and waits for the comments. On that side, somebody is moving animals across the same ground, and may never have heard of the kingdom he is supposed to be living in. Only one of those two needs to know where the next water is.
 
-**VO:** It is a strange game of pretend. Egypt and Sudan are so desperate to hold onto the valuable coast that they have essentially erased the desert from their maps. They treat Bir Tawil like it is not even there. It is a massive irony. They are fighting over a prize worth millions, yet they are willing to leave a vast stretch of land completely ownerless just to keep their legal arguments clean. It is like two people arguing over a gold watch while standing on a rug they refuse to acknowledge. The rug is real, the people walking on it are real, and the gold is just a dream. But for the sake of the argument, the desert must remain a ghost.
+## Scene 14: The silence
+**VISUAL:** real: United Nations headquarters New York · Embassy of Egypt Washington · Embassy of Sudan Washington
 
-## Scene 15: The last horizon
-**VISUAL:** real: Bir Tawil map quadrilateral · border discrepancy diagram · future of unclaimed land | AI: blank-map
+**VO:** Could anyone give Bir Tawil a flag that counts? Several of the claimants hoped the United Nations would. The UN's answer was short. Defining a country's borders is not its job. No government has recognized any of the kingdoms. When reporters asked the embassies of Egypt and Sudan in Washington, they got no reply. And that silence makes sense. Say too much about Bir Tawil, and you may weaken your case for Halaib. So nobody is officially responsible for the miners, or for what they leave in the ground, or for anyone who gets into trouble out there. Nobody can say when that will change, either. The day Egypt and Sudan settle the coast, one of them will find that it owns a desert. Until then, each of them politely insists that it belongs to the neighbor.
 
-**VO:** Between Egypt and Sudan lies a quadrilateral of desert where the only permanent residents are the ones who never asked for a crown or a flag. The dry well that gave the land its ancient name still waits for rain that rarely comes. Nomadic herders continue to cross the gravel plains, and prospectors dig quietly in the scorching heat. The sun rises over Jabal Tawil and sets behind the dark peaks of the east. No internet declaration and no homemade flag can change the stubborn reality of the desert.
+## Scene 15: The last line
+**VISUAL:** real: Nubian Desert sunset · Bir Tawil landscape · desert footprints | AI: torn-flag-at-sunset
+
+**VO:** Most of the world's borders are there because two sides wanted the same thing. This one is there because neither side can afford to want it. The kings came with flags, seeds, and websites. Their kingdoms live mostly online. The wind takes care of the rest. In the desert itself, a few herders will pass through this year, as they did before there was an Egypt or a Sudan to disagree. They have never claimed Bir Tawil. They just use it.
 
 ## Sources
-- Bir Tawil — Wikipedia, 2024: https://en.wikipedia.org/wiki/Bir_Tawil
-- Attempts to claim Bir Tawil as a sovereign state — Wikipedia, 2024: https://en.wikipedia.org/wiki/Attempts_to_claim_Bir_Tawil_as_a_sovereign_state
-- Terra nullius — Wikipedia, 2024: https://en.wikipedia.org/wiki/Terra_nullius
-- Welcome to the land that no country wants — The Guardian, 2016: https://www.theguardian.com/world/2016/mar/03/welcome-to-the-land-that-no-country-wants-bir-tawil
-- Bir Tawil Triangle — Google Sightseeing, 2009: https://www.googlesightseeing.com/2009/11/bir-tawil-triangle/
-- Bir Tawil: Suyash Dixit declares ownership — Business Insider, 2017: https://www.businessinsider.com/bir-tawil-suyash-dixit-declares-ownership-of-land-in-north-africa-2017-11
-- GeoHack - Bir Tawil — Wikimedia Toolforge, 2024: https://geohack.toolforge.org/geohack.php?pagename=Bir_Tawil&params=21_52_9_N_33_44_52_E_type:landmark
-
-## Research files
-- S1 Bir Tawil: https://en.wikipedia.org/wiki/Bir_Tawil
-- S2 Attempts to claim Bir Tawil as a sovereign state: https://en.wikipedia.org/wiki/Attempts_to_claim_Bir_Tawil_as_a_sovereign_state
-- S3 Terra nullius: https://en.wikipedia.org/wiki/Terra_nullius
-- S4 Welcome to the land that no country wants: https://www.theguardian.com/world/2016/mar/03/welcome-to-the-land-that-no-country-wants-bir-tawil
-- S5 Ministry of Communications and Information Technology: http://www.mcit.gov.eg/images/maps/Intl_Boundaries_map1.jpg
-- S6 Bir Tawil Triangle: http://googlesightseeing.com/2009/11/bir-tawil-triangle/
-- S7 Bir Tawil: Suyash Dixit declares ownership of land in north Africa: https://www.businessinsider.com/bir-tawil-suyash-dixit-declares-ownership-of-land-in-north-africa-2017-11
-- S8 GeoHack - Bir Tawil: https://geohack.toolforge.org/geohack.php?pagename=Bir_Tawil&params=21_52_9_N_33_44_52_E_type:landmark
+- Bir Tawil, Wikipedia: https://en.wikipedia.org/wiki/Bir_Tawil
+- Attempts to claim Bir Tawil as a sovereign state, Wikipedia: https://en.wikipedia.org/wiki/Attempts_to_claim_Bir_Tawil_as_a_sovereign_state
+- Terra nullius, Wikipedia: https://en.wikipedia.org/wiki/Terra_nullius
+- Welcome to the land that no country wants, The Guardian, 2016: https://www.theguardian.com/world/2016/mar/03/welcome-to-the-land-that-no-country-wants-bir-tawil
+- Bir Tawil Triangle, Google Sightseeing, 2009: http://googlesightseeing.com/2009/11/bir-tawil-triangle/
+- Suyash Dixit declares ownership of land in north Africa, Business Insider, 2017: https://www.businessinsider.com/bir-tawil-suyash-dixit-declares-ownership-of-land-in-north-africa-2017-11

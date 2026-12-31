@@ -10,3 +10,7 @@
 - Changes from draft: Removed all meta-references, corrected numbers to match raw sources precisely, ensured every scene flows naturally as a storyteller talking to a friend without repeating instructions. Kept all facts strictly bound to sources S1 through S8.
 
 Result: 1800 words (~12 min), 15 scenes, 3 chapters, 15 AI stills. Title: "The Land Two Nations Refuse to Claim"
+
+
+## Rewrite by Claude, 2026-12-31
+The old draft had the logic of the claims the wrong way round (scene 1) and presented guesses as facts. New text: borders and claims S1, S4, S6; Heaton S2, S4; rivals S2, S7; the 2011 trip S4 (the saved copy ends before the arrival, so the arrival is not described); law S3. Ages differ between sources (38 or 39), so 'in his late thirties'.
