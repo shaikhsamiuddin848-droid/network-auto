@@ -38,7 +38,10 @@
    "note": "approved by Claude after corrections"
   },
   "voice": {
-   "status": "todo"
+   "status": "failed",
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "started": "2026-12-31T00:35:29.464Z",
+   "at": "2026-12-31T00:35:30.901Z"
   },
   "photos": {
    "status": "todo"
@@ -107,5 +110,5 @@
    "note": "approved by Claude after corrections"
   }
  ],
- "updated": "2026-12-31T00:34:15.842Z"
+ "updated": "2026-12-31T00:35:30.901Z"
 }
