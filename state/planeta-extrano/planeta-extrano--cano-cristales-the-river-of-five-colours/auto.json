@@ -25,25 +25,25 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "done",
-   "at": "2026-12-30T23:28:49.413Z",
+   "status": "todo",
+   "at": "2026-12-31T06:51:42.340Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 2125 words",
-   "request": null,
+   "request": "Write a completely new script. The current one repeats whole sentences and reads instructions aloud. Every scene tells something new and concrete, in everyday spoken language like a storyteller talking to a friend; short sentences; max three numbers per scene; answer clearly why it is so. Never mention maps being drawn, sources or scenes.",
    "error": null
   },
   "approve_script": {
-   "status": "done",
-   "at": "2026-12-30T23:28:49.415Z",
-   "note": "approved online: automatic approval",
+   "status": "todo",
+   "at": "2026-12-31T06:51:42.342Z",
+   "note": null,
    "error": null,
    "request": null
   },
   "voice": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-30T14:04:38.151Z",
-   "at": "2026-12-30T23:28:49.417Z",
-   "note": "run on the PC (repo secret AI33_API_KEY missing)",
+   "at": "2026-12-31T06:51:42.344Z",
+   "note": null,
    "result": {
     "credits": 0,
     "minutes": 13.5
@@ -52,23 +52,24 @@
    "request": null
   },
   "photos": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-30T14:08:43.768Z",
-   "at": "2026-12-30T23:28:49.418Z",
+   "at": "2026-12-31T06:51:42.345Z",
    "result": {
     "photos": 140,
     "searched": 16
    },
    "seconds": 1325,
-   "request": null
+   "request": null,
+   "note": null
   },
   "renders": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-30T14:33:42.239Z",
-   "at": "2026-12-30T23:28:49.420Z",
-   "note": "run on the PC (no Kaggle login in the cloud)",
+   "at": "2026-12-31T06:51:42.346Z",
+   "note": null,
    "result": {
     "ai": 25,
     "real": 152,
@@ -80,50 +81,46 @@
    "request": null
   },
   "plan": {
-   "status": "done",
-   "at": "2026-12-30T23:28:49.421Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: ",
+   "status": "todo",
+   "at": "2026-12-31T06:51:42.348Z",
+   "note": null,
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-31T00:46:33.905Z",
-   "started": "2026-12-30T23:53:27.198Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/draft-preview.mp4",
-    "realPct": 79,
-    "aiPct": 7,
-    "warnings": 20,
-    "summary": "97 shots · 13.5 min · real 79% · AI 7% · graphics 3% · stock 11% · 8 video clips · 11 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 3185
+   "at": "2026-12-31T06:51:42.350Z",
+   "note": null
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-31T00:46:33.906Z"
+   "at": "2026-12-31T06:51:42.351Z",
+   "note": null
   },
   "delivery": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-30T23:28:49.426Z"
+   "at": "2026-12-31T06:51:42.352Z",
+   "note": null
   },
   "mix": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-30T23:28:49.428Z"
+   "at": "2026-12-31T06:51:42.354Z",
+   "note": null
   },
   "finish": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-30T23:28:49.429Z"
+   "at": "2026-12-31T06:51:42.355Z",
+   "note": null
   }
  },
  "log": [
@@ -218,5 +215,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: "
   }
  ],
- "updated": "2026-12-31T00:46:33.906Z"
+ "updated": "2026-12-31T06:51:42.355Z"
 }

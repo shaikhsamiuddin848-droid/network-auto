@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:52:28.896Z",
+ "updated": "2026-12-31T07:18:11.138Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3643,26 +3643,26 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "done",
-    "approve_script": "done",
-    "voice": "done",
-    "photos": "done",
-    "renders": "done",
-    "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T00:46:33.906Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2026-12-31T06:51:42.340Z",
+   "stage": "factcheck",
+   "stageStatus": "todo",
+   "who": "claude",
    "error": null,
    "title": "El río de los cinco colores que brota de la piedra",
-   "updated": "2026-12-31T00:46:33.906Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/draft-preview.mp4",
+   "updated": "2026-12-31T06:51:42.355Z",
+   "preview": null,
    "final": null
   },
   {
@@ -3827,7 +3827,7 @@
    "error": null,
    "title": "Bir Tawil: the land two countries refuse to claim",
    "updated": "2026-12-31T06:52:16.630Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
    "final": null
   },
   {
