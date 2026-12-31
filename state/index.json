@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:07:16.142Z",
+ "updated": "2026-12-31T12:07:28.375Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3810,7 +3810,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "todo",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3820,13 +3820,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T06:31:50.653Z",
+   "since": "2026-12-31T12:07:02.896Z",
    "stage": "voice",
-   "stageStatus": "todo",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
-   "updated": "2026-12-31T11:24:09.501Z",
+   "updated": "2026-12-31T12:07:02.896Z",
    "preview": null,
    "final": null
   },
