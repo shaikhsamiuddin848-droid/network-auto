@@ -26,45 +26,48 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T10:37:15.365Z",
+   "at": "2026-12-31T16:12:30.578Z",
    "note": "rewritten by Claude from the sources",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-31T10:37:15.368Z",
+   "at": "2026-12-31T16:12:30.581Z",
    "note": "approved by Claude after a full rewrite",
-   "error": null
+   "error": null,
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T10:44:38.031Z",
-   "at": "2026-12-31T10:58:29.642Z",
+   "at": "2026-12-31T16:12:30.583Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 14.2
    },
-   "seconds": 832
+   "seconds": 832,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T11:01:53.508Z",
-   "at": "2026-12-31T11:31:42.603Z",
+   "at": "2026-12-31T16:12:30.584Z",
    "result": {
     "photos": 140,
     "searched": 42
    },
-   "seconds": 1788
+   "seconds": 1788,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T11:36:22.700Z",
-   "at": "2026-12-31T11:43:42.415Z",
+   "at": "2026-12-31T16:12:30.585Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 16,
@@ -73,41 +76,45 @@
     "skipped": null,
     "clips": 7
    },
-   "seconds": 440
+   "seconds": 440,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-31T12:11:14.654Z",
+   "at": "2026-12-31T16:12:30.587Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 199 shots · 14.2 min · real 76% · AI 9% · graphics 7% · stock 8% · 20 video clips (real ≥ 33% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2026-12-31T13:00:45.146Z",
-   "at": "2026-12-31T14:01:49.205Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--tana-toraja-s-cliff-graves/draft-preview.mp4",
-    "realPct": 80,
-    "aiPct": 8,
-    "warnings": 43,
-    "summary": "199 shots · 14.2 min · real 80% · AI 8% · graphics 7% · stock 5% · 13 video clips · 19 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 3663
+   "request": null,
+   "at": "2026-12-31T16:12:30.589Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-31T14:01:49.206Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T16:12:30.590Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T16:12:30.592Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T16:12:30.593Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T16:12:30.595Z"
   }
  },
  "log": [
@@ -227,5 +234,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 199 shots · 14.2 min · real 76% · AI 9% · graphics 7% · stock 8% · 20 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-31T14:01:49.206Z"
+ "updated": "2026-12-31T16:12:30.595Z"
 }

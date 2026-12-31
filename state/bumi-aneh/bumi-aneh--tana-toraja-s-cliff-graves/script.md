@@ -96,12 +96,10 @@ Format: rewritten by Claude from the raw sources (Wikipedia, Australian Museum)
 - Suku Toraja — Wikipedia Bahasa Indonesia, 2024: https://id.wikipedia.org/wiki/Suku_Toraja
 - Hanging coffins — Wikipedia, 2024: https://en.wikipedia.org/wiki/Hanging_coffins
 - Tana Toraja Regency — Wikipedia, 2024: https://en.wikipedia.org/wiki/Tana_Toraja_Regency
-- Tau tau — Wikipedia, 2024: https://en.wikipedia.org/wiki/Tau_tau
 - Burial - Toraja, Sulawesi — The Australian Museum, 2018: https://australian.museum/about/history/exhibitions/death-the-last-taboo/burial-toraja-sulawesi/
 
 ## Research files
 - S1 Hanging coffins: https://en.wikipedia.org/wiki/Hanging_coffins
-- S2 Tau tau: https://en.wikipedia.org/wiki/Tau_tau
 - S3 Tana Toraja Regency: https://en.wikipedia.org/wiki/Tana_Toraja_Regency
 - S4 Torajan people: https://en.wikipedia.org/wiki/Torajan_people
 - S5 australianmuseum.net.au/image/Tau-tau-gallery-at-Toraja-burial-site/: http://australianmuseum.net.au/image/Tau-tau-gallery-at-Toraja-burial-site/
