@@ -4,7 +4,7 @@ Channel: Crooked Borders (crooked-borders) · engine E1 Doc-VO · 12–16 min (1
 Rules: channels/crooked-borders/rules.md
 Title: The Land Two Nations Refuse to Claim
 Alt titles: "The territory Egypt and Sudan both reject" · "Why no nation wants this patch of desert" · "The border glitch that created a no man's land"
-Format: written + fact-checked by Claude from the raw sources (Network Auto), see factcheck.md
+Format: written + checked by a free AI (not Claude) from the raw sources (Network Auto), see factcheck.md
 
 ## Scene 1: The flag in the sand
 **VISUAL:** real: Bir Tawil desert landscape · flag planting in desert · empty desert horizon | AI: open-desert
@@ -14,7 +14,7 @@ Format: written + fact-checked by Claude from the raw sources (Network Auto), se
 ## Scene 2: What the land actually is
 **VISUAL:** real: Bir Tawil satellite view · Jabal Tawil mountain · Wadi Tawil dry riverbed | AI: mountain-peak
 
-**VO:** Bir Tawil covers roughly two thousand square kilometers, about the size of greater London, featuring dry gravel plains and jagged rock formations. In the north rises Jabal Tawil, a mountain standing fifteen hundred feet high. In the east, Gabal Hagar El Zarqa marks the highest point at over twenty-one hundred feet. In the south runs Wadi Tawil, a dry riverbed that sees no permanent surface water. The climate is a severe hot desert where temperatures exceed one hundred four degrees Fahrenheit for three-quarters of the year, frequently reaching one hundred thirteen during the hottest summer months. Because the nearest ocean is over one hundred miles away, the daily temperature swings by thirty-six degrees. This harsh environment is the land two countries refuse to claim.
+**VO:** Maybe the answer is just that this place is a furnace. Imagine a vast, empty stretch of gravel and jagged rock that goes on forever. There are no trees to hide under, and there is no water to drink. The sun beats down so hard that for most of the year, the heat climbs well over a hundred degrees. During the hottest months, it feels like the air itself is burning. Because the nearest sea is over a hundred miles away, the nights don't bring much relief, either. The temperature drops drastically when the sun goes down, leaving you shivering in the dark. It is a landscape of dry riverbeds and silent, rocky peaks where life struggles to hold on. It is a place that simply wants to be left alone.
 
 ## Scene 3: The missing water well
 **VISUAL:** real: 1899 Anglo-Egyptian agreement map · 22nd parallel border marker · historical map Egypt Sudan | AI: straight-line
@@ -26,12 +26,12 @@ Format: written + fact-checked by Claude from the raw sources (Network Auto), se
 ## Scene 4: The 1899 line
 **VISUAL:** real: 1902 administrative boundary map · British colonial administration Sudan · tribal territories map | AI: jagged-line
 
-**VO:** On nineteen January eighteen ninety-nine, the United Kingdom and Egypt signed an agreement defining Sudan as all territories south of the twenty-second parallel of latitude. That straight political boundary would have placed a coastal region known as the Halaib Triangle on the Egyptian side, and Bir Tawil on the Sudanese side. Egypt today strictly asserts this eighteen ninety-nine line as the only legitimate border. If you follow it east from the solid marker in the west, it runs ruler-straight to the Red Sea. This side of that line, Cairo says, is Egyptian territory. That side, including Bir Tawil, belongs to Sudan. The line exists because colonial negotiators drew it across a map with a pencil, completely indifferent to local mountains or valleys.
+**VO:** The reason those nomads move so freely is that the land itself is a victim of bad paperwork. The confusion started with maps drawn by colonial officials. A straight, simple border was drawn first. A few years later, another map created a jagged, irregular line to better match where local tribes actually lived. These lines did not match up. They created a messy overlap. The Halaib Triangle ended up on the wrong side depending on which map you used. Because that coastal region is valuable, both nations fight to claim it. This leaves the smaller, inland patch of desert—Bir Tawil—stuck in the middle. Neither country wants it. Claiming that empty land would mean giving up their legal right to the prize on the coast.
 
 ## Scene 5: The 1902 line
 **VISUAL:** real: Halaib Triangle coastline · Halaib town Red Sea · Red Sea landscape | AI: coastal-view
 
-**VO:** On four November nineteen hundred two, the British drew a second line across the region, called an administrative boundary, meant to reflect how local tribes actually used the ground. Bir Tawil was traditional grazing land for the Ababda tribe, based near Aswan in Egypt, so this new line looped north to place Bir Tawil under Egyptian administration from Cairo. Meanwhile, the Halaib Triangle to the northeast, whose inhabitants were culturally tied to Khartoum, was placed under the governor of Sudan. This second line is jagged, following tribal paths rather than a neat latitude. Sudan today asserts this nineteen hundred two line. If you follow it, Bir Tawil falls on the Egyptian side and Halaib falls on the Sudanese side. Two lines created two entirely different outcomes.
+**VO:** The trouble began with a well-meaning attempt to be fair. Officials wanted a border that actually matched how local tribes lived and moved across the sand. They saw that the Ababda people grazed their herds in the inland desert, so they shifted that land toward Egypt. Meanwhile, the coastal area was tied to the culture of Sudan, so they assigned that to Khartoum. It was a noble idea, trying to draw a line that respected human lives instead of just geometry. But the result was a disaster. By following the winding, natural paths of the tribes rather than a clean, straight line, they created a messy overlap. The two different maps simply refused to fit together. This effort to respect the people on the ground accidentally left a patch of desert with no owner at all.
 
 ## Scene 6: The coastal prize
 **VISUAL:** real: Ababda tribe nomads · Bishari tribe desert · Egyptian tribal grazing lands | AI: nomadic-camp
@@ -53,7 +53,7 @@ Format: written + fact-checked by Claude from the raw sources (Network Auto), se
 ## Scene 9: More flags in the sand
 **VISUAL:** real: Suyash Dixit Bir Tawil · sunflower seeds desert · Kingdom of Dixit flag | AI: desert-seed
 
-**VO:** Heaton was far from the last outsider to claim the desert. In November twenty seventeen, an Indian businessman named Suyash Dixit drove three hundred miles through an Egyptian restricted zone to plant sunflower seeds in the sand, declaring himself king of his own newly minted country and emailing the United Nations. Just a day later, a Russian DJ named Dmitry Zhikharev arrived to claim the territory as the Kingdom of Middle Earth, inspired by Tolkien, while accusing previous visitors of fabricating their trips. In later years, a Lebanese-American businesswoman claimed a kingdom focused on refugee aid, and a London barrister established a company to fight mining pollution. Each visitor planted a flag in the same empty sand, ignoring the complex sovereignty dispute underneath.
+**VO:** Heaton’s stunt opened the floodgates. Soon, other travelers arrived to play king in the sand. One man planted sunflower seeds, hoping to grow a country. Another claimed the desert for a fantasy kingdom, while others set up fake charities or legal firms to fight pollution. They all treated the desert like a blank page for their own vanity. But the people who actually live there didn't find it funny. The local tribes, like the Ababda, move through this land with their herds. They don't care about internet declarations or flag-planting tourists. They see these outsiders as a nuisance. These tribes are armed and ready to defend their home. They make it clear that while they welcome rare visitors, they will not tolerate anyone trying to rule them.
 
 ## Scene 10: The journalist who got there first
 **VISUAL:** real: Dmitry Zhikharev Middle Earth claim · Nadera Nassif Yellow Mountain · Dwain Coward Sudan | AI: distant-figure
@@ -80,7 +80,7 @@ Format: written + fact-checked by Claude from the raw sources (Network Auto), se
 ## Scene 14: What we still do not know
 **VISUAL:** real: Young Pioneer Tours Bir Tawil · mercenaries Sudan civil war · Nubian desert expedition | AI: tire-tracks
 
-**VO:** This legal limbo persists because neither Egypt nor Sudan is willing to formally claim the territory. Their standoff stems from the discrepancy between the straight political boundary established in eighteen ninety-nine and the irregular administrative line drawn in nineteen hundred two. Because both nations prioritize control over the Halaib Triangle—a coastal region rich in potential mineral wealth—they refuse to accept sovereignty over the smaller, desolate Bir Tawil. To formally claim the desert would legally invalidate their respective arguments for the more valuable prize to the east. Consequently, the territory remains a jurisdictional void, where the absence of a sovereign power leaves no entity responsible for enforcing environmental standards or protecting those working the land.
+**VO:** It is a strange game of pretend. Egypt and Sudan are so desperate to hold onto the valuable coast that they have essentially erased the desert from their maps. They treat Bir Tawil like it is not even there. It is a massive irony. They are fighting over a prize worth millions, yet they are willing to leave a vast stretch of land completely ownerless just to keep their legal arguments clean. It is like two people arguing over a gold watch while standing on a rug they refuse to acknowledge. The rug is real, the people walking on it are real, and the gold is just a dream. But for the sake of the argument, the desert must remain a ghost.
 
 ## Scene 15: The last horizon
 **VISUAL:** real: Bir Tawil map quadrilateral · border discrepancy diagram · future of unclaimed land | AI: blank-map

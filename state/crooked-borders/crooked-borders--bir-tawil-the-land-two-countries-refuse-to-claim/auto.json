@@ -17,7 +17,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-30T01:12:26.921Z",
-   "at": "2026-12-31T10:49:49.544Z",
+   "at": "2026-12-31T10:50:29.970Z",
    "result": {
     "byClaude": true
    },
@@ -25,15 +25,15 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-31T10:49:49.549Z",
-   "note": "Claude: 1769 words, 15 scenes",
-   "request": "Write a completely new script. The current one repeats whole sentences and reads instructions aloud. Every scene tells something new and concrete, in everyday spoken language like a storyteller talking to a friend; short sentences; max three numbers per scene; answer clearly why it is so. Never mention maps being drawn, sources or scenes.",
+   "status": "done",
+   "at": "2026-12-31T10:51:53.372Z",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1800 words",
+   "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "todo",
-   "at": "2026-12-31T10:49:49.551Z",
+   "status": "waiting",
+   "at": "2026-12-31T10:51:53.373Z",
    "note": null,
    "error": null,
    "request": null
@@ -218,7 +218,22 @@
    "at": "2026-12-31T10:49:49.546Z",
    "stage": "factcheck",
    "note": "Claude: 1769 words, 15 scenes"
+  },
+  {
+   "at": "2026-12-31T10:50:29.970Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T10:50:29.971Z",
+   "stage": "factcheck",
+   "note": "Claude: 1800 words, 15 scenes"
+  },
+  {
+   "at": "2026-12-31T10:51:53.372Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1800 words"
   }
  ],
- "updated": "2026-12-31T10:49:49.551Z"
+ "updated": "2026-12-31T10:51:53.374Z"
 }

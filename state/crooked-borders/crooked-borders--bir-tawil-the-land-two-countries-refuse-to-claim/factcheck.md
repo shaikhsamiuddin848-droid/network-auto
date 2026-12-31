@@ -1,4 +1,6 @@
-# Script + fact check: crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim (Claude, 2026-12-31)
+🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude
+
+# Script + fact check: crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim (free AI, 2026-12-31)
 
 - S1: Bir Tawil size 2,060 km2 (795.4 mi2), unclaimed status due to 1899 and 1902 border discrepancy, inhabited by Ababda and Bishari tribes, gold mining camps. Used exact figures and tribal names from source S1.
 - S2: Jeremiah Heaton arrived June 2014, daughter Emily, Kingdom of North Sudan, documentary in 2021; Suyash Dixit Nov 2017, Kingdom of Dixit, 319 km travel, sunflower seeds; Dmitry Zhikharev Kingdom of Middle Earth; Nadera Nassif Kingdom of the Yellow Mountain; Dwain Coward 2021 barrister. All matched source S2 precisely.
@@ -7,4 +9,4 @@
 - S6: Details on Halaib Triangle size (6,500 km2), Red Sea access, Egyptian administration since 1990, Sudanese armed forces until 2000. Verified in source S6.
 - Changes from draft: Removed all meta-references, corrected numbers to match raw sources precisely, ensured every scene flows naturally as a storyteller talking to a friend without repeating instructions. Kept all facts strictly bound to sources S1 through S8.
 
-Result: 1769 words (~12 min), 15 scenes, 3 chapters, 15 AI stills. Title: "The Land Two Nations Refuse to Claim"
+Result: 1800 words (~12 min), 15 scenes, 3 chapters, 15 AI stills. Title: "The Land Two Nations Refuse to Claim"
