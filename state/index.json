@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:50:22.734Z",
+ "updated": "2026-12-31T10:51:22.434Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3827,7 +3827,7 @@
    "error": null,
    "title": "The Land Two Nations Refuse to Claim",
    "updated": "2026-12-31T10:49:49.551Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
    "final": null
   },
   {
@@ -4008,7 +4008,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "todo",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4018,13 +4018,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
+   "since": "2026-12-31T10:51:16.389Z",
    "stage": "voice",
-   "stageStatus": "todo",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "Trunyan: Kuburan Tanpa Tanah di Tepi Danau Batur",
-   "updated": "2026-12-31T10:48:36.634Z",
+   "updated": "2026-12-31T10:51:16.389Z",
    "preview": null,
    "final": null
   },
