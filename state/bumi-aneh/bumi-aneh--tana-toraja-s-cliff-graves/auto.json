@@ -87,16 +87,25 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T16:12:30.589Z"
+   "at": "2026-12-31T17:25:39.406Z",
+   "started": "2026-12-31T16:39:43.672Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--tana-toraja-s-cliff-graves/draft-preview.mp4",
+    "realPct": 89,
+    "aiPct": 2,
+    "warnings": 48,
+    "summary": "199 shots · 14.2 min · real 89% · AI 2% · graphics 7% · stock 2% · 8 video clips · 19 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 2754
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
    "request": null,
-   "at": "2026-12-31T16:12:30.590Z"
+   "at": "2026-12-31T17:25:39.407Z"
   },
   "delivery": {
    "status": "todo",
@@ -234,5 +243,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 199 shots · 14.2 min · real 76% · AI 9% · graphics 7% · stock 8% · 20 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-31T16:12:30.595Z"
+ "updated": "2026-12-31T17:25:39.407Z"
 }
