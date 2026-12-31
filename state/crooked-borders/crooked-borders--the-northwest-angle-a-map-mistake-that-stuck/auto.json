@@ -17,7 +17,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-29T23:03:02.460Z",
-   "at": "2026-12-30T02:39:50.252Z",
+   "at": "2026-12-31T11:21:26.653Z",
    "result": {
     "byClaude": true
    },
@@ -26,14 +26,14 @@
   },
   "factcheck": {
    "status": "waiting",
-   "at": "2026-12-31T00:50:08.656Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1946 words",
+   "at": "2026-12-31T11:21:26.660Z",
+   "note": "Claude: 2054 words, 13 scenes",
    "request": "Rewrite as a person talking, not a report. Short sentences, few numbers. Open with the school bus that crosses a border four times a day, then ask why. Tell the map mistake simply. Boundary ends at the Strait of Georgia, not 'Strait of Washington'. Chapters must start where their subject starts: living there begins at the road and border kiosk, not in the last scene.",
    "error": null
   },
   "approve_script": {
-   "status": "rejected",
-   "at": "2026-12-31T00:50:08.633Z",
+   "status": "todo",
+   "at": "2026-12-31T11:21:26.662Z",
    "note": "Rewrite as a person talking, not a report. Short sentences, few numbers. Open with the school bus that crosses a border four times a day, then ask why. Tell the map mistake simply. Boundary ends at the Strait of Georgia, not 'Strait of Washington'. Chapters must start where their subject starts: living there begins at the road and border kiosk, not in the last scene."
   },
   "voice": {
@@ -84,7 +84,37 @@
    "at": "2026-12-31T00:50:08.633Z",
    "stage": "approve_script",
    "note": "Rewrite as a person talking, not a report. Short sentences, few numbers. Open with the school bus that crosses a border four times a day, then ask why. Tell the map mistake simply. Boundary ends at the Strait of Georgia, not 'Strait of Washington'. Chapters must start where their subject starts: living there begins at the road and border kiosk, not in the last scene."
+  },
+  {
+   "at": "2026-12-31T11:19:39.010Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T11:19:39.012Z",
+   "stage": "factcheck",
+   "note": "Claude: 2082 words, 13 scenes"
+  },
+  {
+   "at": "2026-12-31T11:19:53.860Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T11:19:53.862Z",
+   "stage": "factcheck",
+   "note": "Claude: 2077 words, 13 scenes"
+  },
+  {
+   "at": "2026-12-31T11:21:26.653Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T11:21:26.655Z",
+   "stage": "factcheck",
+   "note": "Claude: 2054 words, 13 scenes"
   }
  ],
- "updated": "2026-12-31T00:50:08.656Z"
+ "updated": "2026-12-31T11:21:26.662Z"
 }

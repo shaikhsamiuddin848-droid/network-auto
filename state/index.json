@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:20:10.627Z",
+ "updated": "2026-12-31T11:21:31.130Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3743,7 +3743,7 @@
     "research": "done",
     "script": "done",
     "factcheck": "waiting",
-    "approve_script": "rejected",
+    "approve_script": "todo",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3754,13 +3754,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T00:50:08.656Z",
+   "since": "2026-12-31T11:21:26.660Z",
    "stage": "factcheck",
    "stageStatus": "waiting",
    "who": "claude",
    "error": null,
    "title": "The US Map Mistake That Stuck",
-   "updated": "2026-12-31T00:50:08.656Z",
+   "updated": "2026-12-31T11:21:26.662Z",
    "preview": null,
    "final": null
   },
@@ -4008,7 +4008,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "running",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4018,13 +4018,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T11:05:11.707Z",
-   "stage": "voice",
-   "stageStatus": "running",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
    "error": null,
    "title": "Trunyan: Kuburan Tanpa Tanah di Tepi Danau Batur",
-   "updated": "2026-12-31T11:05:11.707Z",
+   "updated": "2026-12-31T11:18:39.476Z",
    "preview": null,
    "final": null
   },
