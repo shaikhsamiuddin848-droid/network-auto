@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T12:18:33.950Z",
+   "at": "2026-12-31T12:59:23.809Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--angel-falls/draft-preview.mp4",
+    "realPct": 53,
+    "aiPct": 31,
+    "warnings": 26,
+    "summary": "132 shots · 12.7 min · real 53% · AI 31% · graphics 5% · stock 11% · 15 video clips · 10 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 2448
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-31T12:59:23.810Z"
   },
   "delivery": {
    "status": "todo"
@@ -200,5 +212,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 132 shots · 12.7 min · real 50% · AI 27% · graphics 5% · stock 18% · 23 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-31T11:37:55.238Z"
+ "updated": "2026-12-31T12:59:23.810Z"
 }
