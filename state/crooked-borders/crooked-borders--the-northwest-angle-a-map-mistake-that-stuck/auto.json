@@ -33,7 +33,7 @@
   },
   "approve_script": {
    "status": "waiting",
-   "at": "2026-12-31T11:23:05.654Z",
+   "at": "2026-12-31T11:25:32.275Z",
    "note": "Rewrite as a person talking, not a report. Short sentences, few numbers. Open with the school bus that crosses a border four times a day, then ask why. Tell the map mistake simply. Boundary ends at the Strait of Georgia, not 'Strait of Washington'. Chapters must start where their subject starts: living there begins at the road and border kiosk, not in the last scene."
   },
   "voice": {
@@ -121,5 +121,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 2054 words"
   }
  ],
- "updated": "2026-12-31T11:23:05.654Z"
+ "updated": "2026-12-31T11:25:32.275Z"
 }
