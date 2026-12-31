@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:29:21.997Z",
+ "updated": "2026-12-31T13:38:27.896Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3827,7 +3827,7 @@
    "error": null,
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
    "updated": "2026-12-31T12:16:16.692Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -3845,7 +3845,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3853,13 +3853,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T13:29:13.257Z",
+   "since": "2026-12-31T13:35:21.851Z",
    "stage": "renders",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "error": null,
    "title": "Roraima: seis días en la isla del cielo",
-   "updated": "2026-12-31T13:29:13.257Z",
+   "updated": "2026-12-31T13:35:21.851Z",
    "preview": null,
    "final": null
   },
@@ -4077,20 +4077,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T13:00:53.548Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Baduy: Desa yang Menolak Masa Depan",
-   "updated": "2026-12-31T13:00:53.549Z",
+   "updated": "2026-12-31T13:12:29.753Z",
    "preview": null,
    "final": null
   },
