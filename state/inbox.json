@@ -1475,5 +1475,15 @@
   "url": "https://youtu.be/Ak_Ykhnp55s",
   "at": "2026-12-31T12:28:24.746Z",
   "from": "network-hq"
+ },
+ {
+  "id": "41fc7959-2d81-4493-83d1-207c756f01e0",
+  "type": "approve",
+  "slug": "bumi-aneh--baduy-the-village-without-technology",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2026-12-31T14:26:11.070Z",
+  "from": "network-hq"
  }
 ]
