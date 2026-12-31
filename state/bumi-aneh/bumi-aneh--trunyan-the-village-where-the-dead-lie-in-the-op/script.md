@@ -2,98 +2,105 @@
 
 Channel: Bumi Aneh (bumi-aneh) · engine E1 Doc-VO · 12–16 min (1656–2448 words) · Indonesian
 Rules: channels/bumi-aneh/rules.md
-Title: Desa Bali di Mana Jenazah Dibiarkan di Alam Terbuka
-Alt titles: "Misteri Pemakaman Terbuka Trunyan Bali" · "Mengapa Jenazah di Trunyan Tidak Dikubur" · "Desa Kuno Bali yang Tidak Membakar Jenazah"
-Format: written + checked by a free AI (not Claude) from the raw sources (Network Auto), see factcheck.md
+Title: Trunyan: Kuburan Tanpa Tanah di Tepi Danau Batur
+Alt titles: "Pohon yang Membutuhkan Orang Mati" · "Desa Bali yang Tidak Membakar Jenazah" · "Mengapa Tidak Ada Bau di Kuburan Trunyan?"
+Format: rewritten by Claude from the raw sources
 
-## Scene 1: Kaldera Danau Batur
-**VISUAL:** real: Lake Batur caldera, Trunyan Bali landscape · Mount Batur volcano aerial view · Bali Aga village aerial shot | AI: volcano-caldera-mist
+## Scene 1: Perahu Menuju Hutan
+**VISUAL:** real: Lake Batur Trunyan · Trunyan cemetery Bali · Trunyan boat Lake Batur | AI: volcano-caldera-mist
 
-**VO:** Di tepi timur Danau Batur, sebuah danau kawah vulkanik yang luas di Kabupaten Bangli, terdapat sebuah desa terpencil bernama Trunyan. Tempat ini dikelilingi oleh lereng curang dan hutan lebat yang membentang di bawah bayangan gunung berapi. Kalau sebagian besar masyarakat Bali menjalankan upacara pembakaran jenazah yang disebut Ngaben, warga Trunyan memilih jalan yang sama sekali berbeda. Mereka tidak menguburkan atau membakar anggota keluarga yang sudah meninggal dunia. Sebagai gantinya, jenazah diletakkan begitu saja di atas permukaan tanah terbuka. Lokasi pemakaman unik ini hanya bisa dicapai dengan menaiki perahu menyeberangi perairan danau kawah yang luas. Letaknya yang terisolasi di balik dinding tebing curam membuat desa ini menyimpan rahasia kebudayaan yang sudah ada sejak ribuan tahun lalu. Suasana di sekitar danau terasa sangat hening, tersembunyi dari keramaian pariwisata modern yang biasanya ditemui di belahan pulau Bali lainnya.
+**VO:** Bali. Kamu pasti langsung membayangkan pantai, sawah, dan matahari terbenam. Sekarang lupakan semua itu. Kita naik perahu, di danau di dalam kawah gunung berapi. Di seberang sana ada hutan kecil, dan di bawah sebuah pohon besar, ada orang-orang yang sedang berbaring. Mereka tidak tidur. Mereka tidak dikubur, dan mereka tidak dibakar. Mereka hanya dibaringkan di atas tanah, ditutup kain, dan dilindungi sangkar bambu. Dan yang paling aneh, orang yang datang ke sini berkata: tidak ada bau. Ini Trunyan. Hari ini kita naik sepuluh tingkat, dari danau yang ditakuti sampai ke rak batu tempat para leluhur menatap air. Dan di tengah jalan, kamu akan tahu kenapa pohon itu membutuhkan mereka.
 
-## Scene 2: Penduduk Asli Bali Mula
-**VISUAL:** real: Trunyan village houses Bali Aga architecture · bale agung meeting platform Trunyan · Lake Batur shoreline village | AI: ancient-village-shore
+## Scene 2: Orang Bali yang Pertama
+**VISUAL:** real: Trunyan village Bali · Bali Aga people · Mount Batur caldera | AI: ancient-village-shore
 
-**VO:** Warga di sini lebih suka disebut Bali Mula, yang artinya orang Bali asli. Banyak orang luar mengira desa ini terisolasi dan tidak pernah berubah sejak zaman dulu, padahal kenyataannya tidak begitu. Kehidupan mereka sebenarnya sangat dinamis dan terus beradaptasi dengan zaman. Jika ada keputusan penting yang harus diambil, seluruh warga akan berkumpul di balai terbuka yang disebut bale agung. Di tempat inilah mereka duduk bersama untuk bermusyawarah, mencari jalan keluar bagi kepentingan desa. Rumah-rumah penduduk juga masih mempertahankan gaya bangunan kuno, warisan dari leluhur mereka. Mereka tetap memadukan tradisi lama dengan pemujaan pada roh alam dalam keseharian. Bagi mereka, cara ini adalah bentuk nyata untuk terus merawat akar leluhur, meski dunia di luar sana terus berganti dan melaju dengan sangat cepat.
+**VO:** Trunyan ada di tepi timur Danau Batur, di kaki Gunung Abang, di Kabupaten Bangli. Selama sebagian besar sejarahnya, desa ini hanya bisa dicapai dengan perahu. Penduduknya tidak banyak. Pada tahun dua ribu enam belas, jumlahnya sekitar dua ribu tujuh ratus orang. Orang luar menyebut mereka Bali Aga, orang Bali gunung. Tapi hati-hati dengan sebutan itu. Di sini, itu bisa terdengar seperti hinaan, seolah-olah mereka orang gunung yang bodoh. Mereka lebih suka disebut Bali Mula. Orang Bali yang asli, yang pertama. Dan mungkin itu tidak berlebihan. Di Trunyan pernah ditemukan alat-alat batu dari zaman manusia masih berburu dan mengumpulkan makanan. Jadi sebelum ada kerajaan, sebelum ada pura yang megah, sudah ada orang di tepi danau ini. Lalu, apa yang mereka takuti? Kamu mungkin mengira gunung berapinya. Ternyata bukan.
 
-# ASAL USUL KUNO
+# LEVEL I: DANAU
 
-## Scene 3: Perjalanan Perahu Menyeberangi Danau
-**VISUAL:** real: Traditional wooden boat Lake Batur · crossing Lake Batur to Trunyan cemetery · boat trip on crater lake | AI: wooden-canoe-lake
+## Scene 3: Danau yang Lebih Ditakuti
+**VISUAL:** real: Lake Batur · Lake Batur boat · Mount Batur from Lake Batur | AI: wooden-canoe-lake
 
-**VO:** Untuk mencapai tempat pemakaman khusus di Trunyan, pengunjung harus menaiki perahu tradisional melintasi perairan Danau Batur. Perjalanan air ini memakan waktu beberapa menit dari perkampungan utama menuju seberang danau yang sunyi. Di sepanjang perjalanan, tampak tebing-tebing curam Gunung Batur menjulang tinggi di atas air danau yang tenang. Perahu kayu meluncur pelan mendekati sebuah hutan kecil di tepi pantai yang dikelilingi pagar batu sederhana. Di tempat inilah tradisi pemakaman terbuka dijalankan oleh warga setempat secara turun-temurun tanpa terputus. Pemandangan di sekitar area pemakaman dipenuhi oleh pepohonan rimbun serta suara monyet liar yang bergelantungan di dahan pohon. Perahu merapat ke tepian batu, membawa siapa saja masuk ke dalam ruang ritual yang sangat sakral bagi warga Trunyan. Suasana di pantai itu terasa jauh dari hiruk-pikuk dunia luar yang bising.
+**VO:** Tingkat pertama ada tepat di bawah perahu kita. Danau Batur. Di depan sana berdiri Gunung Batur, gunung api yang masih aktif. Letusannya tercatat sejak tahun seribu delapan ratus empat, dan yang terakhir pada tahun dua ribu. Bekas lava dari tahun enam puluh tiga masih bisa dilihat sampai sekarang. Tapi para peneliti yang datang ke desa ini menemukan sesuatu yang mengejutkan. Bagi warga, ancaman yang sebenarnya bukan gunung itu. Ancamannya danau ini. Lava gunung itu lebih mengancam desa lain, di sisi yang berbeda. Trunyan hanya melihatnya dari seberang. Karena mereka percaya, di dasar danau ada yang berkuasa: Dewi Danu. Aturannya sederhana. Kalau sesuatu di alam ini berbahaya, jangan dilawan. Hormati penghuninya. Jadi setiap kali perahu menyeberang, mereka lewat di atas rumah seseorang. Dan sekarang kita juga.
 
-## Scene 4: Tingkatan Kematian Pertama di Sema Wayah
-**VISUAL:** real: Human skulls Trunyan Lake Batur Bali · open air ossuary Trunyan · stone shelf of skulls Bali | AI: stone-shelf-skulls
+# LEVEL II: DESA PEMBANGKANG
 
-**VO:** Sesampainya di tepi hutan, ada aturan khusus bagi warga yang meninggal karena sebab wajar. Syarat utamanya, almarhum harus sudah menikah semasa hidupnya. Tempat pemakaman khusus ini dinamakan Sema Wayah oleh warga setempat. Sebelum dibawa ke sini, jenazah disiapkan di rumah duka dan dibalut kain putih bersih sebagai tanda penghormatan terakhir. Sesampainya di lokasi, keluarga tidak memasukkan tubuh almarhum ke dalam liang lahat di dalam tanah. Sebaliknya, jenazah dibaringkan begitu saja di atas permukaan tanah yang datar. Mereka lalu memasang pelindung dari bilah bambu tepat di atas tubuh almarhum agar aman dari hewan. Tidak ada gundukan tanah yang menutupi tubuh tersebut. Ini adalah cara warga menghormati perjalanan hidup seseorang yang sudah lengkap berumah tangga.
+## Scene 4: Desa yang Tidak Mau Tunduk
+**VISUAL:** real: Pura Trunyan temple · Trunyan village temple · Bali Aga village | AI: sacred-temple-gate, elders-bale-agung
 
-## Scene 5: Sangkar Bambu dan Perlindungan Jenazah
-**VISUAL:** real: Taru Menyan tree Trunyan cemetery · ancient banyan style tree grave grove · bamboo cage grave Trunyan | AI: bamboo-cage-grove
+**VO:** Perahu merapat, dan kita masuk ke desa. Tingkat kedua bukan soal hantu. Ini soal keras kepala. Dulu, kerajaan Majapahit dari Jawa menguasai Bali, dan kebiasaan baru datang bersama mereka. Sebagian desa di pegunungan tidak mau ikut. Trunyan salah satunya. Hari ini mereka memang beragama Hindu, tapi dengan cara mereka sendiri. Waktu hari raya Galungan, hampir di seluruh Bali kamu akan melihat penjor, bambu tinggi yang melengkung di depan rumah. Di sini, penelitian mencatat, penjor tidak dipasang. Dan ketika ada orang yang meninggal, di tempat lain keluarga menyalakan api. Ngaben, upacara pembakaran jenazah. Di Trunyan, tidak ada api. Jadi siapa yang memberi mereka aturan ini? Untuk itu, kita harus bertemu dengan yang paling berkuasa di desa. Tingginya empat meter.
 
-**VO:** Setelah tubuh dibaringkan, keluarga tidak langsung pergi begitu saja. Mereka menunjukkan kasih sayang dengan memakaikan pakaian kesukaan almarhum semasa hidupnya. Ini adalah bentuk bakti terakhir yang sangat personal. Di samping jenazah, mereka juga menancapkan payung warna-warni ke tanah. Payung ini bukan sekadar hiasan. Ia menjadi simbol penghormatan mendalam bagi jiwa yang baru saja berpulang. Setiap helai kain dan warna payung itu adalah cara keluarga melepas kepergian orang yang mereka cintai. Mereka memastikan almarhum diperlakukan dengan penuh kasih, selaras dengan adat leluhur yang telah diwariskan turun-temurun. Tindakan sederhana ini memberikan ketenangan bagi keluarga yang ditinggalkan, sekaligus menjaga martabat mendiang di tempat peristirahatan terakhirnya.
+# LEVEL III: ARCA EMPAT METER
 
-## Scene 6: Misteri Tanpa Bau Busuk
-**VISUAL:** real: Bamboo cage ancak saji Trunyan · corpse under bamboo frame Trunyan · open air burial shelter Bali | AI: open-air-shroud
+## Scene 5: Raksasa di Dalam Pura
+**VISUAL:** real: Pura Pancering Jagat Trunyan · Da Tonta statue Trunyan · Balinese stone statue ancient | AI: stone-effigy-temple
 
-**VO:** Keunikan ini sering dikaitkan oleh warga setempat dengan keberadaan pohon Taru Menyan yang tumbuh di area tersebut. Nama pohon ini sendiri berasal dari dua kata, yaitu "Taru" yang berarti pohon dan "Menyan" yang berarti harum. Masyarakat desa meyakini bahwa pohon sakral ini mengeluarkan aroma wangi alami yang mampu menetralisir bau busuk dari jenazah yang terurai di udara terbuka. Namun, di balik keyakinan spiritual tersebut, para peneliti memiliki pandangan berbeda. Mereka berpendapat bahwa ketiadaan bau menyengat di area pemakaman ini lebih disebabkan oleh faktor lingkungan, seperti ketinggian lokasi, tiupan angin, serta tingkat kelembapan udara yang rendah di sekitar Danau Batur. Meski penjelasan ilmiah ini ada, bagi warga Trunyan, pohon tersebut tetap menjadi simbol perlindungan magis yang menjaga kesucian tempat peristirahatan leluhur mereka.
+**VO:** Namanya Ratu Gede Pancering Jagat. Warga memanggilnya Bhatara Da Tonta. Dia pelindung desa ini, dan dia dihubungkan dengan Gunung Batur. Wujudnya sebuah arca batu, setinggi empat meter, dan umurnya disebut berasal dari zaman neolitikum. Coba bayangkan. Pintu rumahmu mungkin tingginya dua meter. Arca ini dua kali lipatnya, berdiri dalam gelap, di dalam pura. Dan dia tidak sendirian. Menurut cerita desa, dia menikah dengan penguasa danau, Dewi Danu. Gunung dan air, hidup sebagai suami istri. Sebagian warga Trunyan percaya bahwa merekalah keturunan dari pernikahan itu. Jadi danau yang mereka takuti juga ibu mereka, dan gunung yang meletus itu ayah mereka. Dan sekali setahun, kedua penguasa ini keluar dari pura. Untuk itu, mereka butuh tubuh manusia.
 
-# ATURAN KEMATIAN
+# LEVEL IV: BARONG BRUTUK
 
-## Scene 7: Asal Usul Nama Desa dari Pohon Sakral
-**VISUAL:** real: Sema Wayah cemetery Trunyan · cemetery gate Lake Batur shore · sacred grove Trunyan Bali | AI: lakeside-cemetery-wall
+## Scene 6: Empat Puluh Dua Hari
+**VISUAL:** real: Barong Brutuk Trunyan · Barong Brutuk dance · Balinese sacred mask | AI: ritual-mask-display, temple-pavilion-interior
 
-**VO:** Kehidupan di sini sebenarnya jauh lebih teratur daripada yang terlihat. Masyarakat desa terbagi ke dalam dua kelompok besar yang disebut banjar jero dan banjar jaba. Bayangkan ini seperti dua cabang keluarga besar yang menjadi tiang penyangga desa. Sistem ini bukanlah aturan kaku yang membatasi, melainkan cara warga menjaga tatanan hidup bersama. Setiap orang tahu persis di mana posisi mereka dan apa tanggung jawabnya. Dengan pembagian yang jelas ini, semua urusan adat dan keseharian bisa berjalan dengan selaras. Tidak ada kebingungan saat warga harus mengambil keputusan atau menjalankan upacara. Struktur sosial ini memastikan harmoni tetap terjaga, membuat desa tetap kokoh meski zaman terus berubah. Mereka hidup berdampingan dengan peran yang saling melengkapi satu sama lain.
+**VO:** Ini Barong Brutuk. Tarian sakral, dan bukan seperti barong yang biasa kamu lihat di panggung wisata. Penarinya dua puluh satu pemuda desa. Tapi sebelum boleh menari, mereka harus menghilang dulu. Empat puluh dua hari mereka tinggal di area pura. Tidak boleh pulang. Tidak boleh minum alkohol. Tidak boleh berjudi. Tidak boleh menyentuh perempuan. Enam minggu, sampai tubuh mereka dianggap bersih. Baru setelah itu mereka memakai topeng, dan mewakili sang penguasa desa dan pasangannya. Upacaranya digelar saat bulan purnama, biasanya sekitar bulan Oktober. Bagi warga, ini pertemuan antara laki-laki dan perempuan, awal dari semua kehidupan. Dan ada satu pantangan lagi yang penting: tradisi ini bukan pertunjukan. Barong Brutuk hanya boleh keluar untuk upacara di pura ini, dan tidak untuk panggung lain. Awal kehidupan sudah kita lihat. Sekarang kita kembali ke perahu, dan pergi ke ujung yang satunya.
 
-## Scene 8: Aturan Kematian Kedua di Sema Bantas
-**VISUAL:** real: Sema Bantas Trunyan accident burial · hillside ground burial Bali Aga · grave site earth mound | AI: hidden-earth-grave
+# LEVEL V: TARU MENYAN
 
-**VO:** Selain Sema Wayah yang dikhususkan bagi mereka yang meninggal wajar setelah menikah, warga juga memiliki dua lokasi pemakaman lain yang berbeda. Sema Bantas diperuntukkan bagi mereka yang meninggal tidak wajar, seperti akibat kecelakaan, bunuh diri, atau pembunuhan. Berbeda dengan tradisi udara terbuka, jenazah di sini harus dikuburkan langsung ke dalam tanah sebagai upaya spiritual menetralkan energi yang tidak seimbang. Sementara itu, Sema Muda disediakan khusus bagi bayi, anak-anak, atau orang dewasa yang belum menikah. Pembagian wilayah ini mencerminkan kearifan lokal yang terstruktur, memastikan setiap kategori kematian mendapatkan perlakuan yang selaras dengan tatanan adat demi menjaga keseimbangan kosmis desa.
+## Scene 7: Pohon yang Terlalu Harum
+**VISUAL:** real: Taru Menyan tree Trunyan · Trunyan cemetery tree · large banyan tree Bali | AI: giant-mossy-tree
 
-## Scene 9: Aturan Kematian Ketiga di Sema Muda
-**VISUAL:** real: Sema Muda Trunyan infant burial ground · children burial grove Trunyan · Bali Aga infant graves | AI: small-grave-mound
+**VO:** Sebelum kamu melihat apa pun di hutan itu, kamu akan melihat pohonnya. Taru Menyan. Taru artinya pohon. Menyan artinya harum. Dari situlah, kata warga, nama Trunyan berasal. Kepala desa pernah bercerita kepada peneliti bahwa pohon ini umurnya seribu seratus tahun. Dan dulu, menurut cerita itu, harumnya terlalu kuat. Baunya tercium di seluruh Bali, bahkan sampai ke Jawa. Kedengarannya indah, tapi ini masalah besar. Karena harum seperti itu mengundang orang, dan kerajaan lain bisa datang mencarinya. Jadi desa ini harus menyembunyikan sebuah bau. Bagaimana caranya? Mereka meletakkan orang mati di sekeliling pohon. Pikirkan pelan-pelan. Kita mengira pohon itu ada untuk menghilangkan bau jenazah. Dalam cerita ini, justru terbalik. Jenazah itulah yang menghilangkan harum pohonnya. Dua bau yang sangat kuat bertemu, saling meniadakan, dan desa ini pun lenyap dari penciuman para raja.
 
-**VO:** Kenapa sih harus dipisah-pisah begitu? Sebenarnya, ini bukan sekadar aturan kaku. Bagi warga, menjaga tempat peristirahatan yang terpisah adalah cara mereka menghormati perjalanan jiwa yang berbeda-beda. Mereka percaya bahwa setiap orang memiliki energi yang tidak sama. Dengan menempatkan mereka di lokasi yang sesuai, warga merasa bisa menjaga kedamaian desa dari gangguan yang tidak diinginkan. Ini seperti merawat taman yang harus tertata rapi agar bunganya tumbuh dengan baik. Mereka sangat menjaga tatanan ini agar tidak ada energi yang berbenturan. Bagi mereka, ketenangan desa sangat bergantung pada bagaimana mereka memperlakukan setiap jiwa yang telah berpulang sesuai dengan tempatnya masing-masing.
+# LEVEL VI: SYARAT TERAKHIR
 
-## Scene 10: Perjalanan Menuju Rak Tulang
-**VISUAL:** real: Formaldehyde bottle ritual prep · traditional funeral offering Bali · family preparing body for funeral | AI: stone-bone-rack, forest-offering-site
+## Scene 8: Tidak Semua Orang Diterima
+**VISUAL:** real: Trunyan cemetery entrance · Sema Wayah Trunyan · Trunyan cemetery gate | AI: lakeside-cemetery-wall
 
-**VO:** Setelah proses penguraian alami berlangsung selama beberapa waktu di bawah sangkar bambu, tahapan berikutnya pun dimulai. Keluarga terdekat akan datang kembali ke pemakaman untuk mengumpulkan sisa-sisa tulang belulang yang tertinggal. Proses pembersihan dan pemindahan tulang ini dilakukan secara hati-hati sebagai bentuk bakti terakhir kepada almarhum. Tulang-tulang tersebut kemudian dibawa menuju rak batu panjang yang terletak sedikit ke sebelah utara area pemakaman. Rak batu ini berfungsi sebagai tempat penyimpanan permanen atau ossuary terbuka bagi seluruh leluhur desa. Di tempat inilah, tengkorak-tengkorak disusun dengan rapi menghadap ke arah perairan Danau Batur. Perpindahan ini menandai selesainya perjalanan duniawi seseorang, di mana identitas individu melebur menjadi bagian dari sejarah komunal desa yang abadi.
+**VO:** Kita turun dari perahu. Di depan kita ada tembok, dan di baliknya Sema Wayah, kuburan terbuka itu. Tapi jangan kira semua warga berakhir di sini. Tempat ini punya syarat. Kamu harus meninggal secara wajar. Dan kamu harus sudah menikah. Satu tulisan tentang Trunyan menyebut mereka orang-orang dengan hidup yang lengkap. Jadi berbaring di bawah pohon itu bukan nasib buruk. Itu kehormatan. Coba pikirkan betapa anehnya itu bagi kita. Di banyak tempat, jenazah yang dibiarkan di atas tanah berarti tidak ada yang peduli. Di sini, itu berarti kamu berhasil. Tapi kalau ada yang diterima, pasti ada yang ditolak. Dan di Trunyan, mereka punya tempatnya sendiri. Tempat yang jarang muncul di foto liburan.
 
-# POHON AJAIB
+# LEVEL VII: YANG DITOLAK
 
-## Scene 11: Rak Batu Penyimpanan Tulang Leluhur
-**VISUAL:** real: Taru Menyan leaves close up · fragrant tree bark Trunyan · mossy ancient tree branches | AI: giant-mossy-tree
+## Scene 9: Dua Kuburan Lainnya
+**VISUAL:** real: Trunyan graves · Bali village cemetery · Lake Batur forest shore | AI: hidden-earth-grave, small-grave-mound
 
-**VO:** Setelah tulang-belulang itu tersusun rapi di rak batu, kita bisa mendengar suara kehidupan yang terus berdenyut di desa ini. Penduduk di sini punya cara bicara yang sangat khas. Mereka menggunakan bahasa kuno warisan leluhur yang berbeda dari desa tetangga. Bahasa ini terasa seperti jembatan waktu, menghubungkan mereka dengan masa lalu yang jauh. Namun, mereka tidak menutup diri dari dunia luar. Saat bertemu orang dari pulau lain, mereka beralih ke bahasa Indonesia agar saling mengerti. Kepada wisatawan, mereka dengan ramah menggunakan bahasa Inggris. Bahkan dalam doa dan ritual suci, mereka melantunkan kata-kata dari bahasa Sanskerta yang sakral. Keragaman ini bukan sekadar alat komunikasi, melainkan cara mereka menjaga jati diri di tengah arus zaman yang terus berganti.
+**VO:** Yang pertama namanya Sema Bantas. Ini untuk mereka yang meninggal dengan cara yang tidak wajar. Kecelakaan. Pembunuhan. Orang yang mengakhiri hidupnya sendiri. Yang kedua, Sema Muda. Untuk bayi, untuk anak-anak, dan untuk orang dewasa yang belum sempat menikah. Mereka tidak dibaringkan di bawah pohon harum itu. Mereka dikuburkan, di tanah yang terpisah. Bayangkan satu keluarga kecil. Sang ayah meninggal karena usia tua, dan dia berbaring di bawah Taru Menyan. Anaknya meninggal terlalu cepat, dan dia ada di tempat lain. Satu keluarga, dua kuburan, dan danau yang sama. Saya tidak menemukan sumber yang menjelaskan apa yang dirasakan orang tua di sini. Mungkin memang tidak perlu dijelaskan. Sekarang, tarik napas. Kita masuk ke balik tembok.
 
-## Scene 12: Dewa Pelindung Gunung Batur
-**VISUAL:** real: Ratu Gede Pancering Jagat effigy Trunyan · four metre neolithic statue Bali · temple pagoda Trunyan | AI: stone-effigy-temple
+# LEVEL VIII: DI ATAS TANAH
 
-**VO:** Kehidupan spiritual masyarakat Trunyan berpusat pada pemujaan terhadap sosok pelindung desa yang sangat dihormati. Warga mengabdi kepada dewa pelindung yang dikenal sebagai Ratu Gede Pancering Jagat, atau sering juga disebut sebagai Bhatara Da Tonta. Sosok dewa lokal ini sangat erat kaitannya dengan keberadaan Gunung Batur yang menjulang di dekat desa. Kehadiran sang dewa diwujudkan secara nyata dalam bentuk arca neolitik setinggi empat meter yang tersimpan dengan sangat sakral di pura utama desa. Arca batu kuno ini menjadi titik temu bagi seluruh keyakinan warga, melambangkan kekuatan leluhur yang menjaga keselamatan desa dari masa ke masa. Masyarakat terus merawat ikatan batin yang mendalam dengan arca tersebut dalam setiap upacara keagamaan yang mereka laksanakan.
+## Scene 10: Sangkar Bambu
+**VISUAL:** real: Trunyan bamboo cages · bamboo cage grave Trunyan · ancak saji Trunyan | AI: bamboo-cage-grove, open-air-shroud
 
-## Scene 13: Tarian Sakral Barong Brutuk
-**VISUAL:** real: Barong Brutuk ritual dance Trunyan · banana leaf costume ritual Bali · Ngusaba ceremony Trunyan temple | AI: sacred-temple-gate, ritual-mask-display, temple-pavilion-interior
+**VO:** Yang pertama kelihatan adalah bambunya. Bilah-bilah bambu yang disusun miring, seperti atap tenda kecil. Namanya ancak saji. Di bawah setiap atap, ada satu orang. Tubuhnya sudah diupacarai, dibungkus kain putih, lalu dibaringkan di cekungan yang dangkal. Tidak ada tanah yang menutupinya. Tidak ada peti. Tidak ada api. Berapa banyak tempatnya? Di sini sumbernya tidak sepakat. Ada yang menyebut tujuh cekungan di batu besar. Ada yang menyebut sebelas sangkar. Yang jelas, tempatnya terbatas. Lalu alam bekerja. Hujan, panas, waktu. Tidak ada yang disembunyikan, dan tidak ada yang dipercepat. Kita terbiasa menutup semuanya: dengan kayu, dengan tanah, dengan batu nisan. Di sini, kematian boleh dilihat apa adanya. Dan kamu berdiri hanya beberapa langkah dari situ. Sekarang, coba hirup udaranya.
 
-**VO:** Selain memuja arca pelindung di pura, warga juga menghormati penguasa spiritual desa lewat sebuah pertunjukan tarian sakral bernama Barong Brutuk. Kesenian ini sangat unik dan hanya bisa ditemui di Desa Trunyan, ditampilkan secara individu oleh para pemuda desa. Sebelum tampil menari, para pemuda diwajibkan menjalani masa karantina dan penyucian diri selama empat puluh dua hari di area pura. Selama masa penyucian tersebut, mereka tidak boleh meninggalkan area pura, tidak boleh melakukan hubungan seksual, serta wajib menjauhi perjudian dan alkohol. Kesenian sakral ini hanya dipentaskan sekali dalam setahun pada saat upacara Ngusaba di Pura Pancering Jagat. Bagi warga, tarian ini merupakan simbol pertemuan unsur penciptaan sekaligus sarana untuk mewariskan nilai-nilai luhur kepada generasi muda.
+# LEVEL IX: TANPA BAU
 
-## Scene 14: Budaya yang Bertahan di Tengah Zaman
-**VISUAL:** real: Bali Aga villagers gathering · elders talking in traditional village · local guide pointing at cemetery | AI: elders-bale-agung
+## Scene 11: Bau yang Tidak Ada
+**VISUAL:** real: Trunyan cemetery Bali open air · Taru Menyan roots · Trunyan forest | AI: forest-offering-site
 
-**VO:** Tradisi pemakaman terbuka dan ritual kuno di Trunyan kini telah menjadi salah satu daya tarik budaya yang paling dikenal di pulau Bali. Banyak pengunjung datang menggunakan perahu untuk menyaksikan langsung deretan tengkorak di atas rak batu dan mendengarkan penjelasan tentang pohon Taru Menyan. Di balik perhatian dunia luar yang sering melihat tradisi ini sebagai hal yang tidak biasa, warga Trunyan menjalaninya dengan ketenangan batin yang mendalam. Bagi masyarakat Bali Mula di sini, membiarkan jenazah menyatu dengan alam adalah wujud penghormatan yang selaras dengan siklus kehidupan semesta. Mereka percaya bahwa kematian bukanlah akhir yang harus ditakuti, melainkan bagian dari tatanan budaya yang dijaga selama ribuan tahun. Di tepi Danau Batur yang tenang, tradisi para leluhur ini terus hidup tanpa banyak berubah. Langganan saluran ini untuk menjelajahi lebih banyak kisah tersembunyi dari berbagai penjuru Nusantara.
+**VO:** Tidak ada apa-apa. Itulah yang diceritakan para pengunjung, dan banyak yang tidak percaya sampai mereka datang sendiri. Beberapa jenazah, di udara terbuka, di negara tropis. Tubuhmu sudah bersiap untuk bau yang mengerikan, dan bau itu tidak pernah datang. Rasanya seperti menunggu suara keras yang tidak jadi terdengar. Justru itu yang bikin merinding. Warga punya jawabannya: Taru Menyan. Pohon itu yang membersihkan udara. Apakah itu sudah dibuktikan dengan ilmu pengetahuan? Dalam sumber yang kami baca, kami tidak menemukan penelitian yang mengukurnya. Jadi kami hanya bisa bilang: ini yang dipercaya warga, dan ini yang diceritakan orang yang pernah ke sana. Pohon dan orang mati, saling menghapus baunya. Seperti sebuah perjanjian lama yang masih ditepati. Tinggal satu tingkat lagi. Dan di sana, ada yang sudah menunggu.
+
+# LEVEL X: RAK TENGKORAK
+
+## Scene 12: Mereka yang Menghadap Danau
+**VISUAL:** real: Trunyan skulls · human skulls Trunyan Bali · Trunyan skull altar | AI: stone-shelf-skulls
+
+**VO:** Di samping jalan setapak, ada rak batu yang panjang. Dan di atasnya, berjajar rapi, tengkorak manusia. Satu baris, semuanya menghadap ke danau. Ketika waktu sudah menyelesaikan tugasnya di bawah sangkar bambu, tulang-tulang dipindahkan ke atas batu. Satu sumber menyebut letaknya sekitar seratus lima puluh meter di sebelah utara, di altar yang bentuknya seperti tangga. Perjalanan terakhir yang pendek sekali. Jadi ini akhir perjalanannya. Tidak ada nama di sini. Tidak ada foto, tidak ada tanggal lahir. Kamu tidak bisa tahu siapa yang dulu kaya, siapa yang lucu, siapa yang ditakuti anak-anak. Yang ini mungkin seorang nelayan. Yang di sebelahnya mungkin istrinya. Atau mungkin mereka hidup terpisah tiga ratus tahun. Kita datang untuk melihat mereka. Tapi kalau kamu berdiri cukup lama, rasanya terbalik. Merekalah yang sudah lama di sini. Kitalah yang cuma lewat.
+
+## Scene 13: Penjaga yang Tersisa
+**VISUAL:** real: Trunyan tourists boat · Trunyan villagers · Lake Batur village | AI: stone-bone-rack
+
+**VO:** Sekarang perahu-perahu datang membawa pengunjung dengan kamera. Tradisi yang selama ini ada di seberang danau pelan-pelan menjadi tontonan. Tapi jangan bayangkan Trunyan sebagai desa yang membeku di masa lalu. Warganya berbahasa Bali dengan logat mereka sendiri, berbahasa Indonesia, dan kepada turis, mereka bisa berbahasa Inggris. Untuk upacara, masih ada bahasa kuno yang dipakai. Dan ada satu hal lagi yang jarang masuk ke dalam foto. Para peneliti menemukan bahwa desa ini punya hukum adat, awig-awig, yang ikut menjaga hutannya. Tanaman di lereng bukit dianggap suci, dan sebagian masih dipakai sebagai obat. Jadi yang dijaga di sini bukan hanya orang mati. Yang dijaga adalah tempat mereka: pohonnya, hutannya, dan airnya. Mungkin itu sebabnya semuanya masih ada.
+
+## Scene 14: Pulang Menyeberangi Danau
+**VISUAL:** real: Lake Batur sunset · Mount Batur sunrise lake · Lake Batur calm water | AI: night-lake-shore
+
+**VO:** Kita naik ke perahu lagi. Hutan itu mengecil di belakang, sampai tinggal satu pohon yang lebih tinggi dari yang lain. Tadi kita datang dengan pertanyaan: kenapa mereka tidak mengubur orang mati? Sekarang pertanyaannya berubah. Kenapa kita begitu terburu-buru menyembunyikannya? Kita menutup peti, menutup tanah, lalu menutup pembicaraan. Di Trunyan, kakekmu tetap ada di seberang danau. Kamu tahu di pohon mana dia berbaring. Kamu tahu di rak mana dia akan duduk. Dan kalau hidupmu lengkap, suatu hari kamu akan menyusul, dengan perahu yang sama, lewat air yang sama. Malam turun di atas kawah. Mesin perahu dimatikan. Di tepi yang gelap itu, mereka masih menghadap ke sini.
 
 ## Sources
 - Trunyan — Wikipedia, 2026: https://en.wikipedia.org/wiki/Trunyan
 - Terunyan, Kintamani, Bangli — Wikipedia Bahasa Indonesia, 2026: https://id.wikipedia.org/wiki/Terunyan,_Kintamani,_Bangli
 - Bali Aga — Wikipedia, 2026: https://en.wikipedia.org/wiki/Bali_Aga
 - Excarnation — Wikipedia, 2026: https://en.wikipedia.org/wiki/Excarnation
-- The Bali village with a magic tree — BBC, 2022: https://www.bbc.com/travel/article/20160606-the-village-that-sails-their-dead-to-rot
-- Trunyan: Bali's Open-Air Burial Village | Confinity — Confinity, 2026: https://www.confinity.com/culture/trunyan-open-air-burial
-
-## Research files
-- S1 Trunyan: https://en.wikipedia.org/wiki/Trunyan
-- S2 Terunyan, Kintamani, Bangli: https://id.wikipedia.org/wiki/Terunyan,_Kintamani,_Bangli
-- S3 Bali Aga: https://en.wikipedia.org/wiki/Bali_Aga
-- S4 Excarnation: https://en.wikipedia.org/wiki/Excarnation
-- S5 The Bali village with a magic tree - BBC: https://www.bbc.com/travel/article/20160606-the-village-that-sails-their-dead-to-rot
-- S6 Trunyan: Bali's Open-Air Burial Village | Confinity: https://www.confinity.com/culture/trunyan-open-air-burial
+- Mount Batur — Wikipedia, 2026: https://en.wikipedia.org/wiki/Mount_Batur
+- Bali Aga of Trunyan and Tenganan, field study — Religious: Jurnal Studi Agama-Agama dan Lintas Budaya 7(1), 2023: https://journal.uinsgd.ac.id/index.php/Religious/article/download/24250/pdf
+- Trunyan: Bali's Open-Air Burial Village — Confinity, 2026: https://www.confinity.com/culture/trunyan-open-air-burial

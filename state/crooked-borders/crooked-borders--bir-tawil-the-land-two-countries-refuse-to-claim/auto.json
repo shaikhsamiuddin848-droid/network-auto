@@ -17,7 +17,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-30T01:12:26.921Z",
-   "at": "2026-12-30T01:14:37.913Z",
+   "at": "2026-12-31T10:49:49.544Z",
    "result": {
     "byClaude": true
    },
@@ -26,14 +26,14 @@
   },
   "factcheck": {
    "status": "waiting",
-   "at": "2026-12-31T06:52:16.630Z",
-   "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 2291 words",
+   "at": "2026-12-31T10:49:49.549Z",
+   "note": "Claude: 1769 words, 15 scenes",
    "request": "Write a completely new script. The current one repeats whole sentences and reads instructions aloud. Every scene tells something new and concrete, in everyday spoken language like a storyteller talking to a friend; short sentences; max three numbers per scene; answer clearly why it is so. Never mention maps being drawn, sources or scenes.",
    "error": null
   },
   "approve_script": {
    "status": "todo",
-   "at": "2026-12-31T06:31:50.651Z",
+   "at": "2026-12-31T10:49:49.551Z",
    "note": null,
    "error": null,
    "request": null
@@ -198,7 +198,27 @@
    "at": "2026-12-30T23:50:49.698Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 115 shots · 16.0 min · real 55% · AI 1% · graphics 24% · stock 20% · 23 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-31T10:49:28.488Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T10:49:28.490Z",
+   "stage": "factcheck",
+   "note": "Claude: 1774 words, 15 scenes"
+  },
+  {
+   "at": "2026-12-31T10:49:49.544Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T10:49:49.546Z",
+   "stage": "factcheck",
+   "note": "Claude: 1769 words, 15 scenes"
   }
  ],
- "updated": "2026-12-31T06:52:16.630Z"
+ "updated": "2026-12-31T10:49:49.551Z"
 }
