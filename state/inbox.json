@@ -1551,5 +1551,15 @@
   "url": "https://youtu.be/xXsdqUu-Qew",
   "at": "2026-12-31T17:53:15.290Z",
   "from": "network-hq"
+ },
+ {
+  "id": "eb963b41-1b73-468e-bb93-04f038498e36",
+  "type": "approve",
+  "slug": "bumi-aneh--tana-toraja-s-cliff-graves",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2026-12-31T18:00:35.147Z",
+  "from": "network-hq"
  }
 ]
