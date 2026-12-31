@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:22:20.263Z",
+ "updated": "2026-12-31T15:23:15.313Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4012,20 +4012,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-31T15:22:45.213Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Trunyan: Kuburan Tanpa Tanah di Tepi Danau Batur",
-   "updated": "2026-12-31T13:48:19.243Z",
-   "preview": null,
+   "updated": "2026-12-31T15:22:45.213Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--trunyan-the-village-where-the-dead-lie-in-the-op/draft-preview.mp4",
    "final": null
   },
   {
