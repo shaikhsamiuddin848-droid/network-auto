@@ -3,42 +3,33 @@
   "id": "S1",
   "kind": "wikipedia",
   "lang": "en",
-  "title": "Torajan people",
-  "url": "https://en.wikipedia.org/wiki/Torajan_people",
-  "file": "wiki-en-1.txt"
- },
- {
-  "id": "S2",
-  "kind": "wikipedia",
-  "lang": "id",
-  "title": "Suku Toraja",
-  "url": "https://id.wikipedia.org/wiki/Suku_Toraja",
-  "file": "wiki-id-2.txt"
- },
- {
-  "id": "S3",
-  "kind": "wikipedia",
-  "lang": "en",
   "title": "Hanging coffins",
   "url": "https://en.wikipedia.org/wiki/Hanging_coffins",
   "file": "wiki-en-3.txt"
  },
  {
-  "id": "S4",
-  "kind": "wikipedia",
-  "title": "Tana Toraja Regency",
-  "url": "https://en.wikipedia.org/wiki/Tana_Toraja_Regency",
-  "file": "more-10.txt"
- },
- {
-  "id": "S5",
+  "id": "S2",
   "kind": "wikipedia",
   "title": "Tau tau",
   "url": "https://en.wikipedia.org/wiki/Tau_tau",
   "file": "more-11.txt"
  },
  {
-  "id": "S6",
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Tana Toraja Regency",
+  "url": "https://en.wikipedia.org/wiki/Tana_Toraja_Regency",
+  "file": "more-7.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "title": "Torajan people",
+  "url": "https://en.wikipedia.org/wiki/Torajan_people",
+  "file": "more-8.txt"
+ },
+ {
+  "id": "S5",
   "kind": "web",
   "title": "australianmuseum.net.au/image/Tau-tau-gallery-at-Toraja-burial-site/",
   "url": "http://australianmuseum.net.au/image/Tau-tau-gallery-at-Toraja-burial-site/",
