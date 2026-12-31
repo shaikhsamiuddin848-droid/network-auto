@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:39:44.790Z",
+ "updated": "2026-12-31T12:40:18.701Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3744,7 +3744,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3754,13 +3754,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T12:10:46.581Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
-   "updated": "2026-12-31T12:10:46.581Z",
+   "updated": "2026-12-31T12:38:37.774Z",
    "preview": null,
    "final": null
   },
