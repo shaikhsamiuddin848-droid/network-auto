@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:06:49.466Z",
+ "updated": "2026-12-31T13:08:36.513Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4010,21 +4010,21 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
-    "plan": "todo",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T12:39:36.815Z",
-   "stage": "renders",
-   "stageStatus": "failed",
-   "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "since": "2026-12-31T12:49:44.337Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
    "title": "Trunyan: Kuburan Tanpa Tanah di Tepi Danau Batur",
-   "updated": "2026-12-31T12:39:36.815Z",
+   "updated": "2026-12-31T12:49:44.337Z",
    "preview": null,
    "final": null
   },
