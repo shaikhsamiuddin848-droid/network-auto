@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T13:39:46.567Z",
+   "at": "2026-12-31T14:23:00.749Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--baduy-the-village-without-technology/draft-preview.mp4",
+    "realPct": 91,
+    "aiPct": 3,
+    "warnings": 30,
+    "summary": "153 shots · 14.3 min · real 91% · AI 3% · graphics -1% · stock 7% · 9 video clips · 19 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 2593
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-31T14:23:00.749Z"
   },
   "delivery": {
    "status": "todo"
@@ -195,5 +207,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 153 shots · 14.3 min · real 76% · AI 7% · graphics 0% · stock 17% · 22 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-31T13:12:29.753Z"
+ "updated": "2026-12-31T14:23:00.749Z"
 }

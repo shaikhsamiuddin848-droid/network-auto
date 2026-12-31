@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:02:38.943Z",
+ "updated": "2026-12-31T14:23:25.483Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4078,20 +4078,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-31T14:23:00.749Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Baduy: Desa yang Menolak Masa Depan",
-   "updated": "2026-12-31T13:12:29.753Z",
-   "preview": null,
+   "updated": "2026-12-31T14:23:00.749Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--baduy-the-village-without-technology/draft-preview.mp4",
    "final": null
   },
   {
