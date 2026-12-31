@@ -1580,5 +1580,14 @@
   "topic": "Wae Rebo",
   "at": "2026-12-31T19:05:41.540Z",
   "from": "network-hq"
+ },
+ {
+  "id": "83fc77ab-b5c4-4dea-83b3-a14c6157b832",
+  "type": "start",
+  "slug": "price-explained--why-us-healthcare-is-so-expensive",
+  "channel": "price-explained",
+  "topic": "Why US healthcare is so expensive",
+  "at": "2026-12-31T20:15:41.990Z",
+  "from": "network-hq"
  }
 ]
