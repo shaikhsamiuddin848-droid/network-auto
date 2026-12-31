@@ -1,0 +1,63 @@
+{
+ "slug": "bumi-aneh--wae-rebo",
+ "channel": "bumi-aneh",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T19:06:13.909Z",
+   "at": "2026-12-31T19:09:52.012Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 217
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T19:09:52.013Z",
+   "at": "2026-12-31T19:09:53.368Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-31T19:09:53.369Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-31T19:09:53.369Z"
+}
