@@ -25,8 +25,8 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "todo",
-   "at": "2026-12-31T06:51:42.340Z",
+   "status": "waiting",
+   "at": "2026-12-31T07:19:06.337Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 2125 words",
    "request": "Write a completely new script. The current one repeats whole sentences and reads instructions aloud. Every scene tells something new and concrete, in everyday spoken language like a storyteller talking to a friend; short sentences; max three numbers per scene; answer clearly why it is so. Never mention maps being drawn, sources or scenes.",
    "error": null
@@ -215,5 +215,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: "
   }
  ],
- "updated": "2026-12-31T06:51:42.355Z"
+ "updated": "2026-12-31T07:19:06.337Z"
 }
