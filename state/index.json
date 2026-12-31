@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:24:48.452Z",
+ "updated": "2026-12-31T12:24:45.734Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3779,7 +3779,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3787,14 +3787,14 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T12:18:28.837Z",
+   "since": "2026-12-31T12:24:30.390Z",
    "stage": "renders",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "error": null,
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
-   "updated": "2026-12-31T12:18:28.837Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
+   "updated": "2026-12-31T12:24:30.390Z",
+   "preview": null,
    "final": null
   },
   {
@@ -3810,7 +3810,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "running",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3820,14 +3820,14 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T12:14:06.648Z",
-   "stage": "voice",
-   "stageStatus": "running",
+   "since": "2026-12-31T06:31:50.655Z",
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
    "error": null,
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
-   "updated": "2026-12-31T12:14:06.648Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
+   "updated": "2026-12-31T12:16:16.692Z",
+   "preview": null,
    "final": null
   },
   {
@@ -3841,8 +3841,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "rejected",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3853,13 +3853,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T00:50:13.447Z",
-   "stage": "factcheck",
+   "since": "2026-12-31T12:23:08.397Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
    "title": "Roraima: la isla en el cielo",
-   "updated": "2026-12-31T00:50:13.447Z",
+   "updated": "2026-12-31T12:23:08.397Z",
    "preview": null,
    "final": null
   },
@@ -3893,7 +3893,7 @@
    "error": null,
    "title": "Danau Kakaban: Terperangkap Bersama Ribuan Ubur-Ubur",
    "updated": "2026-12-31T11:27:00.873Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--kakaban-s-jellyfish-lake/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -3909,7 +3909,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "running",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3919,13 +3919,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T12:08:05.790Z",
+   "since": "2026-12-31T12:24:43.931Z",
    "stage": "voice",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "India Inside Bangladesh Inside India Inside Bangladesh",
-   "updated": "2026-12-31T12:08:05.790Z",
+   "updated": "2026-12-31T12:24:43.931Z",
    "preview": null,
    "final": null
   },
