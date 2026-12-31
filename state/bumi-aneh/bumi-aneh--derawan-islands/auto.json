@@ -87,16 +87,25 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-30T22:52:29.326Z"
+   "at": "2026-12-31T00:14:14.600Z",
+   "started": "2026-12-30T23:12:37.144Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--derawan-islands/draft-preview.mp4",
+    "realPct": 60,
+    "aiPct": 17,
+    "warnings": 13,
+    "summary": "110 shots · 13.0 min · real 60% · AI 17% · graphics 1% · stock 22% · 23 video clips · 10 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 3696
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
    "request": null,
-   "at": "2026-12-30T22:52:29.329Z"
+   "at": "2026-12-31T00:14:14.601Z"
   },
   "delivery": {
    "status": "todo",
@@ -299,5 +308,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: "
   }
  ],
- "updated": "2026-12-30T22:52:29.338Z"
+ "updated": "2026-12-31T00:14:14.601Z"
 }
