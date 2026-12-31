@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:02:56.495Z",
+ "updated": "2026-12-31T16:22:28.324Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3827,7 +3827,7 @@
    "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
    "updated": "2026-12-31T16:02:23.914Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
    "final": null
   },
   {
@@ -4111,19 +4111,19 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T14:44:08.462Z",
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-31T16:21:50.168Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "El salto que nadie midió bien",
-   "updated": "2026-12-31T14:44:08.469Z",
+   "updated": "2026-12-31T16:21:50.168Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--angel-falls/draft-preview.mp4",
    "final": null
   }
