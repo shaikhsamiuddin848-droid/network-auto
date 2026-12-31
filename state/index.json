@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:14:19.788Z",
+ "updated": "2026-12-31T01:33:39.253Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3877,8 +3877,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3886,13 +3886,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T00:54:55.394Z",
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-31T01:33:30.614Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Danau Kakaban: Terperangkap Bersama Ribuan Ubur-Ubur",
-   "updated": "2026-12-31T01:07:38.313Z",
+   "updated": "2026-12-31T01:33:30.614Z",
    "preview": null,
    "final": null
   },
