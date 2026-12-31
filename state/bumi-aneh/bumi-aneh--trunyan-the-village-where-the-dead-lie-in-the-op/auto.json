@@ -26,45 +26,48 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T10:48:36.631Z",
+   "at": "2026-12-31T16:38:56.925Z",
    "note": "rewritten by Claude from the sources",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-31T10:48:36.634Z",
+   "at": "2026-12-31T16:38:56.928Z",
    "note": "approved by Claude after a full rewrite",
-   "error": null
+   "error": null,
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T11:05:11.706Z",
-   "at": "2026-12-31T11:18:39.476Z",
+   "at": "2026-12-31T16:38:56.930Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 13.8
    },
-   "seconds": 808
+   "seconds": 808,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T11:23:04.325Z",
-   "at": "2026-12-31T11:44:51.978Z",
+   "at": "2026-12-31T16:38:56.932Z",
    "result": {
     "photos": 140,
     "searched": 43
    },
-   "seconds": 1306
+   "seconds": 1306,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T11:49:41.787Z",
-   "at": "2026-12-31T12:49:44.334Z",
+   "at": "2026-12-31T16:38:56.934Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 18,
@@ -73,41 +76,45 @@
     "skipped": null,
     "clips": 10
    },
-   "seconds": 3603
+   "seconds": 3603,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-31T13:48:19.243Z",
+   "at": "2026-12-31T16:38:56.935Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 203 shots · 13.8 min · real 65% · AI 10% · graphics 11% · stock 14% · 28 video clips (real ≥ 33% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2026-12-31T14:26:24.315Z",
-   "at": "2026-12-31T15:22:45.212Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--trunyan-the-village-where-the-dead-lie-in-the-op/draft-preview.mp4",
-    "realPct": 71,
-    "aiPct": 9,
-    "warnings": 50,
-    "summary": "203 shots · 13.8 min · real 71% · AI 9% · graphics 12% · stock 8% · 16 video clips · 22 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 3379
+   "request": null,
+   "at": "2026-12-31T16:38:56.938Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-31T15:22:45.213Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T16:38:56.939Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T16:38:56.940Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T16:38:56.942Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T16:38:56.944Z"
   }
  },
  "log": [
@@ -232,5 +239,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 203 shots · 13.8 min · real 65% · AI 10% · graphics 11% · stock 14% · 28 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-31T15:22:45.213Z"
+ "updated": "2026-12-31T16:38:56.944Z"
 }
