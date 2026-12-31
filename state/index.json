@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:50:14.614Z",
+ "updated": "2026-12-31T16:59:29.218Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3913,20 +3913,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-31T16:58:55.167Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "India Inside Bangladesh Inside India Inside Bangladesh",
-   "updated": "2026-12-31T15:36:43.933Z",
-   "preview": null,
+   "updated": "2026-12-31T16:58:55.167Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-cooch-behar-enclaves-india-inside-bangladesh/draft-preview.mp4",
    "final": null
   },
   {
