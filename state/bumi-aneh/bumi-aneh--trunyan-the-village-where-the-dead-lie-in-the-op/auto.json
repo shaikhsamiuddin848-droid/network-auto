@@ -87,16 +87,25 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T16:38:56.938Z"
+   "at": "2026-12-31T17:58:22.795Z",
+   "started": "2026-12-31T17:02:43.853Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--trunyan-the-village-where-the-dead-lie-in-the-op/draft-preview.mp4",
+    "realPct": 74,
+    "aiPct": 9,
+    "warnings": 52,
+    "summary": "203 shots · 13.8 min · real 74% · AI 9% · graphics 12% · stock 5% · 11 video clips · 22 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 3338
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
    "request": null,
-   "at": "2026-12-31T16:38:56.939Z"
+   "at": "2026-12-31T17:58:22.796Z"
   },
   "delivery": {
    "status": "todo",
@@ -239,5 +248,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 203 shots · 13.8 min · real 65% · AI 10% · graphics 11% · stock 14% · 28 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-31T16:38:56.944Z"
+ "updated": "2026-12-31T17:58:22.796Z"
 }
