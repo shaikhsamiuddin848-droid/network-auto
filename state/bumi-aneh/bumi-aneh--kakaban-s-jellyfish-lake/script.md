@@ -28,12 +28,12 @@ Format: written + checked by a free AI (not Claude) from the raw sources (Networ
 ## Scene 4: Pengintai dengan Dua Puluh Empat Mata
 **VISUAL:** real: Tripedalia cystophora · box jellyfish underwater · mangrove roots underwater | AI: box-jellyfish-twenty-four-eyes
 
-**VO:** Di antara akar-akar bakau yang rimbun, bersembunyi pemburu kecil yang sangat lihai. Ukurannya mungil, hanya sebesar ujung jari kita. Tubuhnya berbentuk kotak dengan tentakel di setiap sudutnya. Jangan tertipu oleh ukurannya yang mini. Makhluk ini punya senjata rahasia untuk bertahan hidup di keremangan air danau. Ia memiliki banyak mata di kepalanya, mencapai dua puluh empat buah, atau setara dengan jumlah jam dalam sehari. Delapan di antaranya, atau sebanyak jumlah jari di kedua tangan kita, sangat canggih, dilengkapi lensa dan retina. Dengan penglihatan tajam ini, ia bisa melihat bayangan akar bakau dengan sangat jelas. Ia meliuk lincah di sela-sela akar untuk menyergap mangsanya. Inilah cara cerdas ia berburu di tengah labirin kayu yang gelap dan sunyi ini.
+**VO:** Di antara akar-akar bakau yang rimbun, bersembunyi pemburu kecil yang sangat lihai. Ukurannya mungil, hanya sebesar ujung jari kita. Tubuhnya berbentuk kotak dengan tentakel di setiap sudutnya. Jangan tertipu oleh ukurannya yang mini. Makhluk ini punya senjata rahasia untuk bertahan hidup di keremangan air danau. Ia memiliki banyak mata di kepalanya, mencapai dua puluh empat buah. Delapan di antaranya sangat canggih, dilengkapi lensa dan retina. Dengan penglihatan tajam ini, ia bisa melihat bayangan akar bakau dengan sangat jelas. Ia meliuk lincah di sela-sela akar untuk menyergap mangsanya. Inilah cara cerdas ia berburu di tengah labirin kayu yang gelap dan sunyi ini.
 
 ## Scene 5: Hutan Rumput di Kedalaman Keruh
 **VISUAL:** real: Halimeda algae underwater · Synaptula spinifera · cardinalfish mangrove | AI: dense-halimeda-algae-meadows
 
-**VO:** Beranjak dari labirin akar bakau, kita menyelam lebih dalam ke dasar danau. Di sini, pemandangannya berubah drastis. Dasar danau tertutup hamparan tanaman hijau yang lebat, menyerupai padang rumput bawah air yang tenang. Di sela-sela tanaman ini, kehidupan justru sangat sibuk. Berbagai makhluk berduri, mulai dari yang berbentuk bintang hingga yang merayap, hidup berdampingan. Salah satu penghuni yang paling banyak adalah hewan berbentuk tabung yang merayap lambat. Di beberapa titik, jumlahnya sangat padat, bisa mencapai dua puluh ekor dalam satu meter persegi, atau setara dengan jumlah koin yang berserakan di atas meja. Mereka berbagi ruang dengan spons berwarna merah jambu dan makhluk unik lainnya yang tidak bisa ditemukan di tempat lain.
+**VO:** Beranjak dari labirin akar bakau, kita menyelam lebih dalam ke dasar danau. Di sini, pemandangannya berubah drastis. Dasar danau tertutup hamparan tanaman hijau yang lebat, menyerupai padang rumput bawah air yang tenang. Di sela-sela tanaman ini, kehidupan justru sangat sibuk. Berbagai makhluk berduri, mulai dari yang berbentuk bintang hingga yang merayap, hidup berdampingan. Salah satu penghuni yang paling banyak adalah hewan berbentuk tabung yang merayap lambat. Di beberapa titik, jumlahnya sangat padat, bisa mencapai dua puluh ekor dalam satu meter persegi. Mereka berbagi ruang dengan spons berwarna merah jambu dan makhluk unik lainnya yang tidak bisa ditemukan di tempat lain.
 
 # LEVEL III: PASUKAN TERBALIK
 
@@ -42,12 +42,12 @@ Format: written + checked by a free AI (not Claude) from the raw sources (Networ
 
 **VO:** Di dasar danau yang sama, pemandangan ganjil lainnya menanti. Ratusan makhluk tampak tergeletak diam di atas lumpur dengan posisi terbalik, memperlihatkan tentakel yang mengarah ke atas permukaan air. Mereka adalah ubur-ubur terbalik, Cassiopea ornata. Berbeda dengan kerabatnya yang menghabiskan hidup dengan berenang bebas mengarungi kolom air, spesies ini justru memilih berbaring telentang di dasar sepanjang hari. Perilaku unik ini bukan tanpa alasan; posisi ini memungkinkan mereka menangkap sinar matahari yang menembus air dengan lebih optimal. Sinar matahari menjadi kebutuhan vital bagi kelangsungan hidup mereka, yang membuat mereka tampak seperti sekumpulan panel surya alami yang tersebar di dasar danau. Keberadaan mereka melengkapi keanekaragaman hayati yang tersembunyi di balik ketenangan air payau ini, menciptakan ekosistem yang benar-benar tak lazim.
 
+# LEVEL IV: AWAN EMAS
+
 ## Scene 7: Awan Hidup yang Mengejar Matahari
 **VISUAL:** real: Mastigias papua Kakaban · swarm of jellyfish lake · golden jellyfish underwater | AI: golden-jellyfish-sun-migration
 
 **VO:** Berbeda dengan kerabatnya yang diam di dasar, ubur-ubur emas ini justru penguasa perairan terbuka. Jutaan dari mereka berenang bersama, membentuk awan raksasa yang bergerak perlahan. Mereka sangat disiplin mengikuti perjalanan matahari setiap hari. Saat fajar, mereka naik ke permukaan di sisi timur. Sepanjang hari, mereka bergeser perlahan mengikuti arah cahaya, lalu turun kembali ke kedalaman saat malam tiba. Mengapa mereka begitu terobsesi dengan cahaya? Di dalam tubuh mereka, hidup jutaan ganggang kecil yang menjadi sumber energi utama. Tanpa sinar matahari, ganggang ini tidak bisa memasak makanan, dan ubur-ubur itu akan mati kelaparan. Jadi, perjalanan harian ini adalah cara mereka memastikan ganggang di dalam tubuhnya tetap mendapatkan sinar matahari yang cukup untuk bertahan hidup.
-
-# LEVEL IV: AWAN EMAS
 
 ## Scene 8: Siklus Abadi di Kolom Air
 **VISUAL:** real: Mastigias papua sunlight · jellyfish lake Derawan · underwater sun rays jellyfish | AI: jellyfish-life-cycle-stages
@@ -66,24 +66,24 @@ Format: written + checked by a free AI (not Claude) from the raw sources (Networ
 
 **VO:** Meskipun sudah tidak menyengat manusia, ubur-ubur ini sebenarnya masih memiliki sel penyengat. Mereka tetap membutuhkannya untuk menangkap makanan kecil seperti plankton. Namun, fungsinya sudah jauh berkurang. Bayangkan senjata yang tumpul karena jarang dipakai. Selain itu, air payau di danau ini punya peran penting. Lingkungan yang unik ini membuat racun mereka tidak lagi kuat. Protein dalam bisa mereka berubah sehingga tidak lagi berbahaya saat menyentuh kulit kita. Jadi, ubur-ubur ini tidak kehilangan senjatanya sepenuhnya, tetapi lingkungan danau telah menjinakkan racun tersebut. Mereka tetap bisa berburu mangsa kecil, namun bagi kita, mereka hanyalah makhluk lembut yang aman untuk disentuh. Inilah cara alam mengubah mereka agar bisa hidup damai di rumah barunya yang terisolasi.
 
+# LEVEL VI: PEMANGSA BAYANGAN
+
 ## Scene 11: Teror Pemangsa di Balik Bayang-Bayang
 **VISUAL:** real: Entacmaea medusivora anemone · sea anemone catching jellyfish · underwater macro anemone | AI: anemone-striking-jellyfish
 
 **VO:** Meski aman bagi manusia, danau ini sama sekali bukan surga yang damai bagi para ubur-ubur. Di balik batang bakau yang terendam dan celah batu yang gelap, ada musuh alami yang mengintai mereka tanpa henti. Predator ini adalah anemon laut pemakan ubur-ubur, Entacmaea. Ketika ubur-ubur emas atau ubur-ubur kotak melayang terlalu dekat ke pinggiran, tentakel anemon yang lengket dan beracun akan langsung menyambar kubah mereka. Pergulatan singkat terjadi di dalam air yang tenang. Begitu ubur-ubur terkunci dalam pelukan mematikan anemon, aroma mangsa yang terluka segera memicu kedatangan pemburu lain. Ikan kecil dan keong air sering kali datang mendekat, mengais dan memakan robekan daging ubur-ubur yang masih terjepit di mulut anemon. Di danau yang sunyi ini, hukum rimba pemangsa dan mangsa tetap berjalan tanpa ampun.
-
-# LEVEL VI: PEMANGSA BAYANGAN
 
 ## Scene 12: Lorong Rahasia Kehe Daeng
 **VISUAL:** real: Kehe Daeng Kakaban · low tide sea cave Kakaban · coral reef starfish Derawan | AI: kehe-daeng-hidden-cave
 
 **VO:** Keajaiban Pulau Kakaban ternyata tidak hanya berhenti di danau utamanya saja. Di sisi lain pulau karang ini, terdapat sebuah celah alami yang oleh penduduk setempat dinamai Kehe Daeng, yang artinya Lubang Ikan. Celah ini berupa goa karang sempit yang posisinya sangat dipengaruhi oleh pasang surut laut Kalimantan. Saat air laut pasang, celah ini terendam air sepenuhnya dan menyatu dengan deburan ombak samudra. Namun ketika air laut surut, dinding goa kapur ini akan muncul ke permukaan, menyisakan laguna dangkal yang luar biasa jernih. Di dasar laguna kecil ini, karang warna-warni dan bintang laut hidup berkumpul dalam jarak yang begitu dekat. Kehe Daeng menjadi saksi nyata bagaimana pulau karang ini terus berinteraksi dengan laut luar melalui celah-celah tersembunyi yang belum terpetakan.
 
+# LEVEL VII: ANCAMAN MANUSIA
+
 ## Scene 13: Bahaya Nyata dari Tetesan Kimiawi
 **VISUAL:** real: tourist swimming Kakaban · wooden jetty Kakaban lake · no fins sign Kakaban | AI: delicate-jellyfish-bell-rupture
 
 **VO:** Satu-satunya ancaman terbesar yang bisa memusnahkan keajaiban Danau Kakaban dalam sekejap bukanlah predator alami, melainkan manusia. Danau ini adalah ekosistem tertutup yang sangat rapuh, di mana sembilan puluh lima persen tubuh ubur-ubur hanyalah air. Karena alasan inilah, aturan ketat diberlakukan bagi siapa pun yang berkunjung. Pengunjung dilarang keras memakai krim tabir surya atau cairan anti-nyamuk, karena zat kimia yang luntur ke air adalah racun keras bagi jaringan tubuh ubur-ubur. Penggunaan sepatu katak juga diharamkan, sebab kibasan sirip renang yang kuat bisa langsung mencabik-cabik tubuh ubur-ubur yang rapuh. Bahkan penyelaman dengan tabung selam dilarang total, karena gelembung udara yang terperangkap di bawah lonceng bisa membunuh mereka seketika. Masuknya satu tetes pencemaran atau spesies asing bisa menghancurkan laboratorium alam ini selamanya.
-
-# LEVEL VII: ANCAMAN MANUSIA
 
 ## Scene 14: Pelukan Terakhir Sebuah Warisan Purba
 **VISUAL:** real: Kakaban lake wooden walkway · pristine marine lake jungle · Derawan sunset | AI: peaceful-kakaban-jellyfish-lake

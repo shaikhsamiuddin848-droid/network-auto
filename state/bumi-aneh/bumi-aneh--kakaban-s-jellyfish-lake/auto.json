@@ -32,36 +32,55 @@
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-30T17:03:47.534Z",
-   "note": "Scene 1: open with a swimmer slipping into a lake full of jellyfish, and leave the question open why nobody is stung. Scenes 2 and 3 tell the same thing (how the lake was cut off): tell it once. The lost sting is explained once only, in its own level. Every scene tells something new, as a story in everyday spoken Indonesian, with the fear ladder from level 1 to 10."
+   "status": "done",
+   "at": "2026-12-31T00:54:55.391Z",
+   "note": "approved by Claude after corrections",
+   "error": null
   },
   "voice": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-31T00:54:55.392Z"
   },
   "photos": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-31T00:54:55.394Z"
   },
   "renders": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-31T00:54:55.395Z"
   },
   "plan": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-31T00:54:55.397Z"
   },
   "draft": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-31T00:54:55.399Z"
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-31T00:54:55.400Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-31T00:54:55.401Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-31T00:54:55.403Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-31T00:54:55.404Z"
   }
  },
  "log": [
@@ -179,7 +198,12 @@
    "at": "2026-12-30T17:02:38.626Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1613 words"
+  },
+  {
+   "at": "2026-12-31T00:54:55.391Z",
+   "stage": "approve_script",
+   "note": "approved by Claude after corrections"
   }
  ],
- "updated": "2026-12-30T17:03:47.534Z"
+ "updated": "2026-12-31T00:54:55.404Z"
 }
