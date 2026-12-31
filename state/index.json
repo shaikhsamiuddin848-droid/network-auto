@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:25:55.835Z",
+ "updated": "2026-12-31T15:27:47.418Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3794,7 +3794,7 @@
    "error": null,
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
    "updated": "2026-12-31T14:29:49.580Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
    "final": null
   },
   {
@@ -3810,7 +3810,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "done",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3820,13 +3820,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T06:31:50.655Z",
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-31T15:27:00.327Z",
+   "stage": "voice",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
-   "updated": "2026-12-31T12:16:16.692Z",
+   "updated": "2026-12-31T15:27:00.327Z",
    "preview": null,
    "final": null
   },
@@ -4124,7 +4124,7 @@
    "error": null,
    "title": "El salto que nadie midió bien",
    "updated": "2026-12-31T14:44:08.469Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--angel-falls/draft-preview.mp4",
    "final": null
   }
  ]
