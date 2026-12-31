@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:18:44.975Z",
+ "updated": "2026-12-31T21:30:52.942Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4138,8 +4138,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4150,13 +4150,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T17:07:13.097Z",
-   "stage": "factcheck",
+   "since": "2026-12-31T21:30:43.530Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-31T17:07:13.097Z",
+   "title": "Why Africa Has So Many Straight Line Borders",
+   "updated": "2026-12-31T21:30:43.530Z",
    "preview": null,
    "final": null
   },
