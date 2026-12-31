@@ -26,14 +26,14 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T12:57:37.506Z",
+   "at": "2026-12-31T19:59:32.320Z",
    "note": "rewritten from the sources",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-31T12:57:37.509Z",
+   "at": "2026-12-31T19:59:32.323Z",
    "note": "read and approved",
    "error": null,
    "request": null
@@ -42,7 +42,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T13:34:50.122Z",
-   "at": "2026-12-31T13:36:56.186Z",
+   "at": "2026-12-31T19:59:32.324Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
@@ -55,7 +55,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T14:45:12.847Z",
-   "at": "2026-12-31T14:53:44.752Z",
+   "at": "2026-12-31T19:59:32.326Z",
    "result": {
     "photos": 174,
     "searched": 45
@@ -68,7 +68,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T14:59:59.164Z",
-   "at": "2026-12-31T15:01:06.381Z",
+   "at": "2026-12-31T19:59:32.328Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 39,
@@ -82,53 +82,44 @@
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-31T16:00:54.367Z",
+   "at": "2026-12-31T19:59:32.330Z",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 160 shots · 12.3 min · real 71% · AI 13% · graphics 3% · stock 13% · 17 video clips (real ≥ 33% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-31T17:22:25.139Z",
-   "note": null,
-   "started": "2026-12-31T16:33:46.167Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/draft-preview.mp4",
-    "realPct": 75,
-    "aiPct": 14,
-    "warnings": 30,
-    "summary": "161 shots · 12.3 min · real 75% · AI 14% · graphics 3% · stock 8% · 12 video clips · 19 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 2918
+   "at": "2026-12-31T19:59:32.331Z",
+   "note": null
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-31T17:22:25.140Z",
+   "at": "2026-12-31T19:59:32.333Z",
    "note": null
   },
   "delivery": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-31T06:51:42.352Z",
+   "at": "2026-12-31T19:59:32.334Z",
    "note": null
   },
   "mix": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-31T06:51:42.354Z",
+   "at": "2026-12-31T19:59:32.335Z",
    "note": null
   },
   "finish": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-31T06:51:42.355Z",
+   "at": "2026-12-31T19:59:32.337Z",
    "note": null
   }
  },
@@ -304,5 +295,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 160 shots · 12.3 min · real 71% · AI 13% · graphics 3% · stock 13% · 17 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-31T17:22:25.140Z"
+ "updated": "2026-12-31T19:59:32.337Z"
 }
