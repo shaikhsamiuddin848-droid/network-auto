@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:26:18.629Z",
+ "updated": "2026-12-31T11:28:06.012Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3777,7 +3777,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "todo",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3787,13 +3787,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T00:34:43.080Z",
+   "since": "2026-12-31T11:27:47.996Z",
    "stage": "voice",
-   "stageStatus": "todo",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
-   "updated": "2026-12-31T11:02:43.912Z",
+   "updated": "2026-12-31T11:27:47.996Z",
    "preview": null,
    "final": null
   },
