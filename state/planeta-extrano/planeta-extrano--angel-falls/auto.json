@@ -38,10 +38,16 @@
    "note": "approved by Claude after corrections"
   },
   "voice": {
-   "status": "failed",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
-   "started": "2026-12-31T00:16:48.935Z",
-   "at": "2026-12-31T00:16:50.344Z"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T00:18:18.464Z",
+   "at": "2026-12-31T00:25:04.833Z",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)",
+   "result": {
+    "credits": 0,
+    "minutes": 12.7
+   },
+   "seconds": 406
   },
   "photos": {
    "status": "todo"
@@ -133,7 +139,12 @@
    "at": "2026-12-31T00:15:23.331Z",
    "stage": "approve_script",
    "note": "approved by Claude after corrections"
+  },
+  {
+   "at": "2026-12-31T00:18:17.812Z",
+   "stage": "voice",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)"
   }
  ],
- "updated": "2026-12-31T00:16:50.344Z"
+ "updated": "2026-12-31T00:25:04.833Z"
 }
