@@ -41,7 +41,7 @@ export function profileFor(r, voice) {
   const [bg, surf, text, muted, acc, acc2, ft, fx, fm, chWord, chStyle, sig] = look;
   const e = engineOf(r.engine), W = WRITE[r.language] || WRITE.EN;
   const fmtName = r.format.split(":")[0].trim(), fmtSpine = r.format.slice(r.format.indexOf(":") + 1).trim();
-  const range = MIN(r.length_min) || e.minutes, wpm = voice?.wpm || e.wpm;
+  const raw = MIN(r.length_min) || e.minutes, range = raw[0] >= 60 || raw[1] <= 11 ? raw : [9, 11] /* under 12 minutes (user, 31 Dec 2026) */, wpm = voice?.wpm || e.wpm;
   const words = e.id === "E7" ? [Math.round(range[0] * wpm * 0.9), Math.round(range[1] * wpm)] : [Math.round(range[0] * wpm * 0.92), Math.round(range[1] * wpm * 1.02)];
   const trend = /TREND/i.test(r.type);
   return {

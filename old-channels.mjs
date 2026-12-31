@@ -72,7 +72,7 @@ function music(id, e) {
 }
 
 for (const r of portfolio().filter((r) => O[r.id])) {
-  const o = O[r.id], dir = path.join(ROOT, "channels", r.id), old = J(path.join(dir, "profile.json")), e = engineOf(o.e), W = WRITE[r.language], [bg, surface, text, muted, accent, accent2] = o.c;
+  const o = { ...O[r.id], min: O[r.id].min[0] >= 60 ? O[r.id].min : [9, 11] }, dir = path.join(ROOT, "channels", r.id), old = J(path.join(dir, "profile.json")), e = engineOf(o.e), W = WRITE[r.language], [bg, surface, text, muted, accent, accent2] = o.c;
   const words = [Math.round(o.min[0] * o.wpm * 0.92), Math.round(o.min[1] * o.wpm * 1.02)], v = old.voice?.paid || old.voice, voice = v.id ? v : { ...v, ...v.narrator };
   const p = {
     id: r.id, displayName: old.displayName.replace(/ \(.*$/, ""), generatedBy: "projects/network-auto/old-channels.mjs", generated: new Date().toISOString().slice(0, 10),
