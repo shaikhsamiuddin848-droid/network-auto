@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:06:58.039Z",
+ "updated": "2026-12-31T17:07:20.722Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4126,6 +4126,39 @@
    "updated": "2026-12-31T16:40:34.390Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--angel-falls/draft-preview.mp4",
    "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--angel-falls/planeta-extrano--angel-falls.mp4"
+  },
+  {
+   "slug": "crooked-borders--why-africa-s-borders-have-so-many-straight-lines",
+   "channel": "crooked-borders",
+   "topic": "Why Africa's borders have so many straight lines",
+   "status": "active",
+   "added": "2026-12-31",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-31T17:07:13.097Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-31T17:07:13.097Z",
+   "preview": null,
+   "final": null
   }
  ]
 }
