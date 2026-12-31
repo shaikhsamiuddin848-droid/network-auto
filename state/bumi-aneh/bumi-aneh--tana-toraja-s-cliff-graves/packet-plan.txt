@@ -1,5 +1,5 @@
 You are the picture editor for the faceless YouTube channel BUMI ANEH (Indonesian, engine E1 Doc-VO). Video: "Tana Toraja: Saat yang Mati Masih Tinggal di Rumah".
-I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+I am attaching 10 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
 FORMAT "FEAR LADDER": places climb a 1-10 scariness ladder; scariest last
 SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Indonesian): ladder (TANGGA KETAKUTAN), counter (LEVEL).
 
@@ -192,6 +192,33 @@ a13 | AI STILL | buffalo-horns-tongkonan | Column of old stacked water buffalo h
 a14 | AI STILL | ritual-textile-offering | Traditional woven fabric draped over a weathered stone ledge inside a cave, vibrant patterns, cinematic moody lighting | scene 11
 a15 | AI STILL | bamboo-drainage-system | Close-up of weathered bamboo pipes protruding from a damp stone ledge, mossy texture, soft natural light | scene 12
 a16 | AI STILL | spirit-house-cliff | A carved wooden balcony on a limestone cliff face holding ancestral effigies, overcast sky | scene 13
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Stone boathouse beside a mountain lake Video | Stone boathouse and wooden pier beside a calm mountain lake. mountain, lake, forest, tree, boathouse, stone-house, pier, | scene 1
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Hand-knitted doll ornament Video | Hand-knitted girl doll ornament hangs among colorful crafts at a rustic market stall. doll, handmade, knitted, wooden-fa | scene 5
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Dew-covered grass in morning sunlight Video | Sunlight glistens on dew-covered green grass in a peaceful morning close-up. grass, dew, field, fog, morning, nature, su | scene 3
+v11 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sea cave and sunlit beach video | Golden sunlight shines through a sea cave onto a sandy beach as waves meet the shore. cave, beach, ocean, wave, sun, hor | scene 8
+v12 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunrise over a tranquil beach Video | Sunrise over a tranquil beach with gentle waves and reflections on wet sand. sunrise, sea, ocean, waves, beach, morning, | scene 11
+v13 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Winding mountain road in Vietnam Video | Aerial view of a winding mountain road through the forested landscape of Hà Giang, Vietnam. dirt road, mountain path, st | scene 2
+v15 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Woman's portrait in red light Video | Woman's portrait in dramatic red light against a dark background. woman, model, look, face, eyes, head, adult, pose, por | scene 5
+v14 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Drilling a hole in a wooden board Video | A carpenter measures and marks a wooden board before drilling a hole. wood, drilling, drill bit, spade bit, measuring, r | scene 4
+v16 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunset waves on a rocky shore Video | Golden sunset over the sea as waves wash across a rocky shore. sea, rocky shore, wave, sunset, sunlight, reflection, roc | scene 6
+v17 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Wild rabbit among rocks Video | A wild rabbit sits among rocks and grooms itself in its natural habitat. rabbit, wild rabbit, brown fur, long ear, rock, | scene 8
+v18 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Brown hare hopping along a gravel path Video | An alert brown hare hops away along a gravel path through grassy countryside. hare, brown hare, European hare, wildlife, | scene 10
+v20 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Winding mountain road aerial view Video | Aerial view of a winding mountain road crossing green slopes and a deep valley. mountain, road, landscape, nature, aeria | scene 1
+v21 | VIDEO CLIP 6.77s, STOCK | VIDEO CLIP: Ornate crucifix and baptismal font video | Ornate crucifix and metal baptismal font in soft church light. baptism, religion, christening, christian, church, cathol | scene 2
+v24 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Colorful Love Locks by the Sea Video | Colorful love locks hang from a coastal railing beside the sea. padlock, love-lock, fence, railing, chain, romance, love | scene 5
+v25 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Stone Moai Statues Under a Blue Sky Video | Stone Moai statues rise against a vivid blue sky filled with clouds. Moai, Easter Island, Rapa Nui, stone statue, sculpt | scene 6
+v23 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Golden waves washing ashore Video | Golden sunlight reflects on gentle waves washing over a sandy beach. sea, wave, golden, sand, sunrise, ocean, water, sur | scene 11
+v26 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Full moon through tree branches Video | A bright full moon glows through clouds and bare tree branches in a dark night sky. full-moon, night, spooky, woods, for | scene 7
+v28 | VIDEO CLIP 7s, STOCK | VIDEO CLIP: Opening an old leather book Video | Hands open an old leather book on a wooden table in warm light. book, paper, old, pages, antique, vintage, wood, retro,  | scene 9
+v27 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Subway ride through a Seoul tunnel Video | View from a moving subway train traveling through a lit tunnel in Seoul. subway, Seoul, tunnel, train, metro, railway, u | scene 8
+v30 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Antique book by candlelight Video | A hand opens an antique book by warm candlelight in a dark room. antique, book, candlelight, compass, gold, ring, hand,  | scene 11
+v29 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Women with a selfie stick Video | Women walk through an outdoor market as one holds a smartphone on a selfie stick. woman, friend, hijab, headscarf, smart | scene 10
+v31 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Night staircase in a Venice alley Video | A dimly lit stone staircase rises through a narrow Venice alley at night. Venice, Italy, staircase, stair, alley, night, | scene 1
+v32 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Tropical rice field and coconut palms Video | A lush green rice field and coconut palms frame a tropical village beneath a cloudy blue sky. coconut, ricefield, countr | scene 2
+v33 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Winter walk through Yahiko Shrine in Japan Video | Walk through the snowy courtyard of Yahiko Shrine in Japan, surrounded by forest. Shinto shrine, Yahiko Shrine, Japan, w | scene 4
+v34 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Starry sky over the Japanese Alps timelapse Video | Timelapse of a starry sky and clouds flowing over mountain peaks in the Japanese Alps. mountain, starry-sky, Japanese-Al | scene 6
+v35 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial view of a rice valley in Vietnam Video | Aerial view of green rice fields, villages and a river among mountains in northern Vietnam. vietnam, nature, valley, lan | scene 8
+v36 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Moose in a frosty winter forest Video | A moose browses in a frosty clearing in a winter forest. moose, wildlife, nature, forest, snow, animals, outdoors, antle | scene 9
 
 ========== NARRATION (start time in seconds | sentence) ==========
 SCENE 01 (length 61.3s)
