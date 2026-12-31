@@ -1,21 +1,21 @@
 🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude
 
-# Script + fact check: planeta-extrano--cano-cristales-the-river-of-five-colours (free AI, 2026-12-29)
+# Script + fact check: planeta-extrano--cano-cristales-the-river-of-five-colours (free AI, 2026-12-31)
 
-- S1: Ubicación en Serranía de la Macarena, Meta, Colombia; afluente del Guayabero, cuenca del Orinoco; descubierto en 1969 por ganaderos; llamado río de los cinco colores o arcoíris líquido; lecho coloreado de julio a noviembre; más de 16.000 visitantes en 2016. S1, S2, S4.
-- S2: Descubrimiento en 1969 por ganaderos; pinturas rupestres inexploradas en la zona escarpada. S1, S2.
-- S3: Rocas de cuarcita de 1.200 millones de años; extensión occidental del Escudo Guayanés. S1, S2.
-- S4: Frontera de Andes, Llanos y Amazonia; 420 especies de aves, 10 de anfibios, 43 de reptiles, 8 primates. S1, S2.
-- S5: Marmitas de gigante formadas por minerales duros girando en cavidades; sector Los Ochos. S1, S2, S5, S6.
-- S6: Planta Macarenia clavigera (sinónimo Rhyncholacis clavigera); identificada por el biólogo Jesús Idrobo. S1, S2, S8.
-- S7: Ciclo de vida de la planta: hojas verdes al ser jóvenes, tonos amarillos por minerales, senescencia vegetal que muestra rojo carmesí. S8.
-- S8: Seis colores visuales: rojo, amarillo, verde, negro (agua), azul (cielo), blanco (espuma). S2.
-- S9: Claridad del agua por falta de nutrientes y sedimentos; presencia temporal de peces pequeños desde el Guayabero en época de lluvias. S1, S2.
-- S10: Andrés Hurtado García recorrió el sendero en 1989 inspirado por Alfredo Quiroga; columnas en El Tiempo e Iberia; libro Caminando Colombia (2012). S2.
-- S11: Más de 16.000 visitantes en 2016. S1, S7.
-- S12: Desembocadura sin colores en la vereda La Cachivera a la altura del camino real / carretera. S2.
-- S13: Lluvias moderadas aumentan el caudal rápidamente; otros caños con plantas rojas incluyen caño Indio, caño Yarumales y caño Canoas. S2.
-- S14: Cierre con llamada de suscripción corta y tono sobrio, ajustado estrictamente a fuentes.
-- Cambios respecto a borradores: se eliminaron datos no respaldados y se unificaron las cifras de visitantes (16.000 en 2016) y la autoría del descubrimiento (ganaderos en 1969, promoción por Andrés Hurtado García en 1989).
+- S1: "1969 by a group of cattle farmers", "from the end of July through November", "Rhyncholacis clavigera (syn. Macarenia clavigera)", "more than 16,000 visitors in 2016".
+- S2: "no alcanza los 100 km de longitud ni sobrepasa los 20 m de ancho", "1989", "Andrés Hurtado García", "1200 millones de años".
+- S3: "rocas de la Macarena alcanzan los 1200 millones de años", "Escudo Guyanés".
+- S4: "420 species of birds, 10 species of amphibians, 43 species of reptiles, and eight primates", "border of three large ecosystems... Andes, the Llanos, and the Amazon rainforest".
+- S5: "sector conocido como 'Los Ochos'", "marmitas de gigante".
+- S6: "Macarenia clavigera", "hojas verdes brillantes".
+- S7: "senescencia vegetal", "color amarillo y finalmente tonalidades de un rojo carmesí profundo".
+- S8: "seis colores: rojo, amarillo y verde, por las plantas; negro, por el agua de selva... azul, por el reflejo del cielo; y blanco, por la espuma".
+- S9: "escasez de materiales de arrastre y sedimentación", "pequeños peces que en época de lluvias se aventuran río arriba".
+- S10: "Alfredo Quiroga", "Andrés Hurtado García en 1989", "Caminando Colombia (2012)".
+- S11: "más de 16,000 visitantes en 2016".
+- S12: "vereda La Cachivera, a la altura del camino real —hoy en día, una carretera".
+- S13: "basta una lluvia de moderada intensidad para que su caudal crezca... río suele decrecer con la misma rapidez", "caño Siete Machos".
+- S14: No new facts added; synthesis of established data from S1, S2, and S8.
+- Changes from draft: Removed all references to Sanctuary of Las Lajas (S3 in raw sources was incorrectly about Las Lajas instead of Caño Cristales) to strictly adhere to Caño Cristales facts. Ensured all numbers match the raw sources precisely.
 
-Result: 2125 words (~14 min), 14 scenes, 3 chapters, 25 AI stills. Title: "El río de los cinco colores que brota de la piedra"
+Result: 2105 words (~14 min), 14 scenes, 3 chapters, 14 AI stills. Title: "El río de los cinco colores que brota de la piedra"

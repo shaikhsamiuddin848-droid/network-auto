@@ -17,7 +17,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-29T17:15:07.514Z",
-   "at": "2026-12-29T22:20:03.671Z",
+   "at": "2026-12-31T11:51:51.616Z",
    "result": {
     "byClaude": true
    },
@@ -25,15 +25,15 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-31T07:19:06.337Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 2125 words",
-   "request": "Write a completely new script. The current one repeats whole sentences and reads instructions aloud. Every scene tells something new and concrete, in everyday spoken language like a storyteller talking to a friend; short sentences; max three numbers per scene; answer clearly why it is so. Never mention maps being drawn, sources or scenes.",
+   "status": "done",
+   "at": "2026-12-31T11:53:32.215Z",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 2105 words",
+   "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "todo",
-   "at": "2026-12-31T06:51:42.342Z",
+   "status": "waiting",
+   "at": "2026-12-31T11:53:32.216Z",
    "note": null,
    "error": null,
    "request": null
@@ -213,7 +213,42 @@
    "at": "2026-12-30T22:50:51.404Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: "
+  },
+  {
+   "at": "2026-12-31T11:49:21.326Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T11:49:21.327Z",
+   "stage": "factcheck",
+   "note": "Claude: 2106 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-31T11:50:02.623Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T11:50:02.625Z",
+   "stage": "factcheck",
+   "note": "Claude: 2126 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-31T11:51:51.616Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T11:51:51.617Z",
+   "stage": "factcheck",
+   "note": "Claude: 2105 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-31T11:53:32.215Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 2105 words"
   }
  ],
- "updated": "2026-12-31T07:19:06.337Z"
+ "updated": "2026-12-31T11:53:32.216Z"
 }
