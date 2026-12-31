@@ -19,3 +19,6 @@
 - Panjang adegan dan total kata: Naskah terdiri dari 13 adegan (12 adegan berdurasi normal berkisar 136–165 kata dan 1 adegan penutup pendek 88 kata). Total kata mencapai 1.880 kata, tepat di dalam rentang batas 1.656–2.448 kata.
 
 Result: 1670 words (~11 min), 13 scenes, 6 chapters, 24 AI stills. Title: "Mengapa Pasir Pantai Komodo Berwarna Merah Muda?"
+
+## Rewrite by Claude, 2026-12-31
+Every scene rewritten so that heading and text match; ten levels; no overlap with the Komodo Island video. Facts: colour (Homotrema rubrum, Tubipora, white sand), S2, S3, S5, S6; climate, Messah water, currents, 2014 sinking, blast fishing, 12 snakes, S1; octopus S7; cobra S8; Pink Beach dive site and the Batu Bolong diver S9 (one diver's own report); anchors S10.

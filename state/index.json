@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:25:38.840Z",
+ "updated": "2026-12-31T11:26:06.731Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3759,8 +3759,8 @@
    "stageStatus": "waiting",
    "who": "user",
    "error": null,
-   "title": "The US Map Mistake That Stuck",
-   "updated": "2026-12-31T11:25:32.275Z",
+   "title": "The Piece of Minnesota Stuck Inside Canada",
+   "updated": "2026-12-31T11:23:05.654Z",
    "preview": null,
    "final": null
   },
@@ -3776,7 +3776,7 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
+    "approve_script": "done",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3787,14 +3787,14 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T10:56:24.449Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2026-12-31T00:34:43.080Z",
+   "stage": "voice",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
-   "title": "Mengapa Pasir Pantai Komodo Berwarna Merah Muda?",
-   "updated": "2026-12-31T10:56:24.449Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
+   "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
+   "updated": "2026-12-31T11:02:43.912Z",
+   "preview": null,
    "final": null
   },
   {

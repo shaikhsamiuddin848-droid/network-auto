@@ -2,97 +2,102 @@
 
 Channel: Bumi Aneh (bumi-aneh) · engine E1 Doc-VO · 12–16 min (1656–2448 words) · Indonesian
 Rules: channels/bumi-aneh/rules.md
-Title: Mengapa Pasir Pantai Komodo Berwarna Merah Muda?
-Alt titles: "Rahasia Ilmiah dan Bahaya Nyata di Pantai Merah Komodo" · "Menelusuri Tangga Bahaya di Balik Pasir Pink Pulau Komodo" · "Apa yang Sebenarnya Tersembunyi di Pantai Merah Komodo?"
-Format: written + checked by a free AI (not Claude) from the raw sources (Network Auto), see factcheck.md
+Title: Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?
+Format: rewritten by Claude from the saved sources, see factcheck.md
 
-## Scene 1: Rahasia di Balik Pasir Merah Muda
-**VISUAL:** real: Pink Beach Komodo sand close up · Komodo Island aerial coastline · Homotrema rubrum foraminifera shell | AI: microscopic-foraminifera-sand, pink-shoreline-waves
+## Scene 1: Pasir yang Salah Warna
+**VISUAL:** real: Pink Beach Komodo · Pink Beach Komodo National Park · Pantai Merah Komodo | AI: pink-sand-in-palm
 
-**VO:** Bayangkan kamu sedang berdiri di tepi pantai berpasir merah muda yang lembut, menatap perbukitan savana dan riak air laut toska yang sangat jernih. Tapi pernahkah kamu bertanya-tanya, dari mana sebenarnya warna merah muda yang ganjil itu berasal? Warnanya bukan tipuan cahaya atau pantulan batu karang semata. Warna merah muda ini lahir dari miliaran cangkang mikroskopis makhluk bersel satu bernama foraminifera, khususnya spesies Homotrema rubrum yang hidup menempel di terumbu karang. Saat organisme kecil ini mati, cangkang kalsium karbonatnya yang berwarna merah terang terlepas, dihancurkan oleh deburan ombak, lalu bercampur dengan pasir putih dari serpihan karang lain, termasuk pecahan karang merah Tubipora musica. Campuran alami itulah yang melahirkan pasir merah muda yang luar biasa langka di dunia. Namun, keindahan ini hanyalah lapisan terluar dari sebuah pulau yang sarat bahaya. Di balik keelokan Pantai Merah, ada tangga ketakutan yang harus dipanjat oleh siapa saja yang berani mendekat, di mana setiap tingkatnya membawa kita selangkah lebih dekat ke ancaman yang mematikan.
+**VO:** Ambil segenggam pasir di pantai ini, lalu dekatkan ke mata. Dari jauh, warnanya merah muda lembut, seperti perona pipi yang ditaburkan di sepanjang garis air. Dari dekat, ceritanya berubah. Sebagian besar butirnya putih. Tetapi di antaranya, ada butir-butir kecil berwarna merah tua. Butir merah itu bukan batu, dan bukan cat. Itu sisa tubuh makhluk hidup. Tempat ini bernama Pantai Merah, di sisi tenggara Pulau Komodo. Di belakangnya ada bukit savana. Di depannya ada laut yang bening. Hampir semua orang datang untuk berfoto, lalu pulang. Hari ini, kita tinggal lebih lama. Kita akan naik sepuluh tingkat, dari yang paling lembut sampai yang paling menakutkan. Ada racun, ada ular, ada arus yang bisa menarik penyelam ke bawah. Tetapi di tingkat kesepuluh, yang terancam bukan pengunjungnya. Yang terancam adalah pantainya sendiri.
 
-# LEVEL I: SENGATAN SAVANA
+# LEVEL I: SISA TUBUH
 
-## Scene 2: Sengatan Savana dan Krisis Air Tawar
-**VISUAL:** real: Savanna landscape Komodo National Park · Messah Island aerial · Komodo dry season hills | AI: extreme-heat-savanna, freshwater-jerrycans-boat
+## Scene 2: Makhluk Merah di Balik Karang
+**VISUAL:** real: Homotrema rubrum · Foraminifera shells microscope · Tubipora musica organ pipe coral | AI: red-foraminifera-on-coral
 
-**VO:** Tangga ketakutan kita mulai dari tingkat pertama, yaitu sengatan iklim savana yang membakar dan krisis air tawar yang mengintai di balik panorama indah. Wisatawan yang mendarat di pulau ini sering kali tidak menyadari betapa kejamnya cuaca lokal yang kering kerontang. Pada puncak musim kemarau, suhu udara di sekitar kawasan ini bisa menembus hingga empat puluh derajat Celsius, mengubah daratan menjadi hamparan savana cokelat yang gersang. Di pulau-pulau kecil sekitar pantai, air bersih adalah barang mewah yang sangat langka. Warga di Pulau Messah yang bertetangga, misalnya, sama sekali tidak memiliki sumber air tawar dan terpaksa membeli air bersih yang diangkut perahu jeriken dari daratan utama dengan biaya mencapai seratus ribu rupiah setiap bulan untuk satu keluarga. Ketika musim kering mencapai puncaknya, kualitas air yang memburuk kerap memicu wabah diare dan malaria. Berdiri di pasir yang indah ini tanpa bekal yang cukup bisa dengan cepat mengubah liburan impian menjadi perjuangan melawan dehidrasi ekstrem.
+**VO:** Level satu: sisa tubuh. Pelakunya bernama foraminifera. Makhluk ini hanya terdiri dari satu sel, dan kebanyakan jenisnya lebih kecil dari satu milimeter. Meski begitu, ia membangun rumahnya sendiri, sebuah cangkang dari kalsium karbonat. Jenis yang mewarnai pantai ini bernama Homotrema rubrum. Warnanya merah kuat, dan ia tumbuh menempel di karang. Ketika mati, cangkangnya lepas. Ombak menggilingnya sampai sekecil butir pasir, lalu mendorongnya ke darat. Di sana ia bercampur dengan pasir putih dari pecahan karang dan kerang. Ada juga pembantunya, yaitu karang pipa organ. Kerangkanya merah tua, dan pecahannya membuat warna pasir makin kuat. Merah bertemu putih, jadilah merah muda. Di Bermuda, jauh di Samudra Atlantik, makhluk yang sama juga memberi warna pada pantai. Tetapi di sini, menurut satu panduan pantai dunia, warna merah mudanya lebih kuat daripada di Bahama maupun di Lombok. Waktu terbaik melihatnya adalah saat pasir masih basah, di pagi hari atau menjelang senja. Di siang yang terik, warnanya memudar. Jadi, setiap kali kamu berjalan di sini, kamu menginjak rumah-rumah yang sudah kosong.
 
-## Scene 3: Kehancuran Bawah Laut oleh Bom dan Racun
-**VISUAL:** real: Blast fishing damaged coral reef Indonesia · Bleached coral rubble seafloor · Underwater coral reef Komodo | AI: underwater-blast-impact, cyanide-squirt-coral
+# LEVEL II: PANAS
 
-**VO:** Naik ke tingkat kedua, ancaman datang dari dasar laut yang menopang keberadaan pasir merah muda itu sendiri. Keberlanjutan warna pink di pantai ini sepenuhnya bergantung pada kesehatan terumbu karang, tempat jutaan foraminifera berkembang biak. Namun di bawah permukaan air yang tampak tenang, terbentang jejak kehancuran akibat keserakahan manusia. Para penyelam menemukan banyak titik terumbu karang yang hancur berkeping-keping hingga menyerupai bentang alam abu-abu yang tandus seperti permukaan bulan. Kerusakan parah ini dipicu oleh aksi nelayan ilegal yang meledakkan karang menggunakan bom rakitan berisi campuran pupuk dan minyak tanah dalam botol kaca, serta semprotan cairan sianida beracun untuk membius ikan karang. Lebih dari enam puluh pelaku penangkapan ikan ilegal sempat ditangkap oleh petugas penjaga laut. Jika terumbu karang penghasil serpihan merah ini musnah akibat bom dan racun kimia, pasir merah muda Pantai Merah perlahan akan menghilang dan tidak akan pernah pulih kembali.
+## Scene 3: Bukit yang Terbakar Matahari
+**VISUAL:** real: Komodo island savanna hills · Komodo National Park landscape · Lontar palm savanna Komodo | AI: scorched-savanna-hill
 
-# LEVEL II: PUSARAN LAUT
+**VO:** Level dua: panas. Banyak pengunjung ingin naik ke bukit di atas pantai, karena dari sanalah foto terbaiknya. Bukit itu tampak dekat. Tetapi ini salah satu daerah paling kering di Indonesia. Di musim kemarau, dari Mei sampai Oktober, suhunya bisa sekitar empat puluh derajat. Rumputnya berubah cokelat. Pohon peneduh jarang, hanya lontar yang berdiri berjauhan. Pulau-pulau di sini lahir dari gunung api, dan tanahnya kasar, naik turun. Hujan memang turun, tetapi sedikit sekali untuk ukuran negeri tropis. Karena itulah pulau ini lebih mirip padang savana daripada pulau tropis di kartu pos. Di sini, laut yang indah mudah membuat orang lupa pada satu hal sederhana. Semua air di depan mata itu asin.
 
-## Scene 4: Pusaran Arus Maut Selat Sape
-**VISUAL:** real: Sape Strait sea water currents · Nautical chart Komodo Flores · Komodo Island rocky coastline | AI: sape-strait-maelstrom, underwater-chasm-depths
+# LEVEL III: PULAU TANPA AIR
 
-**VO:** Namun, di balik ancaman kehancuran itu, Pantai Merah menyimpan geografi yang unik. Terletak di sisi tenggara Pulau Komodo, pantai ini tersembunyi di dalam teluk kecil yang menghadap ke selatan. Keajaiban warna merah mudanya tidak selalu konstan; rona pasir ini paling jelas terlihat saat air surut, terutama pada pagi hari atau saat cahaya sore mulai meredup. Jika kamu mendaki perbukitan yang mengapit teluk ini, kamu akan disuguhi kontras pemandangan yang memukau antara hamparan pasir berwarna blush on dengan perbukitan savana yang hijau kecokelatan. Meski perairannya relatif tenang dan menjadi lokasi favorit untuk snorkeling, keindahan ini tetap berada dalam pengawasan alam yang ketat. Lokasi terpencil ini menuntut usaha lebih untuk mencapainya, sebuah perjalanan yang membawa kita lebih dalam ke wilayah yang menyimpan bahaya tersembunyi di balik ketenangan air toskanya.
+## Scene 4: Air yang Datang dengan Perahu
+**VISUAL:** real: Labuan Bajo islands village · Messah island Flores · Papagarang island village | AI: jerrycans-on-wooden-boat
 
-## Scene 5: Tragedi Kapal Tenggelam Agustus 2014
-**VISUAL:** real: Tourist boat wooden hull Indonesia Flores · Flores sea rough waves · Life jackets sea rescue Indonesia | AI: sinking-tourist-vessel, stranded-survivors-sea
+**VO:** Level tiga: pulau tanpa air. Tidak jauh dari taman nasional ini ada Pulau Messah. Hampir dua ribu orang tinggal di sana, dan tidak ada air tawar sama sekali. Air minum datang dari daratan, di dalam jeriken, di atas perahu. Dalam satu catatan, setiap keluarga membayar seratus ribu rupiah sebulan untuk itu. Di kampung-kampung lain di sekitar taman, keadaannya tidak jauh berbeda. Saat kemarau, air yang tersisa makin buruk, dan banyak orang jatuh sakit. Diare dan malaria sudah lama menjadi masalah di sini. Sementara itu, usaha wisata juga memakai banyak air, dan sering membayar lebih murah per liternya daripada warga. Seorang pegiat lingkungan di Labuan Bajo pernah mengeluh. Ratusan wisatawan datang, katanya, tetapi kesulitan warga luput dari perhatian. Turis pulang membawa foto laut biru. Warga menunggu perahu air.
 
-**VO:** Di balik ketenangan permukaan air toskanya, perairan di sekitar Pantai Merah menyimpan kekayaan hayati laut yang luar biasa, menjadikannya bagian dari Segitiga Terumbu Karang dunia. Kawasan ini bukan sekadar hamparan pasir, melainkan rumah bagi keanekaragaman biota laut yang menakjubkan. Penyelam dan perenang dapat menjumpai berbagai spesies eksotis, mulai dari hiu paus yang agung, pari manta, hingga kuda laut kerdil yang sulit ditemukan. Kehidupan bawah laut di sini juga dihuni oleh makhluk-makhluk unik seperti ikan kodok badut, nudibranch yang berwarna-warni, hingga gurita cincin biru yang mempesona. Keberadaan ekosistem yang sangat kaya ini menjadikan perairan di sekitar pulau ini sebagai salah satu titik panas keanekaragaman hayati paling penting di bumi. Namun, keindahan yang tampak memanjakan mata ini menyimpan sisi lain yang lebih kelam, di mana kedamaian perairan sering kali terganggu oleh konflik kepentingan yang memanas di balik garis pantai.
+# LEVEL IV: YANG MENYAMAR
 
-# LEVEL III: TEMBAKAN MAUT
+## Scene 5: Mata di Antara Karang
+**VISUAL:** real: Pink Beach marine life · Pink Beach marine life Komodo · Frogfish Komodo | AI: frogfish-hidden-on-sponge
 
-## Scene 6: Jejak Darah dan Bentrokan Senjata
-**VISUAL:** real: Indonesian police boat patrol sea · Manggarai coast Flores sea patrol · Rusa deer Komodo savannah | AI: night-patrol-intercept, ranger-patrol-shore
+**VO:** Level empat: yang menyamar. Sekarang pakai masker, lalu masuk ke air. Di depan pantai ini airnya cukup tenang, dan banyak kapal datang untuk snorkeling. Dasarnya miring, berpasir, dengan karang di sana-sini. Airnya lebih dingin dari dugaanmu, kadang hanya dua puluh lima derajat. Awalnya kamu melihat ikan warna-warni saja. Lalu perhatikan lebih lama. Gumpalan yang kamu kira spons ternyata punya mata. Itu ikan kodok. Daun yang bergoyang pelan ternyata juga ikan, namanya ikan daun. Mereka diam, menunggu mangsa yang terlalu dekat. Saat hari mulai gelap, ikan mandarin keluar dari sela karang di air yang dangkal. Semua itu tidak berbahaya bagimu. Tetapi ada pelajaran penting di tingkat ini. Di laut ini, benda yang tampak mati belum tentu mati. Dan tidak semua yang bersembunyi di sini selembut ikan kodok.
 
-**VO:** Arus wisatawan yang terus membanjir ke kawasan ini memang membawa perubahan besar. Jumlah pendatang terus melonjak setiap tahun, membuat warga lokal kewalahan mengatur keramaian yang tak terbendung. Dulu, tempat ini mungkin terasa sunyi, namun kini perahu-perahu pengangkut turis datang silih berganti dari Labuan Bajo. Sayangnya, lonjakan pengunjung ini tidak selalu membawa berkah bagi penduduk asli. Banyak dari mereka merasa tersisih karena pengelolaan pariwisata lebih banyak dikuasai oleh operator besar dari luar. Warga setempat justru harus berjuang lebih keras menghadapi kenaikan biaya hidup, sementara akses mereka ke sumber daya alam semakin dibatasi. Konflik kepentingan ini pun kian meruncing, mengubah surga yang tenang menjadi medan persaingan yang melelahkan bagi mereka yang sudah turun-temurun tinggal di sini.
+# LEVEL V: CINCIN BIRU
 
-## Scene 7: Luka Warga Asli Ata Modo
-**VISUAL:** real: Ata Modo village stilt houses Komodo · Komodo village children school · Traditional wooden houses Flores | AI: ancestral-dragon-meeting, ata-modo-gathering
+## Scene 6: Gigitan yang Tidak Terasa
+**VISUAL:** real: Blue-ringed octopus · Hapalochlaena blue rings · Hapalochlaena lunulata Indonesia | AI: blue-ringed-octopus-on-rubble
 
-**VO:** Lupakan sejenak hiruk-pikuk manusia di pantai ini. Coba perhatikan butiran pasir di bawah kakimu. Setiap butiran merah muda itu sebenarnya adalah cangkang kosong yang sangat indah. Dulunya, ini adalah rumah bagi makhluk mikroskopis bernama foraminifera. Bayangkan, organisme bersel satu ini adalah arsitek yang sangat sibuk di dasar laut. Mereka terus-menerus mengambil kalsium dari air laut untuk membangun cangkang pelindung mereka sendiri. Proses ini terjadi tanpa henti di kedalaman perairan. Saat mereka mati, cangkang yang sudah tidak terpakai itu hancur dan terbawa ombak ke tepian. Jadi, pasir yang kamu injak adalah kumpulan jutaan rumah mungil yang ditinggalkan penghuninya. Mereka bekerja keras sepanjang hidupnya, hanya untuk menjadi bagian dari keindahan pantai ini. Tanpa kerja keras makhluk sekecil debu ini, pantai kita tidak akan pernah memiliki warna merah muda yang memikat mata setiap pengunjung.
+**VO:** Level lima: cincin biru. Di perairan taman nasional ini hidup gurita cincin biru. Panjangnya hanya dua belas sampai dua puluh sentimeter. Ia pemalu, dan lebih suka bersembunyi. Kalau merasa terancam, cincin-cincin di kulitnya menyala biru terang. Itu peringatan terakhir. Racunnya sama dengan racun ikan buntal, dan satu ekor membawa cukup racun untuk membunuh lebih dari dua puluh orang dewasa. Bagian paling menakutkan justru gigitannya. Lukanya kecil, dan sering tidak sakit. Korban bisa tidak sadar sudah digigit, sampai napasnya mulai berat dan ototnya berhenti menurut. Penawarnya belum ada. Yang bisa menolong adalah bantuan napas, terus-menerus, sampai racunnya hilang dari tubuh. Untungnya, gurita ini tidak mengejar siapa pun. Ia menggigit kalau dipojokkan dan disentuh. Jadi aturannya mudah diingat. Lihat dengan mata. Jangan dengan tangan.
 
-# LEVEL IV: GERBANG TERTUTUP
+# LEVEL VI: SEMBURAN
 
-## Scene 8: Pintu Gerbang yang Tertutup Rapat
-**VISUAL:** real: Komodo National Park entrance sign Loh Liang · UNESCO World Heritage plaque Komodo · Padar island trekking trail | AI: closed-park-barrier, deserted-tourist-station
+## Scene 7: Dua Belas Jenis Ular
+**VISUAL:** real: Naja sputatrix · Trimeresurus insularis · Daboia siamensis | AI: spitting-cobra-dry-grass
 
-**VO:** Namun, keajaiban ini tidak selalu bisa dinikmati setiap saat. Kamu mungkin berpikir surga terpencil ini bisa dikunjungi kapan saja, tapi kenyataannya tidak selalu begitu. Otoritas setempat terkadang harus menutup akses ke pulau ini demi tujuan yang sangat penting. Keputusan ini diambil bukan tanpa alasan, melainkan untuk memberi kesempatan bagi ekosistem pulau agar bisa pulih dari beban pariwisata yang terlalu padat. Terlalu banyak pengunjung dalam waktu bersamaan bisa membuat alam di sini kewalahan. Jadi, sebelum kamu merencanakan perjalanan jauh ke sini, pastikan untuk selalu memeriksa status operasionalnya terlebih dahulu. Jangan sampai kamu sudah jauh-jauh datang, namun mendapati pintu masuknya terkunci rapat. Langkah ini adalah cara terbaik untuk memastikan keindahan pantai ini tetap terjaga dan tidak rusak oleh keramaian yang berlebihan.
+**VO:** Level enam: semburan. Keluar dari air belum berarti aman. Di darat, ada dua belas jenis ular. Salah satunya kobra penyembur, yang juga dikenal dengan nama kobra penyembur Komodo. Panjangnya rata-rata sedikit di atas satu meter. Kalau merasa terancam, ia berdiri, melebarkan leher, dan menyemburkan bisa ke arah lawannya. Dulu ada laporan bahwa kobra di pulau ini enggan menyembur. Pengamatan di lapangan menunjukkan sebaliknya. Ia tidak sendirian. Ada ular beludak Russell yang warnanya mirip tanah kering. Ada ular viper pohon yang melingkar diam di dahan. Di laut pun ada ular bergelang, yang berburu di air tetapi masih naik ke darat. Kebanyakan ular memilih pergi sebelum kamu melihatnya. Masalahnya muncul di jalan setapak menuju bukit foto itu, ketika mata semua orang tertuju ke laut, dan tidak ada yang melihat ke bawah.
 
-# LEVEL V: RANJAU BERBISA
+# LEVEL VII: DUA SAMUDRA
 
-## Scene 9: Ranjau Berbisa di Balik Semak Belukar
-**VISUAL:** real: Spitting cobra Naja sputatrix · Russell's viper Daboia siamensis · Trimeresurus insularis green pit viper | AI: spitting-cobra-coil, pit-viper-branch
+## Scene 8: Laut yang Tidak Rata
+**VISUAL:** real: Sape Strait · Komodo National Park sea aerial · Komodo strait current | AI: tidal-current-between-islands
 
-**VO:** Namun, terlepas dari ketidakpastian akses tersebut, pantai ini tetap menjadi anomali yang menenangkan di tengah kerasnya ekosistem Taman Nasional Komodo. Jika kamu berharap bertemu langsung dengan sang naga di sini, kemungkinan besar kamu akan kecewa, karena reptil raksasa itu jarang terlihat di area pasir ini. Fokus utamanya justru terletak pada peran ekologis foraminifera yang jauh lebih vital daripada sekadar pewarna pasir. Sebagai organisme mikroskopis, mereka berperan aktif dalam rantai makanan lokal dengan memangsa organisme yang lebih kecil, seperti diatom dan bakteri. Aktivitas mereka di antara terumbu karang menjadi fondasi bagi kehidupan laut yang lebih luas, mendukung keberlangsungan berbagai spesies ikan dan biota di kawasan ini. Tanpa peran mereka dalam ekosistem mikro ini, keseimbangan kehidupan bawah laut yang memanjakan mata di kawasan Situs Warisan Dunia UNESCO ini akan terganggu, mengubah pantai ini menjadi hamparan pasir biasa yang kehilangan daya magisnya.
+**VO:** Level tujuh: dua samudra. Dari pasir, laut di sini kelihatan jinak. Lihat petanya, dan kamu akan mengerti kenapa itu menipu. Di utara ada Samudra Pasifik. Di selatan ada Samudra Hindia. Tinggi permukaan keduanya tidak sama. Setiap kali pasang berganti, air dari satu sisi berdesakan menuju sisi yang lain. Jalannya hanya lewat celah-celah sempit di antara pulau. Hasilnya adalah arus yang termasuk paling kuat di dunia. Di Selat Sape, di sebelah barat, dasar lautnya turun sampai ratusan meter. Di sebelah timur, menuju Labuan Bajo, lautnya lebih dangkal, dan di sanalah arusnya bisa sangat berbahaya. Arah arus juga tidak tetap. Ia bisa berbelok, naik, atau turun, tergantung pasang. Pemandu yang berpengalaman membaca jam pasang dulu, baru memilih tempat menyelam. Bahkan penyelam yang sudah mahir kadang harus membatalkan rencananya. Laut ini punya jadwal. Yang tidak tahu jadwalnya akan ikut terbawa.
 
-## Scene 10: Keganasan Rantai Makanan Savana
-**VISUAL:** real: Timor deer Cervus timorensis Komodo · Rusa deer herd savannah Komodo · Komodo dragon hunting deer | AI: timor-deer-alert, predator-stalking-prey
+# LEVEL VIII: TERSEDOT
 
-**VO:** Menjaga keseimbangan ekosistem ini bukanlah tugas yang mudah bagi otoritas setempat. Tantangan logistik yang besar membayangi upaya konservasi, terutama dalam mengawasi wilayah perairan yang luas dan terpencil dari ancaman praktik penangkapan ikan ilegal. Penggunaan bom rakitan dan cairan sianida yang menghancurkan terumbu karang menjadi musuh utama, karena tanpa karang yang sehat, siklus hidup foraminifera akan terputus. Pengelolaan kawasan ini melibatkan kemitraan strategis, seperti yang pernah dilakukan bersama organisasi lingkungan internasional, untuk menciptakan sistem pariwisata yang mandiri sekaligus memperketat pengawasan. Namun, menjaga kelestarian di tengah tekanan pariwisata dan keterbatasan akses tetap menjadi pekerjaan rumah yang berat. Setiap langkah konservasi yang diambil saat ini sangat krusial untuk memastikan bahwa fondasi biologis Pantai Merah tidak hancur oleh keserakahan manusia, sehingga keajaiban mikroskopis ini tetap terjaga bagi masa depan.
+## Scene 9: Pusaran di Batu Bolong
+**VISUAL:** real: Batu Bolong Komodo dive · Komodo diving reef · Scuba diver strong current reef | AI: diver-pulled-downward
 
-# LEVEL VI: NAGA PURBA
+**VO:** Level delapan: tersedot. Batu Bolong adalah gunung bawah laut di tengah taman nasional. Dari atas, yang terlihat hanya beberapa batu. Di kiri dan kanannya, permukaan air berputar seperti dua sungai. Penyelam hanya boleh berada di sisi yang terlindung. Seorang penyelam menulis apa yang terjadi pada anggota kelompoknya di sini. Orang itu berenang mendahului pemandu, dan terlalu dekat ke tepi. Arus langsung menangkapnya. Ia terseret dari kedalaman dua puluh tujuh meter ke empat puluh delapan meter, sambil berputar kepala di bawah. Satu siripnya hilang. Tali sirip satunya robek parah. Rompi selamnya hampir terlepas dari badan. Teman-temannya tidak bisa mengejar, dan dalam sekejap ia sudah tidak kelihatan. Ia akhirnya muncul ke permukaan, sendirian, di laut lepas. Bayangkan rasanya. Di atasmu air, di bawahmu air, dan tidak ada satu pun yang bisa kamu pegang.
 
-## Scene 11: Sang Buaya Darat Purba di Pasir Merah
-**VISUAL:** real: Komodo dragon Varanus komodoensis full body · Komodo dragon head close up · Steyn van Hensbroek historic photo Komodo | AI: giant-komodo-shore, dragon-ambush-bush
+# LEVEL IX: KAPAL
 
-**VO:** Jauh sebelum kita sibuk dengan upaya konservasi saat ini, pelaut dari negeri yang sangat jauh ternyata sudah lama mengenal pulau ini. Di peta-peta navigasi kuno mereka, pulau ini selalu ditandai dengan jelas. Mereka menyematkan nama 'Comodo Island' sebagai pengingat bagi siapa pun yang melintas. Itu bukan sekadar coretan geografis, melainkan tanda bahwa tempat ini adalah titik yang harus diwaspadai. Entah karena arusnya yang ganas atau penghuni raksasa di daratannya. Nama yang tertulis di lembaran kertas tua itu pun melekat kuat hingga hari ini. Kini, label tersebut bukan lagi sekadar penanda arah bagi kapal yang lewat. Ia telah menjadi identitas bagi sebuah wilayah yang menyimpan keajaiban alam tak ternilai, yang kini menjadi tanggung jawab kita untuk terus menjaganya.
+## Scene 10: Terpisah di Laut
+**VISUAL:** real: Labuan Bajo boats · Phinisi boat Komodo · Flores Sea boat | AI: life-vests-in-open-sea
 
-## Scene 12: Yang Berubah dan Belum Terjawab
-**VISUAL:** real: Labuan Bajo harbor boats sunset · Coral reef fish biodiversity Komodo · Aerial view Komodo island bay | AI: coral-foraminifera-symbiosis
+**VO:** Level sembilan: kapal. Untuk sampai ke pantai ini, tidak ada jalan darat. Dari Labuan Bajo, perjalanannya dua sampai tiga jam dengan perahu. Ada juga kapal wisata yang berlayar empat hari, dari Lombok sampai ke Flores. Kapal-kapal seperti ini sering berangkat, tetapi catatan keselamatannya tidak selalu jelas. Pada Agustus dua ribu empat belas, salah satunya tenggelam. Penumpang dan awaknya mengapung di laut dengan jaket pelampung. Tidak ada pulau yang bisa dipijak, tidak ada perahu lain yang bisa dipegang. Lalu arus dan ombak menarik mereka ke arah yang berbeda-beda, sampai kelompok itu tercerai. Dua wisatawan hilang. Mereka datang untuk berlibur, melihat laut yang sama dengan laut di foto-foto itu. Itulah yang membuat tingkat ini berat. Bahayanya tidak bersembunyi di dalam karang atau di balik rumput. Bahayanya adalah perjalanan biasa, yang dipesan ribuan orang, dan yang hampir selalu baik-baik saja.
 
-**VO:** Kini, tanggung jawab menjaga tempat ini menjadi prioritas utama. Pemerintah tidak lagi sibuk dengan wacana tarif masuk yang sempat memicu perdebatan. Perhatian otoritas kini sepenuhnya beralih pada perlindungan terumbu karang. Ini adalah kunci agar makhluk mikroskopis yang mewarnai pasir tetap sehat dan berkembang biak. Tanpa karang yang terjaga, rumah bagi foraminifera ini akan hancur dan hilang. Kita harus memastikan ekosistem laut di sekitar pulau ini pulih sepenuhnya. Langkah ini adalah bagian dari perlindungan menyeluruh bagi Taman Nasional Komodo sebagai Situs Warisan Dunia. Dengan menjaga integritas karang dari berbagai ancaman, kita memastikan fondasi biologis keajaiban warna merah muda ini tidak musnah. Konservasi ini bukan sekadar menjaga pantai, melainkan memastikan pesona Pantai Merah tetap abadi bagi generasi mendatang yang akan datang melihatnya.
+# LEVEL X: PANTAI YANG BISA MATI
 
-## Scene 13: Garis Terakhir
-**VISUAL:** real: Pink Beach shoreline gentle waves Komodo · Twilight over Pink Beach Komodo · South coast cliffs Komodo Island | AI: solitary-pink-coast
+## Scene 11: Bom di Dalam Botol
+**VISUAL:** real: Blast fishing coral damage · Dead coral rubble reef · Coral reef Komodo National Park | AI: grey-coral-rubble-field
 
-**VO:** Pasir merah muda ini tetap terhampar tenang di pesisir selatan. Tempat ini bukan sekadar latar untuk berswafoto. Ia adalah warisan alam yang sangat rapuh. Setiap butir pasir yang kita injak adalah saksi bisu dari kehidupan mikroskopis yang telah ada ribuan tahun. Saat berdiri di sana, kita sebenarnya sedang menyentuh sejarah panjang kehidupan laut. Keindahan ini menuntut rasa hormat dari siapa pun yang datang berkunjung. Kita harus menjaga agar keajaiban ini tidak hilang karena ulah manusia. Pantai Merah adalah pengingat bahwa alam yang paling lembut pun membutuhkan perlindungan kita agar tetap abadi.
+**VO:** Level sepuluh: pantai yang bisa mati. Ingat makhluk merah di tingkat pertama. Ia menempel di karang. Kalau karangnya hancur, tidak ada tempat untuk menempel, dan tidak ada butir merah yang baru. Sekarang dengarkan ini. Pada awal dua ribu dua belas, para penyelam menemukan banyak karang di taman nasional ini sudah menjadi hamparan abu-abu, seperti permukaan bulan. Penyebabnya bom ikan. Pupuk dan minyak tanah dimasukkan ke botol bir, dinyalakan, lalu dilempar. Ikannya mengambang. Karangnya jadi puing. Yang lain memakai sianida, disemprotkan dari botol untuk membuat ikan pingsan. Dalam dua tahun, lebih dari enam puluh orang ditangkap. Satu tersangka ditembak mati, setelah melempar bom ke arah petugas. Itulah kenapa tingkat ini paling atas. Racun gurita bisa membunuh satu orang. Botol itu bisa membunuh sumber warna seluruh pantai.
+
+## Scene 12: Pengunjung yang Mencintai Terlalu Keras
+**VISUAL:** real: Komodo National Park tourists · Tourist boats Komodo · Pink Beach Komodo tourists | AI: anchor-on-coral
+
+**VO:** Bom bukan satu-satunya masalah. Ada kerusakan yang datang bersama orang-orang yang justru menyukai tempat ini. Pada dua ribu tujuh belas, sebuah laporan dari Labuan Bajo mengingatkan soal jangkar. Setiap kali jangkar jatuh di atas karang, lalu ditarik lagi, karangnya ikut terangkat dan patah. Waktu itu, di tempat seramai Pantai Merah pun, tanda lokasi untuk menjatuhkan jangkar belum disiapkan. Lalu ada kebiasaan yang kelihatannya sepele. Pengunjung diminta tidak membawa pulang pasir atau pecahan karang. Satu botol kecil rasanya tidak berarti, cuma oleh-oleh untuk di rumah. Tetapi hitunglah berapa banyak orang yang berpikir begitu. Lalu bagaimana dengan komodonya? Di pantai ini, kemungkinan bertemu komodo sangat kecil, walaupun tidak nol. Ini tetap pulaunya. Anehnya, sang naga bukan penghuni yang paling menentukan nasib pantai ini. Yang menentukan jauh lebih kecil, dan hampir tidak ada yang tahu namanya.
+
+## Scene 13: Butir Merah Terakhir
+**VISUAL:** real: Pink Beach Komodo sunset · Padar island pink beach · Komodo island coast | AI: empty-pink-beach-dusk
+
+**VO:** Jadi, kenapa pasirnya merah muda? Karena di bawah air, ada makhluk satu sel yang membangun rumah merah, mati, dan meninggalkan rumahnya untuk ombak. Selama karangnya hidup, laut akan terus mengirim butir-butir merah yang baru. Kalau karangnya mati, kirimannya berhenti. Pantainya tidak akan hilang dalam semalam. Ia hanya akan memucat, pelan-pelan, sampai suatu hari orang datang dan bertanya, kenapa dulu namanya Pantai Merah. Kalau suatu saat kamu berdiri di sana, ambil segenggam pasir itu dan dekatkan ke mata. Cari butir yang merah. Lalu kembalikan ke tempatnya. Menurutmu, tingkat mana yang paling menakutkan? Tulis di komentar.
 
 ## Sources
-- Komodo National Park — Wikipedia, 2024: https://en.wikipedia.org/wiki/Komodo_National_Park
-- Komodo (island) — Wikipedia, 2024: https://en.wikipedia.org/wiki/Komodo_(island)
-- Rahasia Pasir Pink Pulau Komodo: Keajaiban Kecil yang Mengubah Pantai — Good News From Indonesia, 2026: https://www.goodnewsfromindonesia.id/2026/08/24/rahasia-pasir-pink-pulau-komodo-keajaiban-kecil-yang-mengubah-pantai
-- Pink Beach (Pantai Merah) — World Beach Guide, 2024: https://www.worldbeachguide.com/indonesia/pink-beach-komodo.htm
-- Foraminifera — Wikipedia, 2024: https://en.wikipedia.org/wiki/Foraminifera
-
-## Research files
-- S1 Komodo National Park: https://en.wikipedia.org/wiki/Komodo_National_Park
-- S2 Komodo (island): https://en.wikipedia.org/wiki/Komodo_(island)
-- S3 Rahasia Pasir Pink Pulau Komodo, Good News From Indonesia: https://www.goodnewsfromindonesia.id/2026/08/24/rahasia-pasir-pink-pulau-komodo-keajaiban-kecil-yang-mengubah-pantai
-- S4 Pink Beach (Pantai Merah), World Beach Guide: https://www.worldbeachguide.com/indonesia/pink-beach-komodo.htm
-- S5 Foraminifera: https://en.wikipedia.org/wiki/Foraminifera
+- Komodo National Park: https://en.wikipedia.org/wiki/Komodo_National_Park
+- Rahasia Pasir Pink Pulau Komodo, Good News From Indonesia: https://www.goodnewsfromindonesia.id/2026/08/24/rahasia-pasir-pink-pulau-komodo-keajaiban-kecil-yang-mengubah-pantai
+- Pink Beach (Pantai Merah), World Beach Guide: https://www.worldbeachguide.com/indonesia/pink-beach-komodo.htm
+- Foraminifera: https://en.wikipedia.org/wiki/Foraminifera
+- Homotrema rubrum: https://en.wikipedia.org/wiki/Homotrema_rubrum
+- Organ pipe coral: https://en.wikipedia.org/wiki/Organ_pipe_coral
+- Blue-ringed octopus: https://en.wikipedia.org/wiki/Blue-ringed_octopus
+- Javan spitting cobra: https://en.wikipedia.org/wiki/Javan_spitting_cobra
+- Diving in Komodo, Starfish.ch: https://www.starfish.ch/dive/Komodo.html
+- Komodo National Park tourism report, The Jakarta Post: https://www.thejakartapost.com/travel/2017/09/07/labuan-bajo-faces-challenges-with-rising-tourism.html

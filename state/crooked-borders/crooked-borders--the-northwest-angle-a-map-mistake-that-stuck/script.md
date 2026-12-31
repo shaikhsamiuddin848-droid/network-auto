@@ -2,95 +2,97 @@
 
 Channel: Crooked Borders (crooked-borders) · engine E1 Doc-VO · 12–16 min (1656–2448 words) · English
 Rules: channels/crooked-borders/rules.md
-Title: The US Map Mistake That Stuck
-Alt titles: "Why This US Town Is Stuck Inside Canada" · "The Strange Story of the Northwest Angle" · "How a Cartography Error Created an Exclave"
-Format: written + checked by a free AI (not Claude) from the raw sources (Network Auto), see factcheck.md
+Title: The Piece of Minnesota Stuck Inside Canada
+Alt titles: "Why Minnesota Has a Chimney" · "America Refused to Give This Mistake Back" · "The School Bus That Crosses a Border Four Times"
+Format: rewritten by Claude from the saved sources, see factcheck.md
 
-## Scene 1: The Chimney of Minnesota
-**VISUAL:** real: Northwest Angle map · Lake of the Woods aerial · Minnesota border map | AI: lonely-chimney-map
+## Scene 1: The five o'clock bus
+**VISUAL:** real: Northwest Angle Minnesota · Angle Inlet Minnesota · Lake of the Woods aerial | AI: school-bus-winter-dawn
 
-**VO:** Children living in a tiny corner of the United States ride a school bus that crosses an international border four times every single day. This strange daily routine happens in the Northwest Angle, a jagged chunk of Minnesota that is completely cut off from the rest of the state by water. Anyone driving there from the American mainland must take a long detour through Canada. The area spans nearly six hundred square miles, but most of it is water. According to the two thousand twenty United States Census, just one hundred forty-nine people make their permanent homes here among dense forests and rocky islands. On its western and northern sides, this isolated American community is tightly wrapped by the Canadian province of Manitoba. On this side of the border, residents rely on remote fishing lodges and unpaved roads. On that side, Canadian provincial territory stretches away toward the vast wilderness of the north. Why does this bizarre American exclave exist, and how did a map mistake trap a piece of Minnesota inside another country? The answer goes back to the peace negotiations that ended the American Revolutionary War.
+**VO:** At five in the morning, a few children in Minnesota set off for school. Their bus rolls down a gravel road, and leaves the United States. It drives through the forests of Manitoba, in Canada. Then it enters the United States again, and drops them off at a school in Minnesota. In the afternoon, they do it all in reverse. That is four border crossings a day, just to get to class. Reporters who visited in twenty seventeen heard it was one of the longest school bus rides in North America. These children have not moved abroad. They live in the same state as their school. But their home is a piece of the United States that got stuck on the wrong side. So who put it there? And why has nobody ever fixed it?
 
-## Scene 2: The Faulty Mitchell Map
-**VISUAL:** real: John Mitchell map 1755 · historic map Mississippi River · 18th century cartography | AI: faulty-cartography-desk
+## Scene 2: The chimney
+**VISUAL:** real: Lake of the Woods Minnesota · Lake of the Woods islands · Minnesota northernmost point | AI: forest-peninsula-lake
 
-**VO:** Negotiators gathered to settle the peace, but they lacked a clear picture of the wilderness. To draw a line between the new country and the north, they relied on a map that was essentially a guess. The mapmakers had never actually visited the region. They sketched the lake as a simple oval, ignoring its true, jagged shape. Even worse, they placed the river far from where it actually flowed. The diplomats trusted this paper, believing it showed the world exactly as it was. They wrote the border into the agreement, expecting a simple, straight line. They had no idea that the land beneath their feet looked nothing like the drawing in front of them. This single, honest mistake turned a simple boundary line into a geographic riddle. Because the map was wrong, the border they drew on paper could never exist on the ground. It created a strange, unintended shape that would leave a piece of the country trapped in a place where it did not belong. They were trying to build a nation, but they were accidentally building a puzzle that would last for centuries.
+**VO:** It is called the Northwest Angle. The people who live there just say the Angle. Look at the top of Minnesota, and you will see a little chimney sticking up into Canada. That is it. No other part of the lower forty-eight states is as far north. On three sides there is water, the enormous Lake of the Woods. On the fourth side there is land, and that land is Canada. In the census of twenty twenty, a hundred and forty-nine people lived here. There is a tiny post office, whose sign says it is the most northerly one in the contiguous United States. There is a church, a store, and a lot of fishing boats. To drive here from the rest of Minnesota takes about sixty miles, a hundred kilometers, and almost all of them are in another country.
 
-## Scene 3: The Mapmaker's Blunder
-**VISUAL:** real: Treaty of Paris 1783 document · Benjamin Franklin portrait · historical negotiation table | AI: diplomats-paris-room
+# THE MISTAKE
 
-**VO:** Once the diplomats realized the border was impossible to find on the ground, the real trouble began. They tried to talk it out, but neither side would give up an inch of territory. The Americans refused to change the line, and the British were just as stubborn. This created a long, bitter standoff. For decades, both nations stayed locked into that original, broken agreement. They were trapped by their own words. It turned a simple mapping error into a permanent headache that lasted for generations. This wasn't just a small disagreement; it was a total diplomatic stalemate. Neither country would budge, so the border stayed in a state of limbo. They were stuck with a line that didn't exist, forced to live with a mistake that nobody knew how to fix without losing face. It was a classic case of pride preventing a solution, leaving the border in a confusing, unresolved state for a very long time.
+## Scene 3: The lake shaped like an egg
+**VISUAL:** real: Mitchell Map 1755 · Benjamin Franklin portrait · Treaty of Paris 1783 | AI: quill-and-egg-shaped-lake
 
-# LINE I THE MISTAKE
+**VO:** The story starts in Paris, in seventeen eighty-three. The American Revolution is over. Benjamin Franklin and the other negotiators have to agree on where the new country stops. In the east, that is hard enough. In the northwest, it is nearly impossible, because nobody in the room has been there. What they have is a chart by a man named John Mitchell. It shows Lake of the Woods as a neat oval, a bit like an egg. An egg has an obvious top left corner. So they write it into the treaty. The border will run through the lake to its northwesternmost point. From there, it will go straight west until it meets the Mississippi River. It is a clear, sensible sentence. There are only two things wrong with it. One is the lake. The other is the river.
 
-## Scene 4: Searching for the Missing River
-**VISUAL:** real: Lake Itasca aerial · Mississippi River source · David Thompson explorer portrait | AI: explorer-swamp-canoe
+## Scene 4: The river that was not there
+**VISUAL:** real: Lake Itasca Mississippi source · David Thompson explorer · Mississippi headwaters | AI: canoe-in-reeds
 
-**VO:** This state of unresolved limbo meant that for those on the ground, the border was not merely a diplomatic concept but a physical imposition. The boundary was eventually marked by a twenty-foot strip of clear-cut forest, creating a stark, artificial scar that sliced through rivers, valleys, and mountain ranges. This line, which surveyors struggled to keep straight, often deviated by hundreds of feet from the intended forty-ninth parallel, ignoring the complex, natural lay of the land. For early settlers and Indigenous peoples, this boundary was a tangible, often confusing presence. The Sioux, observing how this invisible force seemed to halt the American cavalry in their tracks, famously dubbed it the "Medicine Line." It was a ruthless, human-made division that forced inhabitants to navigate a rugged wilderness where political authority was defined by survey markers and cleared timber rather than the natural features they had long relied upon for their daily survival and movement across the continent.
+**VO:** Mitchell did not know where the Mississippi began. Most people guessed that it came from somewhere far to the north and west. About fifteen years after the treaty, an explorer named David Thompson went to find out. He found its northernmost source, and worked out where he was. And it turned out that the river starts well to the south of Lake of the Woods. So go back to that sentence in the treaty. Stand at the corner of the lake, and walk straight west until you reach the Mississippi. You will be walking for a very long time. You will cross the prairies, and the Rockies, and end up in the Pacific Ocean. You will never meet the river. On this side, the Americans had a border that led nowhere. On that side, so did the British.
 
-## Scene 5: Drawing the Parallel
-**VISUAL:** real: 49th parallel border marker · Anglo American Convention 1818 · international boundary sign | AI: boundary-line-forest
+## Scene 5: The offer nobody wanted
+**VISUAL:** real: Thomas Jefferson portrait · Louisiana Purchase · 49th parallel border
 
-**VO:** After years of arguing, the two countries finally agreed on a simple solution. They decided to draw the border as a straight line across the continent. They picked the forty-ninth parallel as their guide. But there was a catch. The treaty said the line had to start at the lake’s northernmost point. Because the map they used was completely wrong about the lake's shape, this requirement backfired. By forcing the border to connect to that specific spot, they accidentally left a chunk of land stranded above the line. It created a strange little chimney of American territory reaching into Canada. While the rest of the border looks like a clean cut, this isolated bulge is a permanent reminder of a bad map. It left a piece of the United States stuck on the wrong side of the fence, cut off from the rest of the country by the very line meant to define it.
+**VO:** In eighteen oh seven, the British proposed something simple. Forget the corner of the lake. Let the border follow the forty-ninth parallel, that is, one steady line of latitude, and be done with it. If the Americans had said yes, there would be no chimney today. They said no. Their reason had nothing to do with land or fish. The corner of the lake was in the treaty that had made them independent. Change one sentence of that, they felt, and what else might be changed? So the lake stayed in. In eighteen eighteen, the two sides finally made a deal. The border would start at the northwesternmost point of the lake, wherever that turned out to be. Then it would go straight south, or north if need be, to the forty-ninth parallel. Nobody knew yet which of those it was. They signed anyway.
 
-## Scene 6: The Astronomer's Geometric Test
-**VISUAL:** real: David Thompson map · Lake of the Woods survey · 19th century surveying equipment | AI: surveyors-theodolite-woods
+# THE CORNER
 
-**VO:** Living in that isolated bulge of land meant dealing with rules made by people who had never set foot there. The biggest headache was fishing. The locals relied on the lake for their livelihood, but Canadian regulations made it nearly impossible to fish without breaking the law or losing money. If you stayed at an American resort, you couldn't keep your catch, while those at Canadian resorts had different rules. It felt unfair and completely disconnected from the reality of their daily lives. The locals finally had enough of these outside restrictions that didn't fit their world. In the late nineties, they made a bold move. They threatened to leave the United States and join Canada. It was a stunt to grab attention, but it worked. The noise they made forced officials to finally sit down and fix the mess. They synchronized the regulations, making things fair for everyone on the water. It showed that even a small, forgotten community could force a change when their way of life was on the line.
+## Scene 6: Four corners, one lake
+**VISUAL:** real: Lake of the Woods shoreline · David Thompson map · Lake of the Woods bay | AI: maze-of-islands
 
-## Scene 7: Cementing the Mistake
-**VISUAL:** real: Johann Ludwig Tiarks portrait · Angle Inlet map · historical survey notes | AI: astronomer-stargazing-tent
+**VO:** Now somebody had to go and find the corner. And here the egg fell apart. The real Lake of the Woods is not an oval. It is a maze. It has more than fourteen thousand islands, and a shoreline that twists into bays, and bays inside those bays. Where is the top left corner of that? A first team went out in eighteen twenty-two, and came back without an answer. Two years later came David Thompson, the same man who had found the start of the Mississippi. He produced the first detailed chart of the lake. And he reported that there were four places that could be the northwesternmost point. Four. An international border was waiting for one. It is one thing to be lost in a forest. It is another to have measured the whole forest carefully, and still not know where you are.
 
-**VO:** But the community’s fight for fairness was only possible because of how the border was drawn in the first place. For years, the exact location of the boundary remained a mystery. Eventually, a surveyor arrived to settle the matter. He spent his time drawing lines on his charts to see which ones hit the water. He finally picked a specific spot on the shore to be the corner of the border. It was just the edge of a quiet pond. A later international agreement locked that spot in place forever. By turning a mapmaker’s guess into a fixed point on the ground, the treaty cemented the boundary. It trapped this isolated territory in a place where it did not belong, ensuring that the original error would remain a permanent part of the landscape.
+## Scene 7: The astronomer's trick
+**VISUAL:** real: Johann Ludwig Tiarks · 19th century theodolite · Northwest Angle Inlet | AI: brass-theodolite-swamp
 
-# LINE II FIXING THE LINE
+**VO:** In eighteen twenty-five, the British sent an astronomer, Johann Ludwig Tiarks. He did not need another year in a canoe. He needed a rule. Take a straight edge, he reasoned, and lay it across the lake at a slant, from southwest to northeast. Now slide it up toward the northwest. The last bit of water it touches is the corner. Everything else lies behind it. It is so simple that you could do it at a kitchen table. When he had finished, only one place passed the test. It was not a cape, or a cliff, or a great bay. It was the edge of a pond, at the end of a swampy channel called Angle Inlet. And from that pond, the border turned straight south, and cut off everything to the east. In eighteen forty-two, both countries put it in a treaty. The mistake was now official.
 
-## Scene 8: Carving Out an Isolated Exclave
-**VISUAL:** real: Webster Ashburton Treaty document · 1842 map · border demarcation | AI: treaty-signatures-ink
+## Scene 8: Would you sell it?
+**VISUAL:** real: North American Boundary Commission 1872 · boundary commission survey 1870s · US Canada border clearing | AI: border-cut-through-forest
 
-**VO:** But this border line is just a thin slice on a map. The real story of this place is hidden out on the water. The lake is filled with thousands of islands, most of them wild and untouched. These aren't just pretty rocks. They are quiet keepers of a complex past. Long before any diplomats drew lines across the water, people were already here. You can find the remains of old French outposts hidden in the trees. You can find spots where explorers and local tribes clashed in violent fights. It is a strange mix of history and nature. On some of these islands, you will even find blooming cacti growing right next to northern pine forests. The wilderness here holds onto its own memories. These islands have seen survival and conflict for centuries, completely ignoring the modern political lines that now cut through their home.
+**VO:** Fifty years later, survey crews went back to mark the whole thing on the ground. By now everyone could see how silly it was. A bit of America, cut off by water, hanging on to the side of Canada. So Britain and Canada tried again. They offered to buy it. The Americans knew very well that the Angle was not worth much. It was forest, swamp, and water. And still they refused. It was the same reason as before. This border came from the treaty of independence, and they would not touch it. So here is the thing about the famous mistake. The mistake was made in seventeen eighty-three. But it was offered a way out, at least twice, and turned it down. On that side, it was an error to be corrected. On this side, it had become a matter of principle.
 
-## Scene 9: Navigating the Cartographic Error
-**VISUAL:** real: Northwest Angle chimney shape · US Canada border clear cut · boundary monument 924 | AI: aerial-forest-water
+# THE PEOPLE
 
-**VO:** Because there are no roads connecting the area to the rest of the state, people must drive through another country and back again just to get home. It turns a simple errand into a long, international ordeal. You start in Minnesota, cross into Canada, and then loop back down into the United States. It is a strange daily rhythm that forces residents to treat their own community like a foreign land. Every time they leave or return, they have to navigate a border that separates them from the rest of their country. This isn't just a minor inconvenience; it is a fundamental part of life here. Even when the lake freezes solid, the isolation remains. During the coldest months, when the border closes, locals have even built their own temporary roads across the ice just to keep that domestic connection alive. It is a constant reminder that they are living in a place that the map forgot.
+## Scene 9: Whose land is it?
+**VISUAL:** real: Red Lake Ojibwe · Ojibwe wild rice harvest · Red Lake Reservation Minnesota | AI: wild-rice-at-water-edge
 
-## Scene 10: Automated Border Control in the Wilderness
-**VISUAL:** real: Jim's Corner kiosk · unstaffed border crossing sign · telephone border station | AI: automated-kiosk-shed
+**VO:** All this time, two governments had been discussing a place where other people already lived and traveled. The Ojibwe knew these waters long before any treaty in Paris. The French came in seventeen thirty-two, and built a small fort on an island nearby. Settlers arrived much later, and many of them gave up. In nineteen forty-five, the United States gave most of the land back to the Red Lake Band of Ojibwe. According to its chairman, that was because homesteaders had not wanted it. Today, about seventy percent of the Angle is held in trust for Red Lake. Hardly anyone lives on that part. Band members have come in season, to hunt and to pick berries. So when you hear about the Americans stuck in Canada, remember that. Most of this famous piece of Minnesota is Ojibwe land.
 
-**VO:** Because there are no guards stationed at this remote border, you are on your own when you arrive. You pull your car up to a small, lonely building that sits right on the line. There is no one there to greet you or check your trunk. Instead, you walk inside and find a simple video kiosk. You use this screen to call an official who is likely hundreds of miles away. You hold your passport up to the camera and answer their questions. You have to prove you are allowed to cross into your own country. Once the official is satisfied, they give you a special case number. You must write this down and keep it safe. It is your proof that you followed the rules. If you are ever stopped later, that little number is the only thing that keeps you out of trouble. It is a strange, high-tech way to guard a border that has no people.
+## Scene 10: The people who stayed
+**VISUAL:** real: Angle Inlet post office · Northwest Angle resort · Fort Saint Charles Minnesota | AI: log-cabin-kerosene-lamp
 
-# LINE III LIVING THERE
+**VO:** Some settlers did stay. Drought and hard times had pushed many of them out of the states nearby. They cut timber, lived off the land, and ran small resorts. What they needed, they built. A church. A school. A log post office about ten feet square. We thought we were awful poor, the postmaster once told a radio reporter, which everybody was up here. For decades there was no year-round road. In summer you came by boat, from the town of Warroad. The road was finished in the nineteen seventies. Telephones reached the mainland part in the nineties. Before that, people talked over marine radio, and everybody knew that everybody else might be listening. At night, at somebody's house, there were dances, and whoever had an instrument played. They were poor, the postmaster said, but he did not think it hurt anybody.
 
-## Scene 11: Life Around the Map Mistake
-**VISUAL:** real: Lake of the Woods islands · fishing boat water · Canadian border sign | AI: boat-drifting-mist
+## Scene 11: A border with nobody there
+**VISUAL:** real: Warroad Sprague border crossing · Manitoba gravel road forest · Northwest Angle customs | AI: lonely-shed-video-screen
 
-**VO:** Once you clear that strange digital border, you quickly learn that the real boss of this place isn't a government official. It’s the lake. Life here revolves entirely around the water. It is a massive, sprawling expanse that dictates every single move you make. In the warmer months, the community relies on motorboats to get from island to island. But when the temperature drops, the world transforms. The lake freezes solid, turning into a vast, white highway. Residents swap their boats for snowmobiles or specialized vehicles called ice bombers to cross the frozen surface. It is a constant, seasonal rhythm. You have to be ready to change how you travel at a moment’s notice. The most difficult times are the transition periods, when the ice is either forming or breaking up. During those weeks, you simply cannot travel safely by boat or by car. You are effectively cut off. It is a life lived on nature’s terms, where the seasons decide your path.
+**VO:** So how do you cross into the Angle? You leave Minnesota at Warroad and show your passport to a Canadian officer. You drive north through Manitoba, and the pavement turns to gravel. Then, somewhere in the trees, you pass back into the United States, and nobody is there. No gate. No guard. You keep going until you reach a small shed at a crossroads, called Jim's Corner. Inside is a screen. You call an officer far away, hold up your passport, and explain yourself. One visitor did all this while fighting off a swarm of giant flies. When the officer is satisfied, you get a number. Keep it. If you forget to report, the fine for entering has been as high as five thousand dollars. And when you leave, you stop at the same corner, and call Canada.
 
-## Scene 12: Educating the Next Generation in the Exclave
-**VISUAL:** real: One-room schoolhouse Angle Inlet · historic school interior · Linda LaMie teacher | AI: empty-classroom-desk
+# THE FIGHT
 
-**VO:** Life on the lake dictates how people move, but for the local children, the schedule is set by the school bell. The community keeps a single, one-room schoolhouse alive for the youngest students. It is a rare, quiet place where kids of different ages learn side by side. But this small-town experience does not last forever. When these children grow older, their education requires a major sacrifice. They must leave the Angle to attend high school in a different town. This turns their daily commute into a true international journey. Every morning, they board a bus for a trip that feels like a cross-country trek. They travel through the Canadian wilderness just to reach their classrooms. It is a grueling routine that stretches across the border and back again. For these families, getting an education is not just about books and tests; it is a long, daily commitment to crossing lines that the rest of the world barely thinks about.
+## Scene 12: The Walleye War
+**VISUAL:** real: walleye fish · Lake of the Woods fishing · ice fishing Lake of the Woods | AI: walleye-on-dock
 
-## Scene 13: A Quiet Lasting Legacy
-**VISUAL:** real: Jake's Northwest Angle resort · rustic log cabin · Lake of the Woods dock | AI: log-cabin-shoreline
+**VO:** Life here runs on one fish, the walleye. People come from all over to catch it, and the small resorts live on them. But most of the good water is Canadian. In the nineteen nineties, Ontario made a rule. If you were a visitor sleeping at a Canadian resort, you could keep your fish. If you were sleeping at an American one, you had to throw them back. On that side of the lake, it was conservation. On this side, it was ruin. One resort owner ran a restaurant called Grumpy's. If those two situations are equal and fair, he told a reporter, my name's Grumpy. Nobody in Washington seemed to be listening. So the people of the Angle looked for something that would make them listen. And they found it. They said they wanted to leave the United States, and join Canada.
 
-**VO:** Despite the complexities of its creation and the ongoing administrative hurdles of its geography, the Northwest Angle remains a treasured American frontier. From its origins in cartographic errors made by eighteenth-century diplomats to its modern reputation as a rugged haven for anglers and nature lovers, this isolated chimney of Minnesota continues to defy conventional boundaries. The region's residents maintain a fierce independence while managing the daily realities of living separated from their own country. Surrounded by Canadian waters and provincial forests, the community preserves an enduring sense of isolation. As modern technology and strict border security intersect with timeless wilderness, the Northwest Angle stands as a quiet, enduring monument to the fascinating imperfections of mapmaking. Subscribe for more strange borders on Earth.
+## Scene 13: The town that threatened to leave
+**VISUAL:** real: United States Capitol 1998 · Collin Peterson · Red Lake Minnesota
+
+**VO:** It was mostly a stunt, and it worked better than anyone expected. Television crews turned up. In nineteen ninety-eight, their congressman, Collin Peterson, brought a proposal to Congress that would let the Angle vote on leaving. But he had forgotten to ask somebody. The Red Lake Band heard about it like everyone else. We were the primary stakeholders of the area, said their chairman, Bobby Whitefeather, and we were not considered. The people with the most land had not even been told. In the end, nobody left. Minnesota threatened to charge Canada's national railway for crossing the state. Canada dropped the fishing rule. The two sides agreed on limits, and the Walleye War was over. For the first time in about two hundred years, the mistake had been useful. It was so strange that people could not ignore it.
+
+## Scene 14: When the road closed
+**VISUAL:** real: ice road Lake of the Woods · ice road truck frozen lake · Lake of the Woods winter | AI: ice-road-across-lake
+
+**VO:** Then, in twenty twenty, the pandemic closed the border. Think about what that meant here. The only road to the Angle goes through Canada. Suddenly, Americans could not drive to a part of America. The resorts lost their guests. So the locals did what they had always done, and built what they needed. In January of twenty twenty-one, they opened a road across the frozen lake. It ran for twenty-two miles, thirty-five kilometers, over nothing but ice, and it never left the United States. Drivers paid a toll to use it. The next winter they did it again, and made it even longer. It lasted until the ice went soft. And in spring and late fall, when the lake is neither water nor road, there is only one way to reach the Angle without leaving the country. You have to fly.
+
+## Scene 15: The mistake that people live in
+**VISUAL:** real: Lake of the Woods sunset · one-room schoolhouse Minnesota · Angle Inlet lake | AI: dock-at-last-light
+
+**VO:** The Angle still has a one-room school, the last public one in Minnesota. The youngest children learn there, all ages together. When they are old enough, they get on the bus. Nobody planned any of this. A mapmaker guessed at the shape of a lake. Some men in Paris believed him. An astronomer followed the rules, and found a pond. And each time someone offered to put it right, the answer was no. By now, it is hard to call it a mistake at all. It is where the bus starts.
 
 ## Sources
-- Northwest Angle — Wikipedia, 2026: https://en.wikipedia.org/wiki/Northwest_Angle
-- Angle Inlet, Minnesota — Wikipedia, 2026: https://en.wikipedia.org/wiki/Angle_Inlet,_Minnesota
-- A Not-So-Straight Story — New York Times (Frank Jacobs), 2011: https://archive.nytimes.com/opinionator.blogs.nytimes.com/2011/11/28/a-not-so-straight-story/
-- The US land lost in Canada — BBC Travel (Kristin Vuković), 2017: https://www.bbc.com/travel/article/20170824-the-us-land-lost-in-canada
-- MPR: The Northwest Angle — Minnesota Public Radio (Amy Radil), 1998: http://news.minnesota.publicradio.org/features/199808/17_radila_angle-m/
-- Northwest Angle Trip Report — Dave Covill, 2007: http://www.cohp.org/extremes/Northwest_Angle_1.html
-- Northwest Angle | MNopedia — Minnesota Historical Society (William E. Lass), 2014: https://www.mnhs.org/mnopedia/search/index/place/northwest-angle
-
-## Research files
-- S1 Northwest Angle: https://en.wikipedia.org/wiki/Northwest_Angle
-- S2 Angle Inlet, Minnesota: https://en.wikipedia.org/wiki/Angle_Inlet,_Minnesota
-- S3 A Not-So-Straight Story: https://opinionator.blogs.nytimes.com/2011/11/28/a-not-so-straight-story/
-- S4 The US land lost in Canada: https://www.bbc.com/travel/article/20170824-the-us-land-lost-in-canada
-- S5 MPR: The Northwest Angle: http://news.minnesota.publicradio.org/features/199808/17_radila_angle-m/
-- S6 Northwest Angle Trip Report: http://www.cohp.org/extremes/Northwest_Angle_1.html
-- S7 Northwest Angle | MNopedia: http://www.mnopedia.org/place/northwest-angle
+- Northwest Angle, Wikipedia: https://en.wikipedia.org/wiki/Northwest_Angle
+- Angle Inlet, Minnesota, Wikipedia: https://en.wikipedia.org/wiki/Angle_Inlet,_Minnesota
+- The Northwest Angle, Minnesota Public Radio, 1998: http://news.minnesota.publicradio.org/features/199808/17_radila_angle-m/
+- The US land lost in Canada, BBC Travel, 2017: https://www.bbc.com/travel/article/20170824-the-us-land-lost-in-canada
+- Northwest Angle, MNopedia, Minnesota Historical Society: http://www.mnopedia.org/place/northwest-angle
+- Northwest Angle trip report, Dave Covill: http://www.cohp.org/extremes/Northwest_Angle_1.html

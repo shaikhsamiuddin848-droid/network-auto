@@ -11,3 +11,7 @@
 - Changes from draft: Replaced scenes 3, 4, 7, 8, 9, 10, 11, and 12 with strictly targeted narratives focusing exclusively on the map mistake theme, utilizing only approved raw sources without breaking formatting rules.
 
 Result: 2054 words (~14 min), 13 scenes, 3 chapters, 13 AI stills. Title: "The US Map Mistake That Stuck"
+
+
+## Rewrite by Claude, 2026-12-31
+All claims from S1 to S5. The offer to buy the Angle back (1870s) and the refusal: S5. Fishing dispute 1997-98: S1, S3, S4 (years differ slightly between sources). Red Lake Band: S1, S3. School bus: S4 (2017), so told with that year. NYT article on the whole 49th parallel removed: not needed.

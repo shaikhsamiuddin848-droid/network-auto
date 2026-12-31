@@ -8,30 +8,65 @@
  },
  {
   "id": "S2",
-  "kind": "wikipedia",
-  "title": "Komodo (island)",
-  "url": "https://en.wikipedia.org/wiki/Komodo_(island)",
-  "file": "more-13.txt"
- },
- {
-  "id": "S3",
   "kind": "web",
   "title": "Rahasia Pasir Pink Pulau Komodo, Good News From Indonesia",
   "url": "https://www.goodnewsfromindonesia.id/2026/08/24/rahasia-pasir-pink-pulau-komodo-keajaiban-kecil-yang-mengubah-pantai",
   "file": "pink-1.txt"
  },
  {
-  "id": "S4",
+  "id": "S3",
   "kind": "web",
   "title": "Pink Beach (Pantai Merah), World Beach Guide",
   "url": "https://www.worldbeachguide.com/indonesia/pink-beach-komodo.htm",
   "file": "pink-2.txt"
  },
  {
-  "id": "S5",
-  "kind": "web",
+  "id": "S4",
+  "kind": "wikipedia",
   "title": "Foraminifera",
   "url": "https://en.wikipedia.org/wiki/Foraminifera",
   "file": "pink-3.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "wikipedia",
+  "title": "Homotrema rubrum",
+  "url": "https://en.wikipedia.org/wiki/Homotrema_rubrum",
+  "file": "homo-1.txt"
+ },
+ {
+  "id": "S6",
+  "kind": "wikipedia",
+  "title": "Organ pipe coral",
+  "url": "https://en.wikipedia.org/wiki/Organ_pipe_coral",
+  "file": "tub-1.txt"
+ },
+ {
+  "id": "S7",
+  "kind": "wikipedia",
+  "title": "Blue-ringed octopus",
+  "url": "https://en.wikipedia.org/wiki/Blue-ringed_octopus",
+  "file": "oct-1.txt"
+ },
+ {
+  "id": "S8",
+  "kind": "wikipedia",
+  "title": "Javan spitting cobra",
+  "url": "https://en.wikipedia.org/wiki/Javan_spitting_cobra",
+  "file": "cobra-1.txt"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Diving in Komodo, Starfish.ch",
+  "url": "https://www.starfish.ch/dive/Komodo.html",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S10",
+  "kind": "web",
+  "title": "Komodo National Park tourism report, The Jakarta Post",
+  "url": "https://www.thejakartapost.com/travel/2017/09/07/labuan-bajo-faces-challenges-with-rising-tourism.html",
+  "file": "web-8.md"
  }
 ]
