@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:32:04.227Z",
+ "updated": "2026-12-31T14:42:56.454Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3827,7 +3827,7 @@
    "error": null,
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
    "updated": "2026-12-31T12:16:16.692Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
    "final": null
   },
   {
@@ -4065,7 +4065,7 @@
    "slug": "bumi-aneh--baduy-the-village-without-technology",
    "channel": "bumi-aneh",
    "topic": "Baduy: the village without technology",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-30",
    "youtube": null,
    "uploadedAt": null,
@@ -4079,20 +4079,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-31T14:23:00.749Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Baduy: Desa yang Menolak Masa Depan",
-   "updated": "2026-12-31T14:23:00.749Z",
+   "updated": "2026-12-31T14:42:18.958Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--baduy-the-village-without-technology/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--baduy-the-village-without-technology/bumi-aneh--baduy-the-village-without-technology.mp4"
   },
   {
    "slug": "planeta-extrano--angel-falls",
