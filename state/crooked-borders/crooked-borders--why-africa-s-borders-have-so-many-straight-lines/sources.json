@@ -2,60 +2,57 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "List of extreme points of U.S. states and territories",
-  "url": "https://en.wikipedia.org/wiki/List_of_extreme_points_of_U.S._states_and_territories",
-  "file": "wiki-en-1.txt"
+  "title": "Scramble for Africa",
+  "url": "https://en.wikipedia.org/wiki/Scramble_for_Africa",
+  "file": "more-30.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Dominican Republic–Haiti border",
-  "url": "https://en.wikipedia.org/wiki/Dominican_Republic%E2%80%93Haiti_border",
-  "file": "wiki-en-2.txt"
+  "title": "Berlin Conference",
+  "url": "https://en.wikipedia.org/wiki/Berlin_Conference",
+  "file": "more-31.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Second Boer War",
-  "url": "https://en.wikipedia.org/wiki/Second_Boer_War",
-  "file": "wiki-en-3.txt"
+  "title": "Colonial Africa",
+  "url": "https://en.wikipedia.org/wiki/Colonial_Africa",
+  "file": "more-40.txt"
  },
  {
   "id": "S4",
   "kind": "web",
-  "title": "NORTH DAKOTA'S BOUNDARIES",
-  "url": "https://www.dmr.nd.gov/ndgs/ndnotes/Boundaries/Boundaries.asp",
-  "file": "web-4.md"
+  "title": "archive.org/details/bismarckeuropeandafricatheberlinafricaconference18841885andtheonsetofpartitionst",
+  "url": "https://archive.org/details/bismarckeuropeandafricatheberlinafricaconference18841885andtheonsetofpartitionst",
+  "file": "more-43.md"
  },
  {
   "id": "S5",
   "kind": "web",
-  "title": "Glad You Asked: Why does the eastern border of Utah have a kink in it? - Utah Geological Survey",
-  "url": "http://geology.utah.gov/surveynotes/gladasked/gladkink.htm",
-  "file": "web-5.md"
+  "title": "sahistory.org.za/archive/general-act-berlin-conference-west-africa-26-february-1885",
+  "url": "https://www.sahistory.org.za/archive/general-act-berlin-conference-west-africa-26-february-1885",
+  "file": "more-44.md"
  },
  {
   "id": "S6",
   "kind": "web",
-  "title": "Rose Atoll Designated a Marine National Monument",
-  "url": "https://sanctuaries.noaa.gov/news/features/0209_rose.html",
-  "file": "web-6.md"
+  "title": "dw.com/en/130-years-ago-carving-up-africa-in-berlin/a-18278894",
+  "url": "https://www.dw.com/en/130-years-ago-carving-up-africa-in-berlin/a-18278894",
+  "file": "more-45.md"
  },
  {
   "id": "S7",
   "kind": "web",
-  "title": "Geographic Names Information System",
-  "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/1418136",
-  "file": "web-7.md"
+  "title": "google.pt/books/edition/A%20History%20of%20the%20Colonization%20of%20Africa/PGJQgnh9wLIC?hl=en&gbpv=1&pg=PA28&printsec=f",
+  "url": "https://www.google.pt/books/edition/A%20History%20of%20the%20Colonization%20of%20Africa/PGJQgnh9wLIC?hl=en&gbpv=1&pg=PA28&printsec=frontcover",
+  "file": "more-46.md"
  },
  {
   "id": "S8",
   "kind": "web",
-  "title": "A Not-So-Straight Story",
-  "url": "https://opinionator.blogs.nytimes.com/2011/11/28/a-not-so-straight-story/?mtrref=www.google.com&gwh=EDA45B7961C583627809CAC1AFB872C3&gwt=pay&assetType=REGIWALL",
-  "file": "web-8.md"
+  "title": "historyisnowmagazine.com/blog/2026/1/20/what-really-drove-the-european-scramble-for-africa#:~:text=The%20economic%20logi",
+  "url": "https://www.historyisnowmagazine.com/blog/2026/1/20/what-really-drove-the-european-scramble-for-africa#:~:text=The%20economic%20logic%20was%20straightforward,economic%20priority%20of%20the%20region.",
+  "file": "more-47.md"
  }
 ]

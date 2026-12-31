@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:34:37.898Z",
+ "updated": "2026-12-31T17:53:22.971Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3761,7 +3761,7 @@
    "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
    "updated": "2026-12-31T17:01:55.828Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-northwest-angle-a-map-mistake-that-stuck/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -3781,20 +3781,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T15:37:44.701Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2026-12-31T17:27:52.415Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
-   "updated": "2026-12-31T15:37:44.701Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
+   "updated": "2026-12-31T17:27:52.422Z",
+   "preview": null,
    "final": null
   },
   {
@@ -4025,7 +4025,7 @@
    "error": null,
    "title": "Trunyan: Kuburan Tanpa Tanah di Tepi Danau Batur",
    "updated": "2026-12-31T16:38:56.944Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--trunyan-the-village-where-the-dead-lie-in-the-op/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
