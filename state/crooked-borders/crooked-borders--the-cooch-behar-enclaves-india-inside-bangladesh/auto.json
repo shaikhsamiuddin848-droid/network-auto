@@ -26,45 +26,48 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T12:06:13.049Z",
+   "at": "2026-12-31T19:15:15.350Z",
    "note": "rewritten from the sources",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-31T12:06:13.055Z",
+   "at": "2026-12-31T19:15:15.352Z",
    "note": "read and approved",
-   "error": null
+   "error": null,
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T12:24:43.929Z",
-   "at": "2026-12-31T12:27:05.515Z",
+   "at": "2026-12-31T19:15:15.354Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 12.8
    },
-   "seconds": 142
+   "seconds": 142,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T12:30:25.928Z",
-   "at": "2026-12-31T12:52:36.625Z",
+   "at": "2026-12-31T19:15:15.355Z",
    "result": {
     "photos": 140,
     "searched": 52
    },
-   "seconds": 1329
+   "seconds": 1329,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T14:58:52.622Z",
-   "at": "2026-12-31T14:59:06.034Z",
+   "at": "2026-12-31T19:15:15.357Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 12,
@@ -73,41 +76,45 @@
     "skipped": null,
     "clips": 0
    },
-   "seconds": 13
+   "seconds": 13,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-31T15:36:43.932Z",
+   "at": "2026-12-31T19:15:15.359Z",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 114 shots · 12.8 min · real 58% · AI 12% · graphics 8% · stock 22% · 26 video clips (real ≥ 33% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2026-12-31T16:03:21.729Z",
-   "at": "2026-12-31T16:58:55.166Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-cooch-behar-enclaves-india-inside-bangladesh/draft-preview.mp4",
-    "realPct": 75,
-    "aiPct": 11,
-    "warnings": 2,
-    "summary": "115 shots · 12.8 min · real 75% · AI 11% · graphics 5% · stock 9% · 12 video clips · 14 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 3332
+   "request": null,
+   "at": "2026-12-31T19:15:15.361Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-31T16:58:55.167Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T19:15:15.362Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T19:15:15.363Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T19:15:15.365Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T19:15:15.366Z"
   }
  },
  "log": [
@@ -242,5 +249,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 114 shots · 12.8 min · real 58% · AI 12% · graphics 8% · stock 22% · 26 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-31T16:58:55.167Z"
+ "updated": "2026-12-31T19:15:15.366Z"
 }
