@@ -1514,5 +1514,15 @@
   "url": "",
   "at": "2026-12-31T16:24:43.462Z",
   "from": "network-hq"
+ },
+ {
+  "id": "a7b168ea-e7a7-4461-bad3-cca1b6da5b4d",
+  "type": "approve",
+  "slug": "planeta-extrano--the-sarisarinama-sinkholes",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2026-12-31T16:52:24.215Z",
+  "from": "network-hq"
  }
 ]
