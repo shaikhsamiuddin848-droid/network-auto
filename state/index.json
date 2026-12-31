@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:54:27.842Z",
+ "updated": "2026-12-31T10:53:11.367Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3775,8 +3775,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3787,14 +3787,14 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T00:56:18.681Z",
-   "stage": "factcheck",
+   "since": "2026-12-31T10:17:49.207Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": "Pantai Merah Komodo: Tangga Ketakutan di Ujung Daftar Wisata",
-   "updated": "2026-12-31T00:56:18.681Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
+   "title": "Mengapa Pasir Pantai Komodo Berwarna Merah Muda?",
+   "updated": "2026-12-31T10:17:49.207Z",
+   "preview": null,
    "final": null
   },
   {

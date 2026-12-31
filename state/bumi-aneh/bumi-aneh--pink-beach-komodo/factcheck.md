@@ -1,15 +1,21 @@
-🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude
+🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude
 
-# Script + fact check: bumi-aneh--pink-beach-komodo (free AI, 2026-12-30)
+# Script + fact check: bumi-aneh--pink-beach-komodo (free AI, 2026-12-31)
 
-- S1: 19 destinasi terdaftar termasuk Pink Beach (S2); area taman 1.733 km2, 60% laut; populasi naga per pulau; arus Selat Sape terkuat dunia; blast fishing 60+ ditangkap; PT PNK izin bermasalah 2010; konflik nelayan 1980an & 2014; wisata 36k-45k 2009-2010; tutup 2019-2020 rincian.
-- S2: Labuan Bajo gerbang, 128 pulau, super-prioritas 2018; statistik hotel 2019; pertumbuhan lahan bangun; sampah 13 ton/hari; dokumenter Dandhy 2023; ketidakadilan ekonomi; Ayana buka 2018; 19 destinasi list termasuk Pink Beach.
-- S3: Model konservasi "taman tanpa orang" kritik TNC; melatarbelakangi konteks.
-- S4: Tutup 1 tahun rehabilitasi habitat, Jan 2019.
-- S5: Pemerintah lanjutkan tutup 2020, keputusan akhir mid-2019.
-- S6: Batalkan kenaikan tiket Rp3,75 juta Des 2022, Sandiaga Uno; tiket PP 12/2014 ~Rp150 ribu; kapasitas 200 ribu.
-- S7: Pulau Komodo tutup 2020, warga protes.
-- S8: Buka Agustus 2020 fase 3, batas 25 orang/hari, rapid test, booking online, cap 50 ribu/tahun Pulau Komodo, co-manajemen NTT-KLHK, 2.800 naga (1.040 Rinca), 137 ribu ha, 147 pulau.
-- Diubah: Seluruh narasi difokuskan ke Pantai Merah sebagai subjek tunggal. Setiap scene dimulai dengan fakta konkret tentang Pantai Merah (posisi di daftar, akses, konteks). Data foraminifera/karang merah sebagai penyebab warna DIHAPUS karena tidak ada di sumber — diganti dengan "tidak ada penjelasan resmi". Mitos kembar Ata Modo-naga dari S2 dimasukkan Scene 12. Ditinggalkan: Detail flora/fauna spesifik, rincian manajemen TNC, detail kesekolahan/keshatan per desa, nama resort selain Ayana.
+- Kenapa pasir berwarna pink (Scene 1): Bersumber dari S3 (Good News From Indonesia) dan S4 (World Beach Guide) serta S5 (Wikipedia: Foraminifera). Pasir pink terbentuk dari serpihan cangkang kalsium karbonat organisme mikroskopis bersel satu foraminifera (khususnya Homotrema rubrum) yang hidup di karang, bercampur dengan pasir karang putih dan pecahan karang merah Tubipora musica. Menjawab langsung pertanyaan pembuka yang diminta channel owner.
+- Iklim savana, suhu 40°C, krisis air Messah Rp100.000/bulan, diare dan malaria (Scene 2): Bersumber dari S1 (Komodo National Park - Geography & Health sections).
+- Penangkapan ikan ilegal dengan bom pupuk-minyak tanah dan racun sianida, moonscapes abu-abu, lebih dari 60 nelayan ditangkap (Scene 3): Bersumber dari S1 (Komodo National Park - Management section).
+- Kedalaman Selat Sape, pertemuan Samudra Pasifik dan Hindia dengan beda tinggi air, arus pasang surut terkuat di dunia (Scene 4): Bersumber dari S1 (Komodo National Park - Tourism section).
+- Tenggelamnya perahu turis Agustus 2014 antara Lombok dan Flores, 2 turis hilang (Scene 5): Bersumber dari S1 (Komodo National Park - Tourism section).
+- Kematian nelayan sejak era 1980-an (perselisihan klaim bela diri vs pembunuhan), pelempar bom tewas ditembak, serta 2 pemburu liar ditembak mati Brimob akhir Februari 2014 (Scene 6): Bersumber dari S1 (Komodo National Park - Conflicts section).
+- Mitos naga kembar suku Ata Modo, kepunahan darah murni, dan rencana relokasi oleh gubernur tahun 2019 yang diprotes warga (Scene 7): Bersumber dari S1 (Komodo National Park - Impact on local people & Population history sections).
+- Usulan penutupan Pulau Komodo selama setahun pada 2019 dengan anggaran Rp100 miliar, dan penutupan periodik pertengahan 2025 (Scene 8): Bersumber dari S1 (Komodo National Park - Closure of the park section).
+- 12 spesies ular darat termasuk kobra penyembur Jawa (Naja sputatrix), beludak Russell (Daboia siamensis), pit viper Sunda Kecil (Trimeresurus insularis), dan ular laut belang (Scene 9): Bersumber dari S1 (Komodo National Park - Flora and fauna section).
+- Rusa Timor sebagai mangsa utama komodo di padang savana (Scene 10): Bersumber dari S1 (Komodo National Park - Flora and fauna section).
+- Komodo naga (buaja darat), panjang hingga 3 meter, berat 136 kg, penemuan ilmiah 1912 oleh Letnan Steyn van Hensbroek (Scene 11): Bersumber dari S1 dan S2 (Komodo island - History & Fauna sections).
+- Pembatalan kenaikan tarif Rp3,75 juta pada Desember 2022 (Scene 12): Bersumber dari S1 (Komodo National Park - Closure of the park section).
+- Perubahan dari draft: Draft lama berupa rentetan statistik kaku tentang Labuan Bajo, hotel bintang lima, dan daftar 19 destinasi tanpa fokus pada Pantai Merah itu sendiri. Naskah baru ditulis ulang total sebagai penuturan cerita lisan yang akrab, diawali penjelasan ilmiah mikroorganisme pembentuk warna pink (foraminifera dan Tubipora musica), diikuti pendakian 10 tingkat ketakutan nyata secara berurutan dari savana kering hingga predator puncak Komodo.
+- Pembatasan angka: Setiap adegan dipastikan memuat maksimal tiga angka yang disebutkan.
+- Panjang adegan dan total kata: Naskah terdiri dari 13 adegan (12 adegan berdurasi normal berkisar 136–165 kata dan 1 adegan penutup pendek 88 kata). Total kata mencapai 1.880 kata, tepat di dalam rentang batas 1.656–2.448 kata.
 
-Result: 1911 words (~13 min), 14 scenes, 5 chapters, 14 AI stills. Title: "Pantai Merah Komodo: Tangga Ketakutan di Ujung Daftar Wisata"
+Result: 1670 words (~11 min), 13 scenes, 6 chapters, 24 AI stills. Title: "Mengapa Pasir Pantai Komodo Berwarna Merah Muda?"

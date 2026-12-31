@@ -1,79 +1,37 @@
 [
  {
-  "id": "P1",
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Komodo National Park",
+  "url": "https://en.wikipedia.org/wiki/Komodo_National_Park",
+  "file": "more-12.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Komodo (island)",
+  "url": "https://en.wikipedia.org/wiki/Komodo_(island)",
+  "file": "more-13.txt"
+ },
+ {
+  "id": "S3",
   "kind": "web",
   "title": "Rahasia Pasir Pink Pulau Komodo, Good News From Indonesia",
   "url": "https://www.goodnewsfromindonesia.id/2026/08/24/rahasia-pasir-pink-pulau-komodo-keajaiban-kecil-yang-mengubah-pantai",
   "file": "pink-1.txt"
  },
  {
-  "id": "P2",
+  "id": "S4",
   "kind": "web",
   "title": "Pink Beach (Pantai Merah), World Beach Guide",
   "url": "https://www.worldbeachguide.com/indonesia/pink-beach-komodo.htm",
   "file": "pink-2.txt"
  },
  {
-  "id": "P3",
+  "id": "S5",
   "kind": "web",
   "title": "Foraminifera",
   "url": "https://en.wikipedia.org/wiki/Foraminifera",
   "file": "pink-3.txt"
- },
- {
-  "id": "S1",
-  "kind": "wikipedia",
-  "title": "Komodo National Park",
-  "url": "https://en.wikipedia.org/wiki/Komodo_National_Park",
-  "file": "more-10.txt"
- },
- {
-  "id": "S2",
-  "kind": "wikipedia",
-  "title": "Labuan Bajo",
-  "url": "https://en.wikipedia.org/wiki/Labuan_Bajo",
-  "file": "more-16.txt"
- },
- {
-  "id": "S3",
-  "kind": "web",
-  "title": "wrm.org.uy/articles-from-the-wrm-bulletin/section1/indonesia-the-nature-conservancys-plans-in-komodo-national-park/",
-  "url": "https://wrm.org.uy/articles-from-the-wrm-bulletin/section1/indonesia-the-nature-conservancys-plans-in-komodo-national-park/",
-  "file": "more-24.md"
- },
- {
-  "id": "S4",
-  "kind": "web",
-  "title": "thejakartapost.com/travel/2019/01/21/komodo-national-park-to-be-closed-one-year-for-habitat-restoration.html",
-  "url": "https://www.thejakartapost.com/travel/2019/01/21/komodo-national-park-to-be-closed-one-year-for-habitat-restoration.html",
-  "file": "more-25.md"
- },
- {
-  "id": "S5",
-  "kind": "web",
-  "title": "thejakartapost.com/travel/2019/02/12/government-to-go-ahead-with-komodo-national-park-closure-in-2020.html",
-  "url": "https://www.thejakartapost.com/travel/2019/02/12/government-to-go-ahead-with-komodo-national-park-closure-in-2020.html",
-  "file": "more-26.md"
- },
- {
-  "id": "S6",
-  "kind": "web",
-  "title": "en.antaranews.com/news/265807/indonesia-cancels-decision-to-hike-komodo-national-park-entrance-fee",
-  "url": "https://en.antaranews.com/news/265807/indonesia-cancels-decision-to-hike-komodo-national-park-entrance-fee",
-  "file": "more-27.md"
- },
- {
-  "id": "S7",
-  "kind": "web",
-  "title": "thejakartapost.com/travel/2019/07/18/komodo-island-to-be-closed-in-2020-agency.html?src=mostviewed&pg=/",
-  "url": "https://www.thejakartapost.com/travel/2019/07/18/komodo-island-to-be-closed-in-2020-agency.html?src=mostviewed&pg=/",
-  "file": "more-29.md"
- },
- {
-  "id": "S8",
-  "kind": "web",
-  "title": "en.antaranews.com/news/155038/komodo-national-park-labuan-bajo-reopen-to-domestic-tourists-expats",
-  "url": "https://en.antaranews.com/news/155038/komodo-national-park-labuan-bajo-reopen-to-domestic-tourists-expats",
-  "file": "more-30.md"
  }
 ]

@@ -17,7 +17,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-29T23:12:58.405Z",
-   "at": "2026-12-30T02:34:21.896Z",
+   "at": "2026-12-31T10:13:56.661Z",
    "result": {
     "byClaude": true
    },
@@ -25,15 +25,15 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-31T00:56:18.681Z",
-   "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 1911 words",
-   "request": "Write a completely new script: the current one is a list of statistics. The first question to answer clearly is why the sand is pink (sources P1-P3: red shells of tiny foraminifera ground up with white coral sand). Everyday spoken Indonesian like a storyteller talking to a friend. Fear ladder Level 1 to 10 in order, one concrete story per level, scariest last, no idea repeated. Max three numbers per scene.",
+   "status": "done",
+   "at": "2026-12-31T10:17:49.205Z",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1670 words",
+   "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "todo",
-   "at": "2026-12-31T00:34:43.079Z",
+   "status": "waiting",
+   "at": "2026-12-31T10:17:49.207Z",
    "note": null,
    "error": null,
    "request": null
@@ -188,7 +188,42 @@
    "at": "2026-12-30T17:45:24.535Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 86 shots · 14.6 min · real 79% · AI 9% · graphics 1% · stock 11% · 12 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-31T10:12:43.305Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T10:12:43.306Z",
+   "stage": "factcheck",
+   "note": "Claude: 1703 words, 13 scenes"
+  },
+  {
+   "at": "2026-12-31T10:13:11.152Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T10:13:11.154Z",
+   "stage": "factcheck",
+   "note": "Claude: 1701 words, 13 scenes"
+  },
+  {
+   "at": "2026-12-31T10:13:56.661Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T10:13:56.663Z",
+   "stage": "factcheck",
+   "note": "Claude: 1670 words, 13 scenes"
+  },
+  {
+   "at": "2026-12-31T10:17:49.205Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1670 words"
   }
  ],
- "updated": "2026-12-31T00:56:18.681Z"
+ "updated": "2026-12-31T10:17:49.207Z"
 }
