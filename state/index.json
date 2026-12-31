@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:44:03.801Z",
+ "updated": "2026-12-31T14:44:07.508Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3662,7 +3662,7 @@
    "error": null,
    "title": "El río que se vuelve rojo cinco meses al año",
    "updated": "2026-12-31T13:36:56.186Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/draft-preview.mp4",
    "final": null
   },
   {
@@ -3827,7 +3827,7 @@
    "error": null,
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
    "updated": "2026-12-31T12:16:16.692Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
    "final": null
   },
   {
@@ -3893,7 +3893,7 @@
    "error": null,
    "title": "Danau Kakaban: Terperangkap Bersama Ribuan Ubur-Ubur",
    "updated": "2026-12-31T13:27:57.522Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--kakaban-s-jellyfish-lake/draft-preview.mp4",
    "final": null
   },
   {
@@ -3911,7 +3911,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3919,13 +3919,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T13:54:21.781Z",
+   "since": "2026-12-31T14:43:49.455Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "India Inside Bangladesh Inside India Inside Bangladesh",
-   "updated": "2026-12-31T13:54:21.781Z",
+   "updated": "2026-12-31T14:43:49.455Z",
    "preview": null,
    "final": null
   },
