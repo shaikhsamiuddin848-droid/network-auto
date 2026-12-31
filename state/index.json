@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:31:04.495Z",
+ "updated": "2026-12-31T09:32:52.070Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3702,10 +3702,10 @@
    "slug": "planeta-extrano--catatumbo-lightning",
    "channel": "planeta-extrano",
    "topic": "Catatumbo lightning",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-29",
-   "youtube": null,
-   "uploadedAt": null,
+   "youtube": "https://youtu.be/VSuyvW0KIEY",
+   "uploadedAt": "2026-12-31",
    "stages": {
     "research": "done",
     "script": "done",

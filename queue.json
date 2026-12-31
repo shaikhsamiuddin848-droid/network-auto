@@ -905,10 +905,12 @@
    "slug": "planeta-extrano--catatumbo-lightning",
    "channel": "planeta-extrano",
    "topic": "Catatumbo lightning",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-29",
    "started": "2026-12-29T21:45:45.611Z",
-   "doneAt": "2026-12-31"
+   "doneAt": "2026-12-31",
+   "uploadedAt": "2026-12-31",
+   "youtube": "https://youtu.be/VSuyvW0KIEY"
   },
   {
    "slug": "crooked-borders--the-northwest-angle-a-map-mistake-that-stuck",
