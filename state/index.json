@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:59:21.849Z",
+ "updated": "2026-12-31T20:19:19.563Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3926,7 +3926,7 @@
    "error": null,
    "title": "India Inside Bangladesh Inside India Inside Bangladesh",
    "updated": "2026-12-31T19:15:15.366Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-cooch-behar-enclaves-india-inside-bangladesh/draft-preview.mp4",
    "final": null
   },
   {
@@ -4223,6 +4223,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-31T19:09:53.369Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "price-explained--why-us-healthcare-is-so-expensive",
+   "channel": "price-explained",
+   "topic": "Why US healthcare is so expensive",
+   "status": "active",
+   "added": "2026-12-31",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-31T20:19:14.492Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-31T20:19:14.492Z",
    "preview": null,
    "final": null
   }

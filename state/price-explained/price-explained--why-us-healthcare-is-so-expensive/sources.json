@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Healthcare in the United States",
+  "url": "https://en.wikipedia.org/wiki/Healthcare_in_the_United_States",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Health care prices in the United States",
+  "url": "https://en.wikipedia.org/wiki/Health_care_prices_in_the_United_States",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Healthcare reform debate in the United States",
+  "url": "https://en.wikipedia.org/wiki/Healthcare_reform_debate_in_the_United_States",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Overview of U.S. Hospital Stays in 2016: Variation by Geographic Region #246",
+  "url": "https://www.hcup-us.ahrq.gov/reports/statbriefs/sb246-Geographic-Variation-Hospital-Stays.jsp",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Overview of Hospital Stays in the United States, 2011",
+  "url": "https://www.hcup-us.ahrq.gov/reports/statbriefs/sb166.jsp",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Revealing a Health Care Secret: The Price",
+  "url": "http://opinionator.blogs.nytimes.com/2013/07/31/a-new-health-care-approach-dont-hide-the-price/",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Heritage On Health, 1989",
+  "url": "https://krugman.blogs.nytimes.com/2017/07/30/heritage-on-health-1989/",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "GAO-02-536R Private Health Insurance: Number and Market Share of Carriers in the Small Group Health Insurance Market",
+  "url": "http://www.gao.gov/new.items/d02536r.pdf",
+  "file": "web-8.md"
+ }
+]
