@@ -1,0 +1,367 @@
+You are the picture editor for the faceless YouTube channel PLANETA EXTRAÑO (Spanish, engine E1 Doc-VO). Video: "Los sumideros de Sarisariñama: islas de vida en el tepuy".
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "EXPEDITION": GPS title cards; route line; 'expedition day' chapters
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Spanish): card (COORDENADAS), dateline (RUTA).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Spanish):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: vulcan, partingofthewayspart1, perigrinegrandeur, lamentation.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Spanish that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | NASA Apollo 17 Lunar Roving Vehicle.jpg | Apollo 17 mission, 12 December 1972. Astronaut Eugene A. Cernan, commander, makes a short checkout of the Lunar Roving V | 12 Decembe | scene 5
+c002 | real | RUS-2016-Aerial-SPB-Krestovsky Stadium 01.jpg | The Krestovsky Stadium, Krestovsky Island, Saint Petersburg, Russia. | 2016-07-14 | scene 1
+c003 | real | Aerial view of Somapura Mahavihara.jpg | Somapura Mahavihara, Naogaon, Bangladesh. It was designated as a UNESCO World Heritage Site in 1985. | 2021-03-01 | scene 1
+c004 | real | Yellowstone National Park (WY, USA), Old Faithful Geyser -- 2022 -- 2599.jpg | Eruption of the Old Faithful Geyser in Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on M | Taken on 2 | scene 2
+c005 | real | Sandy Hook Aerial 1 (11022025).jpg | Aerial view of Sandy Hook, the barrier spit at the northern end of the Jersey Shore in Middletown Township, Monmouth Cou | 2025-11-02 | scene 1
+c006 | real | Stegolepis albiflora Steyerm nmnhbotany 2110359 NMNH-00513000-000001.jpg | Smithsonian NMNH - Botany Dept. Name: Stegolepis albiflora Steyerm. Taxonomy: Plantae Monocotyledonae Poales Rapateaceae | 10 Feb 197 | scene 2
+c007 | real | Hydrolycus armatus Uraima Falls Venezuela.jpg | Large wild Hydrolycus armatus (payara), photographed after capture at Uraima Falls, Río Paragua, Bolívar State, Venezuel | 2012-04-10 | scene 2
+c008 | real | Churuatayekuana.jpg |  | 25 June 20 | scene 3
+c009 | real | Wild Center - 27509916661.jpg | Aerial exploration areas at the Wild Center in Tupper Lake, New York. | 2016-06-05 | scene 4
+c010 | real | Vintage military aircraft in Aburi Botanical Gardens.jpg | Vintage military aircraft, transported to the gardens four decades ago. | 2025-12-06 | scene 4
+c011 | real | Karaurín-tepui - eastern face.JPG | Eastern face of Karaurín-tepui as seen from a helicopter. Bolívar state, Venezuela. | 2015-03-23 | scene 5
+c012 | real | December Giant sinkhole collapse USGS 1972.jpg |  | scene 7
+c013 | real | Hanuman Guardian 22 Rappelling Tower.jpg | U.S. Army Soldiers from Alpha Company, 29th Brigade Engineer Battalion, 3rd Brigade Combat Team, 25th Infantry Division, | 2022-03-20 | scene 9
+c014 | real | DZRJL Caving Team at Gradišnica Cave in 1957.jpg | Participants of the Ljubljana Cave Exploration Society (DZRJL) team near the shaft of Gradišnica cave, Logatec, Slovenia | 1957-10-05 | scene 9
+c015 | real | Organising team. Scientific Wikipedian Conference in Kyiv offline. 10.jpg | Organising team posing for photos on Scientific Wikipedian Conference in Kyiv offline. 10 | 2025-11-15 | scene 10
+c016 | real | Iguana Iguana from Margarita Island.jpg | Iguana Iguana from Margarita Island. Iguana found in the wild in thickets, endemic species, endangered. | 2014-04-17 | scene 12
+c017 | real | Erosion remnants of white quartzose sandstone of Raritan formation in Patapsco R | Full frame of photo used in Plate III from Tolchester Folio, Maryland, which has the following caption: EROSION REMNANTS | 1912 | scene 13
+c018 | real | Questa Caldera margin precaldera rock.jpg | This image shows an outcrop of Paleoproterozoic (Statherian) quartz monzonite just outside the ring fracture of the Ques | 2016-10-17 | scene 13
+c019 | real | Cerro Guaiquinima, Venezuela.jpg | Sudeste do Cerro Guaiquinima, cerca de 250 km ao S de Ciudad Bolivar, na Guiana Venezuelana. Linhas brancas são as faces | 2020-01-13 | scene 15
+c020 | real | The land of scholarly literature.jpg | This is the land of scholarly literature, consists of: the large unexplored areas and small portion of overexored land. | 2020-11-28 | scene 15
+c021 | real | Hoja 7440 - CIUDAD BOLÍVAR, SOLEDAD - DCN 1971.jpg | Official topographic maps of Venezuela, at scale 1:100.000. | 1971 | scene 2
+c022 | real | Basket tray with mado fedi (jaguar face) motif, Yekuana, Paragua River, Venezuel | Exhibit in the Spurlock Museum, University of Illinois at Urbana-Champaign - Urbana-Champaign, Illinois, USA. This work  | 2015-06-14 | scene 3
+c023 | real | Danish Red Cross plain.jpg |  | scene 4
+c024 | real | Falcon 9 first stage at LZ-1(two).jpg | First stage of a Falcon 9 Full Thrust rocket on Landing Zone 1 (LZ-1). The stage landed successfully after launching 11  | 2015-12-22 | scene 5
+c025 | real | Sinkhole di SItujuah Batua 02.jpg | A giant sinkhole in a local rice farming area in Jorong Tepi, Nagari Situjuah Batua, Situjuah Limo Nagari, Limapuluh Kot | 2026-01-17 | scene 7
+c026 | real | Air Assault Rappelling in Romania (7531501).jpg | U.S. Army Soldiers engage in rappelling during Phase Three of Air Assault School in Mihail Kogalniceanu Airbase, Romania | Taken on 2 | scene 9
+c027 | real | Tomaž Planina in Križna jama cave 1974.jpg | Tomaž Planina in Kittlova brezna, the lower level of Križna jama cave, Slovenia, in a tunnel with scallops on the walls. | 1974-12-30 | scene 9
+c028 | real | Organising team. Scientific Wikipedian Conference in Kyiv offline. 9.jpg | Organising team posing for photos on Scientific Wikipedian Conference in Kyiv offline. 9 | 2025-11-15 | scene 10
+c029 | real | List of endemic species of Montenegro Flora.png | List of endemic species of Montenegro Flora | 2026-01-24 | scene 12
+c030 | real | Steatornis caripensis MHNT ZON STEA 1.jpg | taxidermied specimen, oilbird, size : 34 x 11 x 17 cm | scene 12
+c031 | real | BIF (jaspilite meta-BIF, Paleoproterozoic Minas Gerais.jpg | Hollywood Granite - jaspilite meta-BIF (locally called itabirite) from the Paleoproterozoic-aged Minas Supergroup in the | 2012-01-23 | scene 13
+c032 | real | PSM V68 D055 Map of alaska showing unexplored areas in 1895.png | Map of Alaska showing unexplored areas in 1895 | between 19 | scene 15
+c033 | real | Ilú Tepuy (19988773654).jpg | The Ilú–Tramen Massif is a tepui massif in Bolívar state, Venezuela.[1] It forms part of the Eastern Tepuis chain and co | 2015-08-07 | scene 1
+c034 | real | Jerusalem-2013(2)-Aerial-Temple Mount-(south exposure).jpg | Southern aerial view of the Temple Mount (Hebrew: הַר הַבַּיִת‎, Har HaBáyit, Arabic: الحرم الشريف‎, al-Ḥaram al-Šarīf), | 2013-11-15 | scene 1
+c035 | real | Bell Works Complex Top-Down Aerial (110125).jpg | Top-down (nadir) aerial view of Bell Works, the former Bell Labs Holmdel Complex, in Holmdel Township, Monmouth County,  | 2025-11-01 | scene 1
+c036 | real | Panoramic view of Miranda Park, Caracas.JPG | Panoramic view of Miranda Park, Caracas | 2014-05-21 | scene 2
+c037 | real | Hoja 7439 - SUR DE CIUDAD BOLÍVAR - DCN 1970.jpg | Official topographic maps of Venezuela, at scale 1:100.000. | 1970 | scene 2
+c038 | real | Sinkhole di SItujuah Batua 01.jpg | A giant sinkhole in a local rice farming area in Jorong Tepi, Nagari Situjuah Batua, Situjuah Limo Nagari, Limapuluh Kot | 2026-01-17 | scene 7
+c039 | real | FBI SWAT members rappelling from a helicopter in 1974.jpg | FBI SWAT members rappelling from a helicopter in 1974 | 1974 | scene 9
+c040 | real | Mulut Gua di Sanghyang Kenit.jpg | Cave entrance at Sanghyang Kenit. The starting point for cave exploration. | 2025-09-28 | scene 9
+c041 | real | Organising team. Scientific Wikipedian Conference in Kyiv offline. 8.jpg | Organising team posing for photos on Scientific Wikipedian Conference in Kyiv offline. 8 | 2025-11-15 | scene 10
+c042 | real | List of endemic species of Montenegro Fungi.png | List of endemic species of Montenegro Fungi | 2026-01-24 | scene 12
+c043 | real | Oilbird (Steatornis caripensis).jpg | Oilbird (Steatornis caripensis) | 2009-10-20 | scene 12
+c044 | real | Chert and stromatolite-rich dolomite rock (Pelindaba Rock).jpg | Chert-bearing and stromatolithic Dolostone (“Pelindaba Rock”), probably from the Malmani Formation (Paleoproterozoic), s | 2019-09-30 | scene 13
+c045 | real | PSM V68 D056 Map of alaska showing unexplored areas in 1905.png | Map of Alaska showing unexplored areas in 1905 | between 19 | scene 15
+c046 | real | Tepuy Yuruaní (20561438491).jpg | Yuruaní-tepui, also known by the Pemón name Iwalkarima, Iwalecalima or Iwarkárima, is a tepui of the Eastern Tepuis chai | 2015-08-07 | scene 1
+c047 | real | Bergtocht van Peio Paese naar Lago Covel (1,839 m) in het Nationaal park Stelvio | Mountain walk from Pejo to Lago Covel (1,839 m) in the Stelvio National Park (Italy). Lago Covel (1,839 m). | 2016-09-19 | scene 2
+c048 | real | Hoja 7338 - RÍO ARO, CARRETERA CD BOLÍVAR-MARIPA - DCN 1977.jpg | Official topographic maps of Venezuela, at scale 1:100.000. | 1977 | scene 2
+c049 | real | Operation Market Garden 80th Anniversary- Opening Ceremony (8639788).jpg | A vintage aircraft flies overhead during the opening ceremony for the 80th anniversary commemoration of Operation Market | Taken on 1 | scene 4
+c050 | real | A plaque in Machico at the site of the first landing of the Portuguese in Madeir | A plaque in Machico at the site of the first landing of the Portuguese in Madeira. | 2018-01-14 | scene 5
+c051 | real | Catigbian 1 earthquake.JPG | Giant sinkhole formed after the October 15, 2013, earthquake; Catigbian, Bohol, Philippines | 2013-12 | scene 7
+c052 | real | Rappelling the first pitch of the "Finger of Fate" route on The Titan, Fisher To | Rappelling the first pitch of the "Finger of Fate" route on The Titan, Fisher Towers | 01-Sep, 19 | scene 9
+c053 | real | Cave Exploration.jpg | A 7 chamber cave in Cagayan Province of the Philippines. | 2018-11-15 | scene 9
+c054 | real | Organising team. Scientific Wikipedian Conference in Kyiv offline. 7.jpg | Organising team posing for photos on Scientific Wikipedian Conference in Kyiv offline. 7 | 2025-11-15 | scene 10
+c055 | real | List of endemic species of Montenegro Fungi Corrected.png | List of endemic species of Montenegro Fungi | 2026-01-27 | scene 12
+c056 | real | Steatornis caripensis by anagoria.JPG | Oilbird (Steatornis caripensis), also known as Guácharo, in Caripe, Venezuela | 2007-01-26 | scene 12
+c057 | real | Microdiamondiferous ultrapotassic minette (Akluilâk Dike System, Paleoproterozoi | Minette from the Precambrian of Canada. (4.2 centimeters across at its widest) This is an ultrapotassic minette, a rare  | 2020-05-27 | scene 13
+c058 | real | Level exploration and navigation patterns.jpg | Typical route of a player who has to find four boxes (A, B, C and D) in an open level. Players tend to head for the near | 2024-09-26 | scene 15
+c059 | real | Wapishana Dwelling Roraima.jpg | Located in the savanna region south-east of the plateau | 2012-01-04 | scene 1
+c060 | real | Angelus Hut in the winter, Nelson Lakes National Park, New Zealand.jpg | Winter Angelus Hut with Angelus Lake behind it. In the clouds, no name peak (1860m) can be seen. Picture taken during th | 2019-07-26 | scene 2
+c061 | real | Geochelone denticulata.jpg | Geochelone denticulata adult captured by Yekuana Indians (Cauta River (Venezuela)) | Taken in A | scene 3
+c062 | real | 70th Anniversary of the Berlin Airlift (5474530).jpg | Spectators observe a collection of vintage aircraft on display at the Wiesbaden Army Airfield during the commemoration o | Taken on 1 | scene 4
+c063 | real | CRS-9 mission (28348649546).jpg | The starting and landing CRS-9 Falcon 9 rocket is seen in this long exposure. | Taken on 1 | scene 5
+c064 | real | Mulut Gua Jalur Pendek di Sanghyang Kenit.jpg | The exit from the short route cave exploration in Sanghyang Kenit | 2025-09-28 | scene 9
+c065 | real | Organising team. Scientific Wikipedian Conference in Kyiv offline. 11.jpg | Organising team posing for photos on Scientific Wikipedian Conference in Kyiv offline. 11 | 2025-11-15 | scene 10
+c066 | real | Глисер во Охридското Езеро.jpg | A motorboat closely approaching the endemic plant species of Chara ohridana in Lake Ohrid near the village of Kališta | 2025-08-23 | scene 12
+c067 | real | Oilbird (Steatornis caripensis) (4090207188).jpg | Oilbird (Steatornis caripensis) | 2009-10-20 | scene 12
+c068 | real | Baraboo Quartzite (upper Paleoproterozoic, ~1.7 Ga; just north of Rock Springs,  | Quartzite in the Precambrian of Wisconsin, USA. The Baraboo Ranges of southern Wisconsin are dominated by a hard, erosio | 2015-06-03 | scene 13
+c069 | real | Israel-2013-Aerial 21-Masada.jpg | Aerial view of Masada (Hebrew מצדה), in the Judaean Desert (Hebrew: מִדְבַּר יְהוּדָה‎, Arabic: صحراء يهودا), with the D | Taken on 2 | scene 1
+c070 | real | Apollo 11 Crew.jpg | The Apollo 11 lunar landing mission crew, pictured from left to right, Neil A. Armstrong, commander; Michael Collins, co | 14 April 1 | scene 5
+c071 | real | Ocean Bathymetry (NESDIS 2017-12-22 Bathymetry).png | The ocean floor is largely unexplored - ship based measurements, such as sonar, have mapped a small percentage of the op | 22 Decembe | scene 15
+c072 | real | GrandNP.jpg | (photo synopsis)-View down-canyon/down-stream, of upper reaches of Phantom Canyon watershed. Tiyo Point is right (west)  | 2003-08-31 | scene 1
+c073 | real | Perth (AU), View from Kings Park -- 2019 -- 0525-30.jpg | View from Kings Park to the city of Perth, Western Australia, Australia | Taken on 5 | scene 2
+c074 | real | Retrato Yekuana.jpg | Niña de la etnia Yekuana | 2007-01-20 | scene 3
+c075 | real | 70th Anniversary of the Berlin Airlift (5474532).jpg | Spectators observe a collection of vintage aircraft on display at the Wiesbaden Army Airfield during the commemoration o | Taken on 1 | scene 4
+c076 | real | 1st Cavalry Division CH-47 waits for troops to load for a helicopter rappelling  | 1st Cavalry Division CH-47 Chinook helicopter waits for troops to load for a helicopter rappelling exercise at An Khe. N | 1967-01-31 | scene 9
+c077 | real | Krviška Okroglica - cave map by Pavel Kunaver.jpg | Cross section of the cave Krviška Okroglica near Dobrepolje, Slovenia, made by Pavel Kunaver around 1912. The drawing wa | 1912 | scene 9
+c078 | real | The BARREL team prepares to release the second scientific balloon in its Sweden  | The BARREL team prepares to release the second scientific balloon in its Sweden campaign on Aug. 13, 2015. In addition t | Taken on 1 | scene 10
+c079 | real | Steatornis caripensis 530052718.jpg | Oilbird (Steatornis caripensis) in Colombia | 2025-04-06 | scene 12
+c080 | real | Quartzite & slate (Baraboo Quartzite, upper Paleoproterozoic, ~1.7 Ga; Van Hise  | Quartzite &amp; slate in the Precambrian of Wisconsin, USA. (photo by Mary Ellen St. John) The Baraboo Ranges of souther | 2015-06-03 | scene 13
+c081 | real | Schematic drawing of the SEPIA instrument (eso1543d).tiff | A new instrument attached to the 12-metre Atacama Pathfinder Experiment (APEX) telescope at 5000 metres above sea level  | 4 November | scene 15
+c082 | real | Cladonia steyermarkii Ahti nmnhbotany 2143754 NMNH-00589342-000001.jpg | Smithsonian NMNH - Botany Dept. Name: Cladonia steyermarkii Ahti Taxonomy: Fungi Ascomycota Lecanoromycetes Lecanorales  | 8 Feb 1885 | scene 1
+c083 | real | Princetown (AU), Port Campbell National Park, Twelve Apostles -- 2019 -- 0969.jp | Twelve Apostles at Port Campbell National Park, Princetown, Victoria, AustraliaPort Campbell National Park is located on | Taken on 1 | scene 2
+c084 | real | Retrato Yekuana retusche.jpg | Niña de la etnia Yekuana | 2007-01-20 | scene 3
+c085 | real | Cambridge American Cemetery hosts annual Memorial Day ceremony (5405586).jpg | A formation of vintage aircraft performs a flyover during the Memorial Day ceremony at Cambridge American Cemetery in Ma | Taken on 2 | scene 4
+c086 | real | First Landing of Christopher Columbus G-001549-20120605.jpg |  | between 18 | scene 5
+c087 | real | Rappelling Tower Training (6229060).jpg | Command Sgt. Maj. Jesus H. Gonzalez speaks to soldiers of the 421st Medical Battalion (Multifunctional) at rappelling to | Taken on 2 | scene 9
+c088 | real | On August 31, 2024, the EXCITE (EXoplanet Climate Infrared TElescope) team condu | On August 31, 2024, the EXCITE (EXoplanet Climate Infrared TElescope) team conducted a test flight of their telescope fr | Taken on 3 | scene 10
+c089 | real | List of endemic species of Montenegro Flora Corrected.png | List of endemic species of Montenegro Flora | 2026-01-27 | scene 12
+c090 | real | Steatornis caripensis 63557760.jpg | Oilbird (Steatornis caripensis) in Trinidad and Tobago | 2014-04-30 | scene 12
+c091 | real | Baraboo Quartzite (upper Paleoproterozoic, ~1.7 Ga; just north of Rock Springs,  | Quartzite in the Precambrian of Wisconsin, USA. (geology hammer for scale) The Baraboo Ranges of southern Wisconsin are  | 2015-06-03 | scene 13
+c092 | real | Cladonia sufflata Ahti nmnhbotany 2143753 NMNH-00589343-000001.jpg | Smithsonian NMNH - Botany Dept. Name: Cladonia sufflata Ahti Taxonomy: Fungi Ascomycota Lecanoromycetes Lecanorales Clad | 8 Feb 1885 | scene 1
+c093 | real | Bow Bridge panorama Central Park (86746p).jpg | Bow Bridge in Central Park (panorama). | Taken on 1 | scene 2
+c094 | real | Construcción de Curiara.jpg | Realizando una curiara. | 2007-01-20 | scene 3
+c095 | real | Operation Market Garden 80th Anniversary- Opening Ceremony (8639814).jpg | Three vintage aircraft fly overhead as a part of the opening ceremony to commemorate the 80th anniversary of Operation M | Taken on 1 | scene 4
+c096 | real | Rappelling Tower Training (6229061).jpg | Lt. Col. Jay A. McFarland observe the rappel training of 421st Medical Battalion (Multifunctional) at rappelling tower o | Taken on 2 | scene 9
+c097 | real | Photo Rio Martino Cave. Entrance to the cave 1957 - Touring Club Italiano 07 046 | Rio Martino Cave: speleologists from the Piedmont Speleological Group CAI-UGET Turin at the cave entrance after returnin | 1957date Q | scene 9
+c098 | real | Steatornis caripensis - William Stephens - 63557769.jpeg | Steatornis caripensis, Tunapuna/Piarco Regional Corporation, Trinidad and Tobago, 2014-04-30 (iNaturalist). | 2014-04-30 | scene 12
+c099 | real | Baraboo Quartzite (upper Paleoproterozoic, ~1.7 Ga; just north of Rock Springs,  | Quartzite in the Precambrian of Wisconsin, USA. (geology hammer for scale) The Baraboo Ranges of southern Wisconsin are  | 2015-06-03 | scene 13
+c100 | real | Heinrich Berann NPS Panorama of Denali without labels.jpg | Panorama of Denali National Park and Preserve painted by Heinrich C. Berann. | 1994date Q | scene 2
+c101 | real | Cebras de Burchell (Equus quagga burchellii), vista aérea del delta del Okavango | Aerial view from a helicopter of a group of Burchell's zebras (Equus quagga burchellii), Okavango Delta, Botswana. | 2018-08-01 | scene 1
+c102 | real | Stegolepis maguireana Steyerm nmnhbotany 2097127 NMNH-00170240.jpg | Smithsonian NMNH - Botany Dept. Name: Stegolepis maguireana Steyerm. Taxonomy: Plantae Monocotyledonae Poales Rapateacea | 14 Feb 198 | scene 1
+c103 | real | 1961 Cooper T53 Donington Park 2023 01.jpg | 1961 Cooper T53 in a historic race at Donington Park in 2023. | 2023-04-08 | scene 2
+c104 | real | Retrato Yekuana (retouched).jpg | Niña de la etnia Yekuana | 2007-01-20 | scene 3
+c105 | real | 70th Anniversary of the Berlin Airlift (5474595).jpg | Frank Richter and Claudia Urbanek, residents of Berlin, Germany, enjoy the vintage aircraft on display at the Wiesbaden  | Taken on 1 | scene 4
+c106 | real | Salaknib 25 - JOTC Rappelling (9196685).jpg | U.S. Army Soldiers conduct rappelling training during Jungle Operations Training at Camp Tecson, Philippines, June 1, 20 | Taken on 1 | scene 9
+c107 | real | Exploration of Maki-do cave.jpg | Exploration of prohibited area in Maki-do cave with special permission | 2019-06-15 | scene 9
+c108 | real | NSDC hosts chair of the Department of the Air Force Scientific Advisory Committe | Mr. Grant Stokes, fifth from right, chair, Department of the Air Force Scientific Advisory Committee and members of his  | Taken on 2 | scene 10
+c109 | real | Ma - Steatornis caripensis - 2.jpg | Taxidermied oilbird (Steatornis caripensis) young in the nest, at the Cambridge University Museum of Zoology, England. | 2018-09-01 | scene 12
+c110 | real | Baraboo Quartzite (upper Paleoproterozoic, ~1.7 Ga; just north of Rock Springs,  | Quartzite in the Precambrian of Wisconsin, USA. (geology hammer for scale) The Baraboo Ranges of southern Wisconsin are  | 2015-06-03 | scene 13
+c111 | real | Cappadocia Aerial View Landscape.jpg | Aerial view over Cappadocia, nearby Gorëme, Turkey. Features from very far top to bottom, the city of Avanos, its small  | Taken on 1 | scene 1
+c112 | real | Princetown (AU), Port Campbell National Park, Twelve Apostles -- 2019 -- 0930.jp | Twelve Apostles at Port Campbell National Park, Princetown, Victoria, AustraliaPort Campbell National Park is located on | Taken on 1 | scene 2
+c113 | real | Retrato Yekuana retusche crop.jpg | Niña de la etnia Yekuana | 2007-01-20 | scene 3
+c114 | real | 70th Anniversary of the Berlin Airlift (5474594).jpg | Frank Richter and Claudia Urbanek, residents of Berlin, Germany, enjoy the vintage aircraft on display at the Wiesbaden  | Taken on 1 | scene 4
+c115 | real | Rappelling with German Force Protection (8445803).jpg | A German force protection troop practices the basics of rappelling while still on the ground, within the U.S. Central Co | Taken on 1 | scene 9
+c116 | real | DZRJL Caving School in the Cave Mačkovica 2024.jpg | Slightly cropped photo of participants and accompanying persons (mostly instructors) of the Ljubljana Cave Exploration S | 2024-03-09 | scene 9
+c117 | real | NSDC hosts chair of the Department of the Air Force Scientific Advisory Committe | Mr. Grant Stokes, 6th from right, chair, Department of the Air Force Scientific Advisory Committee and members of his te | Taken on 2 | scene 10
+c118 | real | Steatornis caripensis - Christoph Moning - 104822572.jpeg | Steatornis caripensis, Stadt Quito, Ecuador, 2019-08-25 (iNaturalist). | 2019-08-25 | scene 12
+c119 | real | Baraboo Quartzite (upper Paleoproterozoic, ~1.7 Ga; just north of Rock Springs,  | Quartzite in the Precambrian of Wisconsin, USA. The Baraboo Ranges of southern Wisconsin are dominated by a hard, erosio | 2015-06-03 | scene 13
+c120 | real | RUS-2016-Aerial-SPB-Peter and Paul Fortress 03 (partial).jpg | Aerial view of the Vasilyevskaya Curtain, Peter and Paul Fortress, and the Military Archive, both on Zayachy Island, Sai | 2016-07-14 | scene 1
+c121 | real | Peterborough (AU), Port Campbell National Park, Worm Bay -- 2019 -- 0863.jpg | Worm Bay at Port Campbell National Park, Peterborough, Victoria, AustraliaPort Campbell National Park is located on the  | Taken on 1 | scene 2
+c122 | real | Preparación de casabe.jpg | Fogón y preparación de casabe en la comunidad Yekuana, Amazonas | 2013-06-30 | scene 3
+c123 | real | 70th Anniversary of the Berlin Airlift (5474598).jpg | Frank Richter and Claudia Urbanek, residents of Berlin, Germany, enjoy the vintage aircraft on display at the Wiesbaden  | Taken on 1 | scene 4
+c124 | real | First Landing State Park.jpg | A trail in First Landing State Park. | 19 March 2 | scene 5
+c125 | real | Rappelling with German Force Protection (8445810).jpg | A U.S. Air Force pararescueman shows a German force protection troop how to hold the ropes for rappelling, within the U. | Taken on 1 | scene 9
+c126 | real | DZRJL Caving School in Mačkovica Cave 2008.jpg | Participants and instructors of the Ljubljana Cave Exploration Society (DZRJL) caving school at the end of Vzhodni rov / | 2008-03-15 | scene 9
+c127 | real | DPAA Investigation Team travels across Papua New Guinea (5766551).jpg | Dr. Amanda Murphy, scientific recovery expert (SRE), and U.S. Air Force Staff Sgt. Michelle Reynolds, team medic, assign | Taken on 1 | scene 10
+c128 | real | Papilio dravidarum-Kadavoor-2016-07-30-001.jpg | Papilio dravidarum, Malabar Raven, is a swallowtail butterfly endemic to Western Ghats of India. The Malabar Raven resem | 30 July 20 | scene 12
+c129 | real | Magnetite rock (Biwabik Iron-Formation, Paleoproterozoic, ~1.878 Ga; Thunderbird | Magnetite rock from the Precambrian of Minnesota, USA. This rock is from a Minnesota iron mine that is targeting banded  | 2017-05-12 | scene 13
+c130 | real | 024 Aerial view of Jakobshavn Glacier at Disko Bay (Greenland) Photo by Giles La | Aerial view of Jakobshavn Glacier at Disko Bay, Greenland. The calving of this great glacier dumps around 35 billion ton | Taken on 2 | scene 1
+c131 | real | Berlin Airlift 75th Anniversary (8479189).jpg | A C-54 Skymaster vintage aircraft prepares for a formation flight on Wiesbaden Army Airfield during the Berlin Airlift 7 | Taken on 1 | scene 4
+c132 | real | South - the story of Shackleton's last expedition, 1914-1917 - The first landing | The first landing ever made on Elephant Island, April 15, 1916 | 1920 | scene 5
+c133 | real | Salaknib 25 - JOTC Rappelling (9196697).jpg | U.S. Army Soldiers conduct rappelling training during Jungle Operations Training at Camp Tecson, Philippines, June 1, 20 | Taken on 1 | scene 9
+c134 | real | DPAA Investigation Team travels across Papua New Guinea (5766558).jpg | Dr. Amanda Murphy, scientific recovery expert (SRE), and U.S. Air Force Staff Sgt. Michelle Reynolds, team medic, assign | Taken on 1 | scene 10
+c135 | real | Steatornis caripensis (oilbird).jpg | Steatornis caripensis Humboldt, 1817 - oilbird (mount, Field Museum of Natural History, Chicago, Illinois, USA). Classif | 2011-06-10 | scene 12
+c136 | real | Magnetite rock (Biwabik Iron-Formation, Paleoproterozoic, ~1.878 Ga; Thunderbird | Magnetite rock from the Precambrian of Minnesota, USA. This rock is from a Minnesota iron mine that is targeting banded  | 2017-05-12 | scene 13
+c137 | real | 023 Aerial view of Jakobshavn Glacier at Disko Bay (Greenland) Photo by Giles La | Aerial view of Jakobshavn Glacier at Disko Bay, Greenland. The calving of this great glacier dumps around 35 billion ton | 2023-07-28 | scene 1
+c138 | real | Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9.jpg | Three Sisters, Blue Mountains National Park, New South Wales, AustraliaThe Blue Mountains National Park is located west  | Taken on 2 | scene 2
+c139 | real | Berlin Airlift 75th Anniversary (8479186).jpg | A group of vintage aircraft sit on display on Wiesbaden Army Airfield during the Berlin Airlift 75th anniversary celebra | Taken on 1 | scene 4
+c140 | real | ODA and Spain counterparts train rappelling techniques (7484191).jpg | U.S. Army 10th Special Forces Group (Airborne) teamed up with special operations personnel from Spain for rappelling tra | Taken on 1 | scene 9
+v02 | VIDEO CLIP 5s, STOCK | VIDEO CLIP: Tropical rainforest and dramatic mountain formations Video | Aerial view of dramatic rock formations rising above a vast tropical rainforest. mountain, forest, rainforest, rock form | scene 13
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunrise over Dwingelderveld Video | Aerial sunrise over misty water and heathland in Dwingelderveld, Netherlands. morning, fog, national park, netherlands,  | scene 14
+v01 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Tasmanian nativehen calling by the water Video | A Tasmanian nativehen calls by the water in its natural habitat. bird, Tasmanian-nativehen, rail-bird, wildlife, calling | scene 12
+v04 | VIDEO CLIP 6.53s, STOCK | VIDEO CLIP: Climber on a sandstone pinnacle in Saxon Switzerland Video | A climber stands atop a sandstone pinnacle overlooking the autumn forests of Saxon Switzerland. Elbe, sandstone, climber | scene 15
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snowy forest at sunrise Video | Sunrise lights a snow-covered forest as the camera glides through a quiet winter woodland. trees, forest, sunrise, snow, | scene 2
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Ancient Qumran Caves Video | Aerial view moves toward ancient cave openings in the limestone cliffs of Qumran. cave, Qumran, desert, limestone, cliff | scene 11
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Forested mountain ridge video | Lush forest covers a rugged mountain beneath a clear blue sky. mountain, forest, mountain range, cliff, limestone, tree, | scene 1
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Dark cave entrance exploration video | Dark cave entrance framed by rugged gray rock formations. cave, cave entrance, cavern, grotto, rock, rock formation, sto | scene 9
+a01 | AI STILL | tepui-dawn-aerial | vast flat-topped mountain rising from endless green jungle at dawn, mist clinging to vertical cliffs, two perfect circul | scene 1
+a02 | AI STILL | route-line-map | animated map line tracing from Caracas southwest to remote Bolívar state, crossing Orinoco, ending at coordinates 4.75°N | scene 2
+a03 | AI STILL | yekwana-spirit-legend | dark cave mouth in tepui cliff at night, faint red glow within, silhouetted indigenous figure listening, atmospheric, no | scene 3
+a04 | AI STILL | gibson-plane-cockpit | 1960s small aircraft cockpit view, pilot silhouette looking down at perfect circular holes in jungle canopy, sunlight th | scene 4
+a05 | AI STILL | phelps-landing-helicopter | 1967 helicopter touching down on forested tepui summit, rotor wash bending trees, expedition gear, documentary style | scene 5
+a06 | AI STILL | brewer-carias-camp-1974 | base camp tents on mossy tepui summit, thirty researchers moving between helicopters, morning fog, realistic detail | scene 6
+a07 | AI STILL | sima-humboldt-interior | enormous cylindrical sinkhole 352 meters wide, sheer walls dropping 314 meters, patch of pristine forest at bottom, vert | scene 7
+a08 | AI STILL | sima-martel-neighbor | two massive sinkholes only 700 meters apart on forested plateau, aerial perspective, scale reference trees | scene 8
+a09 | AI STILL | descent-into-humboldt | speleologist rappelling down vertical quartzite wall, massive scale, forest canopy far below, dramatic lighting | scene 9
+a10 | AI STILL | polish-venezuelan-team-1976 | cavers in 1970s gear mapping cave passages, headlamps cutting darkness, quartzite formations, documentary realism | scene 10
+a11 | AI STILL | sima-lluvia-cave-system | winding 1.35 kilometer quartzite cave tunnel, water-carved channels, mineral deposits, mysterious underground river | scene 11
+a12 | AI STILL | endemic-frog-stefania | tiny frog on bromeliad leaf in sinkhole forest, unique species, macro detail, soft jungle light | scene 12
+a13 | AI STILL | quartzite-erosion-closeup | microscopic view of quartzite dissolving along fractures, water molecules attacking crystal bonds, scientific visualizat | scene 13
+a14 | AI STILL | restricted-access-sign | weathered park sign in Spanish restricting entry to researchers only, tepui cliffs behind, jungle reclaiming path | scene 14
+a15 | AI STILL | final-misty-summit | Sarisariñama summit disappearing into clouds, sinkholes barely visible, timeless isolation, cinematic wide shot | scene 15
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 48.5s)
+  0.40  Desde el aire no parecen reales.
+  3.37  Dos círculos casi perfectos cortan la selva en la cima de una montaña, tan redondos que el ojo busca una mano humana y no la encuentra.
+  11.82  A comienzos de los años sesenta, el piloto Harry Gibson los vio desde su avión, en el sur de Venezuela, a cientos de kilómetros de cualquier carretera.
+  21.29  No eran cráteres ni volcanes.
+  24.15  Eran simas: agujeros de cientos de metros de ancho y de profundidad, con un bosque entero creciendo en el fondo.
+  31.59  Hasta allí no llega ningún camino.
+  34.56  Solo se sube en helicóptero, y con permiso científico.
+  39.02  La pregunta que nació ese día sigue siendo fascinante: ¿cómo se abren agujeros así en una de las rocas más duras y más viejas del planeta?
+SCENE 02 (length 58.6s)
+  0.40  Sarisariñama es un tepuy, una montaña de cima plana que los pueblos originarios llaman "casa de los dioses".
+  7.51  Se eleva entre trescientos y dos mil trescientos cincuenta metros sobre el nivel del mar, y su meseta cubre quinientos cuarenta y seis kilómetros cuadrados —una superficie mayor que la de muchas ciudades.
+  19.30  A diferencia de casi todos los tepuyes, que son roca desnuda barrida por el viento, este está cubierto por un bosque de quince a veinticinco metros de altura.
+  29.04  Esa rareza ya lo hace único.
+  31.89  La roca es cuarcita de la formación Roraima, del Paleoproterozoico, de hace más de mil seiscientos millones de años.
+  39.78  Llueve entre dos mil ochocientos y tres mil seiscientos milímetros al año, y la temperatura oscila entre doce y veinticuatro grados.
+  48.22  Esas condiciones, sumadas al aislamiento extremo, crearon un laboratorio natural donde la evolución trabajó sin testigos durante millones de años.
+SCENE 03 (length 52.2s)
+  0.40  El nombre Sarisariñama nace de una historia ye'kuana.
+  4.35  Cuentan que en las cuevas de la montaña vive un espíritu malo que devora carne humana, y que al hacerlo emite un sonido: "Sari... sari...
+  12.66  De ese susurro viene el nombre de la meseta y de sus simas.
+  17.08  Los ye'kuana habitan la región desde mucho antes de que llegaran los primeros aviones.
+  22.58  Para ellos, la cima no era un destino científico, sino un lugar prohibido.
+  28.28  La ciencia llegó tarde: los primeros rumores sobre las simas corrieron en los años cincuenta, cuando los pilotos empezaron a volar sobre el tepuy.
+  36.85  La leyenda y la geología coinciden en algo: ahí arriba hay algo que no encaja en lo normal.
+  43.01  Los cuatro sumideros conocidos —dos de ellos gigantes, los otros dos distintos— siguen guardando el secreto de su origen.
+SCENE 04 (chapter card: EL DESCUBRIMIENTO AÉREO) (length 53.1s)
+  0.40  Harry Gibson conocía bien estas montañas.
+  3.96  Era compañero de Jimmie Angel, el aviador que dio su apellido al Salto Ángel.
+  9.39  Un día pasó sobre la meseta de Sarisariñama y vio las dos simas gigantes.
+  14.74  La mayor, que después llamaron Sima Humboldt, tiene una boca tan ancha como tres canchas de fútbol puestas en fila, y cae recta unos trescientos metros.
+  24.71  A solo setecientos metros está su gemela, la Sima Martel, con el mismo corte casi perfecto.
+  31.48  Las paredes son verticales, imposibles de bajar sin cuerdas.
+  36.22  Desde el aire, Gibson solo podía mirar.
+  39.79  Pero la noticia corrió.
+  41.94  Una montaña cubierta de bosque, con dos pozos así, no encajaba con nada conocido.
+  48.16  Faltaba lo más difícil: poner un pie allí arriba.
+SCENE 05 (length 54.2s)
+  0.40  Marzo de 1967.
+  3.68  El ornitólogo William H. Phelps Jr. logra el primer aterrizaje exitoso en la cima.
+  9.56  No hay pista, solo un claro en el bosque donde un helicóptero puede posarse con cuidado.
+  15.55  Phelps no baja a las simas, pero confirma que el ecosistema de la meseta es extraordinario: helechos, orquídeas, ericáceas, bromeliáceas, especies que no existen en ningún otro tepuy.
+  28.20  Su informe abre la puerta a la gran expedición que vendría siete años después.
+  33.65  Mientras tanto, otra sima, larga y sinuosa, seguía sin ser descubierta: la Sima de la Lluvia.
+  40.91  La geología de la cuarcita, tan dura y tan antigua, no parecía propensa a formar cuevas de ese tamaño.
+  48.14  Algo estaba disolviendo la roca desde dentro, y nadie sabía qué ni cómo.
+SCENE 06 (chapter card: LA PRIMERA EXPEDICIÓN) (length 48.5s)
+  0.40  En febrero del setenta y cuatro llegó un grupo numeroso en helicóptero.
+  5.19  Bajaron en la meseta boscosa, a pocos pasos del borde de la Sima Humboldt.
+  10.51  Armaron campamento ahí mismo.
+  13.23  Durante días caminaron los bordes, tomaron muestras, fotografiaron el bosque del fondo.
+  19.50  Lo que vieron confirmó lo extraño: el hueco traga un estadio entero.
+  24.39  Trescientos cincuenta metros de ancho en la boca, y más todavía en el fondo.
+  29.48  Tiene su propio clima, su propia selva abajo.
+  33.44  Lo real es ese círculo perfecto cortando la roca antigua.
+  37.83  Un mundo aparte, a metros de donde dormían.
+  41.55  La roca antigua se abre así, sin avisar.
+  45.16  Y nadie sabe bien por qué.
+SCENE 07 (length 47.8s)
+  0.40  Bajar al fondo de la Sima Humboldt es entrar en otro mundo.
+  4.41  Las paredes verticales lo separan de todo lo que hay arriba.
+  8.59  Allí abajo crece un bosque distinto al de la meseta.
+  12.41  Y con el bosque, plantas y animales que llevan muchísimo tiempo viviendo aparte.
+  17.93  Es una isla, pero rodeada de roca en lugar de agua.
+  22.06  El sol entra pocas horas.
+  24.64  La humedad casi nunca se va.
+  27.40  Imagina una semilla que cae desde el borde: si germina, su mundo entero será ese círculo de cielo.
+  34.52  La Sima Martel, a setecientos metros, guarda su propio bosque.
+  39.52  Dos mundos separados por un paseo corto en la superficie, pero muy lejos el uno del otro para todo lo que vive en el fondo.
+SCENE 08 (length 54.9s)
+  0.40  Los nombres no son casuales.
+  3.18  Sima Humboldt rinde homenaje a Alexander von Humboldt, el naturalista que soñó con estos tepuyes sin poder subirlos.
+  10.69  Sima Martel honra a Édouard Alfred Martel, padre de la espeleología moderna.
+  16.46  Ambos nunca estuvieron aquí, pero sus nombres marcan los dos pozos más grandes.
+  22.11  Según las mediciones, la Sima Humboldt tiene trescientos cincuenta y dos metros de diámetro en la boca y trescientos catorce de profundidad; la Sima Martel es de dimensiones comparables.
+  32.96  Están a solo setecientos metros una de la otra.
+  36.56  Esa proximidad sugiere un origen común: una red de fracturas en la cuarcita por donde el agua encontró camino.
+  43.65  Pero la cuarcita no se disuelve como la caliza.
+  47.12  Algo más tuvo que pasar, algo que la geología clásica no explicaba bien hasta que exploraron la tercera sima.
+SCENE 09 (chapter card: BAJANDO A LA SIMA) (length 61.1s)
+  0.40  Bajaron por primera vez en el setenta y cuatro.
+  3.75  Con cuerdas y el equipo de entonces.
+  6.69  Trescientos metros de pared vertical, roca mojada que resbala.
+  11.42  Abajo, el bosque parecía una alfombra verde.
+  15.37  Dos años después volvió otro grupo, venezolanos y polacos juntos.
+  20.51  No venían solo a bajar.
+  22.94  Venían a medir, a dibujar el mapa, a recoger piedras y bichos.
+  28.07  Fue entonces cuando encontraron otra más, la Sima de la Lluvia.
+  32.47  Y midieron todo con cuidado.
+  35.10  Cada metro de cuerda les contaba algo.
+  38.27  Las rayas en la roca, los minerales depositados, cómo se quiebran las grietas.
+  44.09  Todo señalaba lo mismo.
+  46.46  El agua con ácido, gota a gota, comiendo la cuarcita grano a grano.
+  51.86  Millones de años de paciencia.
+  54.57  No fue un desplome repentino.
+  57.29  Fue la roca rindiéndose despacio.
+SCENE 10 (length 61s)
+  0.40  Bajaron y hallaron otra boca.
+  2.99  No era un pozo.
+  5.04  Era un túnel largo, tendido en la oscuridad, más de un kilómetro de pasadizo horizontal.
+  11.25  La recorrieron en el setenta y seis, midiendo cada metro.
+  15.66  Lo que vieron cambió todo.
+  18.07  El agua no come la cuarcita solo con ácido.
+  21.59  La arranca grano a grano, la arrastra como arena suelta por las grietas.
+  26.93  Las corrientes buscan las fallas, las abren, forman tubos que suben hacia la superficie.
+  33.06  Cuando el techo cede, nace una sima.
+  36.22  Por eso las paredes caen rectas, lisas, sin escalones.
+  41.02  Por eso abajo hay selva virgen: el derrumbe fue ayer, en tiempo de roca.
+  46.63  La selva no ha tenido tiempo de borrar la herida.
+  50.23  En el Roraima hay cuevas más largas, diez kilómetros o más.
+  54.93  Pero esta fue la que enseñó a leer la montaña de verdad, la llave del misterio.
+SCENE 11 (chapter card: EL MISTERIO DE LA EROSIÓN) (length 56s)
+  0.40  Bajaron a la Sima de la Lluvia y leyeron las paredes.
+  4.38  Rayas de flujo, costras de sílice, rastros de agua que empujó con fuerza.
+  10.03  Esas señales les mostraron cómo corren las corrientes ocultas, cómo abren camino en la roca dura.
+  16.48  Pero la duda grande seguía ahí, quieta: ¿por qué solo en este tepuy boscoso y no en los demás?
+  23.15  El bosque de la cima puede ser la diferencia.
+  26.54  Sus raíces y hojas sueltan ácidos que la lluvia recoge al caer.
+  31.17  Esa agua cargada ataca la cuarcita, grano a grano, como si fuera caliza.
+  36.95  Es una hipótesis, no una prueba.
+  40.14  Lo que no admite duda es que la máquina sigue encendida.
+  44.06  Cada aguacero mete más agua en los tubos invisibles bajo la meseta.
+  48.83  La roca antigua sigue rindiéndose, despacio, mientras el tiempo pasa y nadie la vigila.
+SCENE 12 (length 44.4s)
+  0.40  Quién vive en un lugar así?
+  2.86  Hay un marsupial diminuto, la marmosa de Tyler, tan pequeño que cabe en una mano.
+  8.80  Hay una rana, Stefania riae, que lleva a sus crías sobre el lomo.
+  13.84  Está el guácharo, un ave que duerme de día en las cuevas y sale de noche a buscar fruta.
+  19.50  Y por las selvas de la zona se mueven dantas y jaguares.
+  23.50  Muchas plantas y animales de esta montaña se conocieron gracias a las expediciones de los años setenta.
+  29.80  Piensa en la diferencia: un jaguar puede caminar kilómetros en una noche.
+  34.92  Pero una rana en el fondo de la Sima Humboldt tiene delante trescientos metros de pared.
+  40.49  Para ella, el mundo termina ahí.
+SCENE 13 (length 57.8s)
+  0.40  La cuarcita de la formación Roraima tiene más de mil seiscientos millones de años.
+  5.90  Los Andes, a miles de kilómetros al oeste, son bebés geológicos al lado: se levantaron hace apenas unos veinte millones de años.
+  14.78  Esta roca vio formarse y romperse supercontinentes, vio la primera vida compleja, vio extinciones masivas.
+  22.44  Y sin embargo, las simas son jóvenes: quizás cientos de miles de años, quizás menos.
+  29.02  El colapso que las creó es un parpadeo en la historia de la meseta.
+  33.63  Eso significa que los bosques del fondo, los endemismos, las redes tróficas completas, se ensamblaron en un tiempo geológicamente instantáneo.
+  43.09  La velocidad de la vida contrastando con la lentitud de la roca.
+  47.36  Los investigadores que pisaron ese suelo en 1974 caminaban sobre granos de arena compactados antes de que existieran los peces con mandíbulas.
+SCENE 14 (length 50.2s)
+  0.40  Hoy el parque nacional Jaua-Sarisariñama protege esta montaña y todo lo que la rodea.
+  6.15  No hay hoteles, no hay senderos, no hay miradores.
+  10.70  Solo pueden entrar investigadores con permiso.
+  14.12  Por qué tanto cuidado?
+  16.34  Porque en un lugar que ha vivido aparte tanto tiempo, hasta una bota sucia es un peligro.
+  22.21  Una semilla pegada a la suela, un hongo, una bacteria de fuera, y el equilibrio se puede romper.
+  29.21  Así que casi nadie llega.
+  31.89  Y eso tiene un precio: sabemos menos de este sitio que de muchos lugares más lejanos.
+  37.94  Las fotos son pocas.
+  40.33  Las visitas, contadas.
+  43.31  La mejor defensa de Sarisariñama ha sido siempre la misma: está demasiado lejos.
+SCENE 15 (chapter card: LO QUE QUEDA POR SABER) (length 46.3s)
+  0.40  Qué falta por saber?
+  2.60  Casi todo lo que está oscuro.
+  5.19  Conocemos cuatro simas, pero el bosque de la meseta es tan cerrado que podría esconder más.
+  11.38  Sabemos que el agua abrió túneles dentro de la roca, pero no hasta dónde llegan.
+  16.94  Conocemos algunas de las especies del fondo, pero no cuánto tiempo llevan solas ahí abajo.
+  22.94  Y nadie puede decir cuándo caerá el próximo techo.
+  26.75  Puede ser dentro de mil años o de cien mil.
+  30.03  Las grandes expediciones que bajaron con cuerdas son de los años setenta.
+  34.87  Desde entonces, la Sima Humboldt, la Sima Martel y la Sima de la Lluvia siguen ahí, abriéndose grano a grano, esperando la próxima cuerda y la próxima pregunta.
+SCENE 16 (length 38s)
+  0.40  La niebla sube por las paredes de la Sima Humboldt al atardecer.
+  4.86  Desde el borde, el bosque del fondo brilla verde oscuro, ajeno a los relojes, a las fronteras, a los nombres que le pusimos.
+  13.52  El tepuy seguirá ahí cuando nosotros no estemos.
+  17.44  La roca seguirá cediendo grano a grano.
+  20.63  El agua seguirá encontrando camino.
+  23.67  Y en el fondo de ese pozo perfecto, una rana que no existe en ningún otro lugar cantará esta noche, como cantó ayer, como cantará mañana, sin saber que su isla de roca flota en un mar de tiempo que no tiene orilla.
