@@ -986,9 +986,10 @@
    "slug": "bumi-aneh--trunyan-the-village-where-the-dead-lie-in-the-op",
    "channel": "bumi-aneh",
    "topic": "Trunyan: the village where the dead lie in the open",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-30",
-   "started": "2026-12-30T19:00:44.317Z"
+   "started": "2026-12-30T19:00:44.317Z",
+   "doneAt": "2026-12-31"
   },
   {
    "slug": "planeta-extrano--the-sarisarinama-sinkholes",
