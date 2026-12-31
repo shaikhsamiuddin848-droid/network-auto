@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:30:49.718Z",
+ "updated": "2026-12-31T20:43:48.584Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3662,7 +3662,7 @@
    "error": null,
    "title": "El río que se vuelve rojo cinco meses al año",
    "updated": "2026-12-31T19:59:32.337Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/draft-preview.mp4",
    "final": null
   },
   {
@@ -3913,20 +3913,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T19:15:15.361Z",
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-31T20:43:05.432Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "India Inside Bangladesh Inside India Inside Bangladesh",
-   "updated": "2026-12-31T19:15:15.366Z",
-   "preview": null,
+   "updated": "2026-12-31T20:43:05.432Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-cooch-behar-enclaves-india-inside-bangladesh/draft-preview.mp4",
    "final": null
   },
   {
