@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:29:17.703Z",
+ "updated": "2026-12-31T12:29:41.676Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3603,10 +3603,10 @@
    "slug": "bumi-aneh--raja-ampat",
    "channel": "bumi-aneh",
    "topic": "Raja Ampat",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-29",
-   "youtube": null,
-   "uploadedAt": null,
+   "youtube": "https://youtu.be/Ak_Ykhnp55s",
+   "uploadedAt": "2026-12-31",
    "stages": {
     "research": "done",
     "script": "done",
@@ -3794,7 +3794,7 @@
    "error": null,
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
    "updated": "2026-12-31T12:24:30.390Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
    "final": null
   },
   {
@@ -3827,7 +3827,7 @@
    "error": null,
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
    "updated": "2026-12-31T12:16:16.692Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
    "final": null
   },
   {
@@ -3893,7 +3893,7 @@
    "error": null,
    "title": "Danau Kakaban: Terperangkap Bersama Ribuan Ubur-Ubur",
    "updated": "2026-12-31T11:27:00.873Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--kakaban-s-jellyfish-lake/draft-preview.mp4",
    "final": null
   },
   {
