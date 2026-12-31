@@ -1,0 +1,431 @@
+You are the picture editor for the faceless YouTube channel BUMI ANEH (Indonesian, engine E1 Doc-VO). Video: "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?".
+I am attaching 6 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "FEAR LADDER": places climb a 1-10 scariness ladder; scariest last
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Indonesian): ladder (TANGGA KETAKUTAN), counter (LEVEL).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Indonesian):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: theothersideofthedoor, eastminster, unseenhorrors, redletter.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Indonesian that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Citrus paradisi (Grapefruit, pink) white bg.jpg | Diese Fotografie zeigt zwei Grapefruits (Citrus ×paradisi) mit rotem Fruchtfleisch, eine davon in Stücke geschnitten. | 2010-06-09 | scene -
+c002 | real | Calidris alba at Ocean Beach, San Francisco, California - 20101116.jpg | Sanderlings, Calidris alba at Ocean Beach | 2010-11-16 | scene -
+c003 | real | Aplysina archeri (Stove-pipe Sponge-pink variation).jpg | Stove-pipe Sponge-pink variation. | 2009-12-13 | scene -
+c004 | real | Tawny coster (Acraea terpsicore) underside 2 Komodo I.jpg | Tawny coster (Acraea terpsicore), Lawa Davat, Komodo National Park, Indonesia | 2015-05-18 | scene -
+c005 | real | 055 Pink Ipê tree in Mato Grosso Photo by Giles Laurent.jpg | Blossoming Pink Ipê tree (Handroanthus impetiginosus) in Mato Grosso, Brazil. The blossom only lasts for a few days. How | 2024-08-14 | scene -
+c006 | real | Kamienny-falochron Sarbinowo.jpg | Breakwaters in Sarbinowo by the Bay of Pomerania. West Pomeranian Voivodeship, Poland. | 2012-08-18 | scene -
+c007 | real | Pink Beach, Padar Island, Komodo National Park, Indonesia, 20250822 1108 2680.jp | Boats on the Pink Beach, Padar Island, Komodo National Park, Indonesia | 2025-08-22 | scene -
+c008 | real | View of Pink Beach, East Lombok.jpg | View of Pink Beach in Sekaroh, East Lombok, West Nusa Tenggara, Indonesia | 2026-11-21 | scene -
+c009 | real | Pink Beach Flores NTT.jpg | The Beautiful Pink Sands with several shells beneath it | 2023-05-25 | scene -
+c010 | real | View of Pink Beach, East Lombok 17.jpg | View of Pink Beach in Sekaroh, East Lombok, West Nusa Tenggara, Indonesia | 2026-11-21 | scene -
+c011 | real | View of Pink Beach, East Lombok 18.jpg | View of Pink Beach in Sekaroh, East Lombok, West Nusa Tenggara, Indonesia | 2026-11-21 | scene -
+c012 | real | View of Pink Beach, East Lombok 05.jpg | View of Pink Beach in Sekaroh, East Lombok, West Nusa Tenggara, Indonesia | 2026-11-21 | scene -
+c013 | real | View of Pink Beach, East Lombok 09.jpg | View of Pink Beach in Sekaroh, East Lombok, West Nusa Tenggara, Indonesia | 2026-11-21 | scene -
+c014 | real | Pink dress with embroidery, detail, Crafts Museum, New Delhi.jpg | Pink dress with embroidery, detail, Crafts Museum, New Delhi, India. | 2012 | scene -
+c015 | real | Pirogue running on the Mekong at sunset with pink clouds in Don Det Laos.jpg | Pirogue running on the Mekong in front of an island hosting a Samanea saman (rain tree) and other trees, at sunset with  | 2021-12-29 | scene -
+c016 | real | 001 Marsh deer and Pink Ipê tree in Encontro das Águas State Park Photo by Giles | Marsh deer with Pink Ipê in the background in Parque Estadual Encontro das Águas, Brazil | 2024-08-08 | scene -
+c017 | real | 004 Great horned owl under a Pink Ipê tree in Encontro das Águas State Park Phot | Great Horned Owl standing under a Pink Ipê tree in Parque Estadual Encontro das Águas, Brazil | 2024-08-08 | scene -
+c018 | real | 007 Hyacinth macaw couple under Pink Ipê tree in Encontro das Águas State Park P | Hyacinth macaw couple under a Pink Ipê tree in Parque Estadual Encontro das Águas, Brazil | 2024-08-10 | scene -
+c019 | real | Parasols, Evening, Beach, Rincon de la Victoria, Andalusia, Spain.jpg | Parasols, Evening on the beach, Rincón de la Victoria, Andalusia, Spain. | 2014-07-31 | scene -
+c020 | real | Henry Scott Tuke - Beach Study.jpg | Картината Beach Study („Изучаване на плажа“) на Хенри Скот Тюк, около 1928 г. | circa 1928 | scene -
+c021 | real | Lifeguard stand, Miami Beach.jpg | View from south to a lifeguard stand in South Beach, Florida. US architect William Lane is responsible for the Art Deco  | Taken on 3 | scene -
+c022 | real | Low-end EF3 damage to a home in Virginia Beach, Virginia.jpg | A house destroyed, in Virginia Beach, Virginia, by an intense EF3 tornado on April 30, 2023. The National Weather Servic | 2023-05-01 | scene -
+c023 | real | Mandrem Beach and Mandrem River, Mandrem, Goa, India (edit).jpg | Mandrem Beach behind the Mandrem River in North Goa is a quiet and peaceful white sand beach with clear water. Mandrem,  | 13 January | scene -
+c024 | real | Mystic Beach, Vancouver Island, Canada 10.jpg | Mystic Beach after sunset. The beach is located in Juan de Fuca Provincial Park, Vancouver Island, British Columbia, Can | Taken on 2 | scene -
+c025 | real | Beach of Cape Fiolent, Crimea.jpg | Cape Fiolent during the storm at sea. Cape Fiolent in Crimea is of ancient Jurassic origin. The volcanic rocks are about | Taken on 2 | scene -
+c026 | real | Komodo dragon (Varanus komodoensis).jpg | Komodo dragon (Varanus komodoensis), Komodo National Park, Indonesia | 2015-05-20 | scene -
+c027 | real | Tunicate komodo.jpg | Komodo National Park sea squirt (Polycarpa aurata) | Taken on 1 | scene -
+c028 | real | Varanus komodoensis, Komodo Island, Indonesia, 20250822 1319 2749.jpg | Komodo dragon, Komodo Island, Indonesia | 2025-08-22 | scene -
+c029 | real | Varanus komodoensis, Komodo Island, Indonesia, 20250822 1332 2808.jpg | Komodo dragon (Varanus komodoensis), Komodo Island, Indonesia. Zebra dove (Geopelia striata) in the foreground | 2025-08-22 | scene -
+c030 | real | Padar Island, Komodo National Park, Indonesia, 20250822 0929 2659.jpg | View of Padar Island from the southern viewpoint, Komodo National Park, Indonesia | 2025-08-22 | scene -
+c031 | real | Labuan Bajo Harbor, Flores, Indonesia, before sunset, 20250827 1742 3917.jpg | Labuan Bajo Harbor, Flores Island, Indonesia, before sunset | 2025-08-27 | scene 1
+c032 | real | Gili Laba, Flores.jpg | Gili Laba, one of the most touristic destinations when visiting Komodo National Park. | 2016-09-08 | scene 1
+c033 | real | West Yellowstone (MT, USA), Boundary Street, Grenze zum Yellowstone National Par | Yellowstone National Park boundary line at Boundary Street in West Yellowstone, Montana, USAYellowstone National Park wa | Taken on 2 | scene 1
+c034 | real | Komodo Village Craftman.jpg | Sebagian masyarakat kampung komodo berjualan patung komodo yang terbuat dari kayu, mereka biasa berjualan menggunakan pe | 2013-11-08 | scene 3
+c035 | real | Fetching water in jerrycans.jpg | Mother and daughter fetching water using jerrycans from a well | 2025-08-24 | scene 3
+c036 | real | Masalembu 1.jpg | Low resolution aerial view of Masalembu Island, Sumenep Regency, East Java, Indonesia, captured during flight from Kuala | 2026-07-23 | scene 4
+c037 | real | Landscaped Gardens at Speke Resort Munyonyo.jpg | This photograph captures part of the expansive grounds of Speke Resort, a luxury lakeside resort located in Munyonyo, Ka | 2026-05-22 | scene 4
+c038 | real | Komodo Dragon, Shark Reef Aquarium, Mandalay Bay, Las Vegas, Nevada (3).jpg | On June 20, 2008, Shark Reef at Mandalay Bay received a Komodo dragon from the Miami MetroZoo. He is currently at the Ju | Taken on 3 | scene 4
+c039 | real | DZ3 0694 Nighttime street scene in Pattaya a motorbike parked by a small sidewal | This nighttime street scene captures a quiet moment in Pattaya, Thailand. A man wearing an orange shirt, dark shorts, a  | 2026-08-01 | scene 5
+c040 | real | RedFoxIBSP.png | A Red Fox on a sand dune in Island Beach State Park, NJ. | 2015-01-25 | scene 6
+c041 | real | Beautiful View Of Padar Island.jpg | Padar Island is the third largest island in the Komodo National Park area after Komodo Island and Rinca Island. The isla | 2017-03-25 | scene 7
+c042 | real | Sirena Ranger Station.jpg | Sirena Ranger Station in Corcovado National Park, Costa Rica | 2023-02-07 | scene 7
+c043 | real | Pink sunset in Labuan Bajo from the hotel (17118708892).jpg | Labuan Bajo is a fishing town located at the western end of Flores in the Nusa Tenggara region of east Indonesia. Once a | 4 November | scene 8
+c044 | real | HIHWNMS - Manta Ray - Cleaner Wrasse - Cleaning Station (33053534260).jpg | Spa day for the manta ray! Here, small cleaner wrasse clean parasites and dead tissue from a manta ray in Hawaiian Islan | 2008-01-26 | scene 8
+c045 | real | NGO and Local Fishermen protest against Oil Rig construction in Thailand (151575 | NGO and Local Fishermen protest against Oil Rig construction in Thailand | 2013-06-16 | scene 9
+c046 | real | Phinisi Boats, Bira Beach, South Sulawesi (15176756135).jpg | Phinisi schooner Boats, Tanjung Bira Beach, South Sulawesi, Indonesia The Phinisi Boats (often described as schooner) ar | 2014-08-29 | scene 10
+c047 | real | Guide leaflet (1901) (14581464980).jpg | Identifier: scienceguide7692amer (find matches) Title: Guide leaflet Year: 1901 (1900s) Authors: American Museum of Natu | 1933 | scene 10
+c048 | real | First stop- Welcome sign at the entrance to Komodo National Park, Rinca island ( | Rinca, also known as Rincah and Rindja, is a small island near Komodo island, East Nusa Tenggara, Indonesia, within the  | 3 November | scene 11
+c049 | real | World Heritage plaque at Þingvellir National Park.jpg | UNESCO-Welterbe Plakette im Þingvellir Nationalpark in Island | 2022-06-11 | scene 11
+c050 | real | New York City (New York, USA), Empire State Building -- 2012 -- 6465.jpg | Sign in the Empire State Building in New York City, New York, USA | Taken on 2 | scene 11
+c051 | real | DSC 6671 A tranquil empty beach at dawn with gentle waves lapping the shore unde | This photograph captures a serene, deserted beach scene at dawn along the coast of Ban Chang in Rayong Province, Thailan | 2024-12-13 | scene 13
+c052 | real | View from a hill on Rinca Island, Komodo National Park, Indonesia, 20250826 1013 | View from a hill on Rinca Island, Komodo National Park, Indonesia | 2025-08-26 | scene 13
+c053 | real | Artist's impression of the E-ELT and the starry night sky (ann12064a).tiff | In this artist's impression, the European Extremely Large Telescope (E-ELT) is seen pointing its giant "eye" to the star | 25 Septemb | scene 14
+c054 | real | View of Pink Beach, East Lombok 07.jpg | View of Pink Beach in Sekaroh, East Lombok, West Nusa Tenggara, Indonesia | 2026-11-21 | scene -
+c055 | real | View of Pink Beach, East Lombok 03.jpg | View of Pink Beach in Sekaroh, East Lombok, West Nusa Tenggara, Indonesia | 2026-11-21 | scene -
+c056 | real | View of Pink Beach, East Lombok 04.jpg | View of Pink Beach in Sekaroh, East Lombok, West Nusa Tenggara, Indonesia | 2026-11-21 | scene -
+c057 | real | View of Pink Beach, East Lombok 15.jpg | View of Pink Beach in Sekaroh, East Lombok, West Nusa Tenggara, Indonesia | 2026-11-21 | scene -
+c058 | real | View of Pink Beach, East Lombok 10.jpg | View of Pink Beach in Sekaroh, East Lombok, West Nusa Tenggara, Indonesia | 2026-11-21 | scene -
+c059 | real | View of Pink Beach, East Lombok 08.jpg | View of Pink Beach in Sekaroh, East Lombok, West Nusa Tenggara, Indonesia | 2026-11-21 | scene -
+c060 | real | View of Pink Beach, East Lombok 16.jpg | View of Pink Beach in Sekaroh, East Lombok, West Nusa Tenggara, Indonesia | 2026-11-21 | scene -
+c061 | real | View of Pink Beach, East Lombok 13.jpg | View of Pink Beach in Sekaroh, East Lombok, West Nusa Tenggara, Indonesia | 2026-11-21 | scene -
+c062 | real | Long stack of pink white and blue silage bales.jpg | Pink, blue and white silage bales at Gåseberg Sheep Farm, Lysekil Municipality, Sweden. The pink silage wrapping is sold | 2017-07-19 | scene -
+c063 | real | Granite cliff with pink jelly bean plant and common houseleek.jpg | A granite cliff with common houseleek (Sempervivum tectorum) and pink jelly bean plant (Sedum rubrotinctum) at Holma boa | 2017-05-17 | scene -
+c064 | real | Pink salmon FWS.jpg | Drawing of a Pink salmon. | 2001 | scene -
+c065 | real | Three pink cherry blossoms in Tuntorp.jpg | Pink cherry blossoms (Prunus sect. Cerasus) in spring at Sågvägen, Tuntorp, Brastad, Lysekil Municipality, Sweden. | 2022-04-28 | scene -
+c066 | real | Monanchora unguifera (Pink Lumpy sponge).jpg | Monanchora arbuscula (Pink Lumpy sponge) | 2010-09-12 | scene -
+c067 | real | Chrysanthemum flowers, specifically a variety known for its bi-color blooms with | Chrysanthemums (/krɪˈsænθəməmz/ kriss-AN-thə-məmz), sometimes abbreviated to mums or chrysanths, are perennial herbaceou | 2026-04-01 | scene -
+c068 | real | Callyspongia vaginalis (Branching Vase Sponge - pink variation).jpg | Callyspongia vaginalis, Branching Vase Sponge - pink variation. | 2010-03-21 | scene -
+c069 | real | Colorful sky with pink and blue clouds reflecting in the water of a paddy field  | Colorful sky with pink and blue clouds reflecting in the water of a paddy field, at dusk, during the monsoon, in the cou | 2024-08-09 | scene -
+c070 | real | Boulevard Hotel (Neon sign), Miami Beach.jpg | Neon sign of the Boulevard Hotel on Ocean Drive, Miami Beach Art Deco District, Florida. The building was designed by ar | Taken on 2 | scene -
+c071 | real | Santorin (GR), Exomytis, Vlychada Beach -- 2017 -- 2999 (bw).jpg | Vlychada Beach in Exomitis, Santorin, Greece | Taken on 2 | scene -
+c072 | real | Chaniotis beach.jpg | Chaniotis beach, Kassandra | 2024-05-29 | scene -
+c073 | real | The sun and the moon in South New Brighton's beach, New Zealand.jpg | Panorama showing both the sun and the moon around the winter solstice (see also June solstice). South New Brighton's bea | Taken on 1 | scene -
+c074 | real | Havelock Island, Mangrove tree on the beach, Andaman Islands.jpg | Andaman archipelago is a juicy blend of tropical flavors, trees, sunny and exotic. Ethereal mangrove trees rising out of | 2009-11-21 | scene -
+c075 | real | NorthBeach WillingaPoint Bawley.jpg | North beach from Willinga Point in the township of Bawley Point, New South Wales (NSW), Australia. This high-resolution  | Taken on 2 | scene -
+c076 | real | Rügen, Beach at Sellin -- 2009 -- 1173.jpg | Beach chairs in Sellin, Rügen, Germany | Taken on 9 | scene -
+c077 | real | Campsite at Mystic Beach, Vancouver Island, Canada.jpg | Campsite at Mystic Beach at the beginning of the golden hour, Vancouver Island, Canada. The campsite was quite busy that | 2018-06-29 | scene -
+c078 | real | Komodo dragon, Varanus komodoensis, Komodo Island, Indonesia, 20250822 1319 2752 | Komodo dragon, Komodo Island, Indonesia | 2025-08-22 | scene -
+c079 | real | Varanus komodoensis, Komodo Island, Indonesia, 20250822 1236 2715.jpg | Komodo dragon, Komodo Island, Indonesia | 2025-08-22 | scene -
+c080 | real | Varanus komodoensis, Komodo Island, Indonesia, 20250822 1323 2785.jpg | Komodo dragon, Komodo Island, Indonesia | 2025-08-22 | scene -
+c081 | real | Varanus komodoensis, Komodo Island, Indonesia, 20250822 1331 2799.jpg | Komodo dragon, Komodo Island, Indonesia | 2025-08-22 | scene -
+c082 | real | Varanus komodoensis, Komodo Island, Indonesia, 20250822 1324 2788.jpg | Komodo dragon, Komodo Island, Indonesia | 2025-08-22 | scene -
+c083 | real | Varanus komodoensis, Komodo Island, Indonesia, 20250822 1322 2774.jpg | Komodo dragon, Komodo Island, Indonesia | 2025-08-22 | scene -
+c084 | real | Varanus komodoensis, Komodo Island, Indonesia, 20250822 1332 2805.jpg | Komodo dragon, Komodo Island, Indonesia | 2025-08-22 | scene -
+c085 | real | Labuan Bajo Harbor.jpg | Labuan Bajo Harbor | 2009-07-31 | scene 1
+c086 | real | Typical boats with couches that take tourists to different islands (17118151282) | Labuan Bajo is a fishing town located at the western end of Flores in the Nusa Tenggara region of east Indonesia. Once a | 2 November | scene 1
+c087 | real | West Yellowstone (MT, USA), Boundary Street, Grenze zum Yellowstone National Par | Yellowstone National Park boundary line at Boundary Street in West Yellowstone, Montana, USAYellowstone National Park wa | Taken on 2 | scene 1
+c088 | real | Komodo Village.jpg | A view of Komodo village from the harbor, in 2018. | 2018-07-05 | scene 3
+c089 | real | Tampaang 3.jpg | Aerial and low resolution photo of part of the Tampaang archipelago in the Flores Sea, Pangkajene and Islands Regency, S | 2026-07-23 | scene 4
+c090 | real | Komodo dragon, Asia (Disney's Animal Kingdom) 1.JPG | A Komodo dragon (Varanus komodoensis) along the Maharajah Jungle Trek in the Asia section of Disney's Animal Kingdom at  | 2006-05-27 | scene 4
+c091 | real | DFC 6256 Street vendors display lottery tickets and goods under neon lights on a | This vibrant nighttime street photograph captures a lively scene in Pattaya City, Thailand, likely along one of its bust | 2026-11-07 | scene 5
+c092 | real | Apollo Bay (AU), Beach -- 2019 -- 170512.jpg | Beach of Apollo Bay, Victoria, Australia | Taken on 1 | scene 6
+c093 | real | Komodo island (17119939335).jpg | Komodo is one of the 17,508 islands that compose the Republic of Indonesia. The island is particularly notable as the ha | 4 November | scene 7
+c094 | real | Coral (Acropora hemprichii), Ras Katy, Sharm el-Sheij, Egipto, 2022-03-26, DD 10 | Acropora hemprichii, Ras Katy, Sharm el-Sheikh, Red Sea, Egypt. This species of acroporid coral is found in shallow reef | 2022-03-26 | scene 7
+c095 | real | Pa. Park Police at Caledonia State Park.JPG | Pa. Park Police at Caledonia Park | 2011-04-19 | scene 9
+c096 | real | Phinisi Boats, Bira Beach, South Sulawesi (14989972397).jpg | Phinisi schooner Boats, Tanjung Bira Beach, South Sulawesi, Indonesia The Phinisi Boats (often described as schooner) ar | 2014-08-29 | scene 10
+c097 | real | Coral garden.jpg | Coral garden | 2013-01-23 | scene 10
+c098 | real | Komodo beach, 2016 (04).jpg | View of the beach near the main entrance to Komodo National Park, on Komodo island, Lesser Sunda Islands, Indonesia | 2016-06-11 | scene 11
+c099 | real | Maritime Greenwich World Heritage Site plaque.png | Located on the ground outside a gate of the Naval college at the corner of King William Walk and College Approach/Way | 2022-06-20 | scene 11
+c100 | real | DSC 6670 A tranquil empty beach at dawn with soft sand gentle waves and a line o | This serene photograph captures a peaceful dawn at an empty beach in Ban Chang, Rayong Province, Thailand. Soft, pale sa | 2024-12-13 | scene 13
+c101 | real | View from a hill on Rinca Island, Komodo National Park, Indonesia, 20250826 1013 | View from a hill on Rinca Island, Komodo National Park, Indonesia | 2025-08-26 | scene 13
+c102 | real | The city lights of New Delhi, India, underneath a starry night sky (iss073e06856 | iss073e0685684 (Aug. 21, 2025) --- Underneath a starry night sky, the city lights of New Delhi, India, and its surroundi | Taken on 2 | scene 14
+c103 | real | View of Pink Beach, East Lombok 12.jpg | View of Pink Beach in Sekaroh, East Lombok, West Nusa Tenggara, Indonesia | 2026-11-21 | scene -
+c104 | real | View of Pink Beach, East Lombok 02.jpg | View of Pink Beach in Sekaroh, East Lombok, West Nusa Tenggara, Indonesia | 2026-11-21 | scene -
+c105 | real | View of Pink Beach, East Lombok 06.jpg | View of Pink Beach in Sekaroh, East Lombok, West Nusa Tenggara, Indonesia | 2026-11-21 | scene -
+c106 | real | View of Pink Beach, East Lombok 11.jpg | View of Pink Beach in Sekaroh, East Lombok, West Nusa Tenggara, Indonesia | 2026-11-21 | scene -
+c107 | real | View of Pink Beach, East Lombok 14.jpg | View of Pink Beach in Sekaroh, East Lombok, West Nusa Tenggara, Indonesia | 2026-11-21 | scene -
+c108 | real | Étang de Thau and Sète.jpg | Étang de Thau, Sète in the background, taken from a beach in Mèze, Hérault, France. | 2022-01-10 | scene -
+c109 | real | Pink Beach 01.jpg | Pink Beach in Komodo Island, Indonesia | 2018-01-02 | scene -
+c110 | real | Pink whipray (Pateobatis fai) Moorea.jpg | Pink whipray (Pateobatis fai), Moorea, French Polynesia. See the equipment used. | 2024-10-10 | scene -
+c111 | real | Palm Beach County Park Lantana Airport by Don Ramey Logan.jpg | Palm Beach County Park Lantana Airport, west Palm Beach Florida USA: photo Don Ramey Logan | 2014-11-14 | scene -
+c112 | real | Pink beach 3.jpg | Ini adalah pantai yang diberi nama pink beach. Pantai pink beach terletak di pulau komodo dan salah satu icon wisata tam | 2019-06-18 | scene -
+c113 | real | Pink Rhododendron Blossom Prashar Himachal Apr11 P1020872.jpg | Pink Rhododendron (Rhododendron campanulatum), state flower of Himachal Pradesh, below Prashar Lake, Mandi district, Him | 2011-04-03 | scene -
+c114 | real | 028 Capybara and Pink Ipê trees in Encontro das Águas State Park Photo by Giles  | Capybara walking with Pink Ipê trees in the background in Parque Estadual Encontro das Águas, Brazil | 2024-08-14 | scene -
+c115 | real | Dwellings and pirogues on the Mekong bank of Don Det Laos at sunrise with pink c | Dwellings and pirogues on the Mekong bank of Don Det at sunrise with pink clouds, seen from the bridge to Don Khon, Si P | 2021-12-29 | scene -
+c116 | real | Colorful sky with pink clouds reflecting in the water of a paddy field and mount | Colorful sky with luminous pink and gray clouds reflecting in the water of a paddy field, and mountains at dusk, during  | 2020-06-22 | scene -
+c117 | real | Colorful illuminated facades of buildings at night, with green, blue and pink li | Colorful illuminated facades of buildings at night, with green, blue and pink lights, 1-chōme−4−1 Kabukicho, Shinjuku, T | Taken on 1 | scene -
+c118 | real | Colorful sky with orange and pink clouds reflecting in the water of a paddy fiel | Colorful sky with orange and pink clouds reflecting in the water of a paddy field, at dusk, during the monsoon, in the c | 2024-07-12 | scene -
+c119 | real | Seal Rocks, Ocean Beach, San Francisco.jpg | View of the Seal Rocks at the north end of Ocean Beach, San Francisco, California, USA | Taken on 2 | scene -
+c120 | real | Wustrow peninsula beach with coastal cliffs, 2026-09-07.jpg | A rare view of the unspoilt coastline of the Wustrow peninsula, photographed against the light, with the coastal cliffs  | Taken on 7 | scene -
+c121 | real | Water reflection of stringy gray and white clouds in a pond on a sand beach of D | Water reflection of stringy gray and white clouds in a pond on a sand beach of Don Khon with rocks at sunrise, Si Phan D | 2022-01-21 | scene -
+c122 | real | Structure from driftwood on the beach in New Brighton, Christchurch, New Zealand | Structure from driftwood on the beach in New Brighton, Christchurch, New Zealand. The picture is photostacked from 2 pho | 2019-06-19 | scene -
+c123 | real | Pluvialis squatarola on one foot at Caspersen Beach.jpg | A grey plover, Pluvialis squatarola, standing on one foot at Caspersen Beach in Venice, Florida. | 2 January  | scene -
+c124 | real | Baker Beach 2.jpg | Baker Beach, San Francisco | 2010-04-12 | scene -
+c125 | real | Decorated one-humped Camel, Camelus dromedarius, at Puri Sea Beach, Odisha, Indi | Decorated one-humped Camel, Camelus dromedarius, at Puri Sea Beach, Odisha, India. | 2025-11-16 | scene -
+c126 | real | Varanus komodoensis, Komodo Island, Indonesia, 20250822 1319 2748.jpg | Komodo dragon, Komodo Island, Indonesia | 2025-08-22 | scene -
+c127 | real | Varanus komodoensis, Komodo Island, Indonesia, 20250822 1237 2721.jpg | Komodo dragon, Komodo Island, Indonesia | 2025-08-22 | scene -
+c128 | real | Varanus komodoensis, Komodo Island, Indonesia, 20250822 1332 2810.jpg | Komodo dragon, Komodo Island, Indonesia | 2025-08-22 | scene -
+c129 | real | Varanus komodoensis, Komodo Island, Indonesia, 20250822 1319 2756.jpg | Komodo dragon, Komodo Island, Indonesia | 2025-08-22 | scene -
+c130 | real | Varanus komodoensis, Komodo Island, Indonesia, 20250822 1231 2712.jpg | Komodo dragon, Komodo Island, Indonesia | 2025-08-22 | scene -
+c131 | real | Varanus komodoensis, Komodo Island, Indonesia, 20250822 1323 2782.jpg | Komodo dragon, Komodo Island, Indonesia | 2025-08-22 | scene -
+c132 | real | Komodo Dragon in Komodo Island 09.jpg | Komodo dragon in Komodo Island | 2018-01-02 | scene -
+c133 | real | Komodo dragon (Varanus komodoensis) resting in Komodo National Park, Indonesia.p | A Komodo dragon resting among trees in Komodo National Park, Indonesia. | 2025-11-05 | scene -
+c134 | real | Labuan Bajo Harbor, Flores, Indonesia, at sunset, 20250827 1743 3920.jpg | Harbor in Labuan Bajo, Flores, Indonesia, at sunset | 2025-08-27 | scene 1
+c135 | real | Parc de la Chute-Montmorency 001.jpg | The falls are located on the boundary between the borough of Beauport, and Boischatel, about 12 km (7.5 mi) from the hea | 2021-04-22 | scene 1
+c136 | real | Heading to Komodo Village.jpg | Komodo di gambar merupakan patung kayu komodo hasil pahatan warga kampung pulau komodo..saat saya berbincang dengan warg | 2010-05-19 | scene 3
+c137 | real | Girls carrying jerrycans of water on the head 03.jpg | Girls carrying jerrycans of water fetched from the borehole | 2026-02-06 | scene 3
+c138 | real | Tampaang 1.jpg | Aerial and low resolution photo of Tampaang Island (front right island) and archipelago in the Flores Sea, Pangkajene an | 2026-07-23 | scene 4
+c139 | real | Komodo dragon, Asia (Disney's Animal Kingdom) 2.JPG | A Komodo dragon (Varanus komodoensis) along the Maharajah Jungle Trek in the Asia section of Disney's Animal Kingdom at  | 2006-05-27 | scene 4
+c140 | real | Signs-1210360, Dingle Peninsula, Co. Kerry, Ireland.jpg | Bilingual Irish-English tourist attraction directional fingerposts, in which 'Séipéil' is the Irish for 'Chapel'. | 2024-09-15 | scene 5
+v02 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Roadwork warning sign on city street Video | Pedestrians pass a barrier and a sign warning of roadwork on an urban street. roadwork, roadwork sign, traffic barrier,  | scene 5
+v01 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Houses and docks on Newfoundland’s rocky coast Video | Aerial view of colorful houses and docks along Newfoundland’s rocky coast. Newfoundland, Canada, fishing village, coasta | scene 3
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Komodo dragon close-up Video | Close-up of a Komodo dragon flicking its tongue in a natural setting. lizard, Komodo dragon, monitor lizard, reptile, wi | scene 7
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Waves on a rocky shore at sunrise Video | Waves wash over a rocky shore at golden sunrise in slow motion. sea, waves, beach, sunset, ocean, sunrise, sunlight, sea | scene 8
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Traditional wooden Zille boat on Lake Hallstatt Video | A man travels in a traditional wooden Zille boat across Lake Hallstatt in the Austrian Alps. boat, wooden-boat, man, fis | scene 10
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snowy forest at sunrise Video | Sunrise lights a snow-covered forest as the camera glides through a quiet winter woodland. trees, forest, sunrise, snow, | scene 11
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Woman dancing on the beach at sunset Video | A woman’s silhouette dances on the beach at a pink sunset. woman, sunset, coast, silhouette, sparks, pink sky, reflectiv | scene 13
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Colorful seashells on sand Video | Overhead close-up of colorful seashells scattered across beach sand. seashell, scallop, sand, beach, close-up, overhead, | scene 12
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial view of a rocky coast Video | Aerial view of a rocky headland as waves break against the turquoise sea. cliff, island, aerial, nature, landscape, ocea | scene 14
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Ocean Waves on a Sandy Beach Video | Aerial view of ocean waves rolling onto a sandy beach. sea, ocean, wave, beach, blue, nature, pacific, sand, water, seas | scene 2
+v11 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Modern outdoor pool with waterfall Video | Modern outdoor pool with a waterfall, turquoise water and elegant architecture. waterfall, fountain, architecture, pool, | scene 4
+v12 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Boats in turquoise water near Gili Air Video | Aerial view of boats in turquoise water off Gili Air island, Indonesia. Gili Air, Lombok, tropical island, crystal water | scene 6
+v13 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Office team presentation and meeting Video | A team meets in an office for a presentation and discussion, using laptops and tablets. teamwork, team, meeting, present | scene 9
+v14 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunrise over Dwingelderveld Video | Aerial sunrise over misty water and heathland in Dwingelderveld, Netherlands. morning, fog, national park, netherlands,  | scene 1
+a01 | AI STILL | tourist-list-document | Official Indonesian government tourism document listing 19 destinations, Pink Beach highlighted, bureaucratic style, har | scene 1
+a02 | AI STILL | sape-strait-crossing | Small tourist boat battling massive whirlpools and currents, Selat Sape, dramatic aerial perspective, midday sun | scene 2
+a03 | AI STILL | ata-modo-village-pink-beach-view | Stilt village on coastline, pink sand beach visible in distance, morning light, laundry drying, no faces | scene 3
+a04 | AI STILL | labuan-bajo-transformation | Time-lapse composite: fishing village to resort city, cranes, hotels, roads, sunset to night lights | scene 4
+a05 | AI STILL | access-control-gate | Ranger checkpoint on beach, digital tablet scanning QR codes, "BATAS 50 RIBU" sign, tropical heat haze | scene 5
+a06 | AI STILL | pink-beach-mystery-wide | Wide shot of Pink Beach from hilltop, turquoise water, pink shoreline, green hills, no humans, mysterious atmosphere | scene 6
+a07 | AI STILL | dragon-beach-encounter | Komodo dragon walking on pink sand beach at dawn, footprints in sand, backlit silhouette, wild natural | scene 7
+a08 | AI STILL | kalong-bats-over-pink-beach | Thousands of flying foxes crossing sky above pink beach at dusk, mangrove silhouette, dramatic orange sky | scene 8
+a09 | AI STILL | protest-banner-beach | Hand-painted banner on driftwood at Pink Beach, Indonesian text, fishermen silhouettes, wind blowing | scene 9
+a10 | AI STILL | snorkeler-perspective-under | Underwater POV looking up at boat hull, vibrant coral garden, pink sand visible below, light rays | scene 10
+a11 | AI STILL | unesco-plaque-weathered | Bronze UNESCO plaque on volcanic rock, moss growing, "World Heritage 1991", tropical humidity | scene 11
+a12 | AI STILL | pink-sand-macro-mystery | Extreme macro of pink sand grains, unknown microscopic structures, studio lighting, scientific mystery | scene 12
+a13 | AI STILL | pink-beach-dawn-empty | Pink Beach at first light, no footprints, gentle waves, mist on hills, profound stillness | scene 13
+a14 | AI STILL | final-panorama-pink-beach | Cinematic 16:9 panorama Pink Beach, full spectrum of pink sand, turquoise gradient, infinite horizon | scene 14
+v16 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Fruit bats hanging in a tree Video | Fruit bats hang from tree branches as one flaps its wings. bat, fruit bat, flying fox, tree, branch, wildlife, mammal, a | scene 3
+v17 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Poolside breakfast Video | Breakfast served on a tray beside a turquoise pool at a luxury resort. breakfast, hotel, swimming-pool, breakfast-tray,  | scene 2
+v15 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: English-Tamil dictionary Video | Close-up of an English-Tamil dictionary with translations and vocabulary. book, dictionary, page, page-turning, English, | scene 1
+v19 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Stone boathouse beside a mountain lake Video | Stone boathouse and wooden pier beside a calm mountain lake. mountain, lake, forest, tree, boathouse, stone-house, pier, | scene 5
+v18 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Freshwater fish over a rocky riverbed Video | A school of freshwater fish swims above a sunlit, rocky riverbed. fish, fish-school, freshwater, underwater, riverbed, s | scene 4
+v20 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Team brainstorming at a whiteboard Video | Colleagues discuss ideas and plan together at a whiteboard in a modern office. office, business, meeting, discussion, wh | scene 6
+v21 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Plastic bottle pollution in a stream Video | A green plastic bottle floats in a polluted stream among branches and natural debris. flow, bottle, green, plastic, envi | scene 7
+v23 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Colorful Day of the Dead Dance Video | Dancers in colorful traditional costumes perform at a Day of the Dead celebration in Mexico. Day of the Dead, Mexico, Me | scene 13
+v22 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Turquoise ocean waves Video | Aerial view of turquoise ocean waves breaking into white foam. ocean, wave, sea, seawater, turquoise, foam, surf, aerial | scene 10
+v24 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Automated laboratory pipetting system video | Automated laboratory system dispenses liquid into a microplate for scientific testing. laboratory, pipette, microplate,  | scene 14
+v25 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Full moon through tree branches Video | A bright full moon glows through clouds and bare tree branches in a dark night sky. full-moon, night, spooky, woods, for | scene 1
+v26 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Winding mountain road in Vietnam Video | Aerial view of a winding mountain road through the forested landscape of Hà Giang, Vietnam. dirt road, mountain path, st | scene 2
+v27 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Fishing boat towing a net, aerial video | Aerial view of a fishing boat towing a large net across a calm blue sea. fishing, boat, ocean, net, aerial, drone, water | scene 4
+v28 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Woman relaxing in a tropical infinity pool Video | Woman relaxes on an inflatable ring in a tropical infinity pool overlooking the sea. infinity pool, swimming pool, woman | scene 6
+v29 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Medieval stone alley in Bergamo Video | Camera moves up a narrow cobblestone alley between stone buildings in historic Bergamo, Italy. medieval, alley, cobblest | scene 7
+v30 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunset over a quiet beach Video | Golden sunset over a quiet beach as gentle ocean waves reach the shore. beach, sunset, sun, ocean, coast, shoreline, wav | scene 10
+v31 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Night cloud sea over Japanese mountains Video | Timelapse of the night sky and a sea of clouds over Japanese mountains. night, landscape, mountains, stars, clouds, Japa | scene 11
+v32 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Mountain sunset time-lapse video | Sunset time-lapse over mountains as clouds drift across a glowing sky. sunset, sea, sun, evening, nature, landscape, clo | scene 12
+v33 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Hand writing beside an open textbook Video | A hand takes notes in a notebook beside an open textbook. notebook, textbook, writing, pen, homework, study, hand, educa | scene 13
+v34 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Golden waves washing ashore Video | Golden sunlight reflects on gentle waves washing over a sandy beach. sea, wave, golden, sand, sunrise, ocean, water, sur | scene 2
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 63.5s)
+  0.40  Ambil segenggam pasir di pantai ini, lalu dekatkan ke mata.
+  4.84  Dari jauh, warnanya merah muda lembut, seperti perona pipi yang ditaburkan di sepanjang garis air.
+  11.37  Dari dekat, ceritanya berubah.
+  14.46  Sebagian besar butirnya putih.
+  17.16  Tetapi di antaranya, ada butir-butir kecil berwarna merah tua.
+  21.73  Butir merah itu bukan batu, dan bukan cat.
+  25.53  Itu sisa tubuh makhluk hidup.
+  28.24  Tempat ini bernama Pantai Merah, di sisi tenggara Pulau Komodo.
+  32.75  Di belakangnya ada bukit savana.
+  35.60  Di depannya ada laut yang bening.
+  38.23  Hampir semua orang datang untuk berfoto, lalu pulang.
+  42.28  Hari ini, kita tinggal lebih lama.
+  45.42  Kita akan naik sepuluh tingkat, dari yang paling lembut sampai yang paling menakutkan.
+  50.33  Ada racun, ada ular, ada arus yang bisa menarik penyelam ke bawah.
+  55.34  Tetapi di tingkat kesepuluh, yang terancam bukan pengunjungnya.
+  59.69  Yang terancam adalah pantainya sendiri.
+SCENE 02 (chapter card: LEVEL I: SISA TUBUH) (length 80.8s)
+  0.40  Level satu: sisa tubuh.
+  3.33  Pelakunya bernama foraminifera.
+  6.21  Makhluk ini hanya terdiri dari satu sel, dan kebanyakan jenisnya lebih kecil dari satu milimeter.
+  12.28  Meski begitu, ia membangun rumahnya sendiri, sebuah cangkang dari kalsium karbonat.
+  18.19  Jenis yang mewarnai pantai ini bernama Homotrema rubrum.
+  22.16  Warnanya merah kuat, dan ia tumbuh menempel di karang.
+  26.25  Ketika mati, cangkangnya lepas.
+  29.43  Ombak menggilingnya sampai sekecil butir pasir, lalu mendorongnya ke darat.
+  34.22  Di sana ia bercampur dengan pasir putih dari pecahan karang dan kerang.
+  38.75  Ada juga pembantunya, yaitu karang pipa organ.
+  42.75  Kerangkanya merah tua, dan pecahannya membuat warna pasir makin kuat.
+  47.51  Merah bertemu putih, jadilah merah muda.
+  51.14  Di Bermuda, jauh di Samudra Atlantik, makhluk yang sama juga memberi warna pada pantai.
+  57.40  Tetapi di sini, menurut satu panduan pantai dunia, warna merah mudanya lebih kuat daripada di Bahama maupun di Lombok.
+  64.86  Waktu terbaik melihatnya adalah saat pasir masih basah, di pagi hari atau menjelang senja.
+  70.69  Di siang yang terik, warnanya memudar.
+  73.98  Jadi, setiap kali kamu berjalan di sini, kamu menginjak rumah-rumah yang sudah kosong.
+SCENE 03 (chapter card: LEVEL II: PANAS) (length 51.1s)
+  0.40  Level dua: panas.
+  3.04  Banyak pengunjung ingin naik ke bukit di atas pantai, karena dari sanalah foto terbaiknya.
+  8.53  Bukit itu tampak dekat.
+  10.90  Tetapi ini salah satu daerah paling kering di Indonesia.
+  14.45  Di musim kemarau, dari Mei sampai Oktober, suhunya bisa sekitar empat puluh derajat.
+  20.31  Rumputnya berubah cokelat.
+  22.82  Pohon peneduh jarang, hanya lontar yang berdiri berjauhan.
+  27.02  Pulau-pulau di sini lahir dari gunung api, dan tanahnya kasar, naik turun.
+  32.54  Hujan memang turun, tetapi sedikit sekali untuk ukuran negeri tropis.
+  37.29  Karena itulah pulau ini lebih mirip padang savana daripada pulau tropis di kartu pos.
+  42.38  Di sini, laut yang indah mudah membuat orang lupa pada satu hal sederhana.
+  47.47  Semua air di depan mata itu asin.
+SCENE 04 (chapter card: LEVEL III: PULAU TANPA AIR) (length 60.2s)
+  0.40  Level tiga: pulau tanpa air.
+  3.63  Tidak jauh dari taman nasional ini ada Pulau Messah.
+  7.37  Hampir dua ribu orang tinggal di sana, dan tidak ada air tawar sama sekali.
+  12.27  Air minum datang dari daratan, di dalam jeriken, di atas perahu.
+  17.33  Dalam satu catatan, setiap keluarga membayar seratus ribu rupiah sebulan untuk itu.
+  22.90  Di kampung-kampung lain di sekitar taman, keadaannya tidak jauh berbeda.
+  27.84  Saat kemarau, air yang tersisa makin buruk, dan banyak orang jatuh sakit.
+  33.09  Diare dan malaria sudah lama menjadi masalah di sini.
+  36.85  Sementara itu, usaha wisata juga memakai banyak air, dan sering membayar lebih murah per liternya daripada warga.
+  44.11  Seorang pegiat lingkungan di Labuan Bajo pernah mengeluh.
+  47.95  Ratusan wisatawan datang, katanya, tetapi kesulitan warga luput dari perhatian.
+  53.94  Turis pulang membawa foto laut biru.
+  56.87  Warga menunggu perahu air.
+SCENE 05 (chapter card: LEVEL IV: YANG MENYAMAR) (length 60.5s)
+  0.40  Level empat: yang menyamar.
+  3.29  Sekarang pakai masker, lalu masuk ke air.
+  6.76  Di depan pantai ini airnya cukup tenang, dan banyak kapal datang untuk snorkeling.
+  12.00  Dasarnya miring, berpasir, dengan karang di sana-sini.
+  16.52  Airnya lebih dingin dari dugaanmu, kadang hanya dua puluh lima derajat.
+  21.21  Awalnya kamu melihat ikan warna-warni saja.
+  24.58  Lalu perhatikan lebih lama.
+  27.11  Gumpalan yang kamu kira spons ternyata punya mata.
+  30.51  Itu ikan kodok.
+  32.54  Daun yang bergoyang pelan ternyata juga ikan, namanya ikan daun.
+  37.03  Mereka diam, menunggu mangsa yang terlalu dekat.
+  40.62  Saat hari mulai gelap, ikan mandarin keluar dari sela karang di air yang dangkal.
+  45.75  Semua itu tidak berbahaya bagimu.
+  48.54  Tetapi ada pelajaran penting di tingkat ini.
+  51.70  Di laut ini, benda yang tampak mati belum tentu mati.
+  55.77  Dan tidak semua yang bersembunyi di sini selembut ikan kodok.
+SCENE 06 (chapter card: LEVEL V: CINCIN BIRU) (length 64s)
+  0.40  Level lima: cincin biru.
+  3.33  Di perairan taman nasional ini hidup gurita cincin biru.
+  7.29  Panjangnya hanya dua belas sampai dua puluh sentimeter.
+  10.88  Ia pemalu, dan lebih suka bersembunyi.
+  14.35  Kalau merasa terancam, cincin-cincin di kulitnya menyala biru terang.
+  18.91  Itu peringatan terakhir.
+  21.22  Racunnya sama dengan racun ikan buntal, dan satu ekor membawa cukup racun untuk membunuh lebih dari dua puluh orang dewasa.
+  28.41  Bagian paling menakutkan justru gigitannya.
+  31.73  Lukanya kecil, dan sering tidak sakit.
+  35.09  Korban bisa tidak sadar sudah digigit, sampai napasnya mulai berat dan ototnya berhenti menurut.
+  41.03  Penawarnya belum ada.
+  43.30  Yang bisa menolong adalah bantuan napas, terus-menerus, sampai racunnya hilang dari tubuh.
+  49.18  Untungnya, gurita ini tidak mengejar siapa pun.
+  53.03  Ia menggigit kalau dipojokkan dan disentuh.
+  56.24  Jadi aturannya mudah diingat.
+  58.85  Lihat dengan mata.
+  60.99  Jangan dengan tangan.
+SCENE 07 (chapter card: LEVEL VI: SEMBURAN) (length 58.6s)
+  0.40  Level enam: semburan.
+  3.18  Keluar dari air belum berarti aman.
+  6.05  Di darat, ada dua belas jenis ular.
+  9.40  Salah satunya kobra penyembur, yang juga dikenal dengan nama kobra penyembur Komodo.
+  14.70  Panjangnya rata-rata sedikit di atas satu meter.
+  18.03  Kalau merasa terancam, ia berdiri, melebarkan leher, dan menyemburkan bisa ke arah lawannya.
+  24.62  Dulu ada laporan bahwa kobra di pulau ini enggan menyembur.
+  28.55  Pengamatan di lapangan menunjukkan sebaliknya.
+  31.77  Ia tidak sendirian.
+  33.97  Ada ular beludak Russell yang warnanya mirip tanah kering.
+  37.60  Ada ular viper pohon yang melingkar diam di dahan.
+  41.07  Di laut pun ada ular bergelang, yang berburu di air tetapi masih naik ke darat.
+  46.16  Kebanyakan ular memilih pergi sebelum kamu melihatnya.
+  49.88  Masalahnya muncul di jalan setapak menuju bukit foto itu, ketika mata semua orang tertuju ke laut, dan tidak ada yang melihat ke bawah.
+SCENE 08 (chapter card: LEVEL VII: DUA SAMUDRA) (length 69.2s)
+  0.40  Level tujuh: dua samudra.
+  3.48  Dari pasir, laut di sini kelihatan jinak.
+  7.12  Lihat petanya, dan kamu akan mengerti kenapa itu menipu.
+  11.28  Di utara ada Samudra Pasifik.
+  14.05  Di selatan ada Samudra Hindia.
+  16.85  Tinggi permukaan keduanya tidak sama.
+  19.78  Setiap kali pasang berganti, air dari satu sisi berdesakan menuju sisi yang lain.
+  25.39  Jalannya hanya lewat celah-celah sempit di antara pulau.
+  29.01  Hasilnya adalah arus yang termasuk paling kuat di dunia.
+  32.71  Di Selat Sape, di sebelah barat, dasar lautnya turun sampai ratusan meter.
+  38.21  Di sebelah timur, menuju Labuan Bajo, lautnya lebih dangkal, dan di sanalah arusnya bisa sangat berbahaya.
+  45.66  Arah arus juga tidak tetap.
+  48.27  Ia bisa berbelok, naik, atau turun, tergantung pasang.
+  53.37  Pemandu yang berpengalaman membaca jam pasang dulu, baru memilih tempat menyelam.
+  58.46  Bahkan penyelam yang sudah mahir kadang harus membatalkan rencananya.
+  62.82  Laut ini punya jadwal.
+  65.27  Yang tidak tahu jadwalnya akan ikut terbawa.
+SCENE 09 (chapter card: LEVEL VIII: TERSEDOT) (length 63.5s)
+  0.40  Level delapan: tersedot.
+  3.19  Batu Bolong adalah gunung bawah laut di tengah taman nasional.
+  7.24  Dari atas, yang terlihat hanya beberapa batu.
+  10.98  Di kiri dan kanannya, permukaan air berputar seperti dua sungai.
+  15.73  Penyelam hanya boleh berada di sisi yang terlindung.
+  19.07  Seorang penyelam menulis apa yang terjadi pada anggota kelompoknya di sini.
+  23.59  Orang itu berenang mendahului pemandu, dan terlalu dekat ke tepi.
+  28.16  Arus langsung menangkapnya.
+  30.61  Ia terseret dari kedalaman dua puluh tujuh meter ke empat puluh delapan meter, sambil berputar kepala di bawah.
+  36.86  Satu siripnya hilang.
+  39.16  Tali sirip satunya robek parah.
+  41.86  Rompi selamnya hampir terlepas dari badan.
+  45.08  Teman-temannya tidak bisa mengejar, dan dalam sekejap ia sudah tidak kelihatan.
+  50.03  Ia akhirnya muncul ke permukaan, sendirian, di laut lepas.
+  54.92  Bayangkan rasanya.
+  57.13  Di atasmu air, di bawahmu air, dan tidak ada satu pun yang bisa kamu pegang.
+SCENE 10 (chapter card: LEVEL IX: KAPAL) (length 63.6s)
+  0.40  Level sembilan: kapal.
+  3.24  Untuk sampai ke pantai ini, tidak ada jalan darat.
+  6.99  Dari Labuan Bajo, perjalanannya dua sampai tiga jam dengan perahu.
+  11.89  Ada juga kapal wisata yang berlayar empat hari, dari Lombok sampai ke Flores.
+  17.08  Kapal-kapal seperti ini sering berangkat, tetapi catatan keselamatannya tidak selalu jelas.
+  22.94  Pada Agustus dua ribu empat belas, salah satunya tenggelam.
+  27.12  Penumpang dan awaknya mengapung di laut dengan jaket pelampung.
+  31.17  Tidak ada pulau yang bisa dipijak, tidak ada perahu lain yang bisa dipegang.
+  35.92  Lalu arus dan ombak menarik mereka ke arah yang berbeda-beda, sampai kelompok itu tercerai.
+  41.60  Dua wisatawan hilang.
+  43.94  Mereka datang untuk berlibur, melihat laut yang sama dengan laut di foto-foto itu.
+  49.14  Itulah yang membuat tingkat ini berat.
+  51.91  Bahayanya tidak bersembunyi di dalam karang atau di balik rumput.
+  56.07  Bahayanya adalah perjalanan biasa, yang dipesan ribuan orang, dan yang hampir selalu baik-baik saja.
+SCENE 11 (chapter card: LEVEL X: PANTAI YANG BISA MATI) (length 61.7s)
+  0.40  Level sepuluh: pantai yang bisa mati.
+  3.80  Ingat makhluk merah di tingkat pertama.
+  6.69  Ia menempel di karang.
+  8.93  Kalau karangnya hancur, tidak ada tempat untuk menempel, dan tidak ada butir merah yang baru.
+  14.78  Sekarang dengarkan ini.
+  17.11  Pada awal dua ribu dua belas, para penyelam menemukan banyak karang di taman nasional ini sudah menjadi hamparan abu-abu, seperti permukaan bulan.
+  25.35  Penyebabnya bom ikan.
+  27.72  Pupuk dan minyak tanah dimasukkan ke botol bir, dinyalakan, lalu dilempar.
+  33.10  Ikannya mengambang.
+  35.25  Karangnya jadi puing.
+  37.41  Yang lain memakai sianida, disemprotkan dari botol untuk membuat ikan pingsan.
+  42.64  Dalam dua tahun, lebih dari enam puluh orang ditangkap.
+  46.56  Satu tersangka ditembak mati, setelah melempar bom ke arah petugas.
+  51.28  Itulah kenapa tingkat ini paling atas.
+  54.23  Racun gurita bisa membunuh satu orang.
+  57.32  Botol itu bisa membunuh sumber warna seluruh pantai.
+SCENE 12 (length 62.8s)
+  0.40  Bom bukan satu-satunya masalah.
+  3.21  Ada kerusakan yang datang bersama orang-orang yang justru menyukai tempat ini.
+  7.76  Pada dua ribu tujuh belas, sebuah laporan dari Labuan Bajo mengingatkan soal jangkar.
+  13.22  Setiap kali jangkar jatuh di atas karang, lalu ditarik lagi, karangnya ikut terangkat dan patah.
+  19.53  Waktu itu, di tempat seramai Pantai Merah pun, tanda lokasi untuk menjatuhkan jangkar belum disiapkan.
+  26.21  Lalu ada kebiasaan yang kelihatannya sepele.
+  29.53  Pengunjung diminta tidak membawa pulang pasir atau pecahan karang.
+  33.63  Satu botol kecil rasanya tidak berarti, cuma oleh-oleh untuk di rumah.
+  38.41  Tetapi hitunglah berapa banyak orang yang berpikir begitu.
+  42.06  Lalu bagaimana dengan komodonya?
+  44.79  Di pantai ini, kemungkinan bertemu komodo sangat kecil, walaupun tidak nol.
+  50.18  Ini tetap pulaunya.
+  52.45  Anehnya, sang naga bukan penghuni yang paling menentukan nasib pantai ini.
+  57.24  Yang menentukan jauh lebih kecil, dan hampir tidak ada yang tahu namanya.
+SCENE 13 (length 47.1s)
+  0.40  Jadi, kenapa pasirnya merah muda?
+  3.67  Karena di bawah air, ada makhluk satu sel yang membangun rumah merah, mati, dan meninggalkan rumahnya untuk ombak.
+  11.28  Selama karangnya hidup, laut akan terus mengirim butir-butir merah yang baru.
+  16.43  Kalau karangnya mati, kirimannya berhenti.
+  19.95  Pantainya tidak akan hilang dalam semalam.
+  23.04  Ia hanya akan memucat, pelan-pelan, sampai suatu hari orang datang dan bertanya, kenapa dulu namanya Pantai Merah.
+  30.57  Kalau suatu saat kamu berdiri di sana, ambil segenggam pasir itu dan dekatkan ke mata.
+  35.96  Cari butir yang merah.
+  38.21  Lalu kembalikan ke tempatnya.
+  40.75  Menurutmu, tingkat mana yang paling menakutkan?
+  44.19  Tulis di komentar.
+SCENE 14 (length 41.8s)
+  0.40  Pasir merah itu tidak peduli siapa menginjaknya — naga, nelayan, gubernur, menteri, wisatawan, atau anak Ata Modo.
+  9.99  Arus Selat Sape terus berputar, naga terus berjalan di taman yang didirikan 1980 untuk melindungi naga.
+  17.66  Nama "Pantai Merah" tetap tertulis di baris ke-13 daftar 19 destinasi, kini diakses lewat aturan ketat: maksimal 25 wisatawan per hari, wajib rapid test negatif, daftar online booking.labuanbajoflores.id, pemandu bersertifikat, kapal dibatasi lewat registrasi online, menunggu hari ia punya koordinat, penjelasan, dan hak untuk diketahui.
