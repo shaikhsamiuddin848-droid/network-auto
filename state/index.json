@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:16:18.784Z",
+ "updated": "2026-12-31T18:23:51.015Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3966,7 +3966,7 @@
    "slug": "bumi-aneh--tana-toraja-s-cliff-graves",
    "channel": "bumi-aneh",
    "topic": "Tana Toraja's cliff graves",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-30",
    "youtube": null,
    "uploadedAt": null,
@@ -3980,20 +3980,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-31T17:25:39.407Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Tana Toraja: Saat yang Mati Masih Tinggal di Rumah",
-   "updated": "2026-12-31T17:25:39.407Z",
+   "updated": "2026-12-31T18:23:00.703Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--tana-toraja-s-cliff-graves/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--tana-toraja-s-cliff-graves/bumi-aneh--tana-toraja-s-cliff-graves.mp4"
   },
   {
    "slug": "bumi-aneh--trunyan-the-village-where-the-dead-lie-in-the-op",

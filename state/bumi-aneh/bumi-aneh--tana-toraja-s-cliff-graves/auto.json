@@ -102,28 +102,47 @@
    "seconds": 2754
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T17:25:39.407Z"
+   "at": "2026-12-31T18:01:19.405Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T16:12:30.592Z"
+   "at": "2026-12-31T18:22:54.153Z",
+   "started": "2026-12-31T18:01:19.434Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/53013538008"
+   },
+   "seconds": 1293
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T16:12:30.593Z"
+   "at": "2026-12-31T18:22:54.085Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/bumi-aneh--tana-toraja-s-cliff-graves.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T16:12:30.595Z"
+   "at": "2026-12-31T18:23:00.703Z",
+   "started": "2026-12-31T18:22:54.154Z",
+   "result": {
+    "descriptionChars": 2006,
+    "chapters": 11,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 5
   }
  },
  "log": [
@@ -241,7 +260,17 @@
    "at": "2026-12-31T12:11:14.654Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 199 shots · 14.2 min · real 76% · AI 9% · graphics 7% · stock 8% · 20 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-31T18:01:19.405Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-31T18:22:54.085Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-31T17:25:39.407Z"
+ "updated": "2026-12-31T18:23:00.703Z"
 }

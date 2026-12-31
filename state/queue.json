@@ -978,9 +978,10 @@
    "slug": "bumi-aneh--tana-toraja-s-cliff-graves",
    "channel": "bumi-aneh",
    "topic": "Tana Toraja's cliff graves",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-30",
-   "started": "2026-12-30T16:55:46.804Z"
+   "started": "2026-12-30T16:55:46.804Z",
+   "doneAt": "2026-12-31"
   },
   {
    "slug": "bumi-aneh--trunyan-the-village-where-the-dead-lie-in-the-op",
