@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:32:52.070Z",
+ "updated": "2026-12-31T09:51:02.702Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3794,7 +3794,7 @@
    "error": null,
    "title": "Pantai Merah Komodo: Tangga Ketakutan di Ujung Daftar Wisata",
    "updated": "2026-12-31T00:56:18.681Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -4074,7 +4074,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4084,13 +4084,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T09:30:58.923Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "Baduy: Desa yang Menolak Masa Depan",
-   "updated": "2026-12-31T09:30:58.923Z",
+   "updated": "2026-12-31T09:49:24.278Z",
    "preview": null,
    "final": null
   },
