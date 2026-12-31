@@ -17,7 +17,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-30T19:03:47.639Z",
-   "at": "2026-12-30T22:16:30.126Z",
+   "at": "2026-12-31T10:40:37.083Z",
    "result": {
     "byClaude": true
    },
@@ -25,15 +25,15 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-30T22:53:58.513Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1774 words",
-   "request": "Everyday spoken Indonesian like a storyteller talking to a friend, short sentences. Fear ladder Level 1 to 10 in order, one new concrete story per level, scariest last, no idea repeated. Max three numbers per scene. Explain clearly why the custom exists. Respectful to the living community.",
+   "status": "done",
+   "at": "2026-12-31T10:42:13.166Z",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1608 words",
+   "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "rejected",
-   "at": "2026-12-30T22:53:58.478Z",
+   "status": "waiting",
+   "at": "2026-12-31T10:42:13.168Z",
    "note": "Everyday spoken Indonesian like a storyteller talking to a friend, short sentences. Fear ladder Level 1 to 10 in order, one new concrete story per level, scariest last, no idea repeated. Max three numbers per scene. Explain clearly why the custom exists. Respectful to the living community."
   },
   "voice": {
@@ -104,7 +104,42 @@
    "at": "2026-12-30T22:53:58.478Z",
    "stage": "approve_script",
    "note": "Everyday spoken Indonesian like a storyteller talking to a friend, short sentences. Fear ladder Level 1 to 10 in order, one new concrete story per level, scariest last, no idea repeated. Max three numbers per scene. Explain clearly why the custom exists. Respectful to the living community."
+  },
+  {
+   "at": "2026-12-31T10:39:25.369Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T10:39:25.371Z",
+   "stage": "factcheck",
+   "note": "Claude: 1655 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-31T10:39:57.337Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T10:39:57.338Z",
+   "stage": "factcheck",
+   "note": "Claude: 1645 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-31T10:40:37.083Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T10:40:37.084Z",
+   "stage": "factcheck",
+   "note": "Claude: 1608 words, 14 scenes"
+  },
+  {
+   "at": "2026-12-31T10:42:13.166Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1608 words"
   }
  ],
- "updated": "2026-12-30T22:53:58.513Z"
+ "updated": "2026-12-31T10:42:13.168Z"
 }
