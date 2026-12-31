@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:43:20.286Z",
+ "updated": "2026-12-31T15:49:26.758Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4045,20 +4045,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T13:46:02.697Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2026-12-31T15:26:31.659Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Los sumideros de Sarisariñama: islas de vida en el tepuy",
-   "updated": "2026-12-31T13:46:02.697Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--the-sarisarinama-sinkholes/draft-preview.mp4",
+   "updated": "2026-12-31T15:26:31.673Z",
+   "preview": null,
    "final": null
   },
   {
@@ -4124,7 +4124,7 @@
    "error": null,
    "title": "El salto que nadie midió bien",
    "updated": "2026-12-31T14:44:08.469Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--angel-falls/draft-preview.mp4",
+   "preview": null,
    "final": null
   }
  ]
