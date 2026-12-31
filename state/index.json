@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:08:12.051Z",
+ "updated": "2026-12-31T01:09:38.612Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3702,7 +3702,7 @@
    "slug": "planeta-extrano--catatumbo-lightning",
    "channel": "planeta-extrano",
    "topic": "Catatumbo lightning",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-29",
    "youtube": null,
    "uploadedAt": null,
@@ -3716,20 +3716,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-31T00:28:26.918Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "El relámpago que no calla: Catatumbo, la tormenta eterna",
-   "updated": "2026-12-31T00:28:26.918Z",
+   "updated": "2026-12-31T01:08:53.165Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--catatumbo-lightning/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--catatumbo-lightning/planeta-extrano--catatumbo-lightning.mp4"
   },
   {
    "slug": "crooked-borders--the-northwest-angle-a-map-mistake-that-stuck",
@@ -3959,7 +3959,7 @@
    "error": null,
    "title": "Rahasia Gelap di Balik Indahnya Kepulauan Derawan",
    "updated": "2026-12-31T00:33:06.603Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--derawan-islands/draft-preview.mp4",
    "final": null
   },
   {

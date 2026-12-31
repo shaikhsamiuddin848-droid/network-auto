@@ -102,28 +102,47 @@
    "seconds": 3526
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T00:28:26.918Z"
+   "at": "2026-12-31T00:50:01.967Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-30T23:11:54.489Z"
+   "at": "2026-12-31T01:08:41.821Z",
+   "started": "2026-12-31T00:50:01.997Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/52873819604"
+   },
+   "seconds": 1118
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-30T23:11:54.491Z"
+   "at": "2026-12-31T01:08:41.820Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/planeta-extrano--catatumbo-lightning.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-30T23:11:54.492Z"
+   "at": "2026-12-31T01:08:53.165Z",
+   "started": "2026-12-31T01:08:41.821Z",
+   "result": {
+    "descriptionChars": 2601,
+    "chapters": 6,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 10
   }
  },
  "log": [
@@ -226,7 +245,17 @@
    "at": "2026-12-30T22:49:58.149Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: "
+  },
+  {
+   "at": "2026-12-31T00:50:01.967Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-31T01:08:41.820Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-31T00:28:26.918Z"
+ "updated": "2026-12-31T01:08:53.165Z"
 }
