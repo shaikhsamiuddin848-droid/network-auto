@@ -2,60 +2,57 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Caño Cristales",
+  "title": "Caño Cristales, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Ca%C3%B1o_Cristales",
   "file": "wiki-en-1.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "lang": "es",
-  "title": "Caño Cristales",
+  "title": "Caño Cristales, Wikipedia en español",
   "url": "https://es.wikipedia.org/wiki/Ca%C3%B1o_Cristales",
   "file": "wiki-es-2.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Sanctuary of Las Lajas",
-  "url": "https://en.wikipedia.org/wiki/Sanctuary_of_Las_Lajas",
-  "file": "wiki-en-3.txt"
+  "title": "Sierra de la Macarena, Wikipedia en español",
+  "url": "https://es.wikipedia.org/wiki/Sierra_de_la_Macarena",
+  "file": "cc-sierra.txt"
  },
  {
   "id": "S4",
-  "kind": "web",
-  "title": "The river of five colours",
-  "url": "http://www.bbc.com/travel/story/20140903-colombias-liquid-rainbow",
-  "file": "web-4.md"
+  "kind": "wikipedia",
+  "title": "La Macarena (Meta), Wikipedia en español",
+  "url": "https://es.wikipedia.org/wiki/La_Macarena_(Meta)",
+  "file": "cc-town.txt"
  },
  {
   "id": "S5",
-  "kind": "web",
-  "title": "Caño Cristales in Vista Hermosa",
-  "url": "https://www.atlasobscura.com/places/cano-cristales",
-  "file": "web-5.md"
+  "kind": "wikipedia",
+  "title": "Podostemaceae, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Podostemaceae",
+  "file": "cc-family.txt"
  },
  {
   "id": "S6",
-  "kind": "web",
-  "title": "Macarenia Clavigera, foto subacuática",
-  "url": "http://www.canocristales.co/macarenia-clavigera-foto-subacuatica/",
-  "file": "web-6.md"
+  "kind": "wikipedia",
+  "title": "Serranía de la Macarena, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Serran%C3%ADa_de_la_Macarena",
+  "file": "cc-range.txt"
  },
  {
   "id": "S7",
   "kind": "web",
-  "title": "Caño Cristales - RIVER EXPLORER - UNDERWATER PHOTOGRAPHER - MIKOLJI",
-  "url": "https://www.mikolji.com/cano-cristales/",
-  "file": "web-7.md"
+  "title": "Caño Cristales: el misterio de una flor que envejece, Óscar Pabón",
+  "url": "https://www.oscarpabon.com/index.php/2021/08/07/cano-cristales-el-misterio-de-una-flor-que-envejece/",
+  "file": "web-8.md"
  },
  {
   "id": "S8",
   "kind": "web",
-  "title": "Caño Cristales: el misterio de una flor que envejece",
-  "url": "https://www.oscarpabon.com/index.php/2021/08/07/cano-cristales-el-misterio-de-una-flor-que-envejece/",
-  "file": "web-8.md"
+  "title": "Caño Cristales, Ivan Mikolji",
+  "url": "https://www.mikolji.com/cano-cristales/",
+  "file": "web-7.md"
  }
 ]

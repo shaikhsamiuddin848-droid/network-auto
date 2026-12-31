@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:14:22.328Z",
+ "updated": "2026-12-31T13:27:15.687Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3644,7 +3644,7 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
+    "approve_script": "done",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3655,14 +3655,14 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T12:54:37.959Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2026-12-31T06:51:42.344Z",
+   "stage": "voice",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
-   "title": "El río de los cinco colores que brota de la piedra",
-   "updated": "2026-12-31T12:54:37.959Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/draft-preview.mp4",
+   "title": "El río que se vuelve rojo cinco meses al año",
+   "updated": "2026-12-31T12:57:37.509Z",
+   "preview": null,
    "final": null
   },
   {
@@ -3746,7 +3746,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3754,13 +3754,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T13:04:44.900Z",
+   "since": "2026-12-31T13:14:07.704Z",
    "stage": "renders",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
-   "updated": "2026-12-31T13:04:44.900Z",
+   "updated": "2026-12-31T13:14:07.704Z",
    "preview": null,
    "final": null
   },
@@ -3827,7 +3827,7 @@
    "error": null,
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
    "updated": "2026-12-31T12:16:16.692Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {

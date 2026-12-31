@@ -19,3 +19,7 @@
 - Changes from draft: Removed all references to Sanctuary of Las Lajas (S3 in raw sources was incorrectly about Las Lajas instead of Caño Cristales) to strictly adhere to Caño Cristales facts. Ensured all numbers match the raw sources precisely.
 
 Result: 2105 words (~14 min), 14 scenes, 3 chapters, 14 AI stills. Title: "El río de los cinco colores que brota de la piedra"
+
+
+## Rewrite by Claude, 2026-12-31
+All facts from S1 to S8. Removed the Las Lajas source (a church in another part of Colombia, wrong subject). Town, airstrip, coca years, visitor numbers: S4. Teachers, reserve 1948, park 1971, petroglyphs: S3, S6. Riverweed family: S5. Alga myth, senescence, not only in Meta: S7. Two versions of the discovery are both told. Rock age given as about 1.2 billion years (S1, S2).

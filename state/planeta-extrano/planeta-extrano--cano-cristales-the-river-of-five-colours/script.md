@@ -1,103 +1,101 @@
 # planeta-extrano--cano-cristales-the-river-of-five-colours
 
-Channel: Planeta Extraño (planeta-extrano) · engine E1 Doc-VO · 12–16 min (1656–2448 words) · Spanish
+Channel: Planeta Extrano (planeta-extrano) · engine E1 Doc-VO · 12–16 min (1656–2448 words) · Spanish
 Rules: channels/planeta-extrano/rules.md
-Title: El río de los cinco colores que brota de la piedra
-Alt titles: "El secreto vegetal de Caño Cristales" · "La historia real del río más hermoso del mundo" · "Por qué este río colombiano cambia de color"
-Format: written + checked by a free AI (not Claude) from the raw sources (Network Auto), see factcheck.md
+Title: El río que se vuelve rojo cinco meses al año
+Alt titles: "Caño Cristales: no es un alga" · "El secreto rojo de Caño Cristales" · "El río de los cinco colores"
+Format: rewritten by Claude from the saved sources, see factcheck.md
 
-## Scene 1: El arcoíris líquido de Colombia
-**VISUAL:** real: Caño Cristales river bed, Macarenia clavigera, aerial view Colombia | AI: ancient-tableland
+## Scene 1: El río rojo
+**VISUAL:** real: Caño Cristales · Caño Cristales Los Ochos · Macarenia clavigera | AI: red-river-first-light
 
-**VO:** Imagina que caminas por la selva colombiana y, de pronto, te detienes frente a un río. El agua es tan pura y cristalina que podrías contar cada piedra del fondo. Pero no ves piedras grises. Ves una explosión de tonos intensos que parecen moverse bajo la corriente. Es una pequeña maleza acuática y colorida que cubre las rocas por completo, transformando el lecho en un tapiz vibrante. ¿Cómo puede un río cambiar de color así, como si alguien hubiera derramado un arcoíris en sus aguas? No es un truco de luz ni un efecto visual. Es algo real, tangible, que sucede en un rincón remoto de la Serranía de la Macarena. Durante mucho tiempo, este espectáculo natural fue un secreto bien guardado, un enigma que la selva mantuvo lejos de las miradas curiosas. La pregunta que surge al verlo es inevitable: ¿qué fuerzas de la naturaleza permiten que este lugar sea tan diferente a cualquier otro río del planeta? La respuesta no es sencilla, pues este paraje esconde una historia que apenas comenzaba a revelarse ante los ojos del mundo.
+**VO:** Hay un río en Colombia que se pone rojo. No es barro, ni es óxido, ni es sangre de leyenda. Es un rojo vivo, en el fondo, debajo de un agua tan clara que casi no se ve. Dura unos cinco meses. Luego se apaga, y el río vuelve a ser piedra. Al lado del rojo hay amarillo, hay verde, hay azul y hay negro. Lo llaman el río de los cinco colores, y también el arcoíris líquido. Casi todo el que lo ve por primera vez hace la misma pregunta: ¿qué es eso? Y casi todo el que responde se equivoca. Dicen que es un alga. No lo es. Para saber qué es, hay que llegar hasta allá. Y durante años, llegar fue lo más difícil.
 
-## Scene 2: Un hallazgo reciente en la sabana
-**VISUAL:** real: Serrania de la Macarena tableland, quartzite rocks, geological formation | AI: cattle-discovery-1969
+# COORDENADAS
 
-**VO:** Este paraje no siempre estuvo en los mapas. Durante mucho tiempo, el mundo ignoraba su existencia. Todo cambió en mil novecientos sesenta y nueve, casi por accidente. Un grupo de ganaderos locales recorría las sabanas y los bosques de la región, buscando rutas para su ganado entre las colinas. Mientras atravesaban este terreno escarpado, se toparon de frente con el cauce. No buscaban una maravilla natural, solo hacían su trabajo diario. Imagina la sorpresa de estos hombres al encontrar, en medio de la nada, un río que parecía sacado de un sueño. Aquel hallazgo casual rompió el aislamiento de siglos. El lugar, protegido por su difícil acceso y sus senderos impenetrables, había permanecido como un santuario invisible. Fue el azar, y no una expedición científica, lo que permitió que este rincón del continente dejara de ser un enigma oculto. Desde ese momento, el río dejó de ser solo agua para convertirse en un testigo silencioso de la historia de la región, aunque su verdadera fama llegaría mucho tiempo después.
+## Scene 2: La montaña sola
+**VISUAL:** real: Serranía de la Macarena · Sierra de la Macarena Colombia · Guayabero river | AI: lonely-mountain-range
 
-# LA SIERRA
+**VO:** Mira un mapa de Colombia. Los Andes bajan por el oeste, como una columna. Al este se abren los Llanos, planos hasta el horizonte. Al sur empieza la selva del Amazonas. Y justo en medio, separada de todo, hay una montaña sola. Es la serranía de la Macarena. Mide unos ciento veinte kilómetros de largo y treinta de ancho. Los Andes le quedan cerca, a unos cuarenta kilómetros, pero no son su familia. Aquí se mezclan tres mundos, y por eso hay jaguares, osos hormigueros, ocho especies de monos y cientos de especies de aves. De su lado sur baja un río pequeño. No llega a los cien kilómetros, y nunca pasa de veinte metros de ancho. En esta región, a un río así no le dicen río. Le dicen caño.
 
-## Scene 3: La mesa de cuarcita milenaria
-**VISUAL:** real: Guayabero River basin, Orinoco tributary, Colombian savanna | AI: flowing-rainbow-river
+## Scene 3: La pista a cambio de ropa
+**VISUAL:** real: La Macarena Meta · La Macarena airport Colombia · Llanos Colombia savanna | AI: grass-airstrip-savanna
 
-**VO:** Ese hallazgo de los ganaderos reveló algo más que un simple río. Bajo la corriente, el lecho no es de tierra ni de lodo, sino de una roca antiquísima y extremadamente dura. Es cuarcita, una piedra que forma parte de un escudo geológico, una estructura inmensa que se extiende por varios países de Sudamérica. Como esta roca es tan resistente, no se deshace ni suelta sedimentos que ensucien el agua. Por eso, el caudal corre siempre puro y cristalino, permitiendo que la luz llegue hasta el fondo con total nitidez. Es este basamento rocoso el que define la estructura fundamental del terreno, actuando como un filtro natural que mantiene la transparencia del agua. Sin la acumulación de tierra o lodo, el río se convierte en un espejo que refleja el entorno. Es como si la misma tierra hubiera tallado su propio cauce, creando un escenario donde el agua y la piedra se encuentran en una danza silenciosa.
+**VO:** El pueblo más cercano también se llama La Macarena, y nació de un trato muy raro. En los años cincuenta llegó hasta aquí una familia de apellido González. Venían huyendo de la violencia. Habían quemado un pedazo de sabana, y ese claro se vio desde el aire. Un piloto de origen italiano, Aldo Leonardi, bajó con su avioneta y aterrizó ahí mismo. Abundio González y él hicieron un acuerdo: la familia construiría una pista, y el piloto la pagaría con ropa y herramientas. Cuando volvió, la pista ya estaba hecha. Con él venía un estadounidense que quería traer turistas. Y los trajo. Cada quince días llegaba un grupo, a ver selva y animales. El río rojo estaba muy cerca. Pero todavía no era famoso.
 
-## Scene 4: La encrucijada de tres mundos biológicos
-**VISUAL:** real: Hydrophytic rainforest, Amazon Andes Llanos border, Colombia | AI: underwater-red-forest
+# EL HALLAZGO
 
-**VO:** Esa claridad del agua no es solo un espectáculo visual, es también el escenario donde la vida se abre paso. Aunque el río parece un lugar tranquilo, bajo su superficie ocurre una historia constante de supervivencia. Aquí, los animales han aprendido a adaptarse a un entorno donde los nutrientes escasean. Puedes ver pequeños peces que, al llegar la temporada de lluvias, realizan un viaje migratorio desde el río Guayabero. Se aventuran río arriba buscando refugio y alimento, moviéndose entre las rocas con una agilidad sorprendente. También es el hogar de criaturas curiosas como la tortuga matamata, que se confunde con el lecho, o el camarón de río que busca su espacio entre las piedras. Estos seres no están ahí por azar; son parte de una red intrincada que aprovecha cada rincón de este cauce. Cuando el nivel del agua desciende, muchos regresan a la cuenca principal, cerrando un ciclo que se repite año tras año. Es una demostración de resiliencia, donde cada criatura, sin importar su tamaño, mantiene el equilibrio de este santuario oculto.
+## Scene 4: ¿Quién lo encontró?
+**VISUAL:** real: Caño Cristales waterfall · Andrés Hurtado García · Caño Cristales trail | AI: path-to-hidden-river
 
-## Scene 5: Las marmitas excavadas por la piedra
-**VISUAL:** real: Giant kettles marmitas de gigante, riverbed erosion, Caño Cristales | AI: microscopic-rock-carving
+**VO:** ¿Quién descubrió Caño Cristales? Depende de a quién le preguntes. Una versión dice que fueron unos ganaderos, en mil novecientos sesenta y nueve. Otra recuerda a una pareja de maestros, Melco Fernández y Sara Cortez, que vivieron a la orilla del caño. Y está el pueblo guayabero, que habitaba estas riberas desde mucho antes de que llegara nadie con un mapa. Cerca de aquí hay figuras grabadas en la roca por gente cuyo nombre se perdió. Así que descubrir es una palabra complicada. Lo que sí tiene fecha es la fama. En mil novecientos ochenta y nueve, un periodista y caminante, Andrés Hurtado García, siguió el sendero hasta el agua. Llevaba una cámara. Publicó las fotos en un periódico, y el país descubrió un río que era suyo y que no conocía.
 
-**VO:** Pero el río no solo es vida; también es un escultor incansable que trabaja en silencio. Si miras con atención el lecho rocoso, verás pequeños huecos perfectamente circulares esparcidos por el cauce. Parecen hechos a mano, pero son obra del agua y el tiempo. Todo comienza cuando una piedra pequeña y muy dura cae en una hendidura de la roca. La corriente, al pasar, atrapa esta piedra y la obliga a girar una y otra vez. Como si fuera un taladro natural, el guijarro va desgastando las paredes de su escondite poco a poco. Con el paso de los años, este movimiento constante ensancha y profundiza el hueco, creando formas geométricas perfectas en la piedra. Es un trabajo de paciencia infinita, donde la fuerza del agua convierte un simple guijarro en una herramienta que moldea el paisaje bajo nuestros pies.
+## Scene 5: El camino
+**VISUAL:** real: Guayabero river boat · La Macarena savanna rocks · Vellozia Macarena | AI: river-boat-landing
 
-## Scene 6: La verdad sobre la planta roja
-**VISUAL:** real: Macarenia clavigera underwater plant, red aquatic vegetation, river floor | AI: endemic-aquatic-flora
+**VO:** Para ver el caño hay que dejar atrás el Guayabero, el río grande, ancho y de color café. El contraste es extraño. Después viene la sabana, con pasto seco, arbustos bajos y roca por todas partes. El calor pega de frente y no parece un lugar donde vaya a pasar nada. Entonces se oye el agua. Uno se asoma, y lo primero que piensa es que alguien derramó algo. El lecho está cubierto de rojo, de orilla a orilla. Donde la corriente es más fuerte, el rojo es más denso. Donde se calma, aparece la piedra desnuda. No hay olor. No hay espuma rara. El agua está limpia. Es, de hecho, demasiado limpia. Y ahí empieza la explicación.
 
-**VO:** Este ecosistema, sin embargo, exige una vigilancia constante para salvaguardar su delicado equilibrio. La supervivencia de la Macarenia clavigera depende directamente de la transparencia del agua, pues la radiación solar es el motor que impulsa su fotosíntesis; cualquier alteración en la turbidez o en los patrones de flujo hídrico, a menudo exacerbada por la inestabilidad climática, amenaza su vitalidad. Ante esta fragilidad, se han implementado estrictos protocolos de gestión que regulan el tránsito por senderos autorizados y limitan la huella humana en el cauce. Esta administración es fundamental, pues el esplendor del río no es un fenómeno garantizado, sino un proceso biológico vulnerable a las variaciones del entorno. Al priorizar la protección de la cuenca y controlar la afluencia de visitantes, se busca preservar las condiciones lumínicas y hídricas necesarias para su desarrollo, asegurando que este santuario natural perdure como un legado vivo para las futuras generaciones.
+# LA PIEDRA
 
-# EL SECRETO
+## Scene 6: Mil doscientos millones de años
+**VISUAL:** real: Caño Cristales rocks · Guiana Shield rock · Serranía de la Macarena rocks | AI: ancient-quartzite-bed
 
-## Scene 7: El envejecimiento que pinta el agua
-**VISUAL:** real: Ivan Mikolji underwater photography, river biotope, aquatic fauna | AI: aging-red-plant
+**VO:** Un río normal carga cosas. Arrastra tierra, hojas podridas, arena fina, y por eso se ve marrón o verde. Este casi no arrastra nada. La razón está en el suelo. La Macarena está hecha de rocas de unos mil doscientos millones de años, parientes de las mesetas de Venezuela y Guyana. Son piedras muy duras. El agua les pasa por encima y se lleva muy poco. Así que baja transparente, y el sol llega hasta el fondo sin estorbo. Pero hay un precio. Un agua sin partículas es también un agua sin alimento. Para una planta común, esto es un desierto que moja. No hay barro donde echar raíces. No hay casi nada que comer. Y además la corriente quiere arrancarlo todo.
 
-**VO:** Para comprender este despliegue cromático, es preciso observar su ciclo biológico. La especie no siempre luce su característico color; su transformación responde a un proceso de senescencia vegetal. En sus etapas iniciales, exhibe hojas de un verde brillante, captando la energía necesaria para su desarrollo. A medida que el ciclo avanza y la planta madura, su estructura interna experimenta una serie de cambios que alteran su pigmentación. Este envejecimiento natural, lejos de ser un simple deterioro, es la fase donde la especie desarrolla su tonalidad más intensa. Al alcanzar la madurez, el tejido vegetal se transforma gradualmente, pasando por matices amarillentos hasta culminar en un rojo carmesí profundo. Este fenómeno biológico, impulsado por la exposición solar, es el mecanismo técnico que permite al lecho fluvial vestirse de gala, convirtiendo la senescencia en un espectáculo de color que define la identidad visual de este ecosistema.
+## Scene 7: Los pozos perfectos
+**VISUAL:** real: Los Ochos Caño Cristales · giant's kettle pothole river · Caño Cristales pools | AI: round-potholes-river
 
-## Scene 8: La paleta de los seis colores
-**VISUAL:** real: Caño Cristales rapids and waterfalls, clear water, rock formations | AI: multicolored-river-bed
+**VO:** La misma piedra guarda otra rareza. En el lecho hay pozos redondos, algunos pequeños como un plato, otros donde cabe una persona. Parecen hechos con una máquina. Los geólogos los llaman marmitas de gigante. Y el gigante, en este caso, es una piedrita. Un fragmento de mineral muy duro cae en un hueco de la roca. La corriente lo empuja, pero no logra sacarlo, y entonces lo hace girar. Vuelta tras vuelta, el fragmento raspa la pared. El hueco se agranda, y le cabe más agua, que gira con más fuerza. Y así durante muchísimo tiempo, sin manos y sin prisa. Uno de los tramos más fotografiados del río se llama Los Ochos, y es un buen lugar para asomarse a verlos.
 
-**VO:** La transparencia de estas aguas no es solo un regalo visual, sino una necesidad biológica. Al carecer de sedimentos y nutrientes en suspensión, el río actúa como una lente natural. Esta pureza permite que la radiación solar alcance el lecho rocoso sin obstáculos, iluminando las profundidades con una nitidez excepcional. Es precisamente esta entrada de luz la que activa los procesos fotosintéticos de la Macarenia clavigera, permitiendo que la planta prospere en su lecho de cuarcita. Sin esta claridad, el tapiz escarlata que define al caño no podría existir, pues la energía lumínica es el motor que impulsa su crecimiento. Así, la geología y la biología se alían en este ecosistema, donde la ausencia de partículas en suspensión se convierte en el ingrediente secreto que permite a la flora acuática transformar la luz en vida, manteniendo el equilibrio delicado que hace de este cauce un fenómeno único.
+# LA CULPABLE
 
-## Scene 9: Un hábitat de aguas transparentes
-**VISUAL:** real: Los Ochos sector, Caño Cristales pools, tourist destination | AI: small-jungle-fish
+## Scene 8: No es un alga
+**VISUAL:** real: Macarenia clavigera · Rhyncholacis clavigera · Podostemaceae | AI: crimson-plant-underwater
 
-**VO:** En este río, la falta de lodo elimina la opción de esconderse en aguas turbias. Aquí, la visibilidad es absoluta, lo que obliga a sus habitantes a jugar un juego de supervivencia muy distinto. Sin la protección de una nube de sedimentos, los animales han desarrollado un camuflaje extraordinario. Muchos se mimetizan con la textura y el color de las piedras, volviéndose parte del paisaje rocoso para pasar desapercibidos. Un depredador, como un pez al acecho, no puede confiar en una emboscada desde la oscuridad. Debe acercarse con una paciencia infinita, aprovechando cada sombra proyectada por las rocas. Por su parte, las presas permanecen inmóviles, confiando en que su apariencia las hará invisibles ante cualquier amenaza. Es una danza constante donde la claridad del agua dicta las reglas: quien mejor se confunda con el entorno, es quien logra sobrevivir un día más en este cauce cristalino.
+**VO:** Ahora sí, el color. Durante años se repitió que era un alga, y todavía se repite. Pero lo que cubre la piedra es una planta con flores. El biólogo colombiano Jesús Idrobo la identificó, y se conoció como Macarenia clavigera, por esta montaña. Pertenece a una familia muy extraña, que en todo el mundo vive donde ninguna otra quiere vivir: en los rápidos y las cascadas. No necesita barro. Sus raíces no buscan tierra, se aferran a la roca, como si fueran pegamento. Y no solo aguanta la corriente. La prefiere. Por eso el rojo es más intenso justo donde el agua corre con más fuerza. Lo que para otras plantas es un castigo, para esta es la casa ideal, porque nadie se la disputa.
 
-## Scene 10: El impacto de la promoción mundial
-**VISUAL:** real: Andres Hurtado Garda journalist, archive photo Colombia, exploration | AI: historical-trail
+## Scene 9: Una planta que envejece
+**VISUAL:** real: Macarenia clavigera red green · Caño Cristales plants underwater · Caño Cristales red | AI: green-to-red-plants
 
-**VO:** Ese secreto natural no pudo permanecer oculto para siempre. Todo cambió cuando un periodista se aventuró a recorrer el sendero que llevaba al caño. Sus crónicas en periódicos y revistas, junto con un libro que llevaba la imagen del río en su portada, empezaron a mostrarle al mundo lo que antes nadie imaginaba. Luego, el trabajo de fotógrafos especializados permitió capturar la biodiversidad oculta bajo el agua, revelando detalles que el ojo humano apenas alcanzaba a percibir. Gracias a estas imágenes y relatos, el lugar dejó de ser un enigma para convertirse en un destino soñado. Producciones audiovisuales de gran impacto terminaron de proyectar su belleza a escala global, bautizándolo como un arcoíris líquido. Así, lo que comenzó como un hallazgo casual de unos pocos, atrajo a viajeros de todas partes, ansiosos por recorrer sus senderos y contemplar con sus propios ojos este espectáculo de color.
+**VO:** Y no nace roja. Cuando es joven, la planta es de un verde brillante. Con las semanas empieza a volverse amarilla. Y al final, cuando madura, llega el rojo carmesí. Pasa algo parecido con las hojas de muchos árboles en otoño. La planta envejece, y al envejecer se enciende. O sea que el gran espectáculo de Caño Cristales no es una primavera. Es una vejez. Lo que la gente viene a fotografiar son miles y miles de plantas al final de su camino. Y como no todas crecen al mismo tiempo, ni reciben la misma luz, en un mismo tramo se ven las tres edades juntas: el verde de las jóvenes, el amarillo de las que cambian, y el rojo de las que ya van terminando.
 
-## Scene 11: El flujo de los visitantes modernos
-**VISUAL:** real: Tourist boat La Macarena, ecotourism Colombia, visitors | AI: conservation-marker
+# LA CUENTA
 
-**VO:** Pero tanta fama tiene un precio. Cuando miles de personas quieren ver lo mismo, el lugar empieza a sufrir. Imagina que todo el mundo pisara donde quisiera; pronto, ese lecho rocoso y delicado terminaría dañado. Por eso, hoy no puedes caminar libremente por donde se te antoje. Las autoridades tuvieron que marcar senderos específicos que todos debemos seguir. Es la única forma de evitar que el impacto humano destruya lo que venimos a admirar. No se trata de prohibir por prohibir, sino de cuidar. Si el agua se contamina o si las plantas se pisan, el arcoíris simplemente se apaga. Al seguir estas reglas estrictas, nos aseguramos de que el río siga siendo ese santuario cristalino. Es un trato sencillo: tú respetas el camino y el río te regala su magia intacta para que otros también puedan disfrutarla mañana.
+## Scene 10: Los otros colores
+**VISUAL:** real: Caño Cristales blue pool · Caño Cristales yellow green · Caño Cristales cascade foam | AI: five-colours-from-above
 
-# EL CAMINO
+**VO:** Ya van tres colores, y los tres salen de la misma planta. ¿Y los demás? El azul no está en el agua. Es el cielo, reflejado en los pozos tranquilos. El negro lo pone el agua oscura que baja de la selva. Con eso son cinco. Algunos cuentan seis, y suman el blanco, por la espuma de las cascadas. Otros dicen siete, supongo que por entusiasmo. Lo curioso es que ningún color está solo. Si se nubla, el azul se va. Si llueve fuerte, el agua sube y lo tapa todo. Si baja demasiado, las plantas quedan al aire. El cuadro completo exige planta, piedra, agua y sol, todos el mismo día. Y eso nadie lo puede garantizar.
 
-## Scene 12: El punto donde el color desaparece
-**VISUAL:** real: Vereda La Cachivera, road crossing, river end of colors | AI: river-junction
+## Scene 11: Cuando el río se seca
+**VISUAL:** real: Podostemaceae dry season rock · Caño Cristales dry season · Caño Cristales low water | AI: dry-riverbed-tiny-flowers
 
-**VO:** Pero esta magia no dura para siempre. El río baja con fuerza desde las montañas, deslizándose sobre rocas antiguas y duras. Esas piedras son el hogar perfecto para las plantas que le dan color. Sin embargo, el camino tiene un final. Cuando el río deja atrás el terreno rocoso y llega a las llanuras planas, todo cambia. El suelo ya no es esa piedra firme donde las plantas pueden agarrarse. Al desaparecer ese lecho rocoso, las plantas simplemente dejan de crecer. El agua sigue su curso, pero pierde sus tonos brillantes. Se transforma en un afluente común y corriente, perdiendo esa singularidad que lo hacía especial. Es un cambio sencillo de terreno que marca el límite de este espectáculo natural. El río deja de ser un arcoíris líquido y vuelve a ser solo agua, recordándonos que su belleza depende totalmente de la tierra que lo sostiene.
+**VO:** ¿Qué pasa el resto del año? En la temporada seca, el caño baja hasta casi desaparecer. La roca queda al sol, y las plantas también. Parece el final. Pero es el momento que estaban esperando. Bajo el agua, en plena corriente, una flor no sirve de mucho. Así que estas plantas viven sumergidas mientras el río está alto, y florecen cuando el agua se retira. Dan fruto sobre la piedra. Después vuelve la lluvia, el nivel sube, y todo empieza otra vez en verde. La lluvia, eso sí, no avisa. El lecho es de roca, y el agua no tiene dónde guardarse. Basta un aguacero mediano para que el caño crezca de golpe y deje a un viajero atrapado en la otra orilla. Por suerte, baja casi igual de rápido.
 
-## Scene 13: La fragilidad de un tesoro natural
-**VISUAL:** real: Sunset over Caño Cristales, Meta department, Colombia landscape | AI: tropical-rainstorm-clouds
+# LOS AÑOS DIFÍCILES
 
-**VO:** Este equilibrio depende totalmente del clima. El río es tan sensible que, con apenas una lluvia moderada, el agua sube de golpe y puede dejar a los viajeros atrapados en la orilla. Por suerte, el nivel baja con la misma rapidez. Es curioso, porque otros ríos cercanos también tienen estas mismas plantas rojas donde la corriente es fuerte. Sin embargo, ninguno logra el despliegue de color que vemos aquí. Este cauce es, sin duda, el más hermoso de todos. Es un encuentro perfecto entre la roca y la vida, un fenómeno que parece desafiar todo lo que esperamos de la naturaleza. Aquí, la geología y la biología se dan la mano para crear algo único. Es un espectáculo que nos recuerda lo frágil y maravilloso que es este rincón del mundo.
+## Scene 12: El precio de estar lejos
+**VISUAL:** real: La Macarena Meta town · Colombia Meta department landscape · Guayabero river Meta | AI: empty-town-street-dusk
 
-## Scene 14: Un ciclo que se renueva en silencio
-**VISUAL:** real: Ancient quartzite rock, untouched rainforest canopy, river flowing into dusk | AI: river-flowing-into-dusk
+**VO:** Un lugar tan apartado atrae a los viajeros. También atrae otras cosas. En mil novecientos setenta y seis llegó a La Macarena el negocio de la coca. El pueblo donde todos se conocían se llenó de extraños. La región se volvió territorio de conflicto, y la guerrilla de las FARC tenía aquí una presencia fuerte. Durante mucho tiempo, el río más hermoso del mundo estuvo en un mapa que casi nadie quería pisar. Y él siguió a lo suyo. Verde, amarillo y rojo, cada año, sin público. El auge de la coca duró hasta alrededor de dos mil cuatro. Con los años mejoró la seguridad, y el gobierno y las FARC firmaron un acuerdo de paz. Y por aquella vieja pista de aterrizaje, los turistas empezaron a volver.
 
-**VO:** Después de ver tanta belleza, uno se queda con la sensación de que apenas hemos arañado la superficie. Este rincón del mundo es un rompecabezas gigante que todavía no logramos armar por completo. Aunque la ciencia ha avanzado, la realidad es que la selva guarda secretos que aún no tienen nombre. No existen inventarios completos de todos los seres vivos que habitan aquí. Es una lección de humildad reconocer que nuestra ignorancia es inmensa frente a este legado natural. La verdadera protección empieza por entender eso. Cuando caminamos por estos senderos, debemos hacerlo con un respeto profundo, no solo por lo que vemos, sino por todo lo que la ciencia todavía no ha logrado clasificar. Hay miles de vidas escondidas en la espesura, esperando ser descubiertas. Proteger este lugar es cuidar un misterio que apenas estamos empezando a comprender.
+## Scene 13: Dieciséis mil visitas
+**VISUAL:** real: Caño Cristales tourists · Caño Cristales visitors · La Macarena airport | AI: footprints-by-red-river
+
+**VO:** Volvieron muy rápido. En dos mil doce, el municipio recibió menos de cuatro mil visitantes. En dos mil diecisiete fueron casi dieciséis mil. En el pueblo vivían apenas unas cuatro mil personas. Para muchas familias, el río se convirtió en trabajo: guías, lancheros, hospedajes. Pero esta planta se aferra a la roca, y nadie quiere que miles de botas pasen por encima. El caño tampoco está abierto siempre. La temporada va, más o menos, de junio a diciembre, y el resto del año descansa. La montaña fue la primera reserva natural creada por ley en Colombia, en mil novecientos cuarenta y ocho. Entonces casi nadie sabía lo que había adentro. Tal vez fue suerte. O tal vez alguien entendió que valía la pena cuidar algo antes de conocerlo.
+
+# EL FINAL
+
+## Scene 14: Donde se apaga
+**VISUAL:** real: Guayabero river Colombia · Caño Cristales river mouth · Caño Cristales sunset | AI: clear-stream-meets-brown-river
+
+**VO:** Dicen que esta planta solo vive aquí. No es del todo cierto. Hay plantas rojas en otros caños de la Macarena, y también en otra serranía, en el Guaviare. Lo que no se repite es esta mezcla de piedra, luz y agua. Y ni siquiera aquí dura todo el camino. Si sigues el caño hacia abajo, llega un punto, en una vereda que se llama La Cachivera, donde el color se pierde. El río cruza un viejo camino, sigue bajando, y entra al Guayabero como un arroyo cualquiera. Quien pase por ahí en lancha no verá nada especial. No sabrá que, aguas arriba, el fondo está en llamas. Ni que ese fuego es solo una planta vieja, agarrada a su piedra, esperando a que baje el agua para florecer.
 
 ## Sources
-- Caño Cristales — Wikipedia, 2026: https://en.wikipedia.org/wiki/Ca%C3%B1o_Cristales
-- Caño Cristales — Wikipedia en español, 2026: https://es.wikipedia.org/wiki/Ca%C3%B1o_Cristales
-- Sanctuary of Las Lajas — Wikipedia, 2026: https://en.wikipedia.org/wiki/Sanctuary_of_Las_Lajas
-- Colombia's 'Liquid Rainbow' — BBC Travel, 2022: https://www.bbc.com/travel/article/20140903-colombias-liquid-rainbow
-- Caño Cristales in Vista Hermosa — Atlas Obscura, 2026: https://www.atlasobscura.com/places/cano-cristales
-- Macarenia Clavigera, foto subacuática — Mochila Trip, 2015: https://www.canocristales.co/macarenia-clavigera-foto-subacuatica/
-- Caño Cristales — Ivan Mikolji, 2021: https://www.mikolji.com/cano-cristales/
-- Caño Cristales: el misterio de una flor que envejece — Oscar Pabón, 2021: https://www.oscarpabon.com/index.php/2021/08/07/cano-cristales-el-misterio-de-una-flor-que-envejece/
-
-## Research files
-- S1 Caño Cristales: https://en.wikipedia.org/wiki/Ca%C3%B1o_Cristales
-- S2 Caño Cristales: https://es.wikipedia.org/wiki/Ca%C3%B1o_Cristales
-- S3 Sanctuary of Las Lajas: https://en.wikipedia.org/wiki/Sanctuary_of_Las_Lajas
-- S4 The river of five colours: http://www.bbc.com/travel/story/20140903-colombias-liquid-rainbow
-- S5 Caño Cristales in Vista Hermosa: https://www.atlasobscura.com/places/cano-cristales
-- S6 Macarenia Clavigera, foto subacuática: http://www.canocristales.co/macarenia-clavigera-foto-subacuatica/
-- S7 Caño Cristales - RIVER EXPLORER - UNDERWATER PHOTOGRAPHER - MIKOLJI: https://www.mikolji.com/cano-cristales/
-- S8 Caño Cristales: el misterio de una flor que envejece: https://www.oscarpabon.com/index.php/2021/08/07/cano-cristales-el-misterio-de-una-flor-que-envejece/
+- Caño Cristales, Wikipedia: https://en.wikipedia.org/wiki/Ca%C3%B1o_Cristales
+- Caño Cristales, Wikipedia en español: https://es.wikipedia.org/wiki/Ca%C3%B1o_Cristales
+- Sierra de la Macarena, Wikipedia en español: https://es.wikipedia.org/wiki/Sierra_de_la_Macarena
+- La Macarena (Meta), Wikipedia en español: https://es.wikipedia.org/wiki/La_Macarena_(Meta)
+- Podostemaceae, Wikipedia: https://en.wikipedia.org/wiki/Podostemaceae
+- Serranía de la Macarena, Wikipedia: https://en.wikipedia.org/wiki/Serran%C3%ADa_de_la_Macarena
+- Caño Cristales: el misterio de una flor que envejece, Óscar Pabón: https://www.oscarpabon.com/index.php/2021/08/07/cano-cristales-el-misterio-de-una-flor-que-envejece/
+- Caño Cristales, Ivan Mikolji: https://www.mikolji.com/cano-cristales/
