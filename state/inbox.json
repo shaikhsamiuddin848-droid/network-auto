@@ -1598,5 +1598,14 @@
   "topic": "The Gambia: a country shaped like a river",
   "at": "2026-12-31T21:00:41.854Z",
   "from": "network-hq"
+ },
+ {
+  "id": "5ab6a271-9a25-4111-a43d-3a0accb78350",
+  "type": "start",
+  "slug": "planeta-extrano--valle-de-la-luna-atacama",
+  "channel": "planeta-extrano",
+  "topic": "Valle de la Luna, Atacama",
+  "at": "2026-12-31T21:15:41.673Z",
+  "from": "network-hq"
  }
 ]
