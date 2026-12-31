@@ -25,47 +25,51 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "done",
-   "at": "2026-12-30T02:34:23.848Z",
+   "status": "todo",
+   "at": "2026-12-31T00:34:43.076Z",
    "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 1911 words",
-   "request": null,
+   "request": "Write a completely new script: the current one is a list of statistics. The first question to answer clearly is why the sand is pink (sources P1-P3: red shells of tiny foraminifera ground up with white coral sand). Everyday spoken Indonesian like a storyteller talking to a friend. Fear ladder Level 1 to 10 in order, one concrete story per level, scariest last, no idea repeated. Max three numbers per scene.",
    "error": null
   },
   "approve_script": {
-   "status": "done",
-   "at": "2026-12-30T14:51:35.109Z",
-   "note": "approved online: automatic approval",
-   "error": null
+   "status": "todo",
+   "at": "2026-12-31T00:34:43.079Z",
+   "note": null,
+   "error": null,
+   "request": null
   },
   "voice": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-30T14:54:21.792Z",
-   "at": "2026-12-30T15:32:12.334Z",
-   "note": "run on the PC (repo secret AI33_API_KEY missing)",
+   "at": "2026-12-31T00:34:43.080Z",
+   "note": null,
    "result": {
     "credits": 0,
     "minutes": 14.6
    },
-   "seconds": 2271
+   "seconds": 2271,
+   "request": null
   },
   "photos": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-30T15:35:00.834Z",
-   "at": "2026-12-30T15:57:19.875Z",
+   "at": "2026-12-31T00:34:43.082Z",
    "result": {
     "photos": 140,
     "searched": 46
    },
-   "seconds": 1337
+   "seconds": 1337,
+   "request": null,
+   "note": null
   },
   "renders": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-30T15:58:38.521Z",
-   "at": "2026-12-30T17:14:42.143Z",
-   "note": "run on the PC (no Kaggle login in the cloud)",
+   "at": "2026-12-31T00:34:43.083Z",
+   "note": null,
    "result": {
     "ai": 14,
     "real": 154,
@@ -73,41 +77,50 @@
     "skipped": null,
     "clips": 14
    },
-   "seconds": 4564
+   "seconds": 4564,
+   "request": null
   },
   "plan": {
-   "status": "done",
-   "at": "2026-12-30T17:45:24.535Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 86 shots · 14.6 min · real 79% · AI 9% · graphics 1% · stock 11% · 12 video clips (real ≥ 33% required)",
+   "status": "todo",
+   "at": "2026-12-31T00:34:43.085Z",
+   "note": null,
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2026-12-30T18:07:40.404Z",
-   "at": "2026-12-30T18:56:33.589Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
-    "realPct": 79,
-    "aiPct": 9,
-    "warnings": 46,
-    "summary": "86 shots · 14.6 min · real 79% · AI 9% · graphics 1% · stock 11% · 12 video clips · 17 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 2932
+   "request": null,
+   "note": null,
+   "at": "2026-12-31T00:34:43.086Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-30T18:56:33.591Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-31T00:34:43.087Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-31T00:34:43.089Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-31T00:34:43.090Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-31T00:34:43.091Z"
   }
  },
  "log": [
@@ -177,5 +190,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 86 shots · 14.6 min · real 79% · AI 9% · graphics 1% · stock 11% · 12 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-30T18:56:33.591Z"
+ "updated": "2026-12-31T00:34:43.091Z"
 }

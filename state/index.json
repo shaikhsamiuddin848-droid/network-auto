@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:51:45.720Z",
+ "updated": "2026-12-31T00:54:47.726Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3775,26 +3775,26 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "done",
-    "approve_script": "done",
-    "voice": "done",
-    "photos": "done",
-    "renders": "done",
-    "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "factcheck": "todo",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T18:56:33.591Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2026-12-31T00:34:43.076Z",
+   "stage": "factcheck",
+   "stageStatus": "todo",
+   "who": "claude",
    "error": null,
    "title": "Pantai Merah Komodo: Tangga Ketakutan di Ujung Daftar Wisata",
-   "updated": "2026-12-30T18:56:33.591Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
+   "updated": "2026-12-31T00:34:43.091Z",
+   "preview": null,
    "final": null
   },
   {

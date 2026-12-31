@@ -1,5 +1,26 @@
 [
  {
+  "id": "P1",
+  "kind": "web",
+  "title": "Rahasia Pasir Pink Pulau Komodo, Good News From Indonesia",
+  "url": "https://www.goodnewsfromindonesia.id/2026/08/24/rahasia-pasir-pink-pulau-komodo-keajaiban-kecil-yang-mengubah-pantai",
+  "file": "pink-1.txt"
+ },
+ {
+  "id": "P2",
+  "kind": "web",
+  "title": "Pink Beach (Pantai Merah), World Beach Guide",
+  "url": "https://www.worldbeachguide.com/indonesia/pink-beach-komodo.htm",
+  "file": "pink-2.txt"
+ },
+ {
+  "id": "P3",
+  "kind": "web",
+  "title": "Foraminifera",
+  "url": "https://en.wikipedia.org/wiki/Foraminifera",
+  "file": "pink-3.txt"
+ },
+ {
   "id": "S1",
   "kind": "wikipedia",
   "title": "Komodo National Park",
