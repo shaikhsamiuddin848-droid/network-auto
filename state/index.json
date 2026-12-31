@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:09:38.612Z",
+ "updated": "2026-12-31T01:14:19.788Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3933,7 +3933,7 @@
    "slug": "bumi-aneh--derawan-islands",
    "channel": "bumi-aneh",
    "topic": "Derawan islands",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-30",
    "youtube": null,
    "uploadedAt": null,
@@ -3948,19 +3948,19 @@
     "plan": "done",
     "draft": "done",
     "approve_draft": "done",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-31T00:33:06.598Z",
-   "stage": "delivery",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Rahasia Gelap di Balik Indahnya Kepulauan Derawan",
-   "updated": "2026-12-31T00:33:06.603Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--derawan-islands/draft-preview.mp4",
-   "final": null
+   "updated": "2026-12-31T01:13:32.011Z",
+   "preview": null,
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--derawan-islands/bumi-aneh--derawan-islands.mp4"
   },
   {
    "slug": "bumi-aneh--tana-toraja-s-cliff-graves",

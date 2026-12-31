@@ -99,22 +99,40 @@
    "at": "2026-12-31T00:33:06.596Z"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T00:33:06.598Z"
+   "at": "2026-12-31T01:13:18.224Z",
+   "started": "2026-12-31T00:53:39.471Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/52874316886"
+   },
+   "seconds": 1178
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T00:33:06.600Z"
+   "at": "2026-12-31T01:13:18.223Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/bumi-aneh--derawan-islands.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T00:33:06.603Z"
+   "at": "2026-12-31T01:13:32.011Z",
+   "started": "2026-12-31T01:13:18.224Z",
+   "result": {
+    "descriptionChars": 2672,
+    "chapters": 8,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 12
   }
  },
  "log": [
@@ -297,7 +315,12 @@
    "at": "2026-12-30T22:45:30.025Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: "
+  },
+  {
+   "at": "2026-12-31T01:13:18.223Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-31T00:33:06.603Z"
+ "updated": "2026-12-31T01:13:32.011Z"
 }

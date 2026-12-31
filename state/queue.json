@@ -962,9 +962,10 @@
    "slug": "bumi-aneh--derawan-islands",
    "channel": "bumi-aneh",
    "topic": "Derawan islands",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-30",
-   "started": "2026-12-30T14:10:44.488Z"
+   "started": "2026-12-30T14:10:44.488Z",
+   "doneAt": "2026-12-31"
   },
   {
    "slug": "bumi-aneh--tana-toraja-s-cliff-graves",
