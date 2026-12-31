@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:22:19.088Z",
+ "updated": "2026-12-31T09:29:41.950Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4073,7 +4073,7 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
+    "approve_script": "done",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4084,13 +4084,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T09:22:16.480Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "voice",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Baduy: Desa yang Menolak Masa Depan",
-   "updated": "2026-12-31T09:22:16.480Z",
+   "updated": "2026-12-31T09:29:09.417Z",
    "preview": null,
    "final": null
   },
