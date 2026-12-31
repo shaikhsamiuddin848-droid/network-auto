@@ -33,7 +33,7 @@
   },
   "approve_script": {
    "status": "waiting",
-   "at": "2026-12-31T12:23:08.397Z",
+   "at": "2026-12-31T12:26:35.459Z",
    "note": "Rewrite as a person talking, not an encyclopedia. Short sentences, one idea each, max one number per scene. Open on the wall and the climb, not on borders and altitudes. Tell the 1884 first climb as a story. Each expedition day says what the walker sees and feels. No 'suscríbete', no list of Latin names, keep the rolling toad. Correct Spanish grammar."
   },
   "voice": {
@@ -121,5 +121,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1683 words"
   }
  ],
- "updated": "2026-12-31T12:23:08.397Z"
+ "updated": "2026-12-31T12:26:35.459Z"
 }
