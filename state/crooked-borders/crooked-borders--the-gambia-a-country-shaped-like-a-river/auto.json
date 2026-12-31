@@ -1,0 +1,63 @@
+{
+ "slug": "crooked-borders--the-gambia-a-country-shaped-like-a-river",
+ "channel": "crooked-borders",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T21:01:15.267Z",
+   "at": "2026-12-31T21:01:38.804Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 22
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T21:01:38.805Z",
+   "at": "2026-12-31T21:01:40.077Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-31T21:01:40.078Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-31T21:01:40.078Z"
+}

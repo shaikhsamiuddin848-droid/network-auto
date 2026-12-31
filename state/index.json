@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:43:48.584Z",
+ "updated": "2026-12-31T21:01:45.813Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4256,6 +4256,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-31T20:19:14.492Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "crooked-borders--the-gambia-a-country-shaped-like-a-river",
+   "channel": "crooked-borders",
+   "topic": "The Gambia: a country shaped like a river",
+   "status": "active",
+   "added": "2026-12-31",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2026-12-31T21:01:40.078Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2026-12-31T21:01:40.078Z",
    "preview": null,
    "final": null
   }
