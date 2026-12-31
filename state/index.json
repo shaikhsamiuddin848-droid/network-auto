@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:24:39.757Z",
+ "updated": "2026-12-31T15:25:01.930Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3794,7 +3794,7 @@
    "error": null,
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
    "updated": "2026-12-31T14:29:49.580Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -3827,7 +3827,7 @@
    "error": null,
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
    "updated": "2026-12-31T12:16:16.692Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -4111,20 +4111,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T12:59:23.810Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2026-12-31T14:44:08.462Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "El salto que nadie midió bien",
-   "updated": "2026-12-31T12:59:23.810Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--angel-falls/draft-preview.mp4",
+   "updated": "2026-12-31T14:44:08.469Z",
+   "preview": null,
    "final": null
   }
  ]

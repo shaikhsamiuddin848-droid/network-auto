@@ -26,45 +26,48 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T00:15:23.328Z",
+   "at": "2026-12-31T14:44:08.451Z",
    "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 1897 words · ⚠ 1 unconfirmed points, see the fact check",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-31T00:15:23.331Z",
+   "at": "2026-12-31T14:44:08.454Z",
    "error": null,
-   "note": "approved by Claude after corrections"
+   "note": "approved by Claude after corrections",
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T00:18:18.464Z",
-   "at": "2026-12-31T00:25:04.833Z",
+   "at": "2026-12-31T14:44:08.456Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 12.7
    },
-   "seconds": 406
+   "seconds": 406,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T00:26:59.407Z",
-   "at": "2026-12-31T01:01:57.734Z",
+   "at": "2026-12-31T14:44:08.458Z",
    "result": {
     "photos": 140,
     "searched": 51
    },
-   "seconds": 2097
+   "seconds": 2097,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T01:03:20.500Z",
-   "at": "2026-12-31T01:50:12.794Z",
+   "at": "2026-12-31T14:44:08.459Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 19,
@@ -73,41 +76,45 @@
     "skipped": null,
     "clips": 13
    },
-   "seconds": 2812
+   "seconds": 2812,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-31T11:37:55.238Z",
+   "at": "2026-12-31T14:44:08.461Z",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 132 shots · 12.7 min · real 50% · AI 27% · graphics 5% · stock 18% · 23 video clips (real ≥ 33% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2026-12-31T12:18:33.950Z",
-   "at": "2026-12-31T12:59:23.809Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--angel-falls/draft-preview.mp4",
-    "realPct": 53,
-    "aiPct": 31,
-    "warnings": 26,
-    "summary": "132 shots · 12.7 min · real 53% · AI 31% · graphics 5% · stock 11% · 15 video clips · 10 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 2448
+   "request": null,
+   "at": "2026-12-31T14:44:08.462Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-31T12:59:23.810Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T14:44:08.464Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T14:44:08.466Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T14:44:08.468Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T14:44:08.469Z"
   }
  },
  "log": [
@@ -212,5 +219,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 132 shots · 12.7 min · real 50% · AI 27% · graphics 5% · stock 18% · 23 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-31T12:59:23.810Z"
+ "updated": "2026-12-31T14:44:08.469Z"
 }
