@@ -33,7 +33,7 @@
   },
   "approve_script": {
    "status": "waiting",
-   "at": "2026-12-31T11:12:13.599Z",
+   "at": "2026-12-31T11:19:12.046Z",
    "note": "Never say that a map line is drawn. Everyday spoken language, one story per scene, max three numbers per scene."
   },
   "voice": {
@@ -151,5 +151,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1861 words"
   }
  ],
- "updated": "2026-12-31T11:12:13.599Z"
+ "updated": "2026-12-31T11:19:12.046Z"
 }
