@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:23:25.483Z",
+ "updated": "2026-12-31T14:24:18.576Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3845,7 +3845,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3853,13 +3853,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T13:35:21.851Z",
+   "since": "2026-12-31T14:24:10.172Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Roraima: seis días en la isla del cielo",
-   "updated": "2026-12-31T13:35:21.851Z",
+   "updated": "2026-12-31T14:24:10.172Z",
    "preview": null,
    "final": null
   },
