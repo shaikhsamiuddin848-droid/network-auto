@@ -1542,5 +1542,14 @@
   "topic": "Sears: the store that sold everything, even houses",
   "at": "2026-12-31T17:32:54.400Z",
   "from": "network-hq"
+ },
+ {
+  "id": "b6efe2f4-a521-40ac-9756-b75ad1696bd6",
+  "type": "uploaded",
+  "slug": "price-explained--why-insulin-costs-so-much-in-the-us",
+  "note": "",
+  "url": "https://youtu.be/xXsdqUu-Qew",
+  "at": "2026-12-31T17:53:15.290Z",
+  "from": "network-hq"
  }
 ]
