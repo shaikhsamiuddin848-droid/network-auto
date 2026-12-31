@@ -124,8 +124,8 @@
       ${title ? `<div style="${MF}font-size:30px;letter-spacing:.3em;color:${c.acc};margin-bottom:20px">${title}</div>` : ""}
       ${items.map(([t, s], i) => `<div style="display:flex;align-items:center;gap:26px;margin:14px 0;opacity:${s === "wait" ? .55 : 1}"><div style="width:52px;height:52px;flex:none;border:4px solid ${s === "no" ? c.acc2 : c.acc};display:grid;place-items:center;${MF}font-size:36px;color:${s === "no" ? c.acc2 : c.acc}">${s === "ok" ? "✓" : s === "no" ? "✗" : i + 1}</div><div style="${SF}font-size:40px;line-height:1.25;color:${paper}">${t}</div></div>`).join("")}</div>`;
 
-  NW.ladder = (items, hi = 0, o = {}) => `<div style="width:${o.w || 1200}px;${DIR}">${items.map(([l, t], i) => `<div style="display:flex;align-items:center;gap:26px;margin:12px 0;padding:14px 28px;background:${i === hi ? c.acc : rgba(ink, .72)};border-radius:8px;transform:translateX(${rtl ? -i * 22 : i * 22}px)">
-      <div style="${MF}font-size:46px;width:90px;color:${i === hi ? ink : c.acc};direction:ltr">${l}</div><div style="${SF}font-weight:600;font-size:38px;color:${i === hi ? ink : paper}">${t}</div></div>`).join("")}</div>`;
+  NW.ladder = (items, hi = 0, o = {}) => `<div style="width:${o.w || 1200}px;${DIR}">${items.map(([l, t], i) => `<div style="display:flex;align-items:center;gap:26px;margin:${items.length > 8 ? 8 : 12}px 0;padding:${items.length > 8 ? 7 : 14}px 28px;background:${i === hi ? c.acc : rgba(ink, .72)};border-radius:8px;transform:translateX(${rtl ? -i * 22 : i * 22}px)">
+      <div style="${MF}font-size:${items.length > 8 ? 34 : 46}px;width:90px;color:${i === hi ? ink : c.acc};direction:ltr">${l}</div><div style="${SF}font-weight:600;font-size:${items.length > 8 ? 30 : 38}px;color:${i === hi ? ink : paper}">${t}</div></div>`).join("")}</div>`;
 
   NW.dateline = (label, pos = 0.5, o = {}) => { const w = 1600, x0 = 160, mx = x0 + Math.max(0, Math.min(1, pos)) * w;
     let ticks = ""; for (let i = 0; i <= 40; i++) ticks += `<div style="position:absolute;left:${x0 + (i / 40) * w}px;top:${i % 5 ? 70 : 62}px;width:2px;height:${i % 5 ? 10 : 18}px;background:${paper};opacity:.6"></div>`;
