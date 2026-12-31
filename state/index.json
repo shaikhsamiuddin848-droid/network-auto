@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:38:22.484Z",
+ "updated": "2026-12-31T10:39:06.420Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3975,7 +3975,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "todo",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3985,13 +3985,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
+   "since": "2026-12-31T10:38:59.906Z",
    "stage": "voice",
-   "stageStatus": "todo",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "Tana Toraja: Saat yang Mati Masih Tinggal di Rumah",
-   "updated": "2026-12-31T10:37:15.368Z",
+   "updated": "2026-12-31T10:38:59.906Z",
    "preview": null,
    "final": null
   },
