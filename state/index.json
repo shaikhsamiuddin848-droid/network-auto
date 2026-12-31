@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:47:13.525Z",
+ "updated": "2026-12-31T00:50:15.077Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3742,8 +3742,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "done",
-    "approve_script": "waiting",
+    "factcheck": "waiting",
+    "approve_script": "rejected",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3754,13 +3754,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T02:43:54.119Z",
-   "stage": "approve_script",
+   "since": "2026-12-31T00:50:08.656Z",
+   "stage": "factcheck",
    "stageStatus": "waiting",
-   "who": "user",
+   "who": "claude",
    "error": null,
    "title": "The US Map Mistake That Stuck",
-   "updated": "2026-12-30T02:43:54.119Z",
+   "updated": "2026-12-31T00:50:08.656Z",
    "preview": null,
    "final": null
   },

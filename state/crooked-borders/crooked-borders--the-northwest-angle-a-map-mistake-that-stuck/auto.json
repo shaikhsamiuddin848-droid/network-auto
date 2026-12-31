@@ -25,15 +25,16 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "done",
-   "at": "2026-12-30T02:43:15.601Z",
+   "status": "waiting",
+   "at": "2026-12-31T00:50:08.656Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1946 words",
-   "request": null,
+   "request": "Rewrite as a person talking, not a report. Short sentences, few numbers. Open with the school bus that crosses a border four times a day, then ask why. Tell the map mistake simply. Boundary ends at the Strait of Georgia, not 'Strait of Washington'. Chapters must start where their subject starts: living there begins at the road and border kiosk, not in the last scene.",
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-30T02:43:54.119Z"
+   "status": "rejected",
+   "at": "2026-12-31T00:50:08.633Z",
+   "note": "Rewrite as a person talking, not a report. Short sentences, few numbers. Open with the school bus that crosses a border four times a day, then ask why. Tell the map mistake simply. Boundary ends at the Strait of Georgia, not 'Strait of Washington'. Chapters must start where their subject starts: living there begins at the road and border kiosk, not in the last scene."
   },
   "voice": {
    "status": "todo"
@@ -78,7 +79,12 @@
    "at": "2026-12-30T02:43:15.601Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1946 words"
+  },
+  {
+   "at": "2026-12-31T00:50:08.633Z",
+   "stage": "approve_script",
+   "note": "Rewrite as a person talking, not a report. Short sentences, few numbers. Open with the school bus that crosses a border four times a day, then ask why. Tell the map mistake simply. Boundary ends at the Strait of Georgia, not 'Strait of Washington'. Chapters must start where their subject starts: living there begins at the road and border kiosk, not in the last scene."
   }
  ],
- "updated": "2026-12-30T02:43:54.119Z"
+ "updated": "2026-12-31T00:50:08.656Z"
 }
