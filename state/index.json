@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:51:22.434Z",
+ "updated": "2026-12-31T10:54:27.842Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3880,20 +3880,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T00:54:55.399Z",
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-31T10:53:48.829Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Danau Kakaban: Terperangkap Bersama Ribuan Ubur-Ubur",
-   "updated": "2026-12-31T09:37:28.100Z",
-   "preview": null,
+   "updated": "2026-12-31T10:53:48.829Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--kakaban-s-jellyfish-lake/draft-preview.mp4",
    "final": null
   },
   {

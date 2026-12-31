@@ -83,14 +83,23 @@
    "request": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "at": "2026-12-31T00:54:55.399Z"
+   "at": "2026-12-31T10:53:48.828Z",
+   "started": "2026-12-31T10:08:29.338Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--kakaban-s-jellyfish-lake/draft-preview.mp4",
+    "realPct": 66,
+    "aiPct": 10,
+    "warnings": 6,
+    "summary": "102 shots · 11.4 min · real 66% · AI 10% · graphics 3% · stock 21% · 20 video clips · 11 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 2718
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
-   "at": "2026-12-31T00:54:55.400Z"
+   "at": "2026-12-31T10:53:48.829Z"
   },
   "delivery": {
    "status": "todo",
@@ -260,5 +269,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 101 shots · 11.4 min · real 56% · AI 10% · graphics 11% · stock 23% · 22 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-31T09:37:28.100Z"
+ "updated": "2026-12-31T10:53:48.829Z"
 }
