@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:33:56.237Z",
+ "updated": "2026-12-31T10:38:11.526Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3974,7 +3974,7 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
+    "approve_script": "done",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3985,13 +3985,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T10:33:53.929Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "voice",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
-   "title": "Makam Tebing Paling Misterius di Tana Toraja",
-   "updated": "2026-12-31T10:33:53.929Z",
+   "title": "Tana Toraja: Saat yang Mati Masih Tinggal di Rumah",
+   "updated": "2026-12-31T10:37:15.368Z",
    "preview": null,
    "final": null
   },
