@@ -1,0 +1,360 @@
+You are the picture editor for the faceless YouTube channel PLANETA EXTRAÑO (Spanish, engine E1 Doc-VO). Video: "El salto que nadie midió bien".
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "EXPEDITION": GPS title cards; route line; 'expedition day' chapters
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Spanish): card (COORDENADAS), dateline (RUTA).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Spanish):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: vulcan, partingofthewayspart1, perigrinegrandeur, lamentation.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Spanish that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Top of Atmosphere.jpg | View of the crescent moon through the top of the Earth's atmosphere. Photographed above 21.5°N, 113.3°E by International | 2006-07-20 | scene 8
+c002 | real | Tobias and the Angel - Filippino Lippi.jpg | National Gallery of Art Scan | between ci | scene -
+c003 | real | Khone Phapheng Falls, Si Phan Don, Laos, widest waterfall in the world.jpg | Khone Phapheng Falls, Si Phan Don, Laos. Located on the Mekong River near the border with Cambodia, at 10.7 kilometres ( | 2019-12-25 | scene -
+c004 | real | The Wounded Angel - Hugo Simberg.jpg |  | 1903 | scene -
+c005 | real | Angel Falls on Willow Creek.jpg | Willow Creek cascading down Angel Falls in Bass Lake, California. The inlet for the municipal water supply can be clearl | 1945 | scene -
+c006 | real | KerepakupaiVená.jpg | Kerepakupai Vená (Angel Falls) as seen from the Laime viewpoint | 2023-04-18 | scene -
+c007 | real | KerepakupaiVená2.jpg | Kerepakupai Vená (Angel Falls) as seen from Isla Ratón | 2023-04-17 | scene -
+c008 | real | Chagrin Falls Waterfall, Ohio.jpg | Chagrin Falls Waterfall, Chagrin Falls, Ohio | 2024-04-07 | scene -
+c009 | real | Salto Angel Dry Season.jpg | View of the Salto Angel (Angel Falls, named after Jimmie Angel) from the path overlooking the right bank of the creek cr | 2009-12-29 | scene -
+c010 | real | Hamamelis x intermedia 'Angelly'. 19-02-2021. (d.j.b) 01.jpg | Hamamelis x intermedia 'Angelly' (witch hazel). A nice selection of † Jan Van Heijningen. Focus stack of 20 photos. | 2021-02-19 | scene -
+c011 | real | Angel on bridge of angels in Rome.JPG | Angel bearing a column by Antonio Raggi, with the inscription “tronus meus in columna” ("my throne is in a cloudy pillar | 2014-11-16 | scene -
+c012 | real | Hamamelis x intermedia 'Angelly'. 18-04-2021. (d.j.b).jpg | New leaves emerging after the flowering of a Hamamelis x intermedia 'Angelly' (witch hazel) In the early morning.. Focus | 2021-04-18 | scene -
+c013 | real | Madonna with child and angels.jpg |  | 1674date Q | scene -
+c014 | real | William-Adolphe Bouguereau (1825-1905) - Song of the Angels (1881).jpg | نقاشی آواز فرشتگان که در سال ۱۸۸۱ (میلادی) توسط ویلیام-آدولف بوگرو کشیده شده است. او یکی از نقاشان آکادمیک فرانسه بود. | 1881date Q | scene -
+c015 | real | American and Bridal Veil Falls winter.jpg | American and Bridal Veil Falls seen from the Cave of the Winds deck. | Taken on 1 | scene -
+c016 | real | Niagara Falls USA Canada from Skylon Tower on 2002-05-28.png | The Niagara Falls in the USA and Canada from Skylon Tower on May 28, 2002. | 2002-05-28 | scene -
+c017 | real | Beech Forest (AU), Great Otway National Park, Beauchamp Falls -- 2019 -- 1271.jp | Beauchamp Falls in Great Otway National Park, Beech Forest, Victoria, AustraliaEfforts to protect Great Otway National P | Taken on 1 | scene -
+c018 | real | Sunset by Wapta Falls.jpg | Sunset by Wapta Falls, Yoho National Park, Alberta, Canada | 2019-01-17 | scene -
+c019 | real | The Church of Jesus Christ of Latter-day Saints - Idaho Falls.jpg | The Church of Jesus Christ of Latter-day Saints on the Snake River in Idaho Falls, Idaho. | 2022-10-18 | scene -
+c020 | real | Caracol falls (2 April 2008).jpg | Caracol falls, near Canela, Rio Grande do Sul, Brazil. | 2008-04-02 | scene -
+c021 | real | Laverty Falls.jpg | Laverty Falls, Fundy National Park, New Brunswick, Canada. | Taken on 1 | scene -
+c022 | real | Haetera piera - Ptari tepuy - Gran Sabana.jpg | Haetera piera piera in Canaima National Park, on the base between Ptarí tepuy and Sororopán tepuy. | 2011-12-23 | scene 2
+c023 | real | NB-20-14.jpg | Geological map of the Guayana Region, Venezuela | 1987 | scene 2
+c024 | real | Public transport share taxi in Maracaibo city, Zulia, Venezuela.jpg | Public transport share taxi in Maracaibo city, Zulia, Venezuela | 2013-03-16 | scene 3
+c025 | real | Ulica Vena Pilona. jpg.jpg | Ulica slovenskega slikarja, fotografa in grafika | 2020-12-15 | scene 3
+c026 | real | On nous regarde.jpg | Un peu d'urbex... | 2017-11-14 | scene 4
+c027 | real | PZL-105 Flamingo 'SP-PRC' (14187143648).jpg | The PZL-105 was designed to replace the PZL-104 Wilga, with more capacity and greater economy. It never went into produc | 2013-08-23 | scene 6
+c028 | real | Aeropuerto al atardecer.jpg | Ciudad Bolívar | 2002-12-08 | scene 7
+c029 | real | Yellowstone National Park (WY, USA), Gibbon Falls -- 2022 -- 2650.jpg | Gibbon Falls in Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on March 1, 1872, and is co | Taken on 2 | scene 8
+c030 | real | Hopetoun falls.jpg | Hopetoun Falls, Beech Forest, near Otway National Park, Victoria, Australia. Taken with a Canon 10D and 17-40 f/4L lens. | 2005-07-27 | scene -
+c031 | real | Russell Falls 2.jpg | Russell Falls, Mt Field National Park, Tasmania, Australia. | 2009-09-19 | scene -
+c032 | real | NohKaLikai Falls V2 Wiki.jpg | Nohkalikai Falls is the tallest plunge waterfall in India. Its height is 340 metres (1,115 ft). The waterfall is located | 2021-04-16 | scene -
+c033 | real | Latvian War Museum launches exhibit commemorating U S and Latvian military partn | U.S. service members and other attendees explore the new exhibit titled “Message Follows” following its opening at the L | Taken on 1 | scene 9
+c034 | real | Tugela falls.jpg | Tugela Falls in February, when seasonal flow is greater. This perspective shows the full falls, including the lower drop | 2020-02-17 | scene 10
+c035 | real | 1836 - Charles Smith& Son - A Comparative Picture of the Principal Waterfalls in | Charles Smith &amp; Son A Comparative Picture of the Principal Waterfalls in the World (1836, London) | 1836 | scene 10
+c036 | real | ISS-38 Hawaiian Island chain.jpg | The Hawaiian islands as seen from the International Space Station. | 2014-01-18 | scene 10
+c037 | real | Matterhorn ascent Dore.jpg | The first ascent of the Matterhorn by Gustave Doré | 1865 | scene 11
+c038 | real | Canaima Camp.jpg | Image of Canaima Camp and Lagoon in Canaima Natatolnal Park, Venezuela. | 2018-02-03 | scene 13
+c039 | real | Warao on curiara (canoe) - Waraos en curiara.JPG | Indispensable means of transportation for Indigenous Community. Banks of the Morichal Largo river, Monagas. | 2011-12-27 | scene 13
+c040 | real | Angel Wing, Grinnell Falls, Mt. Gould.jpg | Angel Wing (centered), Grinnell Falls, Mt. Gould. Glacier National Park | 2015-07-07 | scene -
+c041 | real | Angel Falls evaporation.jpg | Angel Falls is world highest waterfall. This waterfalls sometimes evaporate before descending. You see water falling fro | 2021-09-07 | scene -
+c042 | real | Angel Falls Base.jpg | Angel Falls Base in Canaima National Park, Venezuela. | 2018-02-04 | scene -
+c043 | real | Angel Falls February.jpg | Angel falls seen from bellow, at Canaima National Park, Venezuela. | 2018-02-04 | scene -
+c044 | real | Salto del Angel-Canaima-Venezuela08.JPG | Salto Angel, Canaima, Venezuela | 16 Novembe | scene -
+c045 | real | Angel Falls in Venezuela.jpg | Angel Falls in Venezuela | 2005-12-11 | scene -
+c046 | real | Angels Melozzo (Pinacoteca Vaticano) 1.jpg | Selection of musician angels | circa 1480 | scene -
+c047 | real | Persian angel 1555.jpg | Kneeling Angel from Bukhara School c. 1555-1560. British Museum | 1555 (9 Se | scene -
+c048 | real | Eecke .- l'église Saint-Wulmar - panneau sculpté Angel custos PM59009069.jpg | This object is inscrit Monument Historique in the base Palissy, database of the French furniture patrimony of the French | 2024-09-12 | scene -
+c049 | real | Detention center at U.S. Immigration Station Angel Island.jpg | Detention center at U.S. Immigration Station, Angel Island | 2026-04-18 | scene -
+c050 | real | Interior of Chiesa dei Gesuiti (Venice) - right nave - The Chapel of Guardian an | I Gesuiti, Venice - The first chapel: chapel of the guardian angel from the schola dei testori de pani de seda (o samite | Taken on 2 | scene -
+c051 | real | Angel Flores Mazatlán.jpg | Buildings in Angel Flores street, in the old town of Mazatlán (Mexican state of Sinaloa). | 2018-10-15 | scene -
+c052 | real | Benches at Oakes Garden Theatre, Niagara Falls, Canada.jpg | Benches at Oakes Garden Theatre, Niagara Falls, Canada | 2021-06-12 | scene -
+c053 | real | McWay Falls Big Sur May 2011 001.jpg | McWay Falls in Julia Pfeiffer Burns State Park, Big Sur, California. | 2011-05-30 | scene -
+c054 | real | Dangar Falls Dorrigo-retouched-by-karstn.jpg | Dangar Falls at Dorrigo, NSW (Australia). | 2010-09-10 | scene -
+c055 | real | Chamarel Falls Mauritius 2.JPG | Long exposure shot of Chamarel Falls, Mauritius | 2015-09-12 | scene -
+c056 | real | Li Phi falls at sunrise with colorful clouds in Don Khon Laos.jpg | Li Phi falls (Khone Phapeng) at sunrise with colorful clouds, in Don Khon, Si Phan Don, Southern Laos. | 2022-01-13 | scene -
+c057 | real | ISS022-E-24617 - View of Venezuela - Ciudad Guayana (San Félix, Puerto Ordaz) -  | View of Venezuela taken during ISS Expedition 22. | 2010-01-12 | scene 1
+c058 | real | Moonlight Canaima Lagoon.jpg | Full moon at the Canaima Lagoon, Canaima National Park, Venezuela. | 2018-02-02 | scene 2
+c059 | real | NC-20-16.jpg | Geological map of the Guayana Region, Venezuela | 1987 | scene 2
+c060 | real | Girl selling Palm Sunday palms and devotional cards in Maracaibo, Venezuela.jpg | Young street vendor standing behind a display of woven and dyed palm leaves, prayer cards, and devotional images for Pal | 2013-03-27 | scene 3
+c061 | real | Trump Protest Fountain Hills AZ (25925585866).jpg | March 19th, 2016 | 2016-03-19 | scene 3
+c062 | real | Tracy Caldwell Dyson in Cupola ISS.jpg | Self portrait of Tracy Caldwell Dyson in the Cupola module of the International Space Station observing the Earth below  | Taken on 1 | scene 10
+c063 | real | Gerard David - Virgin and Child with Four Angels - WGA6036.jpg | Madonna and Child | between ci | scene -
+c064 | real | Playa Aeromar - Santa Marta.jpg | Playa Aeromar ubicada a las afueras del Aeropuerto Internacional Simon Bolivar de la ciudad de Santa Marta. | 2018-11-05 | scene 7
+c065 | real | Yellowstone National Park (WY, USA), Gibbon Falls -- 2022 -- 2654.jpg | Gibbon Falls in Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on March 1, 1872, and is co | Taken on 2 | scene 8
+c066 | real | First Ascent of Monte Domapozza in the Dolomites (Erstbesteigung des Monte Domap | Print; Prints | 1911date Q | scene 11
+c067 | real | Curiara en Yuri, Canaima..JPG | Curiara abandonada en Yuri, Canaima. | 2012-09-06 | scene 13
+c068 | real | Pandora Landscape (49560192888).jpg | Pandora Landscape | 2020-02-17 | scene 14
+c069 | real | Angel Falls (Entire Drop) (9224164461).jpg | Angel Falls, Sullivan County, on Falls Run in Loyalsock State Forest. From the Loyalsock Trail, a blue-blazed side trail | 2013-07-05 | scene -
+c070 | real | Angel Falls Venezuela.jpg |  | 2020-09-02 | scene -
+c071 | real | Ceiling Painted Dome Cupola Angels Fighting Demons in Vatican Museums.png | Seven Devils | 2015-08-30 | scene -
+c072 | real | Angel of the North, Gormley.jpg | The Angel of the North, Antony Gormley, Gateshead | scene -
+c073 | real | Statue of angel, Howden Minster.jpg | Statue of angel, Howden Minster, Howden, East Riding of Yorkshire, England. | 2009-09-07 | scene -
+c074 | real | Angel of the North close- up.jpg | Angel of the North, Antony Gormley, Gateshead | 2008-05-12 | scene -
+c075 | real | Angel of the North, Gormley 3.jpg | The Angel of the North | 2009-11-30 | scene -
+c076 | real | Wahkeena Falls October 2019.jpg | Wahkeena Falls, Columbia River Gorge, Oregon. | 2019-10-31 | scene -
+c077 | real | Snug Falls 2.jpg | Snug Falls, Snug, Tasmania, Australia. | 06/04/2009 | scene -
+c078 | real | Coral Tree Monsoon Mallalli Falls Hassan Jun24 A7CR 01575.jpg | Indian coral tree in bloom in the mist of the SW monsoon, Mallalli Falls, Hassan, Karnataka, India | 2024-06-22 | scene -
+c079 | real | Dry Falls.jpg | Dry Falls, WA | Taken on 2 | scene -
+c080 | real | Maid of the Mist VII approaching the Horseshoe Falls, West view 20170418 1.jpg | A west view of the Horseshoe Falls, shown as Maid of the Mist VII is approaching. A rainbow is visible due to the large  | Taken on 1 | scene -
+c081 | real | Li Phi falls at dusk with colorful sky in Don Khon Laos.jpg | Li Phi falls (Khone Phapeng) at dusk with colorful sky, in Don Khon, Si Phan Don, Laos. | 2020-12-28 | scene -
+c082 | real | Li Phi falls at sunrise with white and grey clouds in Don Khon Laos.jpg | Li Phi falls (Khone Phapeng) at sunrise with white and grey clouds, in Don Khon, Si Phan Don, Southern Laos. | 2022-01-13 | scene -
+c083 | real | JimmieAngelPlane.jpg |  | scene 1
+c084 | real | Danta en Canaima.jpg | Danta o tapir (Tapirus terrestris) en la Laguna de Canaima, Venezuela. | 2023-04-19 | scene 2
+c085 | real | NB-20-4.jpg | Geological map of the Guayana Region, Venezuela | 1987 | scene 2
+c086 | real | Upholstering the seats of your own car, Margarita Island, Venezuela.jpg | The image shows an elderly man with Hispanic features, sitting in front of the window of his bahareque house, a type of  | 2013-05-19 | scene 3
+c087 | real | PHX Women's March (31625124274).jpg | PHX Women's March | 2017-01-21 | scene 3
+c088 | real | 149aq - RUTACA Cessna U206G Stationair 6 II; YV-379C@CAJ;03.10.2001 (4794690312) | Our ride from Ciudad Bolivar to Canaima that day (October 3, 2001)...it was our back up plane so to speak as the Cessna  | 2001-10-03 | scene 7
+c089 | real | Yellowstone National Park (WY, USA), Gibbon Falls -- 2022 -- 2649.jpg | Gibbon Falls in Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on March 1, 1872, and is co | Taken on 2 | scene 8
+c090 | real | Drakensberg 00.jpg | in the vicinity of the Tugela falls, Drakensberg, South Africa | 2012-12 | scene 10
+c091 | real | Dülmen, St.-Viktor-Kirche, Aufgang zum Kirchturm -- 2021 -- 6700-2 (bw, crop).jp | Ascent to the steeple of the St Viktor Church, Dülmen, North Rhine-Westphalia, GermanyThe Roman Catholic parish church o | Taken on 1 | scene 11
+c092 | real | Construcción de Curiara.jpg | Realizando una curiara. | 2007-01-20 | scene 13
+c093 | real | NASA Kicks Off Inspiration Tour with Steelers vs. Falcons Game.jpg | Fans pose for a photo with an astronaut in the NASA Experience Zone at an NFL game between the Pittsburgh Steelers and t | 14 Septemb | scene 14
+c094 | real | Angel Falls (1976089043).jpg | Angel Falls | 2007-11-11 | scene -
+c095 | real | Angel Falls (9940596354).jpg | A stop on the tour path, Angel Falls is a drapery formation which has very little sediment contamination. As a result, o | 2005-04-24 | scene -
+c096 | real | Angel Falls (27868089317).jpg | Angel Falls from air. The world's highest uninterrupted waterfall, with a height of 979 metres (3,211feet) and a plunge  | 2010-02-26 | scene -
+c097 | real | Angel Falls (Upper Drop) (1) (9224156275).jpg | Angel Falls, Sullivan County, on Falls Run in Loyalsock State Forest. From the Loyalsock Trail, a blue-blazed side trail | 2013-07-05 | scene -
+c098 | real | Angel Falls (Upper Drop) (2) (9226925866).jpg | Angel Falls, Sullivan County, on Falls Run in Loyalsock State Forest. From the Loyalsock Trail, a blue-blazed side trail | 2013-07-05 | scene -
+c099 | real | Rosa Angel Falls 2022-07-05 4717.jpg | Rosa 'Angel Falls' (Verschuren, 2004). Rosarium Sangerhausen. | 2022-07-05 | scene -
+c100 | real | Rosa Angel Falls 2022-07-05 4720.jpg | Rosa 'Angel Falls' (Verschuren, 2004). Rosarium Sangerhausen. | 2022-07-05 | scene -
+c101 | real | Mourning angel sculpture, cemetery of Moffans-et-Vacheresse, 2026.jpg | Mourning angel sculpture, cemetery of Moffans-et-Vacheresse, 2026 | 2026-07-19 | scene -
+c102 | real | Vincenzo Irolli - The Angel Musician - 1900-05.jpg |  | 1900/1905 | scene -
+c103 | real | Duomo (Verona) - Interior - Nave left part - Cappella Abbazia-Lazzari ‘’the Rede |  | Taken on 1 | scene -
+c104 | real | CH.BE.Lenk-im-Simmental 2022-06-30 Siebenbrunnen-Falls 8900 16x9-R 8K.jpg | The Siebenbrunnen falls in Lenk, Switzerland | 2022-06-30 | scene -
+c105 | real | Kuang Si Falls and a turquoise water pool in Luang Prabang province Laos.jpg | Kuang Si Falls and a turquoise water pool, in Luang Prabang province, Laos. | 2022-01-27 | scene -
+c106 | real | Kuang Si Falls and its emerald water pools in Luang Prabang province Laos.jpg | Kuang Si Falls and its emerald water pools, in Luang Prabang province, Laos. | 2022-01-27 | scene -
+c107 | real | Niagara falls - Winter - Prospect point view at night.jpg | Prospect point night view of the Niagara Falls, in winter. | 2012-02-11 | scene -
+c108 | real | Kuang Si Falls with submerged tree in turquoise water near Luang Prabang Laos.jp | Kuang Si Falls with submerged tree in turquoise water, in Luang Prabang province, Laos. | 2022-01-27 | scene -
+c109 | real | Li Phi falls at dusk with yellow sky in Don Khon Si Phan Don Laos.jpg | Li Phi falls (Khone Phapeng) at dusk with yellow sky, in Don Khon, Si Phan Don, Laos. Long exposure photograph (30 s). | 2020-12-28 | scene -
+c110 | real | Li Phi falls at dusk with colorful sky and clouds in Don Khon Laos.jpg | Li Phi falls (Khone Phapeng) at dusk with colorful sky and clouds, in Don Khon, Si Phan Don, Southern Laos. High-dynamic | 2021-12-13 | scene -
+c111 | real | Parte del río caroni 02.jpg | Parque Nacionar La Llovizna en el Estado Bolívar | 2013-08-18 | scene 1
+c112 | real | Laguna-de-Canaima.jpg | Canaima Lake and Ucaima Waterfalls (Canaima National Park, Venezuela) | 2023-01-28 | scene 2
+c113 | real | NB-20-6.jpg | Geological map of the Guayana Region, Venezuela | 1987 | scene 2
+c114 | real | Vernal Falls Rainbow.jpg | Vernal Fall is a large waterfall on the Merced River just downstream of Nevada Fall in Yosemite National Park, USA. It i | 13 August  | scene -
+c115 | real | Fishmonger smiling, Maracaibo street market, Venezuela.jpg | Fishmonger smiling, Maracaibo street market, Venezuela | 2013-03-16 | scene 3
+c116 | real | PHX Women's March (32347058261).jpg | PHX Women's March | 2017-01-21 | scene 3
+c117 | real | IY188 pg079 THE FALLS OF THE TUGELA, DRAKENSBERG.jpg |  | 1887date Q | scene 10
+c118 | real | Penny Magazine 1833 225 Ascent of the Peter Botte Mountain.jpg | 1833 woodcut illustration of the first ascent of the Peter Botte Mountain (Pieter Both, Mauritius). | 15 June 18 | scene 11
+c119 | real | Rosa Angel Falls 2022-07-05 4716.jpg | Rosa 'Angel Falls' (Verschuren, 2004). Rosarium Sangerhausen. | 2022-07-05 | scene -
+c120 | real | Rosa Angel Falls 2022-07-05 4718.jpg | Rosa 'Angel Falls' (Verschuren, 2004). Rosarium Sangerhausen. | 2022-07-05 | scene -
+c121 | real | Angel Falls Overlook (1977194852).jpg | Angel Falls Overlook | 2007-11-10 | scene -
+c122 | real | Angel Falls from our camp - Flickr - davidkjelkerud.jpg | After two days by boat we get to Angel Falls. Venezuela. | Taken on 1 | scene -
+c123 | real | North Fork Willow Creek Bass Lake.jpg | Angel Falls is a popular hiking destination, located on Willow Creek approximately one mile above Bass Lake. | 2018-12-19 | scene -
+c124 | real | Angel Falls at Rolling Hills.jpg | Angel Falls burial site at Rolling Hills Memorial Park | 2017-05-19 | scene -
+c125 | real | Hahndorf (AU), "Angel of Hahndorf" -- 2019 -- 0687.jpg | Sculpture “Angel of Hahndorf” (Craig Medson, 2012), Hahndorf, South Australia, Australia | Taken on 9 | scene -
+c126 | real | 4373San Angel, Rosales, Pangasinan 12.jpg | Highway from Pangasinan to Nueva Ecija Verde trail Nueva Ecija-Pangasinan Road Pangasinan-Nueva Ecija Interprovincial Ro | 2019-11-15 | scene -
+c127 | real | DT Angel Arias.jpg | Final Campeón de campeones | 2022-07-16 | scene -
+c128 | real | Miguel Angel Asturias, Nobel Prize of Literature 1967, at the UNESCO's studios.j | Miguel Angel Asturias, Nobel Prize of Litterature 1967, at the UNESCO's studios | 1968 | scene -
+c129 | real | Tiburon - Angel Island Ferry.JPG |  | scene -
+c130 | real | Li Phi falls with colorful sky from elevated zip line platform at sunset in Don  | Li Phi falls (Khone Phapeng) at sunset with colorful sky, taken from a zip line platform elevated in a tree, in Don Khon | 2020-12-25 | scene -
+c131 | real | Li Phi falls at sunset with orange sky and a fishing boat in Don Khon Si Phan Do | Li Phi falls (Khone Phapeng) at sunset with orange sky and a fishing boat, in Don Khon, Si Phan Don, Southern Laos. | 2020-12-25 | scene -
+c132 | real | Jonathan's Run Falls.jpg | Jonathan's Run Falls: A bit of a hike off of the main Rail trail near Ohiopyle State Park, but well worth it. | 2002-07-29 | scene -
+c133 | real | Canadian Niagara Wonder at Horseshoe Falls , Ontario in 2017.jpg | Canadian Niagara Wonder à Niagara Falls, Ontario | 2017-09-30 | scene -
+c134 | real | Thaba Chweu (ZA), Mac-mac Falls -- 2024 -- 9947.jpg | Mac-Mac Falls (Mac-Mac River), Mpumalanga, South Africa | Taken on 2 | scene -
+c135 | real | Horseshoe Falls (Niagara Falls).jpg | Horseshoe Falls (Niagara Falls) | 2021-06-12 | scene -
+c136 | real | Rainbow Above Horseshoe Falls (Niagara Falls).jpg | Rainbow Above Horseshoe Falls (Niagara Falls) | 2021-06-12 | scene -
+c137 | real | Parte del río caroni 03.jpg | Parque Nacionar La Llovizna en el Estado Bolívar | 2013-08-18 | scene 1
+c138 | real | ParqueNacionalCanaima.png | Parque Nacional Canaima, Estado Bolivar | 2023-07-19 | scene 2
+c139 | real | NB-20-3.jpg | Geological map of the Guayana Region, Venezuela | 1987 | scene 2
+c140 | real | Hombre cantando por dinero en las cercanías del Hotel Humbodlt.jpg | Man singing for money near the Hotel Humboldt, Caracas, Venezuela | 2012-11-18 | scene 3
+v02 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Misty mountain valley aerial video | Aerial view of a misty valley and mountain gorge near Lisbon Falls in South Africa. aerial, drone, valley, gorge, river, | scene 10
+v01 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snowy forest at sunrise Video | Sunrise lights a snow-covered forest as the camera glides through a quiet winter woodland. trees, forest, sunrise, snow, | scene 2
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Autumn fog over forested hills Video | Autumn morning fog drifts across forested hills in warm sunrise light. fog, mist, autumn, landscape, nature, morning, su | scene 15
+v05 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Classic car lineup at an aviation museum Video | Classic sports cars line up outside an aviation museum with an aircraft in the background. classic car, sports car, vint | scene 7
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Cooking on a wood-burning camping stove Video | A pot heats over a compact wood-burning camping stove in a grassy outdoor setting. camping, camp stove, wood-burning sto | scene 6
+v06 | VIDEO CLIP 5.94s, STOCK | VIDEO CLIP: Ice climber falling on snowy slope Video | An ice climber loses footing on a snowy mountain slope. mountaineering, ice climbing, ice climber, ice, Himalayas, cloud | scene 8
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Mountain waterfall video | A waterfall cascades down a rugged mountain rock face. waterfall, mountain, rock, rock-face, cliff, water, spray, cascad | scene 11
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Kayakers on a winding river aerial video | Aerial drone video of kayakers paddling along a winding river through a green meadow. drone, aerial, kayaking, canoe, ri | scene 13
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Mallard duck jumps from rock into water Video | A female mallard jumps from a rock into the water and swims away. duck, mallard, female, bird, waterfowl, wildlife, pond | scene 12
+v12 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Trail to Mount Teide in Tenerife Video | A trail crosses the arid volcanic landscape toward Mount Teide in Tenerife. volcano, mountain, path, teide, tenerife, sp | scene 14
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Gold panning in a stream Video | Gold panning in a stream as water washes over gravel and river sediment. gold panning, gold pan, stream, riverbed, grave | scene 5
+v11 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Autumn maple leaves over a stream Video | Yellow autumn maple leaves hang over a flowing stream. autumn, leaves, water, river, stream, fall, season, nature, yello | scene 9
+v13 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial autumn mountain forest video | Aerial view of an autumn mountain forest and valley with golden aspens. autumn, mountain, drone, aerial view, forest, as | scene 16
+a01 | AI STILL | tepui-dawn-mist | Auyantepuy tabletop mountain emerging from morning mist, sheer cliffs 1000m high, Gran Sabana Venezuela, cinematic dawn  | scene 1
+a02 | AI STILL | plane-crash-moment | Flamingo monoplane El Rio Caroni nose-down in marshy ground atop Auyantepuy, wheels sunk in mud, 1937, dramatic afternoo | scene 2
+a03 | AI STILL | eleven-day-trek | Four silhouetted figures descending steep tepui slope through dense jungle, exhausted, 11-day survival journey, golden h | scene 3
+a04 | AI STILL | indigenous-pemon-village | Traditional circular Pemon indigenous hut with thatched palm leaf roof, wooden poles, deep jungle clearing, soft morning | scene 3
+a05 | AI STILL | ruth-robertson-survey | 1949 expedition camp at base of Angel Falls, surveying equipment trained on distant waterfall 2km away, Ruth Robertson t | scene 4
+a06 | AI STILL | laime-viewpoint | Mirador Laime rocky overlook with Angel Falls plunging 807m in background, single small silhouette photographer, late af | scene 5
+a07 | AI STILL | height-controversy-diagram | Split view: Angel Falls single 807m drop vs Tugela Falls five-tier cascade 983m total, topographic comparison, clear day | scene 6
+a08 | AI STILL | aviation-museum-exterior | Flamingo monoplane restored in metal and fabric, parked outdoors in front of a concrete airport terminal, bright tropica | scene 7
+a09 | AI STILL | base-jump-moment | Silhouetted BASE jumper leaping from cliff edge beside Angel Falls, parachute not yet deployed, mist columns rising, gol | scene 8
+a10 | AI STILL | curiara-river-journey | Traditional Pemon curiara wooden canoe on Carrao River, dense jungle banks, tepui walls rising ahead, morning mist | scene 9
+a11 | AI STILL | paradise-falls-inspiration | Fictional Paradise Falls from Up movie inspired by Angel Falls, stylized but recognizable, sunset colors, cinematic | scene 10
+a12 | AI STILL | drakensberg-amphitheater | Drakensberg mountains in South Africa, massive basalt amphitheater with five-tier cascading waterfalls, dramatic overcas | scene 10
+a13 | AI STILL | ash-scattering-1960 | Small aircraft flying past Angel Falls, ashes drifting in spray and wind, symbolic return, emotional sunset lighting | scene 11
+a14 | AI STILL | unmeasured-mystery | Rio Gauja disappearing into sinkhole at Auyantepuy edge, bursting from cliff side 30m below rim, vaporizing into mist, m | scene 12
+a15 | AI STILL | parachute-canopy-unfurling | Colorful parachute canopy unfurling in mid-air against towering misty cliff face, dense white spray below, golden hour | scene 12
+a16 | AI STILL | granite-wall-climbing | Vertical granite wall of a tepui, steep overhanging ledge near the top, sheer drop into dark jungle, midday sun | scene 13
+a17 | AI STILL | chavez-renaming-moment | Venezuelan map with Salto Ángel crossed out, Kerepakupai Merú written in indigenous script, political symbolism, documen | scene 14
+a18 | AI STILL | lost-world-landscape | Arthur Conan Doyle Lost World inspiration: misty tepuis, prehistoric landscape, dinosaur silhouettes distant, atmospheri | scene 15
+a19 | AI STILL | modern-measurement-need | Drone with LiDAR scanning Angel Falls from multiple angles, modern technology vs 1949 survey, bright clear day | scene 16
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 42.3s)
+  0.40  Nueve de octubre de mil novecientos treinta y siete.
+  4.10  Un pequeño avión, El Río Caroní, toca tierra en la cima de una montaña plana, en plena selva de Venezuela.
+  11.58  Las ruedas se hunden en el fango.
+  14.39  El avión no volverá a despegar nunca.
+  17.38  Jimmie Angel, su esposa Marie y sus dos compañeros tienen que bajar a pie.
+  22.63  Caminan once días por la selva hasta encontrar ayuda.
+  26.55  Ese accidente dio nombre a la cascada más alta del mundo.
+  30.72  Pero la historia no empieza ahí.
+  33.44  Ni termina ahí.
+  35.39  Cuánto mide realmente ese salto de agua?
+  38.74  Y por qué todavía se discute?
+SCENE 02 (chapter card: COORDENADAS) (length 48.8s)
+  0.40  Estamos en el Parque Nacional Canaima, en el sureste de Venezuela.
+  5.13  Alrededor, selva cerrada.
+  8.01  Y de pronto, montañas de roca con la cima plana, como mesas gigantes.
+  13.35  Aquí las llaman tepuyes.
+  15.95  La más grande de la zona es el Auyán-tepui.
+  19.38  El agua de la lluvia se junta allá arriba, corre entre las grietas y sale por la pared, un poco por debajo del borde.
+  26.88  Entonces cae.
+  28.92  Ochocientos siete metros sin tocar nada.
+  32.17  La caída es tan larga que gran parte del agua llega abajo convertida en niebla.
+  37.42  Con los rápidos que siguen, la cifra oficial sube a novecientos setenta y nueve metros.
+  43.33  Quédate con esos dos números, porque ahí empieza la discusión.
+SCENE 03 (length 44.9s)
+  0.40  Mucho antes de que llegara cualquier forastero, los pemón llamaban a esta agua Kerepakupai Vená: "salto del lugar más profundo".
+  8.46  En dos mil nueve, el presidente Hugo Chávez anunció en televisión que el nombre oficial debía ser ese, o Kerepakupai Merú.
+  16.08  Dijo: "Esto es nuestro, mucho antes de que Angel llegara... esto es tierra indígena".
+  22.37  Su hija le pasó una nota corrigiéndole: el nombre que él iba a decir, Cheru Merú, correspondía a otra cascada cercana.
+  30.93  Chávez practicó la pronunciación varios minutos al aire.
+  34.99  Finalmente no decretó el cambio, solo defendió el uso del nombre pemón.
+  40.20  En los mapas oficiales sigue apareciendo Salto Ángel.
+SCENE 04 (length 44.4s)
+  0.40  Los registros escritos empiezan en mil novecientos diez.
+  4.50  El teniente Ernesto Sánchez la Cruz, de la marina venezolana, reportó haber visto "un salto que parecía salir del cielo".
+  12.41  Hizo un croquis, describió la ruta, entregó los papeles a la Casa Blohm en Ciudad Bolívar, que financiaba expediciones de oro y diamantes.
+  21.59  La información quedó archivada en la inspección de fronteras.
+  25.74  Diecisiete años después, los españoles Félix Cardona Puig y Juan María Mundó Freixas divisaron la caída en mil novecientos veintisiete.
+  34.61  Sus mapas y artículos llamaron la atención de un aviador estadounidense que buscaba vetas de mineral.
+  40.87  Ese aviador era Jimmie Angel.
+SCENE 05 (chapter card: EL VUELO) (length 44.5s)
+  0.40  Noviembre de mil novecientos treinta y tres.
+  3.85  Jimmie Angel vuela entre las paredes del cañón.
+  7.49  No busca una cascada.
+  9.87  Busca oro.
+  11.67  De repente, el agua aparece delante de él, cayendo desde las nubes.
+  17.18  Más tarde contó que casi perdió el control del avión.
+  21.03  Pero su cabeza seguía en el oro, y estaba convencido de que esa montaña lo escondía.
+  26.97  Cuatro años después regresó con su esposa Marie, con Gustavo Heny y con Miguel Delgado, y decidió aterrizar en la cima.
+  34.80  Ya sabes cómo salió.
+  37.08  Oro no encontró.
+  39.17  Lo que quedó fue su apellido, escrito en todos los mapas.
+SCENE 06 (length 47.2s)
+  0.40  El Flamingo monoplano El Río Caroní permaneció abandonado en la cima del Auyán-tepui treinta y tres años, desde el aterrizaje forzoso de mil novecientos treinta y siete hasta su retirada en mil novecientos setenta.
+  12.94  La humedad permanente y la niebla constante cubrieron progresivamente su estructura de musgo y óxido, mientras la vegetación reclamaba lentamente el fuselaje metálico.
+  23.13  En mil novecientos setenta, una operación de helicópteros militares venezolanos accedió a la zona de aterrizaje original, desmontó la aeronave pieza por pieza en la propia pista y descendió los componentes mediante cables.
+  36.37  La maniobra requirió varios vuelos y marcó el final de la presencia del avión en el tepuy, más de tres décadas después del accidente de octubre de mil novecientos treinta y siete.
+SCENE 07 (length 45.2s)
+  0.40  Tras el aterrizaje forzoso, Jimmie y Marie debieron abandonar Venezuela temporalmente para conseguir una nueva avioneta, perdiendo además un importante trabajo planificado con el Museo Americano de Historia Natural.
+  13.29  Murió en Panamá en mil novecientos cincuenta y seis, a los cincuenta y siete años, tras un golpe en la cabeza al aterrizar y una neumonía posterior.
+  22.77  Marie Angel y sus dos hijos, junto a Gustavo Heny y una amiga, esparcieron las cenizas de Jimmie sobre la cascada el dos de julio de mil novecientos sesenta.
+  32.86  Patricia Grant, la amiga, escribió: "Al rozar la caída, las cenizas flotaron hacia abajo, mezcladas con el rocío, y así nuestro querido Jimmie volvió a su cascada".
+SCENE 08 (chapter card: LA MEDIDA) (length 51.4s)
+  0.40  La altura oficial no la midió Jimmie Angel.
+  3.71  La midió una expedición de mil novecientos cuarenta y nueve, dirigida por la periodista estadounidense Ruth Robertson.
+  11.11  Fueron semanas de río y de selva, cargando los aparatos hasta tener la pared a la vista.
+  16.93  El resultado dio la vuelta al mundo: novecientos setenta y nueve metros.
+  22.16  Dónde está el problema?
+  24.39  En que las fotos de aquel viaje muestran los aparatos muy lejos de la cascada, a casi dos kilómetros.
+  31.05  Y la cifra coincide con la distancia entre el borde de la montaña y el río de abajo.
+  36.43  Es decir, parece incluir también un largo tramo de rápidos y pendientes.
+  41.76  La primera caída, la de ochocientos siete metros, casi nadie la discute.
+  47.36  Lo que se discute es todo lo demás.
+SCENE 09 (length 50s)
+  0.40  El explorador letón Aleksandrs Laime llegó solo a la base en mil novecientos cuarenta y seis.
+  6.58  Y abrió el sendero que hoy usan casi todos los turistas: desde el campamento Isla Ratón, junto al río Churún, hasta un claro frente a la caída.
+  15.99  En el camino hay un saliente rocoso que él usaba para fotografiar.
+  20.66  Hoy se llama Mirador Laime.
+  23.19  En mil novecientos cincuenta y cinco, día de la independencia de Letonia, anunció al diario El Nacional que el río sin nombre local debería llamarse Gauja.
+  32.79  El Instituto Cartográfico Nacional lo registró así ese mismo año.
+  37.70  Laime murió en mil novecientos noventa y cuatro.
+  41.41  Los pemón lo llamaban Alejandro.
+  44.17  Su sendero sigue siendo la única ruta terrestre regular al pie del salto.
+SCENE 10 (length 60.5s)
+  0.40  Lejos de ahí, en Sudáfrica, las cataratas Tugela caen por el anfiteatro del Drakensberg.
+  6.67  La cifra oficial siempre fue novecientos cuarenta y ocho metros.
+  11.03  Pero en dos mil dieciséis llegó un equipo checo, midió y dijo: son novecientos ochenta y tres.
+  17.60  Mandaron los datos para confirmar.
+  20.57  Si es cierto, Tugela gana en total.
+  23.98  Pero hay un detalle: Tugela no es un solo salto.
+  28.00  Son cinco tramos uno tras otro.
+  30.93  El mayor de ellos, cuatrocientos once metros.
+  35.00  Angel, en cambio, guarda el récord del salto vertical único.
+  39.95  Los que saben lo tienen claro: la altura real de Angel es solo ese primer vuelo libre.
+  45.73  Lo otro, corrientes y pendientes, no cuenta como caída.
+  50.48  Así que Tugela suma más, pero repartido.
+  54.17  Angel vuela más alto de una vez.
+  57.25  Y la duda sigue abierta.
+SCENE 11 (chapter card: LA ESCALADA) (length 43.8s)
+  0.40  La primera tentativa de subir la pared vertical fue en mil novecientos sesenta y ocho, en época de lluvias.
+  7.27  La roca resbaladiza lo impidió.
+  10.07  En mil novecientos sesenta y nueve, en seco, les faltó agua y un voladizo a ciento veinte metros de la cima los detuvo.
+  17.75  El trece de enero de mil novecientos setenta y uno, un equipo de cuatro hombres liderado por George Bogel, ingeniero eléctrico de Pittsburgh, logró la cumbre.
+  27.79  Les tomó nueve días y medio subir y día y medio rapelar.
+  32.04  Antes, Laime había subido por la parte trasera, donde la montaña no es vertical.
+  38.01  La cara del acantilado seguía invicta hasta ese enero de setenta y uno.
+SCENE 12 (length 42.2s)
+  0.40  Noviembre de mil novecientos ochenta y tres.
+  3.92  El venezolano Max Botto saltó primero desde el borde.
+  7.93  Pero el estadounidense Jerry Bird abrió su paracaídas más tarde y aterrizó antes.
+  13.49  Se le reconoce como el primer salto BASE completado en la cascada.
+  18.03  Mark III Productions de Miami filmó un documental corto esa misma expedición.
+  23.65  Se emitió en el programa "Ripley's Believe It or Not!" de la ABC en mil novecientos ochenta y cinco.
+  30.13  Hoy el salto BASE está prohibido en el parque nacional.
+  34.19  La niebla que sube desde el cañón, la roca resbaladiza y la lejanía de cualquier ayuda médica lo hacen letal.
+SCENE 13 (length 46.8s)
+  0.40  Llegar al pie del salto sigue siendo una expedición.
+  4.17  Se vuela a Canaima desde Maiquetía, Puerto Ordaz o Ciudad Bolívar.
+  9.18  De ahí, curiaras —canoas de madera que manejan guías pemón— remontan el río Carrao y el Churún.
+  16.37  Trece horas de ida y vuelta.
+  19.01  Solo de junio a diciembre los ríos tienen profundidad suficiente.
+  23.50  En estación seca, de diciembre a marzo, el caudal baja y la navegación se complica.
+  29.60  En días nublados la cima del tepuy se esconde y el salto no se ve.
+  34.26  No hay garantía de verlo entero.
+  36.99  El turismo es la principal economía de las comunidades pemón de Kamarakoto.
+  42.02  Pero la selva y los tepuyes siguen poniendo las reglas.
+SCENE 14 (chapter card: EL REGRESO) (length 56.3s)
+  0.40  Un dibujante de Pixar vio fotos del salto y soñó una casa atada a globos.
+  5.94  Nació así el Paraíso de Up, dos mil nueve.
+  9.71  Años antes, Robin Williams saltó desde la cima en Más allá de los sueños: su personaje muerto volaba sin miedo.
+  17.59  En Point Break, dos mil quince, dos actores treparon la roca vertical y se lanzaron al vacío; la cámara temblaba con ellos.
+  25.98  James Cameron llevó la Gran Sabana a Pandora: los tepuyes flotan en Avatar, dos mil nueve.
+  32.63  En Aracnofobia, mil novecientos noventa, la trama empieza entre la niebla del cañón.
+  38.68  Renny Ottolina filmó Churún Merú en mil novecientos setenta y dos: primera expedición venezolana al pie, primer programa a color del país.
+  48.10  Y Arthur Conan Doyle, sin pisar nunca la selva, vio tepuyes en grabados y escribió El mundo perdido.
+SCENE 15 (length 45.9s)
+  0.40  Entonces, ¿cuánto mide el Salto Ángel?
+  3.96  Depende de lo que cuentes.
+  6.44  Si cuentas solo el agua que cae por el aire, son unos ochocientos metros, y ninguna otra cascada conocida cae tanto de una sola vez.
+  15.73  Si sumas los rápidos y el último salto, llegas a la cifra oficial, novecientos setenta y nueve.
+  22.20  Algunos especialistas creen que esa suma es demasiado generosa.
+  26.84  Piden una medición nueva, con aparatos de hoy.
+  30.44  Mientras tanto, los libros repiten el número de mil novecientos cuarenta y nueve.
+  35.70  A la montaña le da igual.
+  38.20  El agua sale por la grieta, se abre en el aire y, antes de llegar al suelo, ya casi es una nube.
+SCENE 16 (length 46.4s)
+  0.40  En mil novecientos noventa y cuatro, Karen Angel, sobrina de Jimmie, viajó hasta aquí.
+  6.78  Quería saber qué parte de la leyenda de su tío era verdad.
+  10.90  Pasó años buscando cartas, fotos y testigos, y terminó escribiendo un libro.
+  16.82  Jimmie nunca encontró su oro.
+  19.60  Pero sus cenizas cayeron con esta agua, y su apellido sigue en los mapas.
+  24.74  Los pemón, mientras tanto, la siguen llamando como siempre: Kerepakupai Vená, el salto del lugar más profundo.
+  32.67  Dos nombres para la misma agua.
+  35.46  Y una altura que todavía espera a que alguien vuelva con un aparato mejor.
+  40.42  Suscríbete a Planeta Extraño y acompáñanos al próximo lugar imposible.
