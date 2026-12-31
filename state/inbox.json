@@ -1561,5 +1561,15 @@
   "url": "",
   "at": "2026-12-31T18:00:35.147Z",
   "from": "network-hq"
+ },
+ {
+  "id": "c00b93f7-0d37-468f-a3df-da23d439394b",
+  "type": "approve",
+  "slug": "bumi-aneh--trunyan-the-village-where-the-dead-lie-in-the-op",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2026-12-31T18:00:42.588Z",
+  "from": "network-hq"
  }
 ]
