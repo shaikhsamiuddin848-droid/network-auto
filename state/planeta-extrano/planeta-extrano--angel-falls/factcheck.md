@@ -14,4 +14,4 @@
 - Omitted: Walter Raleigh/El Dorado claims (S1 says "far-fetched"); Fernando de Berrío claims (disputed); specific book ISBNs; JAHP details; Pokemon/Mew reference; specific tourist operators; chain ladder details for Tugela; VIAF data (S6) not relevant to narrative
 - Changed: Rounded "3,212 ft" to "tres mil doscientos doce pies" spoken; used "novecientos setenta y nueve metros" not "979"; avoided "807 m (2,648 ft)" dual units; used "mil novecientos" for years per spoken Spanish convention
 
-Result: 1877 words (~13 min), 16 scenes, 5 chapters, 19 AI stills. Title: "El salto que nadie midió bien"
+Result: 1885 words (~13 min), 16 scenes, 5 chapters, 19 AI stills. Title: "El salto que nadie midió bien"
