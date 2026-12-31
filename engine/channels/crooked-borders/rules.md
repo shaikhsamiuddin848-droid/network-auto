@@ -10,7 +10,7 @@ Faceless English channel #44 of the network (wave W3), made with the shared pipe
 - If a topic is also on another channel of the SAME language, only one channel makes it (`node projects/network-hq/hq.mjs check-topics`).
 
 ## Format: BOTH SIDES (unique to this channel)
-- the map line is drawn live; this side vs that side
+- this side vs that side: what each country says or does on its side of the line (the map is only shown, never mention a map or a line being drawn)
 - Signature graphics (the pipeline's themed kit): **card** (THE LINE), **dateline** (DRAWN IN), **versus** (THIS SIDE / THAT SIDE).
 - Chapter cards: "LINE I, II …" (frame style).
 - Look: background #f3efe2, accent #d1495b / #00798c; fonts Fjalla One (titles), Source Sans 3 (text), IBM Plex Mono (numbers). Never another channel's cards, fonts or colours (`channels/STYLES.md`).

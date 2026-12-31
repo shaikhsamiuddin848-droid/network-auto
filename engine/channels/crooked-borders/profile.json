@@ -14,7 +14,7 @@
   "angle": "The strangest borders on Earth and why they are there",
   "type": "evergreen",
   "style": "footage",
-  "description": "Crooked Borders: The strangest borders on Earth and why they are there. Faceless, voiceover only (no AI avatar or presenter). Format \"BOTH SIDES\": the map line is drawn live; this side vs that side.",
+  "description": "Crooked Borders: The strangest borders on Earth and why they are there. Faceless, voiceover only (no AI avatar or presenter). Format \"BOTH SIDES\": this side vs that side.",
   "minMinutes": 12,
   "targetMinutes": [
     12,
@@ -69,7 +69,7 @@
   "loudnessLUFS": -14,
   "format": {
     "name": "BOTH SIDES",
-    "spine": "the map line is drawn live; this side vs that side",
+    "spine": "this side vs that side: what each country says or does on its side of the line (the map is only shown, never mention a map or a line being drawn)",
     "chapterWord": "LINE",
     "chapterStyle": "frame",
     "signature": [
@@ -102,7 +102,7 @@
       7
     ],
     "realMin": 33,
-    "feel": "the map line is drawn live; this side vs that side"
+    "feel": "this side vs that side: what each country says or does on its side of the line (the map is only shown, never mention a map or a line being drawn)"
   },
   "thumbnail": "one big focal picture, 2–4 words in Fjalla One (#17303a with one word in #d1495b), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
   "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
