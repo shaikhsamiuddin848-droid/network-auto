@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:10:12.080Z",
+ "updated": "2026-12-31T13:11:51.904Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3827,7 +3827,7 @@
    "error": null,
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
    "updated": "2026-12-31T12:16:16.692Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
    "final": null
   },
   {
@@ -4018,13 +4018,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T12:49:44.337Z",
+   "since": "2026-12-31T13:11:38.285Z",
    "stage": "plan",
    "stageStatus": "waiting",
    "who": "claude",
    "error": null,
    "title": "Trunyan: Kuburan Tanpa Tanah di Tepi Danau Batur",
-   "updated": "2026-12-31T12:49:44.337Z",
+   "updated": "2026-12-31T13:11:38.285Z",
    "preview": null,
    "final": null
   },
