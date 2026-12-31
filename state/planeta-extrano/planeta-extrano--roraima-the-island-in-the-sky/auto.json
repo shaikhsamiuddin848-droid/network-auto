@@ -25,15 +25,16 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "done",
-   "at": "2026-12-30T05:49:58.567Z",
+   "status": "waiting",
+   "at": "2026-12-31T00:50:13.447Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 2090 words",
-   "request": null,
+   "request": "Rewrite as a person talking, not an encyclopedia. Short sentences, one idea each, max one number per scene. Open on the wall and the climb, not on borders and altitudes. Tell the 1884 first climb as a story. Each expedition day says what the walker sees and feels. No 'suscríbete', no list of Latin names, keep the rolling toad. Correct Spanish grammar.",
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-30T05:50:46.002Z"
+   "status": "rejected",
+   "at": "2026-12-31T00:50:13.422Z",
+   "note": "Rewrite as a person talking, not an encyclopedia. Short sentences, one idea each, max one number per scene. Open on the wall and the climb, not on borders and altitudes. Tell the 1884 first climb as a story. Each expedition day says what the walker sees and feels. No 'suscríbete', no list of Latin names, keep the rolling toad. Correct Spanish grammar."
   },
   "voice": {
    "status": "todo"
@@ -78,7 +79,12 @@
    "at": "2026-12-30T05:49:58.567Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 2090 words"
+  },
+  {
+   "at": "2026-12-31T00:50:13.422Z",
+   "stage": "approve_script",
+   "note": "Rewrite as a person talking, not an encyclopedia. Short sentences, one idea each, max one number per scene. Open on the wall and the climb, not on borders and altitudes. Tell the 1884 first climb as a story. Each expedition day says what the walker sees and feels. No 'suscríbete', no list of Latin names, keep the rolling toad. Correct Spanish grammar."
   }
  ],
- "updated": "2026-12-30T05:50:46.002Z"
+ "updated": "2026-12-31T00:50:13.447Z"
 }
