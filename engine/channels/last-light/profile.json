@@ -21,24 +21,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Faceless cinematic survival documentaries built from full-screen photoreal AI reconstructions (people, ships, camps, weather) mixed with real archive photos, maps and stock footage. Cold teal-and-ember grade, slow Ken Burns moves, a cut every 4–6 s, only a small serif date/place tag as text. Separate from Mega Machines (warm golden, no people), Decoded Planet (dark news cards), Impact Desk (paper file) and Sketchy Money (cartoon).",
-  "minMinutes": 16,
+  "minMinutes": 9,
   "targetMinutes": [
-    16,
-    20
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      2282,
-      3162
+      1314,
+      1562
     ],
-    "wordsTarget": 2722,
+    "wordsTarget": 1438,
     "scenes": [
-      14,
-      22
+      9,
+      14
     ],
     "renders": [
-      30,
-      55
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

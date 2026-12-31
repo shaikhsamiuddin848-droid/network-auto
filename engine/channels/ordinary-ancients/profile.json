@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Ordinary Ancients: What daily life was really like. Faceless, voiceover only (no AI avatar or presenter). Format \"SECOND-PERSON DAY\": 'You wake up in Rome, 79 AD' hour by hour.",
-  "minMinutes": 12,
+  "minMinutes": 9,
   "targetMinutes": [
-    12,
-    16
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1656,
-      2448
+      1377,
+      1637
     ],
-    "wordsTarget": 2052,
+    "wordsTarget": 1507,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      20,
-      45
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "cartoon",
   "description": "Studio Ink: Anime industry business + studio stories (not recaps). Faceless, voiceover only (no AI avatar or presenter). Format \"ANIMATION CEL\": hand-drawn cels stack layer by layer; cost-per-episode meter.",
-  "minMinutes": 12,
+  "minMinutes": 9,
   "targetMinutes": [
-    12,
-    16
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1711,
-      2530
+      1377,
+      1637
     ],
-    "wordsTarget": 2121,
+    "wordsTarget": 1507,
     "scenes": [
-      10,
-      16
+      9,
+      14
     ],
     "renders": [
-      35,
-      65
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

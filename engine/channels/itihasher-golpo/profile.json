@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Itihasher Golpo: Bengal + world history in Bengali. Faceless, voiceover only (no AI avatar or presenter). Format \"PATACHITRA\": scroll-painting art unrolls with the story.",
-  "minMinutes": 16,
+  "minMinutes": 9,
   "targetMinutes": [
-    16,
-    22
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      2208,
-      3366
+      1116,
+      1327
     ],
-    "wordsTarget": 2787,
+    "wordsTarget": 1222,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      20,
-      45
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

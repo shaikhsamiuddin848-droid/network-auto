@@ -19,24 +19,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Faceless cinematic documentaries built from full-screen realistic AI renders plus real stock/archive footage, a new shot every 3–4 seconds, almost no on-screen text. Separate from Decoded Planet (no data cards, no headline cards, no maps-with-labels) and from the cartoon channel Sketchy Money.",
-  "minMinutes": 13,
+  "minMinutes": 9,
   "targetMinutes": [
-    13,
-    16
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1961,
-      2676
+      1377,
+      1637
     ],
-    "wordsTarget": 2319,
+    "wordsTarget": 1507,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      40,
-      70
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

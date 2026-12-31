@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Signal Failure: Train / tunnel / crossing disasters. Faceless, voiceover only (no AI avatar or presenter). Format \"INQUIRY REPORT\": what happened / why / who was responsible / what changed headings.",
-  "minMinutes": 12,
+  "minMinutes": 9,
   "targetMinutes": [
-    12,
-    16
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1601,
-      2366
+      1377,
+      1637
     ],
-    "wordsTarget": 1984,
+    "wordsTarget": 1507,
     "scenes": [
-      14,
-      22
+      9,
+      14
     ],
     "renders": [
-      30,
-      55
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

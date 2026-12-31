@@ -1,5 +1,7 @@
 # Decoded Planet: channel rules
 
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
 - **Audience:** United States first. American English and spelling, miles first (km in brackets), dollars. Always answer "why should an American care?" (gas prices, U.S. military, markets) next to the global angle.
 - **Format:** faceless documentary. Real footage, NASA/satellite maps, archive photos with slow moves, data cards, and a few AI clips. No cartoon characters and no presenter on camera.
 - **Length:** at least 12 minutes (~2,100 spoken words; the AI voice reads ~150 wpm at -4%).

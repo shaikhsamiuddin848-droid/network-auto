@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Ueberleben: Alps / North Sea / WWII escapes. Faceless, voiceover only (no AI avatar or presenter). Format \"ENTSCHEIDUNG\": pauses at 3 decisions - 'what would you do?' - then the real choice.",
-  "minMinutes": 15,
+  "minMinutes": 9,
   "targetMinutes": [
-    15,
-    20
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      2001,
-      2958
+      1260,
+      1498
     ],
-    "wordsTarget": 2480,
+    "wordsTarget": 1379,
     "scenes": [
-      14,
-      22
+      9,
+      14
     ],
     "renders": [
-      30,
-      55
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Stolen Canvas: Art thefts / forgeries / lost masterpieces. Faceless, voiceover only (no AI avatar or presenter). Format \"THE LOT\": auction-catalogue pages; STOLEN / RECOVERED / FAKE stamp.",
-  "minMinutes": 12,
+  "minMinutes": 9,
   "targetMinutes": [
-    12,
-    16
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1656,
-      2448
+      1377,
+      1637
     ],
-    "wordsTarget": 2052,
+    "wordsTarget": 1507,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      20,
-      45
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

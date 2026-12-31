@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Lugares Abandonados: Abandoned places (LatAm + Spain). Faceless, voiceover only (no AI avatar or presenter). Format \"LA LLAVE\": a key opens the site room by room.",
-  "minMinutes": 12,
+  "minMinutes": 9,
   "targetMinutes": [
-    12,
-    16
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1656,
-      2448
+      1332,
+      1584
     ],
-    "wordsTarget": 2052,
+    "wordsTarget": 1458,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      20,
-      45
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

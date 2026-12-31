@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Selamat: Indonesian + Asian survival (volcano / sea / jungle). Faceless, voiceover only (no AI avatar or presenter). Format \"RESCUE MAP\": told from the rescuers' side; search grid fills square by square.",
-  "minMinutes": 15,
+  "minMinutes": 9,
   "targetMinutes": [
-    15,
-    20
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      2001,
-      2958
+      1089,
+      1295
     ],
-    "wordsTarget": 2480,
+    "wordsTarget": 1192,
     "scenes": [
-      14,
-      22
+      9,
+      14
     ],
     "renders": [
-      30,
-      55
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

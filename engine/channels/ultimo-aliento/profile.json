@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Ultimo Aliento: LatAm survivors first (Andes / Amazon / Atacama). Faceless, voiceover only (no AI avatar or presenter). Format \"DAY COUNTER\": DIA 1, DIA 2...; water/food/body meter on screen.",
-  "minMinutes": 18,
+  "minMinutes": 9,
   "targetMinutes": [
-    18,
-    25
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      2401,
-      3698
+      1332,
+      1584
     ],
-    "wordsTarget": 3050,
+    "wordsTarget": 1458,
     "scenes": [
-      14,
-      22
+      9,
+      14
     ],
     "renders": [
-      30,
-      55
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

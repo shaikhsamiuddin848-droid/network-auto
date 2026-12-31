@@ -15,24 +15,24 @@
   "type": "trend+evergreen",
   "style": "footage",
   "description": "Death Zone: Mountain / Everest / climbing / cave disasters. Faceless, voiceover only (no AI avatar or presenter). Format \"ALTITUDE\": 3D mountain spine; each camp = chapter; oxygen + temperature gauge.",
-  "minMinutes": 15,
+  "minMinutes": 9,
   "targetMinutes": [
-    15,
-    20
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      2001,
-      2958
+      1485,
+      1765
     ],
-    "wordsTarget": 2480,
+    "wordsTarget": 1625,
     "scenes": [
-      14,
-      22
+      9,
+      14
     ],
     "renders": [
-      30,
-      55
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

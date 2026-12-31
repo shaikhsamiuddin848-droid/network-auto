@@ -20,20 +20,20 @@
   "type": "TREND",
   "style": "footage",
   "description": "Completely separate channel from Sketchy Money, Decoded Planet, Impact Desk, Mega Machines and Last Light: own name, look, fonts, voice, music, folders. Never mention or link the other channels.",
-  "minMinutes": 12,
+  "minMinutes": 9,
   "targetMinutes": [
-    12,
-    15
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1844,
-      2555
+      1377,
+      1637
     ],
-    "wordsTarget": 2200,
+    "wordsTarget": 1507,
     "scenes": [
-      10,
-      16
+      9,
+      14
     ],
     "renders": [
       10,

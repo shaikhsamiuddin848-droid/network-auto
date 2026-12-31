@@ -19,24 +19,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Faceless cinematic French survival documentaries built on the Last Light pipeline (full-screen photoreal AI reconstructions + real archive photos, maps, stock), but with its own look: storm-grey grade, bone-white text, distress-flare red accents. One new story every week.",
-  "minMinutes": 16,
+  "minMinutes": 9,
   "targetMinutes": [
-    16,
-    20
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      2576,
-      3570
+      1530,
+      1819
     ],
-    "wordsTarget": 3073,
+    "wordsTarget": 1675,
     "scenes": [
-      14,
-      22
+      9,
+      14
     ],
     "renders": [
-      30,
-      55
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

@@ -23,24 +23,24 @@
   "type": "evergreen",
   "style": "cartoon",
   "description": "Money, power and company stories explained simply, in flat doodle-cartoon style (Crayon Capital / Paper Billions genre, our own art and narrator).",
-  "minMinutes": 12,
+  "minMinutes": 9,
   "targetMinutes": [
-    12,
-    16
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1601,
-      2366
+      1269,
+      1509
     ],
-    "wordsTarget": 1984,
+    "wordsTarget": 1389,
     "scenes": [
-      10,
-      16
+      9,
+      14
     ],
     "renders": [
-      35,
-      65
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

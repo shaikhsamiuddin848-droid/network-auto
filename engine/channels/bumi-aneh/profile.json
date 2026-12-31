@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Bumi Aneh: Strange places for Indonesia. Faceless, voiceover only (no AI avatar or presenter). Format \"FEAR LADDER\": places climb a 1-10 scariness ladder; scariest last.",
-  "minMinutes": 12,
+  "minMinutes": 9,
   "targetMinutes": [
-    12,
-    16
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1656,
-      2448
+      1089,
+      1295
     ],
-    "wordsTarget": 2052,
+    "wordsTarget": 1192,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      20,
-      45
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

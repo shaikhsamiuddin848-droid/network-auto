@@ -17,24 +17,24 @@
   "type": "evergreen",
   "style": "ai-drama",
   "description": "Faceless English drama series made only with free AI stills (Kaggle) + a few free AI clips, narrator + character voices, burned-in English subtitles, modern moody city-night look. Format from channels/DRAMA-FORMAT.md. Own stories, not translations of Rishtay.",
-  "minMinutes": 10,
+  "minMinutes": 9,
   "targetMinutes": [
-    10,
-    15
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1178,
-      1958
+      1377,
+      1637
     ],
-    "wordsTarget": 1568,
+    "wordsTarget": 1507,
     "scenes": [
-      10,
-      16
+      9,
+      14
     ],
     "renders": [
-      40,
-      70
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

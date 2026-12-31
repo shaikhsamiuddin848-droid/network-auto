@@ -1,5 +1,7 @@
 # Dernier Souffle: channel rules
 
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
 French sister channel of Last Light. Same production engine, its own look, language and story list. Full strategy in `plan.md`.
 
 ## Look

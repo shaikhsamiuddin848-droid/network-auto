@@ -1,5 +1,7 @@
 # Closed Doors (English AI drama): channel rules
 
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
 Format, AI-without-lip-sync method, episode structure and safety rules: `../DRAMA-FORMAT.md` (read first).
 
 ## Language

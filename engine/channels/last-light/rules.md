@@ -1,5 +1,7 @@
 # Last Light: channel rules
 
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
 Reference: **Atlas One** (@AtlasOne-h2b), studied 2026-11-18 (Tromelin 3.1M views, Selkirk 725k, Leon Crane). We copy the *format*, never its scripts, titles, thumbnails or story choices (see `topics.md` → "already done by Atlas One").
 
 ## Look (what makes it a Last Light video)

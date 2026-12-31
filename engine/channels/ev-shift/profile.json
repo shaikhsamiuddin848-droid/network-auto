@@ -15,19 +15,19 @@
   "type": "TREND",
   "style": "footage",
   "description": "EV Shift: EV + battery news / China car industry. Faceless, voiceover only (no AI avatar or presenter). Format \"CHARGE BAR\": battery icon fills per story; weekly range/price table.",
-  "minMinutes": 8,
+  "minMinutes": 9,
   "targetMinutes": [
-    8,
-    12
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1178,
-      1958
+      1377,
+      1637
     ],
-    "wordsTarget": 1568,
+    "wordsTarget": 1507,
     "scenes": [
-      8,
+      9,
       14
     ],
     "renders": [

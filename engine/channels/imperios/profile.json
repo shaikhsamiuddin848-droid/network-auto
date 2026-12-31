@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Imperios: Aztec / Inca / Maya / Spanish empire. Faceless, voiceover only (no AI avatar or presenter). Format \"CODEX MURAL\": story painted across one long scrolling mural.",
-  "minMinutes": 18,
+  "minMinutes": 9,
   "targetMinutes": [
-    18,
-    25
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      2484,
-      3825
+      1332,
+      1584
     ],
-    "wordsTarget": 3155,
+    "wordsTarget": 1458,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      20,
-      45
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

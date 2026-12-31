@@ -15,24 +15,24 @@
   "type": "trend+evergreen",
   "style": "footage",
   "description": "Black Box: Air-crash investigations. Faceless, voiceover only (no AI avatar or presenter). Format \"COCKPIT REPLAY\": instrument panel + flight path in real time; report findings checklist.",
-  "minMinutes": 15,
+  "minMinutes": 9,
   "targetMinutes": [
-    15,
-    20
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      2001,
-      2958
+      1377,
+      1637
     ],
-    "wordsTarget": 2480,
+    "wordsTarget": 1507,
     "scenes": [
-      14,
-      22
+      9,
+      14
     ],
     "renders": [
-      30,
-      55
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

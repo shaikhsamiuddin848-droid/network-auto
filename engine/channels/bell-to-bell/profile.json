@@ -19,24 +19,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Completely separate channel from Sketchy Money, Decoded Planet, Impact Desk, Mega Machines, Last Light and Real Vice: own name, look, fonts, voice, music, folders. Never mention or link the other channels.",
-  "minMinutes": 15,
+  "minMinutes": 9,
   "targetMinutes": [
-    15,
-    20
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1973,
-      2917
+      1323,
+      1573
     ],
-    "wordsTarget": 2445,
+    "wordsTarget": 1448,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      20,
-      45
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

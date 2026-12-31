@@ -15,24 +15,24 @@
   "type": "trend+evergreen",
   "style": "footage",
   "description": "Period Accurate: Historical TV series vs the real history. Faceless, voiceover only (no AI avatar or presenter). Format \"ON SCREEN / ON RECORD\": old-map look; two-column truth cards.",
-  "minMinutes": 14,
+  "minMinutes": 9,
   "targetMinutes": [
-    14,
-    20
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1932,
-      3060
+      1377,
+      1637
     ],
-    "wordsTarget": 2496,
+    "wordsTarget": 1507,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      20,
-      45
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

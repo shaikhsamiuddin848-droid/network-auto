@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Crescent Cities: History of the Islamic world city by city (scholar-checked). Faceless, voiceover only (no AI avatar or presenter). Format \"TRAVELOGUE\": city-by-city journey; geometric frames; sources card.",
-  "minMinutes": 18,
+  "minMinutes": 9,
   "targetMinutes": [
-    18,
-    25
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      2484,
-      3825
+      1377,
+      1637
     ],
-    "wordsTarget": 3155,
+    "wordsTarget": 1507,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      20,
-      45
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

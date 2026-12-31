@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Mesin Raksasa: Giant machines for Indonesia (mining / ports). Faceless, voiceover only (no AI avatar or presenter). Format \"12-HOUR SHIFT\": one work shift of the machine; clock + output counter.",
-  "minMinutes": 10,
+  "minMinutes": 9,
   "targetMinutes": [
-    10,
-    14
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1380,
-      2142
+      1089,
+      1295
     ],
-    "wordsTarget": 1761,
+    "wordsTarget": 1192,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      40,
-      70
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

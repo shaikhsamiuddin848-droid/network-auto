@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Maquinas Colosales: Giant machines (mining / ports / Panama Canal). Faceless, voiceover only (no AI avatar or presenter). Format \"RECORD BREAKER\": vs the previous record holder; podium at the end.",
-  "minMinutes": 10,
+  "minMinutes": 9,
   "targetMinutes": [
-    10,
-    14
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1380,
-      2142
+      1332,
+      1584
     ],
-    "wordsTarget": 1761,
+    "wordsTarget": 1458,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      40,
-      70
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

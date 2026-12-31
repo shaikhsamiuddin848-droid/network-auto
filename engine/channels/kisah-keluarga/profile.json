@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Kisah Keluarga: Indonesian family drama (sinetron audience). Faceless, voiceover only (no AI avatar or presenter). Format \"THE HOUSE NARRATES\": the family home tells each episode.",
-  "minMinutes": 10,
+  "minMinutes": 9,
   "targetMinutes": [
-    10,
-    14
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1288,
-      1999
+      1089,
+      1295
     ],
-    "wordsTarget": 1644,
+    "wordsTarget": 1192,
     "scenes": [
-      10,
-      16
+      9,
+      14
     ],
     "renders": [
-      40,
-      70
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

@@ -15,19 +15,19 @@
   "type": "TREND",
   "style": "footage",
   "description": "Chokepoint: Trade + supply-chain news explained. Faceless, voiceover only (no AI avatar or presenter). Format \"BEHIND THE HEADLINE\": headline + 3 questions (what / why / who pays).",
-  "minMinutes": 10,
+  "minMinutes": 9,
   "targetMinutes": [
-    10,
-    14
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1472,
-      2285
+      1377,
+      1637
     ],
-    "wordsTarget": 1879,
+    "wordsTarget": 1507,
     "scenes": [
-      8,
+      9,
       14
     ],
     "renders": [

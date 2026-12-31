@@ -1,5 +1,7 @@
 # Impact Desk: channel rules
 
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
 Separate channel. Do not reuse names, intros, voice, music or graphics from Decoded Planet, Sketchy Money or Mega Machines.
 
 ## Two lanes

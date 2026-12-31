@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Unfinished: Failed / abandoned megaprojects. Faceless, voiceover only (no AI avatar or presenter). Format \"BUDGET OVERRUN\": cost meter climbs from promised budget to final loss.",
-  "minMinutes": 14,
+  "minMinutes": 9,
   "targetMinutes": [
-    14,
-    18
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1932,
-      2754
+      1377,
+      1637
     ],
-    "wordsTarget": 2343,
+    "wordsTarget": 1507,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      20,
-      45
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

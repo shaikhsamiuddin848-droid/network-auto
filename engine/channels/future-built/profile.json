@@ -15,24 +15,24 @@
   "type": "trend+evergreen",
   "style": "footage",
   "description": "Future Built: Fusion / quantum / robots / batteries. Faceless, voiceover only (no AI avatar or presenter). Format \"READINESS SCALE\": 1-9 ladder; 'when can you buy it' verdict.",
-  "minMinutes": 12,
+  "minMinutes": 9,
   "targetMinutes": [
-    12,
-    16
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1656,
-      2448
+      1377,
+      1637
     ],
-    "wordsTarget": 2052,
+    "wordsTarget": 1507,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      40,
-      70
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

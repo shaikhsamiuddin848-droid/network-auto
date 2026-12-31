@@ -15,24 +15,24 @@
   "type": "trend+evergreen",
   "style": "footage",
   "description": "Haqiqat Al Musalsal: Arabic + Turkish historical series vs real history. Faceless, voiceover only (no AI avatar or presenter). Format \"MAJLIS\": storyteller's majlis set; verdict scroll unrolls after each claim.",
-  "minMinutes": 14,
+  "minMinutes": 9,
   "targetMinutes": [
-    14,
-    20
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1932,
-      3060
+      873,
+      1038
     ],
-    "wordsTarget": 2496,
+    "wordsTarget": 956,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      20,
-      45
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Bachar Golpo: Bangladesh + Bengal cyclone / river / flood survival. Faceless, voiceover only (no AI avatar or presenter). Format \"WATER LEVEL\": a rising water gauge is the spine; each metre = a chapter.",
-  "minMinutes": 15,
+  "minMinutes": 9,
   "targetMinutes": [
-    15,
-    20
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      2001,
-      2958
+      1116,
+      1327
     ],
-    "wordsTarget": 2480,
+    "wordsTarget": 1222,
     "scenes": [
-      14,
-      22
+      9,
+      14
     ],
     "renders": [
-      30,
-      55
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

@@ -1,5 +1,7 @@
 # Real Vice: channel rules
 
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
 - **What it is:** a channel only about GTA 6, covering everything: characters and story, gameplay and systems, the map, vehicles, weapons, money, missions, secrets, news, comparisons with older GTAs, and the real Florida behind Leonida.
 - **Separate channel:** own name, look, voice, music and folders. Never mention, link or reuse anything from the user's other channels.
 - **No console (for now):** the user has no PS5/Xbox. Visuals = Rockstar official media used with commentary, plus our own graphics (maps, diagrams, stat cards, timelines) and stock/archive footage. If the user gets a console, own captured gameplay becomes the main visual and guides/walkthroughs open up.

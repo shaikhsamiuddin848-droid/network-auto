@@ -22,24 +22,24 @@
   "type": "trend+evergreen",
   "style": "footage",
   "description": "Faceless documentary explainers built from real archive/stock footage, NASA imagery, maps and AI clips. No cartoon characters, no presenter. Completely separate from the cartoon channel Sketchy Money (different name, look, voice settings and folders).",
-  "minMinutes": 12,
+  "minMinutes": 9,
   "targetMinutes": [
-    12,
-    18
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1689,
-      2809
+      1377,
+      1637
     ],
-    "wordsTarget": 2249,
+    "wordsTarget": 1507,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      20,
-      45
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

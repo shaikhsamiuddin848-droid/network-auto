@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Rail Giants: Trains / railways / high-speed lines. Faceless, voiceover only (no AI avatar or presenter). Format \"CAB RIDE\": whole video rides the line first to last station.",
-  "minMinutes": 14,
+  "minMinutes": 9,
   "targetMinutes": [
-    14,
-    18
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1932,
-      2754
+      1377,
+      1637
     ],
-    "wordsTarget": 2343,
+    "wordsTarget": 1507,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      40,
-      70
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Giganten: German engineering + giant machines. Faceless, voiceover only (no AI avatar or presenter). Format \"5 TESTS\": load / heat / speed...; pass/fail stamps; Bauhaus look.",
-  "minMinutes": 10,
+  "minMinutes": 9,
   "targetMinutes": [
-    10,
-    14
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1380,
-      2142
+      1260,
+      1498
     ],
-    "wordsTarget": 1761,
+    "wordsTarget": 1379,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      40,
-      70
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

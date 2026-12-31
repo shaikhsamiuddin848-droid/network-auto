@@ -15,24 +15,24 @@
   "type": "TREND",
   "style": "footage",
   "description": "Declassified: Newly released government files. Faceless, voiceover only (no AI avatar or presenter). Format \"REDACTED\": real document pages; black bars lift one by one.",
-  "minMinutes": 10,
+  "minMinutes": 9,
   "targetMinutes": [
-    10,
-    14
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1380,
-      2142
+      1377,
+      1637
     ],
-    "wordsTarget": 1761,
+    "wordsTarget": 1507,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      20,
-      45
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

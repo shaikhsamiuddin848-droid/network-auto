@@ -1,5 +1,7 @@
 # Bell to Bell: channel rules
 
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
 - **What it is:** faceless modern-boxing documentaries, modelled on the format of Fight Story (@FightStoryByAlex), with our own name, look, voice and music. Working name "Bell to Bell" (set 2026-11-23); the user can rename before the first upload.
 - **Separate channel:** never mention, link or reuse anything from the user's other channels.
 - **Audience:** United States first, then UK. American English; weights in pounds, heights in feet/inches.

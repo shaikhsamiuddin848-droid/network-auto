@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Alaat Amlaqa: Gulf megaprojects + giant machines. Faceless, voiceover only (no AI avatar or presenter). Format \"NUMBERS-FIRST\": every scene opens on a giant Arabic numeral.",
-  "minMinutes": 10,
+  "minMinutes": 9,
   "targetMinutes": [
-    10,
-    14
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1380,
-      2142
+      882,
+      1049
     ],
-    "wordsTarget": 1761,
+    "wordsTarget": 966,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      40,
-      70
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

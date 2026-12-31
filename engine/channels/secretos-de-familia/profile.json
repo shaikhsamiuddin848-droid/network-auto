@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Secretos de Familia: Telenovela-style family drama. Faceless, voiceover only (no AI avatar or presenter). Format \"TELENOVELA\": bright colours; dramatic zooms; freeze-frame cliffhanger.",
-  "minMinutes": 10,
+  "minMinutes": 9,
   "targetMinutes": [
-    10,
-    14
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1288,
-      1999
+      1332,
+      1584
     ],
-    "wordsTarget": 1644,
+    "wordsTarget": 1458,
     "scenes": [
-      10,
-      16
+      9,
+      14
     ],
     "renders": [
-      40,
-      70
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "cartoon",
   "description": "Por Que Cuesta: Why X is so expensive (Spanish). Faceless, voiceover only (no AI avatar or presenter). Format \"SUBASTA\": auction - price climbs bid by bid, each bid a reason.",
-  "minMinutes": 8,
+  "minMinutes": 9,
   "targetMinutes": [
-    8,
-    12
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1141,
-      1897
+      1332,
+      1584
     ],
-    "wordsTarget": 1519,
+    "wordsTarget": 1458,
     "scenes": [
-      10,
-      16
+      9,
+      14
     ],
     "renders": [
-      35,
-      65
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

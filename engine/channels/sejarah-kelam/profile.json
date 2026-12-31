@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Sejarah Kelam: Dark / hidden history for Indonesia. Faceless, voiceover only (no AI avatar or presenter). Format \"WAYANG\": shadow-puppet silhouettes act out the history.",
-  "minMinutes": 16,
+  "minMinutes": 9,
   "targetMinutes": [
-    16,
-    22
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      2208,
-      3366
+      1089,
+      1295
     ],
-    "wordsTarget": 2787,
+    "wordsTarget": 1192,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      20,
-      45
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "cartoon",
   "description": "Price Explained: Why X is so expensive. Faceless, voiceover only (no AI avatar or presenter). Format \"PRICE TAG\": giant tag cut down to $0, each cut a reason.",
-  "minMinutes": 8,
+  "minMinutes": 9,
   "targetMinutes": [
-    8,
-    12
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1141,
-      1897
+      1377,
+      1637
     ],
-    "wordsTarget": 1519,
+    "wordsTarget": 1507,
     "scenes": [
-      10,
-      16
+      9,
+      14
     ],
     "renders": [
-      35,
-      65
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

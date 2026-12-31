@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Asrar Ghamida: Mysteries in Arabic. Faceless, voiceover only (no AI avatar or presenter). Format \"THEORY TOURNAMENT\": 8 theories in a knockout bracket.",
-  "minMinutes": 12,
+  "minMinutes": 9,
   "targetMinutes": [
-    12,
-    16
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1656,
-      2448
+      873,
+      1038
     ],
-    "wordsTarget": 2052,
+    "wordsTarget": 956,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      20,
-      45
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

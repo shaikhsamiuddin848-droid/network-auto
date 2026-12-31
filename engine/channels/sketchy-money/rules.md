@@ -1,4 +1,6 @@
 # Sketchy Money: channel rules
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
 
 - Length: at least 12 minutes (~2,000+ spoken words; AI voices read ~165 wpm).
 - Tone: simple, curious, a bit wry. Explain like the viewer is smart but new to the topic.

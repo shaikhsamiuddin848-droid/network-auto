@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Al Najat: Arab-world desert + sea survival. Faceless, voiceover only (no AI avatar or presenter). Format \"SURVIVOR'S VOICE\": first person (narrated, disclosed); silhouettes only.",
-  "minMinutes": 15,
+  "minMinutes": 9,
   "targetMinutes": [
-    15,
-    20
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      2001,
-      2958
+      873,
+      1038
     ],
-    "wordsTarget": 2480,
+    "wordsTarget": 956,
     "scenes": [
-      14,
-      22
+      9,
+      14
     ],
     "renders": [
-      30,
-      55
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

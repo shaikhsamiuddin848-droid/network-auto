@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "cartoon",
   "description": "Final Sale: Rise and fall of famous stores and brands. Faceless, voiceover only (no AI avatar or presenter). Format \"CLOSING DOWN\": a drawn shop window empties chapter by chapter; stores-left counter.",
-  "minMinutes": 10,
+  "minMinutes": 9,
   "targetMinutes": [
-    10,
-    14
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1426,
-      2213
+      1377,
+      1637
     ],
-    "wordsTarget": 1820,
+    "wordsTarget": 1507,
     "scenes": [
-      10,
-      16
+      9,
+      14
     ],
     "renders": [
-      35,
-      65
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Terre Etrange: Strange places for French speakers. Faceless, voiceover only (no AI avatar or presenter). Format \"CARNET\": watercolour sketchbook pages paint themselves.",
-  "minMinutes": 12,
+  "minMinutes": 9,
   "targetMinutes": [
-    12,
-    16
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1656,
-      2448
+      1440,
+      1712
     ],
-    "wordsTarget": 2052,
+    "wordsTarget": 1576,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      20,
-      45
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

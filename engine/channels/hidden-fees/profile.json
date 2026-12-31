@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "cartoon",
   "description": "Hidden Fees: The tricks behind prices: fees / subscriptions / store psychology. Faceless, voiceover only (no AI avatar or presenter). Format \"MARKET STALL\": cartoon shopkeeper haggles; each trick moves the price.",
-  "minMinutes": 8,
+  "minMinutes": 9,
   "targetMinutes": [
-    8,
-    12
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1141,
-      1897
+      1377,
+      1637
     ],
-    "wordsTarget": 1519,
+    "wordsTarget": 1507,
     "scenes": [
-      10,
-      16
+      9,
+      14
     ],
     "renders": [
-      35,
-      65
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

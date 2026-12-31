@@ -1,5 +1,7 @@
 # Mega Machines: channel rules
 
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
 Reference: **Next Engine** (@next-engine-z), studied on its 6.1M-view cruise-ship video (15:12). We copy the *format and look*, never its scripts, titles or footage.
 
 ## Look (what makes it a Mega Machines video)

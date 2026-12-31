@@ -19,24 +19,24 @@
   "type": "TREND",
   "style": "footage",
   "description": "Faceless reconstruction channel: 2D maps and flight/track paths, cut-away diagrams, official investigation photos, timelines and data cards. Calm, factual, respectful narrator. Completely separate from Decoded Planet, Sketchy Money and Mega Machines: own name, look, voice, music and folders.",
-  "minMinutes": 12,
+  "minMinutes": 9,
   "targetMinutes": [
-    12,
-    18
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1656,
-      2754
+      1440,
+      1712
     ],
-    "wordsTarget": 2205,
+    "wordsTarget": 1576,
     "scenes": [
-      14,
-      22
+      9,
+      14
     ],
     "renders": [
-      30,
-      55
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

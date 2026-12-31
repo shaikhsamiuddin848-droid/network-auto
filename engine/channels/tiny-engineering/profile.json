@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Tiny Engineering: The hidden engineering inside small everyday objects. Faceless, voiceover only (no AI avatar or presenter). Format \"CUTAWAY\": one object opened layer by layer; one part per chapter.",
-  "minMinutes": 10,
+  "minMinutes": 9,
   "targetMinutes": [
-    10,
-    14
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1380,
-      2142
+      1377,
+      1637
     ],
-    "wordsTarget": 1761,
+    "wordsTarget": 1507,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      40,
-      70
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Abyssal: Deep ocean only. Faceless, voiceover only (no AI avatar or presenter). Format \"DIVE\": one submersible descent; depth/pressure/light gauges.",
-  "minMinutes": 15,
+  "minMinutes": 9,
   "targetMinutes": [
-    15,
-    20
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      2070,
-      3060
+      1485,
+      1765
     ],
-    "wordsTarget": 2565,
+    "wordsTarget": 1625,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      20,
-      45
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

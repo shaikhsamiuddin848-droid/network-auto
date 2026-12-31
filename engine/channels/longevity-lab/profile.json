@@ -15,19 +15,19 @@
   "type": "TREND",
   "style": "footage",
   "description": "Longevity Lab: Ageing-science news (no medical advice). Faceless, voiceover only (no AI avatar or presenter). Format \"TRIAL TRACKER\": mouse-to-human pipeline; 'how sure are we' dial.",
-  "minMinutes": 8,
+  "minMinutes": 9,
   "targetMinutes": [
-    8,
-    12
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1178,
-      1958
+      1377,
+      1637
     ],
-    "wordsTarget": 1568,
+    "wordsTarget": 1507,
     "scenes": [
-      8,
+      9,
       14
     ],
     "renders": [

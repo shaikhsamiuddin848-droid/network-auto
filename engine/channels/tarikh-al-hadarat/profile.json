@@ -15,24 +15,24 @@
   "type": "evergreen",
   "style": "footage",
   "description": "Tarikh Al Hadarat: Civilisations + Islamic golden age. Faceless, voiceover only (no AI avatar or presenter). Format \"MANUSCRIPT\": illuminated pages animate; 'then -> today' inventions.",
-  "minMinutes": 18,
+  "minMinutes": 9,
   "targetMinutes": [
-    18,
-    25
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      2484,
-      3825
+      873,
+      1038
     ],
-    "wordsTarget": 3155,
+    "wordsTarget": 956,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      20,
-      45
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"

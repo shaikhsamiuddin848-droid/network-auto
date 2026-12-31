@@ -15,24 +15,24 @@
   "type": "TREND",
   "style": "footage",
   "description": "Built Big: Megaprojects under construction now. Faceless, voiceover only (no AI avatar or presenter). Format \"PROGRESS REPORT\": % complete bar; satellite before/after.",
-  "minMinutes": 8,
+  "minMinutes": 9,
   "targetMinutes": [
-    8,
-    12
+    9,
+    11
   ],
   "script": {
     "wordsRange": [
-      1104,
-      1836
+      1377,
+      1637
     ],
-    "wordsTarget": 1470,
+    "wordsTarget": 1507,
     "scenes": [
-      12,
-      20
+      9,
+      14
     ],
     "renders": [
-      40,
-      70
+      14,
+      40
     ],
     "rules": "rules.md",
     "topics": "topics.md"
