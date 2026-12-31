@@ -10,52 +10,22 @@
  {
   "id": "S2",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Telecommunications in the Gambia",
-  "url": "https://en.wikipedia.org/wiki/Telecommunications_in_the_Gambia",
-  "file": "wiki-en-2.txt"
+  "title": "Geography of the Gambia",
+  "url": "https://en.wikipedia.org/wiki/Geography_of_the_Gambia",
+  "file": "more-30.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Prostitution in the Gambia",
-  "url": "https://en.wikipedia.org/wiki/Prostitution_in_the_Gambia",
-  "file": "wiki-en-3.txt"
+  "title": "Gambia River",
+  "url": "https://en.wikipedia.org/wiki/Gambia_River",
+  "file": "more-31.txt"
  },
  {
   "id": "S4",
   "kind": "web",
-  "title": "The Gambia country profile",
-  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1032156.stm#media",
-  "file": "web-4.md"
- },
- {
-  "id": "S5",
-  "kind": "web",
   "title": "Gambia",
   "url": "https://catalog.archives.gov/id/10035707",
   "file": "web-5.md"
- },
- {
-  "id": "S6",
-  "kind": "web",
-  "title": "UK regrets The Gambia's withdrawal from Commonwealth",
-  "url": "https://www.bbc.com/news/uk-24376127",
-  "file": "web-6.md"
- },
- {
-  "id": "S7",
-  "kind": "web",
-  "title": "The Gambia passes bill imposing life sentences for some homosexual acts",
-  "url": "https://www.theguardian.com/world/2014/sep/09/gambia-passes-bill-life-imprisonment-homosexual-acts",
-  "file": "web-7.md"
- },
- {
-  "id": "S8",
-  "kind": "web",
-  "title": "Gambia, The",
-  "url": "https://2009-2017.state.gov/r/pa/ei/bgn/5459.htm",
-  "file": "web-8.md"
  }
 ]

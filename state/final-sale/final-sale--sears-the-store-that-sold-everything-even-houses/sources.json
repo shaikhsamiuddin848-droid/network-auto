@@ -12,41 +12,41 @@
   "kind": "wikipedia",
   "title": "Sears Modern Homes",
   "url": "https://en.wikipedia.org/wiki/Sears_Modern_Homes",
-  "file": "more-22.txt"
+  "file": "more-37.txt"
  },
  {
   "id": "S3",
-  "kind": "wikipedia",
-  "title": "Alvah Curtis Roebuck",
-  "url": "https://en.wikipedia.org/wiki/Alvah_Curtis_Roebuck",
-  "file": "more-23.txt"
+  "kind": "web",
+  "title": "archive.org/details/SearsRoebuckandCoHonorbiltmodernhomes0001",
+  "url": "https://archive.org/details/SearsRoebuckandCoHonorbiltmodernhomes0001",
+  "file": "more-50.md"
  },
  {
   "id": "S4",
-  "kind": "wikipedia",
-  "title": "Sears Holdings",
-  "url": "https://en.wikipedia.org/wiki/Sears_Holdings",
-  "file": "more-25.txt"
+  "kind": "web",
+  "title": "archive.org/details/SearsRoebuckCoTheBookofModernHomes19400001",
+  "url": "https://archive.org/details/SearsRoebuckCoTheBookofModernHomes19400001",
+  "file": "more-51.md"
  },
  {
   "id": "S5",
-  "kind": "wikipedia",
-  "title": "Sears Wish Book",
-  "url": "https://en.wikipedia.org/wiki/Sears_Wish_Book",
-  "file": "more-29.txt"
+  "kind": "web",
+  "title": "archive.org/details/ModernHomesSearsRoebuckCo",
+  "url": "https://archive.org/details/ModernHomesSearsRoebuckCo",
+  "file": "more-52.md"
  },
  {
   "id": "S6",
-  "kind": "wikipedia",
-  "title": "Willis Tower",
-  "url": "https://en.wikipedia.org/wiki/Willis_Tower",
-  "file": "more-30.txt"
+  "kind": "web",
+  "title": "archive.org/details/SearsRoebuckandCoHonorbiltmodernhomes0001/page/n91/mode/1up",
+  "url": "https://archive.org/details/SearsRoebuckandCoHonorbiltmodernhomes0001/page/n91/mode/1up",
+  "file": "more-53.md"
  },
  {
   "id": "S7",
   "kind": "web",
-  "title": "slashgear.com/1951312/is-sears-still-in-business-where-stores-located/",
-  "url": "https://www.slashgear.com/1951312/is-sears-still-in-business-where-stores-located/",
-  "file": "more-36.md"
+  "title": "sears-homes.com/2013/04/did-sears-roebuck-sell-homes-in-canada.html",
+  "url": "http://www.sears-homes.com/2013/04/did-sears-roebuck-sell-homes-in-canada.html",
+  "file": "more-54.md"
  }
 ]
