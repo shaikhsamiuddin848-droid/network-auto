@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:11:51.904Z",
+ "updated": "2026-12-31T13:14:22.328Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3779,7 +3779,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3787,14 +3787,14 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T12:24:30.390Z",
+   "since": "2026-12-31T13:14:04.809Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
-   "updated": "2026-12-31T12:24:30.390Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
+   "updated": "2026-12-31T13:14:04.809Z",
+   "preview": null,
    "final": null
   },
   {
