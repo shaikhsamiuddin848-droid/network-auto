@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:22:28.324Z",
+ "updated": "2026-12-31T16:32:50.012Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3648,21 +3648,21 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T15:50:39.357Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": "2026-12-31T06:51:42.350Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "El río que se vuelve rojo cinco meses al año",
-   "updated": "2026-12-31T15:50:39.357Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/draft-preview.mp4",
+   "updated": "2026-12-31T16:00:54.367Z",
+   "preview": null,
    "final": null
   },
   {
@@ -4058,7 +4058,7 @@
    "error": null,
    "title": "Los sumideros de Sarisariñama: islas de vida en el tepuy",
    "updated": "2026-12-31T15:26:31.673Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--the-sarisarinama-sinkholes/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -4123,8 +4123,8 @@
    "who": "user",
    "error": null,
    "title": "El salto que nadie midió bien",
-   "updated": "2026-12-31T16:21:50.168Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--angel-falls/draft-preview.mp4",
+   "updated": "2026-12-31T14:44:08.469Z",
+   "preview": null,
    "final": null
   }
  ]
