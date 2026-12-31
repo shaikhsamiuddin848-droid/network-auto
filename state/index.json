@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:55:02.531Z",
+ "updated": "2026-12-31T00:56:36.503Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3775,7 +3775,7 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "todo",
+    "factcheck": "waiting",
     "approve_script": "todo",
     "voice": "todo",
     "photos": "todo",
@@ -3787,13 +3787,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T00:34:43.076Z",
+   "since": "2026-12-31T00:56:18.681Z",
    "stage": "factcheck",
-   "stageStatus": "todo",
+   "stageStatus": "waiting",
    "who": "claude",
    "error": null,
    "title": "Pantai Merah Komodo: Tangga Ketakutan di Ujung Daftar Wisata",
-   "updated": "2026-12-31T00:34:43.091Z",
+   "updated": "2026-12-31T00:56:18.681Z",
    "preview": null,
    "final": null
   },
@@ -3959,7 +3959,7 @@
    "error": null,
    "title": "Rahasia Gelap di Balik Indahnya Kepulauan Derawan",
    "updated": "2026-12-31T00:33:06.603Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--derawan-islands/draft-preview.mp4",
    "final": null
   },
   {

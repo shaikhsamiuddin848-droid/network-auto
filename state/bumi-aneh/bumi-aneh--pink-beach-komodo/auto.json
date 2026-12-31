@@ -25,8 +25,8 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "todo",
-   "at": "2026-12-31T00:34:43.076Z",
+   "status": "waiting",
+   "at": "2026-12-31T00:56:18.681Z",
    "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 1911 words",
    "request": "Write a completely new script: the current one is a list of statistics. The first question to answer clearly is why the sand is pink (sources P1-P3: red shells of tiny foraminifera ground up with white coral sand). Everyday spoken Indonesian like a storyteller talking to a friend. Fear ladder Level 1 to 10 in order, one concrete story per level, scariest last, no idea repeated. Max three numbers per scene.",
    "error": null
@@ -190,5 +190,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 86 shots · 14.6 min · real 79% · AI 9% · graphics 1% · stock 11% · 12 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-31T00:34:43.091Z"
+ "updated": "2026-12-31T00:56:18.681Z"
 }
