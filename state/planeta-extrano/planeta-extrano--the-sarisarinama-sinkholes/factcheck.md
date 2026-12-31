@@ -1,4 +1,6 @@
-# Script + fact check: planeta-extrano--the-sarisarinama-sinkholes (Claude, 2026-12-31)
+🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude
+
+# Script + fact check: planeta-extrano--the-sarisarinama-sinkholes (free AI, 2026-12-31)
 
 - S1/S2/S3: Coordinates differ between sources (4°33'N vs 4°44'59"N for tepui; 4°41'7.8"N for Sima Humboldt). Used Spanish wiki for tepui coords, GeoHack for Sima Humboldt. Noted discrepancy implicitly by using "alrededor de" phrasing.
 - S1: Reports first circulated 1954; S2/S3: Gibson spotted 1961. Included both: "primeros reportes aéreos circularon en 1954, pero fue Gibson quien las confirmó en 1961".
@@ -16,4 +18,4 @@
 - Left out: Specific UTM coordinates, exhaustive map service lists from GeoHack, Soviet map references, disputed coordinate precision.
 - Changed from draft: Rounded "352 metros" not "352 m (1,155 ft)"; removed imperial units per channel rules; used "mil trescientos cincuenta metros" not "1.35 km" for spoken flow; avoided "Paleoproterozoico" without context (explained as "hace más de mil seiscientos millones de años").
 
-Result: 2122 words (~14 min), 16 scenes, 5 chapters, 15 AI stills. Title: "Los sumideros de Sarisariñama: islas de vida en el tepuy"
+Result: 2131 words (~14 min), 16 scenes, 5 chapters, 15 AI stills. Title: "Los sumideros de Sarisariñama: islas de vida en el tepuy"

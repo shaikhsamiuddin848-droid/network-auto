@@ -4,12 +4,12 @@ Channel: Planeta Extraño (planeta-extrano) · engine E1 Doc-VO · 12–16 min (
 Rules: channels/planeta-extrano/rules.md
 Title: Los sumideros de Sarisariñama: islas de vida en el tepuy
 Alt titles: 
-Format: written + fact-checked by Claude from the raw sources (Network Auto), see factcheck.md
+Format: written + checked by a free AI (not Claude) from the raw sources (Network Auto), see factcheck.md
 
 ## Scene 1: El avistamiento imposible
 **VISUAL:** real: aerial view Sarisariñama tepui sinkholes · Sima Humboldt aerial photo · tepui plateau forest Venezuela | AI: tepui-dawn-aerial
 
-**VO:** Desde el aire no parecen reales. Dos círculos casi perfectos cortan la selva de la cima, tan simétricos que el ojo busca una explicación humana y no la encuentra. El piloto Harry Gibson los vio en 1961, cuando sobrevoló este tepuy perdido en el suroeste del estado Bolívar, a cientos de kilómetros de cualquier carretera. Lo que vio ese día cambió la geología de los tepuyes: no eran cráteres, ni volcanes, sino sumideros —simas— de cientos de metros de ancho y profundidad, con bosques enteros creciendo en su fondo, aislados del mundo exterior. Las coordenadas del tepuy, cuatro grados cuarenta y cuatro minutos norte, sesenta y cuatro grados veinticuatro oeste, marcan uno de los rincones menos visitados del planeta. Hoy la ruta hacia allí sigue siendo la misma: solo helicóptero, solo con permiso científico. La pregunta que nació ese día sigue abierta: ¿cómo se abren agujeros así en la roca más dura de la Guayana?
+**VO:** Desde el aire no parecen reales. Dos círculos casi perfectos cortan la selva de la cima, tan simétricos que el ojo busca una explicación humana y no la encuentra. El piloto Harry Gibson los vio en 1961, cuando sobrevoló este tepuy perdido en el suroeste del estado Bolívar, a cientos de kilómetros de cualquier carretera. Lo que vio ese día cambió la geología de los tepuyes: no eran cráteres, ni volcanes, sino sumideros —simas— de cientos de metros de ancho y profundidad, con bosques enteros creciendo en su fondo, aislados del mundo exterior. Las coordenadas de la meseta, latitud 4°44′59″ N, longitud 64°24′2″ O, marcan uno de los rincones menos visitados del planeta. Hoy la ruta hacia allí sigue siendo la misma: solo helicóptero, solo con permiso científico. La pregunta que nació ese día sigue abierta: ¿cómo se abren agujeros así en la roca más dura de la Guayana?
 
 ## Scene 2: Donde la tierra se vuelve mesa
 **VISUAL:** real: Cerro Sarisariñama location map · Jaua-Sarisariñama National Park map · Venezuela Bolívar state map | AI: route-line-map
@@ -19,7 +19,7 @@ Format: written + fact-checked by Claude from the raw sources (Network Auto), se
 ## Scene 3: El nombre que viene de un sonido
 **VISUAL:** real: Ye'kuana people Venezuela · indigenous mythology Venezuela · tepui legend illustration | AI: yekwana-spirit-legend
 
-**VO:** El nombre Sarisariñama nace de una historia ye'kuana. Cuentan que en las cuevas de la montaña vive un espíritu malo que devora carne humana, y que al hacerlo emite un sonido: "Sari... sari...". De ese susurro viene el nombre de la meseta y de sus simas. Los ye'kuana, también llamados maquiritare, habitan la región desde mucho antes de que llegaran los primeros aviones. Para ellos, la cima no era un destino científico, sino un lugar prohibido. La ciencia llegó tarde: los primeros reportes aéreos circularon en 1954, pero fue Gibson quien los confirmó en 1961. La leyenda y la geología coinciden en algo: ahí arriba hay algo que no encaja en lo normal. Los cuatro sumideros conocidos —dos de ellos gigantes, los otros dos distintos— siguen guardando el secreto de su origen.
+**VO:** El nombre Sarisariñama nace de una historia ye'kuana. Cuentan que en las cuevas de la montaña vive un espíritu malo que devora carne humana, y que al hacerlo emite un sonido: "Sari... sari...". De ese susurro viene el nombre de la meseta y de sus simas. Los ye'kuana habitan la región desde mucho antes de que llegaran los primeros aviones. Para ellos, la cima no era un destino científico, sino un lugar prohibido. La ciencia llegó tarde: los reportes sobre las simas comenzaron a circular en 1954 después de que los pilotos empezaran a volar sobre el tepuy, y fue Gibson quien las notó en 1961. La leyenda y la geología coinciden en algo: ahí arriba hay algo que no encaja en lo normal. Los cuatro sumideros conocidos —dos de ellos gigantes, los otros dos distintos— siguen guardando el secreto de su origen.
 
 # DÍA DE EXPEDICIÓN I: El descubrimiento a
 
