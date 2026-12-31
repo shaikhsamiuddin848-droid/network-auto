@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:46:40.085Z",
+ "updated": "2026-12-31T13:46:56.171Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4045,20 +4045,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2026-12-31T13:46:02.697Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Los sumideros de Sarisariñama: islas de vida en el tepuy",
-   "updated": "2026-12-31T12:39:14.615Z",
-   "preview": null,
+   "updated": "2026-12-31T13:46:02.697Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--the-sarisarinama-sinkholes/draft-preview.mp4",
    "final": null
   },
   {
