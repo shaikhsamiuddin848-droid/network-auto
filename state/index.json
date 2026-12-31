@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:17:05.573Z",
+ "updated": "2026-12-31T12:18:45.383Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3778,8 +3778,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -3787,13 +3787,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T00:34:43.082Z",
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2026-12-31T12:18:28.837Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
-   "updated": "2026-12-31T11:45:48.175Z",
+   "updated": "2026-12-31T12:18:28.837Z",
    "preview": null,
    "final": null
   },
@@ -3893,7 +3893,7 @@
    "error": null,
    "title": "Danau Kakaban: Terperangkap Bersama Ribuan Ubur-Ubur",
    "updated": "2026-12-31T11:27:00.873Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--kakaban-s-jellyfish-lake/draft-preview.mp4",
    "final": null
   },
   {
