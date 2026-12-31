@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:00:06.384Z",
+ "updated": "2026-12-31T11:14:31.913Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3907,8 +3907,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "rejected",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -3919,13 +3919,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T06:32:46.887Z",
-   "stage": "factcheck",
+   "since": "2026-12-31T11:12:13.599Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
    "title": "The Jute Field Inside Three Countries",
-   "updated": "2026-12-31T06:32:46.888Z",
+   "updated": "2026-12-31T11:12:13.599Z",
    "preview": null,
    "final": null
   },
@@ -4008,7 +4008,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "running",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4018,13 +4018,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T10:51:16.389Z",
+   "since": "2026-12-31T11:05:11.707Z",
    "stage": "voice",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "Trunyan: Kuburan Tanpa Tanah di Tepi Danau Batur",
-   "updated": "2026-12-31T10:51:16.389Z",
+   "updated": "2026-12-31T11:05:11.707Z",
    "preview": null,
    "final": null
   },
