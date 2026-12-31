@@ -992,9 +992,10 @@
    "slug": "planeta-extrano--the-sarisarinama-sinkholes",
    "channel": "planeta-extrano",
    "topic": "The Sarisariñama sinkholes",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-30",
-   "started": "2026-12-30T20:00:44.067Z"
+   "started": "2026-12-30T20:00:44.067Z",
+   "doneAt": "2026-12-31"
   },
   {
    "slug": "bumi-aneh--baduy-the-village-without-technology",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:01:50.901Z",
+ "updated": "2026-12-31T17:06:58.039Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3662,7 +3662,7 @@
    "error": null,
    "title": "El río que se vuelve rojo cinco meses al año",
    "updated": "2026-12-31T16:00:54.367Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/draft-preview.mp4",
    "final": null
   },
   {
@@ -3992,7 +3992,7 @@
    "error": null,
    "title": "Tana Toraja: Saat yang Mati Masih Tinggal di Rumah",
    "updated": "2026-12-31T16:12:30.595Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--tana-toraja-s-cliff-graves/draft-preview.mp4",
    "final": null
   },
   {
@@ -4025,14 +4025,14 @@
    "error": null,
    "title": "Trunyan: Kuburan Tanpa Tanah di Tepi Danau Batur",
    "updated": "2026-12-31T16:38:56.944Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--trunyan-the-village-where-the-dead-lie-in-the-op/draft-preview.mp4",
    "final": null
   },
   {
    "slug": "planeta-extrano--the-sarisarinama-sinkholes",
    "channel": "planeta-extrano",
    "topic": "The Sarisariñama sinkholes",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-30",
    "youtube": null,
    "uploadedAt": null,
@@ -4046,20 +4046,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-31T16:49:46.377Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Los sumideros de Sarisariñama: islas de vida en el tepuy",
-   "updated": "2026-12-31T16:49:46.377Z",
+   "updated": "2026-12-31T17:06:22.154Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--the-sarisarinama-sinkholes/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--the-sarisarinama-sinkholes/planeta-extrano--the-sarisarinama-sinkholes.mp4"
   },
   {
    "slug": "bumi-aneh--baduy-the-village-without-technology",
