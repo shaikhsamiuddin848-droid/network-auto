@@ -1,5 +1,5 @@
 You are the picture editor for the faceless YouTube channel BUMI ANEH (Indonesian, engine E1 Doc-VO). Video: "Baduy: Desa yang Menolak Masa Depan".
-I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+I am attaching 0 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
 FORMAT "FEAR LADDER": places climb a 1-10 scariness ladder; scariest last
 SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Indonesian): ladder (TANGGA KETAKUTAN), counter (LEVEL).
 
@@ -191,6 +191,28 @@ a07 | AI STILL | uneven-poles | The base of a traditional wooden house where the
 a08 | AI STILL | secret-mortar | An ancient stone mortar hidden deep in a dark forest, filled with crystal clear rainwater, mystical atmosphere | scene 6
 a09 | AI STILL | shadow-exile | A silhouette of a person walking away from a bright village into the dark forest, representing exile, dramatic shadows | scene 8
 a10 | AI STILL | earthquake-spirit | A traditional wooden house standing firm while the ground around it cracks, silhouette style, moody lighting | scene 9
+v14 | VIDEO CLIP 6s, STOCK | VIDEO CLIP: Laundry in a washing machine Video | Clothes tumble with water and foam inside a front-loading washing machine. laundry, washing machine, front-loading washe | scene 5
+v13 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snowy Alpine peaks at sunset Video | Snowy Alpine peaks glow at sunset beneath drifting pink clouds. sunset, mountain, cloud, Tyrol, Austria, nature, landsca | scene 2
+v15 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Driving on a foggy country road Video | Driving along a foggy country road past fields and power lines. driving, car, road, countryside, fog, morning, travel, r | scene 1
+v17 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Rain-soaked forest trail Video | A wet woodland trail with puddles winds through lush green trees after rain. forest, forest trail, woodland path, dirt p | scene 6
+v16 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snail crawling on fabric Video | A small snail slowly crawls across textured fabric in a macro close-up. snail, gastropod, mollusk, shell, crawling, slow | scene 3
+v18 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Traditional Korean house in autumn Video | Traditional Korean thatched house, stone wall and autumn foliage in a mountain village. South Korea, traditional house,  | scene 7
+v19 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Turquoise Lagoon and Sailboat near Elafonisos Video | Aerial view of a turquoise lagoon and sailboat near Elafonisos, Greece. beach, sea, sand, island, greece, peloponnese, w | scene 8
+v21 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Gentoo penguin on a snowy Antarctic coast Video | A gentoo penguin stands on a snowy Antarctic coast with glaciers and mountains in the background. penguin, nature, anima | scene 10
+v20 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Golden grass swaying in a meadow Video | Golden dry grass seed heads sway gently in a sunlit meadow. dry grass, grass seed head, meadow, wild plant, seed, stalk, | scene 9
+v22 | VIDEO CLIP 7.63s, STOCK | VIDEO CLIP: Mechanical watch movement macro video | Macro view of a mechanical watch movement with intricate gears. macro, watch, shine, mechanism, time, gears, precision,  | scene 11
+v24 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Woodland stream over mossy rocks Video | Clear water flows over moss-covered rocks in a woodland stream. river, stream, flowing water, waterfall, cascade, rock,  | scene 15
+v23 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Pedestrians on a busy city street Video | Low-angle view of pedestrians walking along a busy city shopping street. street, walking, crowd, people, urban, city, bl | scene 13
+v25 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Barefoot crossing a tree trunk over a stream Video | Bare feet carefully cross a tree trunk over a forest stream. feet, balance, walking, bridge, trunk, crossing, barefoot,  | scene 1
+v26 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial view of a historic village with a castle Video | Aerial view of a historic village with a castle and red tile roofs. village, aerial view, drone, castle, church, bell to | scene 2
+v27 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Boy guiding a donkey cart Video | A boy guides a donkey cart through a busy rural gathering. child, donkey, cart, field, nature, countryside, blue, tradit | scene 4
+v28 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Mice eating bread on stones video | Mice gather on stones and feed on pieces of bread. mouse, rodent, mammal, feeding, eating, bread, food, wildlife, small- | scene 5
+v29 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Asphalt paver laying a road Video | An asphalt paver lays a fresh road surface as a worker oversees urban road construction. asphalt, asphalt-paver, road, p | scene 6
+v30 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Mountain Stream Cascading Over Mossy Rocks Video | A mountain stream cascades past moss-covered rocks in a lush green natural setting. river, rocks, moss, green, waterfall | scene 7
+v31 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Hand turning a page in an open book video | Close-up of a hand turning a page in an open book. book, read, novel, literature, learning, pages, knowledge, informatio | scene 8
+v33 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Thoughtful man portrait video | A thoughtful man touches his chin and ponders against a neutral background. thinking, man, expression, reflection, guess | scene 10
+v32 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Horned sheep at a wooden barn Video | Horned sheep walk and gather at the entrance of a wooden farm barn. Cameroon sheep, sheep, livestock, farm animal, mamma | scene 9
+v34 | VIDEO CLIP 5s, STOCK | VIDEO CLIP: Lightning storm over the landscape video | Lightning flashes across a stormy sky above a forested landscape and distant town. lightning, thunderstorm, storm, rain, | scene 11
 
 ========== NARRATION (start time in seconds | sentence) ==========
 SCENE 01 (length 61.5s)
