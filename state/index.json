@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:52:40.969Z",
+ "updated": "2026-12-31T00:09:48.348Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3813,20 +3813,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T23:07:00.707Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Bir Tawil: the land two countries refuse to claim",
-   "updated": "2026-12-30T23:07:00.707Z",
+   "updated": "2026-12-30T23:50:49.698Z",
    "preview": null,
    "final": null
   },
@@ -4105,8 +4105,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4117,13 +4117,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-30T22:47:44.608Z",
-   "stage": "factcheck",
+   "since": "2026-12-31T00:08:08.763Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2026-12-30T22:47:44.608Z",
+   "title": "El salto que nadie midió bien",
+   "updated": "2026-12-31T00:08:08.763Z",
    "preview": null,
    "final": null
   }
