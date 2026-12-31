@@ -1009,9 +1009,10 @@
    "slug": "planeta-extrano--angel-falls",
    "channel": "planeta-extrano",
    "topic": "Angel Falls",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-30",
-   "started": "2026-12-30T22:45:43.888Z"
+   "started": "2026-12-30T22:45:43.888Z",
+   "doneAt": "2026-12-31"
   }
  ]
 }
