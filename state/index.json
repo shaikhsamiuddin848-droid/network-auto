@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:42:56.454Z",
+ "updated": "2026-12-31T14:43:15.234Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3645,7 +3645,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -3655,14 +3655,14 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T13:28:47.486Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": "2026-12-31T06:51:42.345Z",
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "El río que se vuelve rojo cinco meses al año",
-   "updated": "2026-12-31T13:28:47.486Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--cano-cristales-the-river-of-five-colours/draft-preview.mp4",
+   "updated": "2026-12-31T13:36:56.186Z",
+   "preview": null,
    "final": null
   },
   {
