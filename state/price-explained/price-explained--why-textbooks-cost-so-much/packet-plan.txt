@@ -1,0 +1,371 @@
+You are the picture editor for the faceless YouTube channel PRICE EXPLAINED (English, engine E3 Cartoon). Video: "Why One College Textbook Can Cost $400".
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "PRICE TAG": giant tag cut down to $0, each cut a reason
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): num (PRICE TAG), bars (WHERE THE MONEY GOES).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 10% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 4–6 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- This is a CARTOON channel: a clip is a short real-life break, at most one per scene and never two in a row; the drawings stay the look of the video.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: veranosensual, backedvibesclean, foxtalewaltzpart1instrumental, morning.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Mesa Community College Bookstore, Mesa, Arizona.jpg | Mesa Community College Bookstore, Mesa, Arizona | 2022-08-03 | scene 1
+c002 | real | Stack of Prolog programming textbooks and Derrida and Joyce.jpg | Black-and-white photograph of a stack of five library books from Copenhagen University Library (Københavns Universitetsb | 2018-01-09 | scene 1
+c003 | real | Different formats of paperback books.jpg | Different formats of paperback books | 2023-07-13 | scene 2
+c004 | real | Clemson University Bookstore, interior 2017.jpg | An interior view of the Clemson University Bookstore. | 2017-06-15 | scene 2
+c005 | real | Roman de la Rose f. 28r (Author at writing desk).jpg | The Roman de la Rose manuscript contains one of the most popular romantic French poems of its time | 14th centu | scene 3
+c006 | real | Lecture Hall E.jpg |  | scene 4
+c007 | real | University of Texas at Arlington College of Business Administrator and Professor | University of Texas at Arlington College of Business Administrator and Professor Mark Eakin lecturing in classroom. | 2000-12 | scene 4
+c008 | real | Japanese book warehouse, Djawa Baroe, Vol. 1, Iss. 7 (1943-04-01), p24.jpg | Japanese book warehouse, Djawa Baroe, Vol. 1, Iss. 7 (1943-04-01), p24 | 1943-04-01 | scene 5
+c009 | real | Lastpall böcker till Vendels förlag, med antologin Ny poesi och Charlotta Jonass | Pallet with poetry books to the small press publishing house Vendels förlag, carrying the anthology Ny poesi 2023 (New P | 2023-07-28 | scene 5
+c010 | real | McKAY's used bookstore in Chattanooga, Tennessee 04.jpg | McKAY's used bookstore in Chattanooga, Tennessee | 2025-06-28 | scene 6
+c011 | real | Old Telephone Cabines.jpg | A red telephone box in Norway used for books | 2024-07-08 | scene 8
+c012 | real | Homework makes the dream work (6465109).jpg | Monica Alvarado and her son, Raiden, U.S. Air Force military dependents, complete school assignments on a laptop at Voge | Taken on 1 | scene 9
+c013 | real | Freebsd14 welcome efi 1080p.png | This screenshot was taken right after login was successful on FreeBSD 14. | 2023-11-23 | scene 9
+c014 | real | Computer lab showing desktop PCs warwick.jpg | This is a photo of a computer lab on the University of Warwick campus. It shows a large number of desktop PCs with flat- | 2006-06-22 | scene 9
+c015 | real | Ithaca - Cornell University Campus (1906).jpg | Photomechanical print (postcard) Divided back No. 1002 | 1906 | scene 10
+c016 | real | Sticking a label onto a parcel for shipping.jpg | A photograph of a man using tape to stick a shipping label onto the top of a parcel. The cardboard box looks slightly be | 2022-06-27 | scene 10
+c017 | real | Manhattan 1931.jpg | Aerial view of the tip of Manhattan, New York, United States ca. 1931. Note that the Cities Service Building (now known  | circa 1931 | scene 10
+c018 | real | "The Reader and the Book"- Fables MET DP804400.jpg | Drawing; Drawings | circa 1914 | scene 11
+c019 | real | Rice University Mechanical Laboratory and Power House.jpg | Designed by architects Cram, Goodhue &amp; Ferguson and built in 1912 the Mechanical Laboratory was the second building  | 2021-04-11 | scene 12
+c020 | real | Siyavula Open Textbooks.jpg | Open Textbooks from Siyavula | 2016-10-11 | scene 12
+c021 | real | Sias Library - Students Studying 2017.jpg | Sias International University, Xinzheng, Henan, China. Complete indexed photo collection at WorldHistoryPics.com. | 2017-06-01 | scene 12
+c022 | real | Price Building illuminated at night in Quebec City.jpg | The Price Building illuminated at night in Quebec City. | 2020-09-19 | scene 14
+c023 | real | Textbook on the desk.jpg | as shown. | 2000sdate  | scene 14
+c024 | real | Bookstore at Westmont College, Santa Barbara.jpg | Bookstore at Westmont College, Santa Barbara | 2025-11-15 | scene 1
+c025 | real | C Battery, 4th Battalion, 60th Artillery, chaplain shows a selection of paperbac | CPT Samuel Hopkins Jr., (San Antonio, Texas), Protestant Chaplain, C Battery, 4th Battalion, 60th Artillery, shows the s | 1967-08-09 | scene 2
+c026 | real | LCU Printing Press.jpg | This is the photo of Lead City University printing press where books, journals and other academic materials of the unive | 2021-11-01 | scene 3
+c027 | real | Medieval writing desk.png | Small illustration scanned from the book Rodwell, G. F.: “South by East: Notes of Travel in Southern Europe” (1877). A b | 2023-12-28 | scene 3
+c028 | real | Carl Cohen, UM Philosophy, lecturing in classroom, 1977.jpg | Carl Cohen, UM Philosophy, lecturing in classroom, 1977 | 1977-09 | scene 4
+c029 | real | The Largest book warehouse of Finland 1974 (JOKABBL3B E39-1).tif | Werner Söderström's, WSOY's book warehouse in Porvoo May 1974. | 1974-05-03 | scene 5
+c030 | real | Lastpall böcker till Vendels förlag, med antologin Ny poesi och Charlotta Jonass | Pallet with poetry books to the small press publishing house Vendels förlag, carrying the anthology Ny poesi 2023 (New P | 2023-07-28 | scene 5
+c031 | real | Programming language textbooks.jpg | A selection of programming language textbooks on a shelf. Levels and colors adjusted in the GIMP. | 2006-06-29 | scene 6
+c032 | real | McKAY's used bookstore in Chattanooga, Tennessee 05.jpg | McKAY's used bookstore in Chattanooga, Tennessee | 2025-06-28 | scene 6
+c033 | real | Student's homework (Unsplash).jpg | Aaron Burden 2016-08-13 | 12 August  | scene 9
+c034 | real | 20230322 125057 The Outlet Collection Seattle - kiosk - Windows 7 login screen.j | The Outlet Collection Seattle - kiosk - Windows 7 login screen | 2023-03-22 | scene 9
+c035 | real | UIUC English Computer Lab.jpg | The English Building is a historic structure located on the campus of the University of Illinois at Urbana–Champaign. It | 2021-04-10 | scene 9
+c036 | real | Cornell University - Campus scene.jpg | Photomechanical print (postcard) ; collotype, hand colored Divided back | circa 1925 | scene 10
+c037 | real | Sealing a parcel while booking shipping on a laptop.jpg | An image of a man using packaging tape to seal a parcel in front of an open laptop. The box has been slightly over-taped | 2022-06-27 | scene 10
+c038 | real | United States Supreme Court Building Front Door photo Don Ramey Logan.jpg | United States Supreme Court Building Front Door photo Don Ramey Logan | 2014-11-11 | scene 10
+c039 | real | View of Rice Stadium with Rice University campus in background.jpg | View of Rice Stadium with Rice University campus in background | Taken on 2 | scene 12
+c040 | real | Half priced books price tag.png | Price tag of half priced books | 2026-12-20 | scene 14
+c041 | real | Textbooks on desk.jpg | ​書桌上的課本。 | 2000sdate  | scene 14
+c042 | real | SWC Bookstore exterior.jpg | Exterior of SWC Bookstore | 2026-09-22 | scene 1
+c043 | real | Spines of New Math paperbacks from 1960s.jpg | Spines of w:New Math paperbacks from 1960s Four paperback books intended to explain the "w:New Math" introduced into Ame | 2014-06-10 | scene 2
+c044 | real | Bookstore - Hoodies for sale - Tulane University 2008.jpg | Bookstore | 2008-08-14 | scene 2
+c045 | real | Printing press 05.jpg | Printing press at DC Books, Kottayam | 6 May 2023 | scene 3
+c046 | real | Professor John Williams AM at the Julia Gillard Public Lecture 2025 - 04.jpg | Professor John Williams AM at the Julia Gillard Public Lecture 2025 at Bonython Hall, Adelaide, 23 October. | 2025-10-23 | scene 4
+c047 | real | Carl Cohen, UM Philosophy, lecturing in classroom, 1977 - BL026678.jpg | Carl Cohen, UM Philosophy, lecturing in classroom, 1977 | 1977-09 | scene 4
+c048 | real | FordBuildingDetroit.jpg | The Ford Sales Office − Boulevard Building (Ford Building) — at Congress and Griswold Streets in the Detroit Financial D | between 19 | scene 5
+c049 | real | The Largest book warehouse of Finland 1974 (JOKABBL3B E39-2).tif | Werner Söderström's, WSOY's book warehouse in Porvoo May 1974. In the picture Matti Heiman. | 1974-05-03 | scene 5
+c050 | real | Lastpall böcker till Vendels förlag, med antologin Ny poesi och Charlotta Jonass | Pallet with poetry books to the small press publishing house Vendels förlag, carrying the anthology Ny poesi 2023 (New P | 2023-07-28 | scene 5
+c051 | real | Bodo language textbooks.jpg | Social science textbooks in Bodo language published by Assam Textbook Production And Publication Corporation. | 2019-08-26 | scene 6
+c052 | real | McKAY's used bookstore in Chattanooga, Tennessee 06.jpg | McKAY's used bookstore in Chattanooga, Tennessee | 2025-06-28 | scene 6
+c053 | real | Computer Science lab, at block 247 lab 293 at the University of Botswana.jpg | This is an image with the theme "Home + Habitat in Africa" from: | 2022-02-26 | scene 9
+c054 | real | Ithaca - Cornell University Campus.jpg | Photomechanical print (postcard) : collotype Undivided back Printed in Germany | circa 1905 | scene 10
+c055 | real | Panorama of United States Supreme Court Building at Dusk.jpg | Panorama of the west facade of United States Supreme Court Building at dusk in Washington, D.C., United States of Americ | 2011-10-10 | scene 10
+c056 | real | Tolino-vision-front-sleep-english.png | tolino vision E-Book-Reader Front Standby (english) | 2014-04-26 | scene 11
+c057 | real | Rice University Campus.jpg | A view of the Rice University Campus | 2026-01-09 | scene 12
+c058 | real | Arlington State College Library, students studying (10010394).jpg | Arlington State College Library, students studying. | circa 1965 | scene 12
+c059 | real | Desk with textbooks.jpg | ​書桌一景。 | 2000sdate  | scene 14
+c060 | real | SWC Bookstore 1.jpg | SWC Bookstore | 2026-09-22 | scene 1
+c061 | real | Travel and non-fiction books in the Paperback Bookshop November 2026.jpg | Travel and non-fiction books in the Paperback Bookshop | 2026-11-06 | scene 2
+c062 | real | University of Toronto Scarborough Bookstore.jpg | University of Toronto Scarborough Bookstore | 25 May 202 | scene 2
+c063 | real | Printing press 04.jpg | Printing press at DC Books, Kottayam | 6 May 2023 | scene 3
+c064 | real | Woman writing on desk, Altruria Hall Dormitory Room.jpg | Woman writing on desk, Altruria Hall Dormitory Room | circa 1920 | scene 3
+c065 | real | Professor John Williams AM at the Julia Gillard Public Lecture 2025 - 02.jpg | Professor John Williams AM at the Julia Gillard Public Lecture 2025 at Bonython Hall, Adelaide, 23 October. | 2025-10-23 | scene 4
+c066 | real | Rows of Desks in Lecture Theatre.jpg | A ground-level view showing the clean wooden texture of the integrated student desks and benches inside an empty univers | 2026-07-17 | scene 4
+c067 | real | Calvert Building, Baltimore, Maryland.tiff |  | scene 5
+c068 | real | Map around SPB 1915.jpg | Map of the surrounding areas of St. Petersburg, 1915. Cartographer: L. Jung. Scale: 1725 fathoms in an inch. The map was | 1915 | scene 5
+c069 | real | Lastpall böcker till Vendels förlag, med antologin Ny poesi och Charlotta Jonass | Pallet with poetry books to the small press publishing house Vendels förlag, carrying the anthology Ny poesi 2023 (New P | 2023-07-28 | scene 5
+c070 | real | McKAY's used bookstore in Chattanooga, Tennessee 02.jpg | McKAY's used bookstore in Chattanooga, Tennessee | 2025-06-28 | scene 6
+c071 | real | Computer lab at the University of Plymouth.jpg | Computer lab at the University of Plymouth | 2024-03-29 | scene 9
+c072 | real | Supreme Court Of The United States (193413861).jpeg | 500px provided description: The Front facade of the Supreme Court of the United States [#sky ,#travel ,#tourism ,#archit | 4 January  | scene 10
+c073 | real | Kazutoshi Mori with a reader at Keio 2026.jpg | Mori with a reader holding his book Saibō no naka no bunshi seibutsugaku (2026). | 2026-11-27 | scene 11
+c074 | real | Wide-angle view of Rice Stadium with Rice University campus in background.jpg | Wide-angle view of Rice Stadium with Rice University campus in background | Taken on 2 | scene 12
+c075 | real | Walter H. Rubsamen Music Library reading room.jpg | Students studying in the Walter H. Rubsamen Music Library. | 2025-04-14 | scene 12
+c076 | real | 20251203 201902 Interesting price tag - noodle.jpg | A price tag featuring a noodle's price in Taichung, Taiwan | 2025-12-03 | scene 14
+c077 | real | Brown college foggy.png | In the foreground, there is an asphalt road that stretches off into the horizon. It is flanked by concrete gutters and y | 2024-12-10 | scene 1
+c078 | real | In Bamberg, the first printing press in nowadays Bavaria was built and the first | In Bamberg, the first printing press in nowadays Bavaria was built and the first German book was printed in 1461. After  | between 18 | scene 3
+c079 | real | Professor John Williams AM at the Julia Gillard Public Lecture 2025 - 03.jpg | Professor John Williams AM at the Julia Gillard Public Lecture 2025 at Bonython Hall, Adelaide, 23 October. | 2025-10-23 | scene 4
+c080 | real | Heat Treatment Lecture Classroom.jpg | Heat Treatment Challenger Program Lecture (Nagoya University). Faces blurred for privacy. | 2025-09-05 | scene 4
+c081 | real | St Paul Building 1901 New York City (cropped).jpg |  | scene 5
+c082 | real | A book of New England legends and folk lore - p432.png | OLD WAREHOUSES, NEW LONDON. | 1910 | scene 5
+c083 | real | McKAY's used bookstore in Chattanooga, Tennessee 03.jpg | McKAY's used bookstore in Chattanooga, Tennessee | 2025-06-28 | scene 6
+c084 | real | Chemical Engineering Computer Lab, Chemical Engineering Department, Aligarh Musl | Chemical Engineering Computer Lab, Chemical Engineering Department, Aligarh Muslim University | 29 January | scene 9
+c085 | real | Kobo H20 e-reader.jpg | Kobo H20 e-reader | 18 March 2 | scene 11
+c086 | real | Rice University Campus - January 2026.jpg | Rice University Campus | 2026-01-12 | scene 12
+c087 | real | Smiling Students at Cebu City Public Library 2.jpg | Smiles and camaraderie among students highlight the library as a welcoming space for collaboration, study, and discovery | 2025-12-06 | scene 12
+c088 | real | 20251203 201906 Interesting price tag - noodle (closer).jpg | A price tag featuring a noodle's price (in a closer view) in Taichung, Taiwan | 2025-12-03 | scene 14
+c089 | real | William Perry Speaking at Georgia College Lavender Graduation, May 2021.jpg | William Perry delivering remarks at Georgia College’s Lavender Graduation in May 2021. The ceremony celebrates LGBTQ+ st | May 2021 | scene 14
+c090 | real | SWC Bookstore 2.jpg | Interior of SWC bookstore | 2026-09-22 | scene 1
+c091 | real | Printing press 03.jpg | Printing press at DC Books, Kottayam | 6 May 2023 | scene 3
+c092 | real | Professor John Williams AM at the Julia Gillard Public Lecture 2025 - 01.jpg | Professor John Williams AM at the Julia Gillard Public Lecture 2025 at Bonython Hall, Adelaide, 23 October. | 2025-10-23 | scene 4
+c093 | real | Breed lecture hall, Life Sciences Complex, Syracuse University 02.jpg | Life Sciences Complex houses the biology research labs and classrooms at Syracuse University. | 2023-10-14 | scene 4
+c094 | real | St Paul Building 1901 New York City.jpg |  | scene 5
+c095 | real | Chris Wash US Appraiser warehouse jeh.jpg | Looking east, shortly before sunset of a clear day, up Christopher Street and across Washington Street at the former Uni | Taken on 1 | scene 5
+c096 | real | Textbooks in the Seoul Education Museum.jpg | Textbooks published during the 1960s, displayed in the Seoul Education Museum | 2026-04-09 | scene 6
+c097 | real | Zines and small publications at Autumn Leaves used bookstore in Ithica, NY.jpg | Zines and small publications on a wide range of topics at Autumn Leaves used bookstore in Ithaca, NY | 2025-03-09 | scene 6
+c098 | real | Tsu inside computer lab.jpg | This image was uploaded as part of Wiki Loves Earth 2024. | 2024-07-26 | scene 9
+c099 | real | Cornell University - Campus scene (1910).jpg | Photomechanical print (postcard) : collotype Divided back | 1910 | scene 10
+c100 | real | Ussupremecourtinterior.JPG | A picture, taken by me in July of 2007 of the interior of the en:United States Supreme Court building | 19 August  | scene 10
+c101 | real | Ereader.jpg | Composition of an E-reader. | 2023-01-31 | scene 11
+c102 | real | Empty Rice Stadium, Cloudy Day.jpg | An empty Rice Stadium on the Rice University campus in Houston, TX | 2020-03-01 | scene 12
+c103 | real | Textbook display 2 in Textbook Library, National Academy for Educational Researc | Textbook display in Textbook Library, National Academy for Educational Research, in Taipei, Taiwan, July 2024. | 2024-07-18 | scene 12
+c104 | real | Miling Students at Cebu City Library 2.jpg | Students and visitors focus on their studies inside Cebu City Public Library, making use of the quiet spaces and resourc | 2025-12-06 | scene 12
+c105 | real | 2018 Early College Scholars Graduation (28436269418).jpg | 2018 Early College Scholars Graduation | 2018-05-10 | scene 14
+c106 | real | SWC Bookstore clothes for sale 2.jpg | Clothes on display at SWC bookstore | 2026-09-22 | scene 1
+c107 | real | Alison Owings Book Signing Green Apple Books San Francisco September 2025.jpg | Alison Owings at her paperback launch for Mayor of the Tenderloin, Green Apple Books on the Park, San Francisco, Septemb | 2025-09-09 | scene 2
+c108 | real | Two Design Drawings for a Writing Desk MET DP803157.jpg | Drawing; Drawings | 18th centu | scene 3
+c109 | real | Professor John Williams AM at the Julia Gillard Public Lecture 2025 - 05.jpg | Professor John Williams AM at the Julia Gillard Public Lecture 2025 at Bonython Hall, Adelaide, 23 October. | 2025-10-23 | scene 4
+c110 | real | Breed lecture hall, Life Sciences Complex, Syracuse University 01.jpg | Life Sciences Complex houses the biology research labs and classrooms at Syracuse University. | 2023-10-14 | scene 4
+c111 | real | Navajo Times Publishing Company office, Window Rock, Arizona, January 2019.jpg | The office of the Navajo Times Publishing Company in Window Rock, Arizona. Photograph taken on 2019-01-22T23:09:50Z. | 2019-01-22 | scene 5
+c112 | real | Macintosh Computer Lab.jpg | An iMac computer lab at Bowling Green State University. iMacs are late 2015 Retina 5K 27 inch models | 2019-05-08 | scene 9
+c113 | real | Rice University Sally Port.jpg | Main entrance of Rice University campus, known as the sally port. Perspective from inside of academic quad. | 2018-02-19 | scene 12
+c114 | real | Textbook display 3 in Textbook Library, National Academy for Educational Researc | Textbook display in Textbook Library, National Academy for Educational Research, in Taipei, Taiwan, July 2024. | 2024-07-18 | scene 12
+c115 | real | Smiling Students at Cebu City Public Library.jpg | Smiles and camaraderie among students highlight the library as a welcoming space for collaboration, study, and discovery | 2025-12-06 | scene 12
+c116 | real | Arlington State College graduation ceremony (10007474).jpg | Arlington State College graduation ceremony. | circa 1950 | scene 14
+c117 | real | SWC Bookstore Textbooks 2.jpg | Textbooks for sale at SWC Bookstore | 2026-09-22 | scene 1
+c118 | real | Gay books banned by KDN (cropped).jpg | A display of 3 books containing queer &amp; sexual contents banned by the Ministry of Home Affairs of Malaysia / Kemente | 2024-11-23 | scene 3
+c119 | real | Two Design Drawings for a Writing Desk MET DP803158.jpg | Drawing; Drawings | 18th centu | scene 3
+c120 | real | Joy's last lecture.jpg |  | scene 4
+c121 | real | University of Otago Archway Lecture Theatre - 4.jpg | You can walk all the way around this building, but its other angles are rarely seen. The building and its interior corri | 2026-01-28 | scene 4
+c122 | real | 1101 Washington Ave Philadelphia PA Curtis Publishing Company Washington Avenue  | 1101 Washington Ave, Philadelphia PA - Curtis Publishing Company, Washington Avenue Historic District (Washington Avenue | 2016-08-18 | scene 5
+c123 | real | Interior of The Warehouse 09 books.jpg | Bookshelves of The Warehouse in Paraparaumu, New Zealand, including a BookTok section | 2026-07-02 | scene 5
+c124 | real | True Colors Bookstore (formerly Amazon Bookstore) cropped.jpg | This 2011 photo of True Colors Bookstore (formerly Amazon Bookstore) at its 4755 Chicago Avenue South location shows bot | 2012-03-05 | scene 6
+c125 | real | STS087-335-019 - STS-087 - Free-floating CD-ROM music discs - DPLA - c9f51c26791 | The original finding aid described this as: Description: CD-ROM music disc free-floats in front of an overhead flight de | 6 January  | scene 7
+c126 | real | Curtin Uni 408 lab COVID restricted.jpg | A university computer lab (Abacus Lab building 408 at Curtin University, Perth Western Australia) with various paper and | 2020-06-30 | scene 9
+c127 | real | Kobo Clara HD.jpg | E-Book-Reader | 2026-02-25 | scene 11
+c128 | real | Textbook display 1 in Textbook Library, National Academy for Educational Researc | Textbook display in Textbook Library, National Academy for Educational Research, in Taipei, Taiwan, July 2024. | 2024-07-18 | scene 12
+c129 | real | Focused Students at Cebu City Library.jpg | Students and visitors focus on their studies inside Cebu City Public Library, making use of the quiet spaces and resourc | 2025-12-06 | scene 12
+c130 | real | Price tag gun.jpg | A price tag gun or "Kimball gun" | 2026-10-20 | scene 14
+c131 | real | Naval Station Rota holds college graduation ceremony (9696844).jpg | NAVAL STATION ROTA, Spain (May 15, 2026) Service and family members celebrate during a college graduation ceremony onboa | Taken on 5 | scene 14
+c132 | real | SWC Bookstore Textbooks 1.jpg | Textbooks for sale at SWC Bookstore | 2026-09-22 | scene 1
+c133 | real | Joop Schaminée (Dutch botanist).jpg | Lecture by professor Joop Schaminée at VHL University (Velp, Arnhem). Schaminée is a Dutch authority in the field of pla | 2020-02-04 | scene 4
+c134 | real | The Haytian Building - Chicago World's Fair 1893.jpg | Published in January 1894 by The Historical Publishing Company, author J. W. Buel, this book contains 300 photographs of | 1893 | scene 5
+c135 | real | The Book Warehouse, Camden, 2 May-2014.jpg | 155 Camden High Street, Camden, London NW1 7JY May-2014 | 2014-05-02 | scene 5
+c136 | real | STS087-335-033 - STS-087 - Free-floating CD-ROM music discs - DPLA - 8249b09f6e9 | The original finding aid described this as: Description: CD-ROM music disc free-floats in front of an overhead flight de | 6 January  | scene 7
+c137 | real | Ali Kahlane au laboratoire de recherche du département Computer Science à Bruenl | Ali Kahlane in Brunel University Computer Science Lab on his Ph.D works | 2016-08-25 | scene 9
+c138 | real | Building of the United States Supreme Court.jpg | United States Supreme Court Building | 2024-06-01 | scene 10
+c139 | real | Lamu Fort Library2025.jpg | Lamu Fort Library Participants of Every Book Its Reader 2025 | 2025-04-04 | scene 11
+c140 | real | A seminar for studying the Jewish faith fot students who want to convert to Juda | A seminar for studying the Jewish faith fot students who want to convert to Judaism.One of the students. | Taken on 2 | scene 12
+v03 | VIDEO CLIP 6.7s, STOCK | VIDEO CLIP: Conference attendees in a hall Video | Conference attendees sit at tables and listen in an illuminated conference hall. conference, audience, meeting, attendee | scene 4
+v01 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Vintage typewriter mechanism close-up Video | Close-up of the metal typebars and keys of a vintage typewriter. typewriter, typing, writing, author, book, journalism,  | scene 3
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Reading books in a bookstore Video | Two people sit among bookstore shelves and read books. bookstore, book, reading, reader, bookshelf, literature, educatio | scene 2
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Vinyl Record Playing on a Turntable Video | Close-up of a vinyl record spinning as the turntable plays music. turntable, vinyl, old, music, retro, entertainment, re | scene 7
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Modern city skyline and skyscrapers Video | Elevated view of a modern city skyline and glass skyscrapers in warm evening light. skyscrapers, cityscape, urban, aeria | scene 5
+v07 | VIDEO CLIP 9.87s, STOCK | VIDEO CLIP: People browsing books at a book fair Video | People browse books at a book fair. bookstore, browsing, reading, literature, shopping, books, customers, shelves, book- | scene 8
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Woman studying at home with laptop Video | Woman studies on a laptop at home beside a vintage electric fan. woman, student, laptop, typing, study, homework, educat | scene 9
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: University campus aerial view Video | Drone aerial view gliding over a university campus in Kien Giang, Vietnam. university, campus, Kien-Giang-University, Vi | scene 10
+a01 | AI STILL | book-on-scale | a thick plain textbook with a blank cover sitting on an old shop scale, a blank price tag hanging from it, no text, no l | scene 1
+a02 | AI STILL | student-at-shelf | a student seen from behind in front of a tall shelf of thick books, one hand on a book, no text, no letters, no logos | scene 1
+a03 | AI STILL | two-books-same-size | two books of the same size side by side on a counter, one with a tiny blank tag and one with a huge blank tag, no text,  | scene 1
+a04 | AI STILL | balloon-and-stone | a thick textbook lifted high by a balloon while a small paperback sits on the ground next to it, no text, no letters, no | scene 2
+a05 | AI STILL | long-staircase-books | a long staircase made of books climbing out of the picture, no text, no letters, no logos | scene 2
+a06 | AI STILL | banknote-in-three | a blank banknote cut into three pieces of very different sizes on a table, scissors next to it, no text, no letters, no  | scene 3
+a07 | AI STILL | author-small-slice | a writer at a desk seen from behind with a very thin slice of cake on a plate, no text, no letters, no logos | scene 3
+a08 | AI STILL | professor-points-student-pays | a teacher seen from behind pointing at a big book while a student next to them holds out an empty wallet, no text, no le | scene 4
+a09 | AI STILL | restaurant-other-orders | a restaurant table where one person orders from a menu and another person holds the long blank bill, no text, no letters | scene 4
+a10 | AI STILL | four-big-doors | four huge doors in a row in a long wall, tiny people standing in front of them, no text, no letters, no logos | scene 5
+a11 | AI STILL | big-fish-books | one big fish made of book pages swimming behind several small fish, no text, no letters, no logos | scene 5
+a12 | AI STILL | old-book-new-hat | a thick old book on a table wearing a shiny new dust jacket, its twin without a jacket next to it, no text, no letters,  | scene 6
+a13 | AI STILL | pages-shuffled | loose book pages being shuffled like playing cards by two hands, no text, no letters, no logos | scene 6
+a14 | AI STILL | calendar-and-book | a wall calendar with torn pages next to a thick textbook, no text, no letters, no logos | scene 6
+a15 | AI STILL | plastic-wrapped-bundle | a textbook, a workbook and a disc wrapped tightly together in shiny plastic, no text, no letters, no logos | scene 7
+a16 | AI STILL | unopened-extras-drawer | an open desk drawer full of wrapped discs and workbooks nobody has opened, no text, no letters, no logos | scene 7
+a17 | AI STILL | book-with-footprints | a worn textbook walking on small legs from one student's hands to the next, no text, no letters, no logos | scene 8
+a18 | AI STILL | coins-only-once | a thick book with one coin slot, a long line of people passing it from hand to hand, no text, no letters, no logos | scene 8
+a19 | AI STILL | scratch-card-key | a hand scratching a plain card to reveal a small golden key, no text, no letters, no logos | scene 9
+a20 | AI STILL | laptop-with-padlock | an open laptop with a big padlock on the screen, a notebook and a pencil beside it, no text, no letters, no logos | scene 9
+a21 | AI STILL | burned-match | one used match next to a closed book, no text, no letters, no logos | scene 9
+a22 | AI STILL | parcels-across-sea | a row of wrapped book parcels crossing a blue sea on small paper boats, no text, no letters, no logos | scene 10
+a23 | AI STILL | same-book-two-tags | two identical thick books on two market stalls, one stall under palm trees and one in the snow, each with a blank tag of | scene 10
+a24 | AI STILL | big-tag-small-wallet | a huge blank price tag standing next to a small open wallet with a few coins, no text, no letters, no logos | scene 11
+a25 | AI STILL | line-walks-past-shelf | students seen from behind walking past a shelf of thick books toward a small library door, no text, no letters, no logos | scene 11
+a26 | AI STILL | open-book-tree | a large open book lying on grass with a small tree growing out of its pages, no text, no letters, no logos | scene 12
+a27 | AI STILL | free-book-hands | an open book being passed down from a library window to a hand below, no text, no letters, no logos | scene 12
+a28 | AI STILL | checklist-by-bag | a school bag next to a blank checklist with four empty boxes and a pencil, no text, no letters, no logos | scene 13
+a29 | AI STILL | old-edition-smile | an old worn textbook lying open in warm lamp light on a desk, no text, no letters, no logos | scene 13
+a30 | AI STILL | tag-in-pieces | a blank price tag cut into six pieces laid in a neat row on a wooden table, no text, no letters, no logos | scene 14
+a31 | AI STILL | book-closed-lamp | one thick closed book on an empty desk at night under a small lamp, no text, no letters, no logos | scene 14
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 38.1s)
+  0.40  Here's a chemistry book.
+  2.29  Paper, ink, a hard cover.
+  4.41  In 2015, an economics professor in Michigan found one like it in his own campus bookstore, and the price on it was four hundred dollars.
+  13.72  For one book, for one class.
+  16.05  Now walk over to the next shelf and pick up a novel.
+  19.44  Same paper, same ink, maybe twenty dollars.
+  22.93  So where does the rest of that money go?
+  25.47  Let's take the tag off this textbook and cut it into pieces, one reason at a time.
+  30.80  And there's a student in this story who found a way around it.
+  34.41  He ended up in front of the Supreme Court.
+SCENE 02 (length 43.7s)
+  0.40  First, is it just inflation?
+  2.81  Not even close.
+  4.55  NBC News went through the government's price records, from January 1977 to the summer of 2015.
+  12.61  Textbook prices had gone up one thousand and forty-one percent.
+  17.01  That's more than three times as fast as prices in general.
+  20.84  And it isn't because books got expensive.
+  23.65  Take 1998 to 2016.
+  27.08  In those eighteen years, college textbooks went up a hundred and eighty-one percent.
+  32.05  Ordinary books, the kind you read on a beach, got about four percent cheaper.
+  37.26  Same printers.
+  38.88  Same paper.
+  40.35  So the answer can't be the paper.
+SCENE 03 (length 37.2s)
+  0.40  Let's see who gets paid.
+  2.21  The college stores have their own association, and it worked out a typical split.
+  7.18  Say the book costs a hundred dollars.
+  9.83  About twelve go to the author.
+  12.05  About twenty-three go to the store, for the shelves, the staff and the lights.
+  17.00  And the biggest piece, around sixty-five dollars, goes to the publisher.
+  21.87  To be fair, that isn't all profit.
+  24.58  It has to pay for editors, artists, printing, and all the books that never sell.
+  29.57  But it tells us which door to knock on.
+  32.15  Why can a publisher charge that much, and still sell the book?
+SCENE 04 (chapter card: THE PERSON WHO PICKS) (length 38.4s)
+  0.40  Reason one.
+  1.73  The person who picks the book doesn't pay for it.
+  4.79  Imagine a restaurant where somebody else orders your dinner, and you get the bill.
+  9.52  That's a college class.
+  11.54  The professor chooses, the student buys.
+  14.53  And you can't swap it for a cheaper one, because the homework is on page two hundred and twelve of this book, not that one.
+  21.71  Most professors aren't being cruel.
+  24.21  Often, they just don't know.
+  26.35  In one survey, seventy-seven percent of them said the sales people from the publishers don't bring up the price on their own.
+  33.22  And when professors did ask, only four in ten got an answer.
+SCENE 05 (chapter card: FOUR NAMES) (length 39.8s)
+  0.40  Reason two.
+  1.77  There aren't many places to shop.
+  4.13  Four companies, Pearson, Cengage, Wiley and McGraw-Hill, hold more than eighty percent of the college textbook market in America.
+  12.29  That's from a 2016 report by a student group.
+  16.15  In 2019, two of the four even wanted to become one.
+  20.55  That deal was called off a year later.
+  23.16  And the same report says the big publishers tend to stay out of each other's best subjects.
+  28.30  So a professor looking for a new book for a big first-year class may have less choice than you'd think.
+  34.13  When there are only a few shops in town, nobody's in a hurry to have a sale.
+SCENE 06 (chapter card: THE NEW EDITION) (length 44.3s)
+  0.40  Reason three.
+  1.84  The book you need is always the new one.
+  4.48  Most big publishers bring out a new edition every three or four years.
+  9.23  In some subjects, like math, it's even more often.
+  13.06  And how fast does math change?
+  15.60  Student groups compared the prices.
+  18.19  A new edition cost twelve percent more than the last one, and fifty-eight percent more than a used copy of it.
+  24.89  Then they asked the teachers whether those new editions were needed.
+  28.57  Three out of four said only half of the time, or less.
+  32.31  The publishers see it differently.
+  34.51  They say teachers ask for the updates.
+  37.10  But look at what a new edition does to the old one.
+  40.30  Last year's book is suddenly the wrong book.
+SCENE 07 (chapter card: THE SHRINK-WRAP) (length 44.8s)
+  0.40  Reason four.
+  1.83  You're not only buying a book.
+  3.89  In 2005, the investigators who work for Congress tried to find out why textbook prices had nearly tripled since 1986.
+  12.81  Their answer was the extras.
+  15.04  Workbooks, discs, websites, tests, teaching tools.
+  18.99  Publishers had spent more and more on them, and that money ended up in the price.
+  24.21  Sometimes it all came in one sealed package.
+  27.63  Student groups found that a bundle like that cost ten to fifty percent more than the book alone.
+  32.98  And do professors use the extras?
+  35.60  Sixty-five percent said rarely, or never.
+  38.96  It's like paying for a hotel breakfast, every day, and eating at home.
+SCENE 08 (chapter card: THE BOOK THAT COMES BACK) (length 41s)
+  0.40  Reason five is the strangest one.
+  2.90  Every textbook has an enemy, and it's the same textbook, one year older.
+  7.99  You finish the class, you sell the book back.
+  11.11  If your college needs it again, the store might give you half of what you paid.
+  15.54  If not, it could be as little as five percent.
+  18.85  Then it's sold again, and again.
+  21.27  The store earns a little every time.
+  23.62  The publisher earns nothing.
+  25.67  It gets paid once, on the day the book is new.
+  28.98  So it has to make its money in that first sale, before the used copies arrive.
+  33.86  A high price sends students to used books.
+  36.91  And the used books push the new price up again.
+SCENE 09 (chapter card: THE CODE) (length 42.3s)
+  0.40  And then somebody found a way to stop the used book.
+  3.70  Reason six is a small piece of paper, with a password on it.
+  7.93  It's called an access code.
+  10.11  You need it to get into the website, and for many classes, the website is where the homework is.
+  16.04  But the code works once.
+  18.13  So you can't borrow it, you can't share it, and next year's student can't buy it from you.
+  23.32  A group that campaigns for students told the story of one young woman in Maryland.
+  28.14  Her code cost a hundred dollars, and she didn't have it.
+  31.97  The homework was twenty percent of her grade.
+  34.82  So she sat down and worked out how well she'd have to do on everything else, if she simply took the zero.
+SCENE 10 (length 47.9s)
+  0.40  Now, the student I promised you.
+  2.76  In 1997, Supap Kirtsaeng came from Thailand to study math at Cornell.
+  8.46  He noticed something odd.
+  10.31  The very same kind of textbooks cost far more in America than they did back home.
+  15.41  The publishers printed editions for sale abroad, and those were cheaper.
+  19.94  So he asked his family for help.
+  22.37  They bought the books in Thailand, and mailed them over.
+  25.84  He sold them on eBay, and took in one point two million dollars.
+  30.26  Wiley, the publisher, took him to court, and won twice.
+  34.61  He didn't give up.
+  36.22  In 2013, the Supreme Court decided, six to three, that he was allowed.
+  42.11  If you buy a real book, anywhere in the world, it's yours, and you can sell it.
+SCENE 11 (length 43.5s)
+  0.40  So here's the twist.
+  2.23  While the price on the shelf kept climbing, students quietly stopped paying it.
+  7.13  They rented.
+  8.42  They shared.
+  9.72  They bought the digital version.
+  11.79  One recent count puts the real spending at about three hundred and forty dollars for a whole year of classes, and the school year that ended in 2023 was the lowest in nearly twenty-five years.
+  23.25  Even a manager at McGraw-Hill said it out loud: prices had "spun out of control". But there's another reason that number is low.
+  31.92  In 2014, two out of three students told a survey they'd gone without a book they needed, because of the price.
+  39.29  A bill can also get smaller because you didn't eat.
+SCENE 12 (length 44.3s)
+  0.40  And some people decided to try something else.
+  3.50  In 2012, a group at Rice University in Texas put a physics textbook on the internet.
+  9.73  It was written by experts and checked by experts, like any other.
+  13.83  The price was zero.
+  15.64  They called the project OpenStax, and they kept going, until they had a book for each of the twenty-five biggest college courses.
+  23.30  By 2024 they said seven million students had used them, and that it had saved almost three billion dollars.
+  30.44  It isn't magic.
+  32.05  It was paid for by large charities, and there isn't a free book for every class.
+  37.28  But it answers our first question.
+  39.66  A textbook doesn't have to cost four hundred dollars.
+SCENE 13 (length 32.7s)
+  0.40  So what does this mean if you're the one with the list?
+  3.44  Don't buy anything before the first class.
+  6.27  Ask whether last year's edition is fine, because very often it is.
+  10.92  Look for the book in the library, or for rent.
+  14.06  Before you pay for a code, ask if the homework really needs it.
+  18.07  And some colleges now add the books to your bill automatically.
+  21.90  Check for that, because you can often say no.
+  25.13  If you happen to be the professor, there's one thing that costs you nothing.
+  29.16  Look at the price before you choose.
+SCENE 14 (length 27s)
+  0.40  Put the pieces back together, and you can read the tag.
+  4.08  A book chosen by someone who doesn't pay.
+  6.88  Sold by a few companies.
+  8.96  Replaced every few years.
+  11.12  Packed with extras, chased by its own used copies, and locked with a code.
+  16.05  The paper was never the expensive part.
+  18.91  You're paying four hundred dollars because, for one class, in one semester, you're not allowed to choose another book.

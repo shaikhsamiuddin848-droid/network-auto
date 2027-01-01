@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:20:55.595Z",
+ "updated": "2027-01-01T13:23:20.036Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4439,21 +4439,21 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
-    "plan": "todo",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T13:07:39.892Z",
-   "stage": "renders",
-   "stageStatus": "failed",
-   "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "since": "2027-01-01T13:12:38.282Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
    "title": "Why One College Textbook Can Cost $400",
-   "updated": "2027-01-01T13:07:39.892Z",
+   "updated": "2027-01-01T13:12:38.282Z",
    "preview": null,
    "final": null
   },
@@ -4472,7 +4472,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4480,13 +4480,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T13:18:54.611Z",
+   "since": "2027-01-01T13:23:18.272Z",
    "stage": "renders",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "error": null,
    "title": "Why Namibia Has a Long Arm Across Africa",
-   "updated": "2027-01-01T13:18:54.611Z",
+   "updated": "2027-01-01T13:23:18.273Z",
    "preview": null,
    "final": null
   }
