@@ -1883,5 +1883,15 @@
   "url": "",
   "at": "2027-01-01T20:21:39.992Z",
   "from": "network-hq"
+ },
+ {
+  "id": "a6376865-7ae0-49b7-9117-bf64b28e733b",
+  "type": "approve",
+  "slug": "price-explained--why-textbooks-cost-so-much",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T20:38:26.366Z",
+  "from": "network-hq"
  }
 ]
