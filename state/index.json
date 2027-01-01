@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:27:07.290Z",
+ "updated": "2027-01-01T21:35:54.445Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4494,7 +4494,7 @@
    "slug": "price-explained--why-housing-is-unaffordable",
    "channel": "price-explained",
    "topic": "Why housing is unaffordable",
-   "status": "active",
+   "status": "done",
    "added": "2027-01-01",
    "youtube": null,
    "uploadedAt": null,
@@ -4508,20 +4508,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2027-01-01T21:16:40.184Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Why a Normal House Now Costs Five Years of Pay",
-   "updated": "2027-01-01T21:16:40.184Z",
+   "updated": "2027-01-01T21:34:51.278Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-housing-is-unaffordable/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-housing-is-unaffordable/price-explained--why-housing-is-unaffordable.mp4"
   },
   {
    "slug": "price-explained--why-rent-keeps-rising",

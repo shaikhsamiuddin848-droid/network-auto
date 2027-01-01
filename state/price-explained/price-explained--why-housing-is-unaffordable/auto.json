@@ -102,28 +102,47 @@
    "seconds": 1811
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T21:16:40.184Z"
+   "at": "2027-01-01T21:25:14.263Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T20:35:13.522Z"
+   "at": "2027-01-01T21:34:41.478Z",
+   "started": "2027-01-01T21:25:14.302Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/53202088610"
+   },
+   "seconds": 566
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T20:35:13.523Z"
+   "at": "2027-01-01T21:34:41.477Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/price-explained--why-housing-is-unaffordable.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T20:35:13.525Z"
+   "at": "2027-01-01T21:34:51.277Z",
+   "started": "2027-01-01T21:34:41.478Z",
+   "result": {
+    "descriptionChars": 2876,
+    "chapters": 8,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 9
   }
  },
  "log": [
@@ -201,7 +220,17 @@
    "at": "2027-01-01T15:59:33.983Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 121 shots · 8.6 min · real 44% · AI 21% · graphics 31% · stock 4% · 5 video clips (real ≥ 10% required)"
+  },
+  {
+   "at": "2027-01-01T21:25:14.263Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T21:34:41.477Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T21:16:40.184Z"
+ "updated": "2027-01-01T21:34:51.278Z"
 }
