@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:44:26.918Z",
+ "updated": "2027-01-01T12:09:16.226Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4243,20 +4243,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T09:02:30.041Z",
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2027-01-01T12:08:50.549Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Why US Healthcare Costs $16,667 a Person",
-   "updated": "2027-01-01T11:30:02.154Z",
-   "preview": null,
+   "updated": "2027-01-01T12:08:50.549Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-us-healthcare-is-so-expensive/draft-preview.mp4",
    "final": null
   },
   {

@@ -87,14 +87,24 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 136 shots · 9.3 min · real 33% · AI 35% · graphics 27% · stock 5% · 6 video clips (real ≥ 10% required)"
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
    "note": "script made longer",
-   "at": "2027-01-01T09:02:30.041Z"
+   "at": "2027-01-01T12:08:50.548Z",
+   "started": "2027-01-01T11:43:55.119Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-us-healthcare-is-so-expensive/draft-preview.mp4",
+    "realPct": 39,
+    "aiPct": 34,
+    "warnings": 35,
+    "summary": "140 shots · 9.3 min · real 39% · AI 34% · graphics 23% · stock 4% · 5 video clips · 8 mood shots (real ≥ 10% required)"
+   },
+   "seconds": 1494
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2027-01-01T12:08:50.549Z"
   },
   "delivery": {
    "status": "todo"
@@ -303,5 +313,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 136 shots · 9.3 min · real 33% · AI 35% · graphics 27% · stock 5% · 6 video clips (real ≥ 10% required)"
   }
  ],
- "updated": "2027-01-01T11:30:02.154Z"
+ "updated": "2027-01-01T12:08:50.549Z"
 }
