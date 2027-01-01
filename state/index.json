@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:26:13.126Z",
+ "updated": "2027-01-01T10:25:43.825Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3843,7 +3843,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "done",
     "renders": "done",
     "plan": "todo",
@@ -3853,13 +3853,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T10:05:25.169Z",
-   "stage": "voice",
-   "stageStatus": "failed",
-   "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "since": "2027-01-01T09:53:53.574Z",
+   "stage": "plan",
+   "stageStatus": "todo",
+   "who": "claude",
+   "error": null,
    "title": "Roraima: seis días en la isla del cielo",
-   "updated": "2027-01-01T10:05:25.169Z",
+   "updated": "2027-01-01T10:12:34.330Z",
    "preview": null,
    "final": null
   },
