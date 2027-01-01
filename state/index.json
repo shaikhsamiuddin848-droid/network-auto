@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:20:13.649Z",
+ "updated": "2027-01-01T09:24:54.702Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3761,7 +3761,7 @@
    "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
    "updated": "2027-01-01T08:38:11.329Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-northwest-angle-a-map-mistake-that-stuck/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -3794,7 +3794,7 @@
    "error": null,
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
    "updated": "2027-01-01T08:27:28.294Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -4176,20 +4176,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T00:38:01.847Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "The Store That Sold Everything, Even Houses",
-   "updated": "2027-01-01T00:38:01.847Z",
+   "updated": "2027-01-01T09:14:26.151Z",
    "preview": null,
    "final": null
   },
