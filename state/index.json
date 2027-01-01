@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:36:22.989Z",
+ "updated": "2027-01-01T09:36:49.707Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3761,7 +3761,7 @@
    "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
    "updated": "2027-01-01T08:38:11.329Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-northwest-angle-a-map-mistake-that-stuck/draft-preview.mp4",
    "final": null
   },
   {
@@ -3801,7 +3801,7 @@
    "slug": "crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim",
    "channel": "crooked-borders",
    "topic": "Bir Tawil: the land two countries refuse to claim",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-30",
    "youtube": null,
    "uploadedAt": null,
@@ -3815,20 +3815,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2027-01-01T09:19:33.512Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
-   "updated": "2027-01-01T09:19:33.512Z",
+   "updated": "2027-01-01T09:35:52.888Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim.mp4"
   },
   {
    "slug": "planeta-extrano--roraima-the-island-in-the-sky",
@@ -4355,7 +4355,7 @@
    "error": null,
    "title": "How 9,094 Blockbusters Became One",
    "updated": "2027-01-01T09:16:11.994Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--blockbuster-s-last-store/draft-preview.mp4",
    "final": null
   },
   {
