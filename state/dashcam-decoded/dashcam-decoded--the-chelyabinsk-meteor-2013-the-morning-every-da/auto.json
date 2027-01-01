@@ -38,11 +38,16 @@
    "error": null
   },
   "voice": {
-   "status": "running",
+   "status": "done",
    "error": null,
    "started": "2027-01-01T11:33:31.161Z",
-   "at": "2027-01-01T11:33:31.163Z",
-   "note": "run on the PC (repo secret AI33_API_KEY missing)"
+   "at": "2027-01-01T11:38:39.622Z",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)",
+   "result": {
+    "credits": 0,
+    "minutes": 10.9
+   },
+   "seconds": 308
   },
   "photos": {
    "status": "todo"
@@ -191,5 +196,5 @@
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
   }
  ],
- "updated": "2027-01-01T11:33:31.163Z"
+ "updated": "2027-01-01T11:38:39.622Z"
 }
