@@ -1,0 +1,340 @@
+You are the picture editor for the faceless YouTube channel PRICE EXPLAINED (English, engine E3 Cartoon). Video: "The Average Rent Is $1,545. Here's Who Gets It.".
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "PRICE TAG": giant tag cut down to $0, each cut a reason
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): num (PRICE TAG), bars (WHERE THE MONEY GOES).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 10% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 4–6 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: veranosensual, backedvibesclean, foxtalewaltzpart1instrumental, morning.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Apartment hallway.jpg | carpeted hallway of a DC apartment building | 6 January  | scene 1
+c002 | real | House cat sitting next to apartment entrance door looking off to side.jpg | House cat sitting next to apartment entrance door looking off to side | 2018-06-13 | scene 1
+c003 | real | Iceberg in North Star Bay, Greenland.jpg | For five years, Jeremy Harbeck has worked as a support scientist for NASA’s Operation IceBridge, an airborne mission to  | 2015-03-21 | scene 1
+c004 | real | Ommoordwonen.nl "APPARTMENTEN TE HUUR" sign, Ommoord, Rotterdam (2021) 08.jpg | A large local real-estate agent sign stating "APPARTEMENTEN TE HUUR" ("Apartments for rent"), that is located in the Rot | 2021-01-11 | scene 2
+c005 | real | Le Latté Québec.jpg | Le Latté apartment buildings in Quebec City. | 2025-06-24 | scene 2
+c006 | real | Lilly Ledbetter speaks about the Paycheck Fairness Act.jpg | 11 years after the #LillyLedbetter Fair Pay Act was signed into law, we still have work to be done to end the gender wag | 2020-01-29 | scene 2
+c007 | real | DollarRiosClose.jpg | A close-up of a United States fifty-dollar bill showing the signature of Rosa Gumataotao Rios. | 2024-03-24 | scene 3
+c008 | real | Sky Dragon Apartment Complex - Shenzhen.jpg | Sky Dragon Apartment Complex , Senzhen, China 2002 | 2002 | scene 3
+c009 | real | Leasing office lobby sign.jpg | Lobby sign mounted on a wall indoors displaying a leasing office's logo. | 2024-10-01 | scene 3
+c010 | real | September 14 2001.jpg | New York, N.Y. (Sept. 14, 2001) – What is left of the south tower of the World Trade Center in New York City, stands lik | Taken on 1 | scene 4
+c011 | real | Kamala Harris announces the creation of a Mortgage Fraud Strike Force to Protect | Attorney General Kamala Harris announces the creation of a Mortgage Fraud Strike Force to Protect Homeowners. Los Angele | 2011-05-23 | scene 4
+c012 | real | PozegaDubrovacka 20210625-steta-od-tuce-na-krovu-i-boru-1.jpg | The hail caused extensive damage to homes, and other property in Požega on June 25th 2021. | 2021-07-01 | scene 5
+c013 | real | Skylight in the abandoned City Hall Station (32155).jpg | The defunct City Hall subway station in New York City, closed since 1945. The station has several skylights. Most of the | Taken on 3 | scene 6
+c014 | real | Average change from Trump's tax policies in 2026. Tax change by income group in  | Trump signed the One Big Beautiful Bill Act on July 4, 2025. ITEP estimates Trump's taxes on Feb 23, 2026, and combines  | 2024-10-09 | scene 6
+c015 | real | Münster, Observantenkirche -- 2021 -- 9112.jpg | Illuminated window of the Observant Church in Münster, North Rhine-Westphalia, GermanyThe Observant Church in Münster wa | Taken on 1 | scene 6
+c016 | real | Luxury apartment building in Tehran.jpg | Tall luxury appartment home building in Tehran | 2015-07-03 | scene 7
+c017 | real | Apartment balconies, Kanalvägen and Floragatan, Örebro.jpg | Apartment balconies, Kanalvägen and Floragatan, Örebro | 2022-06-19 | scene 7
+c018 | real | Interior, fifth floor lobby, Department of Justice Building, Washington, D.C LCC | Title: Interior, fifth floor lobby, Department of State, Harry S. Truman Building, Washington, D.C Physical description: | Taken on 9 | scene 8
+c019 | real | Tower Crane on Austin High Rise 2020.jpg | A tower crane on the Alexan Waterloo apartment tower under construction at 700 East 11th Street, Austin, Texas, United S | Taken on 1 | scene 9
+c020 | real | “Save and Strengthen Rent Control” Brooklyn.jpg | “Save and Strengthen Rent Control” flyer from the Community Council on Housing; 1964 | 1964 | scene 10
+c021 | real | Minnesota State Capitol, Saint-Paul.jpg | Minnesota State Capitol in Saint-Paul. | Taken on 1 | scene 10
+c022 | real | William Dean Howells House (Cambridge, MA).JPG | Photograph of William Dean Howells house, 37 Concord Avenue, Cambridge, Massachusetts, USA. Howells and family lived in  | 2007-04 | scene 10
+c023 | real | One-by-five Apartments Austin, TX.jpg | This is a picture of apartments buildings in Austin, Texas. | 2019-02-23 | scene 11
+c024 | real | Apartment Building (1929) at 3021 James Ave S, Minneapolis, MN.jpg | Apartment Building (1929) at 3021 James Ave S, Minneapolis, MN. Architect C. J. Bard. The north/south avenues east of La | 2026-12-27 | scene 11
+c025 | real | Living room in apartment of Condomínio do Edifício Zaher, Le Blond, Rio de Janei | Living room in apartment of Condomínio do Edifício Zaher, Le Blond, Rio de Janeiro, Brazil | 2024-06-21 | scene 12
+c026 | real | Modern four-storey brick apartment building, Stanley Wharf at Rochester Riversid | Modern four-storey brick apartment building, Stanley Wharf at Rochester Riverside, Rochester, Kent, England, at night, s | 2025-10-15 | scene 13
+c027 | real | Apartment hallway in Havana.jpg | An open air hallway on the third floor of an apartment building in Havana. | 2023-07-08 | scene 1
+c028 | real | Apartment doors.jpg | Looking through an empty apartment to the hall and the door to another apartment, Los Angeles, CA | Taken on 2 | scene 1
+c029 | real | Ommoordwonen.nl "APPARTMENTEN TE HUUR" sign, Ommoord, Rotterdam (2021) 03.jpg | A large local real-estate agent sign stating "APPARTEMENTEN TE HUUR" ("Apartments for rent"), that is located in the Rot | 2021-01-11 | scene 2
+c030 | real | Kenttätie 22 Oulu 20250330.jpg | The Kenttätie 22 apartment building in Intiö, Oulu was completed in 1958. | Taken on 3 | scene 2
+c031 | real | MalerbaCurrency.jpg | A close-up of a United States five-dollar bill featuring Lynn Malerba's signature. | 2024-04-07 | scene 3
+c032 | real | Luxury Apartment Complex in Stalis Crete.jpg | Luxury Apartment Complex in Stalis Crete | 2026-04-13 | scene 3
+c033 | real | Lower Manhattan from Staten Island Ferry Jan 2006.jpg | A panorama of Lower Manhattan as viewed from the Staten Island Ferry. This is a composite of 12 segments stitched togeth | 2006-01 | scene 4
+c034 | real | FEMA - 44372 - FEMA PA officer documenting damage to a hail damaged roof in OK.j | Moore, OK, May 25, 2010 -- FEMA Public Assistance Officer Ron Crow, a member of a Preliminary Damage Assessment team, do | 2010-05-25 | scene 5
+c035 | real | Town hall, Christchurch City, New Zealand.jpg | Town hall, Christchurch City, New Zealand | 2020-10-15 | scene 6
+c036 | real | Derelict residential building in Rerik-West, SW view, 2026-09-07.jpg | Derelict residential building in the historic garden city of Rerik-West on Wustrow, Mecklenburg-Western Pomerania, Germa | Taken on 7 | scene 6
+c037 | real | Aris Market Square, Houston, Texas.jpg | Aris Market Square, a "luxury" apartment building at 409 Travis Street, Houston, Texas | 2024-02-11 | scene 7
+c038 | real | Apartment balconies Lordship Lane Tottenham, London, England 1.jpg | Balconies of a block of flats on Lordship Lane in Tottenham, Haringey, London, England.Mobile device view: Wikimedia (Ap | 2020-04-07 | scene 7
+c039 | real | Interior, fifth floor lobby, Department of Justice Building, Washington, D.C LCC | Title: Interior, fifth floor lobby, Department of State, Harry S. Truman Building, Washington, D.C Physical description: | Taken on 9 | scene 8
+c040 | real | King's Cross Central development tower cranes, London, England 11 crane cabin.jp | King's Cross Central development tower crane cabin off Kings Boulevard, north from King's Cross and St Pancras mainline  | 2019-03-26 | scene 9
+c041 | real | Moving Truck Unloading on a Residential Street in Gramercy, Manhattan, New York  | A moving truck with its door open and boxes inside is parked on a residential street at a crosswalk. Photographed by Ana | 2026-10-26 | scene 9
+c042 | real | Protest in support of rent control in Boston, May 2023 (53927239182).jpg | Boston Rent Control Protest | 2023-05-06 | scene 10
+c043 | real | 2528 Massachusetts Avenue - Cambridge, MA - DSC04994.jpg | "House shop" on Massachusetts Avenue - Cambridge, Massachusetts, USA. An existing house retrofitted with an add-on shop  | 2026-11-03 | scene 10
+c044 | real | Union Tpke Austin St td (2025-04-04) 03 - The Austin (78-29 Austin Street).jpg | Looking at The Austin apartments (78-29 Austin Street) behind and adjacent to the Kew-Forest School, at the southeast co | 2025-04-04 | scene 11
+c045 | real | Apartment Building (1929) at 3028 James Ave S, Minneapolis, MN.jpg | Apartment Building (1929) at 3028 James Ave S, Minneapolis, MN. Architect C. J. Bard. The north/south avenues east of La | 2026-12-27 | scene 11
+c046 | real | U S and Polish Officials Sign Apache Lease Agreement (8905933).jpg | Chargé d’Affaires, Daniel Lawton gives a speech during the Apache Initiative lease signing event, Feb. 27, 2025 in Inowr | Taken on 2 | scene 12
+c047 | real | Prime Minister Sheikh Hasina virtually witnesses handover of apartment keys to b | On Thursday, July 23, 2020, Prime Minister Sheikh Hasina virtually witnessed the handover of apartment keys to beneficia | 23 July 20 | scene 12
+c048 | real | Shattered light fixture 3.jpg | A shattered ceiling light fixture on a bamboo floor mat. The lamp was a semi flush mounted light fixture with a shallow  | 2018-11-27 | scene 12
+c049 | real | Apartment building facing the Eiffel Tower 3.jpg | Apartment building facing the Eiffel Tower | 30 April 2 | scene 13
+c050 | real | 202507 藍色時刻在淡水河左岸的公寓大廈建物群 01.jpg | Riverside tall apartments the left bank of the Tamsui River in Bali dist., New Taipei City in the evening | 2025-07-13 | scene 13
+c051 | real | Christmas wreaths at apartment door in Sherwood, Queensland, 2026, 01.jpg | Christmas wreaths at apartment door in Sherwood, Queensland, 2026 | 2026-12-21 | scene 1
+c052 | real | Ommoordwonen.nl "APPARTMENTEN TE HUUR" sign, Ommoord, Rotterdam (2021) 02.jpg | A large local real-estate agent sign stating "APPARTEMENTEN TE HUUR" ("Apartments for rent"), that is located in the Rot | 2021-01-11 | scene 2
+c053 | real | Le Diem - Charlesbourg 11-2026.jpg | Aerial view of the Le Diem residential buildings, under construction in Charlesbourg, Quebec City. | 2026-11-30 | scene 2
+c054 | real | JanetYellenMoney.jpg | A close-up of a United States five-dollar bill featuring Janet Yellen's signature. | 2024-04-07 | scene 3
+c055 | real | Apartment Complex at Night.jpg | Apartment Complex at Night | 2012-10-18 | scene 3
+c056 | real | Office of Leasing, Operations, and Property Management (OLOPM) Leadership Retrea | Office of Leasing, Operations, and Property Management (OLOPM) Director Scott Davis and Deputy Director Carla Stuckey le | Taken on 5 | scene 3
+c057 | real | Riksdagen September 2014 02.jpg | Sveriges riksdag (house of parlament). | 2014-09-20 | scene 4
+c058 | real | 100 ARW assists transient Airmen (6184582).jpg | Staff Sgt. Matthew Little, 100th Civil Engineer Squadron base infrastructure assessment team, checks a breaker in the bo | Taken on 2 | scene 5
+c059 | real | FEMA - 44371 - FEMA PA inspection of a hail damaged roof in OK.jpg | Moore, OK, May 25, 2010 -- Ron Crow, a FEMA public assistance officer and member of a local/county/state/federal Prelimi | 2010-05-25 | scene 5
+c060 | real | Zürich view Quaibrücke 20200702.jpg | High-resolution view of Zurich from the Quaibrücke, downstream the Limmat river. This view shows some of the most import | 2020-07-02 | scene 6
+c061 | real | Public school building in Devils Lake, N.D., 1898.jpg | Exterior view of a large three-story building, identified as the public school in Devils Lake, North Dakota. A few small | 1898date Q | scene 6
+c062 | real | Harbour Front Residence By The Three Sisters Lamp.jpg | An Apartment building in saint john | 2026-02-16 | scene 7
+c063 | real | Balconies of a Sapporo apartment building.jpg | Balconies of a Sapporo apartment building | 2011-12-10 | scene 7
+c064 | real | Main Library, Robert F. Kennedy Department of Justice Building, Washington, D.C  | Title: Department of State, Harry S. Truman Building, Washington, D.C Physical description: 1 photograph : digital, TIFF | Taken on 9 | scene 8
+c065 | real | King's Cross Central development tower cranes, London, England 06 crane cabin.jp | King's Cross Central development tower crane cabin on Kings Boulevard, north from King's Cross and St Pancras mainline r | 2019-03-26 | scene 9
+c066 | real | Men protest against rent increases and call for rent control (5279450638).jpg | Title: Men protest against rent increases and call for rent control Date: 1950s Estimated Photographer: Unknown Photo ID | 2010-10-01 | scene 10
+c067 | real | 2534 Massachusetts Avenue - Cambridge, MA - DSC04998.jpg | "House shop" on Massachusetts Avenue - Cambridge, Massachusetts, USA. An existing house retrofitted with an add-on shop  | 2026-11-03 | scene 10
+c068 | real | Lexington Motor Inn Austin Texas Front 2026.jpg | The Lexington Apartments and Motor Inns in Austin, Texas, United States was built in 1968. It was listed on the National | Taken on 7 | scene 11
+c069 | real | Apartment Building (1929) at 3021 James Ave S, Minneapolis, MN 04.jpg | Apartment Building (1929) at 3021 James Ave S, Minneapolis, MN. Architect C. J. Bard. The north/south avenues east of La | 2026-12-27 | scene 11
+c070 | real | U S and Polish Officials Sign Apache Lease Agreement (8905911).jpg | Polish Deputy Prime Minister, Minister of National Defense, Władysław Kosiniak-Kamysz gives a speech after signing a lea | Taken on 2 | scene 12
+c071 | real | 2825 Glenmore Avenue, Dormont, 2024-12-29.jpg | Apartment building on Glenmore Avenue at Key Avenue in Dormont, Pennsylvania | 2024-12-29 | scene 12
+c072 | real | Dülmen, Alte Brennerei Löhning -- 2015 -- 8609-13.jpg | Interior (apartment) of the old distillery Löhning, Dülmen, North Rhine-Westphalia, GermanyThe Löhning distillery was a  | Taken on 1 | scene 12
+c073 | real | 202507 藍色時刻在淡水河左岸的公寓大廈建物群 02.jpg | Riverside tall apartments the left bank of the Tamsui River in Bali dist., New Taipei City in the evening | 2025-07-13 | scene 13
+c074 | real | Hallway to the stairs of Pallaksentie 1 in Mellunkylä, Mellunmäki, Helsinki, 202 | The hallway to the stairs of the middle building of Pallaksentie 1 to be demolished in the future in Mellunkylä, Mellunm | 2023-04-12 | scene 1
+c075 | real | Christmas wreaths at apartment door in Sherwood, Queensland, 2026, 02.jpg | Christmas wreaths at apartment door in Sherwood, Queensland, 2026 | 2026-12-21 | scene 1
+c076 | real | Ommoordwonen.nl "APPARTMENTEN TE HUUR" sign, Ommoord, Rotterdam (2021) 04.jpg | A large local real-estate agent sign stating "APPARTEMENTEN TE HUUR" ("Apartments for rent"), that is located in the Rot | 2021-01-11 | scene 2
+c077 | real | Vista aérea de la Zona Arqueológica de Tlatelolco.jpg | Aerial view of the Tlatelolco Archaeological Zone, Cuauhtémoc district, Mexico City, Mexico. | 2023-10-04 | scene 2
+c078 | real | She's all i got by johnny paycheck US single side A.tif | "She's All I Got" (matrix/runout #ZSS 155353) sung by Johnny Paycheck, written by Gary U.S. Bonds and Jerry Williams Jr. | 1971 | scene 2
+c079 | real | Mnuchin.jpg | A close-up of a United States twenty-dollar bill, featuring the signature of Steven Mnuchin. | 2024-03-31 | scene 3
+c080 | real | Apartment Complex in Kazerun.jpg | A Apartment Complex in Kazerun (Iran) | 2025-01-19 | scene 3
+c081 | real | Office of Leasing, Operations, and Property Management (OLOPM) Leadership Retrea | Office of Leasing, Operations, and Property Management (OLOPM) Director Scott Davis and Deputy Director Carla Stuckey le | Taken on 5 | scene 3
+c082 | real | Bank of America Building Baltimore MD1.jpg | The Bank of America Building from the east, 10 Light Street, Baltimore, Maryland, USA. 414 Water Street is at the far ri | 2023-11-08 | scene 4
+c083 | real | Green Bay July 2024 132 (Executive Mortgage).jpg | Executive Mortgage in Green Bay, Wisconsin (United States). | Taken on 1 | scene 4
+c084 | real | 100 ARW assists transient Airmen (6184586).jpg | Staff Sgt. Matthew Little, 100th Civil Engineer Squadron base infrastructure assessment team, points at a gauge in the b | Taken on 2 | scene 5
+c085 | real | PosljediceTuce Pozega20210625.jpg | The hail storm in Požega June 25th 2021. caused significant damage to the roofs, houses, plants and vehicles. | 2021-06-25 | scene 5
+c086 | real | Clarksburg High School building MD MCPS 2023-08-20 11-14-16.jpg | The Clarksburg High School building and parking lot. Clarksburg H.S. is part of the Montgomery County Public Schools sys | 2023-08-20 | scene 6
+c087 | real | Pond & luxury buildings in the Joysana Retreat, a resort in Oinam town, near Nam | Pond &amp; luxury buildings in the Joysana Retreat, a resort in Oinam town, near Nambol town, in Manipur state (Kangleip | 2024-10-28 | scene 7
+c088 | real | INDX Condos (70 Temperance Street), Toronto, Ontario, 2025-08-25.jpg | INDX Condos (70 Temperance Street), Toronto, Ontario, Canada, 2025-08-25; detail of central window with loft balconies | 2025-08-25 | scene 7
+c089 | real | U.S. Department of Justice headquarters, August 12, 2006.jpg |  | scene 8
+c090 | real | King's Cross Central development tower cranes, London, England 05 crane cabin.jp | King's Cross Central development tower crane cabin on Kings Boulevard, north from King's Cross and St Pancras mainline r | 2019-03-26 | scene 9
+c091 | real | Rent-Control-Rally-3 (48800400492).jpg | Rent-Control-Rally-3 | 2019-09-26 | scene 10
+c092 | real | 2530 Massachusetts Avenue - Cambridge, MA - DSC04996.jpg | "House shop" on Massachusetts Avenue - Cambridge, Massachusetts, USA. An existing house retrofitted with an add-on shop  | 2026-11-03 | scene 10
+c093 | real | Lexington Motor Inn Austin Texas SE Corner 2026.jpg | The Lexington Apartments and Motor Inns in Austin, Texas, United States was built in 1968. It was listed on the National | Taken on 7 | scene 11
+c094 | real | Apartment Building (1929) at 3028 James Ave S, Minneapolis, MN 05.jpg | Apartment Building (1929) at 3028 James Ave S, Minneapolis, MN. Architect C. J. Bard. The north/south avenues east of La | 2026-12-27 | scene 11
+c095 | real | U S and Polish Officials Sign Apache Lease Agreement (8905907).jpg | Polish Deputy Prime Minister, Minister of National Defense, Władysław Kosiniak-Kamysz signs a lease agreement for four U | Taken on 2 | scene 12
+c096 | real | 2825 Glenmore Avenue, Dormont, 2024-12-29-1.jpg | Apartment building on Glenmore Avenue at Key Avenue in Dormont, Pennsylvania | 2024-12-29 | scene 12
+c097 | real | Miami - High View Apartment Hotel 01.jpg | Photomechanical print (postcard) : halftone, tinted Divided back | 1924 | scene 12
+c098 | real | Hallway in apartment building.JPG | Hallway in apartment building | 2011-12-12 | scene 1
+c099 | real | Christmas wreaths at apartment door in Sherwood, Queensland, 2026, 03.jpg | Christmas wreaths at apartment door in Sherwood, Queensland, 2026 | 2026-12-21 | scene 1
+c100 | real | Ommoordwonen.nl "APPARTMENTEN TE HUUR" sign, Ommoord, Rotterdam (2021) 05.jpg | A large local real-estate agent sign stating "APPARTEMENTEN TE HUUR" ("Apartments for rent"), that is located in the Rot | 2021-01-11 | scene 2
+c101 | real | Guatemala City Zone 13.jpg | Zone 13, one of several skylines in Guatemala City | 2016-11-16 | scene 2
+c102 | real | Over $1,000,000 dollars in USD $100 bill stacks.png | A close-up of a large stack of US $100 dollar bills in wrappings set against a green gradient background. | 2019-11-18 | scene 3
+c103 | real | Office of Leasing, Operations, and Property Management (OLOPM) Leadership Retrea | Office of Leasing, Operations, and Property Management (OLOPM) Director Scott Davis and Deputy Director Carla Stuckey le | Taken on 5 | scene 3
+c104 | real | City National Bank Building -- Houston, Texas.jpg | During the early years of the twentieth century, Houston gained economic maturity with a rapid rise in bank deposits, th | 2020-08-23 | scene 4
+c105 | real | The boiler room of an electric company 1939 (JOKAKAL3B-5148).tif | The boiler room of an electric company in Oulu, Finland, in 1939. | 30 May 193 | scene 5
+c106 | real | FEMA - 44375 - surveying hail damage to municipal building roof.jpg | Moore, OK, May 25, 2010 -- FEMA Public Assistance Officer Ron Crow carefully inspects the roof of the city's Public Serv | 2010-05-25 | scene 5
+c107 | real | Edmonton City Hall, Edmonton, Alberta, 2026-09-27 01.jpg | Edmonton City Hall, Edmonton, Alberta, 2026-09-27; south face | 2026-09-27 | scene 6
+c108 | real | Public School 1902 building - Cooks Hill NSW 2026.jpg | Public School building now private college - 2026 | 2026-04-30 | scene 6
+c109 | real | Pond & luxury buildings in the Joysana Retreat, a resort in Oinam town, near Nam | Pond &amp; luxury buildings in the Joysana Retreat, a resort in Oinam town, near Nambol town, in Manipur state (Kangleip | 2024-10-28 | scene 7
+c110 | real | Photowalk, Katowice (WM245918).jpg | Blue balconies on an apartment building in Katowice | 2024-08-08 | scene 7
+c111 | real | Robert F. Kennedy Department of Justice Building.jpg | Robert F. Kennedy Department of Justice Building in Washington, D.C. | 2026-03-31 | scene 8
+c112 | real | King's Cross Central development tower cranes, London, England 09 crane cabin.jp | King's Cross Central development tower crane cabin off Kings Boulevard, north from King's Cross and St Pancras mainline  | 2019-03-26 | scene 9
+c113 | real | First Portland (OR) Museum of Art Building with horse drawn fire wagon passing.j | First Portland, Oregon Museum of Art Building at SW Fifth and Taylor (with horse drawn fire engine passing). The buildin | circa 1910 | scene 9
+c114 | real | Rent-Control-Rally-1 (48800401792).jpg | Rent-Control-Rally-1 | 2019-09-26 | scene 10
+c115 | real | Woodward Emory House, Cambridge, Massachusetts.png |  | scene 10
+c116 | real | Lexington Motor Inn Austin Texas SW Corner 2026.jpg | The Lexington Apartments and Motor Inns in Austin, Texas, United States was built in 1968. It was listed on the National | Taken on 7 | scene 11
+c117 | real | Apartment building, Key West, Florida LCCN2017709911.tif | Title: Apartment building, Key West, Florida Physical description: 1 photograph : color transparency ; 35 mm (slide form | 1990 | scene 12
+c118 | real | Strada Eforiei seen from an apartment, view towards the east, Bucharest, 2017.jp | Strada Eforiei seen from an apartment, view towards the east, Bucharest, 2017 | 2017-05-20 | scene 12
+c119 | real | Hallway to the stairs of Pallaksentie 1 in Mellunkylä, Mellunmäki, Helsinki, 202 | The hallway to the stairs of the middle building of Pallaksentie 1 to be demolished in the future in Mellunkylä, Mellunm | 2023-04-12 | scene 1
+c120 | real | Christmas wreaths at apartment door in Sherwood, Queensland, 2023, 01.jpg | Christmas wreaths at apartment door in Sherwood, Queensland, 2023 | 2023-12-18 | scene 1
+c121 | real | NYC apartments for rent 1938.jpg | New York, New York. 61st Street between 1st and 3rd Avenues. A sign offering apartments for rent. | Taken on 2 | scene 2
+c122 | real | Macro 016 (8549875367).jpg | Macro 016 | 2013-03-11 | scene 3
+c123 | real | Defans apartment complex 05.jpg | Defans apartment complex | 2025-08-10 | scene 3
+c124 | real | Office of Leasing, Operations, and Property Management (OLOPM) Leadership Retrea | Office of Leasing, Operations, and Property Management (OLOPM) Director Scott Davis and Deputy Director Carla Stuckey le | Taken on 5 | scene 3
+c125 | real | Paris, Notre Dame -- 2014 -- 1458-65.jpg | Sculptures of the kings of Judea at the west front of Notre-Dame, Paris, FranceNotre-Dame Cathedral in Paris is one of t | Taken on 8 | scene 4
+c126 | real | Mortgage between John Segatt and John B. Bertrand (I0032549).tiff |  | 5 April 18 | scene 4
+c127 | real | Ramstein’s best new building in town (7075650).jpg | Stephen Sheridan, 786th Force Support Squadron maintenance worker, poses for a photo in the boiler room at a new tempora | Taken on 2 | scene 5
+c128 | real | Hail damaged Holy Trinity Anglican Church, Woolloongabba.jpg | Photo of the Holy Trinity Anglican Church, Woolloongabba, Brisbane, Queensland, Australia. Tarps cover the hail damaged  | 2015-02-17 | scene 5
+c129 | real | Deutsche Bank Taunusanlage.jpg | Deutsche Bank Twin Towers in Frankfurt, Germany | 2013-07-08 | scene 4
+c130 | real | Ayuntamiento, Poznan, Polonia, 2019-12-18, DD 07-09 HDR.jpg | City Hall, Poznan, Poland | 2019-12-18 | scene 6
+c131 | real | Ch. Chhabil Dass Public School Main building Wave City.jpg | Ch. Chhabil Dass Public School Main building Wave City | 2026-10-27 | scene 6
+c132 | real | Pond & luxury buildings in the Joysana Retreat, a resort in Oinam town, near Nam | Pond &amp; luxury buildings in the Joysana Retreat, a resort in Oinam town, near Nambol town, in Manipur state (Kangleip | 2024-10-28 | scene 7
+c133 | real | Robert F. Kennedy Department of Justice Building exterior door.jpg | Robert F. Kennedy Department of Justice Building exterior door | 2025-03-19 | scene 8
+c134 | real | King's Cross Central development tower cranes, London, England 10 crane cabin.jp | King's Cross Central development tower crane cabin off Kings Boulevard, north from King's Cross and St Pancras mainline  | 2019-03-26 | scene 9
+c135 | real | Men in Jerusalem moving truck.jpg | Old Jerusalem, Al wad road - Men move a truck into the old city. | August 200 | scene 9
+c136 | real | Sawant-Rent-Control-2 (40649386403).jpg | Sawant-Rent-Control-2 | 2019-04-15 | scene 10
+c137 | real | Asa Gray House, Cambridge, Massachusetts.JPG | Asa Gray House, 88 Garden Street, Cambridge, Massachusetts. Photograph taken by me, February 2006. | 19 Februar | scene 10
+c138 | real | Victoria Peak apartments.jpg | Apartments on w:Victoria Peak. Taken by Enoch Lau on 29 December 2005. As a courtesy, please let me know if you alter th | 15 January | scene 11
+c139 | real | Marie Antoinette apartment building (1939), Carleton Farnham, architect.jpg | Marie Antoinette apartment building (1939), Carleton Farnham, architect, 26 W 22nd St, Minneapolis | 2026 | scene 11
+c140 | real | Dzhalil apartment key (2024-02-15).jpg | Ключ от входной двери московской коммунальной квартиры Мусы Джалиля. Выставка «Песни борьбы», посвящённая Мусе Джалилю.  | 2024-02-15 | scene 12
+a01 | AI STILL | letter-under-door | a plain envelope sliding under an apartment door onto a worn floor mat | scene 1
+a02 | AI STILL | person-reading-letter | a person seen from behind in a small kitchen holding a letter, a moving box in the corner | scene 1
+a03 | AI STILL | dollar-walking-in | a single blank banknote with little legs walking through the front door of an apartment building | scene 1
+a04 | AI STILL | two-runners-rent-wage | a running house far ahead of a small tired wallet on a race track | scene 2
+a05 | AI STILL | family-small-table | a family seen from behind at a small kitchen table with a stack of blank bills | scene 2
+a06 | AI STILL | dollar-cut-slices | a blank banknote cut into five slices of very different widths on a kitchen table, scissors beside it | scene 3
+a07 | AI STILL | building-with-open-mouths | an apartment building whose windows are small open mouths waiting for coins | scene 3
+a08 | AI STILL | bank-takes-slice | a stone bank building with arms calmly taking the largest slice of a round pie | scene 4
+a09 | AI STILL | landlord-small-bank-big | a small landlord figure holding keys standing in the long shadow of a huge bank building | scene 4
+a10 | AI STILL | building-on-treadmill | an apartment building running on a treadmill with pipes, light bulbs and toolboxes flying around it | scene 5
+a11 | AI STILL | umbrella-getting-expensive | an umbrella covered in blank price tags held over an apartment building in a storm | scene 5
+a12 | AI STILL | city-hall-hand | a town hall with a friendly hand reaching into an apartment window for a few coins | scene 6
+a13 | AI STILL | staff-lineup | a cleaner, a repair worker and an office clerk standing in a row holding their tools, seen from behind | scene 6
+a14 | AI STILL | eleven-coins | eleven small coins in an open hand in front of an apartment building | scene 7
+a15 | AI STILL | old-house-vs-tower | a small old rental house next to a huge glass apartment tower | scene 7
+a16 | AI STILL | computer-whispering | a computer on a desk with a big ear leaning toward several apartment buildings | scene 8
+a17 | AI STILL | landlords-same-number | several landlords in a row holding up identical blank price tags at the same moment | scene 8
+a18 | AI STILL | musical-chairs-apartments | a game of musical chairs with little apartment buildings as chairs, many people and only a few chairs | scene 9
+a19 | AI STILL | thirty-four-doors | a big crowd in front of a short row of open doors | scene 9
+a20 | AI STILL | lid-on-pot | a heavy lid pressed on a boiling pot shaped like an apartment building | scene 10
+a21 | AI STILL | two-cranes-one-stops | two construction cranes, one working and one standing still with a bird's nest on it | scene 10
+a22 | AI STILL | many-cranes-city | a city skyline with many construction cranes and small new apartment buildings | scene 11
+a23 | AI STILL | landlord-with-sign | a landlord standing outside a building holding a big blank sign, looking up and down an empty street | scene 11
+a24 | AI STILL | magnifying-lease | a magnifying glass over a blank lease paper on a kitchen table with keys | scene 12
+a25 | AI STILL | counting-empty-windows | a person seen from behind on a street counting dark windows in an apartment building | scene 12
+a26 | AI STILL | banknote-crumbs | the last small crumbs of a banknote on a plate on a kitchen table at night | scene 13
+a27 | AI STILL | window-light-drip | one lit apartment window at night with a small dripping tap visible inside | scene 13
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 30.3s)
+  0.40  There's an envelope under your door.
+  2.69  You know what it is before you open it.
+  5.17  The rent's going up again, and there's a line in there about rising costs.
+  9.53  The kitchen's the same.
+  11.25  The tap still drips.
+  13.10  So is it true, about the costs?
+  15.63  Or is somebody just doing well out of you?
+  18.34  Let's find out.
+  19.88  We'll take one dollar of your rent, walk into the building with it, and see who takes a bite.
+  25.47  And I'll tell you now, the biggest bite isn't the landlord's.
+SCENE 02 (length 35.6s)
+  0.40  First, you're not imagining it.
+  2.79  Harvard keeps an eye on this.
+  4.88  Since 2001, even after you take out inflation, rents have gone up ten times faster than what renters earn.
+  12.23  Half of all the people who rent in America now pay more than they can really afford.
+  17.36  And the cheap places are going.
+  19.45  In ten years, the country lost more than six million homes that rented for under a thousand dollars.
+  25.58  They weren't all knocked down.
+  27.42  A lot of them are still standing there, with the same front door.
+  31.45  They just cost more than a thousand dollars now.
+SCENE 03 (length 32.3s)
+  0.40  So here's our dollar.
+  2.17  In 2025, the average rent was one thousand, five hundred and forty-five dollars a month.
+  8.72  That number comes from the landlords' own association.
+  12.10  They went through the books of more than thirteen thousand apartment communities, and split every dollar of rent into cents.
+  19.21  Keep in mind who did the counting.
+  21.53  They'd like you to feel sorry for them.
+  23.90  But they're also the only ones who get to see all the bills.
+  27.55  So let's go in, starting with the one that takes the most.
+SCENE 04 (chapter card: FORTY-THREE CENTS) (length 37.5s)
+  0.40  Bite one.
+  1.55  Forty-three cents goes to the bank.
+  4.05  Hardly anybody buys an apartment building with their own money.
+  7.71  They borrow it, just like you would for a house, only with more zeros.
+  12.46  And then your rent pays back the loan.
+  14.89  So when interest rates go up, it doesn't matter that nothing in your kitchen has changed.
+  20.14  The next time that loan has to be renewed, it costs more, and it ends up in an envelope.
+  25.94  It works the other way around too.
+  28.23  When a building gets sold for a higher price, the new owner has a bigger loan.
+  32.98  And it's the same people living upstairs who pay it off.
+SCENE 05 (chapter card: TWENTY-SEVEN CENTS) (length 38.8s)
+  0.40  Bite two.
+  1.63  Twenty-seven cents keeps the place running.
+  4.42  That's water, power, the lift, the man who comes about the tap, or says he will.
+  9.60  And there's one bill in there that's gone a bit wild.
+  12.59  Insurance.
+  13.99  In 2023 it jumped by twenty-five percent.
+  17.75  The next year, by almost eleven more.
+  20.74  Storms and fires cost the insurance companies a lot of money, and they want it back.
+  26.14  So a hurricane can hit a town you've never been to, and a year later you can find a little piece of it in your rent.
+  32.90  Repairs have gone up too, by nearly twenty-eight percent since 2021.
+SCENE 06 (chapter card: SEVENTEEN CENTS) (length 36.8s)
+  0.40  Bite three is really two small ones.
+  2.99  Ten cents goes to the city, as property tax.
+  6.38  You may think you don't pay that, because you don't own anything.
+  10.16  You do.
+  11.39  You just never see the bill.
+  13.40  It pays for the school and the fire truck.
+  16.24  Then seven cents goes to the people who work in the building.
+  19.79  Somebody cleans the stairs, and somebody sits in the office, and they've got rent to pay as well.
+  25.68  One more cent is put away for the day the roof has to go.
+  29.44  And that's it.
+  30.79  That's the whole list of costs.
+  33.05  So let's count what's left in our hand.
+SCENE 07 (chapter card: ELEVEN CENTS) (length 33.6s)
+  0.40  Eleven cents.
+  1.95  That's what the owner keeps.
+  3.90  On our average rent, it's about a hundred and seventy dollars a month for each apartment.
+  9.23  If you've got one apartment, that isn't much.
+  12.11  If you've got ten thousand, it's a very nice living.
+  15.66  And there's something the landlords don't put at the top of the page.
+  19.49  When your rent pays off the loan, the building doesn't become yours.
+  23.54  It becomes theirs.
+  25.32  So the forty-three cents for the bank is a cost, yes.
+  28.92  But some of it is also slowly buying somebody a building.
+SCENE 08 (chapter card: THE HELPFUL SOFTWARE) (length 41.5s)
+  0.40  So where does the price itself come from?
+  2.95  In a lot of buildings, a computer suggests it.
+  5.98  The best-known program is called RealPage.
+  9.04  Every day it tells landlords what to ask for an empty apartment.
+  13.15  The trouble was what it knew.
+  15.20  It could see private numbers from the other landlords in town.
+  18.79  The government took it to court, and said renters paid the price for that.
+  22.96  The company said the opposite, that its software had led to lower rents.
+  27.60  In November 2025 they settled.
+  30.57  It can't use the others' fresh numbers any more, and it didn't have to admit anything.
+  35.35  But the biggest landlord in the country agreed to pay fifty million dollars in another case.
+SCENE 09 (chapter card: THE EMPTY CHAIR) (length 33.4s)
+  0.40  But costs only explain why a landlord wants more money.
+  4.20  They don't explain why he gets it.
+  6.48  The shop on the corner has costs as well, and if it charges too much, you go next door.
+  12.18  So look at next door.
+  14.12  For every hundred of the poorest families in America, there are thirty-four homes they can afford.
+  19.64  If you say no to the letter, somebody else will say yes, by Friday.
+  23.87  That's the whole secret.
+  25.68  He doesn't need to be greedy, and he doesn't need a computer.
+  29.63  He only needs you to have nowhere else to go.
+SCENE 10 (chapter card: THE CAP) (length 41.6s)
+  0.40  So why not just forbid it?
+  2.46  Some places have tried.
+  4.47  In 2021, people in Saint Paul, Minnesota, voted that rent couldn't go up more than three percent a year.
+  11.71  For those who already had an apartment, that's worth a lot.
+  15.72  In Massachusetts, when there was rent control, tenants paid forty percent less than the market price.
+  22.28  But builders can read, too.
+  24.43  In Saint Paul, the requests to build new homes fell by eighty percent, and the next year the city loosened the rule.
+  31.39  Most economists don't like rent caps.
+  34.24  Plenty of renters say economists should try opening that envelope.
+  38.21  They're both looking at something real.
+SCENE 11 (chapter card: THE OTHER WAY) (length 43.7s)
+  0.40  And then there's Austin, in Texas.
+  2.92  Everybody wanted to live there, so the rents went mad.
+  6.67  But in Austin they built.
+  8.62  Between 2021 and 2023, they allowed almost three times as many apartments for each person as any other big city in Texas.
+  17.64  And all of a sudden, it was the landlords who were waiting for somebody to call.
+  22.32  By the end of 2024, rents had been falling for nineteen months in a row.
+  27.62  Now, they were still seventeen percent higher than before the pandemic, so nobody was throwing a party.
+  33.82  But it went down.
+  35.39  Across the country, they finished six hundred and eight thousand apartments that year, the most since 1986.
+SCENE 12 (length 35s)
+  0.40  So what can you do when the letter comes?
+  3.03  Before you answer, go and look at your own building's website, and see what they're asking a new person to pay.
+  9.67  If it's less than your letter, say so.
+  12.26  Count the empty apartments.
+  14.25  A good tenant who stays saves the owner a month of nothing, some paint, and a lot of phone calls.
+  20.38  That's worth something, and it's the one thing you've got that they want.
+  24.41  It won't always work.
+  26.23  In a town with no empty places, it probably won't.
+  29.93  But it costs nothing to ask, and they're rather hoping you won't.
+SCENE 13 (length 32.2s)
+  0.40  So that's your dollar.
+  2.10  Forty-three cents for the bank.
+  4.35  Twenty-seven to keep the place alive.
+  7.03  Ten for the city, seven for the staff, a cent for the roof, and eleven for the owner.
+  12.55  The line in the letter was true.
+  14.66  Costs did go up.
+  16.41  It just isn't the reason you'll pay it.
+  18.96  You'll pay it because there's somebody standing behind you in the line.
+  22.64  Rent doesn't stop going up when landlords turn nice.
+  26.09  It stops when they're the ones who are worried about the phone.
+  29.31  Now, about that tap.
