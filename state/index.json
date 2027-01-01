@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:52:51.086Z",
+ "updated": "2027-01-01T16:58:55.606Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4572,20 +4572,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T16:30:21.857Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "RadioShack Sold the Phones That Killed It",
-   "updated": "2027-01-01T16:30:21.858Z",
+   "updated": "2027-01-01T16:49:40.205Z",
    "preview": null,
    "final": null
   }
