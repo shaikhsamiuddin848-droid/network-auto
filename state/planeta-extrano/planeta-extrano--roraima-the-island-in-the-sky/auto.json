@@ -77,11 +77,11 @@
    "seconds": 14
   },
   "plan": {
-   "status": "waiting",
-   "at": "2027-01-01T10:27:07.707Z",
+   "status": "done",
+   "at": "2027-01-01T11:06:38.845Z",
    "error": null,
    "request": null,
-   "note": "script made shorter"
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 138 shots · 11.6 min · real 77% · AI 9% · graphics -1% · stock 15% · 21 video clips (real ≥ 33% required)"
   },
   "draft": {
    "status": "todo",
@@ -198,7 +198,27 @@
    "at": "2027-01-01T10:09:18.843Z",
    "stage": "voice",
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
+  },
+  {
+   "at": "2027-01-01T11:06:00.107Z",
+   "stage": "plan",
+   "note": "Claude: 138 shots · 11.6 min · real 77% · AI 9% · graphics -1% · stock 15% · 21 video clips (real ≥ 33% required) · 21 warnings"
+  },
+  {
+   "at": "2027-01-01T11:06:15.195Z",
+   "stage": "plan",
+   "note": "Claude: 138 shots · 11.6 min · real 79% · AI 9% · graphics -1% · stock 13% · 19 video clips (real ≥ 33% required) · 21 warnings"
+  },
+  {
+   "at": "2027-01-01T11:06:35.314Z",
+   "stage": "plan",
+   "note": "Claude: 138 shots · 11.6 min · real 86% · AI 7% · graphics -1% · stock 8% · 11 video clips (real ≥ 33% required) · 21 warnings"
+  },
+  {
+   "at": "2027-01-01T11:06:38.845Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 138 shots · 11.6 min · real 77% · AI 9% · graphics -1% · stock 15% · 21 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T10:27:07.707Z"
+ "updated": "2027-01-01T11:06:38.845Z"
 }
