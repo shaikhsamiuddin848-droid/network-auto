@@ -26,45 +26,48 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T09:38:14.508Z",
+   "at": "2027-01-01T15:17:25.620Z",
    "request": null,
    "note": "written from the sources",
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2027-01-01T09:38:14.511Z",
+   "at": "2027-01-01T15:17:25.623Z",
    "note": "read and approved",
-   "error": null
+   "error": null,
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T09:48:15.310Z",
-   "at": "2027-01-01T09:49:39.872Z",
+   "at": "2027-01-01T15:17:25.625Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 8.7
    },
-   "seconds": 85
+   "seconds": 85,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T09:50:53.421Z",
-   "at": "2027-01-01T10:25:58.476Z",
+   "at": "2027-01-01T15:17:25.627Z",
    "result": {
     "photos": 140,
     "searched": 38
    },
-   "seconds": 2103
+   "seconds": 2103,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T11:23:17.416Z",
-   "at": "2027-01-01T11:23:30.874Z",
+   "at": "2027-01-01T15:17:25.629Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 12,
@@ -73,41 +76,45 @@
     "skipped": null,
     "clips": 0
    },
-   "seconds": 13
+   "seconds": 13,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-01T12:08:14.685Z",
+   "at": "2027-01-01T15:17:25.630Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 133 shots · 8.7 min · real 63% · AI 11% · graphics 9% · stock 17% · 28 video clips (real ≥ 33% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2027-01-01T12:33:13.831Z",
-   "at": "2027-01-01T13:12:01.959Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-gambia-a-country-shaped-like-a-river/draft-preview.mp4",
-    "realPct": 71,
-    "aiPct": 10,
-    "warnings": 45,
-    "summary": "133 shots · 8.7 min · real 71% · AI 10% · graphics 9% · stock 10% · 16 video clips · 10 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 2327
+   "request": null,
+   "at": "2027-01-01T15:17:25.633Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2027-01-01T13:12:01.960Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T15:17:25.634Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T15:17:25.636Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T15:17:25.638Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T15:17:25.639Z"
   }
  },
  "log": [
@@ -277,5 +284,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 133 shots · 8.7 min · real 63% · AI 11% · graphics 9% · stock 17% · 28 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T13:12:01.960Z"
+ "updated": "2027-01-01T15:17:25.639Z"
 }
