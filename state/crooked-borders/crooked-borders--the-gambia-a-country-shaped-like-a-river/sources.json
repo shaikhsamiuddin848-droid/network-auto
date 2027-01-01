@@ -24,29 +24,43 @@
  {
   "id": "S4",
   "kind": "wikipedia",
-  "title": "History of the Gambia",
-  "url": "https://en.wikipedia.org/wiki/History_of_the_Gambia",
-  "file": "more-120.txt"
- },
- {
-  "id": "S5",
-  "kind": "wikipedia",
-  "title": "Trans-Gambia Highway",
-  "url": "https://en.wikipedia.org/wiki/Trans-Gambia_Highway",
-  "file": "more-128.txt"
- },
- {
-  "id": "S6",
-  "kind": "wikipedia",
   "title": "The Gambia–Senegal border",
   "url": "https://en.wikipedia.org/wiki/The_Gambia%E2%80%93Senegal_border",
   "file": "more-130.txt"
  },
  {
+  "id": "S5",
+  "kind": "wikipedia",
+  "title": "History of the Gambia",
+  "url": "https://en.wikipedia.org/wiki/History_of_the_Gambia",
+  "file": "more-136.txt"
+ },
+ {
+  "id": "S6",
+  "kind": "wikipedia",
+  "title": "Senegambia",
+  "url": "https://en.wikipedia.org/wiki/Senegambia",
+  "file": "more-137.txt"
+ },
+ {
   "id": "S7",
+  "kind": "wikipedia",
+  "title": "Gambia Colony and Protectorate",
+  "url": "https://en.wikipedia.org/wiki/Gambia_Colony_and_Protectorate",
+  "file": "more-138.txt"
+ },
+ {
+  "id": "S8",
+  "kind": "wikipedia",
+  "title": "The Gambia–Senegal relations",
+  "url": "https://en.wikipedia.org/wiki/The_Gambia%E2%80%93Senegal_relations",
+  "file": "more-145.txt"
+ },
+ {
+  "id": "S9",
   "kind": "web",
-  "title": "Gambia",
-  "url": "https://catalog.archives.gov/id/10035707",
-  "file": "web-5.md"
+  "title": "cia.gov/the-world-factbook/countries/gambia-the/#geography",
+  "url": "https://www.cia.gov/the-world-factbook/countries/gambia-the/#geography",
+  "file": "more-150.md"
  }
 ]

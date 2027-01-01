@@ -25,16 +25,17 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2027-01-01T09:13:14.962Z",
-   "request": "rewritten by hand from the sources: too general, long words, no people",
-   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1498 words",
+   "status": "done",
+   "at": "2027-01-01T09:28:15.221Z",
+   "request": null,
+   "note": "written from the sources",
    "error": null
   },
   "approve_script": {
-   "status": "rejected",
-   "at": "2027-01-01T09:13:14.928Z",
-   "note": "rewritten by hand from the sources: too general, long words, no people"
+   "status": "done",
+   "at": "2027-01-01T09:28:15.224Z",
+   "note": "read and approved",
+   "error": null
   },
   "voice": {
    "status": "todo"
@@ -114,7 +115,27 @@
    "at": "2027-01-01T09:13:14.928Z",
    "stage": "approve_script",
    "note": "rewritten by hand from the sources: too general, long words, no people"
+  },
+  {
+   "at": "2027-01-01T09:27:58.292Z",
+   "stage": "factcheck",
+   "note": "written from the sources"
+  },
+  {
+   "at": "2027-01-01T09:27:58.295Z",
+   "stage": "approve_script",
+   "note": "read and approved"
+  },
+  {
+   "at": "2027-01-01T09:28:15.221Z",
+   "stage": "factcheck",
+   "note": "written from the sources"
+  },
+  {
+   "at": "2027-01-01T09:28:15.224Z",
+   "stage": "approve_script",
+   "note": "read and approved"
   }
  ],
- "updated": "2027-01-01T09:13:14.963Z"
+ "updated": "2027-01-01T09:28:15.224Z"
 }

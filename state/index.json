@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:28:22.752Z",
+ "updated": "2027-01-01T09:28:26.809Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4270,8 +4270,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "rejected",
+    "factcheck": "done",
+    "approve_script": "done",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4282,13 +4282,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T09:13:14.962Z",
-   "stage": "factcheck",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "voice",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "The Country That Is Only a Riverbank",
-   "updated": "2027-01-01T09:13:14.963Z",
+   "updated": "2027-01-01T09:28:15.224Z",
    "preview": null,
    "final": null
   },
