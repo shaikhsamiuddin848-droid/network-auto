@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:18:04.722Z",
+ "updated": "2027-01-01T13:19:07.972Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4471,8 +4471,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4480,13 +4480,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2027-01-01T13:18:54.611Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Why Namibia Has a Long Arm Across Africa",
-   "updated": "2027-01-01T12:55:02.437Z",
+   "updated": "2027-01-01T13:18:54.611Z",
    "preview": null,
    "final": null
   }
