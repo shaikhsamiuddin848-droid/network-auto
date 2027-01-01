@@ -2,60 +2,43 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "RadioShack",
+  "title": "RadioShack, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/RadioShack",
   "file": "wiki-en-1.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Radio shack",
-  "url": "https://en.wikipedia.org/wiki/Radio_shack",
-  "file": "wiki-en-2.txt"
+  "title": "TRS-80, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/TRS-80",
+  "file": "web-24.md"
  },
  {
   "id": "S3",
-  "kind": "wikipedia",
-  "lang": "en",
-  "title": "Lidl–Trek (men's team)",
-  "url": "https://en.wikipedia.org/wiki/Lidl%E2%80%93Trek_(men%27s_team)",
-  "file": "wiki-en-3.txt"
- },
- {
-  "id": "S4",
   "kind": "web",
-  "title": "A History of Misses for RadioShack",
+  "title": "A History of Misses for RadioShack, The New York Times, 2014",
   "url": "https://dealbook.nytimes.com/2014/09/16/for-radioshack-a-history-of-misses/",
   "file": "web-4.md"
  },
  {
+  "id": "S4",
+  "kind": "web",
+  "title": "Your iPhone replaces the roomful of equipment found in this 1991 Radio Shack ad, Engadget, 2014",
+  "url": "https://www.engadget.com/2014-01-20-your-iphone-replaces-the-roomful-of-equipment-found-in-this-1991.html",
+  "file": "web-21.md"
+ },
+ {
   "id": "S5",
   "kind": "web",
-  "title": "RadioShack Bankruptcy Filing Could Be Near",
-  "url": "https://dealbook.nytimes.com/2014/09/11/radioshack-says-it-may-have-to-file-for-bankruptcy/",
-  "file": "web-5.md"
+  "title": "Every gadget you could buy from Radio Shack 20 years ago, Cult of Mac, 2014",
+  "url": "https://www.cultofmac.com/news/every-gadget-buy-radio-shack-20-years-made-obsolete-iphone",
+  "file": "web-23.md"
  },
  {
   "id": "S6",
   "kind": "web",
-  "title": "RSH_20141101_Q3",
-  "url": "https://www.sec.gov/Archives/edgar/data/96289/000009628914000045/c289-20141101x10q.htm",
-  "file": "web-6.md"
- },
- {
-  "id": "S7",
-  "kind": "web",
-  "title": "Ham Radio For Dummies | dummies",
-  "url": "https://www.dummies.com/book/technology/digital-audio-radio/ham-radio/ham-radio-for-dummies-281733/",
-  "file": "web-7.md"
- },
- {
-  "id": "S8",
-  "kind": "web",
-  "title": "RadioShack® Official Website | Shop Now | Powering Technology",
-  "url": "https://www.radioshack.com/about-radioshack",
-  "file": "web-8.md"
+  "title": "Who Is RadioShack Owned By And How Many Stores Are Left?, SlashGear, 2026",
+  "url": "https://www.slashgear.com/2247896/who-is-radioshack-owned-by-how-many-stores/",
+  "file": "web-20.md"
  }
 ]
