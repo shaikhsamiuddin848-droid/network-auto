@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:33:47.855Z",
+ "updated": "2027-01-01T11:35:02.823Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4157,7 +4157,7 @@
    "error": null,
    "title": "Why Africa's Borders Are So Straight",
    "updated": "2027-01-01T11:01:46.659Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--why-africa-s-borders-have-so-many-straight-lines/draft-preview.mp4",
    "final": null
   },
   {
@@ -4282,13 +4282,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T11:23:30.876Z",
+   "since": "2027-01-01T11:34:42.467Z",
    "stage": "plan",
    "stageStatus": "waiting",
    "who": "claude",
    "error": null,
    "title": "Why The Gambia Is Shaped Like a River",
-   "updated": "2027-01-01T11:23:30.876Z",
+   "updated": "2027-01-01T11:34:42.467Z",
    "preview": null,
    "final": null
   },
