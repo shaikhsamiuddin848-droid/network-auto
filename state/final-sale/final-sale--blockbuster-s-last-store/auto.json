@@ -82,10 +82,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T08:24:03.116Z",
+   "at": "2027-01-01T08:58:29.288Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--blockbuster-s-last-store/draft-preview.mp4",
+    "realPct": 64,
+    "aiPct": 17,
+    "warnings": 19,
+    "summary": "98 shots · 9.8 min · real 64% · AI 17% · graphics 18% · stock 1% · 1 video clips · 6 mood shots (real ≥ 10% required)"
+   },
+   "seconds": 2065
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2027-01-01T08:58:29.293Z"
   },
   "delivery": {
    "status": "todo"
@@ -139,5 +151,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 97 shots · 9.8 min · real 33% · AI 39% · graphics 18% · stock 10% · 8 video clips (real ≥ 10% required)"
   }
  ],
- "updated": "2027-01-01T08:08:44.105Z"
+ "updated": "2027-01-01T08:58:29.293Z"
 }
