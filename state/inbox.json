@@ -1843,5 +1843,15 @@
   "url": "",
   "at": "2027-01-01T15:28:35.767Z",
   "from": "network-hq"
+ },
+ {
+  "id": "8f2e879a-3f73-4bcd-9bf7-18ad8e263960",
+  "type": "approve",
+  "slug": "bumi-aneh--wae-rebo",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T15:44:07.129Z",
+  "from": "network-hq"
  }
 ]
