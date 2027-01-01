@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:19:10.949Z",
+ "updated": "2027-01-01T11:19:50.805Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4329,10 +4329,10 @@
    "slug": "final-sale--blockbuster-s-last-store",
    "channel": "final-sale",
    "topic": "Blockbuster's last store",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-31",
-   "youtube": null,
-   "uploadedAt": null,
+   "youtube": "https://youtu.be/NvCnsdxtc5g",
+   "uploadedAt": "2027-01-01",
    "stages": {
     "research": "done",
     "script": "done",
