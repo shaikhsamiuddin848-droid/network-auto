@@ -1156,9 +1156,10 @@
    "slug": "final-sale--radioshack-the-shop-for-parts-nobody-else-had",
    "channel": "final-sale",
    "topic": "RadioShack: the shop for parts nobody else had",
-   "status": "active",
+   "status": "done",
    "added": "2027-01-01",
-   "started": "2027-01-01T14:05:41.631Z"
+   "started": "2027-01-01T14:05:41.631Z",
+   "doneAt": "2027-01-01"
   },
   {
    "slug": "final-sale--kmart-and-the-end-of-the-blue-light",

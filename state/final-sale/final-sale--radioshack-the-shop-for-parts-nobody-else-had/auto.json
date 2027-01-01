@@ -101,28 +101,47 @@
    "seconds": 2220
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T22:25:26.960Z"
+   "at": "2027-01-01T22:31:37.849Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T21:38:22.503Z"
+   "at": "2027-01-01T22:40:37.727Z",
+   "started": "2027-01-01T22:31:37.878Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/53209878200"
+   },
+   "seconds": 539
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T21:38:22.504Z"
+   "at": "2027-01-01T22:40:37.726Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/final-sale--radioshack-the-shop-for-parts-nobody-else-had.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T21:38:22.505Z"
+   "at": "2027-01-01T22:40:55.063Z",
+   "started": "2027-01-01T22:40:37.727Z",
+   "result": {
+    "descriptionChars": 2202,
+    "chapters": 12,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 16
   }
  },
  "log": [
@@ -165,7 +184,17 @@
    "at": "2027-01-01T16:49:40.205Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 114 shots · 9.7 min · real 53% · AI 22% · graphics 19% · stock 6% · 7 video clips (real ≥ 10% required)"
+  },
+  {
+   "at": "2027-01-01T22:31:37.849Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T22:40:37.726Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T22:25:26.960Z"
+ "updated": "2027-01-01T22:40:55.063Z"
 }
