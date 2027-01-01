@@ -25,51 +25,73 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T07:01:18.624Z",
+   "at": "2027-01-01T09:20:02.959Z",
    "error": null,
    "request": null,
-   "note": "written from the sources"
+   "note": "longer script, written from the sources"
   },
   "approve_script": {
    "status": "done",
    "error": null,
-   "note": "read and approved",
-   "at": "2027-01-01T07:01:18.626Z"
+   "note": "longer script, written from the sources",
+   "at": "2027-01-01T09:20:02.963Z",
+   "request": null
   },
   "voice": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2027-01-01T07:13:13.939Z",
-   "at": "2027-01-01T07:14:40.286Z",
-   "note": "run on the PC (repo secret AI33_API_KEY missing)",
+   "at": "2027-01-01T09:20:02.965Z",
+   "note": "script made longer",
    "result": {
     "credits": 0,
     "minutes": 7.6
    },
-   "seconds": 86
+   "seconds": 86,
+   "request": null
   },
   "photos": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2027-01-01T07:20:46.352Z",
-   "at": "2027-01-01T07:42:33.545Z",
+   "at": "2027-01-01T09:20:02.968Z",
    "result": {
     "photos": 140,
     "searched": 36
    },
-   "seconds": 1306
+   "seconds": 1306,
+   "request": null,
+   "note": "script made longer"
   },
   "renders": {
-   "status": "failed",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
-   "started": "2027-01-01T08:33:46.149Z",
-   "at": "2027-01-01T08:33:48.713Z"
+   "status": "todo",
+   "error": null,
+   "started": "2027-01-01T09:18:24.461Z",
+   "at": "2027-01-01T09:20:02.970Z",
+   "note": "script made longer",
+   "result": {
+    "ai": 35,
+    "real": 140,
+    "sheets": 9,
+    "skipped": null,
+    "clips": 0
+   },
+   "seconds": 23,
+   "request": null
   },
   "plan": {
-   "status": "todo"
+   "status": "todo",
+   "at": "2027-01-01T09:20:02.973Z",
+   "error": null,
+   "request": null,
+   "note": "script made longer"
   },
   "draft": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "note": "script made longer",
+   "at": "2027-01-01T09:20:02.976Z"
   },
   "approve_draft": {
    "status": "todo"
@@ -99,7 +121,47 @@
    "at": "2027-01-01T07:13:13.861Z",
    "stage": "voice",
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
+  },
+  {
+   "at": "2027-01-01T09:18:24.306Z",
+   "stage": "renders",
+   "note": "run on the PC (no Kaggle login in the cloud)"
+  },
+  {
+   "at": "2027-01-01T09:20:02.959Z",
+   "stage": "factcheck",
+   "note": "longer script, written from the sources"
+  },
+  {
+   "at": "2027-01-01T09:20:02.963Z",
+   "stage": "approve_script",
+   "note": "longer script, written from the sources"
+  },
+  {
+   "at": "2027-01-01T09:20:02.965Z",
+   "stage": "voice",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T09:20:02.968Z",
+   "stage": "photos",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T09:20:02.970Z",
+   "stage": "renders",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T09:20:02.973Z",
+   "stage": "plan",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T09:20:02.976Z",
+   "stage": "draft",
+   "note": "script made longer"
   }
  ],
- "updated": "2027-01-01T08:33:48.713Z"
+ "updated": "2027-01-01T09:20:02.976Z"
 }
