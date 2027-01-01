@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:38:14.024Z",
+ "updated": "2027-01-01T01:29:17.119Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4355,6 +4355,39 @@
    "error": null,
    "title": null,
    "updated": "2026-12-31T21:41:59.024Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "price-explained--why-college-costs-so-much",
+   "channel": "price-explained",
+   "topic": "Why college costs so much",
+   "status": "active",
+   "added": "2027-01-01",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2027-01-01T01:29:10.456Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2027-01-01T01:29:10.456Z",
    "preview": null,
    "final": null
   }

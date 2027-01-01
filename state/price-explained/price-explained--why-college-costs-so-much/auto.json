@@ -1,0 +1,63 @@
+{
+ "slug": "price-explained--why-college-costs-so-much",
+ "channel": "price-explained",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T01:26:51.104Z",
+   "at": "2027-01-01T01:29:09.435Z",
+   "result": {
+    "sources": 3,
+    "facts": false
+   },
+   "seconds": 137
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T01:29:09.435Z",
+   "at": "2027-01-01T01:29:10.455Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-01T01:29:10.456Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-01T01:29:10.456Z"
+}
