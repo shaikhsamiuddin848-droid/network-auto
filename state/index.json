@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:28:17.223Z",
+ "updated": "2027-01-01T12:32:30.130Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4190,7 +4190,7 @@
    "error": null,
    "title": "Sears Sold Houses by Mail. Now Only 5 Stores Are Left",
    "updated": "2027-01-01T12:14:35.752Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--sears-the-store-that-sold-everything-even-houses/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -4275,20 +4275,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T11:34:42.467Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Why The Gambia Is Shaped Like a River",
-   "updated": "2027-01-01T11:34:42.467Z",
+   "updated": "2027-01-01T12:08:14.685Z",
    "preview": null,
    "final": null
   },
