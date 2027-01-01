@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:41:35.883Z",
+ "updated": "2027-01-01T23:11:32.255Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4606,20 +4606,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2027-01-01T23:11:04.122Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Kmart Had 2,486 Stores. Now It Has Three.",
-   "updated": "2027-01-01T22:30:31.733Z",
-   "preview": null,
+   "updated": "2027-01-01T23:11:04.122Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--kmart-and-the-end-of-the-blue-light/draft-preview.mp4",
    "final": null
   }
  ]
