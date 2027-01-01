@@ -25,7 +25,7 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T08:44:25.289Z",
+   "at": "2027-01-01T09:02:30.017Z",
    "error": null,
    "request": null,
    "note": "longer script, written from the sources"
@@ -34,14 +34,14 @@
    "status": "done",
    "error": null,
    "note": "longer script, written from the sources",
-   "at": "2027-01-01T08:44:25.292Z",
+   "at": "2027-01-01T09:02:30.022Z",
    "request": null
   },
   "voice": {
    "status": "todo",
    "error": null,
    "started": "2027-01-01T07:18:14.192Z",
-   "at": "2027-01-01T08:44:25.293Z",
+   "at": "2027-01-01T09:02:30.026Z",
    "note": "script made longer",
    "result": {
     "credits": 0,
@@ -54,7 +54,7 @@
    "status": "todo",
    "error": null,
    "started": "2027-01-01T07:21:09.204Z",
-   "at": "2027-01-01T08:44:25.294Z",
+   "at": "2027-01-01T09:02:30.030Z",
    "result": {
     "photos": 140,
     "searched": 36
@@ -67,7 +67,7 @@
    "status": "todo",
    "error": null,
    "started": "2027-01-01T07:38:17.823Z",
-   "at": "2027-01-01T08:44:25.296Z",
+   "at": "2027-01-01T09:02:30.034Z",
    "note": "script made longer",
    "result": {
     "ai": 35,
@@ -81,7 +81,7 @@
   },
   "plan": {
    "status": "todo",
-   "at": "2027-01-01T08:44:25.297Z",
+   "at": "2027-01-01T09:02:30.037Z",
    "error": null,
    "request": null,
    "note": "script made longer"
@@ -91,7 +91,7 @@
    "error": null,
    "request": null,
    "note": "script made longer",
-   "at": "2027-01-01T08:44:25.299Z"
+   "at": "2027-01-01T09:02:30.041Z"
   },
   "approve_draft": {
    "status": "todo"
@@ -161,7 +161,112 @@
    "at": "2027-01-01T08:44:25.299Z",
    "stage": "draft",
    "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T08:53:20.039Z",
+   "stage": "factcheck",
+   "note": "longer script, written from the sources"
+  },
+  {
+   "at": "2027-01-01T08:53:20.042Z",
+   "stage": "approve_script",
+   "note": "longer script, written from the sources"
+  },
+  {
+   "at": "2027-01-01T08:53:20.044Z",
+   "stage": "voice",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T08:53:20.046Z",
+   "stage": "photos",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T08:53:20.049Z",
+   "stage": "renders",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T08:53:20.050Z",
+   "stage": "plan",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T08:53:20.052Z",
+   "stage": "draft",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T08:54:58.646Z",
+   "stage": "factcheck",
+   "note": "longer script, written from the sources"
+  },
+  {
+   "at": "2027-01-01T08:54:58.652Z",
+   "stage": "approve_script",
+   "note": "longer script, written from the sources"
+  },
+  {
+   "at": "2027-01-01T08:54:58.655Z",
+   "stage": "voice",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T08:54:58.659Z",
+   "stage": "photos",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T08:54:58.663Z",
+   "stage": "renders",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T08:54:58.667Z",
+   "stage": "plan",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T08:54:58.670Z",
+   "stage": "draft",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T09:02:30.017Z",
+   "stage": "factcheck",
+   "note": "longer script, written from the sources"
+  },
+  {
+   "at": "2027-01-01T09:02:30.022Z",
+   "stage": "approve_script",
+   "note": "longer script, written from the sources"
+  },
+  {
+   "at": "2027-01-01T09:02:30.026Z",
+   "stage": "voice",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T09:02:30.030Z",
+   "stage": "photos",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T09:02:30.034Z",
+   "stage": "renders",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T09:02:30.037Z",
+   "stage": "plan",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T09:02:30.041Z",
+   "stage": "draft",
+   "note": "script made longer"
   }
  ],
- "updated": "2027-01-01T08:44:25.299Z"
+ "updated": "2027-01-01T09:02:30.041Z"
 }
