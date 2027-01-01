@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:37:14.918Z",
+ "updated": "2027-01-01T07:41:51.430Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4141,8 +4141,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4150,13 +4150,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2027-01-01T07:41:39.715Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Why Africa's Borders Are So Straight",
-   "updated": "2027-01-01T07:09:41.784Z",
+   "updated": "2027-01-01T07:41:39.715Z",
    "preview": null,
    "final": null
   },
