@@ -26,14 +26,14 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T11:24:09.498Z",
+   "at": "2027-01-01T06:55:57.492Z",
    "note": "rewritten from the sources",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-31T11:24:09.501Z",
+   "at": "2027-01-01T06:55:57.494Z",
    "note": "read and approved",
    "error": null,
    "request": null
@@ -42,7 +42,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T15:30:02.475Z",
-   "at": "2026-12-31T15:33:56.798Z",
+   "at": "2027-01-01T06:55:57.495Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
@@ -55,7 +55,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T15:56:49.330Z",
-   "at": "2026-12-31T16:02:22.659Z",
+   "at": "2027-01-01T06:55:57.497Z",
    "result": {
     "photos": 174,
     "searched": 47
@@ -68,7 +68,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T16:03:40.070Z",
-   "at": "2026-12-31T16:05:17.701Z",
+   "at": "2027-01-01T06:55:57.498Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 31,
@@ -82,54 +82,45 @@
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-31T17:30:27.722Z",
+   "at": "2027-01-01T06:55:57.500Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 157 shots · 12.8 min · real 34% · AI 29% · graphics 4% · stock 33% · 52 video clips (real ≥ 33% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2026-12-31T18:45:57.472Z",
-   "started": "2026-12-31T17:56:38.132Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
-    "realPct": 43,
-    "aiPct": 37,
-    "warnings": 50,
-    "summary": "158 shots · 12.8 min · real 43% · AI 37% · graphics 3% · stock 17% · 32 video clips · 13 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 2958
+   "at": "2027-01-01T06:55:57.501Z"
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "todo",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2026-12-31T18:45:57.473Z"
+   "at": "2027-01-01T06:55:57.502Z"
   },
   "delivery": {
    "status": "todo",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2026-12-31T06:31:50.665Z"
+   "at": "2027-01-01T06:55:57.503Z"
   },
   "mix": {
    "status": "todo",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2026-12-31T06:31:50.667Z"
+   "at": "2027-01-01T06:55:57.505Z"
   },
   "finish": {
    "status": "todo",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2026-12-31T06:31:50.669Z"
+   "at": "2027-01-01T06:55:57.506Z"
   }
  },
  "log": [
@@ -289,5 +280,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 157 shots · 12.8 min · real 34% · AI 29% · graphics 4% · stock 33% · 52 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-31T18:45:57.473Z"
+ "updated": "2027-01-01T06:55:57.506Z"
 }
