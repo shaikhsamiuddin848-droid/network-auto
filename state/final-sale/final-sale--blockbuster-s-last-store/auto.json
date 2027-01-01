@@ -25,7 +25,7 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T06:58:42.339Z",
+   "at": "2027-01-01T09:16:11.974Z",
    "error": null,
    "request": null,
    "note": "written from the sources"
@@ -34,36 +34,39 @@
    "status": "done",
    "error": null,
    "note": "read and approved",
-   "at": "2027-01-01T06:58:42.342Z"
+   "at": "2027-01-01T09:16:11.977Z",
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T07:03:12.353Z",
-   "at": "2027-01-01T07:05:52.344Z",
+   "at": "2027-01-01T09:16:11.979Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 9.8
    },
-   "seconds": 160
+   "seconds": 160,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T07:07:08.075Z",
-   "at": "2027-01-01T07:26:06.977Z",
+   "at": "2027-01-01T09:16:11.980Z",
    "result": {
     "photos": 140,
     "searched": 46
    },
-   "seconds": 1138
+   "seconds": 1138,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T07:28:18.591Z",
-   "at": "2027-01-01T07:32:28.255Z",
+   "at": "2027-01-01T09:16:11.982Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 38,
@@ -72,41 +75,45 @@
     "skipped": null,
     "clips": 8
    },
-   "seconds": 250
+   "seconds": 250,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-01T08:08:44.105Z",
+   "at": "2027-01-01T09:16:11.984Z",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 97 shots · 9.8 min · real 33% · AI 39% · graphics 18% · stock 10% · 8 video clips (real ≥ 10% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2027-01-01T08:24:03.116Z",
-   "at": "2027-01-01T08:58:29.288Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--blockbuster-s-last-store/draft-preview.mp4",
-    "realPct": 64,
-    "aiPct": 17,
-    "warnings": 19,
-    "summary": "98 shots · 9.8 min · real 64% · AI 17% · graphics 18% · stock 1% · 1 video clips · 6 mood shots (real ≥ 10% required)"
-   },
-   "seconds": 2065
+   "request": null,
+   "at": "2027-01-01T09:16:11.985Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2027-01-01T08:58:29.293Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T09:16:11.988Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T09:16:11.990Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T09:16:11.992Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T09:16:11.994Z"
   }
  },
  "log": [
@@ -151,5 +158,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 97 shots · 9.8 min · real 33% · AI 39% · graphics 18% · stock 10% · 8 video clips (real ≥ 10% required)"
   }
  ],
- "updated": "2027-01-01T08:58:29.293Z"
+ "updated": "2027-01-01T09:16:11.994Z"
 }

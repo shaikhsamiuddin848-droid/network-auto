@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:24:59.986Z",
+ "updated": "2027-01-01T09:28:22.752Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4342,20 +4342,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T08:58:29.293Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2027-01-01T09:16:11.985Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "How 9,094 Blockbusters Became One",
-   "updated": "2027-01-01T08:58:29.293Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--blockbuster-s-last-store/draft-preview.mp4",
+   "updated": "2027-01-01T09:16:11.994Z",
+   "preview": null,
    "final": null
   },
   {
