@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:20:29.511Z",
+ "updated": "2027-01-01T08:21:25.554Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3761,7 +3761,7 @@
    "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
    "updated": "2027-01-01T07:16:59.166Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-northwest-angle-a-map-mistake-that-stuck/draft-preview.mp4",
    "final": null
   },
   {
@@ -4150,13 +4150,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T08:10:32.672Z",
+   "since": "2027-01-01T08:21:12.726Z",
    "stage": "plan",
    "stageStatus": "waiting",
    "who": "claude",
    "error": null,
    "title": "Why Africa's Borders Are So Straight",
-   "updated": "2027-01-01T08:10:32.672Z",
+   "updated": "2027-01-01T08:21:12.726Z",
    "preview": null,
    "final": null
   },
