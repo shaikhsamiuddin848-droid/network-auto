@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:26:00.331Z",
+ "updated": "2027-01-01T17:35:00.002Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4573,20 +4573,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2027-01-01T17:34:26.734Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "RadioShack Sold the Phones That Killed It",
-   "updated": "2027-01-01T16:49:40.205Z",
-   "preview": null,
+   "updated": "2027-01-01T17:34:26.734Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--radioshack-the-shop-for-parts-nobody-else-had/draft-preview.mp4",
    "final": null
   }
  ]
