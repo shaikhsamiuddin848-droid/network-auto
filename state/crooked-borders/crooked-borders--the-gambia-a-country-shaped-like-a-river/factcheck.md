@@ -1,4 +1,6 @@
-# Script + fact check: crooked-borders--the-gambia-a-country-shaped-like-a-river (Claude, 2027-01-01)
+🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude
+
+# Script + fact check: crooked-borders--the-gambia-a-country-shaped-like-a-river (free AI, 2027-01-01)
 
 - S1, S2, S3: The Gambia is the smallest country in mainland Africa, less than 50 km (31 miles) wide.
 - S3: The "cannon range" story is a popular myth with no historical evidence; the border was set by a surveying commission.
@@ -13,4 +15,4 @@
 - S4: The "Ceded Mile" was acquired in 1826 from the King of Barra.
 - S4: MacCarthy Island was acquired in 1823 for liberated slaves.
 
-Result: 1530 words (~10 min), 13 scenes, 4 chapters, 16 AI stills. Title: "The Country That Is Only a Riverbank"
+Result: 1498 words (~10 min), 13 scenes, 4 chapters, 16 AI stills. Title: "The Country That Is Only a Riverbank"
