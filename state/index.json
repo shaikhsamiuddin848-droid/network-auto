@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:07:53.393Z",
+ "updated": "2027-01-01T14:10:05.579Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4503,7 +4503,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4513,13 +4513,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T14:05:59.259Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "Why a Normal House Now Costs Five Years of Pay",
-   "updated": "2027-01-01T14:05:59.259Z",
+   "updated": "2027-01-01T14:09:43.661Z",
    "preview": null,
    "final": null
   },
