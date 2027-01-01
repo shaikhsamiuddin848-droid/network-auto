@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:12:11.972Z",
+ "updated": "2027-01-01T19:26:03.971Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4164,7 +4164,7 @@
    "slug": "final-sale--sears-the-store-that-sold-everything-even-houses",
    "channel": "final-sale",
    "topic": "Sears: the store that sold everything, even houses",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-31",
    "youtube": null,
    "uploadedAt": null,
@@ -4178,20 +4178,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2027-01-01T17:19:27.623Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Sears Sold Houses by Mail. Now Only 5 Stores Are Left",
-   "updated": "2027-01-01T17:19:27.623Z",
+   "updated": "2027-01-01T19:25:32.851Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--sears-the-store-that-sold-everything-even-houses/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--sears-the-store-that-sold-everything-even-houses/final-sale--sears-the-store-that-sold-everything-even-houses.mp4"
   },
   {
    "slug": "bumi-aneh--wae-rebo",
