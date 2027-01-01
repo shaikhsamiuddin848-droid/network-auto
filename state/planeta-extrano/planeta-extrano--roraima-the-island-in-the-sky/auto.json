@@ -84,14 +84,24 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 138 shots · 11.6 min · real 77% · AI 9% · graphics -1% · stock 15% · 21 video clips (real ≥ 33% required)"
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
    "note": "script made shorter",
-   "at": "2027-01-01T09:53:53.576Z"
+   "at": "2027-01-01T12:13:27.457Z",
+   "started": "2027-01-01T11:29:05.356Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--roraima-the-island-in-the-sky/draft-preview.mp4",
+    "realPct": 86,
+    "aiPct": 7,
+    "warnings": 21,
+    "summary": "138 shots · 11.6 min · real 86% · AI 7% · graphics -1% · stock 8% · 11 video clips · 18 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 2661
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2027-01-01T12:13:27.506Z"
   },
   "delivery": {
    "status": "todo"
@@ -220,5 +230,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 138 shots · 11.6 min · real 77% · AI 9% · graphics -1% · stock 15% · 21 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T11:06:38.845Z"
+ "updated": "2027-01-01T12:13:27.506Z"
 }
