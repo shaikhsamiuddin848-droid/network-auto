@@ -1,5 +1,5 @@
 You are the picture editor for the faceless YouTube channel BUMI ANEH (Indonesian, engine E1 Doc-VO). Video: "Wae Rebo: Kenapa Rumahnya Harus Selalu Tujuh?".
-I am attaching 8 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+I am attaching 0 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
 FORMAT "FEAR LADDER": places climb a 1-10 scariness ladder; scariest last
 SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Indonesian): ladder (TANGGA KETAKUTAN), counter (LEVEL).
 
@@ -7,6 +7,7 @@ YOUR JOB: choose the picture for every sentence and return the edit plan.
 Rules:
 - At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
 - A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
 - Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
 - Extras on a picture (all TRUE, from the script; text in Indonesian):
   "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
@@ -180,6 +181,38 @@ a09 | AI STILL | coffee-drying-mat | Coffee beans drying on a woven mat in front
 a10 | AI STILL | small-sandals-step | A few small worn sandals on the wooden step of a traditional house, quiet morning light, documentary photo, natural ligh | scene 10
 a11 | AI STILL | collapsed-cone-house | Ruined cone shaped thatched house half collapsed on a foggy green mountain terrace, bare wooden frame, documentary photo | scene 11
 a12 | AI STILL | cone-houses-stars | Seven cone shaped thatched houses under a sky full of stars, faint warm light in one doorway, documentary photo, natural | scene 12
+v02 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snowy Shirakawa-go Village at Night Video | Snowy Shirakawa-go village with traditional gassho-zukuri houses illuminated at night. snow, village, winter, traditiona | scene 1
+v01 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Winding mountain road in Vietnam Video | Aerial view of a winding mountain road through the forested landscape of Hà Giang, Vietnam. dirt road, mountain path, st | scene 2
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Elderflower in bloom Video | White elderflower clusters and green leaves against a bright blue sky. elder, elderflower, flower, flower cluster, white | scene 4
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Swimmer backstroke in a tropical resort Video | A swimmer practices backstroke in a tropical resort pool beside a shaded cabana. swimming pool, swimmer, backstroke, swi | scene 5
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Boat wake across the blue ocean Video | A white boat wake stretches across the blue ocean beneath a clear sky. ocean, sailing, blue, waves, horizon, water, sea, | scene 7
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: White summer snowflake flowers with dew Video | Close-up of white summer snowflake flowers covered in sparkling dew drops. flowers, garden, dew, waterdrops, water, snow | scene 8
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Seaside street drummers and dancers Video | Street drummers and dancers perform along a seaside promenade at sunset. percussion, steel drum, drummer, music, dance,  | scene 9
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Students in a school courtyard from above Video | Aerial view of students gathering in the courtyard of a school in Vietnam. school, student, education, Vietnam, aerial-v | scene 10
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sydney harbor skyline aerial video | Aerial drone view of Sydney’s modern skyline beside the blue harbor. Sydney, Australia, aerial-view, drone, cityscape, s | scene 11
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Construction workers at an unfinished building site Video | Construction workers move across scaffolding inside an unfinished concrete building. construction, building, workers, ha | scene 12
+v11 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Forest Waterfall and Turquoise Pool Video | A small waterfall flows into a turquoise pool surrounded by lush green forest. waterfall, river, landscape, nature, wate | scene 2
+v12 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Colorful fluorescent droplets Video | Colorful fluorescent droplets swirl across a dark abstract surface. universe, jar, colourful, experiment, close-up, part | scene 4
+v13 | VIDEO CLIP 7.33s, STOCK | VIDEO CLIP: Man sleeping in bed Video | A man sleeps peacefully in a dark bedroom beside a glowing window. sleeping, man, person, morning, wakeup, male, adult,  | scene 7
+v14 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Abandoned western film set in Spain Video | An abandoned western film set in the Tabernas Desert of Andalusia, Spain. Mexican-village, film-set, western-town, ghost | scene 9
+v15 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Honey Bees on Beehive Frames Video | Honey bees crawl across honeycomb and wooden frames inside a beehive. honey bee, beehive, beekeeping, honeycomb, hive fr | scene 10
+v16 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Wooden house beneath a blue sky Video | Wooden house with white windows beneath clouds in a blue sky. clouds, wooden, house, sky, architecture, home, cottage, b | scene 12
+v17 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snowy Alps aerial view Video | Aerial view of snow-covered peaks and rugged ridges in the French Alps. mountain, drone, glacier, alpine, landscape, nat | scene 1
+v18 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Farmer holding fresh vegetables Video | A farmer holds a wooden crate full of fresh vegetables in a sunlit field. vegetable, harvest, farmer, hand, wooden-crate | scene 2
+v19 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Business traveler walking through hotel corridor video | A business traveler walks through a warmly lit hotel corridor carrying luggage. businessman, man, walking, business-trav | scene 3
+v21 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Smoke rising from grain silos at sunrise Video | Aerial view of smoke rising from grain silos at sunrise in a rural landscape. grain silo, grain storage, smoke, smoke pl | scene 5
+v20 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Incense smoke drifting over a green meadow Video | Incense sticks smolder in a green meadow as pale smoke drifts across the grass. incense, incense stick, smoke, grass, me | scene 4
+v22 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Farmer walking across a plowed field Video | A farmer walks across a plowed field in a tranquil rural landscape. farmer, agriculture, farmland, plowed field, soil, f | scene 9
+v23 | VIDEO CLIP 7s, STOCK | VIDEO CLIP: Opening an old leather book Video | Hands open an old leather book on a wooden table in warm light. book, paper, old, pages, antique, vintage, wood, retro,  | scene 10
+v24 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Descending escalator video | First-person view descending an escalator through a modern glass corridor. escalator, descent, motion, corridor, glass,  | scene 11
+v25 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snowy Alpine peaks at sunset Video | Snowy Alpine peaks glow at sunset beneath drifting pink clouds. sunset, mountain, cloud, Tyrol, Austria, nature, landsca | scene 12
+v26 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Winding mountain road through fog Video | A winding mountain road disappears into thick fog beneath dramatic clouds. fog, mountains, road, foggy, dramatic, advent | scene 3
+v29 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snow-covered mountain peaks video | Snow-covered mountain peaks beneath dramatic, moving clouds. mountains, landscape, nature, winter, cold, frost, clouds,  | scene 7
+v27 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Buddhist monks praying at a Thai ceremony Video | Buddhist monks pray at a Thai ceremony with candles and offerings. monk, Buddhist, Buddhism, prayer, chanting, ceremony, | scene 5
+v28 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Children singing together video | Children sing outdoors as a young child looks toward the camera. child, girl, school, education, community, classroom, l | scene 6
+v30 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Dew-covered grass in morning sunlight Video | Sunlight glistens on dew-covered green grass in a peaceful morning close-up. grass, dew, field, fog, morning, nature, su | scene 8
+v31 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Roasted coffee beans close-up video | Close-up of dark roasted coffee beans with a rich brown texture. coffee, coffee bean, roasted, roasting, dark brown, bro | scene 9
+v32 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Glowing kerosene lantern Video | A glowing vintage kerosene lantern illuminates a rustic woodpile in the dark. lamp, kerosene, lantern, fire, vintage, an | scene 12
 
 ========== NARRATION (start time in seconds | sentence) ==========
 SCENE 01 (length 58.1s)
