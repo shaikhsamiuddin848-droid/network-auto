@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T15:31:14.068Z",
+   "at": "2027-01-01T16:06:52.235Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-caprivi-strip-namibia-s-long-arm/draft-preview.mp4",
+    "realPct": 76,
+    "aiPct": 2,
+    "warnings": 9,
+    "summary": "81 shots · 8.9 min · real 76% · AI 2% · graphics 17% · stock 5% · 4 video clips · 11 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 2137
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2027-01-01T16:06:52.236Z"
   },
   "delivery": {
    "status": "todo"
@@ -190,5 +202,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 75 shots · 8.9 min · real 46% · AI 13% · graphics 22% · stock 19% · 14 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T15:03:11.099Z"
+ "updated": "2027-01-01T16:06:52.236Z"
 }
