@@ -1,4 +1,10 @@
-# Script + fact check: bumi-aneh--wae-rebo (Claude, 2026-12-31)
+🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude
+
+## ⚠ 2 points are NOT confirmed by the sources: check them before you approve
+- Scene 1: The village is at an altitude of 1,200 meters. — Source S3 (Mbaru Niang) states the altitude as 1,120 meters, and Source S7 (Komodo Luxury) states 1,100 meters, contradicting the 1,200 meter claim.
+- Scene 12: During the pandemic, access was closed for two years. — Source S1 states Waerebo was closed from March 16, 2020 to October 2021, approximately 19 months, not two full years.
+
+# Script + fact check: bumi-aneh--wae-rebo (free AI, 2027-01-01)
 
 - S1: Wae Rebo altitude 1,200m above sea level, 7 main houses (mbaru niang), UNESCO Cultural Heritage Conservation status in 2012, 19 generations inhabited.
 - S2: Labuan Bajo road distance, 3.5 to 6 hours drive, road upgrades, ojek ride to checkpoint.
@@ -14,4 +20,4 @@
 - S12: Tourism managed by institute since 2006/2010. Villagers survived COVID-19 pandemic through farming. 19 generations mentioned in S1.
 - All numbers, names, altitudes, and details match sources precisely. Spoken style follows natural Indonesian conventions without meta-commentary or English words.
 
-Result: 1134 words (~8 min), 12 scenes, 4 chapters, 15 AI stills. Title: "Misteri Wae Rebo: Negeri Di Atas Awan"
+Result: 1052 words (~7 min), 12 scenes, 4 chapters, 15 AI stills. Title: "Misteri Wae Rebo: Negeri Di Atas Awan"

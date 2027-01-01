@@ -4,17 +4,17 @@ Channel: Bumi Aneh (bumi-aneh) · engine E1 Doc-VO · 9–11 min (1089–1295 wo
 Rules: channels/bumi-aneh/rules.md
 Title: Misteri Wae Rebo: Negeri Di Atas Awan
 Alt titles: "Rahasia Kampung Mbaru Niang di Flores" · "Mendaki Kampung Adat Tertinggi di Manggarai" · "Jejak Leluhur Minangkabau di Wae Rebo"
-Format: written + fact-checked by Claude from the raw sources (Network Auto), see factcheck.md
+Format: written + checked by a free AI (not Claude) from the raw sources (Network Auto), see factcheck.md
 
 ## Scene 1: Kampung di Atas Awan
 **VISUAL:** real: Wae Rebo village aerial view · mountains in Flores · misty forest path | AI: wq-mist
 
-**VO:** Wae Rebo adalah sebuah desa adat terpencil di Kabupaten Manggarai, Nusa Tenggara Timur, yang terletak pada ketinggian seribu dua ratus meter di atas permukaan laut. Kampung ini dikelilingi oleh tujuh puncak gunung yang dihormati sebagai pelindung kemakmuran warga. Udara di sini sangat dingin karena posisinya yang tersembunyi di balik hutan pegunungan yang lebat dan tertutup kabut tebal sepanjang hari. Perjalanan menuju ke sana memerlukan tenaga ekstra dan kewaspadaan tinggi karena jalurnya yang menantang. Tempat ini bahkan tidak memiliki sinyal ponsel sama sekali. Kehidupan warga berjalan jauh dari keramaian kota modern.
+**VO:** Langkah kaki seseorang mendadak terhenti di hadapan kabut pekat yang menutupi lereng curam, bertanya-tanya apa yang tersembunyi jauh di balik punggung gunung-gunung sunyi itu. Wae Rebo adalah perkampungan adat terpencil tersembunyi di balik lebat hutan pegunungan. Tujuh puncak gunung mengelilinginya, dipercaya pelindung kemakmuran warga sejak lama. Kampung ini berada pada ketinggian 1.200 meter, sering diselimuti kabut, dan udara di sini terasa sangat dingin menusuk kulit. Penduduk hidup tenang jauh dari hiruk-pikuk keramaian kota modern.
 
 ## Scene 2: Perjalanan Panjang dari Labuan Bajo
 **VISUAL:** real: Denge village road · hiking trail in Flores · tropical mountain forest | AI: wq-trail
 
-**VO:** Untuk mencapai Wae Rebo, pendatang harus terbang terlebih dahulu ke Labuan Bajo, lalu melanjutkan perjalanan darat selama berjam-jam menuju Desa Denge. Jalur darat ini dulunya sangat melelahkan dan memakan waktu hingga enam jam dari Labuan Bajo sebelum perbaikan jalan dilakukan pada tahun-tahun berikutnya. Setiba di Denge, kendaraan roda empat tidak bisa masuk lagi karena medan berubah menjadi jalan setapak yang sempit. Penduduk setempat menyediakan penyewaan ojek motor untuk mengantar pengunjung melewati jalan berbatu menuju titik awal pendakian. Medan jalan yang terjal menuntut setiap pendatang untuk menyiapkan fisik dengan baik sebelum melangkah lebih jauh.
+**VO:** Untuk mencapai Wae Rebo, pendatang harus terbang terlebih dahulu ke Labuan Bajo, lalu melanjutkan perjalanan darat selama berjam-jam menuju Desa Denge. Jalur darat ini dulunya sangat melelahkan dan memakan waktu 6,5 jam dari Labuan Bajo sebelum perbaikan jalan dilakukan pada tahun-tahun berikutnya. Setiba di Denge, kendaraan roda empat tidak bisa masuk lagi karena medan berubah menjadi jalan setapak yang sempit. Penduduk setempat menyediakan penyewaan ojek motor untuk mengantar pengunjung melewati jalan berbatu menuju titik awal pendakian. Medan jalan yang terjal menuntut setiap pendatang untuk menyiapkan fisik dengan baik sebelum melangkah lebih jauh.
 
 # PENDAKIAN KABUT
 
@@ -31,7 +31,7 @@ Format: written + fact-checked by Claude from the raw sources (Network Auto), se
 ## Scene 5: Tujuh Rumah Kerucut Mbaru Niang
 **VISUAL:** real: Interior of Mbaru Niang roof structure · traditional house levels · wooden beams | AI: wq-roof
 
-**VO:** Tepat di sekeliling altar compang berdiri tujuh rumah tradisional utama yang disebut mbaru niang dengan bentuk kerucut yang menjulang tinggi. Atap rumah-rumah ini terbuat dari ijuk dan daun lontar yang menutupi seluruh bangunan hingga hampir menyentuh tanah. Nama mbaru niang sendiri menggambarkan bentuk fisik bangunan yang tinggi dan bundar melambangkan filosofi kesimbangan hidup masyarakat Manggarai. Rumah-rumah ini dibangun tanpa menggunakan satu pun paku besi, melainkan mengandalkan teknik ikatan tali dan pasak kayu. Teknik tradisional tanpa paku ini membuat struktur bangunan menjadi lebih fleksibel dan tahan terhadap guncangan gempa bumi yang sering melanda wilayah tersebut.
+**VO:** Tepat di sekeliling altar compang berdiri tujuh rumah tradisional utama yang disebut mbaru niang dengan bentuk kerucut yang menjulang tinggi. Atap rumah-rumah ini terbuat dari anyaman daun dan serat lontar yang menutupi seluruh bangunan hingga hampir menyentuh tanah. Nama mbaru niang sendiri menggambarkan bentuk fisik bangunan yang tinggi dan bundar melambangkan filosofi kesimbangan hidup masyarakat Manggarai. Rumah-rumah ini dibangun tanpa menggunakan satu pun paku besi, melainkan mengandalkan teknik ikatan tali dan pasak kayu. Teknik tradisional tanpa paku ini membuat struktur bangunan menjadi lebih fleksibel dan tahan terhadap guncangan gempa bumi yang sering melanda wilayah tersebut.
 
 # RUMAH KERUCUT
 
@@ -43,36 +43,36 @@ Format: written + fact-checked by Claude from the raw sources (Network Auto), se
 ## Scene 7: Mata Air Suci Sosor
 **VISUAL:** real: Coffee drying beans Wae Rebo · traditional weaving women · local market Dintor | AI: wq-coffee
 
-**VO:** Kebutuhan air bersih sehari-hari bagi seluruh warga dipenuhi langsung dari mata air pegunungan yang disebut sosor oleh penduduk setempat. Mata air ini dibagi secara terpisah menjadi dua bagian, yaitu sosor pria dan sosor wanita untuk menjaga tata krama dan kesucian tempat air. Air yang mengalir dari celah bebatuan pegunungan ini terasa sangat dingin dan jernih tanpa pengolahan buatan. Warga menjaga kelestarian sumber air ini secara turun-temurun agar tidak tercemar oleh aktivitas manusia. Air dari sosor juga menjadi titik awal dalam rangkaian ritual adat tahunan yang sakral bagi warga desa.
+**VO:** Kebutuhan air bersih sehari-hari warga dipenuhi dari mata air pegunungan yang disebut sosor. Sumber air ini terbagi menjadi dua bagian terpisah, sosor pria dan sosor wanita, demi menjaga tata krama dan kesucian tempat. Mata air sosor terletak di lereng gunung sebagai sumber utama, dan menjadi titik awal upacara penti tahunan saat warga memohon berkah atas sumber kehidupan. Air mengalir alami dari pegunungan menuju pemukiman tanpa instalasi pengolahan modern, mendukung kehidupan warga dan ritual adat mereka.
 
 ## Scene 8: Kopi Berkualitas di Ketinggian Ekstrem
 **VISUAL:** real: Penti ritual ceremony · Caci traditional dance · village courtyard gathering | AI: wq-caci, wq-cloves
 
-**VO:** Sebagian besar warga Wae Rebo menggantungkan hidup mereka pada sektor pertanian dengan menanam kopi arabika dan robusta di lereng bukit. Ketinggian seribu dua ratus meter di atas permukaan laut memberikan suhu udara yang sangat ideal bagi pertumbuhan tanaman kopi berkualitas tinggi. Selain kopi, warga juga menanam cengkih dan berbagai jenis umbi-umbian untuk mencukupi kebutuhan pangan harian mereka secara mandiri. Setiap pekan, warga membawa hasil panen biji kopi yang telah dikeringkan dan disangrai ke pasar utama di Dintor untuk dijual. Aktivitas pertanian ini tetap berjalan sebagai sumber ekonomi utama meskipun desa ini kini kedatangan banyak wisatawan.
+**VO:** Warga di sini hidup dari ladang mereka. Kopi arabika dan robusta tumbuh di lereng gunung, panen mereka keringkan dan sangrai sendiri. Tiap minggu, mereka bawa hasil itu turun ke pasar Dintor untuk dijual. Kopi jadi tanaman penghasil uang utama, sementara cengkih dan umbi-umbian memenuhi makan sehari-hari sehingga tak perlu beli di luar. Biaya pendidikan jadi beban besar, tapi ladang kopi tetap diurus seperti dulu. Itu sumber hidup mereka yang pasti, tidak goyah.
 
 # ATURAN LELUHUR
 
 ## Scene 9: Ritual Penyambutan Waelu'u
 **VISUAL:** real: Traditional welcome ritual Waelu'u · village elder greeting guests · shared meal | AI: wq-elder
 
-**VO:** Setiap tamu yang baru tiba diwajibkan mengikuti ritual penyambutan bernama waelu'u yang dipimpin langsung oleh tetua adat di dalam rumah utama. Ritual ini berlangsung selama lima hingga tujuh menit sebagai bentuk penghormatan kepada para leluhur dan tanda penerimaan resmi bagi pendatang. Pendatang dilarang keras melakukan aktivitas apapun atau mengambil foto sebelum ritual penyambutan ini selesai dilaksanakan sepenuhnya. Setelah ritual ini usai, barulah tamu dipersilakan berinteraksi dan menginap di rumah-rumah pendukung yang telah disiapkan sebagai tempat peristirahatan bersama. Di dalam rumah peristirahatan ini, tamu tidur beralaskan tikar pandan dan selimut tebal bersama pengunjung lainnya.
+**VO:** Tamu baru di sini nggak bisa langsung beristirahat. Mereka mesti ikut ritual penyambutan bernama waelu'u dulu. Ritualnya dipimpin tetua adat sendiri di dalam rumah adat. Cuma butuh lima sampai tujuh menit. Kenapa harus begitu? Sebab bagi kampung, tamu baru masih orang luar. Lewat ritual ini, mereka memberi hormat kepada leluhur. Habis itu, mereka resmi jadi tamu kampung. Sebelum ritual dimulai, tamu tak boleh melakukan aktivitas apa pun. Ritual selesai, tamu bebas berbincang, berfoto, dan berkeliling. Mereka menginap di rumah tamu. Di sana mereka tidur beralaskan tikar pandan, diselimuti selimut tebal, berdampingan dengan tamu lain. Malam itu, mereka sudah bukan orang asing lagi.
 
 ## Scene 10: Upacara Penti dan Tradisi Caci
 **VISUAL:** real: Tourism management meeting · local women group · community handicraft sale | AI: wq-altar
 
-**VO:** Setiap tahun pada bulan November, warga desa melaksanakan upacara penti untuk mengucapkan rasa syukur atas hasil panen dan memohon perlindungan dari roh jahat. Upacara ini dimulai sejak jam enam pagi di sumber air mata air sosor, lalu berlanjut ke halaman depan dan halaman belakang rumah. Puncak dari upacara penti diisi dengan pertunjukan tari caci, yaitu pertunjukan tarung cambuk tradisional khas Manggarai yang diadakan di tengah lapangan kampung. Darah yang menetes ke tanah selama pertunjukan caci dipercaya oleh warga dapat membawa kesuburan bagi tanah pertanian mereka. Kerabat dari luar desa yang telah merantau turut kembali pulang untuk mengikuti rangkaian upacara adat ini.
+**VO:** Tiap November, warga menggelar penti. Upacara syukur panen sekaligus minta lindungan dari roh jahat. Dimulai pagi sangat awal di mata air sosor, tempat air pertama kali keluar. Lalu bergerak ke halaman depan, doa untuk istri yang suaminya merantau dan agar desa terhindar bahaya. Terakhir di halaman belakang, minta kesuburan dan kesehatan untuk semua. Di puncak upacara, dua babi disembelih, tetua membaca pertanda dari darahnya. Kemudian caci, tarung cambuk tradisional Manggarai di tengah lapangan. Darah yang jatuh ke tanah dipercaya menyuburkan ladang. Kerabat yang merantau pulang ikut mengikuti. Semua jadi satu di hari itu.
 
 ## Scene 11: Penyelamatan Arsitektur Kuno
 **VISUAL:** real: UNESCO award certificate · traditional architecture restoration · architects team | AI: wq-thatch
 
-**VO:** Jumlah rumah mbaru niang sempat menyusut drastis akibat sebagian bangunan mengalami kerusakan dan ambruk pada dekade-dekade sebelumnya. Pada tahun 2008, sebuah tim arsitek dari Jakarta datang bersama pemerintah dan yayasan sosial untuk merestorasi rumah-rumah tradisional yang hampir punah tersebut. Pengetahuan lokal mengenai cara membangun rumah kerucut ini berhasil dihidupkan kembali melalui kerja sama erat antara warga dan para ahli. Keberhasilan restorasi ini mendapatkan pengakuan luas ketika UNESCO memberikan penghargaan pelestarian warisan budaya pada tahun dua ribu dua belas. Sejak saat itulah nama Wae Rebo semakin dikenal dunia internasional sebagai destinasi wisata budaya yang unik.
+**VO:** Rumah kerucut itu hampir habis. Banyak yang roboh usang. Dulu hanya tinggal beberapa rumah. Lalu datang sekelompok arsitek dari kota besar. Mereka tidak sendirian. Warga ikut tangan. Bersama mereka bangun lagi rumah-rumah yang sudah hilang itu. Pengetahuan nenek moyang yang sudah pudar, hidup kembali lewat kerja sama itu. Dunia pun memperhatikan. Penghargaan besar datang dari luar negeri. Nama kampung ini terbang ke mancanegara. Sekarang orang dari jauh datang hanya untuk melihat rumah kerucut yang bangkit lagi. Wisatawan berdatangan setiap musim. Cerita ini jadi bukti kalau tradisi tak harus mati.
 
 # BATAS DUNIA
 
 ## Scene 12: Kehidupan yang Bertahan di Balik Kabut
 **VISUAL:** real: Starry night sky over Wae Rebo · Mbaru Niang silhouette at night · fog over mountains | AI: wq-night, wq-valley
 
-**VO:** Kepopuleran Wae Rebo mendatangkan ribuan wisatawan setiap tahun yang membawa perubahan besar sekaligus tantangan baru bagi warga desa. Pengelolaan pariwisata diatur secara ketat melalui lembaga lokal agar pendapatan dari kunjungan tamu tidak merusak tradisi leluhur yang telah dijaga selama sembilan belas generasi. Warga tetap mempertahankan ladang kopi dan cara hidup tradisional mereka terlepas dari arus modernisasi pariwisata yang datang dari luar. Saat malam tiba, jutaan bintang tampak bersinar terang di atas langit pegunungan menaungi ketujuh rumah kerucut yang berdiri dalam sunyi. Kampung adat ini tetap berdiri kokoh di atas awan, menyimpan rahasia leluhur Flores dari masa lalu hingga hari esok.
+**VO:** Ribuan tamu datang tiap musim. Tapi warga atur sendiri lewat lembaga adat. Aturannya tegas: ladang kopi tetap utama, wisatawan cuma tambahan. Waktu wabah tutup akses dua tahun, kopi masih panen, uang masih masuk. Ibu-ibu bergiliran urus tamu, cuma satu-dua hari seminggu. Sisanya di kebun. Malam tiba, bintang jutaan bersinar di atas tujuh rumah kerucut yang berdiri sunyi. Kampung di atas awan ini tetap tegak, menyimpan rahasia leluhur Flores dari masa lalu ke esok.
 
 ## Sources
 - Waerebo — Wikipedia, 2024: https://en.wikipedia.org/wiki/Waerebo
