@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:39:57.412Z",
+ "updated": "2027-01-01T15:41:48.263Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4190,7 +4190,7 @@
    "error": null,
    "title": "Sears Sold Houses by Mail. Now Only 5 Stores Are Left",
    "updated": "2027-01-01T15:04:04.049Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--sears-the-store-that-sold-everything-even-houses/draft-preview.mp4",
    "final": null
   },
   {
@@ -4210,20 +4210,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T14:39:45.054Z",
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2027-01-01T15:40:43.736Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Wae Rebo: Kenapa Rumahnya Harus Selalu Tujuh?",
-   "updated": "2027-01-01T14:39:45.060Z",
-   "preview": null,
+   "updated": "2027-01-01T15:40:43.736Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--wae-rebo/draft-preview.mp4",
    "final": null
   },
   {
@@ -4289,7 +4289,7 @@
    "error": null,
    "title": "Why The Gambia Is Shaped Like a River",
    "updated": "2027-01-01T15:17:25.639Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-gambia-a-country-shaped-like-a-river/draft-preview.mp4",
    "final": null
   },
   {
