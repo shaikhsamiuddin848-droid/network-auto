@@ -63,21 +63,31 @@ Format: written + fact-checked by Claude from the raw sources (Network Auto), se
 
 **VO:** You can see it in what people don't do. In a big survey in 2026, a third of American adults said that somebody in their home had skipped care they needed in the past three months, because of the price. Among people without insurance, it was six in ten. But having insurance isn't the end of it. Many plans pay for little until you've spent your deductible, and the average for one person is close to two thousand dollars. So you have a card in your wallet, you've paid for it every month, and you still sit at the kitchen table wondering whether that pain can wait.
 
+## Scene 10: The bill you never agreed to
+**VISUAL:** real: hospital emergency ambulance · stack of medical bills · US courthouse bankruptcy | AI: bill-chasing-person, four-at-desk-one-answer, piggy-bank-stethoscope
+
+**VO:** And what if you do the sensible thing, and ask first? Researchers in California tried that. They sent people into hospitals to ask what something would cost. On a single visit, only one in four got an answer. The rest would have found out later, by mail. There's a name for that letter: a surprise medical bill. It can arrive long after you've healed and forgotten the whole thing. For some families it's the letter that breaks them. One study, in five states, looked at people who'd gone bankrupt. Nearly half of them had medical debt that played a part in it. Think about how odd that is. They went in to get better. And most of the time, the treatment did exactly what it was supposed to do.
+
 # WHO COULD CUT IT
 
-## Scene 10: Two answers
+## Scene 11: Two answers
 **VISUAL:** real: United States Capitol · surgery center building · hospital Germany | AI: fork-two-signs, price-list-on-door, one-big-buyer
 
 **VO:** So how do you bring it down? There are two big ideas, and people argue about them loudly. One says: let the government do the bargaining, for everyone, the way other rich countries do. Those countries pay less. Critics worry about waiting lists, and less money for new medicine. The other idea says: show the price, and let clinics compete. Remember the surgery center in Oklahoma City? It did exactly that. It put its prices on its website, and people started printing them out, taking them to their own hospitals, and asking for a better deal. Critics say that nobody compares prices from the back of an ambulance. Both sides have a point.
 
+## Scene 12: The price on the door
+**VISUAL:** real: Oklahoma City downtown · surgery operating room team · knee arthroscopy surgery | AI: suitcase-at-clinic, price-board-clinic, two-hospitals-peeking
+
+**VO:** But look at what happened in Oklahoma, because it's the best part of this story. The surgery center belongs to about forty of its own doctors. Tonsils out: thirty-six hundred dollars. A broken nose: nineteen hundred. Fixing a hernia was just under four thousand, when several hospitals nearby wanted more than seventeen. The doctors knew something was going on when people began arriving from Canada. At home the public system would have covered a knee, but the wait could be three years. Here it was three thousand, seven hundred and forty dollars, and soon. After that came Americans from other states. And then something else happened. Several other clinics in Oklahoma put up their prices as well. One shop with a price list had made the rest of the street look a bit strange.
+
 # THE BILL, READ PROPERLY
 
-## Scene 11: What you can do
+## Scene 13: What you can do
 **VISUAL:** real: patient reading bill · hospital reception · doctor talking to patient | AI: magnifier-on-bill, phone-and-notebook, cut-bill-pieces
 
 **VO:** Let's put the bill back together. A price nobody shows you. A system where somebody else seems to be paying. Hospitals big enough to name their number. An army of people sending paper to another army. And some genuinely better medicine. You can't fix that from your kitchen. But if it isn't an emergency, you can ask two questions before you say yes. What's the full price? And what's the price if I pay cash? You won't always get an answer. But sometimes the second number is a lot smaller than the first.
 
-## Scene 12: Back across town
+## Scene 14: Back across town
 **VISUAL:** real: Oklahoma City skyline · clinic door | AI: two-doors-same-street, small-tag-on-hook
 
 **VO:** Back in Oklahoma City, the cheap operation and the expensive one removed the same gallbladder. One of them just put its price by the door. In almost any other business that would be normal. In American healthcare, it made the evening news.
