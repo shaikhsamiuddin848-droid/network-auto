@@ -25,15 +25,16 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "done",
-   "at": "2027-01-01T10:23:00.545Z",
-   "request": null,
+   "status": "waiting",
+   "at": "2027-01-01T10:26:06.653Z",
+   "request": "Rewrite in plain spoken English, like one person telling a friend what the cameras saw. Follow the clock: first light, the flash, the quiet gap, the shock wave, the search in the lake. Every scene needs at least one exact number, time or place from the research: people injured, buildings damaged, size, speed, height, energy, size of the piece raised from the lake. State the speed of light and sound only if the research has it. Say exactly what one dashcam shows and how investigators used it to work out the path. Remove vague phrases such as display of cosmic power, celestial intrusion, permanent digital legacy, silent reminder, experts concede. Remove the name of the private man with the skin burn. Remove the church story unless it is one short line. Do not say it came with no warning twice. Do not call the videos high-definition. Never compare it with other explosions unless the research gives that exact comparison. End with one clear point: what the cameras taught us.",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1479 words · ⚠ 3 unconfirmed points, see the fact check",
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2027-01-01T10:23:43.815Z"
+   "status": "rejected",
+   "at": "2027-01-01T10:26:06.624Z",
+   "note": "Rewrite in plain spoken English, like one person telling a friend what the cameras saw. Follow the clock: first light, the flash, the quiet gap, the shock wave, the search in the lake. Every scene needs at least one exact number, time or place from the research: people injured, buildings damaged, size, speed, height, energy, size of the piece raised from the lake. State the speed of light and sound only if the research has it. Say exactly what one dashcam shows and how investigators used it to work out the path. Remove vague phrases such as display of cosmic power, celestial intrusion, permanent digital legacy, silent reminder, experts concede. Remove the name of the private man with the skin burn. Remove the church story unless it is one short line. Do not say it came with no warning twice. Do not call the videos high-definition. Never compare it with other explosions unless the research gives that exact comparison. End with one clear point: what the cameras taught us."
   },
   "voice": {
    "status": "todo"
@@ -118,7 +119,12 @@
    "at": "2027-01-01T10:23:00.545Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1479 words · ⚠ 3 unconfirmed points, see the fact check"
+  },
+  {
+   "at": "2027-01-01T10:26:06.624Z",
+   "stage": "approve_script",
+   "note": "Rewrite in plain spoken English, like one person telling a friend what the cameras saw. Follow the clock: first light, the flash, the quiet gap, the shock wave, the search in the lake. Every scene needs at least one exact number, time or place from the research: people injured, buildings damaged, size, speed, height, energy, size of the piece raised from the lake. State the speed of light and sound only if the research has it. Say exactly what one dashcam shows and how investigators used it to work out the path. Remove vague phrases such as display of cosmic power, celestial intrusion, permanent digital legacy, silent reminder, experts concede. Remove the name of the private man with the skin burn. Remove the church story unless it is one short line. Do not say it came with no warning twice. Do not call the videos high-definition. Never compare it with other explosions unless the research gives that exact comparison. End with one clear point: what the cameras taught us."
   }
  ],
- "updated": "2027-01-01T10:23:43.815Z"
+ "updated": "2027-01-01T10:26:06.654Z"
 }
