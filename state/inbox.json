@@ -1730,5 +1730,15 @@
   "url": "",
   "at": "2027-01-01T09:31:44.499Z",
   "from": "network-hq"
+ },
+ {
+  "id": "54afdfea-dc22-4ce1-b482-85e0f7df5287",
+  "type": "reject",
+  "slug": "dashcam-decoded--the-chelyabinsk-meteor-2013-the-morning-every-da",
+  "gate": "approve_script",
+  "note": "Rewrite in plain spoken English, like one person telling a friend what the cameras saw. Follow the clock: first light, the flash, the quiet gap, the shock wave, the search in the lake. Every scene needs at least one exact number, time or place from the research: people injured, buildings damaged, size, speed, height, energy, size of the piece raised from the lake. State the speed of light and sound only if the research has it. Say exactly what one dashcam shows and how investigators used it to work out the path. Remove vague phrases such as display of cosmic power, celestial intrusion, permanent digital legacy, silent reminder, experts concede. Remove the name of the private man with the skin burn. Remove the church story unless it is one short line. Do not say it came with no warning twice. Do not call the videos high-definition. Never compare it with other explosions unless the research gives that exact comparison. End with one clear point: what the cameras taught us.",
+  "url": "",
+  "at": "2027-01-01T10:25:31.189Z",
+  "from": "network-hq"
  }
 ]
