@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:50:16.440Z",
+ "updated": "2027-01-01T09:53:06.745Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3748,20 +3748,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T08:38:11.323Z",
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2027-01-01T09:52:10.519Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
-   "updated": "2027-01-01T08:38:11.329Z",
-   "preview": null,
+   "updated": "2027-01-01T09:52:10.519Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-northwest-angle-a-map-mistake-that-stuck/draft-preview.mp4",
    "final": null
   },
   {
@@ -4355,7 +4355,7 @@
    "error": null,
    "title": "How 9,094 Blockbusters Became One",
    "updated": "2027-01-01T09:16:11.994Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--blockbuster-s-last-store/draft-preview.mp4",
    "final": null
   },
   {
