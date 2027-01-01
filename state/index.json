@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:45:30.114Z",
+ "updated": "2027-01-01T09:46:22.404Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3761,14 +3761,14 @@
    "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
    "updated": "2027-01-01T08:38:11.329Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-northwest-angle-a-map-mistake-that-stuck/draft-preview.mp4",
    "final": null
   },
   {
    "slug": "bumi-aneh--pink-beach-komodo",
    "channel": "bumi-aneh",
    "topic": "Pink Beach, Komodo",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-29",
    "youtube": null,
    "uploadedAt": null,
@@ -3782,20 +3782,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2027-01-01T09:28:31.084Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
-   "updated": "2027-01-01T09:28:31.084Z",
+   "updated": "2027-01-01T09:45:49.795Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/bumi-aneh--pink-beach-komodo.mp4"
   },
   {
    "slug": "crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim",
@@ -4355,7 +4355,7 @@
    "error": null,
    "title": "How 9,094 Blockbusters Became One",
    "updated": "2027-01-01T09:16:11.994Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--blockbuster-s-last-store/draft-preview.mp4",
    "final": null
   },
   {

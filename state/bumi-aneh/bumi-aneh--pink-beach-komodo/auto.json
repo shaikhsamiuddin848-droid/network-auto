@@ -104,32 +104,49 @@
    "seconds": 2106
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "note": null,
-   "at": "2027-01-01T09:28:31.084Z"
+   "note": "approved online",
+   "at": "2027-01-01T09:32:24.851Z"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2027-01-01T08:27:28.291Z"
+   "at": "2027-01-01T09:45:39.709Z",
+   "started": "2027-01-01T09:32:24.880Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/53119881607"
+   },
+   "seconds": 793
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "note": null,
-   "at": "2027-01-01T08:27:28.292Z"
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "at": "2027-01-01T09:45:39.708Z",
+   "result": {
+    "file": "output/<channel>/bumi-aneh--pink-beach-komodo.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2027-01-01T08:27:28.294Z"
+   "at": "2027-01-01T09:45:49.795Z",
+   "started": "2027-01-01T09:45:39.709Z",
+   "result": {
+    "descriptionChars": 2395,
+    "chapters": 11,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 9
   }
  },
  "log": [
@@ -272,7 +289,17 @@
    "at": "2026-12-31T14:29:49.580Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 170 shots · 14.1 min · real 68% · AI 9% · graphics 12% · stock 11% · 18 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2027-01-01T09:32:24.851Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T09:45:39.708Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T09:28:31.084Z"
+ "updated": "2027-01-01T09:45:49.795Z"
 }

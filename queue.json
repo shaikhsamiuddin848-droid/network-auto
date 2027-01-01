@@ -931,9 +931,10 @@
    "slug": "bumi-aneh--pink-beach-komodo",
    "channel": "bumi-aneh",
    "topic": "Pink Beach, Komodo",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-29",
-   "started": "2026-12-29T23:10:44.185Z"
+   "started": "2026-12-29T23:10:44.185Z",
+   "doneAt": "2027-01-01"
   },
   {
    "slug": "crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim",
