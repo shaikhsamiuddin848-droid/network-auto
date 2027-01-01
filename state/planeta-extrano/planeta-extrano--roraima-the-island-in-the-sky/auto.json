@@ -38,16 +38,17 @@
    "error": null
   },
   "voice": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-31T12:43:55.039Z",
-   "at": "2026-12-31T12:46:00.943Z",
-   "note": "run on the PC (repo secret AI33_API_KEY missing)",
+   "at": "2027-01-01T09:53:53.570Z",
+   "note": "script made shorter",
    "result": {
     "credits": 0,
     "minutes": 12.7
    },
-   "seconds": 126
+   "seconds": 126,
+   "request": null
   },
   "photos": {
    "status": "done",
@@ -76,11 +77,18 @@
    "seconds": 14
   },
   "plan": {
-   "status": "waiting",
-   "at": "2026-12-31T14:38:30.890Z"
+   "status": "todo",
+   "at": "2027-01-01T09:53:53.574Z",
+   "error": null,
+   "request": null,
+   "note": "script made shorter"
   },
   "draft": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "note": "script made shorter",
+   "at": "2027-01-01T09:53:53.576Z"
   },
   "approve_draft": {
    "status": "todo"
@@ -170,7 +178,22 @@
    "at": "2026-12-31T14:38:16.993Z",
    "stage": "renders",
    "note": "run on the PC (no Kaggle login in the cloud)"
+  },
+  {
+   "at": "2027-01-01T09:53:53.570Z",
+   "stage": "voice",
+   "note": "script made shorter"
+  },
+  {
+   "at": "2027-01-01T09:53:53.574Z",
+   "stage": "plan",
+   "note": "script made shorter"
+  },
+  {
+   "at": "2027-01-01T09:53:53.576Z",
+   "stage": "draft",
+   "note": "script made shorter"
   }
  ],
- "updated": "2026-12-31T14:38:30.890Z"
+ "updated": "2027-01-01T09:53:53.576Z"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:04:31.577Z",
+ "updated": "2027-01-01T10:04:47.669Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3843,23 +3843,23 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "done",
+    "voice": "todo",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T14:38:30.890Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": "2027-01-01T09:53:53.570Z",
+   "stage": "voice",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Roraima: seis días en la isla del cielo",
-   "updated": "2026-12-31T14:38:30.890Z",
+   "updated": "2027-01-01T09:53:53.576Z",
    "preview": null,
    "final": null
   },
