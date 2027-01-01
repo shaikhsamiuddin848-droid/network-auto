@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:42:01.956Z",
+ "updated": "2027-01-01T07:42:43.950Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3761,7 +3761,7 @@
    "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
    "updated": "2027-01-01T07:16:59.166Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-northwest-angle-a-map-mistake-that-stuck/draft-preview.mp4",
    "final": null
   },
   {
@@ -3794,7 +3794,7 @@
    "error": null,
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
    "updated": "2027-01-01T06:52:09.234Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
    "final": null
   },
   {
@@ -3827,7 +3827,7 @@
    "error": null,
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
    "updated": "2027-01-01T06:55:57.506Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
    "final": null
   },
   {
@@ -4372,8 +4372,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4381,13 +4381,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2027-01-01T07:42:34.960Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Why a Year of College Costs $46,350",
-   "updated": "2027-01-01T07:14:40.286Z",
+   "updated": "2027-01-01T07:42:34.960Z",
    "preview": null,
    "final": null
   },
