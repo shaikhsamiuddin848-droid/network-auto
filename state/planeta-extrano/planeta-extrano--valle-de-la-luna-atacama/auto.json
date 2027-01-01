@@ -49,10 +49,21 @@
    "seconds": 113
   },
   "photos": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T10:31:34.681Z",
+   "at": "2027-01-01T10:49:25.426Z",
+   "result": {
+    "photos": 140,
+    "searched": 43
+   },
+   "seconds": 1069
   },
   "renders": {
-   "status": "todo"
+   "status": "failed",
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "started": "2027-01-01T10:49:25.426Z",
+   "at": "2027-01-01T10:49:26.476Z"
   },
   "plan": {
    "status": "todo"
@@ -90,5 +101,5 @@
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
   }
  ],
- "updated": "2027-01-01T10:30:17.672Z"
+ "updated": "2027-01-01T10:49:26.476Z"
 }
