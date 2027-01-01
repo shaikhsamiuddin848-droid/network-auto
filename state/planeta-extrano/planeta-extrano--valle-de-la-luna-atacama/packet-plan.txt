@@ -1,5 +1,5 @@
 You are the picture editor for the faceless YouTube channel PLANETA EXTRAÑO (Spanish, engine E1 Doc-VO). Video: "Valle de la Luna: lo que se esconde bajo la sal".
-I am attaching 8 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+I am attaching 0 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
 FORMAT "EXPEDITION": GPS title cards; route line; 'expedition day' chapters
 SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Spanish): card (COORDENADAS), dateline (RUTA).
 
@@ -185,6 +185,32 @@ a05 | AI STILL | salt-stalactites | delicate white curling salt stalactites and 
 a06 | AI STILL | rover-in-desert | a small unmarked four-wheeled solar-powered research rover rolling over a barren reddish desert plain, no people, no log | scene 8
 a07 | AI STILL | light-through-salt | extreme close-up of a translucent rock salt crystal lit from behind by the sun, faint tiny cloudy spots inside, realisti | scene 9
 a08 | AI STILL | old-salt-quarry | an abandoned small hand-dug salt quarry in a desert hillside, rusty tools and a broken wooden cart beside white salt blo | scene 10
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunset over the Namibian landscape Video | Sunset over a dry Namibian plain and rugged mountain range. desert, sunset, landscape, Africa, sand, nature, arid, dunes | scene 1
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Winter stream with icicles video | A winter stream rushes between snow-covered rocks and hanging icicles. winter, river, ice-stalactite, stalactite, ice, l | scene 7
+v11 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Medieval Golubac Fortress on the Danube Video | Aerial view of medieval Golubac Fortress on the Danube River in Serbia. castle, fortress, Golubac Fortress, Serbia, Danu | scene 11
+v12 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Mountain sunset time-lapse video | Sunset time-lapse over mountains as clouds drift across a glowing sky. sunset, sea, sun, evening, nature, landscape, clo | scene 13
+v13 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Night sky over Schlern timelapse video | Night sky and stars move above the snow-dusted Schlern peak in this Dolomites timelapse. nightfall, twilight, timelapse, | scene 1
+v15 | VIDEO CLIP 6s, STOCK | VIDEO CLIP: Dramatic mountain landscape Video | Dramatic mountain landscape beneath storm clouds and golden sunlight. storm, cloud, dark, landscape, mountain, overcast, | scene 5
+v14 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Open book pages turning on the beach Video | An open book on the beach as the breeze turns its pages in the golden sunset light. book, wind, sand, literature, sunlig | scene 4
+v18 | VIDEO CLIP 7.97s, STOCK | VIDEO CLIP: Precision drilling of a metal plate with a drill press Video | A drill press precisely drills a hole into a metal plate in a workshop. drill press, drill bit, metal, drilling, metal p | scene 8
+v16 | VIDEO CLIP 9.17s, STOCK | VIDEO CLIP: Black hole with accretion disk Video | Animated black hole with a glowing accretion disk and energetic jets in deep space. black hole, accretion disk, space, g | scene 6
+v17 | VIDEO CLIP 5s, STOCK | VIDEO CLIP: Kusatsu Hot Spring in Japan Video | Green water and rising steam at the scenic Kusatsu hot spring in Japan. hot spring, onsen, Kusatsu, Japan, geothermal, t | scene 7
+v21 | VIDEO CLIP 9.67s, STOCK | VIDEO CLIP: Floating virus and bacterium particles video | 3D animation of green virus particles and a bacterium floating in a microscopic environment. virus, health, medical, flu | scene 9
+v19 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial soccer field Video | Aerial view of a soccer field with players moving in Hoogeveen. soccer field, football, aerial view, drone, top-down, sp | scene 10
+v20 | VIDEO CLIP 9.6s, STOCK | VIDEO CLIP: Golden winged sculpture in a museum Video | Close-up of a golden winged sculpture on display in a museum. museum, exhibition, sculpture, statue, wing, golden, gold, | scene 11
+v22 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Abandoned stone house in Madeira Video | Abandoned stone house and ruins in a green mountain village on Madeira. abandoned-house, stone-house, ruin, stone-wall,  | scene 12
+v23 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Partly frozen mountain waterfall Video | Water flows over a partly frozen waterfall surrounded by snow and dark mountain rocks. waterfall, ice, water, melting, c | scene 13
+v24 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sea cave and sunlit beach video | Golden sunlight shines through a sea cave onto a sandy beach as waves meet the shore. cave, beach, ocean, wave, sun, hor | scene 1
+v27 | VIDEO CLIP 5s, STOCK | VIDEO CLIP: Mountain Valley and Canyon Video | Sunny mountain valley with rugged cliffs and a creek winding through a canyon. mountain, canyon, valley, cliff, rock, cr | scene 6
+v25 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snow-covered Mount Rainier volcano Video | Panoramic view of snow-covered Mount Rainier volcano and the mountain landscape of Washington. mountain, volcano, Mount  | scene 2
+v26 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Expansive salt flat Video | White salt crust covers a vast lake beneath a bright sky. salt, salt lake, salt flat, salt crust, salt crystal, salt pan | scene 3
+v28 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Cracked dry riverbed Video | Aerial view of a cracked, dry riverbed with a narrow muddy stream. drought, dried-riverbed, cracked-earth, mud, dry-soil | scene 8
+v30 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aquatic turtle swimming in a tank Video | An aquatic turtle swims slowly through a tank of still water. turtle, tortoise, reptile, sanctuary, animal, creature, na | scene 10
+v29 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Raindrops falling into a puddle Video | Raindrops hit a puddle, creating circular ripples across the water. rain, water, wet, drops, drip, raindrop, droplets, p | scene 9
+v31 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Meerkat by a sandy burrow Video | An alert meerkat stands by its sandy burrow, then lowers its head toward the ground. meerkat, mammal, wildlife, alert, s | scene 11
+v32 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: São Miguel volcanic crater lake aerial view Video | Aerial view of a volcanic crater lake surrounded by green hills on São Miguel in the Azores. crater lake, lagoon, aerial | scene 12
+v33 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Tailor measuring fabric for custom clothing Video | Tailor and customer measure fabric for custom clothing in a small workshop. tailor, customer, measuring-tape, fabric-mea | scene 13
+v34 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Subway ride through a Seoul tunnel Video | View from a moving subway train traveling through a lit tunnel in Seoul. subway, Seoul, tunnel, train, metro, railway, u | scene 1
 
 ========== NARRATION (start time in seconds | sentence) ==========
 SCENE 01 (length 41.6s)
