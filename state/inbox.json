@@ -1777,5 +1777,15 @@
   "topic": "The Caprivi Strip: Namibia's long arm",
   "at": "2027-01-01T12:35:41.363Z",
   "from": "network-hq"
+ },
+ {
+  "id": "02bd3c76-2954-4efa-b23d-417677b9ada7",
+  "type": "approve",
+  "slug": "price-explained--why-college-costs-so-much",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T13:11:01.548Z",
+  "from": "network-hq"
  }
 ]
