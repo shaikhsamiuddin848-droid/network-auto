@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:08:07.954Z",
+ "updated": "2027-01-01T13:08:39.324Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4375,19 +4375,19 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T12:27:21.701Z",
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2027-01-01T13:08:10.431Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Why a Year of College Costs $46,350",
-   "updated": "2027-01-01T12:27:21.708Z",
+   "updated": "2027-01-01T13:08:10.431Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-college-costs-so-much/draft-preview.mp4",
    "final": null
   },
