@@ -1787,5 +1787,15 @@
   "url": "",
   "at": "2027-01-01T13:11:01.548Z",
   "from": "network-hq"
+ },
+ {
+  "id": "06c5f1bf-2971-4582-b064-8c7e2999d807",
+  "type": "approve",
+  "slug": "price-explained--why-us-healthcare-is-so-expensive",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T13:27:02.382Z",
+  "from": "network-hq"
  }
 ]
