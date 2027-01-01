@@ -1072,9 +1072,10 @@
    "slug": "crooked-borders--the-gambia-a-country-shaped-like-a-river",
    "channel": "crooked-borders",
    "topic": "The Gambia: a country shaped like a river",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-31",
-   "started": "2026-12-31T21:00:41.854Z"
+   "started": "2026-12-31T21:00:41.854Z",
+   "doneAt": "2027-01-01"
   },
   {
    "slug": "planeta-extrano--valle-de-la-luna-atacama",

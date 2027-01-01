@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:29:42.302Z",
+ "updated": "2027-01-01T16:30:10.582Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4263,7 +4263,7 @@
    "slug": "crooked-borders--the-gambia-a-country-shaped-like-a-river",
    "channel": "crooked-borders",
    "topic": "The Gambia: a country shaped like a river",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-31",
    "youtube": null,
    "uploadedAt": null,
@@ -4277,20 +4277,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2027-01-01T16:16:30.191Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Why The Gambia Is Shaped Like a River",
-   "updated": "2027-01-01T16:16:30.191Z",
+   "updated": "2027-01-01T16:29:37.833Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-gambia-a-country-shaped-like-a-river/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-gambia-a-country-shaped-like-a-river/crooked-borders--the-gambia-a-country-shaped-like-a-river.mp4"
   },
   {
    "slug": "planeta-extrano--valle-de-la-luna-atacama",

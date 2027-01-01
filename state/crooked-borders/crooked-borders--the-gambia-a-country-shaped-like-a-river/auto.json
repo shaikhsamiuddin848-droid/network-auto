@@ -102,28 +102,47 @@
    "seconds": 2154
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T16:16:30.191Z"
+   "at": "2027-01-01T16:20:27.093Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T15:17:25.636Z"
+   "at": "2027-01-01T16:29:23.163Z",
+   "started": "2027-01-01T16:20:27.122Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/53165127748"
+   },
+   "seconds": 535
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T15:17:25.638Z"
+   "at": "2027-01-01T16:29:23.163Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/crooked-borders--the-gambia-a-country-shaped-like-a-river.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T15:17:25.639Z"
+   "at": "2027-01-01T16:29:37.833Z",
+   "started": "2027-01-01T16:29:23.164Z",
+   "result": {
+    "descriptionChars": 1956,
+    "chapters": 9,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 13
   }
  },
  "log": [
@@ -291,7 +310,17 @@
    "at": "2027-01-01T12:08:14.685Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 133 shots · 8.7 min · real 63% · AI 11% · graphics 9% · stock 17% · 28 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2027-01-01T16:20:27.093Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T16:29:23.163Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T16:16:30.191Z"
+ "updated": "2027-01-01T16:29:37.833Z"
 }
