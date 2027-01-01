@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:43:22.601Z",
+ "updated": "2027-01-01T11:44:26.918Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4157,7 +4157,7 @@
    "error": null,
    "title": "Why Africa's Borders Are So Straight",
    "updated": "2027-01-01T11:01:46.659Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--why-africa-s-borders-have-so-many-straight-lines/draft-preview.mp4",
    "final": null
   },
   {
@@ -4315,13 +4315,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T11:32:00.207Z",
+   "since": "2027-01-01T11:44:13.744Z",
    "stage": "plan",
    "stageStatus": "waiting",
    "who": "claude",
    "error": null,
    "title": "Valle de la Luna: lo que se esconde bajo la sal",
-   "updated": "2027-01-01T11:32:00.207Z",
+   "updated": "2027-01-01T11:44:13.745Z",
    "preview": null,
    "final": null
   },
