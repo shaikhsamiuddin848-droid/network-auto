@@ -1700,5 +1700,15 @@
   "url": "https://youtu.be/LPpdpZUl7vw",
   "at": "2027-01-01T08:33:09.006Z",
   "from": "network-hq"
+ },
+ {
+  "id": "22d92895-a26f-4616-b9fd-5fd06aaadc8d",
+  "type": "reject",
+  "slug": "crooked-borders--the-gambia-a-country-shaped-like-a-river",
+  "gate": "approve_script",
+  "note": "rewritten by hand from the sources: too general, long words, no people",
+  "url": "",
+  "at": "2027-01-01T09:12:19.368Z",
+  "from": "network-hq"
  }
 ]
