@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:10:56.948Z",
+ "updated": "2027-01-01T10:13:56.113Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4207,8 +4207,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4216,13 +4216,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2027-01-01T10:13:47.849Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Wae Rebo: Kenapa Rumahnya Harus Selalu Tujuh?",
-   "updated": "2027-01-01T09:46:18.877Z",
+   "updated": "2027-01-01T10:13:47.849Z",
    "preview": null,
    "final": null
   },
