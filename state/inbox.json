@@ -1833,5 +1833,15 @@
   "topic": "RadioShack: the shop for parts nobody else had",
   "at": "2027-01-01T14:05:41.631Z",
   "from": "network-hq"
+ },
+ {
+  "id": "18510387-5b8e-4268-b2f3-a6c9d0aaa48b",
+  "type": "approve",
+  "slug": "planeta-extrano--roraima-the-island-in-the-sky",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T15:28:35.767Z",
+  "from": "network-hq"
  }
 ]
