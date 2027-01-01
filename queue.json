@@ -890,10 +890,12 @@
    "slug": "planeta-extrano--cano-cristales-the-river-of-five-colours",
    "channel": "planeta-extrano",
    "topic": "Caño Cristales: the river of five colours",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-29",
    "started": "2026-12-29T17:10:44.792Z",
-   "doneAt": "2027-01-01"
+   "doneAt": "2027-01-01",
+   "uploadedAt": "2027-01-01",
+   "youtube": "https://youtu.be/WPZLYR19FQo"
   },
   {
    "slug": "bumi-aneh--komodo-island",
