@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:06:30.209Z",
+ "updated": "2027-01-01T10:10:41.207Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4144,20 +4144,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2027-01-01T10:09:51.179Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Why Africa's Borders Are So Straight",
-   "updated": "2027-01-01T09:08:20.920Z",
-   "preview": null,
+   "updated": "2027-01-01T10:09:51.179Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--why-africa-s-borders-have-so-many-straight-lines/draft-preview.mp4",
    "final": null
   },
   {
