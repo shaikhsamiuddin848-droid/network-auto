@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:29:53.236Z",
+ "updated": "2027-01-01T11:33:47.855Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4157,7 +4157,7 @@
    "error": null,
    "title": "Why Africa's Borders Are So Straight",
    "updated": "2027-01-01T11:01:46.659Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--why-africa-s-borders-have-so-many-straight-lines/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -4274,21 +4274,21 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
-    "plan": "todo",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T11:18:45.937Z",
-   "stage": "renders",
-   "stageStatus": "failed",
-   "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "since": "2027-01-01T11:23:30.876Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
    "title": "Why The Gambia Is Shaped Like a River",
-   "updated": "2027-01-01T11:18:45.937Z",
+   "updated": "2027-01-01T11:23:30.876Z",
    "preview": null,
    "final": null
   },
@@ -4404,7 +4404,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "running",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4414,13 +4414,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T11:29:27.145Z",
+   "since": "2027-01-01T11:33:31.163Z",
    "stage": "voice",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "Why the Chelyabinsk Meteor Hurt 1,491 People",
-   "updated": "2027-01-01T11:29:27.145Z",
+   "updated": "2027-01-01T11:33:31.163Z",
    "preview": null,
    "final": null
   }

@@ -1,0 +1,334 @@
+You are the picture editor for the faceless YouTube channel CROOKED BORDERS (English, engine E1 Doc-VO). Video: "Why The Gambia Is Shaped Like a River".
+I am attaching 8 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "BOTH SIDES": this side vs that side: what each country says or does on its side of the line (the map is only shown, never mention a map or a line being drawn)
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): card (THE LINE), dateline (DRAWN IN), versus (THIS SIDE / THAT SIDE).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: scpx5xouterthoughts, granddarkwaltztrioallegro, mandeville, crusade.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Green monkey (Chlorocebus sabaeus) juvenile head.jpg |  | scene -
+c002 | real | Elderly Gambian woman face portrait.jpg | Elderly Gambian woman's face surrounded by yellow and orange hijab. January 2008, The Gambia. | 11 January | scene -
+c003 | real | Gambia girl.jpg | January 2008 / Serekunda, The Gambia. | 2008-01-11 | scene -
+c004 | real | CGI The Gambia Flag.png | This is the flag of the Republic of The Gambia, made in CGI. | 2024-12-05 | scene -
+c005 | real | Gambia 20240117 073548.jpg | Gambia | Taken on 1 | scene -
+c006 | real | Gambia 20240117 073558.jpg | Gambia | Taken on 1 | scene -
+c007 | real | Sunrise reflections over the mangroves, Makasutu, The Gambia - 2012.jpg | Sunrise reflections over the mangroves, Makasutu, The Gambia | Taken on 2 | scene 2
+c008 | real | Fishing Boats on the Beach, Jaffureh, The Gambia.jpg | These small pirogues are used all across West Africa for fishing, mostly at sea. These along the riverbank in The Gambia | Taken on 6 | scene 2
+c009 | real | Kunta Kinteh Island seen from Albadar beach.jpg | Kunta Kinteh Island, in River Gambia. Seen from beach at Albadar in early morning with boats in foreground and cattle on | 2019-05-13 | scene 3
+c010 | real | Plan de l'ile James sur la Gambra en 1732. Vüe du Fort James du coté du Nord-est | tavola | scene 3
+c011 | real | GambiaFerryBAnjulBarra018 (11883959864) (cropped Fort Bullen).jpg | GambiaFerryBAnjulBarra018 | 2013-12-27 | scene 4
+c012 | real | Senior Medical Officers' quarters in Bathurst, Gambia. Photo Wellcome V0029239.j | Senior Medical Officers' quarters in Bathurst, Gambia. Photograph, c. 1911. Iconographic Collections Keywords: buildings | scene 4
+c013 | real | Ziguinchor 294A4530 Casamance.jpg | The city of Ziguinchor, Casamance, Senegal | 2022-11-13 | scene 5
+c014 | real | Gambia LowerRiverDivision Countryside January2019.jpg | A snapshot of the rural countryside of the Lower River Division, The Gambia, near the town of Senoba. | Taken on 1 | scene 7
+c015 | real | Banjul Panorama.jpg | Panorama view of Banjul from Arch 22. | scene 8
+c016 | real | 52nd Independence Anniversary Celebrations and Inauguration of His Excellency Mr | 52nd Independence Anniversary Celebrations and Inauguration of His Excellency Mr. Adama Barrow, President of the Republi | Taken on 1 | scene 8
+c017 | real | Gianni Lora Lamia Mitsubishi Ralliart 24th Arras Madrid Dakar 2002 Podium Dakar  | Gianni Lora Lamia Mitsubishi Ralliart 24th Arras Madrid Dakar 2002 Podium Dakar Senegal | 2002-01-13 | scene 9
+c018 | real | Farafenni ferry.jpg | The Farafenni ferry in The Gambia | 2008-03-01 | scene 10
+c019 | real | RiverGambia Janjanbureh 20190121 FerryCrossing.jpg | Depicts the ferry quay for the River Gambia ferry at Janjanbureh, Gambia. Taken at dusk. | Taken on 2 | scene 10
+c020 | real | Senegambia Bridge Peak Northward View.jpg | A view to the north from the peak of the newly-completed Senegambia Bridge. | Taken on 2 | scene 11
+c021 | real | Amazing sunset on The Gambia River (23786181802).jpg | Amazing sunset on The Gambia River | 2015-12-21 | scene 12
+c022 | real | Gambia 20240117 073347.jpg | Gambia | Taken on 1 | scene -
+c023 | real | Gambia 20240118 073547.jpg | Gambia | Taken on 1 | scene -
+c024 | real | Gambia 20240117 073354.jpg | Gambia | Taken on 1 | scene -
+c025 | real | Gambia 20240118 080102.jpg | Gambia | Taken on 1 | scene -
+c026 | real | Village weaver (Ploceus cucullatus cucullatus) female.jpg | Village weaver (Ploceus cucullatus cucullatus) female, The Gambia | 2016-12-24 | scene 5
+c027 | real | Gambia-westfield.JPG |  | scene -
+c028 | real | Banjul, The Gambia (ASTER).jpg | Banjul is the capital of The Gambia; it is located on St. Mary’s Island, where the Gambia River enters the Atlantic Ocea | Taken on 1 | scene -
+c029 | real | RiverGambia Janjanbureh 20190122 Riverbank.jpg | View of the riverbank of the River Gambia near Janjanbureh Island, The Gambia, from January 2019. | Taken on 2 | scene 1
+c030 | real | Sunrise at the Gambia River in Banjul, the Gambia.jpg | Dawn breaking over the River Gambia, Banjul, The Gambia | Taken on 2 | scene 1
+c031 | real | Pirogues sur une plage au Sénégal (Ifremer 00740-85240 - 42081).jpg | Pirogues resting on a beach near Dakar, after returning from fishing. These images were taken during the AWA campaign, a | 1 March 20 | scene 2
+c032 | real | Sénégal.Saint-Louis.Le marché de Saint-Louis.jpg | Sénégal.Saint-Louis.Le marché de Saint-Louis | 1910sdate  | scene 4
+c033 | real | Fleuve Casamance.jpg | This is an image with the theme "Farm to Plate" from: | 2023-07-20 | scene 5
+c034 | real | Banjul Arch 22.jpg | Arch 22 in Banjul, The Gambia. | 2008-02-25 | scene 8
+c035 | real | 52nd Independence Anniversary Celebrations and Inauguration of His Excellency Mr | 52nd Independence Anniversary Celebrations and Inauguration of His Excellency Mr. Adama Barrow, President of the Republi | Taken on 1 | scene 8
+c036 | real | Dakar, Senegal 13.3.2026.jpg | Dakar, Senegal | 2026-03-13 | scene 9
+c037 | real | RiverGambia Janjanbureh 20190122 Ferry.jpg | The river ferry carrying vehicles across the River Gambia at Janjanbureh Island, The Gambia. | Taken on 2 | scene 10
+c038 | real | Senegambia Bridge Peak Southward View.jpg | A view to the south from the peak of the newly-completed Senegambia Bridge. | Taken on 2 | scene 11
+c039 | real | Gambia-senegambia.JPG |  | scene -
+c040 | real | Gambia-fajara.JPG |  | scene -
+c041 | real | Gambia-kairabaav2.JPG |  | scene -
+c042 | real | Sunrise at the Gambia River in Banjul, the Gambia - 2010.jpg | Sunrise breaking over the River Gambia, Banjul, The Gambia | Taken on 2 | scene -
+c043 | real | Gambia-kairabaav.JPG |  | scene -
+c044 | real | RiverGambia Janjanbureh 20190122 Upstream.jpg | View upstream of the River Gambia near Janjanbureh Island, The Gambia from January 2019. | Taken on 2 | scene 1
+c045 | real | Birds-river-banjul-gambia-SS (48264126002).jpg | Available for use under the creative commons license, please credit Travel Local and link to &lt;a href="https://www.tra | Taken on 1 | scene 1
+c046 | real | Orange sky at dawn over the mangroves, Makasutu, The Gambia 2011.jpg | Orange sky at dawn over the mangroves | Taken on 2 | scene 2
+c047 | real | Pirogues sur une plage au Sénégal (Ifremer 00740-85240 - 42079).jpg | Pirogues resting on a beach near Dakar, after returning from fishing. These images were taken during the AWA campaign, a | 1 March 20 | scene 2
+c048 | real | Sketch of James Island, Gambia.png | A sketch of James Island from the North North West perspective, from Francis Moore's book 'Travels into the inlands of A | 1738 | scene 3
+c049 | real | GambiaFerryBAnjulBarra018 (11883959864).jpg | GambiaFerryBAnjulBarra018 | 2013-12-27 | scene 4
+c050 | real | Karabane 294A4597 Casamance.jpg | Carabane, Casamance, Senegal | 2022-11-13 | scene 5
+c051 | real | Primitive distiller.jpg | Primitive distiller located in remote village in Gambia, West-Africa | 2015-12-17 | scene 5
+c052 | real | Senegambian Megaliths.jpg | Megalithic sites in the Gambia &amp; Senegal after Curdy, P. (1982) ‘Mbolop Tobé (Santhiou Kohel, Sénégal). Contribution | 2025-01-03 | scene 7
+c053 | real | Gambia, Banjul, Arch 22.jpg | Arch 22 in Banjul, Gambia, photographed with a drone. Arch 22 is a commemorative arch on the road into Banjul in the Gam | Taken on 4 | scene 8
+c054 | real | 52nd Independence Anniversary Celebrations and Inauguration of His Excellency Mr | 52nd Independence Anniversary Celebrations and Inauguration of His Excellency Mr. Adama Barrow, President of the Republi | Taken on 1 | scene 8
+c055 | real | Dakar, Senegal 14. ožujka 2026.jpg | Dakar, Senegal | 2026-03-14 | scene 9
+c056 | real | Gambia-Ferry-Kedougou.jpg | Ferry crossing (Gambia River near Kedougou, Senegal) | 2009-09-28 | scene 10
+c057 | real | SenegambiaBridge NorthApproach 23January2019.jpg | Depicts the newly-opened Senegambia Bridge, facing towards the north. The town of Soma is to the south and Farafenni to  | Taken on 2 | scene 11
+c058 | real | Gambia regions map.png | Gambia regions map. English version, Gambia Map of: Gambia¤. | 2009-02-21 | scene -
+c059 | real | River Gambia.jpg | River Gambia | 2012-10-25 | scene -
+c060 | real | Rio Gâmbia, de Eropina a Barrakonda, segundo John Leach, Prévost, Paris, 1747, t | Gambia River from Eropina to Barrakonda. The cartouche credits Jean Leach and gives the year 1732. The scales at lower l | 1747 | scene 1
+c061 | real | Banjul, The Gambia.JPG | Astronaut Photo of Banjul, The Gambia taken from the International Space Station (ISS) during Expedition 23 on May 11, 2 | Taken on 1 | scene 1
+c062 | real | Dawn breaking over the mangroves at Makasutu, Gambia 2012.jpg | Gambian sunrise | Taken on 2 | scene 2
+c063 | real | Boat on the river, Georgetown Gambia (4053336949).jpg | Boat on the river, Georgetown Gambia | Taken on 2 | scene 2
+c064 | real | Pirogues sur une plage au Sénégal (Ifremer 00740-85240 - 42085).jpg | Pirogues resting on a beach near Dakar, after returning from fishing. These images were taken during the AWA campaign, a | 1 March 20 | scene 2
+c065 | real | Baobab de casamance.jpg | baobab d'un campement sur une ile du fleuve casamance | 2011-03 | scene 5
+c066 | real | ISS006-E-6248 - View of The Gambia.jpg | View of The Gambia taken during ISS Expedition 6. | 2002-12-08 | scene 6
+c067 | real | MégalitheSénégal.jpg | Die Senegambische Steinkreise liegen in einem Band von 100 Kilometer Breite und 350 Kilometer Länge, sie umfassen mehr a | 1967-11 | scene 7
+c068 | real | Independence Stadium (Gambia) 0002.jpg | IMG_3992.JPG | 2007-12-23 | scene 8
+c069 | real | Dakar, Senegal 13. ožujka 2026.jpg | Dakar, Senegal | 2026-03-13 | scene 9
+c070 | real | Gambia-Ferry-Kedougou(2).jpg | Ferry crossing (Gambia River near Kedougou, Senegal) | 2009-09-26 | scene 10
+c071 | real | Gambia 2010 - St. James island (4505402928).jpg | Gambia 2010 - St. James island | Taken on 2 | scene 3
+c072 | real | By boat photo 2 by Serdiuk.jpg | One of the best activities in the south is to take a boat and to go to different villages | 2019-12-28 | scene 5
+c073 | real | Gambian village.jpg | Rural village in the back-country of The Gambia | 2008-03-04 | scene 5
+c074 | real | ISS006-E-6245 - View of The Gambia.jpg | View of The Gambia taken during ISS Expedition 6. | 2002-12-08 | scene 6
+c075 | real | Arch 22 Banjul.jpg | Arch 22, Banjul, Gambia | Taken in F | scene 8
+c076 | real | Banjul, The Gambia (CAPELLA C09 SP GEO HH 20241121154435 20241121154459).png | Banjul, The Gambia | Taken on 2 | scene 8
+c077 | real | DAKAR ARENA Sénégal.jpg | DAKAR ARENA Diamniadio Sénégal Site de compétition lors des JOJ Dakar 2026 au Sénégal | 2026-11-02 | scene 9
+c078 | real | Ferry arriving in Banjul, The Gambia.jpg | The Gambian ferry reaches the port of Banjul. | Taken on 7 | scene 10
+c079 | real | School Kids in the Gambia together with the famous Gambian youth activist Dr. Eb | This is an image with the theme "Home + Habitat in Africa" from: | Taken on 1 | scene -
+c080 | real | St. Mary's Bathurst (Banjul Island in The Gambia), from 1892 book The Story of A | St. Mary's, Bathurst (Banjul Island in The Gambia), from 1892 book The Story of Africa and its Explorers | 2013-11-29 | scene -
+c081 | real | Gambian Rice Fields.jpg | The author of the image writes, "My first day in the rice fields in the Upper River Region of The Gambia, where I worked | 2014-05-09 | scene -
+c082 | real | WIKIMEDIA USER GROUP THE GAMBIA.jpg | The photo is about WikiMedia User Group from the Gambia | 2025-07-28 | scene -
+c083 | real | Rio Gâmbia, da foz a Eropina, segundo John Leach, Prévost, Paris, 1747, tomo III | Gambia River from its mouth to Eropina. The cartouche credits Jean Leach and gives the year 1732. Soundings at the mouth | 1747 | scene 1
+c084 | real | Pirogues sur une plage au Sénégal (Ifremer 00740-85240 - 42078).jpg | Pirogues resting on a beach near Dakar, after returning from fishing. These images were taken during the AWA campaign, a | 1 March 20 | scene 2
+c085 | real | Baobabs on James Island (4383600924).jpg | James Island is an island in the Gambia River, 30km from the river mouth and near Juffureh in the country of The Gambia. | 1997-02-22 | scene 3
+c086 | real | Gambia 2010 - St. James island 0001.jpg | Gambia 2010 - St. James island | Taken on 2 | scene 3
+c087 | real | Stone circles Kabakoto TP01.jpg | Stone circles near Kabakoto village, Senegal, Kaolack province. | 2019-04-13 | scene 5
+c088 | real | Satellite image of Senegal in May 2002.jpg |  | scene 6
+c089 | real | Banjul 001 atamari.JPG | Sicht auf Banjul vom Arch 22 | Taken on 2 | scene 8
+c090 | real | Baie de Mermoz a Dakar, Senegal.jpg | Mermoz Bay in Dakar, Senegal | 2025-09-21 | scene 9
+c091 | real | GambiaFerryBAnjulBarra037 (11884057994).jpg | GambiaFerryBAnjulBarra037 | 2013-12-27 | scene 10
+c092 | real | Banjul Plus Ten AU Summit hosted in The Gambia.jpg | Banjul Plus Ten AU Summit hosted in The Gambia | 2016-05-23 | scene -
+c093 | real | Rio Gâmbia, de Eropina a Barrakonda, segundo John Leach, Prévost, Paris, 1749, t | Gambia River from Eropina to Barrakonda. The cartouche credits Jean Leach and gives the year 1732. The scales at lower l | 1749 | scene 1
+c094 | real | Mangroves on James Island (4382845009).jpg | Mangroves on James Island | 1997-02-22 | scene 3
+c095 | real | Gambia 2010 - St. James island 0003.jpg | Gambia 2010 - St. James island | Taken on 2 | scene 3
+c096 | real | Fleuve casamance.jpg | Photo prise sur le fleuve casamance (sénégal) mettant en relief une pirogue typique de la région. | 22 Decembe | scene 5
+c097 | real | The-Gambia GHI Solar-resource-map GlobalSolarAtlas World-Bank-Esmap-Solargis.png | Solar resource: GLOBAL HORIZONTAL IRRADIATION (GHI) - this map provides a summary of the estimated solar energy availabl | 2021-03-17 | scene 6
+c098 | real | Presidential Arch, Banjul (2219145375).jpg | Presidential Arch, Banjul | 2008-01-17 | scene 8
+c099 | real | Streets of Banjul (2219937420).jpg | Streets of Banjul | 2008-01-17 | scene 8
+c100 | real | Antelopes in Bandia reserve near Dakar Senegal.jpg | Antelopes in Bandia reserve near Dakar Senegal | 2025-10-26 | scene 9
+c101 | real | GambiaFerryBAnjulBarra019 (11883966024).jpg | GambiaFerryBAnjulBarra019 | 2013-12-27 | scene 10
+c102 | real | Rio Gâmbia, da foz a Eropina, Leipzig, 1748, vol. III, n.º 1.jpg | First of two charts of the River Gambia after Captain John Leach, dated 1732 in the cartouche. The chart extends from th | 1748date Q | scene 1
+c103 | real | Pirogue on the River Gambia (4383580158).jpg | Near Banjul, where the river joins the sea ... | 1997-02-22 | scene 2
+c104 | real | James Island (4383602938).jpg | James Island | 1997-02-22 | scene 3
+c105 | real | Casamance region of Senegal - MERIS - 22 March 2002 ESA195789.jpg | One of the first photos taken by Envisat, ESA's Earth observation satellite on 22 of March 2002.This MERIS image shows t | 2002-03-22 | scene 5
+c106 | real | Village Weaver ...Gambia (32935539672).jpg | Village Weaver ...Gambia | Taken on 3 | scene 5
+c107 | real | The-Gambia PVOUT Photovoltaic-power-potential-map GlobalSolarAtlas World-Bank-Es | Solar energy: PHOTOVOLTAIC POWER POTENTIAL (PVOUT) - this map provides a summary of estimated solar photovoltaic (PV) po | 2021-03-18 | scene 6
+c108 | real | The arch. Banjul. The Gambia. - panoramio.jpg | The arch. Banjul. The Gambia. | Taken on 5 | scene 8
+c109 | real | Banjul (14610879931).jpg | Banjul | 2014-07-09 | scene 8
+c110 | real | Cimetière Bel-Air, Dakar, Sénégal (80418).jpg | cimetière Bel-Air (cimetière à Dakar (Sénégal)) | 6 June 202 | scene 9
+c111 | real | GambiaFerryBAnjulBarra045 (11883941153).jpg | GambiaFerryBAnjulBarra045 | 2013-12-27 | scene 10
+c112 | real | Rio Gâmbia, de Eropina a Barrakonda, Leipzig, 1748, vol. III, n.º 2.jpg | Second chart of the River Gambia after Captain John Leach. It continues upstream from Eropina to the falls at Barrakonda | 1748date Q | scene 1
+c113 | real | Pirogues in the mangroves, Gambia 2009.jpg | Kubuneh | 2009 | scene 2
+c114 | real | Pécheur sur le fleuve Casamance.jpg | remontée du fleuve Casamance vers Ziguinchor | 2017-03-18 | scene 5
+c115 | real | The-Gambia DNI Solar-resource-map GlobalSolarAtlas World-Bank-Esmap-Solargis.png | Solar resource: DIRECT NORMAL IRRADIATION (DNI) - this map provides a summary of the estimated solar energy available fo | 2021-03-18 | scene 6
+c116 | real | Arch-banjul-gambia-SS (48264046021).jpg | Available for use under the creative commons license, please credit Travel Local and link to &lt;a href="https://www.tra | Taken on 1 | scene 8
+c117 | real | Banjul (14612017724).jpg | Banjul | 2014-07-09 | scene 8
+c118 | real | Baobab in Bandia Reserve near Dakar Senegal.jpg | Baobab in Bandia Reserve near Dakar Senegal | 2025-10-26 | scene 9
+c119 | real | GambiaFerryBAnjulBarra016 (11883802843).jpg | GambiaFerryBAnjulBarra016 | 2013-12-27 | scene 10
+c120 | real | Carta da Senegâmbia, rios Senegal e Gâmbia, Prévost, Paris, 1749, tomo VII, cart | Map of Senegambia. The Cap-Vert peninsula and Gorée Island appear between the mouths of the Senegal and Gambia rivers. T | 1749 | scene 1
+c121 | real | Gambia beach.jpg | Beachside with a donkey cart in Gambia. | 2008-02-26 | scene 2
+c122 | real | Baobabs on James Island (4382843899).jpg | Baobabs on James Island | 1997-02-22 | scene 3
+c123 | real | Sedhiou Waterfront.jpg | A view of the town of Sedhou, Senegal, from the river ferry | 2024-03-13 | scene 5
+c124 | real | Satellite image of Gambia in April 2002.jpg | Satellite image of The Gambia in April 2002. | 2002-04 | scene 6
+c125 | real | Banjul Arch.jpg | The smiling coast of West Africa | 2020-10-14 | scene 8
+c126 | real | Giraffe in Bandia reserve near Dakar Senegal.jpg | Antelopes in Bandia reserve near Dakar Senegal | 2025-10-26 | scene 9
+c127 | real | Carta das terras dos rios Senegal e Gâmbia, Leipzig, 1748, vol. II, n.º 22.jpg | Map of Senegambia. The Senegal and Gambia rivers are labelled “Sanaga” and “Gambra”. The Cap-Vert peninsula projects int | 1748date Q | scene 1
+c128 | real | Flickr - stringer bel - Fishing pirogues in Bakua, The Gambia.jpg | Fishing pirogues in Bakua, The Gambia | 2009-12-04 | scene 2
+c129 | real | Our boat off James Island (4382844151).jpg | I think the tree was a baobab. | 1997-02-22 | scene 3
+c130 | real | ZiguinchorCasamance.JPG | Vue sur le fleuve Casamance à Ziguinchor (Sénégal) | 2007-07 | scene 5
+c131 | real | ISS-57 Guinea-Bissau coastal plains and swamps.jpg | The coastal plains and swamps of the Atlantic coast nation of Guinea-Bissau are pictured as the International Space Stat | Taken on 4 | scene 6
+c132 | real | Banjul,The Gambia.View of Arch. - panoramio.jpg | Banjul,The Gambia.View of Arch. | Taken on 5 | scene 8
+c133 | real | Banjul (14427512729).jpg | Banjul | 2014-07-09 | scene 8
+c134 | real | Zebra in Bandia reserve near Dakar Senegal.jpg | Zebra in Bandia reserve near Dakar Senegal | 2025-10-26 | scene 9
+c135 | real | Bakau 0001.jpg | Pirogues à Bakau (Gambie) | Taken on 1 | scene 2
+c136 | real | James Island (23786141712).jpg | James Island | 2015-12-21 | scene 3
+c137 | real | Nomad village in southern Gambia (4383523056).jpg | This might have been Brikama, or thereabouts ... the notes on the photo say it was a nomad village ... Fula ... | 1997-02-25 | scene 5
+c138 | real | Senegal satellite fires.jpeg | The red dots sprinkled all across this true-color image show the locations of fires in Gambia and Senegal, mostly locate | 2002-03-04 | scene 6
+c139 | real | The arch,Banjul,The Gambia.Inderpendence Drive. - panoramio.jpg | The arch,Banjul,The Gambia.Inderpendence Drive. | Taken on 5 | scene 8
+c140 | real | Banjul (14591055126).jpg | Banjul | Taken on 9 | scene 8
+a01 | AI STILL | warship-on-river | an old Victorian steam gunboat on a very wide calm brown African river, mangroves on both banks, morning haze, realistic | scene 1
+a02 | AI STILL | pirogue-at-dawn | a long painted wooden fishing boat on a wide misty river at sunrise, mangrove shore, realistic documentary photograph, n | scene 2
+a03 | AI STILL | tiny-island-fort | a tiny low island with ruined stone walls and baobab trees in the middle of a very wide river, seen from a boat, realist | scene 3
+a04 | AI STILL | two-flags-none | two small colonial trading posts facing each other across a wide river, wooden jetties, 19th century, realistic document | scene 4
+a05 | AI STILL | empty-desk-treaty | an old wooden desk with papers, ink and an oil lamp in a 19th century office, nobody there, realistic documentary photog | scene 5
+a06 | AI STILL | survey-men-tripod | an old brass surveying instrument on a wooden tripod in dry West African savanna, baobab trees behind, realistic documen | scene 6
+a07 | AI STILL | path-through-fields | a footpath through groundnut fields between two small villages with thatched houses, West Africa, late afternoon, realis | scene 7
+a08 | AI STILL | letter-on-desk | a typed letter and a fountain pen on a plain wooden desk beside a window with palm trees outside, realistic documentary  | scene 8
+a09 | AI STILL | night-goods-path | men on bicycles carrying sacks along a dark sandy track at dusk, seen from far behind, West Africa, realistic documentar | scene 9
+a10 | AI STILL | lorry-queue-river | a long line of old loaded lorries waiting on a dusty road that ends at a wide brown river, drivers resting in the shade, | scene 10
+a11 | AI STILL | bridge-at-dusk | a long new concrete bridge over a very wide calm river at dusk, a few lorries crossing, realistic documentary photograph | scene 11
+a12 | AI STILL | river-evening-both-banks | a wide river at sunset with low green banks on both sides and one small boat crossing, realistic documentary photograph, | scene 12
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 38.3s)
+  0.40  If you ask people in The Gambia why their country is so thin, you may hear a good story.
+  5.72  A British warship came up the river, they'll tell you, and it fired its guns.
+  10.93  Once to the left, and once to the right.
+  13.96  And wherever the cannonballs came down, that's where the country stops.
+  18.42  It would explain a lot.
+  20.31  This is a country hundreds of kilometres long, and never more than forty-eight kilometres wide.
+  26.31  It has a river down the middle, and Senegal on every side but the sea.
+  30.96  There's only one thing wrong with the story.
+  33.81  Nobody has ever found any evidence that it happened.
+SCENE 02 (chapter card: LINE I: THE RIVER) (length 44.8s)
+  0.40  So let's start with what's real, and that's the river.
+  3.96  It begins in the hills of Guinea, and runs for more than eleven hundred kilometres to the Atlantic.
+  9.88  And for about half of that, you can sail on it.
+  13.10  Think about what that meant before there were roads.
+  16.15  Salt went up.
+  17.74  Gold came down.
+  19.40  Cloth, ivory, beeswax, iron, all of it moved on this water, and Mandinka traders carried it on, as far as the Niger.
+  27.95  In 1455, four Portuguese ships came in from the sea to have a look.
+  33.20  They were met by a fleet of war canoes.
+  36.06  When the captain asked for a talk, he was sent away.
+  39.52  But they came back the next year, and this time they wanted to trade.
+SCENE 03 (chapter card: LINE II: THE ISLAND) (length 47s)
+  0.40  About thirty kilometres in from the sea, there's a tiny island.
+  4.56  You could walk around it in a few minutes.
+  7.24  And everybody wanted it.
+  9.31  First came settlers from Courland, a small duchy in what's now Latvia.
+  14.10  Yes, Latvia.
+  15.73  They built a fort, because whoever held that rock could stop any ship on the river.
+  20.71  Then the Dutch took it.
+  22.45  Then the English.
+  23.99  Then the French, then the English again, and a few pirates in between.
+  28.71  And the trade had changed.
+  30.85  It wasn't only gold and ivory any more.
+  33.77  It was people.
+  35.27  For well over a century, men, women and children were held here, and shipped across the ocean.
+  41.58  Today the island has a Gambian name: Kunta Kinteh Island.
+SCENE 04 (chapter card: LINE III: TWO EMPIRES) (length 44.2s)
+  0.40  After a war in the 1780s, Britain and France sorted out who got what.
+  5.42  France took the Senegal River, up north.
+  8.66  Britain took the Gambia.
+  10.46  One river each.
+  12.11  Fair enough.
+  13.58  Except that the French kept one little trading post on the Gambia, practically next door to the British fort, and they stayed there for more than seventy years.
+  22.76  Then Parliament in London banned the slave trade.
+  26.08  So in 1816 the British built a town at the river's mouth, called Bathurst, with guns to stop the slave ships.
+  33.76  That town is the capital now.
+  36.01  It's called Banjul.
+  37.82  At this point, Britain had a river.
+  40.42  What it didn't have was a country around it.
+SCENE 05 (length 36.7s)
+  0.40  And it very nearly never did.
+  2.62  In the 1860s and 70s, the two governments had a sensible idea.
+  7.92  France would take the Gambia, and everything around it would be one piece.
+  12.53  In return, Britain would get some other bit of West Africa.
+  16.29  They talked about it for years.
+  18.39  If they'd shaken hands, you'd open an atlas today and see one country here, not two.
+  24.12  But they couldn't agree.
+  25.87  And so the river stayed British, in the middle of everything that was becoming French.
+  30.98  Nobody had planned it that way.
+  33.27  It was just what was left over.
+SCENE 06 (chapter card: LINE IV: TEN KILOMETRES) (length 39.8s)
+  0.40  Then, in August 1889, they signed.
+  3.87  And here's how it worked.
+  5.76  For most of its length, the border just follows the river, about ten kilometres from the bank.
+  11.90  When the water bends, the border bends.
+  14.63  When it straightens out, so does the border.
+  17.70  Close to the sea, where it gets harder, they gave up and used straight lines.
+  22.60  So the shape you see is the river, with a margin.
+  26.03  Then somebody had to go and mark it.
+  28.57  Surveyors walked it, and put pillars in the ground.
+  32.08  No cannon.
+  33.44  Just men with instruments, counting.
+  35.95  Though you can see why people prefer the cannon.
+SCENE 07 (length 43.5s)
+  0.40  But people were living there.
+  2.34  When the surveyors came through in 1891, local leaders pushed back.
+  7.59  This was their land, and somebody was cutting it in half.
+  11.52  They weren't exaggerating.
+  13.38  The same families lived on both sides.
+  16.40  They spoke the same languages, Mandinka, Wolof, Fula.
+  20.62  They prayed in the same way.
+  22.59  There are stone circles in this region, more than a thousand of them, set up by people we know very little about.
+  29.39  Today some of them are in one country, and some are in the other.
+  33.54  The stones never knew.
+  35.49  And for a long time, in the villages, it didn't matter all that much.
+  40.34  Then the empires went home.
+SCENE 08 (chapter card: LINE V: THE NAME) (length 46.1s)
+  0.40  Senegal became independent in 1960, and its language of government was French.
+  6.42  The Gambia followed in 1965, in English.
+  10.55  And there's a small thing I love about that.
+  13.21  The year before, the prime minister, Dawda Jawara, wrote a letter to a committee in London that deals with place names.
+  20.62  He asked them, please, to keep the word "the.
+  24.33  Partly because another new country had just appeared, called Zambia, and people were mixing up the post.
+  30.98  So it stayed.
+  32.48  There are only two countries in the world that officially have it.
+  36.05  The Gambia, and The Bahamas.
+  38.62  And it fits, doesn't it?
+  40.44  It's the name of a river.
+  42.41  We say the Nile, and the Amazon.
+SCENE 09 (chapter card: LINE VI: THE MARRIAGE) (length 48.8s)
+  0.40  Now picture the trouble.
+  2.20  In Senegal, imported goods were expensive, because of the taxes.
+  6.83  In The Gambia, they were cheap.
+  9.26  And the border was ten kilometres from the river, with no fence, and cousins on both sides.
+  15.44  You can guess what happened next.
+  17.60  Smuggling became a way of life.
+  20.12  Then, in 1981, rebels tried to take over The Gambia.
+  24.74  It had no real army.
+  26.71  So its president called Senegal for help, and Senegal sent soldiers.
+  31.70  A few months later the two countries decided to join together.
+  35.64  They called it Senegambia.
+  37.62  It lasted until 1989.
+  40.52  Senegal wanted to go further.
+  42.88  The Gambia didn't want to disappear.
+  45.39  So they went back to being neighbours.
+SCENE 10 (chapter card: LINE VII: THE FERRY) (length 41.3s)
+  0.40  And here's who paid for that shape.
+  2.85  South of The Gambia, there's a piece of Senegal called Casamance.
+  7.36  It's green, it grows fruit and rice, and it's cut off from its own capital by somebody else's country.
+  14.10  If you drove a lorry from there to Dakar, you had two choices.
+  18.21  You could go all the way around, an extra four hundred kilometres.
+  22.76  Or you could go straight across, and wait for the ferry.
+  26.50  And the ferry broke down.
+  28.51  Drivers waited ten days, or even twenty.
+  32.09  Imagine that with a load of mangoes.
+  34.86  You sit in the heat, you watch the other bank, and you can smell your money going bad.
+SCENE 11 (chapter card: LINE VIII: THE BRIDGE) (length 46.7s)
+  0.40  Somebody suggested a bridge in 1956.
+  4.19  That's before either country existed.
+  6.76  Money was promised in 1971, and then the two governments fell out.
+  11.84  There were studies, and then studies of the studies.
+  15.21  Building began at last in 2015, and the mud on the banks turned out to be twenty metres deep.
+  21.96  But on the twenty-first of January, 2019, the two presidents drove across it together.
+  28.52  It's nearly two kilometres long.
+  30.98  And it took sixty-three years.
+  33.36  Before, a trip from Dakar down to the south could eat up your whole day, if you were lucky with the ferry.
+  39.42  Now it's about five hours.
+  41.65  And where the lorries used to wait, they don't even slow down.
+SCENE 12 (length 45.1s)
+  0.40  In July 2026, the two countries signed again.
+  4.52  They call it a definitive agreement, to settle exactly where the border goes.
+  9.53  It's a hundred and thirty-seven years since the first one.
+  13.04  So nobody fired a cannon.
+  15.34  But I understand why the story lives on.
+  18.12  If a ship did this, at least it was something that happened, with a bang, and smoke, and somebody to blame.
+  25.37  The truth is that two governments a long way off couldn't agree on a swap, and so they measured ten kilometres from the water and went home.
+  33.59  More than two million people live inside that measurement today.
+  37.48  They've made a country out of it.
+  39.54  And if you want to see what shape it is, you only have to look at the river.
