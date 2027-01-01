@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:42:43.950Z",
+ "updated": "2027-01-01T07:44:24.674Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3761,7 +3761,7 @@
    "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
    "updated": "2027-01-01T07:16:59.166Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-northwest-angle-a-map-mistake-that-stuck/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -3794,7 +3794,7 @@
    "error": null,
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
    "updated": "2027-01-01T06:52:09.234Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -3827,7 +3827,7 @@
    "error": null,
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
    "updated": "2027-01-01T06:55:57.506Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -4142,7 +4142,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4150,13 +4150,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T07:41:39.715Z",
+   "since": "2027-01-01T07:43:18.337Z",
    "stage": "renders",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "error": null,
    "title": "Why Africa's Borders Are So Straight",
-   "updated": "2027-01-01T07:41:39.715Z",
+   "updated": "2027-01-01T07:43:18.338Z",
    "preview": null,
    "final": null
   },
@@ -4340,21 +4340,21 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
-    "plan": "todo",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T07:26:08.225Z",
-   "stage": "renders",
-   "stageStatus": "failed",
-   "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "since": "2027-01-01T07:32:28.257Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
    "title": "How 9,094 Blockbusters Became One",
-   "updated": "2027-01-01T07:26:08.225Z",
+   "updated": "2027-01-01T07:32:28.257Z",
    "preview": null,
    "final": null
   },
@@ -4373,7 +4373,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4381,13 +4381,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T07:42:34.960Z",
+   "since": "2027-01-01T07:43:28.432Z",
    "stage": "renders",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "error": null,
    "title": "Why a Year of College Costs $46,350",
-   "updated": "2027-01-01T07:42:34.960Z",
+   "updated": "2027-01-01T07:43:28.432Z",
    "preview": null,
    "final": null
   },
