@@ -1,0 +1,352 @@
+You are the picture editor for the faceless YouTube channel FINAL SALE (English, engine E3 Cartoon). Video: "Kmart Had 2,486 Stores. Now It Has Three.".
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "CLOSING DOWN": a drawn shop window empties chapter by chapter; stores-left counter
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): counter (STORES LEFT), bars (SALES), stamp (CLOSED / SAVED).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 10% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 4–6 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- This is a CARTOON channel: a clip is a short real-life break, at most one per scene and never two in a row; the drawings stay the look of the video.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: futurechacha, 8bitdungeonboss, organicgrunge, infados.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Big Kmart, Ontario, Oregon 2006.jpeg |  | scene -
+c002 | real | John Brockington meeting Kmart ad 1972.jpg | A 1972 Kmart advertisement for a meeting with Green Bay Packers running back John Brockington | Published  | scene -
+c003 | real | Kmart Porirua, 24 Dec 2026.jpg | Kmart at North City Shopping Centre, Porirua | 24 Decembe | scene -
+c004 | real | Kmart Dunedin Rankeillor St carpark entrance, 24 Jun 2026.jpg | Kmart Dunedin McBride Street carpark entrance | 2026-06-24 | scene -
+c005 | real | Kmart Dunedin at night, 6 May 2026.jpg | Front of the Kmart Dunedin store with carpark on Andersons Bay Road. | 2026-05-06 | scene -
+c006 | real | Kmart Dunedin, 9 Dec 2025.jpg | Kmart store in Dunedin, New Zealand near Andersons Bay Road | 2025-12-09 | scene -
+c007 | real | Kmart Dunedin back area, 24 Jun 2026.jpg | Kmart Dunedin loading bay and back area along Rankeillor Street, Dunedin. | 2026-06-24 | scene -
+c008 | real | Work boots in Kmart at SouthPoint Tuggeranong March 2026.jpg | Work boots in the Kmart store at South.Point Tuggeranong | 2026-03-14 | scene 1
+c009 | real | Kmart interior in Kendale Lakes FL.jpeg | Interior of the Kmart store in Kendale Lakes Plaza in Kendale Lakes, Florida. This store, which downsized into the forme | 2026-01-25 | scene 1
+c010 | real | 1926 - S S Kresge Store Under Construction - 12 Sep MC - Allentown PA.jpg | S S Kresge Store Under Construction - 12 Sep MC - Allentown PA | 1926 | scene 2
+c011 | real | Kresge Building - Broadway Avenue Historic District.jpg | 5700 to 5704 Broadway Avenue in Cleveland, Ohio, in the United States. The building is a contributing property to the Br | 2017-05-27 | scene 2
+c012 | real | Michigan Central Station, Bay City, Michigan.jpg | Michigan Central Railroad station in Bay City, Michigan, ca. 1910. After MCR was absorbed into the New York Central in 1 | 1910-01-01 | scene 3
+c013 | real | Wolf cub 184 Bilsen Rd Wavell Heights Brisbane, Australia 1960s IMG 0140.jpg | Wavell Heights is a suburb in the City of Brisbane, Queensland, Australia | 2010-03-22 | scene 3
+c014 | real | Kmart - Blue Ridge Mall Hendersonville, NC.jpg | Blue Ridge Mall, Hendersonville, NC | 2012-03-17 | scene 4
+c015 | real | Kmartadelaide.jpg |  | scene 4
+c016 | real | Police Light-Bar.jpg | The Light bar of a Police Car. | 26 October | scene 4
+c017 | real | Kmart parking lot (32401837511).jpg | The Kmart on Broadway in Denver Colorado is closing. I went there in January 2017 for the first time (maybe that's why i | 2017-01-21 | scene 5
+c018 | real | K-Mart Store, Belleville, Illinois, c.1980s.png | K-Mart Store #4329 in Belleville, Illinois, taken c.1980s | 1980-01-01 | scene 5
+c019 | real | Waldenbooks at Ogilvie Transportation Center - Store Closing 2011.jpg | Last days of Waldenbooks, long found in many US shopping malls. | 2011-08-05 | scene 6
+c020 | real | ACE Builders SM Baliwag 2026-08-12.jpg | The FRONTEQ FS0407W ACE Builders SM Baliwag | 2026-08-12 | scene 6
+c021 | real | SportsAuthority footprint.png | Footprint of Sports Authority stores within the United States. Areas with more than one store have progressively larger  | 2010-08-22 | scene 6
+c022 | real | Empty 'Actie!' store shelves, Lidl Winschoten (2020).jpg | Empty shelves inside of the small local Lidl-branded supermarket in the Groninger city of Winschoten, Oldambt. | 2020-03-16 | scene 7
+c023 | real | Walmart distribution center in Tomah.jpg | Walmart distribution center in Tomah | 2025-04-09 | scene 7
+c024 | real | Forklifts load crates onto trailer trucks at the warehouse operated by the 1st L | Forklifts load crates onto trailer trucks at the warehouse operated by the 1st Logistical Command at Cam Ranh Bay. NARA  | 1967-10-18 | scene 7
+c025 | real | SZ 深圳 Shenzhen 龍崗 Longgang 惠康路 Huikang Road 萬科紅商場 Vanke Honor red 沃爾瑪超市 Walmart  | SZ 深圳 Shenzhen 龍崗 Longgang 惠康路 Huikang Road 萬科紅商場 Vanke Honor red 沃爾瑪超市 Walmart Store in June 2024 | 2024-06-11 | scene 8
+c026 | real | Roses Store, Sylva, NC (7411612334).jpg | The Roses Discount Store at Jackson Plaza in Sylva, NC, located next to the brand-new Post Office. The interior looks li | 2012-05-29 | scene 8
+c027 | real | Super Kmart of Detroit Michigan.JPG | The final ground up Super Kmart, depicted here, was built which opened on November 17, 2001. Its address is 19990 Telegr | 2013-06-25 | scene 9
+c028 | real | The town clock overlooking an Our Price sign, Bangor.jpg | The town clock overlooking an Our Price sign, Bangor, circa 1994 | circa 1994 | scene 9
+c029 | real | Kmart (Closing) - Tabb, VA (49067714262).jpg | This is a Kmart, located at 5007 Victory Blvd in Tabb, VA. This was formerly a Super Kmart; however, the grocery was tak | 2019-11-14 | scene 10
+c030 | real | Former Kmart HQ Troy MI.JPG | Former Kmart Headquarters in Troy Michigan | 2014-09-12 | scene 10
+c031 | real | West Edmonton Mall, Edmonton, Alberta (22116840181).jpg | West Edmonton Mall, Edmonton, Alberta | 2015-10-12 | scene 11
+c032 | real | Central Park New York City New York 23 cropped.jpg | Central Park Bridges (view from Bridlepath looking southwest), Gothic Arch, Spanning bridlepath south of tennis courts,  | 3 June 200 | scene 12
+c033 | real | Kmart Closing Sale Miami (49127125848).jpg | Kmart Closing Sale Miami. Centro City Plaza at Northwest 7th Street and Northwest 39th Avenue. | Taken on 2 | scene 12
+c034 | real | Kmart in Guam (49255617892).jpg | Kmart in Guam | 2019-06-19 | scene 12
+c035 | real | Photoelasticity - TDK Head Cleaner - White background.jpg | TDK tape head cleaner cassette "HCL-11" made of clear hard plastic. The plastic is birefringent and demonstrates interna | 2017-03-12 | scene 13
+c036 | real | Toormina Gardens 2.jpg | Toormina Gardens with an Auspost, Kmart and Coles sign visible | 2025-12-04 | scene 13
+c037 | real | Sony Walkman WM-41.jpg | Photo of the Sony Walkman WM-41 cassette tape player. Released in 1987. This model was featured in the Netflix show 13 R | 2022-11-19 | scene 13
+c038 | real | Northcote Plaza Kmart.jpg | Picture of abandoned Kmart located inside Northcote Plaza, in the Melbourne suburb of Northcote | 2024-10-31 | scene -
+c039 | real | The very first Kmart in Garden City, MI. (1962).jpg | The very first Kmart in Garden City, MI. (1962) | 1962 | scene -
+c040 | real | Former Super Kmart Hanover, PA (7505871480).jpg | Former Super Kmart Hanover, PA | 2012-07-01 | scene -
+c041 | real | Kmart Avenel - Final day 05.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c042 | real | Former Kmart store number 4224, Denver, CO 2020-10-29.jpg | Former Kmart store #4224, 2150 South Monaco Parkway, Denver, CO 80222. This store is being demolished in September of 20 | 2020-10-29 | scene -
+c043 | real | Kmart Avenel - Final day 02.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c044 | real | Kmart Avenel - Final day 04.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c045 | real | Kmart Queanbeyan.jpg | Kmart Queanbeyan | 2026-01-29 | scene -
+c046 | real | Kmart site aerial in Minneapolis in November 2023.jpg | Kmart site at Lake Street and Nicollet Avenue in Minneapolis | Taken on 1 | scene 1
+c047 | real | 1933 - S S Kresge Store Fire - 26 Dec MC - Allentown PA.jpg | S S Kresge Store Fire - 26 Dec MC - Allentown PA | 1933 | scene 2
+c048 | real | Kresge Building, Main Street, Rochester, NY (54421025040).jpg | Built in 1938, this Art Deco-style building was built to serve as a location of the S. S. Kresge Company’s five and dime | 2024-04-09 | scene 2
+c049 | real | Negaunee City Hall Michigan 20210621-7094.jpg | Negaunee City Hall, Negaunee, Michigan. | 2022-06-21 | scene 3
+c050 | real | Kmart - Blue Ridge Mall Hendersonville, NC - 6849499070.jpg | Blue Ridge Mall, Hendersonville, NC | 2012-03-17 | scene 4
+c051 | real | Light-blue police public call post in London.jpg | Light-blue police public call post in London | 2026-06-26 | scene 4
+c052 | real | Super Kmart 3585 Commercial Dr, Indianapolis, IN 1.jpg | Super Kmart 3585 Commercial Dr, Indianapolis, IN 1 | 2018-11-28 | scene 5
+c053 | real | Kmart -3895 Pittsburgh (9323214039).jpg | A fairly odd 1980s or 1990s Kmart store. 7900 McKnight Road, Pittsburgh, Pennsylvania | 2013-06-28 | scene 5
+c054 | real | Montgomery Mall Borders Express mall entrance last day (cropped).jpg | Mall entrance for Borders Express (likely former Waldenbooks) store at Montgomery Mall in Bethesda, Maryland, on the las | 2011-09-08 | scene 6
+c055 | real | ACE Builders SM Baliwag 2026-08-13.jpg | The FRONTEQ FS0407W ACE Builders SM Baliwag | 2026-08-12 | scene 6
+c056 | real | The Sports Authority "Sportscastle" in Denver, Colorado LCCN2015633622.tif | Title: The Sports Authority "Sportscastle" in Denver, Colorado Physical description: 1 photograph : digital, tiff file,  | Taken on 1 | scene 6
+c057 | real | Empty shelves due to supply chain issues caused by the global SARS-CoV-2 pandemi | Empty store shelves caused by supply chain issues related to the global SARS-CoV-2 pandemic at a small local Action-bran | 2020-12-08 | scene 7
+c058 | real | Walmart distribution center in Tomah, Wisconsin.jpg | Walmart distribution center in Tomah, Wisconsin | 2023-06-03 | scene 7
+c059 | real | The Emergency Food Assistance Program (TEFAP) (20250110-USDA-FNS-UNK-052).jpg | Food bank truck in loading dock of food bank warehouse in Lorton, VA. (Lorton, VA. January 2025) (USDA photo) | Taken on 8 | scene 7
+c060 | real | SZ 深圳 Shenzhen 龍崗 Longgang 惠康路 Huikang Road 萬科紅商場 Vanke Honor red 沃爾瑪超市 Walmart  | SZ 深圳 Shenzhen 龍崗 Longgang 惠康路 Huikang Road 萬科紅商場 Vanke Honor red 沃爾瑪超市 Walmart Store in June 2024 | 2024-06-11 | scene 8
+c061 | real | Joe Boxer Launch.jpg | Graham launched the collection with a high school marching band at Kmart's headquarters, and also marched seven drag que | 2016-12-30 | scene 9
+c062 | real | Walmart - August 2025 - Sarah Stierch.jpg | Produce section of a Walmart store with bins of melons, pineapples, and other fruit under “Everyday Low Price” signs. Na | Taken on 9 | scene 9
+c063 | real | Store closing sale (26367425430).jpg | Kmart closing in Lancaster, Ohio | 2016-04-23 | scene 10
+c064 | real | Former Kmart in Putnam, Connecticut 05.jpg | This Kmart closed in July 2016. It was a Sears Grand before becoming a Kmart. | 2017-10-06 | scene 10
+c065 | real | Kresge Administration Building, 2nd Avenue, Cass Park, Midtown, Detroit, MI - 53 | Built in 1930, this Art Deco-style building was designed by Albert Kahn to house the headquarters of the S. S. Kresge Co | 2022-11-19 | scene 10
+c066 | real | Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 1947 ( | Gottlieb, William P., 1917-, photographer. [Portrait of Billie Holiday and Mister, Downbeat, New York, N.Y., ca. Feb. 19 | 1947 | scene 12
+c067 | real | Kmart in Guam (49255617752).jpg | Kmart in Guam | 2019-06-19 | scene 12
+c068 | real | Photoelasticity - TDK Head Cleaner - Black background.jpg | TDK tape head cleaner cassette "HCL-11" made of clear hard plastic. The plastic is birefringent and demonstrates interna | 2017-03-12 | scene 13
+c069 | real | Broomfield Plaza 1, old Kmart sign.jpg | Old Kmart at Broomfield Plaza being transformed into a JAX store | 2016-05-11 | scene 13
+c070 | real | Vintage Radio Cassette Player.jpg | This radio cassette player was commonly used before digital devices became popular. It could play radio stations and cas | 2026-01-29 | scene 13
+c071 | real | Kmart Booragoon, 2026 (01).jpg | Kmart Booragoon | 2026-02-28 | scene -
+c072 | real | Kmart Avenel - Final day 53.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c073 | real | Abandoned Kmart in Pueblo, CO.jpg | Former Kmart store at 3415 North Elizabeth Street in Pueblo, Colorado, which closed in December 2019. | 2024-07-23 | scene -
+c074 | real | Kmart Avenel - Final day 33.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c075 | real | Kmart Avenel - Final day 52.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c076 | real | Kmart Avenel - Final day 28.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c077 | real | Kmart Lake Street Minneapolis.jpg | The City of Minneapolis has bought out the lease on the Kmart store blocking Nicollet Avenue at Lake Street, with plans  | Taken on 1 | scene -
+c078 | real | Kmart Avenel - Final day 63.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c079 | real | Kmart Gaithersburg.jpg | Remodelled Kmart in Gaithersburg, MD. | Taken on 2 | scene 1
+c080 | real | S.S. Kresge Store, 6th St., Washington, D.C.) bldg LCCN2016824805.jpg | Title: S.S. Kresge Store, 6th St., Washington, D.C.] bldg Abstract/medium: 1 negative : glass ; 8 x 10 in. or smaller | between 19 | scene 2
+c081 | real | Fox's Pizza Den, Mackinaw City, Michigan.jpg | Fox's Pizza Den in Mackinaw City, Michigan | 2026-06-06 | scene 3
+c082 | real | Kmart - Blue Ridge Mall Hendersonville, NC - 6995632039.jpg | Blue Ridge Mall, Hendersonville, NC | 2012-03-17 | scene 4
+c083 | real | Belk - Kmart Shopping Cart (8672918643).jpg | Belk - Kmart Shopping Cart | 2011-11-22 | scene 4
+c084 | real | DSC01064 Aerial Identifier, Blue Lights and Search Light, Guardia di Finanza.jpg | Aerial identifier, blue lights and search light on the roof of an Alfa Romeo Giulia of the Italian Guardia di Finanza (f | 2023-06-02 | scene 4
+c085 | real | Super Kmart 3585 Commercial Dr, Indianapolis, IN 7.jpg | Super Kmart, 3585 Commercial Dr, Indianapolis | 2018-11-28 | scene 5
+c086 | real | Kmart -3895 Pittsburgh (9326003060).jpg | A fairly odd 1980s or 1990s Kmart store. 7900 McKnight Road, Pittsburgh, Pennsylvania | 2013-06-28 | scene 5
+c087 | real | Montgomery Mall Borders Express interior last day.jpg | Interior of Borders Express (likely former Waldenbooks) store at Montgomery Mall in Bethesda, Maryland, on the last day  | 2011-09-08 | scene 6
+c088 | real | Ann Arbor at Liberty Street.jpg | A view of en:Ann Arbor, Michigan at Liberty Street. Includes the en:Michigan Theater (Ann Arbor, Michigan), the flagship | 2005-06-26 | scene 6
+c089 | real | Tim Tebow Denver Sports Authority Field 2012-01-01.jpg | Photo of Tim Tebow “Tebowing” taken on 1-1-2012 at Sports Authority Field at Mile High (Denver Colorado). Denver Broncos | 2012-01-01 | scene 6
+c090 | real | Empty Store Shelves.jpg | Southern California supermarket shelves are still without supplies of paper goods, especially toilet paper. | 2020-03-14 | scene 7
+c091 | real | Walmart distribution center in Mankato.jpg | Walmart distribution center in Mankato | Taken on 2 | scene 7
+c092 | real | The Emergency Food Assistance Program (TEFAP) (20250110-USDA-FNS-UNK-038).jpg | Food pantry truck in loading dock of food pantry warehouse in Fairfax, VA. (Fairfax, VA. January 2025) (USDA photo) | Taken on 1 | scene 7
+c093 | real | SZ 深圳 Shenzhen 龍崗 Longgang 惠康路 Huikang Road 萬科紅商場 Vanke Honor red 沃爾瑪超市 Walmart  | SZ 深圳 Shenzhen 龍崗 Longgang 惠康路 Huikang Road 萬科紅商場 Vanke Honor red 沃爾瑪超市 Walmart Store in June 2024 | 2024-06-11 | scene 8
+c094 | real | Store closing sale (26037002023).jpg | Kmart closing in Lancaster, Ohio | 2016-04-23 | scene 10
+c095 | real | Former Kmart in Putnam, Connecticut 07.jpg | This Kmart closed in July 2016. It was a Sears Grand before becoming a Kmart. | 2017-10-06 | scene 10
+c096 | real | Kresge Administration Building, 2nd Avenue, Cass Park, Midtown, Detroit, MI - 53 | Built in 1930, this Art Deco-style building was designed by Albert Kahn to house the headquarters of the S. S. Kresge Co | 2022-11-19 | scene 10
+c097 | real | Lloyd Center Sears store from SE in 2017.jpg | Exterior of the Sears store at the Lloyd Center mall in Portland, Oregon, from the east-southeast. | 2017-09-04 | scene 11
+c098 | real | One World Trade Center, Financial District, Manhattan, New York.jpg | Worm's-eye view of One World Trade Center; the glass facade reflects the clouds. | 2026-04-17 | scene 12
+c099 | real | Kmart in Guam (49255425616).jpg | Hadn't been to a Kmart in 20 years! | 2019-06-19 | scene 12
+c100 | real | Broomfield Plaza 3, old Kmart, JAX sign installation.jpg | Old Kmart at Broomfield Plaza being transformed into a JAX store | 2016-05-11 | scene 13
+c101 | real | Cassette Player and Recorder for the Blind IMG 0152.JPG | Cassette Player and Recorder for the Blind. Used also by persons with dyslexia or attention deficit. Suitable for books  | 2010-06-29 | scene 13
+c102 | real | Kmart Avenel - Final day 42.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c103 | real | Kmart Avenel - Final day 01.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c104 | real | Art Tatum, Vogue Room 1948 (Gottlieb).jpg | Portrait of Art Tatum, Vogue Room, New York, N.Y., between 1946 and 1948. Photography by William P. Gottlieb | between 19 | scene 12
+c105 | real | Kmart Avenel - Final day 22.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c106 | real | Kmart Avenel - Final day 09.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c107 | real | Kmart Avenel - Final day 25.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c108 | real | Kmart Avenel - Final day 19.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c109 | real | Kmart Avenel - Final day 54.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c110 | real | Kmart Avenel - Final day 08.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c111 | real | StocklandRockhamptonInternal19.png | The Kmart store located within the Stockland Rockhampton shopping centre in the regional Australian city of Rockhampton, | Taken on 2 | scene 1
+c112 | real | S.S. Kresge Company Store - DPLA - 225462efc3d010edbcf4df8bc1c31778.jpg | Halloween goods are on special at Kresge's. Note American Linen Company at right. Kresge's became Kmart in 1977 | 1930sdate  | scene 2
+c113 | real | Kmart - Blue Ridge Mall Hendersonville, NC - 6995630003.jpg | Blue Ridge Mall, Hendersonville, NC | 2012-03-17 | scene 4
+c114 | real | Kmart Shopping Cart - Regency Mall (8672886545).jpg | Kmart Shopping Cart - Regency Mall | 2010-11-22 | scene 4
+c115 | real | Budapest 20190315 181819667.jpg | 2019-03-15 Budapest protest. The march of Kossuth tériek and Hadházy to the MTVA building. Margaret bridge. A protestor  | 2019-03-15 | scene 4
+c116 | real | Super Kmart 7425 E Washington St Indianapolis, IN.jpg | Super Kmart 7425 E Washington St Indianapolis, IN | 2018-11-27 | scene 5
+c117 | real | Kmart -3895 Pittsburgh (9325997316).jpg | A fairly odd 1980s or 1990s Kmart store. 7900 McKnight Road, Pittsburgh, Pennsylvania | 2013-06-28 | scene 5
+c118 | real | Borders Express -02- (50987549212).png | Interior of the Borders Express (formerly Waldenbooks) store at Montgomery Mall in Bethesda, Maryland, on the last day o | 2011-09-08 | scene 6
+c119 | real | Forklift 2026-08-12 at ACE Builders 03.jpg | Uunghein forklift at ACE Builders SM Baliwag (inaugurated 1-16 2026 Asia’s largest Ace Hardware 6,000 square meters mega | 2026-08-12 | scene 6
+c120 | real | Sports Authority.JPG | Sports Authority store, Liberty Tree Mall, Danvers, Massachusetts USA | 2012-11-22 | scene 6
+c121 | real | Empty shelves due to supply chain issues caused by the global SARS-CoV-2 pandemi | Empty store shelves caused by supply chain issues related to the global SARS-CoV-2 pandemic at a small local Action-bran | 2020-12-08 | scene 7
+c122 | real | Walmart distribution center in Tomah, Wisconsin 9 pano.jpg | Walmart distribution center in Tomah, Wisconsin | 2023-06-03 | scene 7
+c123 | real | The Emergency Food Assistance Program (TEFAP) (20250110-USDA-FNS-UNK-011).jpg | Food bank truck in loading dock of food bank warehouse in Lorton, VA. (Lorton, VA. January 2025) (USDA photo) | Taken on 1 | scene 7
+c124 | real | SZ 深圳 Shenzhen 龍崗 Longgang 惠康路 Huikang Road 萬科紅商場 Vanke Honor red 沃爾瑪超市 Walmart  | SZ 深圳 Shenzhen 龍崗 Longgang 惠康路 Huikang Road 萬科紅商場 Vanke Honor red 沃爾瑪超市 Walmart Store in June 2024 | 2024-06-11 | scene 8
+c125 | real | 7 Dec. 2016 CJCS USO Holiday Tour - Afghanistan 161207-D-PB383-038 (31457321526) | NBA Legend Ray Allen departs an Afghan KMART on Forward Operation Base Gamberi, Afghanistan, Dec. 7, 2016. Marine Gen. J | Taken on 7 | scene 9
+c126 | real | Price increase in subsidised products (FL45829355).jpg | Price increase in subsidised products.Photo shows: New Agriculture Minister Pessah Grupper signs price increase orders f | Taken on 1 | scene 9
+c127 | real | BIG K-Mart store closing (47385497582).jpg | @ North Versailles, PA | 2019-01-06 | scene 10
+c128 | real | Former Kmart in Putnam, Connecticut 04.jpg | This Kmart closed in July 2016. It was a Sears Grand before becoming a Kmart. | 2017-10-06 | scene 10
+c129 | real | Kresge Administration Building, 2nd Avenue, Cass Park, Midtown, Detroit, MI.jpg | Built in 1930, this Art Deco-style building was designed by Albert Kahn to house the headquarters of the S. S. Kresge Co | 2022-11-19 | scene 10
+c130 | real | Exterior of Chesterfield Mall Former Sears.jpg | Exterior of the former entrance of the sears store into the parking lot | 2023-08-22 | scene 11
+c131 | real | Heap of tapes.jpg | A pile of old and discarded cassette tapes. | 2009-10-05 | scene 13
+c132 | real | Beaverton Kmart (4605807594).jpg | The Kmart sign on tulatian Valley highway in Beaverton, Oregon. | 2010-05-13 | scene 13
+c133 | real | Stereo System with CD Player, Radio, and Cassette Deck.jpg | This stereo system was used long ago for enjoying music at home. People played cassette tapes, tuned into their favorite | 2026-02-02 | scene 13
+c134 | real | Kmart Avenel - Final day 12.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c135 | real | Kmart Avenel - Final day 65.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c136 | real | Kmart Avenel - Final day 31.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c137 | real | Kmart Avenel - Final day 17.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c138 | real | Kmart Avenel - Final day 47.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c139 | real | Kmart Avenel - Final day 35.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+c140 | real | Kmart Avenel - Final day 23.jpg | April 15 was the final day of business at the Kmart in Avenel, New Jersey | 2022-04-15 | scene -
+v01 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunbeams through dark storm clouds Video | Dramatic sunbeams break through dark storm clouds. sky, clouds, sunrays, cloudy, atmospheric, light, rays, weather, dark | scene 4
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Audio cassette playback Video | Close-up of an audio cassette in warm orange light, showing its tape reels. cassette, tape, retro, analog, audio, music, | scene 13
+v02 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Nested shopping carts outside a supermarket Video | Shoppers pass rows of nested carts outside a busy supermarket. supermarket, shopping-cart, market, crowd, retail, buyer, | scene 7
+v04 | VIDEO CLIP 7.97s, STOCK | VIDEO CLIP: Fresh cherries and plums at a market Video | Fresh cherries and plums displayed at a market stall. cherry, plum, fruit, market, market stall, fresh produce, ripe, re | scene 9
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snowfall on a shopping street at night Video | Snow falls on a quiet shopping street at night, illuminated by festive lights. snow, cold, winter, dark, night, 4k, even | scene 11
+a01 | AI STILL | tiny-store-in-corner | a tiny shop squeezed into the corner of one huge empty store building, a wide empty parking lot in front | scene 1
+a02 | AI STILL | empty-carts-row | a neat row of shopping carts that nobody is using beside a shop door | scene 1
+a03 | AI STILL | five-and-dime-counter | an old fashioned shop counter with little piles of buttons, combs, toys and candy, blank price cards | scene 2
+a04 | AI STILL | two-coins-on-counter | a small hand putting two coins on a wooden shop counter | scene 2
+a05 | AI STILL | small-shop-big-box | a small old town shop standing next to a gigantic flat square store with a huge parking lot | scene 3
+a06 | AI STILL | three-doors-same-year | three different big flat stores side by side with their doors opening at the same time, blank signs | scene 3
+a07 | AI STILL | cart-with-blue-light | a blue rotating light on a tall pole fixed to a little cart in a store aisle, blue glow on the shelves | scene 4
+a08 | AI STILL | shoppers-running-carts | a crowd of shoppers seen from behind rushing with their carts toward a blue glow at the end of the aisle | scene 4
+a09 | AI STILL | boxes-from-the-sky | identical big flat stores landing by parachute all over a green countryside | scene 5
+a10 | AI STILL | calendar-full-of-stores | a wall calendar with a tiny store building standing on almost every day, no numbers | scene 5
+a11 | AI STILL | cart-full-of-shops | a giant shopping cart filled with small shop buildings, a bookshop, a hardware shop and a sports shop | scene 6
+a12 | AI STILL | leaky-roof-store | a big tired store with a leaking roof, buckets on the floor and a flickering ceiling lamp | scene 6
+a13 | AI STILL | one-empty-shelf | a long store shelf with one big empty gap in the middle and a shopper seen from behind looking at it | scene 7
+a14 | AI STILL | trucks-and-computer | a line of trucks leaving a warehouse in perfect order, a big computer on top of the building | scene 7
+a15 | AI STILL | blue-light-in-box | a blue rotating light being put away in a cardboard box on a dusty storeroom shelf | scene 8
+a16 | AI STILL | race-overtaken | one shopping cart overtaking another on a racetrack, seen from above | scene 8
+a17 | AI STILL | hundred-blue-lights | a store ceiling completely covered in blue lights all switched on at once, bored shoppers below | scene 9
+a18 | AI STILL | price-tag-tug-of-war | two shopkeepers pulling a blank price tag in a tug of war, one much bigger than the other | scene 9
+a19 | AI STILL | closing-sale-empty-racks | a big store with empty racks and a few shoppers, blank sale banners hanging from the ceiling | scene 10
+a20 | AI STILL | long-line-of-workers | a long line of store workers in plain vests seen from behind walking out into a parking lot with boxes | scene 10
+a21 | AI STILL | store-lifted-by-hand | a big hand lifting a flat store like a lid and looking at the empty land below | scene 11
+a22 | AI STILL | two-sinking-ships-tied | two old ships tied together with rope, both leaking, calm sea | scene 11
+a23 | AI STILL | lights-going-out-map | a dark plain landscape seen from above with hundreds of tiny store lights, most of them switched off | scene 12
+a24 | AI STILL | three-little-lights | three small lit stores far apart on tiny islands in a dark blue sea at night | scene 12
+a25 | AI STILL | shoebox-of-tapes | an open shoebox full of plain cassette tapes on a teenager's bed | scene 13
+a26 | AI STILL | tape-player-blue-glow | a small cassette player on a table in a dark room with a soft blue glow around it | scene 13
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 42.4s)
+  0.40  There's a Kmart near Miami that's about the size of a drugstore.
+  5.20  It stands in what used to be its own garden center.
+  8.85  The rest of the building belongs to somebody else now.
+  12.50  Inside, it's very tidy.
+  15.40  There are thirty shopping carts by the door, and when a reporter came by in 2024, nobody was using them.
+  23.39  And every now and then, a recorded voice comes out of the ceiling.
+  28.29  Attention, Kmart shoppers.
+  31.13  Almost everything's on sale.
+  33.55  There used to be two thousand, four hundred and eighty-six of these stores.
+  38.87  So who was supposed to be listening?
+SCENE 02 (chapter card: AISLE I: FIVE AND DIME) (length 40.9s)
+  0.40  It began with very small change.
+  3.09  In 1897, a traveling salesman called Sebastian Kresge put nearly seven thousand dollars of savings into a five-and-dime store in Memphis.
+  13.46  That was a shop where more or less everything cost a nickel or a dime.
+  18.62  By 1929 he had almost six hundred stores.
+  23.29  Later the limit went up, but the idea stayed simple.
+  27.50  If they couldn't sell a thing for under a dollar, they didn't have it.
+  31.98  You knew what you were getting when you walked in.
+  34.52  Remember that, because it's the last time anybody could say it so easily.
+SCENE 03 (chapter card: AISLE II: THE BIG BOX) (length 51.2s)
+  0.40  After the war, people moved out to the suburbs, and they had cars.
+  5.73  So the company tried something much bigger.
+  8.72  In March 1962, in Garden City, Michigan, it opened its first full-size Kmart, with eighty thousand square feet under one roof.
+  19.56  Clothes, toys, paint, fishing rods, lunch.
+  24.11  And here's a funny thing about that year.
+  26.72  Target opened in 1962 as well.
+  30.23  So did the first Walmart, a few months later.
+  34.08  Kmart's boss and Sam Walton had even visited the same store for ideas, the year before.
+  40.44  Three chains, one idea, one starting line.
+  44.48  And for the next twenty-five years, it wasn't close.
+  48.62  Kmart won.
+SCENE 04 (chapter card: AISLE III: THE BLUE LIGHT) (length 42.8s)
+  0.40  A lot of that came down to a lamp.
+  3.10  In 1965, a Kmart store manager had a pile of things that wouldn't sell.
+  9.52  So they put up a blue light, the turning kind, like on a police car, and announced it over the speakers.
+  17.42  For the next few minutes, and only here, this is cheap.
+  21.69  And people ran.
+  23.42  You might've come in for socks, and gone home with a lamp, a hose, and four pounds of popcorn.
+  30.83  The light never told you what was coming.
+  33.49  That was the fun of it.
+  35.27  It helped Kmart grow for twenty years, and even people who never went to Kmart knew the line.
+SCENE 05 (chapter card: AISLE IV: THE PEAK) (length 51.4s)
+  0.40  In 1976, they opened two hundred and seventy-one stores.
+  6.06  That's one every working day, and then some.
+  9.69  A year later the old company gave up its own name, and called itself K Mart.
+  15.58  In 1981 it opened store number two thousand, in New Jersey.
+  21.08  By the middle of the eighties, only one shop in America was bigger, and that was Sears.
+  27.55  A Wharton professor who studied them later said that in those years, they clearly had better business practices than anybody they were up against.
+  36.63  There was a cafeteria inside, and the sub sandwiches still have fans today.
+  42.38  So if you'd had to bet on one of the three from 1962, you'd have bet on this one.
+  48.70  Everybody did.
+SCENE 06 (chapter card: AISLE V: THE SHOPPING TRIP) (length 43.8s)
+  0.40  And what did Kmart do with all that money?
+  3.37  It went shopping.
+  5.05  It bought Waldenbooks.
+  7.07  It bought a chain of hardware stores, then a chain of sports stores.
+  12.09  It bought office supplies, and it bought Borders.
+  16.02  It owned nearly every kind of shop there is, and it was looking after all of them.
+  21.39  Meanwhile, the stores that paid for it were getting old.
+  25.42  A lot of them stood on crowded city streets, where a truck could hardly turn.
+  31.04  Within a few years nearly all those other chains were sold again.
+  35.82  And by then, the quiet one from 1962 had been busy with something very boring.
+SCENE 07 (chapter card: AISLE VI: THE EMPTY SHELF) (length 42.3s)
+  0.40  Walmart was buying computers.
+  2.83  It wanted to know what each store had sold today, so the truck could bring it tomorrow.
+  8.62  Kmart didn't put that money in.
+  11.11  And you don't notice that kind of thing at head office.
+  14.34  You notice it on a Tuesday night, when you've driven over for toothpaste, and there's a gap where the toothpaste goes.
+  21.91  One marketing professor put it in six words.
+  25.48  They were always out of stock.
+  27.82  You can sell things a little too dear, and people will grumble and come back.
+  33.27  But if it isn't there, they've got to go somewhere else.
+  37.23  And once they'd been, they noticed that it was cheaper, too.
+SCENE 08 (chapter card: AISLE VII: LIGHTS OFF) (length 58.7s)
+  0.40  In November 1990, Walmart went past.
+  4.64  Kmart was now number three.
+  7.13  It changed its logo.
+  9.28  It painted things.
+  11.16  And in 1991, it put away the blue light.
+  15.31  It was old-fashioned, and they wanted to look modern.
+  19.16  They tried to be a fashion store for a while, and told everybody that clothes were what made them different.
+  26.00  They had Martha Stewart's towels, and those were good.
+  30.00  But ask yourself what each one was for.
+  32.99  Walmart was the cheap one.
+  35.26  Target was the nice one.
+  37.34  And Kmart?
+  38.85  When they asked another professor that, she said, "Who knows?
+  43.64  The number of stores still crept up, to its highest ever, two thousand, four hundred and eighty-six, in 1994.
+  53.09  That same year, they announced they'd be closing a hundred and ten.
+SCENE 09 (chapter card: AISLE VIII: ALWAYS) (length 56.1s)
+  0.40  In the spring of 2001, a new boss brought the light back.
+  5.39  Only now it was called BlueLight Always.
+  8.68  They cut the prices on thousands of things, and they meant to keep them there, to beat Walmart at being Walmart.
+  16.17  You can see the trouble.
+  18.07  A blue light that's always on is just a lamp.
+  21.65  Then, to pay for it, they cut back on the thick paper flyers that had been pulling people into the store every week.
+  29.89  And Walmart had its answer ready.
+  32.60  Its managers were allowed to lower a price on the spot, so they did, again and again.
+  39.37  Kmart even put up signs that compared its prices with Target's.
+  44.25  Target went to court, and said most of them were wrong.
+  48.29  That Christmas, Walmart sold more.
+  51.26  Target sold more.
+  53.07  Kmart sold less.
+SCENE 10 (chapter card: AISLE IX: THE COURT) (length 53.7s)
+  0.40  On January 22, 2002, Kmart went to court for protection.
+  6.85  It had two thousand, one hundred and fourteen stores, and two hundred and seventy-five thousand people working in them.
+  15.45  Yale calls it the largest retail failure America had ever seen.
+  20.27  The two men at the top were accused of hiding how bad it was.
+  24.59  More than three hundred stores closed, and thirty-four thousand people lost their jobs.
+  30.84  Most of them had never picked a logo, or bought a bookshop.
+  35.29  They'd been the ones telling you, sorry, we're out of that.
+  39.58  A man who once ran Sears in Canada said it didn't have to go that way.
+  44.31  Kmart sold the things that people still buy, every week, in large amounts.
+  50.10  Somebody else just sells them now.
+SCENE 11 (chapter card: AISLE X: THE LAND) (length 44.1s)
+  0.40  And then something odd happened.
+  2.67  A hedge fund bought up a lot of Kmart's debts, and came out owning more than half the company, for less than a billion dollars.
+  11.49  It cut costs, it closed stores, and the shares shot up.
+  16.08  People asked why.
+  18.00  Was the shop really getting better?
+  20.53  Or was it all that land under the parking lots?
+  23.92  They didn't wait to find out.
+  26.14  In 2004, Kmart said it was buying Sears, for eleven billion dollars.
+  32.91  The shop that used to be second was buying the one that used to be first.
+  37.64  Now there were two old stores that needed a new roof, and one wallet.
+SCENE 12 (chapter card: AISLE XI: THE COUNTDOWN) (length 40.7s)
+  0.40  In the fall of 2015, they switched on the blue light one more time.
+  6.13  There were nine hundred and forty-two stores left to do it in.
+  10.11  Three years later, the whole company was bankrupt again.
+  14.39  In 2019, a new owner took over two hundred and two.
+  19.81  And in October 2024, the last full-size Kmart on the mainland shut its doors, out on Long Island.
+  27.93  So that leaves the little one in the garden center.
+  31.04  There's a big one on the island of Guam, and another in the Virgin Islands.
+  36.35  That's the counter for today.
+  38.53  Three.
+SCENE 13 (length 49.3s)
+  0.40  In 1989, a teenager called Mark Davis got his first job, at the Kmart in Naperville, Illinois.
+  8.94  Every month the store got a new cassette, with soft music and announcements on it.
+  14.44  One day he saw last month's tape lying around, and he took it home.
+  19.62  Then he did it again the next month, for four years.
+  23.80  In 2015 he put them all on the internet, and you can go and listen.
+  29.94  There's nothing on them, really.
+  32.00  It's just the sound of a shop, on an ordinary afternoon, with everybody in it.
+  37.93  Kmart had all those people walking around, hoping something would happen.
+  43.00  All it ever had to do was turn on a light.
+  46.33  And have the toothpaste.
