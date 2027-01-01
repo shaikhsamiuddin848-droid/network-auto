@@ -37,7 +37,10 @@
    "at": "2027-01-01T12:33:11.010Z"
   },
   "voice": {
-   "status": "todo"
+   "status": "failed",
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "started": "2027-01-01T12:34:15.787Z",
+   "at": "2027-01-01T12:34:17.181Z"
   },
   "photos": {
    "status": "todo"
@@ -76,5 +79,5 @@
    "note": "read and approved"
   }
  ],
- "updated": "2027-01-01T12:33:11.010Z"
+ "updated": "2027-01-01T12:34:17.181Z"
 }
