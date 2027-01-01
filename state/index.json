@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:46:50.275Z",
+ "updated": "2027-01-01T09:50:10.911Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4272,7 +4272,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4282,13 +4282,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T09:39:01.495Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "Why The Gambia Is Shaped Like a River",
-   "updated": "2027-01-01T09:39:01.495Z",
+   "updated": "2027-01-01T09:49:39.872Z",
    "preview": null,
    "final": null
   },
