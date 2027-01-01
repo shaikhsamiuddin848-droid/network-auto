@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:11:29.221Z",
+ "updated": "2027-01-01T09:12:23.770Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3761,7 +3761,7 @@
    "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
    "updated": "2027-01-01T08:38:11.329Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-northwest-angle-a-map-mistake-that-stuck/draft-preview.mp4",
    "final": null
   },
   {
@@ -3794,7 +3794,7 @@
    "error": null,
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
    "updated": "2027-01-01T08:27:28.294Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
    "final": null
   },
   {
@@ -3827,7 +3827,7 @@
    "error": null,
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
    "updated": "2027-01-01T08:15:42.719Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
    "final": null
   },
   {
@@ -4239,7 +4239,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "todo",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4249,13 +4249,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T09:02:30.026Z",
+   "since": "2027-01-01T09:12:03.327Z",
    "stage": "voice",
-   "stageStatus": "todo",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "Why US Healthcare Costs $16,667 a Person",
-   "updated": "2027-01-01T09:02:30.041Z",
+   "updated": "2027-01-01T09:12:03.327Z",
    "preview": null,
    "final": null
   },

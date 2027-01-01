@@ -38,10 +38,10 @@
    "request": null
   },
   "voice": {
-   "status": "todo",
-   "error": null,
-   "started": "2027-01-01T07:18:14.192Z",
-   "at": "2027-01-01T09:02:30.026Z",
+   "status": "failed",
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "started": "2027-01-01T09:12:01.915Z",
+   "at": "2027-01-01T09:12:03.327Z",
    "note": "script made longer",
    "result": {
     "credits": 0,
@@ -268,5 +268,5 @@
    "note": "script made longer"
   }
  ],
- "updated": "2027-01-01T09:02:30.041Z"
+ "updated": "2027-01-01T09:12:03.327Z"
 }
