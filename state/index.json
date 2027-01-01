@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:26:03.971Z",
+ "updated": "2027-01-01T19:28:10.206Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4164,7 +4164,7 @@
    "slug": "final-sale--sears-the-store-that-sold-everything-even-houses",
    "channel": "final-sale",
    "topic": "Sears: the store that sold everything, even houses",
-   "status": "done",
+   "status": "active",
    "added": "2026-12-31",
    "youtube": null,
    "uploadedAt": null,
@@ -4309,20 +4309,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T13:56:20.152Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2027-01-01T19:05:50.251Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Valle de la Luna: lo que se esconde bajo la sal",
-   "updated": "2027-01-01T13:56:20.152Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--valle-de-la-luna-atacama/draft-preview.mp4",
+   "updated": "2027-01-01T19:05:50.258Z",
+   "preview": null,
    "final": null
   },
   {

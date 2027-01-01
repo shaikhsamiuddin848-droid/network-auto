@@ -25,7 +25,7 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T10:04:56.066Z",
+   "at": "2027-01-01T19:05:50.241Z",
    "error": null,
    "request": null,
    "note": "written from the sources"
@@ -34,36 +34,39 @@
    "status": "done",
    "error": null,
    "note": "read and approved",
-   "at": "2027-01-01T10:04:56.069Z"
+   "at": "2027-01-01T19:05:50.244Z",
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T10:28:25.011Z",
-   "at": "2027-01-01T10:30:17.672Z",
+   "at": "2027-01-01T19:05:50.245Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 10.6
    },
-   "seconds": 113
+   "seconds": 113,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T10:31:34.681Z",
-   "at": "2027-01-01T10:49:25.426Z",
+   "at": "2027-01-01T19:05:50.247Z",
    "result": {
     "photos": 140,
     "searched": 43
    },
-   "seconds": 1069
+   "seconds": 1069,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T11:04:55.191Z",
-   "at": "2027-01-01T11:32:00.205Z",
+   "at": "2027-01-01T19:05:50.248Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 8,
@@ -72,41 +75,45 @@
     "skipped": null,
     "clips": 8
    },
-   "seconds": 1625
+   "seconds": 1625,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-01T12:29:41.544Z",
+   "at": "2027-01-01T19:05:50.250Z",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 138 shots · 10.6 min · real 57% · AI 14% · graphics 8% · stock 21% · 25 video clips (real ≥ 33% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2027-01-01T13:09:45.519Z",
-   "at": "2027-01-01T13:56:20.151Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--valle-de-la-luna-atacama/draft-preview.mp4",
-    "realPct": 62,
-    "aiPct": 14,
-    "warnings": 26,
-    "summary": "139 shots · 10.6 min · real 62% · AI 14% · graphics 7% · stock 17% · 21 video clips · 10 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 2793
+   "request": null,
+   "at": "2027-01-01T19:05:50.251Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2027-01-01T13:56:20.152Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T19:05:50.253Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T19:05:50.255Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T19:05:50.256Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T19:05:50.258Z"
   }
  },
  "log": [
@@ -156,5 +163,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 138 shots · 10.6 min · real 57% · AI 14% · graphics 8% · stock 21% · 25 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T13:56:20.152Z"
+ "updated": "2027-01-01T19:05:50.258Z"
 }
