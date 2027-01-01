@@ -1903,5 +1903,15 @@
   "url": "",
   "at": "2027-01-01T21:01:22.730Z",
   "from": "network-hq"
+ },
+ {
+  "id": "b08f597c-c8b3-4845-85b8-7f3e934666bd",
+  "type": "approve",
+  "slug": "price-explained--why-housing-is-unaffordable",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T21:24:35.301Z",
+  "from": "network-hq"
  }
 ]
