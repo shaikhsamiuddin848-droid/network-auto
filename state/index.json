@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:23:46.108Z",
+ "updated": "2027-01-01T10:26:08.069Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4273,8 +4273,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4282,13 +4282,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2027-01-01T10:25:59.700Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Why The Gambia Is Shaped Like a River",
-   "updated": "2027-01-01T09:49:39.872Z",
+   "updated": "2027-01-01T10:25:59.700Z",
    "preview": null,
    "final": null
   },
