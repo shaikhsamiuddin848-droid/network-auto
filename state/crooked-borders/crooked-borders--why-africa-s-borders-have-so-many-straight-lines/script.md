@@ -1,76 +1,100 @@
 # crooked-borders--why-africa-s-borders-have-so-many-straight-lines
 
-Channel: Crooked Borders (crooked-borders) · engine E1 Doc-VO · 9–11 min (1377–1637 words) · English
+Channel: Crooked Borders (crooked-borders) · engine E1 Doc-VO · 12–16 min (1656–2448 words) · English
 Rules: channels/crooked-borders/rules.md
-Title: Why Africa Has So Many Straight Line Borders
-Alt titles: "The Secret History of Africa's Straight Borders" · "Why African Borders Are Drawn With Rulers" · "The Truth Behind Africa's Geometric Borders"
-Format: written + checked by a free AI (not Claude) from the raw sources (Network Auto), see factcheck.md
+Title: Why Africa's Borders Are So Straight
+Alt titles: "The Real Reason Africa Has So Many Straight Borders" · "The Border That Turns a Corner in the Sahara" · "Who Decided Where Africa's Borders Go?"
+Format: rewritten by Claude from the saved sources, see factcheck.md
 
-## Scene 1: The Five-Meter Wall Map
-**VISUAL:** real: Wilhelmstrasse Berlin historical building archive · 19th century European conference room · old map of Africa with blank interior | AI: empty-interior-map
+## Scene 1: The corner in the sand
+**VISUAL:** real: Gabal El Uweinat · Libyan Desert dunes · Sahara satellite Libya Sudan Egypt | AI: single-marker-sahara
 
-**VO:** A diplomat looks at a massive wall map of Africa in Berlin and watches as leaders draw lines across unknown lands, sealing the fate of millions. Why did powerful nations decide to carve up an entire continent that did not belong to them? The answer lay in the factories back home that needed steady supplies of raw materials and new places to sell manufactured goods. As industrial production surged, governments wanted to secure reliable sources of rubber, minerals, ivory, and cotton. European diplomats gathered inside the Reich Chancellery to turn these ambitions into reality. They stood before a towering map showing rivers and lakes surrounded by huge white spaces where no European had ever walked. Fourteen countries sent representatives to the conference, but not a single African leader was invited or allowed to join the room. Each nation viewed those blank patches on the wall as an open invitation for territorial expansion and economic dominance. With a simple stroke of a pen across paper, delegates initiated a massive scramble that would eventually place nearly the entire continent under foreign control. Millions of local inhabitants had no voice in the proceedings and no idea that foreign powers were about to divide their homelands.
+**VO:** Start at a mountain called Uweinat, deep in the eastern Sahara. Three countries meet here: Egypt, Libya and Sudan. Now walk south, with Libya on your right hand and Sudan on your left. For two hundred and twenty-three kilometers the border doesn't bend once. Then, in the middle of nowhere, it turns a corner. A clean, square corner. It runs west for a hundred and five kilometers, turns again, and goes on south. There's no river at that corner. No mountain, no wall, no town. So what is it turning for? Nobody standing there could tell you. The answer is in an office, in Europe.
 
-## Scene 2: The Technologies of Conquest
-**VISUAL:** real: 19th century steamship on river · quinine bottle antique medicine · telegraph poles landscape archive | AI: steam-and-rail
+## Scene 2: The story everyone knows
+**VISUAL:** real: Berlin Conference 1884 · Reich Chancellery Wilhelmstrasse Berlin · Otto von Bismarck
 
-**VO:** Until the middle of the nineteenth century, European traders rarely moved inland from their coastal trading posts because high mortality rates from tropical diseases like malaria made the interior nearly uninhabitable for them. On this side of the ocean, colonial companies operated small ports along the shorelines, trading ivory and palm oil with local rulers, while European explorers mapped much of East Africa and Central Africa. On that side, technological advances suddenly changed everything. The development of quinine as an effective treatment for malaria, alongside steamships, railways, and telegraphs, allowed Europeans to push deep into the continent. Industrialization brought rapid advancements in transportation and communication, making vast expanses of the tropics more accessible. According to historical records, Europeans controlled approximately ten percent of Africa in the eighteen seventies, with all their territories located near the coasts, and important holdings held by Portugal, the United Kingdom, and France.
+**VO:** You may have heard the short version. In the winter of 1884, diplomats from Europe, the Ottoman Empire and the United States sat down in Berlin, at the invitation of Otto von Bismarck. On the wall hung a picture of Africa five meters tall, with a lot of white in it. They stayed more than three months. And by the time they went home, the story goes, they had sliced up a continent with a ruler. It's a strong story. Part of it is true. But if you look for that square corner in the papers they signed in Berlin, you won't find it.
 
-# THE MAP IN BERLIN
+# WHAT BERLIN REALLY DID
 
-## Scene 3: The Chancellor and the King
-**VISUAL:** real: Otto von Bismarck portrait photography · King Leopold II of Belgium portrait · African coastal trading post archive | AI: diplomats-gathering
+## Scene 3: Rules for a race
+**VISUAL:** real: General Act of Berlin · Congo River · Wilhelmstrasse Berlin 1880s | AI: long-table-papers
 
-**VO:** A German leader calls a big meeting in Berlin to stop empires from fighting over land, while a Belgian king secretly grabs a huge personal territory. Chancellor Otto von Bismarck steps in because competing nations are rushing for African ground and risking direct war. He gathers leaders in a building on Berlin's central Wilhelmstrasse to set fair rules for trade and taking land. Meanwhile, Belgium's King Leopold the second uses a friendly organization as a cover to claim the Congo Basin for himself. Other governments watch with worry as tiny Belgium carves out a private region vastly larger than its European homeland. Fourteen nations send people to talk things over. Every country gets one vote to settle formal decisions. These delegates sit down to shape how foreign powers will colonize and trade across the continent.
+**VO:** What Berlin really produced was a rulebook. If you wanted a piece of the African coast, you had to tell the others, and you had to actually be there: a flag, agreements with local leaders, some kind of police. Inland, the rules were vague, and that left the powers to bargain over nearly every claim. A study published in 2024 went back and checked. The only borders set at the conference itself were around the Congo, and even those were changed later. Most of Africa's borders weren't final until more than twenty years afterwards. So the real work happened in the years that followed, two governments at a time, in dozens of smaller rooms.
 
-## Scene 4: Treaties in the Jungle
-**VISUAL:** real: Henry Morton Stanley explorer portrait · Congo River jungle archive · colonial treaty document 19th century | AI: jungle-treaty
+## Scene 4: The people who were not in the room
+**VISUAL:** real: Barghash bin Said of Zanzibar · Stone Town Zanzibar 19th century · Lagos 1880s
 
-**VO:** As the conference hall in Berlin debated trade and navigation, agents on the ground rushed to secure territorial claims through local agreements. On this side, explorers like Henry Morton Stanley traveled through the Congo Basin on behalf of King Leopold, gathering thumbprints and signatures from traditional rulers on treaties written in foreign languages. On that side of the agreement, local leaders often had no concept that signing a paper meant surrendering sovereign ownership of their ancestral lands. Some rulers resisted fiercely. When the powerful Yeke king Msiri refused to hand over Katanga, a well-armed Belgian expedition shot him, cut off his head, and stuck it on a pole as a warning to the local population. Such aggressive coercion aimed to satisfy the new principle of effective occupation agreed upon at the international meeting. To establish a valid claim over inland territory, signatory powers had to demonstrate effective occupation by setting up local administrations and police forces, or by stringing up telegraph lines as physical markers of their newly claimed sovereignty across the landscape.
+**VO:** There's one thing the famous story gets completely right. No African ruler was at the table. The Sultan of Zanzibar, Barghash bin Said, asked to send someone. He was turned down. People in Africa knew what was going on, too. In 1885 a newspaper in Lagos, the Lagos Observer, called it a "robbery on so large a scale". Remember that, because it matters for the rest. When two sides of a border are agreed by people who live on neither side, they have to use something they both can see from far away. And what can you see from far away, in a place you've never been?
 
-## Scene 5: The Rules of Occupation
-**VISUAL:** real: Berlin Conference historical painting · delegates meeting room 1884 · General Act document pages | AI: conference-hall
+# SOMETHING BOTH SIDES COULD SEE
 
-**VO:** The big meeting in Berlin ended in February eighteen eighty-five with a final signed paper. Nations agreed that nobody could claim land inland without first telling other empires and proving actual control through a local administration and a police force. Empires quickly found they could meet this rule cheaply by stringing up telegraph wires across the landscape as physical markers of authority. Local inhabitants suffered displacement and foreign rule without a voice. Diplomats invited no African leaders to the proceedings, excluding even Sultan Barghash Bin Seyyid of Zanzibar. A contemporary report in the Nigerian newspaper Lagos Observer called the gathering a massive robbery that completely ignored the welfare of native Africans.
+## Scene 5: Numbers instead of mountains
+**VISUAL:** real: Sahara Desert aerial · Great Sand Sea · Sahara nomads camel caravan | AI: sextant-on-desk
 
-# RULERS AND RIVERS
+**VO:** A river, if you're lucky. A range of hills. But in the Sahara, in the 1900s, nobody in Paris or London could say for certain where the next well was, let alone whose it was. There was one thing that existed everywhere, even on blank paper: latitude and longitude. You don't need to go there. You don't need to ask anyone. You write down a number, the other side nods, and the argument is over. A straight border usually isn't a sign that somebody knew the place well. It's what you get when nobody at the table knew it at all.
 
-## Scene 6: Drawing the Geometric Lines
-**VISUAL:** real: Colonial map drawing desk · ruler and compass on antique map · desert border marker post | AI: giant-ruler
+## Scene 6: The twenty-fifth meridian
+**VISUAL:** real: Siwa Oasis · Jaghbub oasis Libya · Sallum Egypt coast
 
-**VO:** With international legal recognition secured, European governments set about partitioning the continent using meridians, parallels, rivers, and mountain ranges. On this side of the drawing desks in European capitals, cartographers simply placed a ruler on the map and drew straight lines across deserts and forests to divide competing spheres of influence, while fourteen contending powers looked at the blank spaces on an enormous sixteen-foot-tall wall map as an open invitation for territorial expansion. On that side of the new artificial frontiers, these geometric boundaries cut straight through the territories of every tenth ethnic group, completely disregarding the history of the society. Traditional trade routes were abruptly severed because commerce with people outside one's assigned colony was strictly forbidden, while villages and families found themselves split between different colonial masters, obeying separate laws and speaking different European languages.
+**VO:** Go back to Uweinat and look north instead, along the border between Egypt and Libya. Down here in the empty part, it simply follows the twenty-fifth meridian. But get near the Mediterranean, where people live, and it starts to wobble. There are villages there, and wells, and an oasis called Jaghbub that both sides wanted. Britain and Italy had secretly agreed in 1915 that it would go to the Italian side. Egypt refused to accept that. It took a treaty in December 1925 to settle it, and Jaghbub ended up in Libya. So you can almost read this border like a pulse. Where it wobbles, somebody cared. Where it's straight, nobody in the room did.
 
-## Scene 7: Rival Railways and Crises
-**VISUAL:** real: Cecil Rhodes portrait photography · Cape to Cairo railway map · Fashoda fort historical archive | AI: red-line-rail
+## Scene 7: Why the corner is there
+**VISUAL:** real: Libyan Desert satellite Sarra · Kufra oasis · Gabal El Uweinat satellite | AI: desert-right-angle
 
-**VO:** British and French armies raced to connect their territories across the continent until they faced each other at a fort and almost start a war. Britain wanted to build a railway linking the north to the south, while France pushed eastward from the Atlantic to span the entire continent from ocean to ocean. Their paths crossed in eastern Sudan at a remote military post where troops from both nations stood face to face in a tense standoff. The confrontation brought the two governments to the brink of armed conflict. Instead of fighting, diplomats stepped in to settle the dispute. They worked out an agreement that preserved peace between the two powers and ended their colonial rivalry in the region.
+**VO:** And the corner? In 1925, Britain and Italy agreed on a border for the far side of Sudan. It ran west, along the twenty-second parallel. That left a big block of desert, known as the Sarra Triangle, hanging off the corner of Sudan. Nine years later, in July 1934, Britain handed that block to Italy. The border was moved to new numbers: down one meridian, across one parallel, down another. That's your square turn. It isn't marking anything in the desert. It's the outline of a piece that was given away. The people who crossed that desert with their animals were not part of the conversation.
 
-## Scene 8: The Human Cost on the Ground
-**VISUAL:** real: Traditional African market scene · ethnic group portraits archive · border fence rural landscape | AI: divided-village
+# NOT ALWAYS RIVALS
 
-**VO:** The imposition of colonial rule and rigid borders brought catastrophic human consequences through forced labor and introduced diseases. On this side of the administrative ledger, concession companies extracted rubber and minerals under brutal oversight, resulting in the loss of up to half the indigenous population in parts of the Congo and French Congo, where an estimated three to eight million people died under Leopold the second and about twenty thousand forced labourers perished building a railroad through the French territory. On that side of the fence, colonial authorities often cemented ethnic divisions to maintain control, as seen in pre-colonial Rwanda where social groups like Hutu and Tutsi were flexible social groups before being turned into rigid legal categories by Belgian administrators, laying the groundwork for later tragedy like the 1994 genocide. Nomadic pastoralists like the Maasai people were similarly split by new borders separating modern Kenya and Tanzania, halting centuries of free movement.
+## Scene 8: Two French officers
+**VISUAL:** real: Adrar des Ifoghas · Bordj Badji Mokhtar · Tanezrouft desert · Tuareg camel Sahara Mali
 
-# THE POSTCOLONIAL CHOICE
+**VO:** Here's a stranger one. Between Algeria and Mali, the border runs straight for around seven hundred and fifty kilometers. You'd think two empires must have fought over it. But in 1905, both sides were French. One French commander had pushed south from Algeria. Another had come up from the Niger River. In June, the two of them agreed where one man's job stopped and the other's began. That's all it was: an office boundary, inside one empire. Then, in the 1960s, Mali and Algeria became independent. And the edge of a commander's district became the edge of a nation.
 
-## Scene 9: The Postcolonial Choice
-**VISUAL:** real: Organization of African Unity meeting · modern African independence celebration · contemporary African city skyline | AI: modern-border-sign
+# THE SHAPES THAT MAKE NO SENSE
 
-**VO:** By nineteen fourteen, European powers controlled ninety percent of all the land in Africa, leaving only Ethiopia and Liberia outside foreign rule, with the former eventually being occupied by Italy in nineteen thirty-six. On this side of independence in the nineteen sixties, newly formed African governments faced the historic question of whether to redraw the arbitrary colonial borders left behind by the empires. On that side of the debate, political leaders overwhelmingly decided to keep their colonial boundaries. They feared that attempting to redraw the map would open Pandora's box and unleash catastrophic civil wars and regional instability across the continent. When African countries gained their independence, political leaders desisted from changing the borders left by European powers. While these straight lines continue to shape Africa's geopolitical landscape, the people living along them learned to navigate a world partitioned by distant rulers, as citizens eventually learned to live with borders that often only existed on paper.
+## Scene 9: The country around a river
+**VISUAL:** real: Gambia River · Banjul Gambia · Gambia River satellite · Senegambia Bridge
+
+**VO:** Not every odd shape is straight. The Gambia is a river with a country wrapped around it. Britain had the river. France had everything around it. In August 1889 they signed a deal, and for much of the way the border just copies the river's bends, about ten kilometers from the water on each side. So if you live in southern Senegal and your family's in the north, there's another country lying across the road. In the 1980s the two nations even tried being joined together. It lasted seven years. And in July 2026, a hundred and thirty-seven years after that first deal, they announced a final agreement on exactly where the border goes.
+
+## Scene 10: The road to a waterfall
+**VISUAL:** real: Caprivi Strip Namibia · Victoria Falls aerial · Zambezi River Katima Mulilo · Okavango River Namibia
+
+**VO:** Then there's the long finger on the corner of Namibia. In 1890 Germany wanted a way from its colony in the southwest to the Zambezi River, and from there by boat to the Indian Ocean. Britain said fine, as part of a bigger trade, and handed over a strip of land as narrow as thirty-two kilometers in places. There was one problem with the boat plan. About sixty-five kilometers downstream are the Victoria Falls. The river couldn't be used. The British side may well have known. Germany later thought about swapping the strip for something better, and never managed it. Namibia still has it today.
+
+# WHEN IT CAME TO A WAR
+
+## Scene 11: The Christmas war
+**VISUAL:** real: Burkina Faso Sahel village · Ouahigouya · International Court of Justice Peace Palace · Thomas Sankara
+
+**VO:** It's easy to smile at these shapes. But people have died over them. In the dry north of Burkina Faso there's a strip of grazing land about a hundred and sixty kilometers long. France had run both sides of it, and never said clearly where one colony ended. On Christmas Day 1985, Malian tanks crossed into it. Burkina Faso had sent officials to count the villagers, and Mali took that as a claim. It was over in five days. By some counts, around a hundred and forty people were dead. A year later the World Court divided the strip between them. Both sides said they could live with that.
+
+# WHY THEY KEPT THEM
+
+## Scene 12: Cairo, July 1964
+**VISUAL:** real: Organisation of African Unity 1963 Addis Ababa · Cairo 1960s · Hargeisa Somalia · Ogaden
+
+**VO:** So here's the question. When these countries became independent, why didn't they just throw the old borders out? Some wanted to. Somalis had ended up in several countries, and in early 1964 Somalia and Ethiopia went to war across their border. That summer, African leaders met in Cairo. Most of them looked at that war, and then at the communities divided by their own borders, and saw where it could lead. They agreed to respect the borders they'd been left with. Somalia said no. But most leaders, as one historian puts it, were afraid of opening Pandora's box. They hadn't chosen these borders. They chose not to fight over them.
+
+## Scene 13: Was it the right choice?
+**VISUAL:** real: African border market · border crossing West Africa · cattle herders Sahel | AI: path-between-two-villages
+
+**VO:** Was that wise? People still disagree. By one estimate, the new borders cut through about one in ten of Africa's ethnic groups, and studies have found those groups were more likely to suffer civil war and poverty later. Some historians in Africa trace today's conflicts straight back to that time. Others point out that since independence there have been many wars inside African countries, and surprisingly few between them. And on the ground, a lot of people quietly did what they'd always done. They crossed. To the market, to a well, to a cousin's wedding. For them, the border was something that happened to other people, on paper.
+
+## Scene 14: Back at the corner
+**VISUAL:** real: Gabal El Uweinat · Libyan Desert sunset · Sahara night sky | AI: corner-at-dusk
+
+**VO:** Which brings us back to that empty corner in the Sahara. Libya on two sides of you, Sudan on the other. The sand on one side is the same as the sand on the other, and the wind goes over both. Nothing here ever needed a right angle. A straight border looks like order. What it really shows is how little the people who agreed it knew, and how little they thought they needed to ask. And the ones who did live there have been walking around the corner ever since.
 
 ## Sources
-- Scramble for Africa — Wikipedia, 2024: https://en.wikipedia.org/wiki/Scramble_for_Africa
-- Berlin Conference — Wikipedia, 2024: https://en.wikipedia.org/wiki/Berlin_Conference
-- Bismarck, Europe, and Africa The Berlin Africa Conference 1884-1885 And The Onset Of Partition — Internet Archive, 1988: https://archive.org/details/bismarckeuropeandafricatheberlinafricaconference18841885andtheonsetofpartitionst
-- General Act of the Berlin Conference on West Africa, 26 February 1885 — South African History Online, 2015: https://sahistory.org.za/archive/general-act-berlin-conference-west-africa-26-february-1885
-- The Power of Geographical Imaginaries in the European International Order — Cambridge University Press, 2022: https://www.cambridge.org/core/journals/international-organization/article/abs/power-of-geographical-imaginaries-in-the-european-international-order-colonialism-the-188485-berlin-conference-and-model-international-organizations/962BD585F574A8B3D58120DF67D2DA25
-- 130 years ago: carving up Africa in Berlin — Deutsche Welle, 2015: https://www.dw.com/en/130-years-ago-carving-up-africa-in-berlin/a-18278894
-- A History of the Colonization of Africa by Alien Races — Google Books / Sir Harry Hamilton Johnston, 1899: https://www.google.pt/books/edition/A%20History%20of%20the%20Colonization%20of%20Africa/PGJQgnh9wLIC?hl=en&gbpv=1&pg=PA28&printsec=frontcover
-
-## Research files
-- S1 Scramble for Africa: https://en.wikipedia.org/wiki/Scramble_for_Africa
-- S2 Berlin Conference: https://en.wikipedia.org/wiki/Berlin_Conference
-- S3 archive.org/details/bismarckeuropeandafricatheberlinafricaconference18841885andtheonsetofpartitionst: https://archive.org/details/bismarckeuropeandafricatheberlinafricaconference18841885andtheonsetofpartitionst
-- S4 sahistory.org.za/archive/general-act-berlin-conference-west-africa-26-february-1885: https://www.sahistory.org.za/archive/general-act-berlin-conference-west-africa-26-february-1885
-- S5 cambridge.org/core/journals/international-organization/article/abs/power-of-geographical-imaginaries-in-the-european-int: https://www.cambridge.org/core/journals/international-organization/article/abs/power-of-geographical-imaginaries-in-the-european-international-order-colonialism-the-188485-berlin-conference-and-model-international-organizations/962BD585F574A8B3D58120DF67D2DA25
-- S6 dw.com/en/130-years-ago-carving-up-africa-in-berlin/a-18278894: https://www.dw.com/en/130-years-ago-carving-up-africa-in-berlin/a-18278894
-- S7 google.pt/books/edition/A%20History%20of%20the%20Colonization%20of%20Africa/PGJQgnh9wLIC?hl=en&gbpv=1&pg=PA28&printsec=f: https://www.google.pt/books/edition/A%20History%20of%20the%20Colonization%20of%20Africa/PGJQgnh9wLIC?hl=en&gbpv=1&pg=PA28&printsec=frontcover
+- Egypt–Libya border, Wikipedia: https://en.wikipedia.org/wiki/Egypt%E2%80%93Libya_border
+- Libya–Sudan border, Wikipedia: https://en.wikipedia.org/wiki/Libya%E2%80%93Sudan_border
+- Algeria–Mali border, Wikipedia: https://en.wikipedia.org/wiki/Algeria%E2%80%93Mali_border
+- Gambia–Senegal border, Wikipedia: https://en.wikipedia.org/wiki/Gambia%E2%80%93Senegal_border
+- Caprivi Strip, Wikipedia: https://en.wikipedia.org/wiki/Caprivi_Strip
+- Agacher Strip War, Wikipedia: https://en.wikipedia.org/wiki/Agacher_Strip_War
+- 1964 Ethiopian–Somali Border War, Wikipedia: https://en.wikipedia.org/wiki/1964_Ethiopian%E2%80%93Somali_Border_War
+- Berlin Conference, Wikipedia: https://en.wikipedia.org/wiki/Berlin_Conference
+- 130 years ago: carving up Africa in Berlin, Deutsche Welle: https://www.dw.com/en/130-years-ago-carving-up-africa-in-berlin/a-18278894

@@ -13,3 +13,15 @@
 - S9: 90% of Africa under European control by 1914, Ethiopia and Liberia independent (Source S2). 1964 OAU conference kept colonial borders to prevent civil wars (Source S1).
 
 Result: 1333 words (~9 min), 9 scenes, 3 chapters, 9 AI stills. Title: "Why Africa Has So Many Straight Line Borders"
+
+
+## Rewrite by Claude, 2026-12-31
+Rewritten from the saved sources; the first research was mostly about North Dakota, Haiti and the Boer War, so the articles on the borders themselves were added (wiki-en-11 to 17).
+- Libya–Sudan: 223 km on the 25th meridian, 105 km west on the 20th parallel, then south on the 24th; 1925 treaty on the 22nd parallel, Sarra Triangle ceded 20 July 1934 (S2).
+- Egypt–Libya: 25th meridian, secret 1915 agreement, Jaghbub, treaty 6 December 1925 (S1).
+- Algeria–Mali: about 752 km straight, agreed 7 June 1905 by two French commanders; independence 1960 and 1962 (S3).
+- Gambia: 10 August 1889, about 10 km from the river, confederation 1982–1989, agreement July 2026 (S4).
+- Caprivi: 1890, 32–105 km wide, Victoria Falls about 65 km away, "possibly already known to the British side" (S5).
+- Agacher: 25–30 December 1985, over 100 Burkinabé and about 40 Malians killed (official count 48 and 11, so "by some counts"), ICJ 22 December 1986 (S6).
+- Cairo, July 1964, and the war of February to April 1964 (S7).
+- Berlin: 15 November 1884 to 26 February 1885, wall map of five metres, no African at the table, Sultan Barghash refused, 2024 study on the Congo borders, Lagos Observer quote (S8, S9). One in ten ethnic groups, Pandora's box, both views on conflict (S9).

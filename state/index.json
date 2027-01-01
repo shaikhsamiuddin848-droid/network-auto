@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:01:26.367Z",
+ "updated": "2027-01-01T07:03:51.407Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4139,7 +4139,7 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
+    "approve_script": "done",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4150,13 +4150,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T21:31:37.352Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "voice",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
-   "title": "Why Africa Has So Many Straight Line Borders",
-   "updated": "2026-12-31T21:31:37.352Z",
+   "title": "Why Africa's Borders Are So Straight",
+   "updated": "2027-01-01T07:03:41.497Z",
    "preview": null,
    "final": null
   },
@@ -4338,7 +4338,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "running",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4348,13 +4348,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T06:59:46.235Z",
+   "since": "2027-01-01T07:03:12.355Z",
    "stage": "voice",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "How 9,094 Blockbusters Became One",
-   "updated": "2027-01-01T06:59:46.235Z",
+   "updated": "2027-01-01T07:03:12.355Z",
    "preview": null,
    "final": null
   },

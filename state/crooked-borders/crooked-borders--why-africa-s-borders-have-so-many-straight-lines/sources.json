@@ -2,50 +2,64 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "title": "Scramble for Africa",
-  "url": "https://en.wikipedia.org/wiki/Scramble_for_Africa",
-  "file": "more-48.txt"
+  "title": "Egypt–Libya border, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Libya_border",
+  "file": "wiki-en-11.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "Berlin Conference",
+  "title": "Libya–Sudan border, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Libya%E2%80%93Sudan_border",
+  "file": "wiki-en-12.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Algeria–Mali border, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Algeria%E2%80%93Mali_border",
+  "file": "wiki-en-13.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "title": "Gambia–Senegal border, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gambia%E2%80%93Senegal_border",
+  "file": "wiki-en-14.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "wikipedia",
+  "title": "Caprivi Strip, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Caprivi_Strip",
+  "file": "wiki-en-15.txt"
+ },
+ {
+  "id": "S6",
+  "kind": "wikipedia",
+  "title": "Agacher Strip War, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Agacher_Strip_War",
+  "file": "wiki-en-16.txt"
+ },
+ {
+  "id": "S7",
+  "kind": "wikipedia",
+  "title": "1964 Ethiopian–Somali Border War, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/1964_Ethiopian%E2%80%93Somali_Border_War",
+  "file": "wiki-en-17.txt"
+ },
+ {
+  "id": "S8",
+  "kind": "wikipedia",
+  "title": "Berlin Conference, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Berlin_Conference",
   "file": "more-49.txt"
  },
  {
-  "id": "S3",
+  "id": "S9",
   "kind": "web",
-  "title": "archive.org/details/bismarckeuropeandafricatheberlinafricaconference18841885andtheonsetofpartitionst",
-  "url": "https://archive.org/details/bismarckeuropeandafricatheberlinafricaconference18841885andtheonsetofpartitionst",
-  "file": "more-64.md"
- },
- {
-  "id": "S4",
-  "kind": "web",
-  "title": "sahistory.org.za/archive/general-act-berlin-conference-west-africa-26-february-1885",
-  "url": "https://www.sahistory.org.za/archive/general-act-berlin-conference-west-africa-26-february-1885",
-  "file": "more-65.md"
- },
- {
-  "id": "S5",
-  "kind": "web",
-  "title": "cambridge.org/core/journals/international-organization/article/abs/power-of-geographical-imaginaries-in-the-european-int",
-  "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/power-of-geographical-imaginaries-in-the-european-international-order-colonialism-the-188485-berlin-conference-and-model-international-organizations/962BD585F574A8B3D58120DF67D2DA25",
-  "file": "more-66.md"
- },
- {
-  "id": "S6",
-  "kind": "web",
-  "title": "dw.com/en/130-years-ago-carving-up-africa-in-berlin/a-18278894",
+  "title": "130 years ago: carving up Africa in Berlin, Deutsche Welle",
   "url": "https://www.dw.com/en/130-years-ago-carving-up-africa-in-berlin/a-18278894",
   "file": "more-67.md"
- },
- {
-  "id": "S7",
-  "kind": "web",
-  "title": "google.pt/books/edition/A%20History%20of%20the%20Colonization%20of%20Africa/PGJQgnh9wLIC?hl=en&gbpv=1&pg=PA28&printsec=f",
-  "url": "https://www.google.pt/books/edition/A%20History%20of%20the%20Colonization%20of%20Africa/PGJQgnh9wLIC?hl=en&gbpv=1&pg=PA28&printsec=frontcover",
-  "file": "more-68.md"
  }
 ]

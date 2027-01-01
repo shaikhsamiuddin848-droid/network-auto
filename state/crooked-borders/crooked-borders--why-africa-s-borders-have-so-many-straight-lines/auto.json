@@ -26,14 +26,16 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T21:30:43.529Z",
+   "at": "2027-01-01T07:03:41.495Z",
    "request": null,
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1333 words",
+   "note": "written from the sources",
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-31T21:31:37.352Z"
+   "status": "done",
+   "at": "2027-01-01T07:03:41.497Z",
+   "error": null,
+   "note": "read and approved"
   },
   "voice": {
    "status": "todo"
@@ -88,7 +90,17 @@
    "at": "2026-12-31T21:30:43.529Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1333 words"
+  },
+  {
+   "at": "2027-01-01T07:03:41.495Z",
+   "stage": "factcheck",
+   "note": "written from the sources"
+  },
+  {
+   "at": "2027-01-01T07:03:41.497Z",
+   "stage": "approve_script",
+   "note": "read and approved"
   }
  ],
- "updated": "2026-12-31T21:31:37.352Z"
+ "updated": "2027-01-01T07:03:41.497Z"
 }
