@@ -62,29 +62,24 @@ Format: rewritten by Claude from the saved sources, see factcheck.md
 
 **VO:** He was not alone for long. In November of twenty seventeen, a young businessman from India, Suyash Dixit, rented a car near Abu Simbel and drove into the desert. He planted sunflower seeds and watered them. In early civilizations, he argued, you owned land by growing something on it. He called himself King Suyash the First, and made his father president. One day later, a Russian DJ announced that both kings were making it up. He had been there before Dixit, he said, and this was the Kingdom of Middle Earth. In twenty nineteen came the Kingdom of the Yellow Mountain, which had a prime minister, a polished website, and a king nobody would name. In twenty twenty-one, a barrister from London stepped forward. He wanted laws to protect the desert from mercury.
 
-## Scene 11: The flag before the flag
-**VISUAL:** real: Khartoum street · Omdurman market · Atbara railway | AI: old-rucksack-flag-fabric
-
-**VO:** Heaton believed that nobody had claimed the land in person before him. But three years earlier, a journalist living in Cairo and his friend Omar, a filmmaker, had set out with a flag of their own. They wanted to make a film about how silly borders can be. They landed in Khartoum with two sleeping bags, five energy bars, and bank cards that did not work in Sudan. They had a flag stitched in the market at Omdurman. Then a security agent noticed them, with two thousand dollars' worth of used banknotes in an old rucksack. They were held for almost an hour. The officer in charge went through their pictures, and sighed. Whatever these two were up to, he decided, they were too incompetent to be dangerous. That same week, people in the south of Sudan were voting to create a new country.
-
 # THE LOCALS
 
-## Scene 12: Not empty
+## Scene 11: Not empty
 **VISUAL:** real: artisanal gold mining Sudan · Ababda nomads · Bishari tribe | AI: mining-camp-at-dusk
 
 **VO:** Here is what most of the kings left out. Bir Tawil has no government. It does have people. The Ababda still cross it, and so do the Bishari, another people of this desert. For them it was never a gap between two countries. It is ground they use, and pass through, with their animals. Then there is the gold. Across the region, miners dig without permits, and camps have spread into Bir Tawil. A tour company that went there in twenty nineteen, and again in twenty twenty-four, said some of those camps now look permanent. It also reported mercenaries and weapons dealers connected to the war in Sudan. Those are the company's own claims, and they are hard to check. But the picture is clear enough. The unclaimed desert is busier than it has been in a long time.
 
-## Scene 13: What the locals say
+## Scene 12: What the locals say
 **VISUAL:** real: Ababda people camel · Beja man · Nubian Desert camel caravan | AI: camel-saddle-by-fire
 
 **VO:** So what do the people of this desert think of their many kings? They are not impressed. A visitor is one thing. Visitors are rare, and mostly welcome. A stranger on the internet who says he rules the place is something else. Some of the Ababda have made it known that they are well armed, and able to deal with anyone who comes to occupy the land. On this side, a person posts a photo of a flag and waits for the comments. On that side, somebody is moving animals across the same ground, and may never have heard of the kingdom he is supposed to be living in. Only one of those two needs to know where the next water is.
 
-## Scene 14: The silence
+## Scene 13: The silence
 **VISUAL:** real: United Nations headquarters New York · Embassy of Egypt Washington · Embassy of Sudan Washington
 
 **VO:** Could anyone give Bir Tawil a flag that counts? Several of the claimants hoped the United Nations would. The UN's answer was short. Defining a country's borders is not its job. No government has recognized any of the kingdoms. When reporters asked the embassies of Egypt and Sudan in Washington, they got no reply. And that silence makes sense. Say too much about Bir Tawil, and you may weaken your case for Halaib. So nobody is officially responsible for the miners, or for what they leave in the ground, or for anyone who gets into trouble out there. Nobody can say when that will change, either. The day Egypt and Sudan settle the coast, one of them will find that it owns a desert. Until then, each of them politely insists that it belongs to the neighbor.
 
-## Scene 15: The last line
+## Scene 14: The last line
 **VISUAL:** real: Nubian Desert sunset · Bir Tawil landscape · desert footprints | AI: torn-flag-at-sunset
 
 **VO:** Most of the world's borders are there because two sides wanted the same thing. This one is there because neither side can afford to want it. The kings came with flags, seeds, and websites. Their kingdoms live mostly online. The wind takes care of the rest. In the desert itself, a few herders will pass through this year, as they did before there was an Egypt or a Sudan to disagree. They have never claimed Bir Tawil. They just use it.

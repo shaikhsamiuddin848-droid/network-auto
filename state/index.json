@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:34:05.286Z",
+ "updated": "2027-01-01T08:41:14.529Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3760,7 +3760,7 @@
    "who": "user",
    "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
-   "updated": "2027-01-01T08:31:42.422Z",
+   "updated": "2027-01-01T07:16:59.166Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-northwest-angle-a-map-mistake-that-stuck/draft-preview.mp4",
    "final": null
   },
@@ -3814,20 +3814,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T08:01:07.401Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2027-01-01T08:15:42.713Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
-   "updated": "2027-01-01T08:01:07.401Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
+   "updated": "2027-01-01T08:15:42.719Z",
+   "preview": null,
    "final": null
   },
   {
@@ -4282,13 +4282,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T21:01:40.078Z",
+   "since": "2027-01-01T08:40:48.883Z",
    "stage": "factcheck",
    "stageStatus": "waiting",
    "who": "claude",
    "error": null,
-   "title": null,
-   "updated": "2026-12-31T21:01:40.078Z",
+   "title": "The Country That Is Only a Riverbank",
+   "updated": "2027-01-01T08:40:48.887Z",
    "preview": null,
    "final": null
   },
