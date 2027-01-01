@@ -25,7 +25,7 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T21:43:41.221Z",
+   "at": "2027-01-01T23:22:21.277Z",
    "error": null,
    "request": null,
    "note": "written from the sources"
@@ -34,36 +34,39 @@
    "status": "done",
    "error": null,
    "note": "read and approved",
-   "at": "2027-01-01T21:43:41.223Z"
+   "at": "2027-01-01T23:22:21.279Z",
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T21:48:11.419Z",
-   "at": "2027-01-01T21:49:41.149Z",
+   "at": "2027-01-01T23:22:21.281Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 10.3
    },
-   "seconds": 90
+   "seconds": 90,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T21:50:39.074Z",
-   "at": "2027-01-01T22:08:53.327Z",
+   "at": "2027-01-01T23:22:21.282Z",
    "result": {
     "photos": 140,
     "searched": 42
    },
-   "seconds": 1093
+   "seconds": 1093,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T22:13:15.006Z",
-   "at": "2027-01-01T22:16:11.595Z",
+   "at": "2027-01-01T23:22:21.284Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 26,
@@ -72,41 +75,45 @@
     "skipped": null,
     "clips": 5
    },
-   "seconds": 177
+   "seconds": 177,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-01T22:30:31.733Z",
+   "at": "2027-01-01T23:22:21.286Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 133 shots · 10.3 min · real 62% · AI 20% · graphics 12% · stock 6% · 5 video clips (real ≥ 10% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2027-01-01T22:40:36.326Z",
-   "at": "2027-01-01T23:11:04.121Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--kmart-and-the-end-of-the-blue-light/draft-preview.mp4",
-    "realPct": 72,
-    "aiPct": 13,
-    "warnings": 36,
-    "summary": "135 shots · 10.3 min · real 72% · AI 13% · graphics 10% · stock 5% · 4 video clips · 14 mood shots (real ≥ 10% required)"
-   },
-   "seconds": 1826
+   "request": null,
+   "at": "2027-01-01T23:22:21.287Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2027-01-01T23:11:04.122Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T23:22:21.288Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T23:22:21.290Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T23:22:21.291Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T23:22:21.293Z"
   }
  },
  "log": [
@@ -151,5 +158,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 133 shots · 10.3 min · real 62% · AI 20% · graphics 12% · stock 6% · 5 video clips (real ≥ 10% required)"
   }
  ],
- "updated": "2027-01-01T23:11:04.122Z"
+ "updated": "2027-01-01T23:22:21.293Z"
 }

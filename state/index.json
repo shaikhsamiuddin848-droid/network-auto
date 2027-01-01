@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:11:32.255Z",
+ "updated": "2027-01-01T23:32:34.831Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4617,9 +4617,42 @@
    "stageStatus": "waiting",
    "who": "user",
    "error": null,
+   "title": "RadioShack Sold the Phones That Killed It",
+   "updated": "2027-01-01T22:25:26.960Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--radioshack-the-shop-for-parts-nobody-else-had/draft-preview.mp4",
+   "final": null
+  },
+  {
+   "slug": "final-sale--kmart-and-the-end-of-the-blue-light",
+   "channel": "final-sale",
+   "topic": "Kmart and the end of the blue light",
+   "status": "active",
+   "added": "2027-01-01",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "done",
+    "approve_script": "done",
+    "voice": "done",
+    "photos": "done",
+    "renders": "done",
+    "plan": "done",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2027-01-01T23:22:21.287Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
+   "error": null,
    "title": "Kmart Had 2,486 Stores. Now It Has Three.",
-   "updated": "2027-01-01T23:11:04.122Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--kmart-and-the-end-of-the-blue-light/draft-preview.mp4",
+   "updated": "2027-01-01T23:22:21.293Z",
+   "preview": null,
    "final": null
   }
  ]
