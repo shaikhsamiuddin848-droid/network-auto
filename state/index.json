@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:34:22.424Z",
+ "updated": "2027-01-01T12:37:42.287Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4454,6 +4454,39 @@
    "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "Why One College Textbook Can Cost $400",
    "updated": "2027-01-01T12:34:17.181Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "crooked-borders--the-caprivi-strip-namibia-s-long-arm",
+   "channel": "crooked-borders",
+   "topic": "The Caprivi Strip: Namibia's long arm",
+   "status": "active",
+   "added": "2027-01-01",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2027-01-01T12:37:36.113Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2027-01-01T12:37:36.113Z",
    "preview": null,
    "final": null
   }

@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Caprivi Strip",
+  "url": "https://en.wikipedia.org/wiki/Caprivi_Strip",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Caprivi conflict",
+  "url": "https://en.wikipedia.org/wiki/Caprivi_conflict",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Zambezi Region",
+  "url": "https://en.wikipedia.org/wiki/Zambezi_Region",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "A Few Salient Points",
+  "url": "http://opinionator.blogs.nytimes.com/2011/12/05/a-few-salient-points/?_r=0",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "GeoHack - Caprivi Strip",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=Caprivi_Strip&params=17.8700_S_23.0300_E_source:wikidata",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "BBC News | Africa | Namibia calls on Botswana to hand over rebels",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/210444.stm",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Namibian refugee status revocation postponed - The Namibian",
+  "url": "https://www.namibian.com.na/148116/archive-read/Namibian-refugee-status-revocation-postponed",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Unemployment rate still alarmingly high - The Namibian",
+  "url": "http://www.namibian.com.na/news/full-story/archive/2013/april/article/unemployment-rate-still-alarmingly-high/",
+  "file": "web-8.md"
+ }
+]

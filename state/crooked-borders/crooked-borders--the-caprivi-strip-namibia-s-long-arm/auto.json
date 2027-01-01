@@ -1,0 +1,63 @@
+{
+ "slug": "crooked-borders--the-caprivi-strip-namibia-s-long-arm",
+ "channel": "crooked-borders",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T12:36:08.590Z",
+   "at": "2027-01-01T12:37:35.116Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 85
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T12:37:35.117Z",
+   "at": "2027-01-01T12:37:36.113Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-01T12:37:36.113Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-01T12:37:36.113Z"
+}
