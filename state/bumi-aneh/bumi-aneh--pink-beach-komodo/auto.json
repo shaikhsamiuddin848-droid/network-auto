@@ -88,18 +88,27 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2027-01-01T08:27:28.288Z"
+   "at": "2027-01-01T09:28:31.083Z",
+   "started": "2027-01-01T08:53:23.831Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
+    "realPct": 81,
+    "aiPct": 5,
+    "warnings": 23,
+    "summary": "146 shots · 11.7 min · real 81% · AI 5% · graphics 6% · stock 8% · 12 video clips · 18 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 2106
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2027-01-01T08:27:28.289Z"
+   "at": "2027-01-01T09:28:31.084Z"
   },
   "delivery": {
    "status": "todo",
@@ -265,5 +274,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 170 shots · 14.1 min · real 68% · AI 9% · graphics 12% · stock 11% · 18 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T08:27:28.294Z"
+ "updated": "2027-01-01T09:28:31.084Z"
 }
