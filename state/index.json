@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:49:47.689Z",
+ "updated": "2027-01-01T10:54:27.639Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4240,8 +4240,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4249,13 +4249,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T09:02:30.030Z",
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2027-01-01T10:54:19.356Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Why US Healthcare Costs $16,667 a Person",
-   "updated": "2027-01-01T10:34:42.147Z",
+   "updated": "2027-01-01T10:54:19.356Z",
    "preview": null,
    "final": null
   },
