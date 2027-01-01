@@ -2,68 +2,71 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Valle de la Luna (Chile)",
-  "url": "https://en.wikipedia.org/wiki/Valle_de_la_Luna_(Chile)",
-  "file": "wiki-en-1.txt"
+  "title": "Cordillera de la Sal, Wikipedia",
+  "url": "https://es.wikipedia.org/wiki/Cordillera_de_la_Sal",
+  "file": "web-91.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "lang": "es",
-  "title": "Valle de la Luna (Chile)",
+  "title": "Valle de la Luna (Chile), Wikipedia",
   "url": "https://es.wikipedia.org/wiki/Valle_de_la_Luna_(Chile)",
-  "file": "wiki-es-2.txt"
+  "file": "web-90.txt"
  },
  {
   "id": "S3",
-  "kind": "wikipedia",
-  "lang": "en",
-  "title": "Atacama Desert",
-  "url": "https://en.wikipedia.org/wiki/Atacama_Desert",
-  "file": "wiki-en-3.txt"
+  "kind": "web",
+  "title": "Secondary minerals from salt caves in the Atacama Desert, International Journal of Speleology (2017)",
+  "url": "https://doi.org/10.5038/1827-806x.46.1.2094",
+  "file": "web-105.txt"
  },
  {
   "id": "S4",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "San Pedro de Atacama",
-  "url": "https://en.wikipedia.org/wiki/San_Pedro_de_Atacama",
-  "file": "wiki-en-4.txt"
+  "title": "San Pedro de Atacama, Wikipedia",
+  "url": "https://es.wikipedia.org/wiki/San_Pedro_de_Atacama",
+  "file": "web-93.txt"
  },
  {
   "id": "S5",
-  "kind": "web",
-  "title": "VIAF",
-  "url": "https://viaf.org/viaf/668145857123422922902",
-  "file": "web-5.md"
+  "kind": "wikipedia",
+  "title": "Atacama Desert, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Atacama_Desert",
+  "file": "web-96.txt"
  },
  {
   "id": "S6",
-  "kind": "web",
-  "title": "Earth Observatory - NASA Science",
-  "url": "http://earthobservatory.nasa.gov/IOTD/view.php?id=51312",
-  "file": "web-6.md"
+  "kind": "wikipedia",
+  "title": "Volcán Licancabur, Wikipedia",
+  "url": "https://es.wikipedia.org/wiki/Volcán_Licancabur",
+  "file": "web-97.txt"
  },
  {
   "id": "S7",
-  "kind": "web",
-  "title": "0",
-  "url": "https://revistes.ub.edu/index.php/ScriptaNova/article/viewFile/26507/31629",
-  "file": "web-7.md"
+  "kind": "wikipedia",
+  "title": "Gustavo Le Paige, Wikipedia",
+  "url": "https://es.wikipedia.org/wiki/Gustavo_Le_Paige",
+  "file": "web-99.txt"
  },
  {
   "id": "S8",
-  "kind": "web",
-  "title": "Dark microbiome and extremely low organics in Atacama fossil delta unveil Mars life detection limits",
-  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9944251",
-  "file": "web-8.md"
+  "kind": "wikipedia",
+  "title": "Pucará de Quitor, Wikipedia",
+  "url": "https://es.wikipedia.org/wiki/Pucará_de_Quitor",
+  "file": "web-101.txt"
  },
  {
   "id": "S9",
-  "kind": "web",
-  "title": "Error 404",
-  "url": "http://www.ine.cl/canales/chile_estadistico/censos_poblacion_vivienda/censo_pobl_vivi.php",
-  "file": "web-9.md"
+  "kind": "wikipedia",
+  "title": "Antarcticite, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Antarcticite",
+  "file": "web-108.txt"
+ },
+ {
+  "id": "S10",
+  "kind": "wikipedia",
+  "title": "Zoë (robot), Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Zoë_(robot)",
+  "file": "web-102.txt"
  }
 ]
