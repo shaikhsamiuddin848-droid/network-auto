@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:21:25.554Z",
+ "updated": "2027-01-01T08:21:58.633Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4341,20 +4341,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T07:45:08.627Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "How 9,094 Blockbusters Became One",
-   "updated": "2027-01-01T07:45:08.627Z",
+   "updated": "2027-01-01T08:08:44.105Z",
    "preview": null,
    "final": null
   },
