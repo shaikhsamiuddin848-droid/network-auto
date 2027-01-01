@@ -18,44 +18,78 @@
  {
   "id": "S3",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Housing in the United Kingdom",
-  "url": "https://en.wikipedia.org/wiki/Housing_in_the_United_Kingdom",
-  "file": "wiki-en-3.txt"
+  "title": "Affordable housing",
+  "url": "https://en.wikipedia.org/wiki/Affordable_housing",
+  "file": "more-9.txt"
  },
  {
   "id": "S4",
-  "kind": "web",
-  "title": "HUD Archives: Glossary of Terms to Affordable Housing",
-  "url": "https://archives.hud.gov/local/nv/goodstories/2006-04-06glos.cfm",
-  "file": "web-4.md"
+  "kind": "wikipedia",
+  "title": "Real-estate bubble",
+  "url": "https://en.wikipedia.org/wiki/Real-estate_bubble",
+  "file": "more-10.txt"
  },
  {
   "id": "S5",
+  "kind": "wikipedia",
+  "title": "Gentrification",
+  "url": "https://en.wikipedia.org/wiki/Gentrification",
+  "file": "more-11.txt"
+ },
+ {
+  "id": "S6",
+  "kind": "wikipedia",
+  "title": "Zoning",
+  "url": "https://en.wikipedia.org/wiki/Zoning",
+  "file": "more-12.txt"
+ },
+ {
+  "id": "S7",
+  "kind": "wikipedia",
+  "title": "YIMBY",
+  "url": "https://en.wikipedia.org/wiki/YIMBY",
+  "file": "more-16.txt"
+ },
+ {
+  "id": "S8",
+  "kind": "wikipedia",
+  "title": "San Francisco housing shortage",
+  "url": "https://en.wikipedia.org/wiki/San_Francisco_housing_shortage",
+  "file": "more-23.txt"
+ },
+ {
+  "id": "S9",
   "kind": "web",
   "title": "Assessing the Severity of Rent Burden on Low-Income Families",
   "url": "https://www.federalreserve.gov/econres/notes/feds-notes/assessing-the-severity-of-rent-burden-on-low-income-families-20171222.html",
   "file": "web-5.md"
  },
  {
-  "id": "S6",
+  "id": "S10",
   "kind": "web",
   "title": "GAO-20-427, RENTAL HOUSING: As More Households Rent, the Poorest Face Affordability and Housing Quality Challenges",
   "url": "https://www.gao.gov/assets/gao-20-427.pdf",
   "file": "web-6.md"
  },
  {
-  "id": "S7",
+  "id": "S11",
   "kind": "web",
-  "title": "Characteristics of New Housing",
-  "url": "https://www.census.gov/construction/chars/index.html",
-  "file": "web-7.md"
+  "title": "weforum.org/agenda/2019/06/10-ways-cities-are-tackling-the-global-affordable-housing-crisis/",
+  "url": "https://www.weforum.org/agenda/2019/06/10-ways-cities-are-tackling-the-global-affordable-housing-crisis/",
+  "file": "more-25.md"
  },
  {
-  "id": "S8",
+  "id": "S12",
   "kind": "web",
-  "title": "PSH-Paper-June-2023-Final.pdf",
-  "url": "https://ternercenter.berkeley.edu/wp-content/uploads/2023/06/PSH-Paper-June-2023-Final.pdf",
-  "file": "web-8.md"
+  "title": "nar.realtor/research-and-statistics/research-reports/housing-affordability-supply",
+  "url": "https://www.nar.realtor/research-and-statistics/research-reports/housing-affordability-supply",
+  "file": "more-26.md"
+ },
+ {
+  "id": "S13",
+  "kind": "web",
+  "title": "clevelandfed.org/publications/cleveland-fed-district-data-brief/2021/cfddb-20210929-strong-demand-limited-supply-and-ris",
+  "url": "https://www.clevelandfed.org/publications/cleveland-fed-district-data-brief/2021/cfddb-20210929-strong-demand-limited-supply-and-rising-prices-the-economics-of-pandemic-era-housing",
+  "file": "more-27.md"
  }
 ]

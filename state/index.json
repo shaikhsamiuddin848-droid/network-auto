@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:59:07.087Z",
+ "updated": "2027-01-01T14:02:11.466Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4501,8 +4501,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4513,13 +4513,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T13:36:55.485Z",
-   "stage": "factcheck",
+   "since": "2027-01-01T14:02:03.287Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2027-01-01T13:36:55.485Z",
+   "title": "Why Did Housing Become So Unaffordable?",
+   "updated": "2027-01-01T14:02:03.287Z",
    "preview": null,
    "final": null
   },
