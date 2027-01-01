@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:14:02.211Z",
+ "updated": "2027-01-01T12:19:31.042Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4405,8 +4405,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4414,13 +4414,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2027-01-01T12:19:17.204Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Why the Chelyabinsk Meteor Hurt 1,491 People",
-   "updated": "2027-01-01T11:38:39.622Z",
+   "updated": "2027-01-01T12:19:17.204Z",
    "preview": null,
    "final": null
   }
