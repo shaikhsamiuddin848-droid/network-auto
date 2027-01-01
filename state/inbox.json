@@ -1720,5 +1720,15 @@
   "url": "",
   "at": "2027-01-01T09:22:49.892Z",
   "from": "network-hq"
+ },
+ {
+  "id": "59c17c6a-c964-4c02-a7a7-195d789095df",
+  "type": "approve",
+  "slug": "bumi-aneh--pink-beach-komodo",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T09:31:44.499Z",
+  "from": "network-hq"
  }
 ]
