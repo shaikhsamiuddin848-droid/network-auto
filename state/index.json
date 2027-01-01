@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:03:55.409Z",
+ "updated": "2027-01-01T15:17:16.599Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4177,20 +4177,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T13:07:52.654Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2027-01-01T15:04:04.041Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Sears Sold Houses by Mail. Now Only 5 Stores Are Left",
-   "updated": "2027-01-01T13:07:52.654Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--sears-the-store-that-sold-everything-even-houses/draft-preview.mp4",
+   "updated": "2027-01-01T15:04:04.049Z",
+   "preview": null,
    "final": null
   },
   {

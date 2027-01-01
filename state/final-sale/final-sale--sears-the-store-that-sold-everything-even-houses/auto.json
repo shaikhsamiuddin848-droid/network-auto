@@ -26,14 +26,14 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T10:31:02.308Z",
+   "at": "2027-01-01T15:04:04.025Z",
    "request": null,
    "note": "rewritten from the sources",
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2027-01-01T10:31:02.311Z",
+   "at": "2027-01-01T15:04:04.029Z",
    "note": "rewritten from the sources",
    "error": null,
    "request": null
@@ -42,7 +42,7 @@
    "status": "done",
    "error": null,
    "started": "2027-01-01T11:04:20.617Z",
-   "at": "2027-01-01T11:06:23.069Z",
+   "at": "2027-01-01T15:04:04.032Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
@@ -55,7 +55,7 @@
    "status": "done",
    "error": null,
    "started": "2027-01-01T11:18:30.918Z",
-   "at": "2027-01-01T11:24:17.399Z",
+   "at": "2027-01-01T15:04:04.034Z",
    "result": {
     "photos": 148,
     "searched": 40
@@ -68,7 +68,7 @@
    "status": "done",
    "error": null,
    "started": "2027-01-01T11:28:21.287Z",
-   "at": "2027-01-01T11:28:32.093Z",
+   "at": "2027-01-01T15:04:04.036Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 19,
@@ -82,42 +82,42 @@
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-01T12:14:35.752Z",
+   "at": "2027-01-01T15:04:04.038Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 145 shots · 10.5 min · real 57% · AI 37% · graphics 0% · stock 6% · 9 video clips (real ≥ 10% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "request": null,
    "note": "new script",
-   "at": "2027-01-01T13:07:52.653Z",
-   "started": "2027-01-01T12:27:05.610Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--sears-the-store-that-sold-everything-even-houses/draft-preview.mp4",
-    "realPct": 62,
-    "aiPct": 31,
-    "warnings": 42,
-    "summary": "145 shots · 10.5 min · real 62% · AI 31% · graphics 1% · stock 6% · 9 video clips · 15 mood shots (real ≥ 10% required)"
-   },
-   "seconds": 2446
+   "at": "2027-01-01T15:04:04.041Z"
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "todo",
    "error": null,
    "request": null,
    "note": "new script",
-   "at": "2027-01-01T13:07:52.654Z"
+   "at": "2027-01-01T15:04:04.043Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T15:04:04.045Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T15:04:04.047Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T15:04:04.049Z"
   }
  },
  "log": [
@@ -287,5 +287,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 145 shots · 10.5 min · real 57% · AI 37% · graphics 0% · stock 6% · 9 video clips (real ≥ 10% required)"
   }
  ],
- "updated": "2027-01-01T13:07:52.654Z"
+ "updated": "2027-01-01T15:04:04.049Z"
 }
