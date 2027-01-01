@@ -88,18 +88,27 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
    "note": "new script",
-   "at": "2027-01-01T15:04:04.041Z"
+   "at": "2027-01-01T15:53:26.812Z",
+   "started": "2027-01-01T15:18:41.629Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--sears-the-store-that-sold-everything-even-houses/draft-preview.mp4",
+    "realPct": 83,
+    "aiPct": 14,
+    "warnings": 36,
+    "summary": "145 shots · 10.5 min · real 83% · AI 14% · graphics 1% · stock 2% · 3 video clips · 15 mood shots (real ≥ 10% required)"
+   },
+   "seconds": 2084
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
    "request": null,
    "note": "new script",
-   "at": "2027-01-01T15:04:04.043Z"
+   "at": "2027-01-01T15:53:26.813Z"
   },
   "delivery": {
    "status": "todo",
@@ -287,5 +296,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 145 shots · 10.5 min · real 57% · AI 37% · graphics 0% · stock 6% · 9 video clips (real ≥ 10% required)"
   }
  ],
- "updated": "2027-01-01T15:04:04.049Z"
+ "updated": "2027-01-01T15:53:26.813Z"
 }
