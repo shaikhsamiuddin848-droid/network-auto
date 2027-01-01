@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:34:36.096Z",
+ "updated": "2027-01-01T06:46:19.180Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4388,6 +4388,39 @@
    "error": null,
    "title": null,
    "updated": "2027-01-01T01:29:10.456Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "dashcam-decoded--the-chelyabinsk-meteor-2013-the-morning-every-da",
+   "channel": "dashcam-decoded",
+   "topic": "The Chelyabinsk meteor (2013): the morning every dashcam looked up",
+   "status": "active",
+   "added": "2027-01-01",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2027-01-01T06:46:13.655Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2027-01-01T06:46:13.655Z",
    "preview": null,
    "final": null
   }

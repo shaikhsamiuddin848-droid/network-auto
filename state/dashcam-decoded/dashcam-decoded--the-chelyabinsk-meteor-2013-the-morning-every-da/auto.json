@@ -1,0 +1,63 @@
+{
+ "slug": "dashcam-decoded--the-chelyabinsk-meteor-2013-the-morning-every-da",
+ "channel": "dashcam-decoded",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T06:45:24.351Z",
+   "at": "2027-01-01T06:46:12.499Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 47
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T06:46:12.499Z",
+   "at": "2027-01-01T06:46:13.655Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-01T06:46:13.655Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-01T06:46:13.655Z"
+}
