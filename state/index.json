@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:28:59.450Z",
+ "updated": "2027-01-01T11:29:32.390Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4157,7 +4157,7 @@
    "error": null,
    "title": "Why Africa's Borders Are So Straight",
    "updated": "2027-01-01T11:01:46.659Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--why-africa-s-borders-have-so-many-straight-lines/draft-preview.mp4",
    "final": null
   },
   {
@@ -4404,7 +4404,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "todo",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4414,13 +4414,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
+   "since": "2027-01-01T11:29:27.145Z",
    "stage": "voice",
-   "stageStatus": "todo",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "Why the Chelyabinsk Meteor Hurt 1,491 People",
-   "updated": "2027-01-01T11:28:26.820Z",
+   "updated": "2027-01-01T11:29:27.145Z",
    "preview": null,
    "final": null
   }
