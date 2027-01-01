@@ -48,6 +48,12 @@ export function buildScenes(slug, only = []) {
   const plan = readJson(path.join(proj, "vo/plan.json")), edit = readJson(path.join(proj, "edit.json"));
   // the counting animation rounds to whole numbers: "8.4 billion" must stand still, not end on 8
   for (const b of Object.values(edit.scenes || {}).flat()) if (b.num && b.num.to !== undefined && !Number.isInteger(+b.num.to)) delete b.num.to;
+  // the number that is counted up must be the number on the card: "$5.7T" with to 5700 showed "$5700T"
+  for (const b of Object.values(edit.scenes || {}).flat()) if (b.num && b.num.to !== undefined) {
+    const m = String(b.num.big || "").match(/\d[\d.,]*/); if (!m) continue;
+    const v = +m[0].replace(/[.,]$/, "").replace(/[.,](?=\d{3}(?!\d))/g, "").replace(",", ".");
+    if (v !== +b.num.to) { if (Number.isInteger(v)) b.num.to = v; else delete b.num.to; }
+  }
   if (!plan || !edit) throw new Error("needs vo/plan.json and edit.json");
   const index = readJson(path.join(proj, "footage/index.json"), []), credits = readJson(path.join(proj, "footage/credits.json"), []);
   const outline = readJson(path.join(proj, "research/outline.json"), {}), pub = readJson(path.join(proj, "publish.json"), {});
