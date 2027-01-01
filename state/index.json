@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:10:21.853Z",
+ "updated": "2027-01-01T07:11:21.697Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3900,7 +3900,7 @@
    "slug": "crooked-borders--the-cooch-behar-enclaves-india-inside-bangladesh",
    "channel": "crooked-borders",
    "topic": "The Cooch Behar enclaves: India inside Bangladesh inside India",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-30",
    "youtube": null,
    "uploadedAt": null,
@@ -3914,20 +3914,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2026-12-31T20:43:05.432Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "India Inside Bangladesh Inside India Inside Bangladesh",
-   "updated": "2026-12-31T20:43:05.432Z",
+   "updated": "2027-01-01T07:10:34.524Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-cooch-behar-enclaves-india-inside-bangladesh/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-cooch-behar-enclaves-india-inside-bangladesh/crooked-borders--the-cooch-behar-enclaves-india-inside-bangladesh.mp4"
   },
   {
    "slug": "bumi-aneh--derawan-islands",

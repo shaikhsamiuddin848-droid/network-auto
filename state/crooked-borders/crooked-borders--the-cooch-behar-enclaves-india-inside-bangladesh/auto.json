@@ -102,28 +102,47 @@
    "seconds": 2541
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T20:43:05.432Z"
+   "at": "2027-01-01T06:52:40.950Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T19:15:15.363Z"
+   "at": "2027-01-01T07:10:00.296Z",
+   "started": "2027-01-01T06:52:40.980Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/53103296931"
+   },
+   "seconds": 1038
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T19:15:15.365Z"
+   "at": "2027-01-01T07:10:00.295Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/crooked-borders--the-cooch-behar-enclaves-india-inside-bangladesh.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T19:15:15.366Z"
+   "at": "2027-01-01T07:10:34.524Z",
+   "started": "2027-01-01T07:10:00.296Z",
+   "result": {
+    "descriptionChars": 1884,
+    "chapters": 4,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 33
   }
  },
  "log": [
@@ -256,7 +275,17 @@
    "at": "2026-12-31T15:36:43.932Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 114 shots · 12.8 min · real 58% · AI 12% · graphics 8% · stock 22% · 26 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2027-01-01T06:52:40.950Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T07:10:00.295Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-31T20:43:05.432Z"
+ "updated": "2027-01-01T07:10:34.524Z"
 }
