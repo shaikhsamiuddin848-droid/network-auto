@@ -102,28 +102,47 @@
    "seconds": 1563
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T20:52:33.835Z"
+   "at": "2027-01-01T21:02:08.857Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T19:58:51.121Z"
+   "at": "2027-01-01T21:14:12.869Z",
+   "started": "2027-01-01T21:02:08.897Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/53199240841"
+   },
+   "seconds": 722
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T19:58:51.122Z"
+   "at": "2027-01-01T21:14:12.868Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/crooked-borders--the-caprivi-strip-namibia-s-long-arm.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T19:58:51.123Z"
+   "at": "2027-01-01T21:14:25.072Z",
+   "started": "2027-01-01T21:14:12.869Z",
+   "result": {
+    "descriptionChars": 2378,
+    "chapters": 8,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 11
   }
  },
  "log": [
@@ -216,7 +235,17 @@
    "at": "2027-01-01T15:03:11.099Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 75 shots · 8.9 min · real 46% · AI 13% · graphics 22% · stock 19% · 14 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2027-01-01T21:02:08.857Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T21:14:12.868Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T20:52:33.835Z"
+ "updated": "2027-01-01T21:14:25.072Z"
 }

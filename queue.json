@@ -1129,9 +1129,10 @@
    "slug": "crooked-borders--the-caprivi-strip-namibia-s-long-arm",
    "channel": "crooked-borders",
    "topic": "The Caprivi Strip: Namibia's long arm",
-   "status": "active",
+   "status": "done",
    "added": "2027-01-01",
-   "started": "2027-01-01T12:35:41.363Z"
+   "started": "2027-01-01T12:35:41.363Z",
+   "doneAt": "2027-01-01"
   },
   {
    "slug": "price-explained--why-housing-is-unaffordable",

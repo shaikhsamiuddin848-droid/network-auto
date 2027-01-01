@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:03:29.708Z",
+ "updated": "2027-01-01T21:15:17.136Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4461,7 +4461,7 @@
    "slug": "crooked-borders--the-caprivi-strip-namibia-s-long-arm",
    "channel": "crooked-borders",
    "topic": "The Caprivi Strip: Namibia's long arm",
-   "status": "active",
+   "status": "done",
    "added": "2027-01-01",
    "youtube": null,
    "uploadedAt": null,
@@ -4475,20 +4475,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2027-01-01T20:52:33.835Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Why Namibia Has a Long Arm Across Africa",
-   "updated": "2027-01-01T20:52:33.835Z",
+   "updated": "2027-01-01T21:14:25.072Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-caprivi-strip-namibia-s-long-arm/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-caprivi-strip-namibia-s-long-arm/crooked-borders--the-caprivi-strip-namibia-s-long-arm.mp4"
   },
   {
    "slug": "price-explained--why-housing-is-unaffordable",
