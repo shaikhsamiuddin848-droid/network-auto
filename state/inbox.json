@@ -1759,5 +1759,14 @@
   "url": "",
   "at": "2027-01-01T12:13:48.935Z",
   "from": "network-hq"
+ },
+ {
+  "id": "2d414450-789d-4780-a213-400d0fbaffd9",
+  "type": "start",
+  "slug": "price-explained--why-textbooks-cost-so-much",
+  "channel": "price-explained",
+  "topic": "Why textbooks cost so much",
+  "at": "2027-01-01T12:25:41.369Z",
+  "from": "network-hq"
  }
 ]
