@@ -1863,5 +1863,15 @@
   "url": "",
   "at": "2027-01-01T16:19:43.561Z",
   "from": "network-hq"
+ },
+ {
+  "id": "360a73da-8e53-40c1-8d97-5ed79518d032",
+  "type": "approve",
+  "slug": "final-sale--sears-the-store-that-sold-everything-even-houses",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T19:13:08.986Z",
+  "from": "network-hq"
  }
 ]
