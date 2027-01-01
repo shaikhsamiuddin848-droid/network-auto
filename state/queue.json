@@ -1097,10 +1097,12 @@
    "slug": "price-explained--why-college-costs-so-much",
    "channel": "price-explained",
    "topic": "Why college costs so much",
-   "status": "done",
+   "status": "uploaded",
    "added": "2027-01-01",
    "started": "2027-01-01T01:25:42.054Z",
-   "doneAt": "2027-01-01"
+   "doneAt": "2027-01-01",
+   "uploadedAt": "2027-01-01",
+   "youtube": "https://youtu.be/P49UQVxyKcI"
   },
   {
    "slug": "dashcam-decoded--the-chelyabinsk-meteor-2013-the-morning-every-da",
