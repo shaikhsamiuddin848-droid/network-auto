@@ -2,60 +2,92 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Caprivi Strip",
+  "title": "Caprivi Strip, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Caprivi_Strip",
   "file": "wiki-en-1.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Caprivi conflict",
+  "title": "Caprivi conflict, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Caprivi_conflict",
   "file": "wiki-en-2.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Zambezi Region",
+  "title": "Zambezi Region, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Zambezi_Region",
   "file": "wiki-en-3.txt"
  },
  {
   "id": "S4",
   "kind": "web",
-  "title": "A Few Salient Points",
+  "title": "A Few Salient Points, Frank Jacobs, The New York Times, 2011",
   "url": "http://opinionator.blogs.nytimes.com/2011/12/05/a-few-salient-points/?_r=0",
   "file": "web-4.md"
  },
  {
   "id": "S5",
-  "kind": "web",
-  "title": "GeoHack - Caprivi Strip",
-  "url": "https://geohack.toolforge.org/geohack.php?pagename=Caprivi_Strip&params=17.8700_S_23.0300_E_source:wikidata",
-  "file": "web-5.md"
+  "kind": "wikipedia",
+  "title": "Heligoland–Zanzibar Treaty, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Heligoland–Zanzibar_Treaty",
+  "file": "web-20.txt"
  },
  {
   "id": "S6",
-  "kind": "web",
-  "title": "BBC News | Africa | Namibia calls on Botswana to hand over rebels",
-  "url": "http://news.bbc.co.uk/1/hi/world/africa/210444.stm",
-  "file": "web-6.md"
+  "kind": "wikipedia",
+  "title": "Kasikili/Sedudu Island case, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kasikili/Sedudu_Island_case",
+  "file": "web-21.txt"
  },
  {
   "id": "S7",
-  "kind": "web",
-  "title": "Namibian refugee status revocation postponed - The Namibian",
-  "url": "https://www.namibian.com.na/148116/archive-read/Namibian-refugee-status-revocation-postponed",
-  "file": "web-7.md"
+  "kind": "wikipedia",
+  "title": "Kazungula Bridge, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kazungula_Bridge",
+  "file": "web-22.txt"
  },
  {
   "id": "S8",
-  "kind": "web",
-  "title": "Unemployment rate still alarmingly high - The Namibian",
-  "url": "http://www.namibian.com.na/news/full-story/archive/2013/april/article/unemployment-rate-still-alarmingly-high/",
-  "file": "web-8.md"
+  "kind": "wikipedia",
+  "title": "Kazungula, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kazungula",
+  "file": "web-23.txt"
+ },
+ {
+  "id": "S9",
+  "kind": "wikipedia",
+  "title": "Luhonono, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Luhonono",
+  "file": "web-24.txt"
+ },
+ {
+  "id": "S10",
+  "kind": "wikipedia",
+  "title": "Caprivi treason trial, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Caprivi_treason_trial",
+  "file": "web-25.txt"
+ },
+ {
+  "id": "S11",
+  "kind": "wikipedia",
+  "title": "Victoria Falls, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Victoria_Falls",
+  "file": "web-28.txt"
+ },
+ {
+  "id": "S12",
+  "kind": "wikipedia",
+  "title": "Katima Mulilo, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Katima_Mulilo",
+  "file": "web-27.txt"
+ },
+ {
+  "id": "S13",
+  "kind": "wikipedia",
+  "title": "Bwabwata National Park, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bwabwata_National_Park",
+  "file": "web-26.txt"
  }
 ]

@@ -1,83 +1,96 @@
 # crooked-borders--the-caprivi-strip-namibia-s-long-arm
 
-Channel: Crooked Borders (crooked-borders) · engine E1 Doc-VO · 9–11 min (1377–1637 words) · English
+Channel: Crooked Borders (crooked-borders) · engine E1 Doc-VO · 9–11 min · English
 Rules: channels/crooked-borders/rules.md
-Title: The Caprivi Strip: Namibia's 280-Mile Dead End
-Alt titles: "Why Namibia Has a 300-Mile Arm" · "The German Mistake That Created a Border" · "The Secret History of the Caprivi Strip"
-Format: written + checked by a free AI (not Claude) from the raw sources (Network Auto), see factcheck.md
+Title: Why Namibia Has a Long Arm Across Africa
+Alt titles: "The Bridge That Bends Around Two Countries" · "The Strip of Africa Named After a Chancellor" · "The River Route That Ended at a Waterfall"
+Format: written + fact-checked by Claude from the raw sources (Network Auto), see factcheck.md
 
-## Scene 1: THE NEAR QUADRIPOINT
-**VISUAL:** real: Kazungula Bridge aerial · Zambezi River Botswana Zambia border · Kazungula ferry old | AI: quadripoint-river
+## Scene 1: The bridge that bends
+**VISUAL:** real: Kazungula Bridge · Kazungula ferry · Zambezi River Kazungula | AI: curved-bridge-dawn
 
-**VO:** At the eastern tip of a narrow finger of land in Southern Africa, four countries nearly meet at a single point in the middle of a river. Botswana and Zambia share a border here that is only about four hundred and ninety feet, or one hundred and fifty meters, long. This short stretch of boundary intersects a bridge at the Kazungula crossing, though the Kazungula Ferry also operates across this same space. On one side of this crossing, Namibia sits just a stone’s throw away, while on the other, Zimbabwe is equally close. This creates a tantalizing geographical puzzle: a place that looks like a four-way intersection but technically is not. This strange corridor is the Caprivi Strip, a lush, wet arm extending from a country that is otherwise mostly desert. Why does this long, thin territory exist, and why did a European empire trade a tropical island just to get a piece of it?
+**VO:** There's a bridge over the Zambezi River that isn't straight. It leaves Botswana, and out over the water it starts to bend, and it lands in Zambia. Nothing is in the way. No rocks, no island. It bends because of two other countries. If it ran a little further to one side, it would be in Namibia. A little to the other side, and it's in Zimbabwe. The gap between them is about a hundred and thirty-five metres. You could walk it in two minutes. Now, Zimbabwe makes sense here, and so do Zambia and Botswana. But Namibia? Namibia is a desert country, on the Atlantic Ocean. What is it doing out here?
 
-# LINE I: THE WATERWAY GAMBLE
+# LINE I: THE ARM
 
-## Scene 2: THE GERMAN GAMBLE
-**VISUAL:** real: Leo von Caprivi portrait · Heligoland island aerial · Zanzibar stone town 1890 | AI: colonial-office
+## Scene 2: A desert with a wet finger
+**VISUAL:** real: Caprivi Strip aerial · Namib desert dunes · Caprivi Strip satellite | AI: dry-to-green
 
-**VO:** The German leadership had a grand vision for their African colonies. They wanted to link their western territory with their lands on the east coast. They believed the Zambezi River could act as a watery highway, cutting across the continent to connect everything. To secure this path, they made a deal with the British. They handed over a tropical island off the east coast, known as Zanzibar. In return, they received this long, narrow corridor. They hoped this land would be the key to their expansion. It was a simple trade on paper, but the reality was much different. The river was not the easy path they imagined. It was blocked by massive waterfalls, making it impossible to navigate. The dream of a highway across Africa died before it even began, leaving behind only this strange, disconnected piece of land that still puzzles travelers today.
+**VO:** Namibia has an arm. Up in its northeast corner, the country suddenly stretches out a long, thin piece of land, and keeps going east, until it touches the Zambezi. In some places it's only thirty-two kilometres from one side to the other. On this side you have Angola, and then Zambia. On that side, Botswana. And it doesn't look like the rest of Namibia at all. Most of the country is dry. Here there are rivers, swamps and tall trees, and after the rains, big parts of it are simply under water. It's called the Caprivi Strip. That sounds Italian. But the man it was named after was a German chancellor, and he wanted a road made of water.
 
-## Scene 3: THE DEAD END
-**VISUAL:** real: Victoria Falls aerial view · Zambezi River rapids · Kariba Gorge | AI: steam-launch-stuck
+# LINE II: THE DEAL
 
-**VO:** The German leaders soon realized their new territory was a logistical nightmare. It was a swampy, isolated place that was almost impossible to reach during the rainy season. They quickly lost interest in governing such a difficult, disconnected strip of land. In a last-ditch effort to make something of the situation, a German captain proposed a trade. He wanted to swap the strip for a deep-water port called Walvis Bay. It would have been a perfect exchange, but the plan fell apart. The British handed the port over to the Cape Colony, leaving the deal dead in the water. With no other options, the Germans were stuck holding a territory they could neither use nor exploit. For the rest of their time in Africa, the strip remained a neglected afterthought, cut off from the heart of their colony. It was a useless, swampy burden that just wouldn't go away.
+## Scene 3: Two islands and a strip
+**VISUAL:** real: Leo von Caprivi · Heligoland island · Stone Town Zanzibar historical | AI: desk-with-papers-1890
 
-## Scene 4: THE RIVER BORDERS
-**VISUAL:** real: Katima Mulilo town view · Lozi people traditional dress · Silozi language signage | AI: river-grazing
+**VO:** In 1890, Leo von Caprivi had just become the head of the German government. Germany had land on both sides of Africa. One colony in the southwest, one in the east, and no way to travel between them. So in July, the Germans and the British made a deal. Germany would stay out of Zanzibar, the rich trading island off the east coast. In return, it got Heligoland, a tiny rock in the North Sea, close to its own harbours. And there was one more line in the paper. Germany was to have a strip of land, at least twenty English miles wide, all the way to the Zambezi. His enemies at home made fun of it. They said he'd swapped his trousers for a button.
 
-**VO:** Yet, what the colonial powers saw as a useless, swampy burden was actually a lifeline for the natural world. The strip is a wet, green corridor in a dry country. It is a home for animals like elephants that walk across the land without knowing about the borders people drew. For these herds, the territory is just part of a vast, shared home, allowing them to travel freely between neighboring nations. This lush habitat also protects rare species, like the critically endangered African wild dog, which rely on the protected land to survive. While the animals thrive in this environment, the human experience has been much harder. These borders were not shaped by the land itself, but by lines drawn in distant European offices. For the people who actually live there, those artificial boundaries became a source of deep, lasting conflict. They were forced to live with the consequences of a map that ignored their reality, turning a natural sanctuary into a place of tension.
+## Scene 4: The plan for the river
+**VISUAL:** real: Zambezi River aerial · Zambezi sunset boat · Chobe River | AI: steamer-on-african-river
 
-# LINE II: THE ISLAND DISPUTE
+**VO:** But look at it from his side for a moment. The Zambezi is one of the great rivers of Africa, and it flows east, to the Indian Ocean. If you could reach it, you could put boats on it. You could carry goods from one side of the continent to the other, and never touch British land. It was a good idea. There was just one thing wrong with it. About sixty-five kilometres after the strip ends, the river falls off a cliff.
 
-## Scene 5: THE ISLAND DISPUTE
-**VISUAL:** real: Chobe River aerial · Sedudu Island Botswana · African buffalo Chobe | AI: night-attack
+# LINE III: THE WATERFALL
 
-**VO:** The tension didn't end with those lines on a map. It spilled into the river itself, where Namibia and Botswana locked horns over a small, grassy island. To the local people, this wasn't just a patch of land. It was a place their families had used for generations to graze cattle, gather reeds, and bury their loved ones. They insisted the island belonged to them based on an old colonial agreement. But the government of Botswana had a different take. They argued that the river’s main channel flowed to the north of the island, which would make it part of their national park. It was a classic case of two neighbors looking at the same river and seeing two different boundaries. With no way to agree, they took their case to an international court. The judges studied the water flow and eventually ruled that the island belonged to Botswana, finally settling the dispute.
+## Scene 5: The smoke that ends the road
+**VISUAL:** real: Victoria Falls aerial · Victoria Falls · Victoria Falls 19th century engraving | AI: edge-of-falls
 
-## Scene 6: THE COURT RULING
-**VISUAL:** real: International Court of Justice building · ICJ courtroom · Border marker stone | AI: jungle-refugees
+**VO:** Victoria Falls is one of the largest waterfalls in the world. You can hear it long before you see it, and the spray stands over the trees like smoke. No boat is going down there. And if you dragged yours around it, there'd be more falls and gorges waiting further on. So the road made of water was finished before it began. Did the British know? The falls were no secret to them. A Scotsman, David Livingstone, had described them more than thirty years before. So it is quite possible that the British side understood very well what it was giving away. Germany now owned a corridor, and the corridor went nowhere.
 
-**VO:** While the courts settled the ownership of that island, the people living in this region share a much deeper connection. Most of the residents belong to the Lozi people. They are not just one group, but many different families who have lived here for generations. While they might have their own local ways, they are held together by one common language called Silozi. You can hear it everywhere, from the radio to school lessons and government offices. It is more than just a way to talk; it is the glue that keeps their culture alive and strong. This language also stretches far beyond the artificial lines drawn on a map. It connects the people here to their brothers and sisters living across the border in Zambia and other neighbors, reminding everyone that their history and identity are tied to the land, not the borders.
+# LINE IV: THE CAPTAIN
 
-## Scene 7: THE SECESSION ATTEMPT
-**VISUAL:** real: Bwabwata National Park elephants · African wild dog · Kwando River | AI: elephant-crossing
+## Scene 6: Four Germans in the swamp
+**VISUAL:** real: Schuckmannsburg · German South West Africa Schutztruppe · Katima Mulilo | AI: lonely-post-in-floodplain
 
-**VO:** This shared identity eventually sparked a dangerous push for independence. A group of people decided they wanted to break away and start their own country. They launched a surprise attack on government buildings, including the local police station and airport. The national army responded quickly, crushing the uprising in just a few days. But the violence left a lasting mark. The government arrested many people, leading to a massive, complex trial that dragged on for over a decade. Fearing for their safety, thousands of locals fled across the border to seek refuge in neighboring countries. This conflict turned a place of shared culture into a landscape of suspicion and fear. The legal battles and the sudden exodus of families created deep, painful rifts that remained long after the fighting stopped, leaving the community to pick up the pieces of their fractured lives.
+**VO:** For almost nineteen years, the Germans did nothing with it. Then, in 1909, they sent a captain. His name was Kurt Streitwolf, and he had three junior officers with him, and a few African policemen. His job was to show that somebody was in charge. He picked a spot near the far eastern end, and there was a funny reason for it. Straight across the river, on the British side, there was already a post office and a hospital. So Germany's capital in the strip got its letters from the other country. In the rains, nobody could reach the place at all. A British officer who came later wrote about the mosquitoes. He called them the "largest, most vindictive" he'd ever seen.
 
-# LINE III: THE FORGOTTEN WAR
+## Scene 7: Trying to give it back
+**VISUAL:** real: Walvis Bay harbour historical · Walvis Bay · German South West Africa 1910 | AI: empty-harbour-fog
 
-## Scene 8: THE REFUGEE CRISIS
-**VISUAL:** real: Katima Mulilo police station · Namibian Defence Force soldiers 1990s · Mishake Muyongo portrait | AI: courtroom-tension
+**VO:** Somebody went looking for minerals, and found nothing worth digging for. So the captain had another idea: swap it. On the Atlantic coast, in the middle of German land, the British held Walvis Bay, the only deep harbour for a very long way. Give them the swamp, take the harbour. It might have been a good trade. But in 1910, the British handed Walvis Bay to their own Cape Colony, and the door was shut. Four years later, the First World War began. In September 1914, police from the British side arrived at the little station, and the Germans gave it up without a fight.
 
-**VO:** Thousands of people fled the violence, crossing the border to find safety in a place called the Dukwe camp. For many, this became a permanent home, not just a temporary stop. They lived there for years, caught in a painful limbo. They were terrified to go back, fearing they would be arrested or hurt for their part in the uprising. It was a life defined by uncertainty, where families were fractured and unable to return. Eventually, the government tried to take away their status as refugees. The residents fought this in court, pointing to the ongoing legal troubles back home as proof that the danger was still too real. Even as the legal battles unfolded, the camp remained a quiet, heavy testament to the enduring human cost of a conflict that kept so many in exile for nearly two decades.
+# LINE V: THE PEOPLE
 
-## Scene 9: THE NAME CHANGE
-**VISUAL:** real: Dukwe refugee camp Botswana · Namibian refugees 1990s · UN vehicle Africa | AI: renaming-ceremony
+## Scene 8: Whose neighbours?
+**VISUAL:** real: Katima Mulilo market · Lozi people Zambia · Caprivi village mokoro | AI: canoe-crossing-evening
 
-**VO:** The government wanted to move on from the region's painful history. In 2013, they decided to scrub the map clean of colonial names. They officially renamed the Caprivi Region to the Zambezi Region. They even changed the name of a local village from Schuckmannsburg to Luhonono. The goal was to remove the memory of the German leader who first claimed the land. But for many locals, this wasn't just about a name. They felt the old title was a key part of their own history and identity. A group called the Concerned Caprivians spoke out against the change. They argued that erasing the name was an attempt to weaken their unique political roots. Despite the pushback, the new name stuck. Still, you will find that many people around the world continue to use the old, colonial name.
+**VO:** Nobody in Europe had asked the people who were living here. They had their own name for it: Itenge. Many of them are Lozi, and so are many people on the other side of the river, in Zambia. They share a language, Silozi. It's in the schoolbooks on this side too. Many here feel closer to the people across the water than to the rest of their own country. The next Namibian town from Katima Mulilo is five hundred kilometres down the road. And for most of the last century, they weren't asked either. South Africa ran the strip, and its army used it as a base in the wars next door. In Katima, almost every house had a bomb shelter.
 
-# LINE IV: A NEW IDENTITY
+# LINE VI: THE MORNING IN AUGUST
 
-## Scene 10: THE LONG ARM
-**VISUAL:** real: Zambezi Region sign Namibia · Katima Mulilo street · Namibian flag | AI: 
+## Scene 9: 2 August 1999
+**VISUAL:** real: Katima Mulilo town · Namibia police · Dukwi Botswana refugee | AI: empty-town-road-dawn
 
-**VO:** Even with the new name, the real future of this land isn't found on a map. It is found in the faces of its people. A huge portion of the population here is young, full of energy and potential. But for many, that hope hits a wall. Finding a steady job is incredibly hard. Most of the people here live in the countryside, relying on the land just as their families have for generations. But today, the old ways of farming are not enough to support everyone. Without the right schools or training, these young adults are left with few options. They are stuck, waiting for a chance that rarely comes. To change this, the region needs more than just a new name. It needs a way to bridge the gap between the life they know and the skills they need to build a future right here in their river-bound home.
+**VO:** In 1990, Namibia became independent, and the strip came with it. Some people there wanted to go their own way. On the second of August 1999, a small rebel army attacked the town. They went for the police station, the army base, and the radio station. It was over within days. Between eleven and fourteen people were killed; the reports don't agree. And then came the part that lasted. Thousands had already fled to Botswana, or followed now. A hundred and thirty-two people were put on trial for treason. Judges threw out the confessions of twenty-five of them, because they had been forced out of them. The judgment came in 2015, sixteen years after the attack. Thirty men were found guilty. Seventy-nine were set free. Twenty-two had died in custody, waiting.
+
+# LINE VII: THE ISLAND
+
+## Scene 10: Two names for some grass
+**VISUAL:** real: Sedudu Island Chobe · Chobe River elephants · International Court of Justice Hague | AI: grass-island-two-channels
+
+**VO:** That old deal from 1890 had one more surprise in it. It said the border follows the main channel of the Chobe River. Which sounds clear enough, until the river splits in two. In the middle there's a flat, grassy island. Namibia calls it Kasikili. Botswana calls it Sedudu. People from the strip had farmed it for generations, in the dry months, and gone home when the water came up. So which channel is the main one? In the nineties, the two countries did something sensible. They didn't send soldiers. They went to the court in The Hague. The judges looked at how deep the water was, how wide, and how fast. In 1999 they decided: the northern one. So the island is in Botswana. And today, mostly, it belongs to the elephants.
+
+## Scene 11: The ones who never stopped
+**VISUAL:** real: elephants Bwabwata National Park · elephants crossing Chobe River · African wild dog Namibia | AI: elephants-cross-road
+
+**VO:** Because somebody does use the corridor, every year. Elephants walk from Botswana, through the strip, and on into Angola and Zambia. They were doing it long before 1890. Today a national park covers about a hundred and ninety kilometres of it, and it's a strange kind of park, because more than five thousand people live inside. The main road runs right through the middle of it, from one end to the other. So in the end, this land did become what the chancellor wanted. A way through Africa. Only not for boats, and not for Germany.
+
+## Scene 12: What's left of the name
+**VISUAL:** real: Katima Mulilo bridge · Zambezi River sunset · Kazungula Bridge aerial | AI: bridge-and-river-dusk
+
+**VO:** In 2013, Namibia took his name off. The Caprivi Region became the Zambezi Region. The captain's little capital got its old name back too, Luhonono, after a tree that grows there. Not everyone was happy. Some people in the strip said that, after a hundred years, Caprivi was their name now, and not his. And down at the river, the builders of the new bridge had to deal with him one last time. For years there was only a ferry, and in 2003 it went over, and eighteen people drowned. So Botswana and Zambia built a bridge. It opened in 2021, nine hundred and twenty-three metres long. And in the middle of the Zambezi, it bends. A German chancellor wanted a river, a hundred and thirty years ago. And the trucks are still driving around him.
 
 ## Sources
-- Caprivi Strip — Wikipedia: https://en.wikipedia.org/wiki/Caprivi_Strip
-- Caprivi conflict — Wikipedia: https://en.wikipedia.org/wiki/Caprivi_conflict
-- Zambezi Region — Wikipedia: https://en.wikipedia.org/wiki/Zambezi_Region
-- A Few Salient Points — New York Times, 2011: https://archive.nytimes.com/opinionator.blogs.nytimes.com/2011/12/05/a-few-salient-points/?_r=0
-- Namibia calls on Botswana to hand over rebels — BBC News, 1998: http://news.bbc.co.uk/1/hi/world/africa/210444.stm
-- Namibian refugee status revocation postponed — The Namibian, 2016: https://www.namibian.com.na/namibian-refugee-status-revocation-postponed/
-
-## Research files
-- S1 Caprivi Strip: https://en.wikipedia.org/wiki/Caprivi_Strip
-- S2 Caprivi conflict: https://en.wikipedia.org/wiki/Caprivi_conflict
-- S3 Zambezi Region: https://en.wikipedia.org/wiki/Zambezi_Region
-- S4 A Few Salient Points: http://opinionator.blogs.nytimes.com/2011/12/05/a-few-salient-points/?_r=0
-- S5 GeoHack - Caprivi Strip: https://geohack.toolforge.org/geohack.php?pagename=Caprivi_Strip&params=17.8700_S_23.0300_E_source:wikidata
-- S6 BBC News | Africa | Namibia calls on Botswana to hand over rebels: http://news.bbc.co.uk/1/hi/world/africa/210444.stm
-- S7 Namibian refugee status revocation postponed - The Namibian: https://www.namibian.com.na/148116/archive-read/Namibian-refugee-status-revocation-postponed
-- S8 Unemployment rate still alarmingly high - The Namibian: http://www.namibian.com.na/news/full-story/archive/2013/april/article/unemployment-rate-still-alarmingly-high/
+- Caprivi Strip, Wikipedia: https://en.wikipedia.org/wiki/Caprivi_Strip
+- Caprivi conflict, Wikipedia: https://en.wikipedia.org/wiki/Caprivi_conflict
+- Zambezi Region, Wikipedia: https://en.wikipedia.org/wiki/Zambezi_Region
+- A Few Salient Points, Frank Jacobs, The New York Times, 2011: http://opinionator.blogs.nytimes.com/2011/12/05/a-few-salient-points/?_r=0
+- Heligoland–Zanzibar Treaty, Wikipedia: https://en.wikipedia.org/wiki/Heligoland–Zanzibar_Treaty
+- Kasikili/Sedudu Island case, Wikipedia: https://en.wikipedia.org/wiki/Kasikili/Sedudu_Island_case
+- Kazungula Bridge, Wikipedia: https://en.wikipedia.org/wiki/Kazungula_Bridge
+- Kazungula, Wikipedia: https://en.wikipedia.org/wiki/Kazungula
+- Luhonono, Wikipedia: https://en.wikipedia.org/wiki/Luhonono
+- Caprivi treason trial, Wikipedia: https://en.wikipedia.org/wiki/Caprivi_treason_trial
+- Victoria Falls, Wikipedia: https://en.wikipedia.org/wiki/Victoria_Falls
+- Katima Mulilo, Wikipedia: https://en.wikipedia.org/wiki/Katima_Mulilo
+- Bwabwata National Park, Wikipedia: https://en.wikipedia.org/wiki/Bwabwata_National_Park

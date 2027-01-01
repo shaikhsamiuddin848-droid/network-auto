@@ -61,14 +61,23 @@
    "seconds": 2187
   },
   "renders": {
-   "status": "running",
+   "status": "done",
    "error": null,
    "started": "2027-01-01T12:24:13.078Z",
-   "at": "2027-01-01T12:24:13.083Z",
-   "note": "run on the PC (no Kaggle login in the cloud)"
+   "at": "2027-01-01T12:34:52.518Z",
+   "note": "run on the PC (no Kaggle login in the cloud)",
+   "result": {
+    "ai": 17,
+    "real": 154,
+    "sheets": 9,
+    "skipped": null,
+    "clips": 14
+   },
+   "seconds": 639
   },
   "plan": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2027-01-01T12:34:52.520Z"
   },
   "draft": {
    "status": "todo"
@@ -213,5 +222,5 @@
    "note": "run on the PC (no Kaggle login in the cloud)"
   }
  ],
- "updated": "2027-01-01T12:24:13.083Z"
+ "updated": "2027-01-01T12:34:52.520Z"
 }
