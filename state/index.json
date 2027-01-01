@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:50:09.944Z",
+ "updated": "2027-01-01T22:09:04.523Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4586,7 +4586,7 @@
    "error": null,
    "title": "RadioShack Sold the Phones That Killed It",
    "updated": "2027-01-01T21:38:22.505Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--radioshack-the-shop-for-parts-nobody-else-had/draft-preview.mp4",
    "final": null
   },
   {
@@ -4603,8 +4603,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4612,13 +4612,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2027-01-01T22:08:55.178Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Kmart Had 2,486 Stores. Now It Has Three.",
-   "updated": "2027-01-01T21:49:41.149Z",
+   "updated": "2027-01-01T22:08:55.178Z",
    "preview": null,
    "final": null
   }
