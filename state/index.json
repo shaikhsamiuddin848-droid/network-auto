@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:32:15.906Z",
+ "updated": "2027-01-01T08:33:57.522Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4373,7 +4373,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4381,13 +4381,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T07:43:28.432Z",
+   "since": "2027-01-01T08:33:48.713Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Why a Year of College Costs $46,350",
-   "updated": "2027-01-01T07:43:28.432Z",
+   "updated": "2027-01-01T08:33:48.713Z",
    "preview": null,
    "final": null
   },
