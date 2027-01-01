@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:37:20.057Z",
+ "updated": "2027-01-01T13:47:20.417Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4520,6 +4520,39 @@
    "error": null,
    "title": null,
    "updated": "2027-01-01T13:36:55.485Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "price-explained--why-rent-keeps-rising",
+   "channel": "price-explained",
+   "topic": "Why rent keeps rising",
+   "status": "active",
+   "added": "2027-01-01",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2027-01-01T13:47:15.245Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2027-01-01T13:47:15.245Z",
    "preview": null,
    "final": null
   }
