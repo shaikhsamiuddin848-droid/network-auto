@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:01:34.628Z",
+ "updated": "2027-01-01T11:09:05.147Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4208,7 +4208,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4216,13 +4216,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T10:18:22.444Z",
+   "since": "2027-01-01T11:08:52.744Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Wae Rebo: Kenapa Rumahnya Harus Selalu Tujuh?",
-   "updated": "2027-01-01T10:18:22.444Z",
+   "updated": "2027-01-01T11:08:52.744Z",
    "preview": null,
    "final": null
   },
@@ -4355,7 +4355,7 @@
    "error": null,
    "title": "How 9,094 Blockbusters Became One",
    "updated": "2027-01-01T10:48:19.258Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--blockbuster-s-last-store/draft-preview.mp4",
    "final": null
   },
   {
