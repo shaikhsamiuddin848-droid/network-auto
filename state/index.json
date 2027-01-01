@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:43:24.147Z",
+ "updated": "2027-01-01T21:43:48.632Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4600,8 +4600,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "done",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4612,13 +4612,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T21:43:17.501Z",
-   "stage": "factcheck",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "voice",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
-   "title": null,
-   "updated": "2027-01-01T21:43:17.501Z",
+   "title": "Kmart Had 2,486 Stores. Now It Has Three.",
+   "updated": "2027-01-01T21:43:41.223Z",
    "preview": null,
    "final": null
   }
