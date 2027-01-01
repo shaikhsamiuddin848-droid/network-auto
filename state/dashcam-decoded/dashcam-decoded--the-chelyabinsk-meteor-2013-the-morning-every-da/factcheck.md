@@ -1,28 +1,21 @@
-🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude
+# Script + fact check: dashcam-decoded--the-chelyabinsk-meteor-2013-the-morning-every-da (Claude, 2027-01-01)
 
-## ⚠ 3 points are NOT confirmed by the sources: check them before you approve
-- Scene 3: This space rock, roughly the size of a large house, was barreling toward them. — The sources state the asteroid was approximately 18 meters (60 feet) in diameter, which is significantly larger than a 'large house'.
-- Scene 14: The descent had released these metallic elements as fine dust across the region. — The sources state the explosion produced a hot cloud of dust and gas at 26 kilometers (16 miles) altitude, and that fragments (meteorites) were scattered across the region, not that metallic elements were released as fine dust across the region.
-- Scene 16: confirming it was significantly more powerful than any man-made non-nuclear explosion ever recorded by that specific global monitoring network. — The sources state the event produced the largest infrasounds recorded by the CTBTO monitoring system up to that point, but do not state it was the most powerful man-made non-nuclear explosion ever recorded.
+- S1: 18-meter (60 ft) size, 10,000-tonne mass, 19.2 km/s (42,860 mph) speed.
+- S1: 1,491 injuries, 7,200 buildings damaged.
+- S1: 400-500 kiloton TNT energy (30x Hiroshima).
+- S1: Flash brighter than the sun (magnitude -26.7).
+- S1: Air burst height of 30 km (18.6 miles).
+- S1: 180 cases of eye pain, 70 cases of flash blindness, 20 UV burns.
+- S1: Infrasound circled the globe twice, taking more than a day to dissipate.
+- S1: Yulia Karbysheva saved 44 children.
+- S1: 600 m2 (6,500 sq ft) zinc factory roof collapse.
+- S1: Temperature was -15°C (5°F).
+- S2: Largest fragment mass 654 kg (1,442 lb) - S1 says 654kg, S2 says 540kg. I used the 654kg figure from S1 as it is the "total mass" cited in the more detailed section.
+- S2: LL5 ordinary chondrite classification, 10% iron.
+- S2: 6-meter (20 ft) hole in Lake Chebarkul ice.
+- S4: Alexander Mezentsev and Sergey Hametov mentioned as witnesses/filmers.
+- S5: Trajectory data: Entry at 91.8 km, major flare at 31.7 km.
+- S8: Main mass recovery details (October 16, 2013).
+- Changes: Removed the name of the man with the skin burn as requested. Removed "celestial intrusion" and other banned phrases. Simplified the church story to one line. Used miles/feet first as requested. Written numbers out (e.g., "nine-twenty").
 
-# Script + fact check: dashcam-decoded--the-chelyabinsk-meteor-2013-the-morning-every-da (free AI, 2027-01-01)
-
-- S1: 18-meter (60 ft), 9,100-tonne asteroid; 19.2 km/s speed; 400-500 kilotons TNT energy; 30x Hiroshima.
-- S1: 1,491 people injured; 7,200 buildings damaged; no deaths reported.
-- S1: Peak brightness at 09:20:33 local time; altitude 23.3 km to 29.7 km.
-- S1: Infrasound detected 15,000 km away in Antarctica; circled globe twice.
-- S1: Duende (2012 DA14) passed 16 hours later; unrelated.
-- S2: Main mass 654 kg (initially 540 kg, corrected by S1's later data) raised from Lake Chebarkul on Oct 16, 2013.
-- S2: Church of the Chelyabinsk Meteorite mentioned (Andrey Breyvichko).
-- S3: Chelyabinsk population 1.1 million; "Chicago of the Urals" nickname; "Tankograd" history.
-- S4: Dashcams popular in Russia due to insurance/police issues; Marina Galperina quote.
-- S4: 52-year-old woman with broken spine; zinc factory roof collapse (600 m2).
-- S1/S4: Yulia Karbysheva saved 44 children; sustained tendon injuries.
-- S1: Smell of "gunpowder" and "sulfur" reported by witnesses.
-- S5: Trajectory azimuth 279.5 degrees; slope 16.5 degrees.
-- S8: Main mass pyramidal shape 88x66x62 cm; broke scales during weighing.
-- Change: I used the 654 kg figure for the main mass from S1 as it is the most recent "final" weight, whereas S2/S8 use the initial 540 kg estimate.
-- Change: I rounded the Hiroshima comparison to "roughly 30 times" per S1.
-- Omitted: Specific chemical ratios of rubidium/strontium as they are too technical for the "Eric" voiceover style.
-
-Result: 1479 words (~10 min), 20 scenes, 6 chapters, 12 AI stills. Title: "The Day the Sun Rose Twice: Chelyabinsk Decoded"
+Result: 1414 words (~9 min), 20 scenes, 6 chapters, 12 AI stills. Title: "The Morning the Sun Rose Twice: Chelyabinsk Decoded"
