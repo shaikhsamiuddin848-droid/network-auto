@@ -1932,5 +1932,15 @@
   "topic": "Kmart and the end of the blue light",
   "at": "2027-01-01T21:38:39.545Z",
   "from": "network-hq"
+ },
+ {
+  "id": "0a6c70db-a7df-47d2-8360-0ac840309f58",
+  "type": "approve",
+  "slug": "final-sale--radioshack-the-shop-for-parts-nobody-else-had",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T22:30:34.364Z",
+  "from": "network-hq"
  }
 ]
