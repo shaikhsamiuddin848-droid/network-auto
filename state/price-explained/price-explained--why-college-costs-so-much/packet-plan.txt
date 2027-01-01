@@ -1,5 +1,5 @@
 You are the picture editor for the faceless YouTube channel PRICE EXPLAINED (English, engine E3 Cartoon). Video: "Why a Year of College Costs $46,350".
-I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+I am attaching 0 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
 FORMAT "PRICE TAG": giant tag cut down to $0, each cut a reason
 SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): num (PRICE TAG), bars (WHERE THE MONEY GOES).
 
