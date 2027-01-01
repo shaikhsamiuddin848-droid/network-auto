@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:03:46.025Z",
+ "updated": "2027-01-01T10:04:27.396Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4354,8 +4354,8 @@
    "who": "user",
    "error": null,
    "title": "How 9,094 Blockbusters Became One",
-   "updated": "2027-01-01T10:03:18.258Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--blockbuster-s-last-store/draft-preview.mp4",
+   "updated": "2027-01-01T09:16:11.994Z",
+   "preview": null,
    "final": null
   },
   {
@@ -4371,7 +4371,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4381,13 +4381,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T09:46:17.841Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": "2027-01-01T09:34:44.565Z",
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "Why a Year of College Costs $46,350",
-   "updated": "2027-01-01T09:46:17.841Z",
+   "updated": "2027-01-01T09:53:26.838Z",
    "preview": null,
    "final": null
   },
