@@ -104,32 +104,49 @@
    "seconds": 2228
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T21:08:50.669Z",
-   "note": null
+   "at": "2027-01-01T06:54:05.122Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T19:59:32.334Z",
-   "note": null
+   "at": "2027-01-01T07:18:35.190Z",
+   "note": null,
+   "started": "2027-01-01T06:54:05.163Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/53103492885"
+   },
+   "seconds": 1469
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T19:59:32.335Z",
-   "note": null
+   "at": "2027-01-01T07:18:35.189Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/planeta-extrano--cano-cristales-the-river-of-five-colours.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T19:59:32.337Z",
-   "note": null
+   "at": "2027-01-01T07:18:40.429Z",
+   "note": null,
+   "started": "2027-01-01T07:18:35.190Z",
+   "result": {
+    "descriptionChars": 2122,
+    "chapters": 8,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 4
   }
  },
  "log": [
@@ -302,7 +319,17 @@
    "at": "2026-12-31T16:00:54.367Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 160 shots · 12.3 min · real 71% · AI 13% · graphics 3% · stock 13% · 17 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2027-01-01T06:54:05.122Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T07:18:35.189Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-31T21:08:50.669Z"
+ "updated": "2027-01-01T07:18:40.429Z"
 }
