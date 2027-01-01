@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:07:17.824Z",
+ "updated": "2027-01-01T16:14:56.954Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4571,7 +4571,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4579,13 +4579,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T15:18:56.513Z",
+   "since": "2027-01-01T16:14:47.350Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "RadioShack Sold the Phones That Killed It",
-   "updated": "2027-01-01T15:18:56.513Z",
+   "updated": "2027-01-01T16:14:47.350Z",
    "preview": null,
    "final": null
   }
