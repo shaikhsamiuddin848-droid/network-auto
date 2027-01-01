@@ -1913,5 +1913,15 @@
   "url": "",
   "at": "2027-01-01T21:24:35.301Z",
   "from": "network-hq"
+ },
+ {
+  "id": "08821fb2-4651-4466-99b0-607341d9bb4f",
+  "type": "approve",
+  "slug": "price-explained--why-rent-keeps-rising",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T21:37:20.272Z",
+  "from": "network-hq"
  }
 ]
