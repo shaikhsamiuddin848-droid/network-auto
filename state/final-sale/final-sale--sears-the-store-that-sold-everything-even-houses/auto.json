@@ -98,7 +98,7 @@
   },
   "approve_draft": {
    "status": "waiting",
-   "at": "2027-01-01T09:57:51.239Z"
+   "at": "2027-01-01T09:58:41.441Z"
   },
   "delivery": {
    "status": "todo"
@@ -172,5 +172,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 40 shots · 11.5 min · real 53% · AI 32% · graphics 0% · stock 15% (real ≥ 10% required)"
   }
  ],
- "updated": "2027-01-01T09:57:51.239Z"
+ "updated": "2027-01-01T09:58:41.441Z"
 }
