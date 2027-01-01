@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:41:51.430Z",
+ "updated": "2027-01-01T07:41:56.911Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3748,20 +3748,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T18:08:59.016Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2027-01-01T07:16:59.160Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
-   "updated": "2026-12-31T18:08:59.016Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-northwest-angle-a-map-mistake-that-stuck/draft-preview.mp4",
+   "updated": "2027-01-01T07:16:59.166Z",
+   "preview": null,
    "final": null
   },
   {
@@ -3794,7 +3794,7 @@
    "error": null,
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
    "updated": "2027-01-01T06:52:09.234Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -3827,7 +3827,7 @@
    "error": null,
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
    "updated": "2027-01-01T06:55:57.506Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -4241,7 +4241,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4249,13 +4249,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T07:37:07.257Z",
+   "since": "2027-01-01T07:38:17.825Z",
    "stage": "renders",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "error": null,
    "title": "Why US Healthcare Costs $16,667 a Person",
-   "updated": "2027-01-01T07:37:07.257Z",
+   "updated": "2027-01-01T07:38:17.825Z",
    "preview": null,
    "final": null
   },
