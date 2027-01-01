@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:21:43.904Z",
+ "updated": "2027-01-01T07:24:28.637Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3794,7 +3794,7 @@
    "error": null,
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
    "updated": "2027-01-01T06:52:09.234Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
    "final": null
   },
   {
@@ -3827,7 +3827,7 @@
    "error": null,
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
    "updated": "2027-01-01T06:55:57.506Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
    "final": null
   },
   {
@@ -3900,10 +3900,10 @@
    "slug": "crooked-borders--the-cooch-behar-enclaves-india-inside-bangladesh",
    "channel": "crooked-borders",
    "topic": "The Cooch Behar enclaves: India inside Bangladesh inside India",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-30",
-   "youtube": null,
-   "uploadedAt": null,
+   "youtube": "https://youtu.be/OaF1vnVjV3Y",
+   "uploadedAt": "2027-01-01",
    "stages": {
     "research": "done",
     "script": "done",

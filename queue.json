@@ -962,10 +962,12 @@
    "slug": "crooked-borders--the-cooch-behar-enclaves-india-inside-bangladesh",
    "channel": "crooked-borders",
    "topic": "The Cooch Behar enclaves: India inside Bangladesh inside India",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-30",
    "started": "2026-12-30T12:30:44.368Z",
-   "doneAt": "2027-01-01"
+   "doneAt": "2027-01-01",
+   "uploadedAt": "2027-01-01",
+   "youtube": "https://youtu.be/OaF1vnVjV3Y"
   },
   {
    "slug": "bumi-aneh--derawan-islands",
