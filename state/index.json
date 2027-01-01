@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:21:21.513Z",
+ "updated": "2027-01-01T14:22:04.383Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4569,7 +4569,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "todo",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4579,13 +4579,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
+   "since": "2027-01-01T14:21:59.189Z",
    "stage": "voice",
-   "stageStatus": "todo",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "RadioShack Sold the Phones That Killed It",
-   "updated": "2027-01-01T14:21:07.997Z",
+   "updated": "2027-01-01T14:21:59.189Z",
    "preview": null,
    "final": null
   }
