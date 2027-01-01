@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:43:48.632Z",
+ "updated": "2027-01-01T21:44:48.292Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4602,7 +4602,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "todo",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4612,13 +4612,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
+   "since": "2027-01-01T21:44:42.537Z",
    "stage": "voice",
-   "stageStatus": "todo",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "Kmart Had 2,486 Stores. Now It Has Three.",
-   "updated": "2027-01-01T21:43:41.223Z",
+   "updated": "2027-01-01T21:44:42.537Z",
    "preview": null,
    "final": null
   }
