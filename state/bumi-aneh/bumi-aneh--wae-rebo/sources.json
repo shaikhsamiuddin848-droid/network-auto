@@ -2,61 +2,36 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Waerebo",
+  "title": "Waerebo, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Waerebo",
   "file": "wiki-en-1.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "lang": "id",
-  "title": "Wae Rebo",
+  "title": "Wae Rebo, Wikipedia bahasa Indonesia",
   "url": "https://id.wikipedia.org/wiki/Wae_Rebo",
   "file": "wiki-id-2.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Mbaru Niang",
+  "title": "Mbaru Niang, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Mbaru_Niang",
   "file": "wiki-en-3.txt"
  },
  {
   "id": "S4",
-  "kind": "wikipedia",
-  "lang": "en",
-  "title": "Labuan Bajo",
-  "url": "https://en.wikipedia.org/wiki/Labuan_Bajo",
-  "file": "wiki-en-4.txt"
- },
- {
-  "id": "S5",
   "kind": "web",
-  "title": "Wae Rebo, Kampung Adat Misterius di Tengah Pegunungan Flores",
+  "title": "Wae Rebo, Kampung Adat Misterius di Tengah Pegunungan Flores, detikTravel",
   "url": "http://travel.detik.com/read/2013/11/19/081331/2416645/1519/wae-rebo-kampung-adat-misterius-di-tengah-pegunungan-flores",
   "file": "web-5.md"
  },
  {
-  "id": "S6",
+  "id": "S5",
   "kind": "web",
-  "title": "GeoHack - Waerebo",
-  "url": "https://geohack.toolforge.org/geohack.php?pagename=Waerebo&params=8_46_12_S_120_17_3_E_region:ID",
-  "file": "web-6.md"
- },
- {
-  "id": "S7",
-  "kind": "web",
-  "title": "Wae Rebo Traditional Village of Flores, What's Interesting?",
+  "title": "Wae Rebo Traditional Village of Flores, Komodo Luxury",
   "url": "https://www.komodoluxury.com/blog/wae-rebo-traditional-village-of-flores/",
   "file": "web-7.md"
- },
- {
-  "id": "S8",
-  "kind": "web",
-  "title": "Waerebo Lodge",
-  "url": "https://www.waerebolodge.com/",
-  "file": "web-8.md"
  }
 ]

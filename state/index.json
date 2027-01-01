@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:01:43.033Z",
+ "updated": "2027-01-01T08:11:26.867Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3761,7 +3761,7 @@
    "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
    "updated": "2027-01-01T07:16:59.166Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-northwest-angle-a-map-mistake-that-stuck/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -3794,7 +3794,7 @@
    "error": null,
    "title": "Pantai Merah Komodo: Kenapa Pasirnya Berwarna Pink?",
    "updated": "2027-01-01T06:52:09.234Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--pink-beach-komodo/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -3826,8 +3826,8 @@
    "who": "user",
    "error": null,
    "title": "Bir Tawil: The Land Two Countries Refuse to Own",
-   "updated": "2027-01-01T08:01:07.401Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim/draft-preview.mp4",
+   "updated": "2027-01-01T06:55:57.506Z",
+   "preview": null,
    "final": null
   },
   {
@@ -4205,7 +4205,7 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
+    "approve_script": "done",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4216,13 +4216,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T00:15:00.281Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "voice",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
-   "title": "Misteri Wae Rebo: Negeri Di Atas Awan",
-   "updated": "2027-01-01T00:15:00.282Z",
+   "title": "Wae Rebo: Kenapa Rumahnya Harus Selalu Tujuh?",
+   "updated": "2027-01-01T08:11:15.194Z",
    "preview": null,
    "final": null
   },
