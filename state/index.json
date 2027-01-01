@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:17:50.006Z",
+ "updated": "2027-01-01T11:19:10.949Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4190,7 +4190,7 @@
    "error": null,
    "title": "Sears Sold Houses by Mail. Now Only 5 Stores Are Left",
    "updated": "2027-01-01T11:06:23.069Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--sears-the-store-that-sold-everything-even-houses/draft-preview.mp4",
    "final": null
   },
   {
@@ -4274,7 +4274,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4282,13 +4282,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T10:28:18.827Z",
+   "since": "2027-01-01T11:18:45.937Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Why The Gambia Is Shaped Like a River",
-   "updated": "2027-01-01T10:28:18.827Z",
+   "updated": "2027-01-01T11:18:45.937Z",
    "preview": null,
    "final": null
   },
