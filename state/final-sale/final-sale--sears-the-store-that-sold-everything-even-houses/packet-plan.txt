@@ -1,0 +1,251 @@
+You are the picture editor for the faceless YouTube channel FINAL SALE (English, engine E3 Cartoon). Video: "The Store That Sold Everything, Even Houses".
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "CLOSING DOWN": a drawn shop window empties chapter by chapter; stores-left counter
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): counter (STORES LEFT), bars (SALES), stamp (CLOSED / SAVED).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 10% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 4–6 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- This is a CARTOON channel: a clip is a short real-life break, at most one per scene and never two in a row; the drawings stay the look of the video.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: futurechacha, 8bitdungeonboss, organicgrunge, infados.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | 1965-05-23 21 Hatzenbach - Shelby Cobra, J. Sears-F. Gardner.jpg | Shelby Cobra Daytona Coupé von Jack Sears/Frank Gardner beim 1000-km-Rennen auf dem Nürburgring eingangs Streckenabschni | 1965-05-23 | scene -
+c002 | real | Winsome Sears portrait, 2022.jpg | Lieutenant Governor Winsome Sears of Virginia, 2022 | Taken on 2 | scene -
+c003 | real | Old Yazoo & Mississippi Valley railroad station in Vicksburg, Mississippi.jpg | The old Yazoo &amp; Mississippi Valley railroad station in Vicksburg, Mississippi was designed by the Chicago architectu | 2016-11-10 | scene 1
+c004 | real | Vintage Singer sewing machine.jpg | A store display of a vintage Singer sewing machine. | 2025-11-12 | scene 2
+c005 | real | Sears Magnolia Catalog Image.jpg | Image and floorplan of Sears Magnolia kit house from the 1921 Sears Modern Homes catalog. | 1921 | scene 3
+c006 | real | PRR boxcar at the Greenport Railroad Museum - October 2024 - 01.jpg | A preserved Pennsylvania Railroad boxcar on display at the old LIRR depot in Greenport, NY | 2024-10-03 | scene 3
+c007 | real | Lloyd Center Sears store from SE in 2017.jpg | Exterior of the Sears store at the Lloyd Center mall in Portland, Oregon, from the east-southeast. | 2017-09-04 | scene 4
+c008 | real | Vintage car parked.jpg | Vintage car parked in parking lot. | 2025-12-20 | scene 4
+c009 | real | Modern SSD Architecture.jpg | This image shows a very high-level view of the modern SSD architecture and why storage servers cannot utilize the modern | 2019-11-15 | scene 4
+c010 | real | Willis Tower Sears Tower, Chicago 1978.jpg | Willis Tower, formerly the Sears Tower in Chicago in 1978.Camera: Kodak Retinette 1B 135mm film viewfinder camera, using | 1978 | scene 5
+c011 | real | Safeway Vintage Interior Medicine Hat Mall 2017.jpg | Vintage Safeway Interior Medicine Hat Mall 2017 | 2017-02-26 | scene 6
+c012 | real | Sears - Martinsburg Mall (5910280397).jpg | Sears at Martinsburg Mall liquidation sale | 2011-07-05 | scene 7
+c013 | real | Empty parking lot at Dillards at the mall.jpg | Empty parking lot at Dillards at Augusta Mall - Augusta, GA | 2026-12-25 | scene 8
+c014 | real | Richard Sears (1880s) (cropped).jpg | Richard Sears, the winner of the first seven editions of the U.S. National Tennis Championships. | 1880sdate  | scene -
+c015 | real | Richard Warren Sears.jpg | Richard Warren Sears | between 18 | scene -
+c016 | real | Vintage pocket watch illustration (46785854501).jpg | Free download under CC Attribution (CC BY 4.0). Please credit the artist and rawpixel.com. Experience this magnificent c | 2018-12-12 | scene 1
+c017 | real | 1942 - Old Lehigh Valley Railroad Station - 14 Jun MC - Allentown PA.jpg | Old Lehigh Valley Railroad Station | 1942 | scene 1
+c018 | real | A Vintage Sears Catalog Jewelry Page! - Free to use! (2261371051).jpg | I found a fabulous 1912 Sears Catalog recently...it's FULL of hundreds of fabulous pages of goods...incredible illustrat | 2008-02-12 | scene 2
+c019 | real | PRR boxcar at the Greenport Railroad Museum - October 2024 - 02.jpg | A preserved Pennsylvania Railroad boxcar on display at the old LIRR depot in Greenport, NY | 2024-10-03 | scene 3
+c020 | real | Car-vintage-parking-narrow (24298527286).jpg | car-vintage-parking-narrow | 2014-08-12 | scene 4
+c021 | real | Man Returning on Indian Vintage - Las Vegas Ride for Kids 2019.jpg | A man returning to Town Square shopping mall on a black Indian Vintage during the Las Vegas Ride for Kids in 2019. Ride  | 2019-10-20 | scene 6
+c022 | real | Walmart store exterior 5266815680.jpg | In 2008, Walmart changed its logo's spelling from "Wal-Mart" to "Walmart." | 2014-08-18 | scene 6
+c023 | real | Empty warehouse 01 – Panorama (Sergej Majboroda via Poly Haven).jpg | Panorama of an empty department store. EVs: 16, WB: 5900K. | 2020-07-27 | scene 6
+c024 | real | Sears - Martinsburg Mall (5910275033).jpg | Signage on a Sears entrance for its liquidation sale at the Martinsburg Mall | 2011-07-05 | scene 7
+c025 | real | ICE equals NAZI graffiti in Minneapolis storefront.jpg | Graffiti on the window of a now-closed Pizza Shark pizza shop on Hennepin Avenue in Minneapolis on January 19, 2026. Cre | 2026-01-19 | scene 7
+c026 | real | Empty parking lot at Dillards at the mall with the sun.jpg | Empty parking lot at Dillards in sunny day at Augusta Mall - Augusta, GA | 2026-12-25 | scene 8
+c027 | real | 1988 - Sears - Whitehall Mall - 11 Sep MC - Allentown PA.jpg | Sears | 1988 | scene -
+c028 | real | Clara M. Sears (The message, 1907).png | Caption: Clara M. Sears, Treasurer, WCTU of Indiana | No later t | scene -
+c029 | real | Sears Building detail, Kirkland, WA c.1980s.jpg | Photograph of the South ground floor facade of the Joshua Sears Building. Taken c.1970-1980, prior to restoration work t | 1980 | scene -
+c030 | real | Vienna - Vintage pocket watch - 0599.jpg | Vintage pocket watch | 2007 | scene 1
+c031 | real | Old Yazoo & Mississippi Valley railroad station in Vicksburg, Mississippi railca | The old Yazoo &amp; Mississippi Valley railroad station in Vicksburg, Mississippi was designed by the Chicago architectu | 2016-11-10 | scene 1
+c032 | real | Residence of F. P. Randolph, (cor. Sears and Cascadilla Avenue,) Ithaca, N.Y, by |  | Coverage:  | scene 2
+c033 | real | Vintage Sewing machine.jpg | A man repairing a vintage sewing machine | 2024-03-29 | scene 2
+c034 | real | SCL freight car being unloaded on Port Manatee Railroad, 1971.jpg | A boxcar owned by the Seaboard Coast Line Railroad being unloaded on Port Manatee Railroad in 1971 | 1971 | scene 3
+c035 | real | Vintage cars in the parking lot - panoramio.jpg | vintage cars in the parking lot | 22 May 201 | scene 4
+c036 | real | Chicago Sears Tower edit1.jpg | Willis Tower (formerly Sears Tower) in Chicago as seen from the Chicago river | 2010-07-06 | scene 5
+c037 | real | SZ 深圳 Shenzhen 南山區 Nanshan 深圳灣 Shenzhen Bay MixC mall shop American Vintage clot | SZ 深圳 Shenzhen 南山區 Nanshan 深圳灣 Shenzhen Bay MixC mall shop clothing store in May 2026 | 2026-05-14 | scene 6
+c038 | real | Walmart Supercenter - 488 - Quincy, FL.jpg | Exterior of Walmart Supercenter located in Quincy FL. This store opened in 2002 as a replacement of the first Walmart in | 2026-05-04 | scene 6
+c039 | real | Empty warehouse 01 16k – HDR-Panorama (Sergej Majboroda via Poly Haven).tif | Panorama of an empty department store. EVs: 16, WB: 5900K. | 2020-07-27 | scene 6
+c040 | real | Sears Dover Mall closing sale.jpg | The mall entrance to the Sears at the Dover Mall in Dover, Delaware. The store is having a liquidation sale as it is clo | 21 May 201 | scene 7
+c041 | real | United States Bankruptcy Court for the Eastern and Western Districts of Arkansas | United States Bankruptcy Court for the Eastern and Western Districts of Arkansas, Little Rock, Arkansas | 2022-10-09 | scene 7
+c042 | real | Aerial view of an empty car parking lot.jpg | Aerial view of an empty car parking lot. | 2024-08-24 | scene 8
+c043 | real | Sarah Choate Sears.jpg | Sarah Choate Sears, c. 1900, platinum print | circa 1900 | scene -
+c044 | real | Sears store closing.JPG | Sears Hardware Store | 12 Novembe | scene -
+c045 | real | Construcción de Sears en San Isidro (1955-08).jpg | Construcción de Sears en San Isidro en agosto de 1955 | 1955-08 | scene -
+c046 | real | Sears Roebuck電風扇.jpg | ​Sears Roebuck電風扇 | 2026-03-28 | scene -
+c047 | real | Vienna - Vintage pocket watch - 0598.jpg | Vintage pocket watch | 2007 | scene 1
+c048 | real | GreenwichCTOldGreenwichRRstaEaSide09092007.jpg | East side of the Old Greenwich Railroad Station in the Old Greenwich section of Greenwich, Connecticut. The station hous | 10 Septemb | scene 1
+c049 | real | Succes vintage sewing machine.jpg | Succes vintage sewing machine | 2013-01-21 | scene 2
+c050 | real | Brown Mug Cafe Winslow AZ 2026-04-06 12-17-10.jpg | A single-story structure with brick and a textured, brown adobe-stucco facade and a sloped asphalt shingle roof. On top  | 2026-04-06 | scene 4
+c051 | real | Chicago Sears Tower edit2.jpg | Willis Tower (formerly Sears Tower) in Chicago as seen from the Chicago river | 2010-07-06 | scene 5
+c052 | real | SZ 深圳 Shenzhen 南山區 Nanshan 深圳灣 Shenzhen Bay MixC mall shop American Vintage clot | SZ 深圳 Shenzhen 南山區 Nanshan 深圳灣 Shenzhen Bay MixC mall shop clothing store in May 2026 | 2026-05-14 | scene 6
+c053 | real | Backplate – Empty Warehouse 01 DSC 0935 RAW-Export (Sergej Majboroda via Poly Ha | Panorama of an empty department store. EVs: 16, WB: 5900K. | 2020-07-27 | scene 6
+c054 | real | Augusta Mall outside angle empty lot - Augusta.jpg | Augusta Mall outside angle empty parking lot in Christmas - Augusta, Richmond County, GA | 2025-12-25 | scene 8
+c055 | real | Hong Kong Sears 03.jpg | Hong Kong Sears | 2026-08-09 | scene -
+c056 | real | Cyrus Sears 1903 public domain USGov.jpg | Medal of Honor winner Cyrus Sears 1903 | 1903 | scene -
+c057 | real | Hong Kong Sears 01.jpg | Hong Kong Sears | 2026-08-09 | scene -
+c058 | real | Hong Kong Sears 02.jpg | Hong Kong Sears | 2026-08-09 | scene -
+c059 | real | Hong Kong Sears 04.jpg | Hong Kong Sears | 2026-08-09 | scene -
+c060 | real | Sears Crescent and Sears Block 20190624 154951.jpg | Sears Crescent (at left) and Sears Block (at right) face City Hall Plaza in Boston | 2019-06-24 | scene -
+c061 | real | Vienna - Vintage pocket watch display - 0499.jpg | Vintage pocket watch display | 2007 | scene 1
+c062 | real | Massachusetts - The terrible disaster to an excursion train on the Old Colony Ra | Massachusetts - The terrible disaster to an excursion train on the Old Colony Railroad, at Wallaston station, on the eve | 1878 | scene 1
+c063 | real | Detail succes vintage sewing machine.jpg | Template:Succes vintage sewing machine. | 2013-01-21 | scene 2
+c064 | real | Boxcar of French Gratitude Train-1949.jpg | Boxcar of a "Merci Train" a.k.a. "the French Gratitude Train", built in the early 20th century and located at McCormick- | 2012-03-13 | scene 3
+c065 | real | Vintage gray car (Unsplash).jpg | Parnassia aan Zee, Overveen, Netherlands | 2017-03-29 | scene 4
+c066 | real | Willis Tower, formerly Sears Tower, Chicago Skyline.jpg | Willis Tower, formerly Sears Tower, Chicago Skyline | 2025-11-09 | scene 5
+c067 | real | Man on Inidan Chief Vintage - Las Vegas Ride for Kids 2019.jpg | A man riding an Indian Chief Vintage into Town Square shopping mall for the Las Vegas Ride for Kids in 2019. Ride for ki | 2019-10-20 | scene 6
+c068 | real | Coastal Farm & Ranch in Mount Vernon, WA.jpg | The exterior of a Coastal Farm &amp; Ranch store in Mount Vernon, Washington. It was formerly a Wal-Mart department stor | 2025-02-28 | scene 6
+c069 | real | Backplate – Empty Warehouse 01 DSC 0056 RAW-Export (Sergej Majboroda via Poly Ha | Panorama of an empty department store. EVs: 16, WB: 5900K. | 2020-07-27 | scene 6
+c070 | real | Augusta Mall outside angle empty lot (2) - Augusta.jpg | Augusta Mall outside angle empty parking lot in Christmas - Augusta, Richmond County, GA | 2025-12-25 | scene 8
+c071 | real | Harry Edward Sears in Lt. Colonel Uniform.jpg | This Photograph shows Harry Edward Sears in his officer's dress. On his left collar, you can see the Medical Corps and U | 1917 | scene -
+c072 | real | Sears Honor Bilt Homes ad 11 15 1925.jpg | Sears "Honor Bilt" homes ad, 1925 | 1925-11-15 | scene -
+c073 | real | 2006 Sears Hawthorn Center.jpg | Sears Hawthorn Center. | 2006-12 | scene -
+c074 | real | Lakeline Mall Sears 4.jpg | Sears Exterior | 2026-03-17 | scene -
+c075 | real | Sears Pinball Breakaway.jpg | Sears Pinball Breakaway (model 99713). Atari Video Pinball rebranded Pong console. | 2010-10-25 | scene -
+c076 | real | David Sears, Jr. MET ap81.12.jpg |  | circa 1815 | scene -
+c077 | real | Vintage Elgin National Watch Co. Vintage Pocket Watch, 17 Jewels, Size 16s, Open | Vintage Elgin National Watch Co. Vintage Pocket Watch, 17 Jewels, Size 16s, Open Face Case Marked Illinois Watch Case Co | 2013-11-12 | scene 1
+c078 | real | Vintage Köhler sewing machine.jpg | Vintage Köhler sewing machine | 2013-01-21 | scene 2
+c079 | real | Side View of P. R. R. Steel Boxcar.jpg | Side view of Pennsylvania Railroad steel boxcar. | January 19 | scene 3
+c080 | real | Willis Tower, formerly Sears Tower, Chicago.jpg | Willis Tower, formerly Sears Tower, at night in Chicago | 2025-11-09 | scene 5
+c081 | real | Man Exiting on Indian Chief Vintage - Las Vegas Ride for Kids 2019.jpg | A man exiting Town Square shopping mall on a red and white Indian Chief Vintage during the Las Vegas Ride for Kids in 20 | 2019-10-20 | scene 6
+c082 | real | Walmart at 5152 Canoga Park.jpg | Newly renovated exterior of the Walmart location at Fallbrook Square in West Hills, in the San Fernando Valley, Los Ange | 2009-06-20 | scene 6
+c083 | real | Backplate – Empty Warehouse 01 DSC 0074 RAW-Export (Sergej Majboroda via Poly Ha | Panorama of an empty department store. EVs: 16, WB: 5900K. | 2020-07-27 | scene 6
+c084 | real | Empty parking lot for Multnomah Falls.jpg | The Historic Columbia River Highway is closed 24/7 between Bridal Veil and Ainsworth State Park and closed between Larch | 2020-04-16 | scene 8
+c085 | real | McCain Mall, Sears Wing.jpg | McCain Mall, Sears Wing | 2021-06-03 | scene -
+c086 | real | Vintage Elgin National Watch Co. Vintage Pocket Watch, 17 Jewels, Hexagon-Shaped | Vintage Elgin National Watch Co. Vintage Pocket Watch, 17 Jewels, Hexagon-Shaped Case Marked Supreme IWC Co., Size 12s,  | 2013-11-12 | scene 1
+c087 | real | GreenwichCTOldGreenwichDowntown09092007.JPG | Downtown Old Greenwich section of Greenwich, Connecticut as seen from railroad bridge at the Old Greenwich railroad stat | 9 Septembe | scene 1
+c088 | real | Vintage sewing machine (Unsplash).jpg | Cambridge, United Kingdom | 2017-02-09 | scene 2
+c089 | real | Sears Tower Chicago 2019-1319.jpg | Sears Tower Chicago, Illinois. | 2019-04-21 | scene 5
+c090 | real | SZ 深圳 Shenzhen 南山區 Nanshan 深圳灣 Shenzhen Bay MixC mall shop American Vintage clot | SZ 深圳 Shenzhen 南山區 Nanshan 深圳灣 Shenzhen Bay MixC mall shop clothing store in May 2026 | 2026-05-14 | scene 6
+c091 | real | Laurel Walmart Exterior Panorama.jpg | A 205,000sq. ft. remodeled Walmart Supercenter (Store #1985) in Laurel, Maryland. This Walmart underwent an extensive re | 2010-10-30 | scene 6
+c092 | real | Backplate – Empty Warehouse 01 DSC 0044 RAW-Export (Sergej Majboroda via Poly Ha | Panorama of an empty department store. EVs: 16, WB: 5900K. | 2020-07-27 | scene 6
+c093 | real | Europäische Zentralbank Frankfurt.jpg | European Central Bank at Frankfurt, Germany | 2019-07-10 | scene 8
+c094 | real | Hulen Mall, Sears Court.jpg | Hulen Mall's Sears Entrance in August 2020 | 2020-08-02 | scene -
+c095 | real | McCain Mall, Sears and Mall.jpg | McCain Mall, Sears and Mall | 2021-06-03 | scene -
+c096 | real | Sears Southgate Centre 2014.jpg | Sears at Southgate Centre in Edmonton, Alberta, Canada in 2014. | 2014-08-15 | scene -
+c097 | real | Hulen Mall, Sears Liquidation.jpg | Hulen Mall's Sears Exterior in August 2020 | 2020-08-02 | scene -
+c098 | real | Vintage Sears Pocket Watch, Manual Wind, Swiss Made, Hunter Case (14947529603).j | Vintage Sears Pocket Watch, Manual Wind, Swiss Made, Hunter Case | 2014-10-18 | scene 1
+c099 | real | Vintage sewing-machine - 15284412516.jpg | Vintage Soviet Union sewing-machine (clone of famous Zinger sewing-machine). | 2014-09-20 | scene 2
+c100 | real | Mt. Rainier Railroad Dining Company - boxcar 01.jpg | Boxcar, Mt. Rainier Railroad Dining Company, Elbe, Washington. | Taken on 3 | scene 3
+c101 | real | Sears Tower Chicago 2019-1329.jpg | Sears Tower Chicago, Illinois. | 2019-04-21 | scene 5
+c102 | real | Styles Unlimited, Titusville Mall, Titusville, Florida.jpg | Vintage jewelry store and Avon dealer inside Titusville Mall | 2024-08-24 | scene 6
+c103 | real | Walmart Amherst.jpg | The outside of a Walmart store in Amherst, Nova Scotia, Canada | Taken on 1 | scene 6
+c104 | real | Backplate – Empty Warehouse 01 DSC 0941 RAW-Export (Sergej Majboroda via Poly Ha | Panorama of an empty department store. EVs: 16, WB: 5900K. | 2020-07-27 | scene 6
+c105 | real | Parking area for empty trailers (53658363258).jpg | Parking lot for empty trailers at Swasey's Boat Ramp. Photo by Jeremy T. Dyer, BLM Utah | Taken on 9 | scene 8
+c106 | real | Hulen Mall, Sears Court 2.jpg | Hulen Mall's Sears Court in August 2020 | 2020-08-02 | scene -
+c107 | real | Sears Court Facing North 2, February 2020.jpg | Sears Court | 2020-02-17 | scene -
+c108 | real | Hulen Mall, Sears Liquidation 2.jpg | Hulen Mall's Sears Exterior in August 2020 | 2020-08-02 | scene -
+c109 | real | Sears Court Facing North, February 2020.jpg | Sears Court | 2020-02-17 | scene -
+c110 | real | Vintage Tempus Pocket Watch With Hunter Case, .935 Silver Case, Lever Set (12415 | Vintage Tempus Pocket Watch With Hunter Case, .935 Silver Case, Lever Set | 2014-02-09 | scene 1
+c111 | real | GreenwichCTOldGreenwichRRstaMetalRoof09092007.jpg | Metal roof over the platform at the Old Greenwich Railroad Station in the Old Greenwich section of Greenwich, Connecticu | 10 Septemb | scene 1
+c112 | real | Vintage sewing machine (50528922946).jpg | Vintage Singer sewing machine; my first time shooting 6x6 using a waist level finder. It'll definitely take some time ge | 2020-10-24 | scene 2
+c113 | real | D&RGW Boxcar 65149.jpg | 100 of these 40'-6" box cars were built by Pressed Steel Car Company 1939 for the Denver and Rio Grande Western Railroad | 1970-02-13 | scene 3
+c114 | real | NEW AMTRAK TURBOLINER WHICH NOW MAKES THE PASSENGER RUN BETWEEN CHICAGO AND ST.  | La Sears Tower (aujourd'hui Willis Tower) en 1974 | 1974-06 | scene 5
+c115 | real | Vintage Oaks.jpg | Vintage Oaks, a shopping center in Novato, California, United States. | 2024-01-01 | scene 6
+c116 | real | Walmart in Pittsburgh (9323230733).jpg | This store was originally Hills #101. It is possible to tell this was Hills from the exterior but inside it looks like a | 2013-06-28 | scene 6
+c117 | real | Color checker – Empty Warehouse 01 DSC 0744 RAW-Export (Sergej Majboroda via Pol | Panorama of an empty department store. EVs: 16, WB: 5900K. | 2020-07-27 | scene 6
+c118 | real | Parking lot at 330 Chestnut, East Longmeadow MA.jpg | Parking lot at 330 Chestnut, East Longmeadow Massachusetts | 2024-05-20 | scene 8
+c119 | real | Campana extractora Princesa Sears.jpg | Antigua campana extractora Princesa de la extinta Sears Perú, alrededor de la década de 1970. | 2025-08-05 | scene -
+c120 | real | 1948 - Sears Roeburck & Company - Allentown Fair Exhibit - Allentown PA.jpg | Sears Roeburck &amp; Company - Allentown Fair Exhibit - Allentown PA | 1948 | scene -
+c121 | real | Charles B. Sears Law Library.jpg | The interior of the Charles B. Sears Law Library inside O'Brian Hall | 2026-05-04 | scene -
+c122 | real | Vista Ridge Mall, Sears Court, October 2025.jpg | Vista Ridge Mall, Sears Court, October 2025 | 2025-10-24 | scene -
+c123 | real | Vintage Waltham Pocket Watch, Model 1908, Hunter Case, Size 16, 21 Jewels (14297 | Vintage Waltham Pocket Watch, Model 1908, Hunter Case, Size 16, 21 Jewels | 2014-06-21 | scene 1
+c124 | real | GreenwichCTOldGreenwichRRstaFront09092007.jpg | Front of the Old Greenwich Railroad Station, in the Old Greenwich section of Greenwich, Connecticut. | 10 Septemb | scene 1
+c125 | real | Vintage sewing-machine.jpg | Vintage Soviet Union sewing-machine (clone of famous Zinger sewing-machine). | 2014-09-20 | scene 2
+c126 | real | Erie Railroad Boxcar 86302.jpg | Erie Railroad Boxcar #86302. Built by Pullman-Standard in 1952. On display at the Valley Railroad in Essex, CT. July 201 | 2016-07-22 | scene 3
+c127 | real | Gromit Unleashed 'Stat's The Way To Do It, Lad!' Statue 2022 in 'Cribs Causeway' | Gromit Unleashed 'Stat's The Way To Do It, Lad!' Statue 2022 in 'Cribs Causeway', Bristol shop. | 2022-06-05 | scene 6
+c128 | real | Walmart in Staunton, Virginia (10520367334).jpg | The Walmart Supercenter store on Richmond Avenue in Staunton, Virginia after receiving a new exterior facade in mid 2008 | 2008-08-10 | scene 6
+c129 | real | -2012-05-23 Former department store, Market Place, Great Yarmouth, Norfolk.jpg | A empty former department store on Market Place in the town of Great Yarmouth, Norfolk, England. | Taken on 2 | scene 6
+c130 | real | Empty parking lot (53588454016).jpg | A former Suzuki car dealership at the foot of Broadview Avenue is likely to be re-developed into a mixed residential and | 2023-12-25 | scene 8
+c131 | real | Vintage Waltham Pocket Watch, Model 1908, Hunter Case, Size 16, 21 Jewels (14480 | Vintage Waltham Pocket Watch, Model 1908, Hunter Case, Size 16, 21 Jewels | 2014-06-21 | scene 1
+c132 | real | Ago macchina Singer.jpg | Needle of a vintage Singer sewing machine (Singer Model 66 with decorations) | 2026-08-12 | scene 2
+c133 | real | Boxcars and caboose at former Littleton station October 2026.jpg | Former Boston and Maine Railroad boxcars, and a caboose, at the site of the former Littleton station | 2026-10-16 | scene 3
+c134 | real | 6 102778 Sears Tower.jpg | View from Columbia College at 600 S. Michigan west to Sears Tower, Chicago, October 1978 | 1978-10-27 | scene 5
+c135 | real | Gromit Unleashed 'Stat's The Way To Do It, Lad!' Statue 2022 in 'Cribs Causeway' | Gromit Unleashed 'Stat's The Way To Do It, Lad!' Statue 2022 in 'Cribs Causeway', Bristol shop. | 2022-06-05 | scene 6
+c136 | real | Walmart 1909 Niagara Falls NY.JPG | Exterior shot of the relocated Walmart store in Niagara Falls, New York. | 2009-09 | scene 6
+c137 | real | Corona Lockdown Tirupur, Tamil Nadu (2).jpg | Panic buying - (Almost empty departmental store in Tirupur), Tamil Nadu ahead of Corona virus lockdown | 2020-03-23 | scene 6
+c138 | real | Empty parking lot 1 2023-02-11.jpeg | Empty parking lot | 2023-02-02 | scene 8
+c139 | real | Vintage Waltham Pocket Watch, Model 1908, Hunter Case, Size 16, 21 Jewels (14296 | Vintage Waltham Pocket Watch, Model 1908, Hunter Case, Size 16, 21 Jewels | 2014-06-21 | scene 1
+c140 | real | GreenwichCTOldGreenwichRRstaTracksideClose09092007.jpg | Closeup view, trackside, of the Old Greenwich Railroad Station in the Old Greenwich section of Greenwich, Connecticut. | 10 Septemb | scene 1
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Vintage pocket watch mechanism Video | Close-up of the intricate movement inside a vintage pocket watch. pocket watch, watch movement, gear, mechanism, time, b | scene 1
+v02 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: People walking through a public hall Video | Overhead black-and-white view of people walking through a spacious public hall. people, commerce, shopping, busy, mall,  | scene 6
+v01 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Modern shopping mall interior Video | People move through a modern multi-level shopping mall with escalators and stores. shopping mall, atrium, escalator, sho | scene 4
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Man sewing clothes at a machine Video | A man sews clothing at a machine in a dim, intimate room. man, tailor, sewing, sewing-machine, fabric, garment, clothing | scene 2
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Tennis court and cityscape from above Video | A drone shot rises above a tennis court to reveal the surrounding cityscape. tennis court, tennis, drone, aerial view, c | scene 7
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Architectural site plan review Video | A hand points to a detailed architectural site plan on paper. blueprint, architecture, building, construction, design, e | scene 3
+v07 | VIDEO CLIP 7.67s, STOCK | VIDEO CLIP: Craftsman shaping a wooden board Video | A craftsman handworks a wooden board in a workshop. man, craftsman, woodworking, wood, workshop, handmade, handwork, boa | scene 5
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Solitary man in underground parking garage Video | A solitary man walks through a dim underground parking garage and pauses. man, parking lot, building, basement, sad, nig | scene 8
+a01 | AI STILL | train-station-watch | A vintage pocket watch resting on a wooden railroad station desk, warm afternoon light, soft focus background | scene 1
+a02 | AI STILL | steel-railway-tracks | Gleaming parallel steel railway tracks stretching toward a distant horizon under a pale sky, morning sunlight | scene 1
+a03 | AI STILL | wooden-shipping-crate | A weathered slatted wooden shipping crate resting on a dusty floor, soft ambient sidelight | scene 1
+a04 | AI STILL | catalog-pages-turning | Hands turning the thick, yellowed pages of a massive nineteenth-century mail-order catalog, indoor lighting | scene 2
+a05 | AI STILL | heavy-printing-press | A massive cast-iron printing press with intricate gears and rollers in a dim workshop, industrial lighting | scene 2
+a06 | AI STILL | mechanical-sewing-machine | An antique black iron sewing machine with gold floral decals on a dark wooden table, side illumination | scene 2
+a07 | AI STILL | boxcar-house-kits | A vintage wooden railroad boxcar unloading stacked lumber bundles labeled with numbers, outdoor daylight | scene 3
+a08 | AI STILL | blueprint-architectural-plans | Rolled-up blueprints with detailed ink architectural floor plans resting on a drafting table, natural window light | scene 3
+a09 | AI STILL | stacked-building-lumber | Neatly stacked piles of fresh, pale lumber planks bound with metal bands outdoors, bright daylight | scene 3
+a10 | AI STILL | suburban-store-parking | A crowded Nineteen-Thirties parking lot outside a windowless, streamlined department store, bright midday sun | scene 4
+a11 | AI STILL | streamlined-department-store | A long, low-slung masonry department store building with curved corners and large glass display windows, afternoon sun | scene 4
+a12 | AI STILL | towering-skyscraper-city | A towering modern skyscraper piercing through morning clouds above a bustling downtown street, crisp morning light | scene 5
+a13 | AI STILL | classic-sport-coupe | A vintage two-door hardtop automobile parked on a quiet suburban asphalt street, bright daylight | scene 5
+a14 | AI STILL | sprawling-mall-interior | A vast and bustling shopping mall corridor filled with shoppers under a bright skylight, interior fluorescent glow | scene 6
+a15 | AI STILL | electronic-credit-terminal | A beige electronic payment terminal with a magnetic stripe reader resting on a wooden counter, indoor office light | scene 6
+a16 | AI STILL | liquidation-sale-banner | A giant red liquidation sale banner hanging across the empty entrance of a closed retail store, overcast daylight | scene 7
+a17 | AI STILL | empty-retail-interior | A vast, cavernous retail store interior with bare concrete floors and exposed ceiling pipes, cool fluorescent lighting | scene 7
+a18 | AI STILL | lonely-storefront-sign | A faded blue department store logo sign mounted on a quiet, nearly empty suburban strip mall, late afternoon sun | scene 8
+a19 | AI STILL | shuttered-shopping-mall | A deserted shopping mall concourse with closed metal security grates over empty storefronts, dim interior lighting | scene 8
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 71.5s)
+  0.40  Born in eighteen sixty-three in Stewartville, Minnesota, Richard Warren Sears moved across the state after his father died shortly after losing the family fortune in a speculative stock deal, eventually working as a railroad station agent in North Redwood and Minneapolis.
+  18.55  When a local jeweler refused a shipment of watches, Sears purchased them and sold them at a low price to other station agents for a profit.
+  28.82  He started a mail-order watch business in Minneapolis in eighteen eighty-six, calling it the R.W. Sears Watch Company, before meeting watch repairman Alvah Curtis Roebuck.
+  40.45  In eighteen eighty-seven, they relocated the business to Chicago, publishing their first catalog offering watches, diamonds, and jewelry.
+  50.84  By eighteen eighty-nine, Sears sold his share for one hundred thousand dollars, equivalent to over three million dollars today, and relocated to Iowa planning to be a rural banker, setting the stage for a sprawling commercial empire that would eventually supply entire dwellings to American families.
+SCENE 02 (length 85.2s)
+  0.40  Following the national Panic of eighteen ninety-three, a full-scale economic depression triggered a cash squeeze and left large quantities of unsold merchandise by eighteen ninety-five, prompting Alvah Curtis Roebuck to quit the enterprise.
+  16.40  Richard Sears offered Roebuck's half of the company to Chicago businessman Aaron Nusbaum, who brought in his brother-in-law Julius Rosenwald.
+  25.72  In August eighteen ninety-five, Nusbaum and Rosenwald bought Roebuck's share for seventy-five thousand dollars, and the firm was reincorporated in Illinois with a capital stock of one hundred fifty thousand dollars, while Roebuck later returned in a publicity role.
+  43.32  Rosenwald brought a rational management philosophy and diversified product lines, offering dry goods, consumer durables, drugs, hardware, and furniture.
+  55.58  By eighteen ninety-five, the company was producing a five hundred thirty-two-page catalog, and sales surpassed seven hundred fifty thousand dollars two years after reaching over four hundred thousand dollars in eighteen ninety-three.
+  71.14  By eighteen ninety-six, dolls, stoves, and groceries were added, and the partners bought Nusbaum's interest for one million three hundred thousand dollars in nineteen hundred and three.
+SCENE 03 (chapter card: WATCH BUSINESS) (length 84.2s)
+  0.40  To provide the materials for the Modern Homes division, Sears operated a lumber mill in Cairo, Illinois, alongside purchasing the Norwood Sash and Door Company in Norwood, Ohio in 1912 and opening a large lumber yard in Port Newark, New Jersey, in 1926.
+  21.42  Frank W. Kushel is credited with suggesting to Richard Sears that the company assemble kits of all the parts needed and sell entire houses through mail order.
+  32.70  Over its thirty-four-year history, the line offered more than 370 designs in a wide range of architectural styles and sizes, featuring forty-four house styles priced from three hundred sixty to nearly three thousand dollars in its first specialty catalog.
+  50.91  Precut framing lumber pieces were first offered in 1916, featuring letter and number codes stamped on the pieces to coordinate with labels found on blueprints, which reduced construction time by up to forty percent.
+  66.21  Customers could also order optional plumbing, electrical fixtures, and heating systems at additional cost, providing many families their first steps to modern heating, ventilation, and air conditioning systems, kitchens, and bathrooms.
+SCENE 04 (length 76s)
+  0.40  After WWI, Rosenwald decided to shift emphasis to urban North America, bringing in Robert E. Wood to take charge and overseeing the design of the firm's first department store built on land within the North Lawndale Sears, Roebuck and Company Complex.
+  18.42  Opened on February second, nineteen twenty-five, and designed by architect George C. Nimmons, these pioneering retail locations broke convention by moving away from crowded downtown shopping centers to cater directly to motorists with ample free parking and a clear corporate identity.
+  39.76  Inside these innovative buildings, shoppers found an open plan selling floor displaying everything from practical clothing and hardware to building materials without requiring clerk assistance.
+  52.65  By the nineteen thirties, the company also designed fully air-conditioned windowless stores, such as Sears-Pico in Los Angeles, which was the first to feature an open plan selling floor instead of breaking up the space into discrete sections, continuing decades of physical expansion into urban centers and suburban markets.
+SCENE 05 (length 85.6s)
+  0.40  Throughout its decades of expansion, the store that sold everything, even houses, diversified into insurance with Allstate in nineteen thirty-one and introduced legendary house brands like Kenmore, Craftsman, and DieHard, while also marketing products under private labels and creating major national brands like Silvertone, Supertone, and Toughskins.
+  26.39  Over the decades, the company established these major national brands and offered consumer durables, hardware, and furniture, while later forming a stable OEM relationship with Atari, Inc. to distribute home versions of Pong in nineteen seventy-five and the Atari Video Computer System under their Tele-Games brand.
+  48.99  The company reached its physical peak in nineteen seventy-four by completing the one hundred ten-story Sears Tower in Chicago, which stood as the world's tallest building, having previously established its corporate headquarters in nineteen seventy-three and serving as the base of the mail-order catalog business until nineteen ninety-five.
+  71.00  Operating thousands of physical locations nationwide, the retail colossus dominated the American consumer landscape through both its massive department stores and its iconic specialty brands.
+SCENE 06 (chapter card: BRICK AND MORTAR) (length 75.9s)
+  0.40  Troubled strategic shifts tested the store that sold everything, even houses, during the nineteen eighties as management acquired financial firms like Dean Witter and Coldwell Banker in nineteen eighty-one, launched Prodigy as a joint venture with IBM and CBS in nineteen eighty-four, and introduced the Discover credit card in nineteen eighty-five.
+  25.43  These expensive non-retail diversions and entities proved detrimental to the bottom line and distracted executives from core retailing, allowing competitors to gain significant ground and capture major market share.
+  40.45  By nineteen ninety, retail rival Walmart officially surpassed Sears to become the largest retailer in the United States, forcing Sears to grapple with severe financial losses, close one hundred thirteen stores, terminate fifty thousand workers, and discontinue the catalog, while also divesting its financial subsidiaries and non-retail entities, including spinning off Allstate and its financial services arm, which included the brokerage business Dean Witter Reynolds and Discover Card.
+SCENE 07 (length 58.6s)
+  0.40  Financial distress deepened for the store that sold everything, even houses, culminating on November seventeenth, two thousand and four, when Kmart Holdings Corporation announced an eleven billion dollar acquisition to form Sears Holdings Corporation.
+  18.09  The newly formed company started trading on the NASDAQ stock exchange under the ticker symbol SHLD.
+  25.33  The combined company suffered staggering losses exceeding ten billion dollars between twenty eleven and twenty-sixteen alone, while total debt of four point two billion dollars exceeded a market capitalization of nine hundred seventy-four million dollars as of March twenty-first, twenty-sixteen.
+  45.06  Physical storefronts dwindled from thousands down to a few hundred locations as mounting debt, supply chain disputes, and failed transformation strategies crippled the historic retailer.
+SCENE 08 (length 66.5s)
+  0.40  Faced with a mounting cash squeeze and total debt exceeding market capitalization, the corporate parent of the retail empire filed for Chapter 11 bankruptcy on October fifteenth, two thousand and eighteen, just ahead of a critical one hundred thirty-four million dollar debt payment due that same day.
+  20.77  Although subsequent bankruptcy auctions and a five point two billion dollar plan approved by a judge preserved approximately four hundred stores and tens of thousands of jobs temporarily, relentless nationwide liquidations swept across the country.
+  38.07  Remaining department stores and auto centers closed their doors, and physical storefronts dwindled from a peak of twenty-seven hundred and five locations down to just five operating sites by December twenty-twenty-five.
+  53.18  Meanwhile, the enterprise's former corporate headquarters in Hoffman Estates, Illinois, saw demolition begin in August twenty-four to make way for the construction of datacenters.
+SCENE 09 (chapter card: THE GREAT DECLINE) (length 71.6s)
+  0.40  Demolition began in August twenty-four at the enterprise's former corporate headquarters in Hoffman Estates, Illinois, to make way for the construction of datacenters, marking the end of an era for the once untouchable retail giant that ultimately vanished when failing to adapt to a shifting marketplace.
+  20.30  What started as a modest mail-order watch venture grew into a defining American institution that outfitted farms, built suburban neighborhoods with mail-order homes, and supplied households for generations.
+  34.72  Over decades of operation, the company established major national brands like Kenmore, Craftsman, and DieHard, diversified into insurance with Allstate, and operated thousands of physical locations nationwide.
+  50.46  Today, that vast commercial empire survives mostly in historical archives, while its active online presence relies on distribution centers and third-party sellers using sears.com as an online sales portal, marking a profound final chapter in retail history.
+SCENE 10 (length 17.7s)
+  0.40  What started as a modest mail-order watch venture grew into a defining American institution, outfitting farms, building suburban neighborhoods with mail-order homes, and supplying households with trusted national brands for generations.

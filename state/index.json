@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:21:40.570Z",
+ "updated": "2027-01-01T00:36:57.613Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4175,21 +4175,21 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
-    "plan": "todo",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T00:21:19.723Z",
-   "stage": "renders",
-   "stageStatus": "failed",
-   "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "since": "2027-01-01T00:26:27.234Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
    "title": "The Store That Sold Everything, Even Houses",
-   "updated": "2027-01-01T00:21:19.723Z",
+   "updated": "2027-01-01T00:26:27.234Z",
    "preview": null,
    "final": null
   },
