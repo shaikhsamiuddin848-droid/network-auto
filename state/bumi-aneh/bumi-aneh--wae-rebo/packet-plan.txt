@@ -1,0 +1,345 @@
+You are the picture editor for the faceless YouTube channel BUMI ANEH (Indonesian, engine E1 Doc-VO). Video: "Wae Rebo: Kenapa Rumahnya Harus Selalu Tujuh?".
+I am attaching 8 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "FEAR LADDER": places climb a 1-10 scariness ladder; scariest last
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Indonesian): ladder (TANGGA KETAKUTAN), counter (LEVEL).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Indonesian):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: theothersideofthedoor, eastminster, unseenhorrors, redletter.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Indonesian that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Wae Rebo village, Flores Island, Indonesia, 20250824 0750 3024.jpg | Coffee drying in Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c002 | real | Huts in the village of Wae Rebo, Flores Island, Indonesia, 20250824 0724 3002.jp | Huts in the village of Wae Rebo, Flores Island, Indonesia | 2025-08-24 | scene -
+c003 | real | Wae Rebo village, Flores Island, Indonesia, 20250824 0753 3029.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c004 | real | Dog in Wae Rebo village, Flores Island, Indonesia, 20250824 0720 2989.jpg | Dog in Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c005 | real | Huts in the village of Wae Rebo, Flores Island, Indonesia, 20250824 0724 3006.jp | Wooden huts on stilts with steep conical thatched roofs in the traditional mountain village of Wae Rebo, Flores Island,  | 2025-08-24 | scene -
+c006 | real | WAE - Women sorting coffee beans in Wae Rebo, Flores, Indonesia, 2019.jpg | Women sorting coffee beans in Wae Rebo, Flores Island, Indonesia. | 2019-08 | scene -
+c007 | real | MNG - Manggarai woman in Wae Rebo, Flores, Indonesia, 2019.jpg | Manggarai woman in front of a traditional house in Wae Rebo, Flores Island, Indonesia. | 2019-08 | scene -
+c008 | real | MNG - Manggarai man in Wae Rebo, Flores, Indonesia, 2019.jpg | Manggarai man in Wae Rebo, Flores Island, Indonesia. | 2019-08 | scene -
+c009 | real | Pantai Rebo 2.jpg | Fishermen's boats at Pantai Rebo, Sungailiat, Bangka Island | 2020-05-21 | scene -
+c010 | real | Rebo 伯公廟.jpg | Rebo 伯公廟（客家民間信仰） / Earth Deity of Rebo Shrine, Bangka, island. | 2020-05-21 | scene -
+c011 | real | Rebo Shrine 伯公廟.jpg | Rebo beach shrine dedicated to local deity (Pak Kung 伯公廟 ) | 2020-05-21 | scene -
+c012 | real | Kantor Kecamatan Pasar Rebo, Jakarta Timur.jpg | Kantor Camat Pasar Rebo | 17 June 20 | scene -
+c013 | real | Polsek Pasar Rebo - panoramio.jpg | Polsek Pasar Rebo | 17 June 20 | scene -
+c014 | real | Pantai Rebo.jpg | Pantai Rebo, Sungailiat, Bangka Island. | 2020-05-21 | scene -
+c015 | real | Найкращі миті життя.jpg | Rhododendron flowers in the Carpathian Mountains, Carpathian National Nature Park, Ukraine. | 2018-05-31 | scene 1
+c016 | real | Pasir Panjang village on Rinca Island, West Manggarai Regency, Indonesia, 202508 | Pasir Panjang village on Rinca Island, West Manggarai Regency, Indonesia | 2025-08-26 | scene 2
+c017 | real | Petani Padi Desa Walahar.jpg | In the midst of the rise of modern modern agricultural equipment, some farmers still stick to the old way to repel bird  | 2021-09-04 | scene 3
+c018 | real | Da Niang Dumpling in Shanghai South Station 20120712 175810.jpg | Da Niang Dumpling location at Shanghai South Railway Station | 2012-07-12 | scene 4
+c019 | real | IMG une structure élevée en métal avec des escaliers.jpg | Pour regarder loin | 2025-07-26 | scene 5
+c020 | real | A Rotenese lady was selling Tuak Manta, or well known as Nira Lontar. She used t | Traditional life of Rotenese people of Indonesia | 2021-07-22 | scene 6
+c021 | real | IMG Contraste entre nature et construction préfabriquée.jpg | Belle maison | 2025-07-26 | scene 6
+c022 | real | Rumah Gadang Datuak Rajo Bosa 2023 05.jpg | Rumah Gadang Datuak Rajo Bosa di Balai Nan Tuo, Kec. Payakumbuh Tim., Kota Payakumbuh, Sumatera Barat. | 2023-12-27 | scene 7
+c023 | real | Benteng Fort Rotterdam Makassar.jpg | The existence of Fort Rotterdam cannot be separated from the presence of the Dutch Trade Union (VOC) in Sulawesi. They c | 2012-10-18 | scene 7
+c024 | real | Caci Dance in Manggarai, Nusa Tenggara Timur, Indonesia.jpg | Caci atau yang sering disebut tarian caci ini adalah sebuah tarian rakyat yang dilaksanakan oleh 2 orang laki laki yang  | 2019-09-29 | scene 8
+c025 | real | Caci warrior whip.jpg | Caci warrior and his whip, Ruteng, Flores, Indonesia 2007. | 2007-08-18 | scene 8
+c026 | real | SDN Manggarai 01 Pagi - panoramio.jpg | SDN Manggarai 01 Pagi | 22 July 20 | scene 10
+c027 | real | MCAS Iwakuni 2026 Christmas Tree Lighting Ceremony (10150694).jpg | Brian Rebo, the Adjutant Administrative Assistant at Marine Corps Air station Iwakuni, dressed as Santa Claus, poses for | Taken on 4 | scene 10
+c028 | real | Todo Village 2 - panoramio.jpg | Todo Village 2 | 26 Novembe | scene 11
+c029 | real | WAE - Wae Rebo village in fog, Flores, Indonesia, 2019.jpg | Wae Rebo village surrounded by fog in the mountains of Flores, Indonesia. | 2019-08 | scene -
+c030 | real | WAE - Mbaru Niang traditional house in Wae Rebo, Flores, Indonesia, 2019.jpg | Mbaru Niang traditional house in Wae Rebo, Flores Island, Indonesia. | 2019-08 | scene -
+c031 | real | WAE - Women weaving in Wae Rebo, Flores, Indonesia, 2019.jpg | Women weaving in Wae Rebo, Flores Island, Indonesia. | 2019-08 | scene -
+c032 | real | WAE - Interior of a Mbaru Niang house in Wae Rebo, Flores, Indonesia, 2019.jpg | Interior of a traditional Mbaru Niang house in Wae Rebo, Flores Island, Indonesia. | 2019-08 | scene -
+c033 | real | WAE - Traditional coffee processing in Wae Rebo, Flores, Indonesia, 2019.jpg | Women traditionally processing coffee with wooden mortars in Wae Rebo, Flores Island, Indonesia. | 2019-08 | scene -
+c034 | real | WAE - General view of Wae Rebo and surrounding mountains, Flores, Indonesia, 201 | General view of Wae Rebo and the surrounding mountains, Flores Island, Indonesia. | 2019-08 | scene -
+c035 | real | WAE - Central area of Wae Rebo village, Flores, Indonesia, 2019.jpg | Central area of Wae Rebo village with Mbaru Niang houses, Flores Island, Indonesia. | 2019-08 | scene -
+c036 | real | WAE - Coffee cherries drying in Wae Rebo, Flores, Indonesia, 2019.jpg | Coffee cherries drying in the sun in Wae Rebo, Flores Island, Indonesia. | 2019-08 | scene -
+c037 | real | Eero Rebo.jpg | 2. jalaväebrigaadi ülem | 2015-09-09 | scene -
+c038 | real | Rice fields and a house in Satar Lenda on Flores Island in Indonesia, 20250824 0 | Rice fields and a house in Satar Lenda on Flores Island in Indonesia, with the Manggarai Mountains in the background | 2025-08-24 | scene 1
+c039 | real | Premontane rainforest around La Liberación - ZooKeys-298-077-g004C.jpg | Habitat in the vicinity of the type locality of Bothriechis guifarroi, La Liberación, Refugio de Vida Silvestre Texíguat | 2013-05-15 | scene 2
+c040 | real | Houses in Pasir Panjang village on Rinca Island, West Manggarai Regency, Indones | Houses in Pasir Panjang village on Rinca Island, West Manggarai Regency, Indonesia | 2025-08-26 | scene 2
+c041 | real | Da Niang Dumpling in Shanghai South Station 20120712 175745.jpg | ​大娘水饺一旁就是肯德基，在大娘水饺上海南站店摄。 | 2012-07-12 | scene 4
+c042 | real | White Buddha statue, Bang Niang, Khao Lak, Thailand (2026).jpg | White seated Buddha statue in Ban Bang Niang, Khuekkhak, Takua Pa District, Khao Lak, Phang Nga Province, Thailand. | 2026-11-08 | scene 6
+c043 | real | Rumah Gadang Ukiran Cino 2023 05.jpg | Jendela Rumah Gadang Ukiran Cino di Jorong Batu Nan Limo, Nagari Simalanggang, Kecamatan Payakumbuh, Kabupaten Lima Pulu | 2000-01-01 | scene 7
+c044 | real | Fort Rotterdam Makassar.jpg | The existence of Fort Rotterdam cannot be separated from the presence of the Dutch Trade Union (VOC) in Sulawesi. They c | 2012-10-18 | scene 7
+c045 | real | Caci Dance.jpg | Caci Dance is one of the traditional arts of a kind of typical war dance from the Manggarai community on Flores Island,  | 2019-09-29 | scene 8
+c046 | real | Caci warrior holding a whip.jpg | Caci warrior holding a whip, Flores, Indonesia, 2007 | 2007-08-18 | scene 8
+c047 | real | Todo Village 1 - panoramio.jpg | Todo Village 1 | 26 Novembe | scene 11
+c048 | real | MNG - Manggarai woman processing coffee in Wae Rebo, Flores, Indonesia, 2019.jpg | Manggarai woman processing coffee with a woven sieve in Wae Rebo, Flores Island, Indonesia. | 2019-08 | scene -
+c049 | real | Wae Rebo village, Flores Island, Indonesia, 20250824 0625 2975.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c050 | real | Distant view of Wae Rebo village, Flores Island, Indonesia, 20250824 0824 3037.j | Distant view of Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c051 | real | Wae Rebo village, Flores Island, Indonesia, 20250823 1738 2912.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-23 | scene -
+c052 | real | Wae Rebo village, Flores Island, Indonesia, 20250824 0751 3026.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c053 | real | Wae Rebo village, Flores Island, Indonesia, 20250824 0621 2962.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c054 | real | MNG - Manggarai woman with drying coffee in Wae Rebo, Flores, Indonesia, 2019.jp | Manggarai woman beside coffee beans laid out to dry in Wae Rebo, Flores Island, Indonesia. | 2019-08 | scene -
+c055 | real | Wae Rebo village, Flores Island, Indonesia, 20250823 1720 2901.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-23 | scene -
+c056 | real | Soldiers from 10th Mountain Division and Bulgarian Land Forces 101st Alpine Regi | Spc. Carlos Flores, a Soldier with the 1-87th Infantry Battalion, 1st Brigade Combat Team, 10th Mountain Division (LI) d | Taken on 1 | scene 1
+c057 | real | USAID Measuring Impact Conservation Enterprise Retrospective (Guatemala; Rainfor | November 2017. Luis Romero, director departmento protección, WCS Guatemala. Flores, Guatemala. Photograph by Jason Houst | 2017-11-30 | scene 2
+c058 | real | Boats in Pasir Panjang village on Rinca Island, West Manggarai Regency, Indonesi | Boats in Pasir Panjang village on Rinca Island, West Manggarai Regency, Indonesia | 2025-08-26 | scene 2
+c059 | real | Da Niang Dumpling in Shanghai South Station 20120712 175736.jpg | ​大娘水饺的豆浆（右纸杯内）和小票，在大娘水饺上海南站店摄。 | 2012-07-12 | scene 4
+c060 | real | A naturalist's wanderings in the Eastern archipelago; a narrative of travel and  | Identifier: naturalistswande01forb (find matches) Title: A naturalist's wanderings in the Eastern archipelago; a narrati | 1885 | scene 6
+c061 | real | Gong at Wat Panatnikhom, Bang Niang, Khao Lak, Thailand (2026).jpg | Gong at Wat Panatnikhom (Bang Niang), a Buddhist temple in Ban Bang Niang, Khuekkhak, Takua Pa District, Khao Lak, Phang | 2026-11-08 | scene 6
+c062 | real | Rumah Gadang Pasukuan Koto Balai Nan Duo 2023 01.jpg | Rumah Gadang Pasukuan Koto Balai Nan Duo di Kelurahan Balai Nan Duo, Kecamatan Payakumbuh Barat, Kota Payakumbuh, Sumate | 2023-12-27 | scene 7
+c063 | real | Benteng Fort Rotterdam.jpg | The existence of Fort Rotterdam cannot be separated from the presence of the Dutch Trade Union (VOC) in Sulawesi. They c | 2012-10-18 | scene 7
+c064 | real | Manggarai, Flores Caci Dancer2.jpg | Another picture of Caci / Warrior dancers during an Art Festival. | 2006-08-17 | scene 8
+c065 | real | Musical accompaniment for the Caci.jpg | Musical accompaniment for the Caci (whip fighting), Ruteng, Flores, Indonesia 2007. | 2007-08-18 | scene 8
+c066 | real | KITLV A453 - Leerlingen van de volksschool te Manggarai op Flores, KITLV 86475.t | Title: Leerlingen van de volksschool te Manggarai op FloresShelfmark: KITLV 86475Subject (topical): ChildrenSchoolsSubje | Unknown da | scene 10
+c067 | real | Wae Rebo village, Flores Island, Indonesia, 20250824 0743 3009.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c068 | real | WAE - Forest trail to Wae Rebo, Flores, Indonesia, 2019.jpg | Forest trail on the hike to Wae Rebo, in the mountains of Flores, Indonesia. | 2019-08-18 | scene -
+c069 | real | Wae Rebo village, Flores Island, Indonesia, 20250823 1719 2897.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-23 | scene -
+c070 | real | Wae Rebo village, Flores Island, Indonesia, 20250823 1711 2892.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-23 | scene -
+c071 | real | Wae Rebo village, Flores Island, Indonesia, 20250824 0723 2999.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c072 | real | Wae Rebo village, Flores Island, Indonesia, 20250823 1729 2910.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-23 | scene -
+c073 | real | Rooster in the village of Wae Rebo on Flores Island, Indonesia, 20250824 0747 30 | Rooster in the village of Wae Rebo on Flores Island, Indonesia | 2025-08-24 | scene -
+c074 | real | Wae Rebo village, Flores Island, Indonesia, 20250824 0620 2956.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c075 | real | USAID Measuring Impact Conservation Enterprise Retrospective (Guatemala; Rainfor | November 2017. Doña Mirna España recently received hospitality training to set up her own restaurant as part of Uaxactun | 2017-11-28 | scene 2
+c076 | real | Pasir Panjang village on Rinca Island, West Manggarai Regency, Indonesia, 202508 | Pasir Panjang village on Rinca Island, West Manggarai Regency, Indonesia | 2025-08-26 | scene 2
+c077 | real | Da Niang Dumpling at Nanchang West Railway Station arrivals (20190619161027).jpg | Don't know which one to go... | 2019-06-19 | scene 4
+c078 | real | Talam (Tamil- தாலம்) (2112120895).jpg | Panai (Tamil: பனை) is the State Tree of Tamil Nadu, India. Palmyra Palm (Tnaot in Khmer) is the National Tree of Cambodi | 2007-12-15 | scene 6
+c079 | real | A rumah gadang, Minangkabau traditional house, in Sumpu, West Sumatra in 2017.jp | A beautiful Minangkabau house, rumah gadang, im a traditional village in Sumpu, West Sumatera | 2017-07-12 | scene 7
+c080 | real | Fort Rotterdam.jpg | The existence of Fort Rotterdam cannot be separated from the presence of the Dutch Trade Union (VOC) in Sulawesi. They c | 2012-10-18 | scene 7
+c081 | real | Manggarai, Flores Caci Dancer1.jpg | Picture of a Caci / Warrior dancer during an Art Festival. | 2006-07-14 | scene 8
+c082 | real | Demi Meraih Mimpi.jpg | Untuk bisa menimba ilmu di sekolah desa sebelah, sebagian anak dari kampung Nanga Rema, Dusun Watun Carung, Desa Haju Wa | 2020-09-29 | scene 10
+c083 | real | Wae Rebo village, Flores Island, Indonesia, 20250823 1714 2894.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-23 | scene -
+c084 | real | Dogs in Wae Rebo village, Flores Island, Indonesia, 20250824 0748 3020.jpg | Dog in Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c085 | real | Wae Rebo village, Flores Island, Indonesia, 20250824 0552 2939.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c086 | real | Wae Rebo village, Flores Island, Indonesia, 20250824 0618 2954.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c087 | real | Wae Rebo village, Flores Island, Indonesia, 20250824 0615 2950.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c088 | real | Wae Rebo village, Flores Island, Indonesia, 20250824 0626 2976.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c089 | real | Wae Rebo village, Flores Island, Indonesia, 20250823 1720 2900.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-23 | scene -
+c090 | real | Wae Rebo village, Flores Island, Indonesia, 20250824 0615 2948.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c091 | real | 10th Mountain Division Mortarmen Ready Indirect Fire in Combined Base Defense Ca | U.S. Army Spc. Jason Flores and Spc. Jacob Ottinger, mortarmen assigned to the 10th Mountain Division, Task Force ARMADI | Taken on 2 | scene 1
+c092 | real | Pasir Panjang village on Rinca Island, West Manggarai Regency, Indonesia, 202508 | Pasir Panjang village on Rinca Island, West Manggarai Regency, Indonesia | 2025-08-26 | scene 2
+c093 | real | Komplek Rumah Gadang Balimbiang Di Minangkabau.jpg | Komplek Rumah Gadang Balimbiang Di Minangkabau , sumatera barat | 2018-11-28 | scene 7
+c094 | real | Menari Sambil Bermain.jpg | Tari Caci merupakan tarian yang beasal dari Manggari, Flores, Nusa Tenggara Tmur. Masyarakat Manggarai tidak sekedar men | 2019-08-19 | scene 8
+c095 | real | KITLV A563 - Bezoek van de schoolinspecteur uit Koepang aan de lagere school in  | Title: Bezoek van de schoolinspecteur uit Koepang aan de lagere school in Roeteng oop FloresShelfmark: KITLV 51231Subjec | Unknown da | scene 10
+c096 | real | Wae Rebo village, Flores Island, Indonesia, 20250824 0628 2985.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c097 | real | Wae Rebo village, Flores Island, Indonesia, 20250824 0741 3008.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c098 | real | Wae Rebo village, Flores Island, Indonesia, 20250823 1703 2879.jpg | Wae Rebo village, Flores Island, Indonesia | 2025-08-23 | scene -
+c099 | real | Rooster in the village of Wae Rebo on Flores Island, Indonesia, 20250824 0747 30 | Rooster in the village of Wae Rebo on Flores Island, Indonesia | 2025-08-24 | scene -
+c100 | real | Coffee drying in Wae Rebo village, Flores Island, Indonesia, 20250824 0746 3015. | Coffee drying in Wae Rebo village, Flores Island, Indonesia | 2025-08-24 | scene -
+c101 | real | Foggy mountains on a path to Wae Rebo village, Flores, Indonesia, 20250823 1452  | Foggy mountains on a path to Wae Rebo village, Flores, Indonesia | 2025-08-23 | scene -
+c102 | real | Cooking in a hut in the village of Wae Rebo on Flores, Indonesia, 20250823 1821  | Cooking in a hut in the village of Wae Rebo on Flores, Indonesia | 2025-08-23 | scene -
+c103 | real | Kampung Wae Rebo.jpg | Wae Rebo is a remote and mysterious traditional village in Manggarai Regency, East Nusa Tenggara. Located at an altitude | 2021-08-07 | scene -
+c104 | real | J23 351 Peña de Flores.jpg | Über dem Barranco de Escalón von der Straße JF-7092 Empalme del Valle–Pozo Alcón, talwärts Richtung Pozo Alcón. Der Peña | 2015-06-08 | scene 1
+c105 | real | Pasir Panjang village on Rinca Island, West Manggarai Regency, Indonesia, 202508 | Pasir Panjang village on Rinca Island, West Manggarai Regency, Indonesia | 2025-08-26 | scene 2
+c106 | real | Tari Caci.jpg | Tari Caci merupakan seni tari perang berasal dari Manggarai Barat, Flores, NTT. Yang di lengkapi perisai dan cambuk untu | 2014-05-17 | scene 8
+c107 | real | Kampung Adat Todo Jejak Minangkabau 3.jpg | Kampung Adat Todo Jejak Minangkabau | 2007-01-16 | scene 8
+c108 | real | Wae rebo village, Ruteng, NTT, Indonesia.jpg | Wae Rebo’s main characteristics are their unique houses, which they call Mbaru Niang | 2017-05-11 | scene -
+c109 | real | Negeri di atas awan Indonesia wikimedia-06.jpg | It is a traditional hut in Wae Rebo | 2019-07-12 | scene -
+c110 | real | Waerebo 2000 px.jpg | Desa Wae Rebo Terletak di ketinggian 1100 m di atas permukaan laut, di Pegunungan Flores. Dusun Wae Rebo adalah bagian d | 2019-07-03 | scene -
+c111 | real | Negeri di atas awan Indonesia wikimedia-03.jpg | Wae Rebo, a traditional village in the district of Manggarai, East Nusatenggara, has received the Top Award of Excellenc | 2019-07-12 | scene -
+c112 | real | Rumah Adat Mbaru Niang.jpg | Wae Rebo merupakan satu-satunya kampung adat yang masih mempertahankan bentuk rumah tradisional Manggarai yang disebut M | 2013-01-03 | scene -
+c113 | real | Combined Training Exercise Rhodope 23 (8037727).jpg | Spc. Carlos Flores with the 1-87th Infantry Battalion, 1st Brigade Combat Team, 10th Mountain Division (LI) kneels behin | Taken on 2 | scene 1
+c114 | real | Pasir Panjang village on Rinca Island, West Manggarai Regency, Indonesia, 202508 | Pasir Panjang village on Rinca Island, West Manggarai Regency, Indonesia | 2025-08-26 | scene 2
+c115 | real | Rumah Gadang - Rumah Adat Minangkabau.jpg | Rumah Gadang adalah nama untuk rumah adat Minangkabau yang merupakan rumah tradisional dan banyak di jumpai di Provinsi  | 2021-07-16 | scene 7
+c116 | real | Watch and Learn.jpg | Tari Caci merupakan tarian yang beasal dari Manggari, Flores, Nusa Tenggara Tmur. Masyarakat Manggarai tidak sekedar men | 2019-08-19 | scene 8
+c117 | real | Wae Rebo di Pagi Hari.jpg | Pemandangan 7 rumah dengan altar pada suasana pagi yang dingin di Desa Wae Rebo ini memberikan ketenangan dan ketentrama | 2018-01-22 | scene -
+c118 | real | Wae Rebo Flores Jejak Minangkabau 2.jpg | Wae Rebo Flores Jejak Minangkabau | 2018-11-01 | scene -
+c119 | real | Edited MG 4596.jpg | Suasana 7 rumah di Wae Rebo pagi hari | 2018-01-22 | scene -
+c120 | real | Negeri di atas awan Indonesia wikimedia-01.jpg | The Traditional village of Wae Rebo in the district of Manggarai | 2019-07-13 | scene -
+c121 | real | Waerebo the heart of flores.jpg | Terletak pada ketinggian +/- 1200 meter diatas permukaan laut di dusun yang terpencil dan dikelilingi oleh perbukitan, m | 2017-08-05 | scene -
+c122 | real | USDA Forest Service Job Corps Dispatch Academy (20191009-FS-WashingtonDC-TEF-007 | Bruce Drapeau, Rocky Mountain Area Coordination Center logistics coordinator, speaks to the graduates at the USDA Forest | Taken on 9 | scene 1
+c123 | real | Church of St. Peter and St. Paul in Denge, Satar Lenda village, Satar Mese Barat | Catholic Church of St. Peter and St. Paul in Denge, Satar Lenda village, Satar Mese Barat district, Manggarai, East Nusa | 2025-08-24 | scene 2
+c124 | real | Rumah Gadang Ukiran Cino Payakumbuh.jpg | Rumah Gadang Ukiran Cina di Payakumbuh, Sumatera Barat | 2022-06-29 | scene 7
+c125 | real | RUMAH ADAT.jpg | Rumah adat Bena yang berada di NTT | 2013-07-04 | scene -
+c126 | real | Negeri di atas awan Indonesia wikimedia-04.jpg | A flying city in Indonesia is isolated in a district of Manggarai, Nusa Tenggara. | 2019-07-12 | scene -
+c127 | real | Negeri di atas awan Indonesia wikimedia-02.jpg | The Traditional village of Wae Rebo in the district of Manggarai | 2019-07-13 | scene -
+c128 | real | Iconic Maya city of Tikal - Flores Guatemala.jpg | Guatemala is a Central American country known for its rich cultural heritage, blending vibrant indigenous Maya tradition | 2026-02-08 | scene 1
+c129 | real | Cat in Pasir Panjang village on Rinca Island, Indonesia, 20250826 105105.jpg | Cat in Pasir Panjang village on Rinca Island, West Manggarai Regency, Indonesia | 2025-08-26 | scene 2
+c130 | real | Madeira - Eira do Serrado (11773033283).jpg | Houses of Curral das Freiras among the mountains with yellow flowers in the foreground, Madeira. | 2006-05-13 | scene 1
+c131 | real | Versieringen in een Minangkabau huis (roemah gadang) vanwege een bruiloft op Sum | Title: Versieringen in een Minangkabau huis (roemah gadang) vanwege een bruiloft op Sumatra\'s WestkustShelfmark: KITLV  | Unknown da | scene 7
+c132 | real | Map of central Santa Monica Mountains.png | Map of central Santa Monica Mountains Trifuno Pass Quadrangle, Thousand Oaks Quadrangle, Calabasas Quadrangle, Point Dum | 1979 | scene 1
+c133 | real | Rumah Gadang Tarok Dipo.jpg | Rumah Gadang Tarok Dipo | 2020-01-09 | scene 7
+c134 | real | USO Troop Luncheon (7698546).jpg | Naval Air Station Sigonella, Italy (March. 23, 2023) –Maj. Jocelyn Flores, from Stone Mountain Ga., eats lunch at the US | Taken on 2 | scene 1
+c135 | real | Een Manggarai-desa, KITLV 29707.tiff | Title: Een Manggarai-desaAuthor/creator: Kooi, F. van der.Shelfmark: KITLV 29707Subject (topical): VillagesSubject (geog | Unknown da | scene 2
+c136 | real | Imam Bonjol Park Rumah Gadang tribune Padang West Sumatra Indonesia.jpg | Imam Bonjol Park in Padang, West Sumatra, Indonesia. The tribune building is designed in the shape of a traditional Mina | 2026-06-14 | scene 7
+c137 | real | Eira do Serrado (54549673790).jpg | Curral das Freiras among the mountains, with yellow-flowered shrubs in the foreground at Eira do Serrado, Madeira. | 2006-05-13 | scene 1
+c138 | real | Huizen te Gapoeng in het gebied Manggarai op Flores, KITLV 164829.tiff | Title: Huizen te Gapoeng in het gebied Manggarai op FloresShelfmark: KITLV 164829Subject (topical): HousesVillagesSubjec | Unknown da | scene 2
+c139 | real | Travessa das Flores, Teixeira de Cima, Seia.jpg | Travessa das Flores, Teixeira de Cima, Seia | 2025-06-01 | scene 1
+c140 | real | Man te Roeteng Toea in het gebied Manggarai op Flores, KITLV 164838.tiff | Title: Man te Roeteng Toea in het gebied Manggarai op FloresShelfmark: KITLV 164838Subject (topical): VillagesSubject (g | Unknown da | scene 2
+a01 | AI STILL | seven-cones-mist | Seven tall cone shaped thatched houses in a circle on a green mountain terrace, morning mist, seen from far above, docum | scene 1
+a02 | AI STILL | forest-trail-rain | Narrow muddy footpath climbing through a dense tropical mountain forest with ferns, soft rain, documentary photo, natura | scene 2
+a03 | AI STILL | bamboo-halves-rope | Two halves of a split bamboo pole hanging from a rope beside a misty mountain footpath, documentary photo, natural light | scene 3
+a04 | AI STILL | dark-round-house-door | View from inside a dark round wooden house toward one small bright doorway, smoke in the light, documentary photo, natur | scene 4
+a05 | AI STILL | cone-house-attic | Looking up inside a tall cone shaped thatched house, wooden levels tied with rattan, dim warm light, documentary photo,  | scene 5
+a06 | AI STILL | rattan-knots-beam | Close view of thick rattan rope tied around crossing wooden beams of a traditional house, documentary photo, natural lig | scene 6
+a07 | AI STILL | old-sailing-boat-night | Old wooden sailing boat on a dark sea at night seen from far away, moonlight, distant mountains, documentary photo, natu | scene 7
+a08 | AI STILL | whip-shield-ground | A rattan whip and a round buffalo hide shield lying on bare earth in a village yard, documentary photo, natural light, h | scene 8
+a09 | AI STILL | coffee-drying-mat | Coffee beans drying on a woven mat in front of a thatched house, empty yard, fog, documentary photo, natural light, high | scene 9
+a10 | AI STILL | small-sandals-step | A few small worn sandals on the wooden step of a traditional house, quiet morning light, documentary photo, natural ligh | scene 10
+a11 | AI STILL | collapsed-cone-house | Ruined cone shaped thatched house half collapsed on a foggy green mountain terrace, bare wooden frame, documentary photo | scene 11
+a12 | AI STILL | cone-houses-stars | Seven cone shaped thatched houses under a sky full of stars, faint warm light in one doorway, documentary photo, natural | scene 12
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 58.1s)
+  0.40  Coba hitung rumah-rumah ini.
+  2.84  Satu, dua, tiga, sampai tujuh.
+  7.38  Bentuknya kerucut, tinggi, dan atapnya turun hampir menyentuh tanah.
+  12.54  Sekarang dengarkan aturannya.
+  15.05  Jumlahnya tidak boleh ditambah.
+  17.75  Tidak boleh juga dikurangi.
+  20.17  Harus selalu tujuh.
+  22.34  Warga boleh membangun rumah lain di sekelilingnya, asal bentuknya tidak sama.
+  27.19  Tempat ini bernama Wae Rebo, sebuah kampung di pegunungan Flores, lebih dari seribu seratus meter di atas laut.
+  34.21  Jalan mobil tidak sampai ke sini.
+  36.98  Sinyal telepon juga tidak.
+  39.41  Lalu, siapa yang memilih tinggal sejauh ini, dan kenapa harus tujuh?
+  44.54  Hari ini kita naik sepuluh tingkat, dari yang paling tenang sampai yang paling menakutkan.
+  49.83  Dan yang di puncak bukan hantu, bukan pula binatang.
+  53.80  Yang di puncak adalah sebuah angka: empat.
+SCENE 02 (chapter card: JALAN SETAPAK) (length 45.9s)
+  0.40  Level satu: jalan setapak.
+  3.48  Dari kampung terakhir, kamu harus berjalan kaki.
+  7.20  Jalurnya sekitar empat setengah kilometer, menanjak lewat hutan, dan biasanya butuh dua setengah sampai tiga jam.
+  14.40  Di kiri kanan ada pakis dan anggrek, dan burung terdengar terus walaupun jarang terlihat.
+  19.87  Sekarang jalurnya sudah diperbaiki.
+  22.80  Pada tahun 2006, orang masih berjalan sekitar enam jam, empat jam di antaranya di dalam hutan.
+  29.26  Bayangkan semua barang harus lewat sini.
+  32.38  Beras, paku, kasur, buku sekolah.
+  36.80  Kopi hasil kebun turun lewat jalur yang sama, dipanggul ke pasar.
+  41.33  Kalau ada yang sakit, jalannya juga cuma ini.
+SCENE 03 (chapter card: BUNYI BAMBU) (length 43.8s)
+  0.40  Level dua: bunyi bambu.
+  3.29  Sebelum kampung terlihat jelas, ada bambu yang dibelah dua, digantung dengan tali di pinggir jalan.
+  9.64  Ini bukan hiasan.
+  11.79  Kamu harus membunyikannya beberapa kali, lalu diam, dan menunggu.
+  16.80  Di bawah sana, seseorang mendengar.
+  20.12  Kalau kamu diterima, terdengar jawaban dengan bunyi yang sama.
+  24.48  Baru setelah itu kamu boleh turun.
+  27.20  Sederhana sekali.
+  29.33  Tanpa telepon, tanpa pagar, tanpa penjaga, seluruh kampung sudah tahu ada orang asing datang.
+  36.00  Coba bayangkan berdiri sendirian di tengah kabut, sudah membunyikan bambu itu, dan jawabannya belum juga datang.
+SCENE 04 (chapter card: IZIN LELUHUR) (length 41.8s)
+  0.40  Level tiga: izin leluhur.
+  3.44  Kamu sudah sampai, tetapi belum boleh melakukan apa-apa.
+  7.59  Belum boleh memotret, belum boleh berkeliling.
+  11.02  Kamu dibawa dulu masuk ke salah satu rumah, menghadap tetua adat.
+  15.46  Di sana ada ritual penyambutan yang disebut waelu'u.
+  19.10  Waktunya hanya lima sampai tujuh menit.
+  22.17  Tetapi maknanya besar.
+  24.48  Tetua itu tidak berbicara atas namanya sendiri.
+  27.86  Ia mewakili orang-orang yang sudah meninggal.
+  31.05  Bagi warga Wae Rebo, tamu harus diterima dua kali: oleh yang hidup, dan oleh leluhur.
+  37.42  Sebelum itu selesai, kamu masih orang luar.
+SCENE 05 (chapter card: RUMAH TANPA JENDELA) (length 54.2s)
+  0.40  Level empat: rumah tanpa jendela.
+  3.71  Namanya mbaru niang.
+  5.96  Mbaru artinya rumah, niang artinya tinggi dan bulat.
+  9.99  Dalam bentuk aslinya, rumah ini hanya punya satu pintu, dan tidak punya jendela sama sekali.
+  16.21  Di dalamnya gelap.
+  18.41  Setiap rumah dihuni sekitar enam keluarga, dan rumah utama delapan keluarga.
+  23.65  Mereka tinggal di lantai paling bawah.
+  26.52  Di atasnya ada loteng untuk makanan.
+  29.39  Di atasnya lagi, benih untuk musim tanam berikutnya.
+  33.38  Lantai keempat menyimpan cadangan kalau kemarau datang.
+  37.04  Jadi, setiap malam orang tidur di bawah persediaan hidup mereka sendiri.
+  42.06  Dan paling atas, di ujung kerucut, ada satu ruang kecil yang bukan untuk orang hidup.
+  47.80  Namanya hekang kode.
+  50.06  Di situ sesaji untuk leluhur diletakkan.
+SCENE 06 (chapter card: GEMPA) (length 47.1s)
+  0.40  Level lima: gempa.
+  3.11  Flores sering diguncang gempa, dan rumah setinggi ini kelihatannya mudah sekali roboh.
+  8.40  Apalagi kalau kamu tahu rahasianya: rangkanya tidak dipaku.
+  12.84  Kayu dan bambu hanya diikat dengan tali.
+  15.96  Kedengarannya lemah.
+  18.06  Kenyataannya justru sebaliknya.
+  20.75  Karena tidak dipaku, rangka rumah ini tidak kaku.
+  24.58  Saat tanah bergerak, rumahnya ikut bergoyang, lalu diam kembali.
+  29.63  Kayunya dari hutan sekitar, atapnya dari daun lontar dan serat.
+  34.18  Orang yang merancangnya mungkin tidak pernah menulis satu angka pun.
+  38.10  Mereka hanya mengingat, lalu mengajarkan.
+  41.56  Simpan kalimat itu baik-baik, karena nanti akan menjadi masalah besar.
+SCENE 07 (chapter card: PELARIAN) (length 53.6s)
+  0.40  Level enam: pelarian.
+  3.16  Dari mana mereka datang?
+  5.35  Menurut cerita warga, leluhur mereka bernama Empo Maro, dan ia berasal dari Minangkabau, di Sumatra.
+  12.53  Ia difitnah di kampungnya, dan orang-orang ingin membunuhnya.
+  16.90  Maka ia pergi lewat laut.
+  19.48  Ia singgah di Gowa, berpindah lagi, menemukan istri, lalu berpindah lagi.
+  25.40  Setiap tempat hanya sementara.
+  28.03  Sampai pada suatu malam ia bermimpi.
+  31.08  Dalam satu versi, seorang tua menyuruhnya menetap di Wae Rebo.
+  35.64  Dalam versi lain, petunjuk itu datang lewat seekor musang.
+  39.93  Kapan semua itu terjadi, tidak ada yang tahu pasti.
+  43.93  Tetapi sekarang letak kampung ini terasa masuk akal.
+  47.42  Kalau kamu lari dari orang yang ingin membunuhmu, kamu memang akan memilih tempat seperti ini.
+SCENE 08 (chapter card: DARAH) (length 50.1s)
+  0.40  Level tujuh: darah.
+  3.20  Setahun sekali, kampung ini berubah.
+  6.55  Upacaranya bernama penti, ucapan syukur untuk panen.
+  10.83  Kerabat yang merantau pulang.
+  13.28  Semuanya dimulai jam enam pagi di mata air.
+  16.69  Lalu doa berpindah ke depan kampung, supaya roh jahat tidak masuk, dan berakhir di halaman belakang.
+  22.98  Di puncaknya, dua ekor babi disembelih, dan tetua membaca masa depan dari darahnya.
+  29.02  Setelah itu, giliran manusia.
+  32.24  Dua laki-laki berhadapan di halaman.
+  35.12  Satu memegang cambuk, satu memegang perisai.
+  38.88  Namanya caci.
+  40.90  Kulit bisa robek, dan itu bukan kecelakaan.
+  44.54  Warga percaya, darah yang jatuh ke tanah membuat ladang mereka subur.
+SCENE 09 (chapter card: PINTU TERTUTUP) (length 53.6s)
+  0.40  Level delapan: pintu tertutup.
+  3.50  Kampung ini menjadi terkenal.
+  6.03  Pada tahun 2013, ada sekitar seribu seratus kunjungan.
+  10.70  Beberapa tahun kemudian, rata-rata tujuh ribu delapan ratus dalam setahun.
+  15.89  Uang mengalir masuk.
+  18.06  Lalu, pada 16 Maret 2020, Wae Rebo ditutup karena pandemi.
+  23.66  Sampai Oktober 2021, tidak ada satu pun tamu.
+  28.11  Banyak tempat wisata lumpuh.
+  30.66  Wae Rebo tidak.
+  32.69  Sejak awal, warga sudah punya kesepakatan: kebun tetap nomor satu, wisata hanya tambahan.
+  39.44  Para ibu yang mengurus tamu pun bergiliran, hanya satu atau dua hari dalam seminggu.
+  44.65  Jadi ketika dunia berhenti, kopi tetap dipetik.
+  48.59  Mereka hidup dari tanah mereka sendiri, seperti sebelumnya.
+SCENE 10 (chapter card: ANAK-ANAK) (length 44.1s)
+  0.40  Level sembilan: anak-anak.
+  3.37  Ini ketakutan yang tidak bersuara.
+  6.25  Di Wae Rebo, kebun ada, air ada, rumah ada.
+  11.22  Tetapi begitu seorang anak berumur tujuh tahun, ia harus sekolah, dan sekolahnya ada di bawah gunung.
+  17.79  Maka keluarganya ikut turun, ke Denge atau ke Dintor.
+  21.96  Ada empat puluh empat keluarga yang tercatat di kampung ini, tetapi tidak semuanya tinggal di sini sepanjang tahun.
+  28.43  Sekarang ingat lagi bagaimana rumah itu dibangun.
+  31.81  Tidak ada gambar.
+  33.84  Tidak ada buku.
+  35.82  Semuanya ada di kepala orang tua.
+  38.59  Kalau anak-anak tumbuh di tempat lain, siapa yang akan menghafal ikatannya?
+SCENE 11 (chapter card: TINGGAL EMPAT) (length 50.6s)
+  0.40  Level sepuluh: tinggal empat.
+  3.46  Sampai tahun enam puluhan, rumah seperti ini masih mudah ditemukan di Manggarai.
+  8.62  Lalu orang mulai membangun rumah biasa, dan satu per satu kerucut itu hilang.
+  13.62  Pada akhirnya, yang masih bertahan hanya di Todo dan di Wae Rebo.
+  18.23  Pada tahun sembilan puluhan, sebagian rumah di Wae Rebo pun roboh.
+  22.88  Dan ketika para arsitek dari Jakarta datang pada tahun 2008, mereka menghitung.
+  28.57  Satu, dua, tiga, empat.
+  32.69  Padahal menurut warga, seharusnya tujuh.
+  36.30  Tiga rumah sudah tidak ada.
+  38.72  Pikirkan artinya.
+  40.88  Kalau rumah terakhir roboh, dan orang tua terakhir yang ingat caranya meninggal, tidak ada lagi yang bisa membangunnya.
+  47.42  Di mana pun di dunia ini.
+SCENE 12 (length 63.4s)
+  0.40  Yang terjadi setelah itu jarang terjadi.
+  3.45  Yang dibangun bukan rumah model baru, tetapi rumah yang sama, dengan cara yang lama.
+  9.12  Warga, arsitek, dan para pendukung mengerjakannya bersama, supaya ilmunya tidak hilang.
+  15.81  Dan rumah-rumah itu berdiri lagi, satu demi satu.
+  19.91  Pada tahun 2012, pekerjaan itu mendapat penghargaan tertinggi dari UNESCO Asia Pasifik untuk pelestarian warisan budaya.
+  27.54  Tetapi hadiah yang sebenarnya ada di sini, di halaman ini.
+  31.84  Lima, enam, tujuh.
+  35.06  Lalu, kenapa harus tujuh?
+  37.95  Lihat ke sekeliling.
+  40.11  Ada tujuh puncak gunung yang mengelilingi kampung ini, dan warga percaya, puncak-puncak itulah yang menjaga mereka.
+  47.12  Satu rumah untuk satu gunung.
+  49.76  Listrik di sini hanya menyala dari jam enam sampai jam sepuluh malam.
+  54.14  Setelah itu gelap, dan bintang keluar semua.
+  57.73  Tujuh kerucut, tujuh puncak.
+  60.75  Lengkap lagi.
