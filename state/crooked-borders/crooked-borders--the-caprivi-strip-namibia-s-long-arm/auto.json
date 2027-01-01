@@ -26,45 +26,48 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T12:49:07.436Z",
+   "at": "2027-01-01T19:58:51.108Z",
    "note": "written from the sources",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2027-01-01T12:49:07.439Z",
+   "at": "2027-01-01T19:58:51.111Z",
    "error": null,
-   "note": "read and approved"
+   "note": "read and approved",
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T12:53:13.757Z",
-   "at": "2027-01-01T12:55:02.437Z",
+   "at": "2027-01-01T19:58:51.112Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 8.9
    },
-   "seconds": 109
+   "seconds": 109,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T12:56:06.373Z",
-   "at": "2027-01-01T13:18:53.468Z",
+   "at": "2027-01-01T19:58:51.113Z",
    "result": {
     "photos": 140,
     "searched": 40
    },
-   "seconds": 1366
+   "seconds": 1366,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T14:18:16.970Z",
-   "at": "2027-01-01T14:18:34.389Z",
+   "at": "2027-01-01T19:58:51.115Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 12,
@@ -73,41 +76,45 @@
     "skipped": null,
     "clips": 0
    },
-   "seconds": 17
+   "seconds": 17,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-01T15:03:11.099Z",
+   "at": "2027-01-01T19:58:51.116Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 75 shots · 8.9 min · real 46% · AI 13% · graphics 22% · stock 19% · 14 video clips (real ≥ 33% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2027-01-01T15:31:14.068Z",
-   "at": "2027-01-01T16:06:52.235Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-caprivi-strip-namibia-s-long-arm/draft-preview.mp4",
-    "realPct": 76,
-    "aiPct": 2,
-    "warnings": 9,
-    "summary": "81 shots · 8.9 min · real 76% · AI 2% · graphics 17% · stock 5% · 4 video clips · 11 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 2137
+   "request": null,
+   "at": "2027-01-01T19:58:51.117Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2027-01-01T16:06:52.236Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T19:58:51.119Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T19:58:51.121Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T19:58:51.122Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T19:58:51.123Z"
   }
  },
  "log": [
@@ -202,5 +209,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 75 shots · 8.9 min · real 46% · AI 13% · graphics 22% · stock 19% · 14 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T16:06:52.236Z"
+ "updated": "2027-01-01T19:58:51.124Z"
 }

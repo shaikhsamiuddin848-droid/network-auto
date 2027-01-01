@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:13:18.150Z",
+ "updated": "2027-01-01T20:25:47.189Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4474,20 +4474,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T16:06:52.236Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2027-01-01T19:58:51.117Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Why Namibia Has a Long Arm Across Africa",
-   "updated": "2027-01-01T16:06:52.236Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-caprivi-strip-namibia-s-long-arm/draft-preview.mp4",
+   "updated": "2027-01-01T19:58:51.124Z",
+   "preview": null,
    "final": null
   },
   {
