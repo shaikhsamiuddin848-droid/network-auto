@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/hairpin/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Black Vortex",
+   "file": "Black Vortex.mp3",
+   "slug": "blackvortex",
+   "feel": "Action, Aggressive, Dark, Driving, Epic, Intense, Suspenseful",
+   "length": "00:02:50"
+  },
+  {
+   "role": "lift",
+   "title": "Super Power Cool Dude",
+   "file": "Super Power Cool Dude.mp3",
+   "slug": "superpowercooldude",
+   "feel": "Action, Driving, Uplifting",
+   "length": "00:03:56"
+  },
+  {
+   "role": "tension",
+   "title": "Aggressor",
+   "file": "Aggressor.mp3",
+   "slug": "aggressor",
+   "feel": "Action, Driving, Dark",
+   "length": "00:03:59"
+  },
+  {
+   "role": "low",
+   "title": "Dub Feral",
+   "file": "Dub Feral.mp3",
+   "slug": "dubferal",
+   "feel": "Calming, Dark, Grooving, Relaxed",
+   "length": "00:03:53"
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "mile-marker",
+  "displayName": "Mile Marker",
+  "generatedBy": "projects/network-auto/gen-channels.mjs",
+  "generated": "2027-01-01",
+  "handle": "(not created yet: the user creates the YouTube channel and tells Claude the handle)",
+  "portfolioNo": 102,
+  "wave": "W1",
+  "engine": "E2 Survival-Recon",
+  "lang": "EN",
+  "language": "English — American English spelling; miles/feet first with metric after; numbers written the way they are read aloud.",
+  "audience": "United States first, English-speaking worldwide second",
+  "niche": "D17 Dashcam & roads",
+  "angle": "Highway, tunnel, bridge and bus disasters, mile by mile",
+  "type": "evergreen",
+  "style": "footage",
+  "description": "Mile Marker: Highway, tunnel, bridge and bus disasters, mile by mile. Faceless, voiceover only (no AI avatar or presenter). Format \"MILE BY MILE\": a green road sign counts down the miles to the crash, then the lessons are posted as new signs.",
+  "minMinutes": 9,
+  "targetMinutes": [
+    9,
+    11
+  ],
+  "script": {
+    "wordsRange": [
+      1201,
+      1627
+    ],
+    "wordsTarget": 1414,
+    "scenes": [
+      14,
+      22
+    ],
+    "renders": [
+      30,
+      55
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "id": "en-US-ChristopherNeural",
+    "rate": "-7%",
+    "pitch": "-5Hz",
+    "name": "Christopher (free Microsoft en-US, -7%, -5Hz)",
+    "speed": 1,
+    "wpm": 145,
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_8jAuCTOg7BDOOZmw3vZy",
+      "name": "Stu Little - Warm Scottish (Ayrshire)",
+      "speed": 1,
+      "wpm": 145,
+      "note": "Picked for E2 (engine fit) by projects/network-auto/voices/assign.mjs from the ai33 English catalog; used by this channel only. Test lines: projects/network-auto/voices/test/"
+    }
+  },
+  "music": {
+    "folder": "music/mile-marker",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "moods": [
+      "tension",
+      "cold ambient",
+      "hope"
+    ],
+    "note": "Own set in music/<id>/ (CC BY Kevin MacLeod tracks, credited); until it exists the engine pool music/network/<engine>/ is used. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "format": {
+    "name": "MILE BY MILE",
+    "spine": "a green road sign counts down the miles to the crash, then the lessons are posted as new signs",
+    "chapterWord": "MILE",
+    "chapterStyle": "plate",
+    "signature": [
+      {
+        "kind": "counter",
+        "labels": [
+          "MILES LEFT"
+        ]
+      },
+      {
+        "kind": "checklist",
+        "labels": [
+          "ROAD",
+          "WEATHER",
+          "DRIVER",
+          "WHAT CHANGED"
+        ]
+      }
+    ],
+    "endLine": "SUBSCRIBE",
+    "reconLabel": "AI RECONSTRUCTION"
+  },
+  "look": {
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "realMin": 25,
+    "feel": "a green road sign counts down the miles to the crash, then the lessons are posted as new signs"
+  },
+  "thumbnail": "one big focal picture, 2–4 words in Overpass (#f7f9f4 with one word in #fcd116), the channel's own colours; no arrows, red circles, real faces made by AI, logos or fake news bars.",
+  "titleFormula": "honest curiosity, ≤ 60 characters, never SHOCKING / BREAKING / ALL CAPS / emoji",
+  "projectsDir": "projects/mile-marker",
+  "outputDir": "output/mile-marker",
+  "publish": {
+    "tags": [
+      "Mile Marker"
+    ],
+    "hashtags": [
+      "#MileMarker"
+    ],
+    "footer": "Mile Marker: Highway, tunnel, bridge and bus disasters, mile by mile.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "AI images in this video are reconstructions, tagged on screen; no real person is AI-generated. Every fact comes from the sources listed below."
+  },
+  "brand": {
+    "colors": {
+      "bg": "#0b2419",
+      "surface": "#143d2b",
+      "text": "#f7f9f4",
+      "muted": "#a7c2b3",
+      "accent": "#fcd116",
+      "accent2": "#ff6a3d"
+    },
+    "fonts": {
+      "title": "Overpass",
+      "text": "Public Sans",
+      "data": "Overpass Mono"
+    },
+    "mark": "Mile Marker",
+    "kit": "graphics/assets/network/nw.js (themed by this profile)"
+  }
+}

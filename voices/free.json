@@ -601,6 +601,30 @@
    "rate": "-3%",
    "pitch": "-6Hz",
    "name": "Ahmet (free Microsoft tr-TR, -3%, -6Hz)"
+  },
+  "dashcam-decoded": {
+   "id": "en-US-EricNeural",
+   "rate": "-2%",
+   "pitch": "-4Hz",
+   "name": "Eric (free Microsoft en-US, -2%, -4Hz)"
+  },
+  "mile-marker": {
+   "id": "en-US-ChristopherNeural",
+   "rate": "-7%",
+   "pitch": "-5Hz",
+   "name": "Christopher (free Microsoft en-US, -7%, -5Hz)"
+  },
+  "hairpin": {
+   "id": "en-US-AndrewMultilingualNeural",
+   "rate": "-5%",
+   "pitch": "+5Hz",
+   "name": "Andrew 2 (free Microsoft en-US, -5%, +5Hz)"
+  },
+  "blind-spot": {
+   "id": "en-US-EmmaNeural",
+   "rate": "-5%",
+   "pitch": "+5Hz",
+   "name": "Emma (free Microsoft en-US, -5%, +5Hz)"
   }
  }
 }

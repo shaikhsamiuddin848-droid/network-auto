@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/mile-marker/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "As I Figure",
+   "file": "As I Figure.mp3",
+   "slug": "asifigure",
+   "feel": "Dark",
+   "length": "00:03:37"
+  },
+  {
+   "role": "lift",
+   "title": "Mana Two - Part 1",
+   "file": "Mana Two - Part 1.mp3",
+   "slug": "manatwopart1",
+   "feel": "Calming, Relaxed",
+   "length": "00:03:54"
+  },
+  {
+   "role": "tension",
+   "title": "Enter the Maze",
+   "file": "Enter the Maze.mp3",
+   "slug": "enterthemaze",
+   "feel": "Intense, Mysterious, Suspenseful",
+   "length": "00:02:58"
+  },
+  {
+   "role": "low",
+   "title": "Gypsy Shoegazer",
+   "file": "Gypsy Shoegazer.mp3",
+   "slug": "gypsyshoegazer",
+   "feel": "Calming, Dark, Eerie, Somber",
+   "length": "00:04:20"
+  }
+ ]
+}

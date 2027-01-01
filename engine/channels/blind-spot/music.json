@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/blind-spot/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Thatched Villagers",
+   "file": "Thatched Villagers.mp3",
+   "slug": "thatchedvillagers",
+   "feel": "Bouncy, Bright",
+   "length": "00:04:05"
+  },
+  {
+   "role": "lift",
+   "title": "Grand Dark Waltz Moderato",
+   "file": "Grand Dark Waltz Moderato.mp3",
+   "slug": "granddarkwaltzmoderato",
+   "feel": "Relaxed, Calming, Grooving",
+   "length": "00:08:28"
+  },
+  {
+   "role": "tension",
+   "title": "Burn The World Waltz",
+   "file": "Burn The World Waltz .mp3",
+   "slug": "burntheworldwaltz",
+   "feel": "Aggressive, Driving, Intense",
+   "length": "00:03:20"
+  },
+  {
+   "role": "low",
+   "title": "Cloud Dancer",
+   "file": "Cloud Dancer.mp3",
+   "slug": "clouddancer",
+   "feel": "Grooving, Bouncy, Bright",
+   "length": "00:03:40"
+  }
+ ]
+}

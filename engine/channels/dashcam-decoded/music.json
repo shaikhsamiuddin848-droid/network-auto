@@ -1,0 +1,38 @@
+{
+ "license": "Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)",
+ "note": "Used by this channel only. Downloaded on first use into music/dashcam-decoded/",
+ "tracks": [
+  {
+   "role": "main",
+   "title": "Bass Walker",
+   "file": "Bass Walker.mp3",
+   "slug": "basswalker",
+   "feel": "Dark, Grooving, Mysterious",
+   "length": "00:02:42"
+  },
+  {
+   "role": "lift",
+   "title": "Numinous Shine",
+   "file": "Numinous Shine.mp3",
+   "slug": "numinousshine",
+   "feel": "Bright, Uplifting, Relaxed",
+   "length": "00:04:18"
+  },
+  {
+   "role": "tension",
+   "title": "Future Gladiator",
+   "file": "Future Gladiator.mp3",
+   "slug": "futuregladiator",
+   "feel": "Aggressive, Dark, Driving, Epic, Mysterious, Unnerving",
+   "length": "00:03:37"
+  },
+  {
+   "role": "low",
+   "title": "With a Creation",
+   "file": "With a Creation.mp3",
+   "slug": "withacreation",
+   "feel": "Dark, Eerie, Mystical, Unnerving",
+   "length": "00:05:15"
+  }
+ ]
+}

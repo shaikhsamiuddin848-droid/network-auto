@@ -742,5 +742,37 @@
     "gender": "female",
     "picked": "for E1 (engine fit)",
     "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/17d39b7c94ee480ea42e2ab4271aa4ca/voices/GPiCooFeyb3hGsYkjFLx/RJYP1pNik5FCyDoJURvV.mp3"
+  },
+  "dashcam-decoded": {
+    "id": "elevenlabs_CgqHbjA6P2oCoEHjZguu",
+    "name": "Lloyd - Warm Storyteller",
+    "lang": "en",
+    "gender": "male",
+    "picked": "for E1 (engine fit)",
+    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/c6cc2b49567343fc9464bfeb336ecbf0/voices/CgqHbjA6P2oCoEHjZguu/ca8ea101-5ffc-4a2d-931d-d05d7fc91853.mp3"
+  },
+  "mile-marker": {
+    "id": "elevenlabs_8jAuCTOg7BDOOZmw3vZy",
+    "name": "Stu Little - Warm Scottish (Ayrshire)",
+    "lang": "en",
+    "gender": "male",
+    "picked": "for E2 (engine fit)",
+    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1ef555915cd54617ba6750bc3c25e46c/voices/8jAuCTOg7BDOOZmw3vZy/8fa3268c-126f-4d69-b322-0e2045034b07.mp3"
+  },
+  "hairpin": {
+    "id": "elevenlabs_Rs8TsMiKWMBhFhGSEQIx",
+    "name": "Seema - Indian English Narrator",
+    "lang": "en",
+    "gender": "female",
+    "picked": "for E4",
+    "preview": "https://api.us.elevenlabs.io/v1/voices/Rs8TsMiKWMBhFhGSEQIx/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1OTU4MzFhY2ZmNmQ0MDgxODQ5NDYzNWY5ODM1MTMxNiIsImZpbGVuYW1lIjoiODBlMzMyNDgtZTgxYy00NjE1LTlmOGItOTFlZDg3YTdmZDk4Lm1wMyIsInRpbWVzdGFtcCI6MTc5Nzk0ODAwMDAwMDAwMH0%3D"
+  },
+  "blind-spot": {
+    "id": "elevenlabs_1Gz3iU3OxmJyC1qzVxWr",
+    "name": "Ululu - Warm & Cheerful Storyteller",
+    "lang": "en",
+    "gender": "female",
+    "picked": "for E3 (engine fit)",
+    "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/9fc76b373112474fa6fdb67b25c6f75a/voices/1Gz3iU3OxmJyC1qzVxWr/0bcf9ffe-81da-4136-8269-29653a6f70ef.mp3"
   }
 }

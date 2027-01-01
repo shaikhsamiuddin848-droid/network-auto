@@ -100,6 +100,10 @@ export const LOOKS = {
   "tiny-engineering": ["#f7f7f2", "#e5e7df", "#16181d", "#666b73", "#ff6b00", "#1f5fbf", "Archivo Black", "Archivo", "JetBrains Mono", "PART", "box", "scan:INSIDE; num:TOLERANCE; checklist:HOW IT WORKS"],
   "stolen-canvas": ["#1c1013", "#35191f", "#faf0e2", "#cfae9f", "#d8b35a", "#7ea3a1", "Playfair Display", "EB Garamond", "Courier Prime", "LOT", "frame", "card:THE WORK; stamp:STOLEN|RECOVERED|FAKE; scan:UNDER THE PAINT"],
   "maple-street": ["#1b1712", "#322a20", "#fbf1e2", "#c3b196", "#d9713c", "#6f9ab0", "Playfair Display SC", "Libre Franklin", "Fira Mono", "HOUSE", "plate", "stamp:TO BE CONTINUED"],
+  "dashcam-decoded": ["#0a0e10", "#172024", "#f0f5f2", "#8fa19c", "#d7ff3e", "#ff3838", "Quantico", "IBM Plex Sans", "Share Tech Mono", "FRAME", "box", "timeline:SECOND BY SECOND; scan:CAMERA; stamp:CONFIRMED|FALSE"],
+  "mile-marker": ["#0b2419", "#143d2b", "#f7f9f4", "#a7c2b3", "#fcd116", "#ff6a3d", "Overpass", "Public Sans", "Overpass Mono", "MILE", "plate", "counter:MILES LEFT; checklist:ROAD|WEATHER|DRIVER|WHAT CHANGED"],
+  "hairpin": ["#1a1526", "#2c2440", "#fdf3ea", "#b5a6c4", "#ff7b54", "#6fc3b2", "Contrail One", "Cabin", "DM Mono", "BEND", "tab", "counter:BEND; meter:GRADIENT|WIDTH|DROP"],
+  "blind-spot": ["#eaf4ff", "#cfe4f7", "#13233a", "#5b708a", "#ff5400", "#0a7e8c", "Racing Sans One", "Figtree", "Sometype Mono", "LANE", "bar", "meter:STOPPING DISTANCE; bars:BEFORE|AFTER; versus:MYTH|FACT"],
 };
 // signature string → [{ kind, labels: [..] }]
 export const parseSig = (s) => String(s || "").split(";").map((x) => x.trim()).filter(Boolean).map((x) => { const i = x.indexOf(":"); return { kind: x.slice(0, i).trim(), labels: x.slice(i + 1).split("|").map((l) => l.trim()) }; });
