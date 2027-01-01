@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:27:27.792Z",
+ "updated": "2027-01-01T10:30:49.575Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4274,7 +4274,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4282,13 +4282,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T10:25:59.700Z",
+   "since": "2027-01-01T10:28:18.827Z",
    "stage": "renders",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "error": null,
    "title": "Why The Gambia Is Shaped Like a River",
-   "updated": "2027-01-01T10:25:59.700Z",
+   "updated": "2027-01-01T10:28:18.827Z",
    "preview": null,
    "final": null
   },
@@ -4305,7 +4305,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4315,13 +4315,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T10:06:25.973Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "Valle de la Luna: lo que se esconde bajo la sal",
-   "updated": "2027-01-01T10:06:25.973Z",
+   "updated": "2027-01-01T10:30:17.672Z",
    "preview": null,
    "final": null
   },
