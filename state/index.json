@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:35:00.002Z",
+ "updated": "2027-01-01T17:46:39.929Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4539,20 +4539,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T17:25:40.365Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "The Average Rent Is $1,545. Here's Who Gets It.",
-   "updated": "2027-01-01T17:25:40.366Z",
+   "updated": "2027-01-01T17:32:47.575Z",
    "preview": null,
    "final": null
   },
