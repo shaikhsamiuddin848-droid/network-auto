@@ -25,7 +25,7 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T09:20:02.959Z",
+   "at": "2027-01-01T09:34:44.559Z",
    "error": null,
    "request": null,
    "note": "longer script, written from the sources"
@@ -34,14 +34,14 @@
    "status": "done",
    "error": null,
    "note": "longer script, written from the sources",
-   "at": "2027-01-01T09:20:02.963Z",
+   "at": "2027-01-01T09:34:44.561Z",
    "request": null
   },
   "voice": {
    "status": "todo",
    "error": null,
    "started": "2027-01-01T07:13:13.939Z",
-   "at": "2027-01-01T09:20:02.965Z",
+   "at": "2027-01-01T09:34:44.563Z",
    "note": "script made longer",
    "result": {
     "credits": 0,
@@ -54,7 +54,7 @@
    "status": "todo",
    "error": null,
    "started": "2027-01-01T07:20:46.352Z",
-   "at": "2027-01-01T09:20:02.968Z",
+   "at": "2027-01-01T09:34:44.565Z",
    "result": {
     "photos": 140,
     "searched": 36
@@ -67,7 +67,7 @@
    "status": "todo",
    "error": null,
    "started": "2027-01-01T09:18:24.461Z",
-   "at": "2027-01-01T09:20:02.970Z",
+   "at": "2027-01-01T09:34:44.566Z",
    "note": "script made longer",
    "result": {
     "ai": 35,
@@ -81,7 +81,7 @@
   },
   "plan": {
    "status": "todo",
-   "at": "2027-01-01T09:20:02.973Z",
+   "at": "2027-01-01T09:34:44.568Z",
    "error": null,
    "request": null,
    "note": "script made longer"
@@ -91,7 +91,7 @@
    "error": null,
    "request": null,
    "note": "script made longer",
-   "at": "2027-01-01T09:20:02.976Z"
+   "at": "2027-01-01T09:34:44.569Z"
   },
   "approve_draft": {
    "status": "todo"
@@ -161,7 +161,42 @@
    "at": "2027-01-01T09:20:02.976Z",
    "stage": "draft",
    "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T09:34:44.559Z",
+   "stage": "factcheck",
+   "note": "longer script, written from the sources"
+  },
+  {
+   "at": "2027-01-01T09:34:44.561Z",
+   "stage": "approve_script",
+   "note": "longer script, written from the sources"
+  },
+  {
+   "at": "2027-01-01T09:34:44.563Z",
+   "stage": "voice",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T09:34:44.565Z",
+   "stage": "photos",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T09:34:44.566Z",
+   "stage": "renders",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T09:34:44.568Z",
+   "stage": "plan",
+   "note": "script made longer"
+  },
+  {
+   "at": "2027-01-01T09:34:44.569Z",
+   "stage": "draft",
+   "note": "script made longer"
   }
  ],
- "updated": "2027-01-01T09:20:02.976Z"
+ "updated": "2027-01-01T09:34:44.569Z"
 }
