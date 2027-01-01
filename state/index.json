@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:23:57.473Z",
+ "updated": "2027-01-01T14:30:34.930Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4504,8 +4504,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4513,13 +4513,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2027-01-01T14:30:13.877Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Why a Normal House Now Costs Five Years of Pay",
-   "updated": "2027-01-01T14:09:43.661Z",
+   "updated": "2027-01-01T14:30:13.877Z",
    "preview": null,
    "final": null
   },
