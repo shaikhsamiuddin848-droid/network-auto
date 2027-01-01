@@ -26,22 +26,23 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T12:32:38.173Z",
+   "at": "2027-01-01T14:18:11.477Z",
    "note": "rewritten from the sources",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-31T12:32:38.179Z",
+   "at": "2027-01-01T14:18:11.481Z",
    "note": "read and approved",
-   "error": null
+   "error": null,
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T10:09:19.112Z",
-   "at": "2027-01-01T10:12:34.330Z",
+   "at": "2027-01-01T14:18:11.483Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
@@ -54,18 +55,19 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T12:49:56.404Z",
-   "at": "2026-12-31T13:29:11.987Z",
+   "at": "2027-01-01T14:18:11.485Z",
    "result": {
     "photos": 140,
     "searched": 46
    },
-   "seconds": 2354
+   "seconds": 2354,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T14:38:17.071Z",
-   "at": "2026-12-31T14:38:30.888Z",
+   "at": "2027-01-01T14:18:11.487Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 14,
@@ -74,43 +76,46 @@
     "skipped": null,
     "clips": 0
    },
-   "seconds": 14
+   "seconds": 14,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-01T11:06:38.845Z",
+   "at": "2027-01-01T14:18:11.489Z",
    "error": null,
    "request": null,
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 138 shots · 11.6 min · real 77% · AI 9% · graphics -1% · stock 15% · 21 video clips (real ≥ 33% required)"
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "request": null,
    "note": "script made shorter",
-   "at": "2027-01-01T12:13:27.457Z",
-   "started": "2027-01-01T11:29:05.356Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--roraima-the-island-in-the-sky/draft-preview.mp4",
-    "realPct": 86,
-    "aiPct": 7,
-    "warnings": 21,
-    "summary": "138 shots · 11.6 min · real 86% · AI 7% · graphics -1% · stock 8% · 11 video clips · 18 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 2661
+   "at": "2027-01-01T14:18:11.492Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2027-01-01T12:13:27.506Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T14:18:11.496Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T14:18:11.498Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T14:18:11.500Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T14:18:11.503Z"
   }
  },
  "log": [
@@ -230,5 +235,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 138 shots · 11.6 min · real 77% · AI 9% · graphics -1% · stock 15% · 21 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T12:13:27.506Z"
+ "updated": "2027-01-01T14:18:11.503Z"
 }
