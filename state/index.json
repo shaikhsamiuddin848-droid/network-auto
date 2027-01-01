@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:32:30.130Z",
+ "updated": "2027-01-01T12:33:19.069Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4435,8 +4435,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "done",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4447,13 +4447,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T12:28:11.988Z",
-   "stage": "factcheck",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "voice",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
-   "title": null,
-   "updated": "2027-01-01T12:28:11.988Z",
+   "title": "Why One College Textbook Can Cost $400",
+   "updated": "2027-01-01T12:33:11.010Z",
    "preview": null,
    "final": null
   }
