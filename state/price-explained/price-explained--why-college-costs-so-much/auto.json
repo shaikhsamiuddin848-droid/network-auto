@@ -51,23 +51,23 @@
    "request": null
   },
   "photos": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "started": "2027-01-01T07:20:46.352Z",
-   "at": "2027-01-01T09:34:44.565Z",
+   "started": "2027-01-01T10:05:02.812Z",
+   "at": "2027-01-01T10:10:15.652Z",
    "result": {
     "photos": 140,
     "searched": 36
    },
-   "seconds": 1306,
+   "seconds": 311,
    "request": null,
    "note": "script made longer"
   },
   "renders": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "started": "2027-01-01T09:18:24.461Z",
-   "at": "2027-01-01T09:34:44.566Z",
+   "started": "2027-01-01T10:10:15.652Z",
+   "at": "2027-01-01T10:10:27.325Z",
    "note": "script made longer",
    "result": {
     "ai": 35,
@@ -76,12 +76,12 @@
     "skipped": null,
     "clips": 0
    },
-   "seconds": 23,
+   "seconds": 11,
    "request": null
   },
   "plan": {
-   "status": "todo",
-   "at": "2027-01-01T09:34:44.568Z",
+   "status": "waiting",
+   "at": "2027-01-01T10:10:27.326Z",
    "error": null,
    "request": null,
    "note": "script made longer"
@@ -203,5 +203,5 @@
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
   }
  ],
- "updated": "2027-01-01T09:53:26.838Z"
+ "updated": "2027-01-01T10:10:27.326Z"
 }

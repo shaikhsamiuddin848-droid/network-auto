@@ -1,0 +1,329 @@
+You are the picture editor for the faceless YouTube channel PRICE EXPLAINED (English, engine E3 Cartoon). Video: "Why a Year of College Costs $46,350".
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "PRICE TAG": giant tag cut down to $0, each cut a reason
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): num (PRICE TAG), bars (WHERE THE MONEY GOES).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 10% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 4–6 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: veranosensual, backedvibesclean, foxtalewaltzpart1instrumental, morning.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Kenyon College campus 1.jpg | Campus of Kenyon College in Gambier, Ohio, United States | 2024-04-10 | scene 1
+c002 | real | Ohio University Lecture Hall.jpg | A lecture hall in Morton Hall @ Ohio University | 2024-06-01 | scene 1
+c003 | real | Naval Station Rota holds college graduation ceremony (9696845).jpg | NAVAL STATION ROTA, Spain (May 15, 2026) Service and family members throw their caps into the air during a college gradu | Taken on 5 | scene 1
+c004 | real | Tulane University Campus, Uptown New Orleans, late 1970s 02.jpg | Tulane University Campus, Uptown New Orleans, late 1970s | circa 1978 | scene 2
+c005 | real | Mežciems, Gaiļezers hospital and buildings on Seda street.jpg | Mežciems, Gaiļezers hospital and buildings on Seda street, [198-] | 1980sdate  | scene 2
+c006 | real | Professor Olawale Ajose Lecture Theatre plaque at Obafemi Awolowo University.jpg | Professor Olawale Ajose Lecture Theatre plaque at Obafemi Awolowo University | 2026-09-02 | scene 3
+c007 | real | The Ciompi Quartet.jpg | The Ciompi Quartet in concert at Merkin Concert Hall, New York City in 2025 | 2025-02-20 | scene 3
+c008 | real | Louisiana State Capitol Building.jpg | Louisiana State Capitol in Baton Rouge. | 2012-12-30 | scene 4
+c009 | real | Coleus scutellarioides (cultivars) - Jardin universitaire Roger-Van den Hende, Q | Plectranthus scutellarioides, commonly known as coleus, is a species of flowering plant in the family Lamiaceae (the min | 2022-08-13 | scene 4
+c010 | real | Period car at UC Berkeley campus for the filming of the 2022 movie Oppenheimer.j | Period car at UC Berkeley campus for the filming of the 2022 movie Oppenheimer | 2022-05-20 | scene 4
+c011 | real | Statsbiblioteket læsesalen-2.jpg | A reading room in the State and University Library (Statsbiblioteket) in Aarhus, Denmark | 2017-04-04 | scene 5
+c012 | real | Rhode Island College Recreation Center.jpg | Rhode Island College Recreation Center | 2020-06-27 | scene 5
+c013 | real | Texas Christian University Stadium (20106230).jpg | Postcard: Texas Christian University Stadium, Fort Worth, Texas. The postcard features a photo of the stands at the stad | Unknown da | scene 5
+c014 | real | 2013 American Indian Higher Education Consortium Leadership Group Winter Meeting | Agriculture Secretary Tom Vilsack speaks during the U.S. Department of Agriculture and American Indian Higher Education  | Taken on 8 | scene 6
+c015 | real | Midland University Dining Hall side.jpg | Midland University Dining Hall side | 2025-04-13 | scene 7
+c016 | real | University of Oulu, Linnanmaa campus 20250524 019.jpg | A student apartment building at the Linnanmaa university campus in Oulu, Finland. It's located right next, or connected, | 2025-05-24 | scene 7
+c017 | real | USDA and Education Department Campus Visit to NOVA (20241107-USDA-FNS-PAS-0933). | La’Tonya White, Northern Virginia Community College Director of Financial Stability &amp; Advocacy, reads out statistics | Taken on 7 | scene 8
+c018 | real | WinterStudents0242.jpg | Students walking across the Middle Campus of Lake Forest College in winter, circa 1915. | circa 1915 | scene 9
+c019 | real | Kisaburō Ohara, Europe and Asia Octopus Map, 1904 Cornell CUL PJM 1145 01.jpg | An anti-Russian satirical map produced by a Japanese student at Keio University during the Russo-Japanese War. Manturia  | 1904date Q | scene 9
+c020 | real | Massasoit Community College Science Building.jpg | Massasoit Community College's Science Building opened in September 2026 | 2026-07-31 | scene 9
+c021 | real | Boone Pickens Stadium Graduation 2006.jpg | A section of the crowd at en:Boone Pickens Stadium, en:Oklahoma State University sometime before en:George W Bush's spee | 7 May 2006 | scene 10
+c022 | real | Coffeyville Community College Student Union.jpg | Coffeyville Community College Student Union | 2026-02-14 | scene 10
+c023 | real | J. Sargeant Reynolds Community College, Goochland Campus.jpg | J. Sargeant Reynolds Community College campus in Goochland County, Virginia. | 2026-01-19 | scene 11
+c024 | real | Stuttgart’s ‘Masked Class’ graduates (6674968).jpg | Stuttgart High School graduates toss their graduation caps during an outdoor, drive-in graduation ceremony at Panzer Bar | Taken on 2 | scene 12
+c025 | real | Lecture Hall, AKSU.jpg | An empty lecture hall | 2026-07-17 | scene 12
+c026 | real | Kenyon College campus 2.jpg | Campus of Kenyon College in Gambier, Ohio, United States | 2024-04-10 | scene 1
+c027 | real | Innopolis University Lecture Hall.jpg | An engaging academic environment as students gather in a lecture hall at Innopolis University. | 2023-08-21 | scene 1
+c028 | real | Sabrina Statue 2024 Graduation Reception.jpg | The Sabrina Statue wearing a cap and gown to celebrate the graduation of Amherst College's Class of 2024. | 2024-05-25 | scene 1
+c029 | real | Tulane University Campus, Uptown New Orleans, late 1970s 03.jpg | Tulane University Campus, Uptown New Orleans, late 1970s | circa 1978 | scene 2
+c030 | real | University of Texas at Arlington College of Business Administrator and Professor | University of Texas at Arlington College of Business Administrator and Professor Mark Eakin lecturing in classroom. | 2000-12 | scene 3
+c031 | real | 26892805605 478aa09068 o - Copy.jpg | The United States Air Force Band String Quartet held a special concert on May 8, 2016 for His Majesty King Norodom Siham | 2016-05-08 | scene 3
+c032 | real | Students at Lecture Hall.jpg | Students at Lecture Hall | 2024-11-30 | scene 3
+c033 | real | California State Capitol (top), NW view up.jpg | Northwest view up to the pediment, rotunda, and dome of the California State Capitol in Sacramento | Taken on 2 | scene 4
+c034 | real | Capitol at Dusk 2.jpg | US Capitol at dusk as seen from the eastern side | 2013-09-03 | scene 4
+c035 | real | UCBerkeleyCampus.jpg | Campus of the UC Berkeley in Berkeley, California, United States. Photo taken on Memorial Glade, showing the Doe Memoria | 2009-01-16 | scene 4
+c036 | real | University Library TUHH interior rotunda.jpg | Interior rotunda of the TU Hamburg University Library | 2026-09-01 | scene 5
+c037 | real | The Harp Recreation Center at Young Harris College in Young Harris, Ga.jpg | The Harp Recreation Center at Young Harris College in Young Harris, Ga. | 2023-04-02 | scene 5
+c038 | real | Cornell University - The Stadium.jpg | Photomechanical print (postcard) : collotype Divided back | circa 1925 | scene 5
+c039 | real | 2013 American Indian Higher Education Consortium Leadership Group Winter Meeting | U.S. Department of Agriculture (USDA) 1994 Program Director Lawrence Shorty, during the USDA and American Indian Higher  | Taken on 8 | scene 6
+c040 | real | Oxford College dormitory room n.d. (3200491650).jpg | Persistent URL: digital.lib.muohio.edu/u?/snyder,3934 Subject (TGM): Women's education; Interiors; Dormitories; Guitars; | 2009-01-15 | scene 7
+c041 | real | Yale University Commons dining hall.jpg | Yale University Commons dining hall, viewed from balcony | 2025-02-28 | scene 7
+c042 | real | HOAS Huippu student apartment building (Keski-Pasila, Helsinki, Finland) Jun 26, | Helsingin Keski-Pasilassa osoitteissa Höyrykatu 1, Tulistimenkatu 1 ja Veturitie 22 sijaitseva HOAS Huippu -opiskelija-a | 2026-06-26 | scene 7
+c043 | real | USDA and Education Department Campus Visit to NOVA (20241107-USDA-FNS-PAS-0219). | La’Tonya White, Northern Virginia Community College Director of Financial Stability &amp; Advocacy, gives remarks during | Taken on 7 | scene 8
+c044 | real | Student walking near newly constructed Texas Hall auditorium, Arlington State Co | Student walking near newly constructed Texas Hall auditorium, Arlington State College campus. | circa 1965 | scene 9
+c045 | real | Science Engineering and Technology building Howard Community College 2023-04-02  | The entrance to the Science, Engineering, and Technology building at Howard Community College. 10901 Little Patuxent Par | 2023-04-02 | scene 9
+c046 | real | E2B 25 Ceremony (9356682).jpg | U.S. and Republic of Korea Soldiers pose for a group with the crowd after receiving their Expert Soldier/Infantryman Bad | Taken on 2 | scene 10
+c047 | real | Mount Norwottuck in Autumn.jpg | Mount Norwottuck in the Mount Holyoke range, on the border between the towns of Amherst and Granby, Massachusetts. | 2008-10-15 | scene 11
+c048 | real | East Arkansas Community College, Wynne Campus.jpg | The Bill Thomas Building of the East Arkansas Community College, Wynne Campus in Wynne, Arkansas | 2020-08-20 | scene 11
+c049 | real | Program graduation party.jpg | Program participants celebrate their graduation with joy, tossing their caps into the air to mark the successful complet | 2023-07-05 | scene 12
+c050 | real | Empty lecture room at Dundee Uni due to strikes.jpg | Specifically at the Tower Building - T9, was supposed to have a politics module called Comparative Politics. | Taken on 2 | scene 12
+c051 | real | Champlain college campus.jpg | The central campus of Champlain College in Burlington, Vermont, United States. | 2009-02-01 | scene 1
+c052 | real | Bailey Hall - Cornell University Concert Hall 01.jpg | Bailey Hall was built in 1912, it represents Greek Revival architecture. It is the main concert hall for Cornell Univers | 2021-10-23 | scene 1
+c053 | real | Aviano celebrates Community College of the Air Force graduates (10036589).jpg | Community College of the Air Force graduates toss their caps into the air during a graduation ceremony at Aviano Air Bas | Taken on 1 | scene 1
+c054 | real | Tulane University Campus, Uptown New Orleans, late 1970s 01.jpg | Tulane University Campus, Uptown New Orleans, late 1970s | circa 1978 | scene 2
+c055 | real | Professor Olawale Ajose Lecture Theatre back entrance view at Obafemi Awolowo Un | Professor Olawale Ajose Lecture Theatre back entrance view at Obafemi Awolowo University | 2026-09-02 | scene 3
+c056 | real | Gordon String Quartet ad 1-25-30.jpg | Print advertisement from Musical America magazine announcing that the Gordon String Quartet was accepting bookings for t | 1930-01-25 | scene 3
+c057 | real | Empty Lecture Room Interior.jpg | An angled view looking across rows of empty wooden student seating towards the side windows and upper ceiling fans of th | 2026-07-17 | scene 3
+c058 | real | Campus WU EA DSC 1537w.jpg | Campus of the Vienna University of Economics and Business, building EA (Executive Academy), planned by NO.MAD Arquitecto | 2014-06-08 | scene 4
+c059 | real | UC Berkeley California campus people talking.jpg | UC Berkeley California campus people talking | 1980 | scene 4
+c060 | real | Red Rocks Community College Rec Center.jpg | Red Rocks Community College Recreation Center in Lakewood, Colorado | 2023-12-05 | scene 5
+c061 | real | University Stadium, University of New Mexico Lobos football stadium.jpg | University Stadium, University of New Mexico Lobos football stadium located in Albuquerque, NM | 2024-10-20 | scene 5
+c062 | real | 2013 American Indian Higher Education Consortium Leadership Group Winter Meeting | Blackfeet Community College President Billie Jo Kipp, Browning Montana, during the U.S. Department of Agriculture (USDA) | Taken on 8 | scene 6
+c063 | real | Federal Reserve Bank of New York 012.jpg | Federal Reserve Bank of New York | 2024-08-24 | scene 6
+c064 | real | Students in Oxford College dormitory room ca. 1900 (3200474314).jpg | Persistent URL: digital.lib.muohio.edu/u?/snyder,3844 Subject (TGM): Women's education; Interiors; Dormitories; Social l | circa 1900 | scene 7
+c065 | real | Risley Hall - Dining Room.jpg | Photographic print (postcard) Divided back | circa 1915 | scene 7
+c066 | real | HOAS Huippu student apartment building (Keski-Pasila, Helsinki, Finland) Apr 9,  | Helsingin Keski-Pasilassa osoitteissa Höyrykatu 1, Tulistimenkatu 1 ja Veturitie 22 sijaitseva HOAS Huippu -opiskelija-a | 2026-04-09 | scene 7
+c067 | real | USDA and Education Department Campus Visit to NOVA (20241107-USDA-FNS-PAS-0855). | La’Tonya White, Northern Virginia Community College Director of Financial Stability &amp; Advocacy, explains the layout  | Taken on 7 | scene 8
+c068 | real | Nunez Community College, Administration Building.jpg | Nunez Community College, Administration Building | 2025-12-01 | scene 9
+c069 | real | E2B 25 Ceremony (9356681).jpg | U.S. and Republic of Korea Soldiers pose for a group with the crowd after receiving their Expert Soldier/Infantryman Bad | Taken on 2 | scene 10
+c070 | real | Pacific Partnership 2025 Multinational Band performs for Palau Community College | KOROR, Palau (Sept. 30, 2025) - Pacific Partnership 2025 Multinational Band member Musician 3rd Class Taylor Yarbrough p | Taken on 3 | scene 10
+c071 | real | University College Cork campus in autumn..jpg | University College Cork campus in autumn. | 25 October | scene 11
+c072 | real | Austin Community College Highland Mall Campus 3.jpg | media center computers | 2017-06-29 | scene 11
+c073 | real | Curtis Lecture Halls interior view1 empty class.jpg | One of the large lecture halls hosted within the Curtis Lecture Halls building at York University. | 01/18/08 | scene 12
+c074 | real | Lecture Hall E.jpg |  | scene 1
+c075 | real | Graduation diploma, graduation cap and senior ring of Robert Paul Rowan (1000939 | Graduation diploma: Bachelor of Arts in History for Robert Paul Rowan; graduation cap and senior ring; Arlington State C | 1965-08 | scene 1
+c076 | real | Cornell University - North Campus area.jpg | Photomechanical print (postcard) : halftone, colored Divided back Printed by Dexter Press High Rise 5 is the tall buildi | 1975 | scene 2
+c077 | real | Bellevue Psychiatric Hospital old building.jpg | The original Bellevue Psychiatric Hospital building on First Avenue between 29th and 30th Streets in Kips Bay, Manhattan | Taken on 1 | scene 2
+c078 | real | Professor Olawale Ajose Lecture Theatre side view at Obafemi Awolowo University. | Professor Olawale Ajose Lecture Theatre side view at Obafemi Awolowo University | 2026-09-02 | scene 3
+c079 | real | Pacifica Quartet 2024.jpg | The Pacifica Quartet performs at the Library of Congress Stradivari Anniversary concert, December 18, 2024. Photo by Sha | 2024-12-18 | scene 3
+c080 | real | Trevallion Block (KNUST).jpg | It is part of the buildings that where students under the College of Arts and Built Environment go for lectures. | 2024-03-23 | scene 3
+c081 | real | Washington State Capitol Building (2025) - 0364.jpg | Detail of the Washington State Capitol Building in Olympia, Washington. | 2025-04-05 | scene 4
+c082 | real | Rutgers University-Busch Campus and Rutgers University-Livingston Campus census- | Geographic boundaries Rutgers University-Busch Campus and Rutgers University-Livingston Campus census-designated places  | 2021-07-01 | scene 4
+c083 | real | Escape artist busking UC Berkeley California campus 1980.jpg | Escape artist busking UC Berkeley California campus 1980 | 1980 | scene 4
+c084 | real | Cornell University - Interior, Uris Library 02.jpg | Photomechanical print (postcard) : poly-chrome Undivided back No. 7161 | 1905 | scene 5
+c085 | real | College Hill Recreation Center, College Hill, Cincinnati, OH (40109065373).jpg | College Hill Recreation Center, College Hill, Cincinnati, OH | 2019-02-09 | scene 5
+c086 | real | Lampang Rajabhat University Stadium 2024.jpg | Lampang Rajabhat University Stadium | 2025-07-22 | scene 5
+c087 | real | Department of Education flag Washington DC 2025-02-07 14-17-12.jpg | The Department of Education flag flying below a US flag outside the Lyndon Baines Johnson Department of Education buildi | 2025-02-07 | scene 6
+c088 | real | Federal Reserve Bank of New York 011.jpg | Federal Reserve Bank of New York | 2024-08-24 | scene 6
+c089 | real | Students in Oxford College dormitory room ca. 1900 (3195513202).jpg | Persistent URL: digital.lib.muohio.edu/u?/snyder,3518 Subject (TGM): Women's education; Interiors; Dormitories; Social l | circa 1900 | scene 7
+c090 | real | Midland University Augustine and Dining Hall.jpg | Midland University Augustine and Dining Hall. Both were developed around 1960. | 2025-04-13 | scene 7
+c091 | real | HOAS Gotlanninkatu student apartment building construction lot (Itäkeskus, Helsi | Helsingin Itäkeskukseen Gotlanninkadulle rakentuvan HOAS-opiskelija-asuintalon tontti rakennustöiden alettua 13. elokuut | 2026-08-13 | scene 7
+c092 | real | USDA and Education Department Campus Visit to NOVA (20241107-USDA-FNS-PAS-0836). | La’Tonya White, Northern Virginia Community College Director of Financial Stability &amp; Advocacy, explains the layout  | Taken on 7 | scene 8
+c093 | real | Columbia-Green Community College main building entrance.jpg | Columbia-Green Community College building | 2026-05-16 | scene 9
+c094 | real | Words of Inspiration (9277616).jpg | Col. Jeremy McHugh, the U.S. Army Garrison Poland commander, speaks to a crowd of college graduates and their supporters | Taken on 2 | scene 10
+c095 | real | Pacific Partnership 2025 Multinational Band performs for Palau Community College | KOROR, Palau (Sept. 30, 2025) - Pacific Partnership 2025 Multinational Band member Musician 2nd Class Jamey Morgan perfo | Taken on 3 | scene 10
+c096 | real | Austin Community College Highland Mall Campus 5.jpg | cafe | 2017-06-29 | scene 11
+c097 | real | Curtis Lecture Halls interior view2 empty class.jpg | One of the large lecture halls hosted within the Curtis Lecture Halls building at York University. | 01/18/08 | scene 12
+c098 | real | Davidson College - Campus view.jpg | Photomechanical print (postcard) : collotype Divided back No. 33191 Made in Germany | 1913 | scene 1
+c099 | real | Pradit Choeychit Lecture Hall (Pumpkin Building), Faculty of Science, Prince of  | Pradit Choeychit Lecture Hall (Pumpkin Building), Faculty of Science, Prince of Songkla University, Hat Yai | 2026-09-07 | scene 1
+c100 | real | Student Graduation at Powidz (9617252).jpg | Members of the U.S. Army Garrison Poland graduating class turn the side of their cap to the left side signifying complet | Taken on 1 | scene 1
+c101 | real | Boston University Talbot Building 01.JPG | *Boston University Medical Campus Boston University School of Public Health | 16 March 2 | scene 2
+c102 | real | Professor Dario Mantovani at Oxford University 2026.jpg | Professor Dario Mantovani at Oxford University giving the 2026 Collège de France - Maison Française d'Oxford - Pembroke  | 2026-11-20 | scene 3
+c103 | real | KNUST campride 03.jpg | A shuttle that transports students in KNUST to mostly their lecture halls on campus | 2024-03-09 | scene 3
+c104 | real | Third Wisconsin State Capitol building design.jpg | Lithograph of the original design promotion drawing for the second Wisconsin State Capitol building by the architects Sa | 1857 | scene 4
+c105 | real | University of Minnesota campus, 1890.jpg | Photograph of the University of Minnesota campus dated 1890, presumably taken sometime in winter. | 1890 | scene 4
+c106 | real | 'Holy Hubert' street preacher on UC Berkeley campus 1980.jpg | 'Holy Hubert' street preacher on UC Berkeley campus 1980 | 1980 | scene 4
+c107 | real | University Library TUHH interior bookshelf.jpg | Bookshelves in the TU Hamburg University Library | 2026-09-01 | scene 5
+c108 | real | College Hill Recreation Center, College Hill, Cincinnati, OH (46350221454).jpg | College Hill Recreation Center, College Hill, Cincinnati, OH | 2019-02-09 | scene 5
+c109 | real | University Stadium - Winnipeg, Manitoba.jpg | University Stadium in Winnipeg, Manitoba | 2025-03-24 | scene 5
+c110 | real | Secretary of Agriculture Brooke Rollins hosts Acting Attorney General Todd Blanc | Secretary of Agriculture Brooke Rollins hosts Acting Attorney General Todd Blanche, U.S Department of the Interior Doug  | Taken on 2 | scene 6
+c111 | real | Federal Reserve Bank of New York 009.jpg | Federal Reserve Bank of New York | 2024-08-24 | scene 6
+c112 | real | DAS Kelo 2020.jpg | Student housing DAS Kelo at Rovaniemi. This is a wooden apartment building accomplished in 2019. | 2020-06-29 | scene 7
+c113 | real | USDA and Education Department Campus Visit to NOVA (20241107-USDA-FNS-PAS-0306). | La’Tonya White, Northern Virginia Community College Director of Financial Stability &amp; Advocacy, gives remarks during | Taken on 7 | scene 8
+c114 | real | Three students walking in front of Arlington State College sign (10008778).jpg | Three students walking in front of Arlington State College [1949-1965] sign, Spring 1964. The male student in the center | 1964 | scene 9
+c115 | real | Students' Experiment Station, Howard University.jpg | Students' Experiment Station at Howard University in Washington, D.C. | 1910 | scene 9
+c116 | real | Pacific Partnership 2025 Multinational Band performs for Palau Community College | KOROR, Palau (Sept. 30, 2025) - Pacific Partnership 2025 Multinational Band member Royal Canadian Navy Sailor First Clas | Taken on 3 | scene 10
+c117 | real | Austin Community College Highland Mall Campus 6.jpg | common area media center | 2017-06-29 | scene 11
+c118 | real | Square academic cap (graduation hats).JPG | Square academic cap, (graduation hats) being tossed in air by fresh graduates in ISB business school in Hyderabad, India | 2014-04-06 | scene 12
+c119 | real | Curtis Lecture Halls interior view3 empty class.jpg | One of the large lecture halls hosted within the Curtis Lecture Halls building at York University. | 01/18/08 | scene 12
+c120 | real | Limestone College - Campus view 02.jpg | Photomechanical print (postcard) : halftone, colored Divided back | 1942 | scene 1
+c121 | real | UW Baraboo Lecture Hall 2.jpg | A lecture hall at the University of Wisconsin–Platteville Baraboo Sauk County, located in the Aural Umhoefer building. | 2024-02-08 | scene 1
+c122 | real | Typical College Graduation Ceremony.jpg | formal academic milestone occasion where students assemble in a decorated hall to receive their diplomas while wearing t | 2026-04-13 | scene 1
+c123 | real | Cornel University - Looking towards campus from North Campus.jpg | Looking towards the main campus from Low Rise 9, Cornell University, Ithaca, New York | 1976-09 | scene 2
+c124 | real | Dudok Quartet Amsterdam Live concert.jpg | Photo of the Dudok Quartet Amsterdam, taken during a live concert in October 2019 by Eduardus Lee | 2019-10-12 | scene 3
+c125 | real | KNUST campride 04.jpg | A shuttle that transports students in KNUST to mostly their lecture halls on campus | 2024-03-09 | scene 3
+c126 | real | IMS University Campus Shot.jpg | IMS University Campus Shot | 2022-01-11 | scene 4
+c127 | real | Pay phone on UC Berkeley California campus 1980.jpg | Pay phone on UC Berkeley California campus 1980 | 1980 | scene 4
+c128 | real | Von Ranke Library Interiors circa 1900.png | Interior of the von Ranke Library, circa 1900. Syracuse University Photograph Collection, University Archives, Special C | 1900 | scene 5
+c129 | real | Massachusetts Bay Community College - Recreation & Fitness Center - DSC03083.JPG | Massachusetts Bay Community College, 50 Oakland Street, Wellesley, Massachusetts, USA. | 2012-01-02 | scene 5
+c130 | real | Secretary of Agriculture Brooke Rollins hosts Acting Attorney General Todd Blanc | Secretary of Agriculture Brooke Rollins hosts Acting Attorney General Todd Blanche, U.S Department of the Interior Doug  | Taken on 2 | scene 6
+c131 | real | Federal Reserve Bank of New York 014.jpg | Federal Reserve Bank of New York | 2024-08-24 | scene 6
+c132 | real | Global Village 405 2022-08-31.jpg | View of Global Village 405 apartment building from Global Way | 2022-08-31 | scene 7
+c133 | real | Berea College Students on Campus (20553380510).jpg | Students walking to class, in between Frost and Lincoln Hall. Taken 20071004. | 2007-10-04 | scene 9
+c134 | real | Medical Students at Clinical Club - University of Alberta Hospital 1923.jpg | Medical Students at Clinical Club - University of Alberta Hospital University of Alberta Archives, UAA-1969-097-366, htt | 1923 | scene 9
+c135 | real | Koa Moana 24- U S Marines Lead a Basketball Clinic for Palau Community College S | Palau Community College students participate in a 3-day basketball clinic hosted by U.S. Marines with Combat Logistics B | Taken on 2 | scene 10
+c136 | real | Austin Community College Highland Mall Campus.jpg | common area | 2017-06-29 | scene 11
+c137 | real | Grad Cap Toss at Concordia High School, Edmonton, Canada.jpg | Cap tossing at graduation ceremonies for Concordia High School, Edmonton, Alberta, Canada | 1991-05 | scene 12
+c138 | real | Limestone College - Campus view 01.jpg | Photomechanical print (postcard) : halftone, colored Divided back | 1942 | scene 1
+c139 | real | UW Baraboo Lecture Hall.jpg | A lecture hall at the University of Wisconsin–Platteville Baraboo Sauk County, located in the Aural Umhoefer building. | 2024-02-08 | scene 1
+c140 | real | KNUST campride 01.jpg | A shuttle that transports students in KNUST to mostly their lecture halls on campus | 2024-03-09 | scene 3
+a01 | AI STILL | tag-on-campus | a giant blank price tag tied to the clock tower of a small college campus | scene 1
+a02 | AI STILL | letter-at-kitchen-table | a family seen from behind at a kitchen table with one opened envelope between them | scene 1
+a03 | AI STILL | scissors-big-tag | a giant pair of scissors about to cut a long blank price tag | scene 1
+a04 | AI STILL | three-balloons | three balloons rising at different speeds, one far above the others | scene 2
+a05 | AI STILL | old-and-new-classroom | a split scene of an old wooden classroom and a modern one, same teacher desk in both | scene 2
+a06 | AI STILL | stack-of-coins-climb | three stacks of coins of very different heights on a plain table | scene 2
+a07 | AI STILL | quartet-four-chairs | four faceless musicians playing string instruments on a small stage | scene 3
+a08 | AI STILL | robot-arms-vs-desk | a factory line of robot arms on one side, one person marking a paper by hand on the other | scene 3
+a09 | AI STILL | sixteen-chairs-one-desk | sixteen small student chairs facing one teacher desk, seen from above | scene 3
+a10 | AI STILL | two-people-one-bag | two cartoon figures carrying a heavy bag, one of them letting go | scene 4
+a11 | AI STILL | seesaw-state-student | a seesaw with a small government building rising on one end and a student backpack sinking on the other | scene 4
+a12 | AI STILL | open-gate-then-ticket | a campus gate that used to be open, now with a ticket booth beside it | scene 4
+a13 | AI STILL | campus-eating-coins | a cartoon college building with an open door swallowing a stream of coins | scene 5
+a14 | AI STILL | climbing-wall-and-lab | a cutaway campus building with a laboratory, a library and a climbing wall on different floors | scene 5
+a15 | AI STILL | ladder-of-campuses | small college buildings each trying to climb one tall ladder | scene 5
+a16 | AI STILL | loan-ladder-tag | a price tag climbing a ladder while a hand holds the ladder steady from below | scene 6
+a17 | AI STILL | bucket-and-hose | a hose filling a bucket that grows taller as the water rises | scene 6
+a18 | AI STILL | backpack-of-bricks | a graduate seen from behind carrying a backpack full of bricks | scene 6
+a19 | AI STILL | dorm-bed-tag | a narrow dorm bed with a large blank price tag hanging from it | scene 7
+a20 | AI STILL | tray-and-book | a cafeteria tray of food weighed against a stack of textbooks on a scale | scene 7
+a21 | AI STILL | two-tags-side-by-side | two blank price tags side by side, the plain one bigger than the fancy one | scene 7
+a22 | AI STILL | tag-torn-in-two | a big blank price tag tearing in the middle, a smaller tag showing underneath | scene 8
+a23 | AI STILL | same-seat-different-tags | three identical classroom chairs in a row, each with a different sized blank tag | scene 8
+a24 | AI STILL | coupon-in-envelope | an open envelope with a large plain coupon sliding out | scene 8
+a25 | AI STILL | tag-falling-down-stairs | a blank price tag tumbling down a staircase | scene 9
+a26 | AI STILL | two-arrows-apart | one arrow climbing and another arrow sinking, splitting apart from one point | scene 9
+a27 | AI STILL | door-with-scary-tag | a student hesitating in front of a college door blocked by an enormous blank tag | scene 9
+a28 | AI STILL | full-tag-few-people | a long line of students passing a giant tag, only a few carrying the whole thing | scene 10
+a29 | AI STILL | unfinished-bridge | a student standing at the end of a half built bridge with a heavy backpack | scene 10
+a30 | AI STILL | bill-over-four-years | four blank calendar pages in a row, each with a slightly taller stack of coins | scene 10
+a31 | AI STILL | cut-pieces-on-table | pieces of a cut up blank price tag laid out neatly on a table like a puzzle | scene 11
+a32 | AI STILL | calculator-and-letter | a pocket calculator with a blank screen beside an open letter and a pencil | scene 11
+a33 | AI STILL | small-tag-gate | a friendly campus gate with one small blank tag hanging from it | scene 11
+a34 | AI STILL | tag-in-bin | a giant crumpled blank price tag in a small waste bin beside a desk | scene 12
+a35 | AI STILL | one-chair-sunlight | one empty classroom chair in warm window light | scene 12
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 37.9s)
+  0.40  An envelope lands on a kitchen table.
+  3.08  Good news: you're in.
+  4.84  Then somebody turns to the second page.
+  7.57  One year of tuition and fees at a private college in America: forty-six thousand, three hundred and fifty dollars.
+  15.17  That's the average list price for this school year, and it doesn't include a bed or a single meal.
+  20.88  Back in 1963, the same line said one thousand and eleven dollars.
+  26.23  So what happened?
+  27.86  Let's take that tag and cut it down, one reason at a time.
+  31.91  And keep an eye on it, because near the end, this tag does something very odd.
+SCENE 02 (length 38.5s)
+  0.40  First, isn't this just inflation?
+  2.94  No.
+  4.02  Look at the thirty years from 1978 to 2008.
+  8.22  The ordinary cost of living went up a little over three times.
+  12.02  Medical costs, the thing everyone complains about, went up about six times.
+  17.20  Private college tuition went up nearly ten.
+  20.28  The steepest years are behind us now, but the price never came back down.
+  25.05  And here's the puzzle.
+  26.66  A television got better and cheaper in those years.
+  29.89  A college class is still a room, some chairs, and a person talking.
+  34.77  Why would that be the thing that runs away?
+SCENE 03 (chapter card: THE PERSON AT THE FRONT) (length 44.1s)
+  0.40  Reason one: that person talking.
+  3.04  In the 1960s, two economists looked at musicians.
+  7.24  A string quartet needs four players and the same number of minutes as it did two centuries ago.
+  12.79  You can't make it more efficient.
+  15.06  But you still have to pay the players what they could earn elsewhere.
+  18.69  Teaching is like that.
+  20.41  In 1981, American universities had sixteen students for each teacher.
+  26.03  Thirty years later, still sixteen.
+  28.76  Everyone else got faster, and wages rose with them.
+  32.53  How much does this explain?
+  34.69  One pair of economists says most of it.
+  37.48  Another pair puts it at a quarter to a third.
+  40.30  We'll cut off a piece, and keep going.
+SCENE 04 (chapter card: THE STATE STEPS BACK) (length 45.9s)
+  0.40  Reason two is at public colleges, where about eighty percent of American students go.
+  6.00  Somebody else used to carry a bigger part of the bill: the state.
+  10.14  Some campuses, like the city university in New York, once charged no tuition at all.
+  16.03  But since the early 1990s, state support per full-time student has dropped by about twenty-six percent.
+  22.95  In 2011, for the first time, public universities collected more money from tuition than from their states.
+  30.18  So part of your bill isn't new spending.
+  32.96  It's old spending that changed hands.
+  35.55  Where you live matters too.
+  37.43  New Hampshire gives about fifty-five hundred dollars per student.
+  41.45  In Alaska and Hawaii, it's over twenty thousand.
+SCENE 05 (chapter card: EVERY DOLLAR GETS SPENT) (length 44.6s)
+  0.40  Reason three is less polite.
+  2.73  Howard Bowen ran two colleges and a graduate school, and he noticed a pattern.
+  7.87  A college wants to be excellent, and there's no limit to what you can spend on excellence.
+  13.16  A better lab.
+  14.62  A better library.
+  16.30  One more office to help students.
+  18.79  So, he said, each one raises all the money it can, and spends all it raises.
+  24.23  Another economist, Ronald Ehrenberg, put it more simply.
+  28.32  He called universities "cookie monsters.
+  31.82  A 2014 study found this rule explained around half of the rise at public universities in the good years before 2008.
+  40.01  An earlier study disagreed, and called it minor.
+SCENE 06 (chapter card: THE LOAN) (length 44.9s)
+  0.40  Reason four is an argument that's been running since 1987.
+  4.75  That year the education secretary, William Bennett, said that when the government lends students more, colleges simply charge more.
+  12.36  Is he right?
+  13.71  The New York Fed looked at what happened when loan limits went up between 2008 and 2010, and found that the colleges most exposed to them did raise tuition more.
+  24.51  But many other studies find no such effect, and tuition has kept climbing even in years when the limits didn't move.
+  31.59  What nobody disputes is the pile it left behind.
+  34.86  In March 2026, Americans owed one point seven trillion dollars in federal student loans.
+  41.70  That's forty-two million people.
+SCENE 07 (chapter card: THE BED AND THE BURGER) (length 29.3s)
+  0.40  Now look at what the tag leaves out.
+  2.89  You still have to sleep and eat.
+  5.13  A room and a meal plan run about thirteen to fifteen thousand dollars a year.
+  9.86  And here's something that surprises people.
+  12.56  At a public college in your own state, the average tuition is twelve thousand, two hundred and ninety dollars.
+  19.61  So for a lot of students, the bed and the burger cost more than the professors.
+  24.10  You can cut the tuition to zero, and the year still isn't free.
+SCENE 08 (chapter card: THE TAG TEARS) (length 40.6s)
+  0.40  So, the odd thing.
+  2.21  Go back to that letter: forty-six thousand, three hundred and fifty.
+  6.84  Now ask what the average student at a private college really pays in tuition, after grants and scholarships.
+  13.48  The estimate for this year is seventeen thousand, two hundred and eighty.
+  18.01  Well under half.
+  19.66  The college prints a high price, then hands out discounts and calls them scholarships.
+  24.98  It's called tuition discounting.
+  27.25  Two people can sit side by side in the same class, having paid very different prices.
+  33.17  A little like an airplane.
+  35.11  And at least part of that discount is paid for by the families who don't get one.
+SCENE 09 (length 40.5s)
+  0.40  It gets stranger.
+  2.01  After inflation, the real price has been falling.
+  5.44  At private colleges it sat around twenty thousand dollars for about fifteen years, and then slipped below that.
+  12.25  At public colleges, in your own state, the average student paid forty-six hundred dollars in tuition in 2012, in today's money.
+  21.26  This year, after grants, it's an estimated nineteen hundred and twenty.
+  26.24  So the number on the tag goes up, and the number on the check goes down.
+  30.73  But the tag is the one that people see first.
+  33.74  And about forty-three percent of students turn down the college they wanted most because of the price.
+SCENE 10 (length 32.2s)
+  0.40  That doesn't make college cheap.
+  2.61  Averages hide people.
+  4.50  If your family earns too much for a grant and too little to write the check, you're much closer to the full tag.
+  10.91  Living costs don't get a scholarship.
+  13.49  Some colleges raise the price while you're already there, and the aid doesn't always rise with it.
+  19.10  And the worst deal of all is the one you don't finish.
+  22.46  Borrowers who leave without a degree are three times more likely to default than those who graduate.
+  28.04  They bought the debt, and not the thing it was for.
+SCENE 11 (chapter card: WHAT IS LEFT ON THE TAG) (length 37.8s)
+  0.40  So let's lay out the pieces.
+  2.61  People who can't be sped up.
+  4.80  A state that carries less than it used to.
+  7.53  Colleges that spend whatever comes in.
+  10.14  Loans that may have helped push the price along.
+  13.20  And a list price that many of the people reading it will never pay.
+  16.93  If that envelope comes to your table, don't start with the big number.
+  21.05  Ask for the net price: what's left after the grants, with the bed and the food added back in.
+  27.01  Then do it times four.
+  28.91  And compare that, not the tags.
+  31.59  A community college, by the way, lists four thousand, two hundred and ten.
+SCENE 12 (length 17.7s)
+  0.40  In 1963 a private college charged a thousand and eleven dollars.
+  5.56  Today it says forty-six thousand, three hundred and fifty, and the price is a conversation.
+  11.66  The expensive part is real.
+  13.98  The tag is mostly an opening offer.

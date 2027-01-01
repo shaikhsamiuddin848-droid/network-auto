@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:10:41.207Z",
+ "updated": "2027-01-01T10:10:56.948Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4372,22 +4372,22 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
-    "plan": "todo",
+    "photos": "done",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T09:34:44.565Z",
-   "stage": "photos",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2027-01-01T10:10:27.326Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
    "error": null,
    "title": "Why a Year of College Costs $46,350",
-   "updated": "2027-01-01T09:53:26.838Z",
+   "updated": "2027-01-01T10:10:27.326Z",
    "preview": null,
    "final": null
   },
