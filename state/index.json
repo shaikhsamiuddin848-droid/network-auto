@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:05:50.326Z",
+ "updated": "2027-01-01T10:06:30.209Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4305,7 +4305,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "todo",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4315,13 +4315,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
+   "since": "2027-01-01T10:06:25.973Z",
    "stage": "voice",
-   "stageStatus": "todo",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "Valle de la Luna: lo que se esconde bajo la sal",
-   "updated": "2027-01-01T10:04:56.069Z",
+   "updated": "2027-01-01T10:06:25.973Z",
    "preview": null,
    "final": null
   },
