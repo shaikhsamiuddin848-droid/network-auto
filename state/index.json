@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:11:21.697Z",
+ "updated": "2027-01-01T07:15:00.384Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4371,7 +4371,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4381,13 +4381,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T07:04:44.637Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "Why a Year of College Costs $46,350",
-   "updated": "2027-01-01T07:04:44.637Z",
+   "updated": "2027-01-01T07:14:40.286Z",
    "preview": null,
    "final": null
   },
