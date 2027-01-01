@@ -26,45 +26,48 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T07:03:41.495Z",
+   "at": "2027-01-01T11:01:46.495Z",
    "request": null,
    "note": "written from the sources",
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2027-01-01T07:03:41.497Z",
+   "at": "2027-01-01T11:01:46.505Z",
    "error": null,
-   "note": "read and approved"
+   "note": "read and approved",
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T07:08:12.580Z",
-   "at": "2027-01-01T07:09:41.784Z",
+   "at": "2027-01-01T11:01:46.508Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 9.5
    },
-   "seconds": 89
+   "seconds": 89,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T07:11:48.377Z",
-   "at": "2027-01-01T07:41:38.495Z",
+   "at": "2027-01-01T11:01:46.516Z",
    "result": {
     "photos": 140,
     "searched": 49
    },
-   "seconds": 1789
+   "seconds": 1789,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T07:43:18.336Z",
-   "at": "2027-01-01T08:10:32.669Z",
+   "at": "2027-01-01T11:01:46.522Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 6,
@@ -73,41 +76,45 @@
     "skipped": null,
     "clips": 9
    },
-   "seconds": 1634
+   "seconds": 1634,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-01T09:08:20.920Z",
+   "at": "2027-01-01T11:01:46.525Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 111 shots · 9.5 min · real 71% · AI 5% · graphics 4% · stock 20% · 24 video clips (real ≥ 33% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2027-01-01T09:32:07.454Z",
-   "at": "2027-01-01T10:09:51.178Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--why-africa-s-borders-have-so-many-straight-lines/draft-preview.mp4",
-    "realPct": 80,
-    "aiPct": 5,
-    "warnings": 25,
-    "summary": "113 shots · 9.5 min · real 80% · AI 5% · graphics 2% · stock 13% · 15 video clips · 13 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 2262
+   "request": null,
+   "at": "2027-01-01T11:01:46.533Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2027-01-01T10:09:51.179Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T11:01:46.541Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T11:01:46.545Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T11:01:46.596Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T11:01:46.659Z"
   }
  },
  "log": [
@@ -182,5 +189,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 111 shots · 9.5 min · real 71% · AI 5% · graphics 4% · stock 20% · 24 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T10:09:51.179Z"
+ "updated": "2027-01-01T11:01:46.659Z"
 }

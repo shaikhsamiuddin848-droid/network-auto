@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:25:10.228Z",
+ "updated": "2027-01-01T11:25:39.781Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4144,20 +4144,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T10:09:51.179Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2027-01-01T11:01:46.533Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Why Africa's Borders Are So Straight",
-   "updated": "2027-01-01T10:09:51.179Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--why-africa-s-borders-have-so-many-straight-lines/draft-preview.mp4",
+   "updated": "2027-01-01T11:01:46.659Z",
+   "preview": null,
    "final": null
   },
   {
@@ -4189,8 +4189,8 @@
    "who": "auto",
    "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "Sears Sold Houses by Mail. Now Only 5 Stores Are Left",
-   "updated": "2027-01-01T11:06:23.069Z",
-   "preview": null,
+   "updated": "2027-01-01T11:24:18.673Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--sears-the-store-that-sold-everything-even-houses/draft-preview.mp4",
    "final": null
   },
   {
