@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:15:16.834Z",
+ "updated": "2027-01-01T16:13:15.202Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4289,7 +4289,7 @@
    "error": null,
    "title": "Why The Gambia Is Shaped Like a River",
    "updated": "2027-01-01T15:17:25.639Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-gambia-a-country-shaped-like-a-river/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -4506,20 +4506,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T15:55:24.344Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Why a Normal House Now Costs Five Years of Pay",
-   "updated": "2027-01-01T15:55:24.345Z",
+   "updated": "2027-01-01T15:59:33.983Z",
    "preview": null,
    "final": null
   },
