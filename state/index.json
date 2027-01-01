@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:42:27.886Z",
+ "updated": "2027-01-01T11:42:58.595Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4307,21 +4307,21 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
-    "plan": "todo",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T11:04:55.194Z",
-   "stage": "renders",
-   "stageStatus": "running",
-   "who": "auto",
+   "since": "2027-01-01T11:32:00.207Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
    "error": null,
    "title": "Valle de la Luna: lo que se esconde bajo la sal",
-   "updated": "2027-01-01T11:04:55.194Z",
+   "updated": "2027-01-01T11:32:00.207Z",
    "preview": null,
    "final": null
   },

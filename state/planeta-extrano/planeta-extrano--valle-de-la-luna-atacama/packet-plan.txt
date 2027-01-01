@@ -1,0 +1,346 @@
+You are the picture editor for the faceless YouTube channel PLANETA EXTRAÑO (Spanish, engine E1 Doc-VO). Video: "Valle de la Luna: lo que se esconde bajo la sal".
+I am attaching 8 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "EXPEDITION": GPS title cards; route line; 'expedition day' chapters
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Spanish): card (COORDENADAS), dateline (RUTA).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in Spanish):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: vulcan, partingofthewayspart1, perigrinegrandeur, lamentation.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in Spanish that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Miscanti Lagoon near San Pedro de Atacama Chile Luca Galuzzi 2006.jpg | Cerros de Incahuasi mountains with the Salar de Talar salt flat in the foreground near San Pedro de Atacama, 4010 meters | 2006-04-12 | scene -
+c002 | real | ARG-2016-Aerial-Tierra del Fuego (Ushuaia)–Valle Carbajal 01.jpg | Aerial view of Valle Carbajal (terminus) in the Southern Andes, Tierra del Fuego Province, Argentina (Fuegian Andes with | 2016-01-01 | scene -
+c003 | real | FCAB EMD GT22CU-3 San Pedro - Ascotan.jpg | FCAB's EMD GT22CU-3 2403 and 2406 (rebuilt GR12s) and EMD/Clyde GL26C-2 2008 haul an empty "bucket train" (used to haul  | 2013-07-22 | scene 2
+c004 | real | Anfiteatro, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 149.JP | View of "the Amfitheater", a rock formation in Valle de la Luna (in Spanish "Moon Valley") during the golden hour, Ataca | 2016-02-01 | scene -
+c005 | real | Duna Mayor, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 173-17 | View at dusk of two of the highlights in Valle de la Luna, the Great Dune in the foreground, and the Amphitheater in the | 2016-02-02 | scene -
+c006 | real | Zanbatha, Museo del Valle de la Luna 28.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c007 | real | Zanbatha, Museo del Valle de la Luna 29.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c008 | real | Zanbatha, Museo del Valle de la Luna 44.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c009 | real | Zanbatha, Museo del Valle de la Luna 41.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c010 | real | Zanbatha, Museo del Valle de la Luna 04.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c011 | real | Zanbatha, Museo del Valle de la Luna 43.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c012 | real | Lago Fallère, Valle d'Aosta (2415m) 002.jpg | Lago Fallère, Valle d'Aosta, Italy (2415m). | 2015-09-09 | scene -
+c013 | real | Bergtocht van Vens naar Bettex in Valle d'Aosta (Italië). Bomen langs bergpad in | Mountain hiking Vens at Bettex in Valle d'Aosta (Italy). Trees along mountain path in dense fog. | 2015-09-11 | scene -
+c014 | real | San Juan Valley.jpg | San Juan Bautista Valley is located on Isla Margarita on the hillside Copey (La Sierra) at a height of 1,000 meters abov | 2012-12-24 | scene -
+c015 | real | Camels in Jordan valley (4568207363).jpg | Camels convoy in Jordan Rift Valley, in occupied West Bank, May 2010. | 2010-05-01 | scene -
+c016 | real | Religión en Isla Margarita, Valle del Espíritu Santo.jpg | In Christianity, it is customary to light candles to worship God or his saints. The origin of the custom of lighting can | 2014-05-08 | scene -
+c017 | real | Bergtocht van Vens naar Bettex in Valle d'Aosta (Italië). Bomen langs bergpad in | Mountain hiking Vens at Bettex in Valle d'Aosta (Italy). European Larch Larix decidua along mountain path in dense fog. | 2015-09-11 | scene -
+c018 | real | Sant'Andrea della Valle in Rome (1).jpg | Ceiling in the Sant'Andrea della Valle church in Rome, Lazio, Italy | 2018-11-13 | scene -
+c019 | real | Solaris grapes in Chateaux Luna vineyard 24.jpg | Green Solaris grapes (Vitis vinifera) and leaves growing in Chateaux Luna vineyard, Lysekil, Sweden. | 2019-08-31 | scene -
+c020 | real | Night in Luna Park, Coney Island (1905).jpg | Night in Luna Park, Coney Island, N.Y. Picture taken ca. 1905, and published by the Detroit Publishing Co. | circa 1905 | scene -
+c021 | real | Vines in Cateaux Luna vineyard 4.jpg | Rows of vines in Chateaux Luna vineyard in Lysekil, Sweden. | 2017-02-11 | scene -
+c022 | real | Vines in Cateaux Luna vineyard 5.jpg | Rows of vines in Chateaux Luna vineyard in Lysekil, Sweden. | 2017-02-11 | scene -
+c023 | real | Vines in Cateaux Luna vineyard 3.jpg | Rows of vines in Chateaux Luna vineyard in Lysekil, Sweden. | 2017-02-11 | scene -
+c024 | real | Vines in Cateaux Luna vineyard 2.jpg | Rows of vines in Chateaux Luna vineyard in Lysekil, Sweden. | 2017-02-11 | scene -
+c025 | real | Top of pergola in Cateaux Luna vineyard.jpg | Top of pergola in Chateaux Luna vineyard in Lysekil, Sweden. | 2017-02-11 | scene -
+c026 | real | Castiello Palacio d'o Papa Luna.jpg |  | scene -
+c027 | real | Escena de un accidente de coche cerca de San Pedro de Atacama, Chile, 2016-02-01 | Scene of a car accident by the road near San Pedro de Atacama, Chile. The wreck of the car has been left there and a mem | 2016-02-01 | scene -
+c028 | real | Salar de Atacama.jpg | The Atacama Dry lake, in Chile. At the horizon, the Tumisa, Lejía and Miñiques volcanoes. | 2009-04-13 | scene -
+c029 | real | Lamas in the sunset San Pedro de Atacama Chile Luca Galuzzi 2006.jpg | Llamas (Lama glama) in the sunset near San Pedro de Atacama at an altitude of approximately 2,400m (7,900 ft), Chile Nor | 2006-04-12 | scene -
+c030 | real | Géiseres del Tatio, Atacama, Chile, 2016-02-01, DD 36-38 HDR.JPG | Close-up of a geyser in El Tatio, north of Chile, within the Andes Mountains near the Bolivian border. El Tatio is a gey | 2016-02-01 | scene -
+c031 | real | Abandoned bus in San Pedro de Atacama (Unsplash).jpg | An abandoned bus in the Atacama desert outside of the oasis town of San Pedro de Atacama | 2015-07-28 | scene -
+c032 | real | Atacama Desert vistas (upr atacama selfie).jpg | ESO Photo Ambassador Petr Horálek takes in the breathtaking vistas of the rust-tinted Chilean Atacama Desert. | 10 Decembe | scene -
+c033 | real | Atacama Desert vistas (upr atacama selfie).tiff | ESO Photo Ambassador Petr Horálek takes in the breathtaking vistas of the rust-tinted Chilean Atacama Desert. | 10 Decembe | scene -
+c034 | real | Valle de la Luna 2014.jpg | Valle de la Luna eine Landschaft in der Atacama Wüste, die an dem Mondoberfläche er erinnert | 2014-05-10 | scene 1
+c035 | real | Arriving at San Pedro de Atacama (ukpress delegation-4129).jpg | View of "Cordillera de la Sal", taken from the road that connects Calama with San Pedro de Atacama. On the background, t | 5 April 20 | scene 1
+c036 | real | San Pedro de Atacama (esopia00027misce).jpg | Interior view of the church of San Pedro de Atacama. | 3 December | scene 2
+c037 | real | The ALMA Operations Support Facility (dsc 0499-cc).jpg | Aerial view of the ALMA Operations Support Facility (OSF), located at 2900 metres altitude, near San Pedro de Atacama, i | 3 July 201 | scene 2
+c038 | real | Valle della Luna (Valley of the Moon) Chile Luca Galuzzi 2006.jpg | Valley of the Moon, Nortern Chile. | 2006-04-12 | scene 3
+c039 | real | Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 162.JPG | Valle de la Luna, San Pedro de Atacama, Chile | 2016-02-01 | scene 3
+c040 | real | Valle de la Luna, Argentina by Planet Labs.jpg | Valle de la Luna Argentina July 19, 2016 In the high desert just east of the Atacama, the floor of the arid Valle de la  | Taken on 1 | scene 3
+c041 | real | Cristales cueva de Naica.JPG | Gypsum crystals of the Naica cave. Note person for scale. Author: Alexander Van Driessche | 15 April 2 | scene 7
+c042 | real | Atacamite on malachite - Mt Gunson mines, South Australia.jpg | Sparkling deep green crystallized atacamite covering a green malachite matrix (5.5 × 4.5 × 2.0 cm). Found from Mt Gunson | 2023-01-01 | scene 7
+c043 | real | Ruta 23-CH km 90 c.JPG | Ruta 23-CH, Km 90, 2595 m a.s.l.: Overlook at a rest stop in the Cordillera de la Sal. | 2017-12-06 | scene 4
+c044 | real | Catedrales de Tara, Chile, 2016-02-07, DD 62.JPG | Panoramic view of the Tara Cathedrals (left) and the Tara salt flat in the Atacama Desert, northern Chile. | Taken on 7 | scene 4
+c045 | real | Snow comes to the Atacama Desert (potw1309a).tiff | The Atacama Desert is one of the driest places in the world. Several factors contribute to its arid conditions. The magn | 4 March 20 | scene 5
+c046 | real | La Silla Sunset (2017 11 16 LaSilla Sunset Green-Red Flashes-CC).tiff | Sunset at La Silla. La Silla Observatory was ESO’s first observatory in Chile and is located in the remote Atacama deser | 18 July 20 | scene 5
+c047 | real | Piedra en forma de gato - Valle de la Luna.jpg | Formación rocosa que a causa de la erosión eólica, ha adoptado la forma de un felino cuasi esfinge. Se encuentra a metro | 2013-01-08 | scene 5
+c048 | real | Colonel-cave-063.jpg | Salt cave Colonel, Israel. | 2012-10-06 | scene 6
+c049 | real | Halite-Egypt.jpg | Halite from Fayum, Egypt. Collected 1989 by Wm. Revell Phillips Mineral collection of Brigham Young University Departmen | scene 7
+c050 | real | Mars on Earth (potw1923a).jpg | This rugged, wrinkled landscape may resemble Mars, but it is in fact much closer to home — this patch of rippled terrain | 10 June 20 | scene 8
+c051 | real | Mars rover being tested near the Paranal Observatory (ann13085a).jpg | A rover named Bridget (provided by Astrium, Stevenage in the UK) is being tested in the Atacama Desert close to ESO's Pa | 14 October | scene 8
+c052 | real | Meteorite in Atacama Desert (LosVientos028 12Kg-CC).tiff | Michael Warner crouching in front of a meteorite found in the Atacama Desert in Chile. | 5 August 2 | scene 8
+c053 | real | Halite-rock-salt-inowroclaw-poland.jpg | Halite from Inowroclaw, Poland. Natural green colored cubic crystals of halite (rock salt) on the solid white background | 2015 | scene 9
+c054 | real | Salt Cubes.jpg | A photo of salt crystals under a microscope that was taken in a physics lab at school few years ago | 2019-03-13 | scene 9
+c055 | real | Arch of the Pukará de Quitor fortress framing the Licancabur volcano (potw2501a) | This picture is taken from Pukará de Quitor (Fort of Quitor), a stone fortress built centuries ago by the Licán Antai co | Taken on 6 | scene 11
+c056 | real | San-Pedro-de-Atacama R-P-Gustavo Le Paige Museum.JPG | R. P. Gustavo Le Paige Archaeological museum in San Pedro de Atacama in Chile. Famous for its collections on Atacameño c | 2009-01-24 | scene 11
+c057 | real | Laguna Verde, Bolivia, 2016-02-02, DD 79-82 PAN.JPG | View of the Laguna Verde (Spanish for "Green Lake"), a 1.7 square kilometres (0.66 sq mi) salt lake and endorheic basin  | 2016-02-02 | scene 12
+c058 | real | Licancabur (alma-hh-13).jpg | Impressive close-up of Licancabur, the most iconic volcano in the area of San Pedro de Atacama, in the II Region of Chil | 14 June 20 | scene 12
+c059 | real | Licancabur Crater Lake(2012).jpg | Crater Lake of Licancabur, Chile. | 2012-01-13 | scene 12
+c060 | real | Puesta de sol en Santiago con Cordillera de los Andes nevada y luna llena.jpg | It is possible to observe the East of the Santiago capital, where the central-region ski resorts are located. The mounta | 2021-05-23 | scene 13
+c061 | real | 20120616 Chile 3728 Atacama (7704000126).jpg | Sunset from the Valley of the Moon (Valle de la Luna), named after its lunar-like landforms created by water (mostly in  | 2012-06-16 | scene 13
+c062 | real | Atacama night sky revealed (uhd img 2563pv1-cc).jpg | The Chilean night sky is revealed over the Atacama Desert, allowing for some stunning shots by our ESO photo ambassadors | 30 May 201 | scene 13
+c063 | real | Zanbatha, Museo del Valle de la Luna 32.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c064 | real | Zanbatha, Museo del Valle de la Luna 20.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c065 | real | Zanbatha, Museo del Valle de la Luna 49.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c066 | real | Zanbatha, Museo del Valle de la Luna 45.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c067 | real | Zanbatha, Museo del Valle de la Luna 33.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c068 | real | Zanbatha, Museo del Valle de la Luna 14.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c069 | real | Zanbatha, Museo del Valle de la Luna 09.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c070 | real | Zanbatha, Museo del Valle de la Luna 30.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c071 | real | Valle de La Orotava qtl1.jpg | Orotava Valley on Tenerife, Canary Islands, Spain, as seen from Humboldt's viewpoint (Mirador Humboldt) with Puerto de l | 2011-04-02 | scene -
+c072 | real | Valle Arcoiris, Río Grande, Chile, 2016-02-05, DD 16-18 PAN.JPG | Panoramic view of the Rainbow Valley, Río Grande, Comune of San Pedro de Atacama, El Loa Province, Antofagasta Region, n | 2016-02-05 | scene -
+c073 | real | Valle de los caidos by forcy-cruz y basilica.jpg | Frontal view of the Valle de los Caídos and Santa Cruz basílica. El Escorial, Madrid, Spain. | 2007-12-29 | scene -
+c074 | real | Barranco Valle de la Fuente - Fuerteventura.jpg | Barranco Valle de la Fuente, Pájara, Fuerteventura, view from east. | 2015-03-09 | scene -
+c075 | real | SPA-2014-San Lorenzo de El Escorial-Valley of the Fallen (Valle de los Caídos).j | Valle de los Caídos (Valley of the Fallen), located in the municipality of San Lorenzo de El Escorial, Spain, is both a  | 2014-07-30 | scene -
+c076 | real | Bergtocht van Vens naar Bettex in Valle d'Aosta (Italië) 012.jpg | Mountain hiking Vens at Bettex in Valle d'Aosta (Italy). Detail European larch (Larix decidua) with large wound to the t | 2015-09-11 | scene -
+c077 | real | Basílica Menor de Nuestra Señora del Valle, Isla Margarita.jpg | Minor Basilica of Nuestra Señora del Valle, Margarita Island, Venezuela | 2014-05-08 | scene -
+c078 | real | Valle Arcoiris, Río Grande, Chile, 2016-02-05, DD 11-15 PAN.JPG | Valle Arcoiris ("Rainbow Valley"), Rio Grande near San Pedro de Atacama, northern Chile. | Taken on 5 | scene -
+c079 | real | Luna Moth (Actias luna) on foliage.jpg | Luna Moth (Actias luna) on foliage in central Indiana. | 2023-07-22 | scene -
+c080 | real | Friends of Luna Park plaque at Luna Park, Sydney.jpg | Plaque at Luna Park, Sydney, commemorating the Friends of Luna Park activist group who saved the park in the 1970s and 8 | 2022-12-24 | scene -
+c081 | real | Atacama view (2015 atacama view).jpg | Taking a break from a lonely drive through the Atacama to enjoy the peaceful clear night sky. Pink star-forming regions  | 22 April 2 | scene -
+c082 | real | Atacama view (2015 atacama view).tiff | Taking a break from a lonely drive through the Atacama to enjoy the peaceful clear night sky. Pink star-forming regions  | 22 April 2 | scene -
+c083 | real | Wild flowers in the Atacama Desert (atacama-flor 3655).jpg | A beautiful yellow wild flower in the Atacama Desert. | 24 March 2 | scene -
+c084 | real | The Atacama Desert in bloom (atacama-flor 4075).jpg | A wild flower in the Atacama Desert. | 23 March 2 | scene -
+c085 | real | The Atacama Desert in bloom (atacama-flor 4075).tiff | A wild flower in the Atacama Desert. | 23 March 2 | scene -
+c086 | real | Flowers in the Atacama Desert (atacama-flor 3847).jpg | Beautiful white wild flowers, colour's explode in Chile's Atacama Desert. | 23 March 2 | scene -
+c087 | real | Wild flowers in the Atacama Desert (atacama-flor 3655).tiff | A beautiful yellow wild flower in the Atacama Desert. | 24 March 2 | scene -
+c088 | real | The Atacama Desert in bloom (atacama-flor 3862).jpg | Large field of wild flowers in the Atacama Desert blooming in a rainbow of colours. | 23 March 2 | scene -
+c089 | real | Valle de la Luna - Atacama - Chile.jpg | Salar de la Luna - Atacama - Chile | 2016-01-09 | scene 1
+c090 | real | Arriving at San Pedro de Atacama (ukpress delegation-4129).tiff | View of "Cordillera de la Sal", taken from the road that connects Calama with San Pedro de Atacama. On the background, t | 5 April 20 | scene 1
+c091 | real | Street in San Pedro de Atacama (emol 1 43).jpg | A typical street in San Pedro de Atacama, near ALMA. | 26 April 2 | scene 2
+c092 | real | San Pedro de Atacama (esopia00027misce).tiff | Interior view of the church of San Pedro de Atacama. | 3 December | scene 2
+c093 | real | Flying above the ALMA site- the Operations Support Facility (potw1141a).tiff | This spectacular aerial view shows the ALMA Operations Support Facility (OSF), located 2900 metres above sea level in th | 10 October | scene 2
+c094 | real | Duna Mayor, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 164.JP | Duna Mayor, Valle de la Luna, San Pedro de Atacama, Chile | 2016-02-01 | scene 3
+c095 | real | Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 152.JPG | Valle de la Luna, San Pedro de Atacama, Chile | 2016-02-01 | scene 3
+c096 | real | Catarpe 19 Cordillera de la Sal.jpg | Vista del lado poniente al túnel Los Toros, en plena Cordillera de la Sal | Taken on 7 | scene 4
+c097 | real | Star rain in the desert (potw1434a).jpg | In the Atacama Desert in Chile, it rarely rains. Only once every few years does significant rain or snow precipitate on  | 25 August  | scene 5
+c098 | real | La Silla Sunset (2017 11 16 LaSilla Sunset Green-Red Flashes-CC).jpg | Sunset at La Silla. La Silla Observatory was ESO’s first observatory in Chile and is located in the remote Atacama deser | 18 July 20 | scene 5
+c099 | real | Cancha de Bochas. Valle de la Luna.JPG | Formaciones esféricas por acreción de material al rodar por un antiguo cauce fluvial y actual erosión eólica. Formación  | 2013-01-13 | scene 5
+c100 | real | Atacamite Atacama MNHN Minéralogie.jpg | Atacamite from Atacama, Chile. Gallery of Mineralogy and Geology of the French National Museum of Natural History in Par | 2020-01-30 | scene 7
+c101 | real | Naica Mine, Chihuahua, Mexico (ASTER).jpg | The Naica mine in Chihuahua, Mexico, with its enormous gypsum crystals, may well be called the «Queen of the Giant Cryst | Taken on 1 | scene 7
+c102 | real | Mars on Earth (potw1923a).tiff | This rugged, wrinkled landscape may resemble Mars, but it is in fact much closer to home — this patch of rippled terrain | 10 June 20 | scene 8
+c103 | real | Mars rover being tested near the Paranal Observatory (ann13085b).jpg | A rover named Bridget (provided by Astrium, Stevenage in the UK) is being tested in the Atacama Desert close to ESO's Pa | 14 October | scene 8
+c104 | real | Meteorite in Atacama Desert (LosVientos028 12Kg-CC).jpg | Michael Warner crouching in front of a meteorite found in the Atacama Desert in Chile. | 5 August 2 | scene 8
+c105 | real | Halite(rock salt)- from Poland.jpg | 2026年6月21日に「たばこと塩の博物館」にて実施された日本ボリビア友好2026エディタソンにて撮影。 | 2026-06-21 | scene 9
+c106 | real | Kitchen salt crystals.jpg | Kitchen salt crystals under the microscope in Rheinberg illumination. | 2011-10-09 | scene 9
+c107 | real | Tres Marias - Valle de la Luna (8198039789).jpg | Desert of Atacama, Chile. | 2012-11-17 | scene 10
+c108 | real | Arch of the Pukará de Quitor fortress framing the Licancabur volcano (potw2501a) | This picture is taken from Pukará de Quitor (Fort of Quitor), a stone fortress built centuries ago by the Licán Antai co | Taken on 6 | scene 11
+c109 | real | Le Paige, Gustavo.jpg | Estatua de Gustavo Le Paige en San Pedro de Atacama, abril de 2010 | 2010-04-08 | scene 11
+c110 | real | LicancaburCraterLake.jpg | Crater Lake of Licancabur, Chile | 2004-02-15 | scene 12
+c111 | real | Licancabur sunrise (licancabur-sunrise2).jpg | Sunrise over the Licancabur volcano, close to the ALMA site. The ice figures in the ground are called "penitentes", a cu | 23 April 2 | scene 12
+c112 | real | On the road to San Pedro de Atacama (road to san pedro).jpg | Driving across the immensity of the desert is a common experience in the north of Chile. Here is the road to San Pedro d | 16 June 20 | scene 12
+c113 | real | Pantano anochecer.jpg | Valle de San Emiliano. Pantano de Luna y la silueta de las montañas que lo rodean por su lado izquierdo, a contraluz y c | 2015-05-17 | scene 13
+c114 | real | 20120616 Chile 3681 Atacama (7703997900).jpg | Climbing to get a good view of the sunset from the Valley of the Moon (Valle de la Luna), named after its lunar-like lan | 2012-06-16 | scene 13
+c115 | real | Atacama night sky revealed (uhd img 2563pv1-cc).tiff | The Chilean night sky is revealed over the Atacama Desert, allowing for some stunning shots by our ESO photo ambassadors | 30 May 201 | scene 13
+c116 | real | Zanbatha, Museo del Valle de la Luna 12.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c117 | real | Zanbatha, Museo del Valle de la Luna 27.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c118 | real | Zanbatha, Museo del Valle de la Luna 46.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c119 | real | Zanbatha, Museo del Valle de la Luna 18.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c120 | real | Zanbatha, Museo del Valle de la Luna 01.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c121 | real | Zanbatha, Museo del Valle de la Luna 21.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c122 | real | Zanbatha, Museo del Valle de la Luna 24.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c123 | real | Zanbatha, Museo del Valle de la Luna 17.jpg | Zanbatha, Museo del Valle de la Luna | 2023-04-20 | scene -
+c124 | real | Lago Fallère, Valle d'Aosta (2415m). Waterwerken 03.jpg | Lago Fallère, Valle d'Aosta (2415m). Waterworks. | 2015-09-09 | scene -
+c125 | real | Luna Moth Durham NC.jpg | Luna Moth (Actias luna) in Durham, North Carolina | 2020-04-05 | scene -
+c126 | real | Grapes in Chateaux Luna vineyard 1.jpg | Green Solaris grapes in Chateaux Luna vineyard, Lysekil, Sweden. | 2018-09-15 | scene -
+c127 | real | Big Dipper and Luna Land at Luna Park Sydney.jpg | Big Dipper in front of the "Luna Land" area at Luna Park Sydney, 2022. | 2022-02-19 | scene -
+c128 | real | Vines in Cateaux Luna vineyard 1.jpg | Rows of vines in Chateaux Luna vineyard in Lysekil, Sweden. | 2017-02-11 | scene -
+c129 | real | Grapes in Chateaux Luna vineyard 3.jpg | Green Solaris grapes in Chateaux Luna vineyard, Lysekil, Sweden. | 2018-09-15 | scene -
+c130 | real | The Atacama Desert in bloom (atacama-flor 3862).tiff | Large field of wild flowers in the Atacama Desert blooming in a rainbow of colours. | 23 March 2 | scene -
+c131 | real | Flowers in the Atacama Desert (atacama-flor 3847).tiff | Beautiful white wild flowers, colour's explode in Chile's Atacama Desert. | 23 March 2 | scene -
+c132 | real | The Atacama Desert in bloom (atacama-flor 3939).jpg | A beautiful yellow flower hidden between a full field of purple ones in the Atacama Desert, one of the driest places on  | 23 March 2 | scene -
+c133 | real | The Atacama Desert in bloom (atacama-flor 3939).tiff | A beautiful yellow flower hidden between a full field of purple ones in the Atacama Desert, one of the driest places on  | 23 March 2 | scene -
+c134 | real | Atacama Desert in bloom (atacama-flor 9987).tiff | The Desert in bloom in the III Region of Chile, during austral winter 2010. | 17 March 2 | scene -
+c135 | real | Atacama Desert in bloom (atacama-flor 9987).jpg | The Desert in bloom in the III Region of Chile, during austral winter 2010. | 17 March 2 | scene -
+c136 | real | Strange landscape (atacama-salar).jpg | The Atacama Desert landscape can seem alien. | 10 April 2 | scene -
+c137 | real | Atacama Moon Valley ( e211774-cc).jpg | Named for its similarities to the lunar surface, Valle de la Luna — Moon Valley — is located a short distance from Chajn | 17 Decembe | scene 1
+c138 | real | Mina Crisanta casa habitacional.jpg | Casa habitacional de la salina Crisanta. Construida con bloques de sal, alrededor de 1930/1940. Cuenta con 4 habitacione | 2017-12-07 | scene 1
+c139 | real | Street in San Pedro de Atacama (emol 1 43).tiff | A typical street in San Pedro de Atacama, near ALMA. | 26 April 2 | scene 2
+c140 | real | San Pedro de Atacama (esopia00026misce).jpg | External view of the church in San Pedro de Atacama, the closest city to the ALMA and APEX site. | 3 December | scene 2
+v02 | VIDEO CLIP 5s, STOCK | VIDEO CLIP: Storm clouds over desert suburb Video | Aerial view of a desert suburb beneath towering storm clouds and distant rain. thunderstorm, storm cloud, cumulonimbus,  | scene 5
+v01 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: San Pedro Square at night Video | Neon-lit San Pedro Square patio and vintage pickup truck at night in downtown San Jose. San Pedro Square, San Jose, Cali | scene 2
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Flyover of a Martian landscape Video | A camera flyover of a barren Mars landscape with red rocks and eroded formations. Mars, Martian landscape, red planet, r | scene 8
+v04 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Purple amethyst crystals Video | Close-up of purple amethyst crystals with sparkling facets. amethyst, crystal, purple, mineral, quartz, gemstone, macro, | scene 9
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Bolivia salt lagoon aerial Video | Aerial view of a bright salt lagoon and rugged shore on Bolivia’s Salar de Uyuni. Salar de Uyuni, Bolivia, salt flat, sa | scene 10
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Ponti della Valle Aqueduct Aerial Video | Aerial drone view of the historic Ponti della Valle aqueduct near Caserta, Italy. aqueduct, Ponti della Valle, Carolino  | scene 3
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Alpine Meadow and Folded Rocks Video | Aerial view of a green alpine meadow meeting folded rock formations. alpine landscape, rock formation, folded rock, geol | scene 4
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Turquoise Yugama Crater Lake in Japan Video | Turquoise Yugama crater lake on the volcanic slopes of Mount Kusatsu-Shirane in Japan. volcano, mountain, crater, lake,  | scene 12
+a01 | AI STILL | salt-cave-canyon | the inside of a tall narrow canyon-like cave carved in reddish brown rock salt, a beam of desert sunlight falling from a | scene 1
+a02 | AI STILL | ancient-salt-lake | a huge shallow prehistoric salt lake in a high desert basin, white shores, volcanoes on the horizon, no people, no build | scene 4
+a03 | AI STILL | desert-flash-flood | muddy brown water rushing through a narrow gully between reddish salt ridges in a desert under a dark stormy sky, realis | scene 5
+a04 | AI STILL | cavers-in-salt | two cave explorers seen from behind with helmet lamps, tiny inside a high winding passage of brown and white rock salt,  | scene 6
+a05 | AI STILL | salt-stalactites | delicate white curling salt stalactites and crystals hanging from a cave ceiling, lit by a single lamp, realistic docume | scene 7
+a06 | AI STILL | rover-in-desert | a small unmarked four-wheeled solar-powered research rover rolling over a barren reddish desert plain, no people, no log | scene 8
+a07 | AI STILL | light-through-salt | extreme close-up of a translucent rock salt crystal lit from behind by the sun, faint tiny cloudy spots inside, realisti | scene 9
+a08 | AI STILL | old-salt-quarry | an abandoned small hand-dug salt quarry in a desert hillside, rusty tools and a broken wooden cart beside white salt blo | scene 10
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 41.6s)
+  0.40  En el norte de Chile hay un desierto donde pueden pasar años sin una sola lluvia.
+  5.66  En ese desierto hay una cordillera hecha, en buena parte, de sal.
+  10.63  Y en esa cordillera, un valle tan extraño que le pusieron el nombre de la Luna.
+  15.82  La mayoría de la gente llega por la tarde, mira la puesta de sol y se va a cenar.
+  21.38  Pero debajo de esas crestas hay otra cosa.
+  24.69  Más de cincuenta cuevas.
+  27.24  Quince kilómetros de túneles.
+  29.90  Y los abrió el agua.
+  32.06  De dónde salió, si aquí no llueve?
+  35.18  Y hay una pregunta todavía más rara: ¿quién vive ahí dentro, en plena sal?
+SCENE 02 (chapter card: DÍA DE EXPEDICIÓN I) (length 45.5s)
+  0.40  El viaje empieza en San Pedro de Atacama, un pueblo de casas de adobe a casi dos mil quinientos metros de altura.
+  7.40  Aquí la noche y el día parecen de dos países distintos.
+  11.72  Entre la tarde y la madrugada, la temperatura puede caer veinte grados, y a veces treinta.
+  18.18  El aire es tan seco que engaña a la vista.
+  21.59  Un cerro que parece cerca puede estar muchísimo más lejos de lo que crees.
+  26.32  Hacia el este se levanta un cono casi perfecto, el volcán Licancabur.
+  31.38  Hacia el oeste hay una línea baja, rojiza, sin nieve y sin gloria.
+  36.84  Casi nadie la fotografía desde el pueblo.
+  40.06  Es la cordillera de la Sal.
+  42.56  Hacia allá vamos.
+SCENE 03 (length 51.5s)
+  0.40  Son apenas trece kilómetros.
+  3.25  El camino sube un poco, tuerce entre dos paredes, y el color desaparece.
+  8.75  Quedan el ocre, el gris y el blanco.
+  11.98  Las crestas salen del suelo como láminas puestas de canto, tan afiladas que proyectan sombra de cuchillo.
+  18.65  Entre ellas hay una duna enorme, lisa, sin una huella.
+  23.28  El suelo parece nevado, pero cruje.
+  26.60  Es sal.
+  28.23  Casi no hay plantas ni animales, apenas alguna lagartija.
+  32.71  Y cuando el viento se detiene, no se oye nada.
+  36.35  Nada.
+  37.89  Es un silencio tan completo que uno empieza a bajar la voz sin saber por qué.
+  42.80  El nombre se entiende solo.
+  45.17  Lo que no se entiende, todavía, es cómo llegó toda esta sal a estar de pie.
+SCENE 04 (length 48.4s)
+  0.40  Para entender estas crestas hay que imaginarlas acostadas.
+  4.53  Hace millones de años, en esta cuenca se fueron juntando capas.
+  9.26  Barro rojo que bajaba de las montañas.
+  12.62  Y sal, cada vez que el agua se evaporaba.
+  16.33  Una capa sobre otra, como las páginas de un libro.
+  20.23  Después la tierra empezó a apretar.
+  23.22  Las mismas fuerzas que levantan los Andes empujaron la cuenca desde los lados, y el libro se dobló.
+  29.39  Las páginas quedaron de pie.
+  31.84  Lo que hoy parece una muralla fue, alguna vez, el fondo plano de una cuenca.
+  37.50  La cordillera mide más de cien kilómetros de largo.
+  41.29  De ancho, en cambio, tiene entre cinco y diez.
+  45.75  Es una arruga.
+SCENE 05 (chapter card: DÍA DE EXPEDICIÓN II) (length 46.4s)
+  0.40  El segundo día hay que mirar hacia abajo.
+  3.52  Y aquí vuelve la pregunta del principio.
+  6.63  En estas montañas, el sol podría evaporar hasta quinientas veces más agua de la que cae.
+  12.68  Pero eso no quiere decir que no caiga nunca.
+  16.00  Cada tanto, a veces después de años, llega una tormenta corta y violenta.
+  21.64  En una montaña de granito, el agua resbalaría y se iría.
+  26.21  En una montaña de sal, se la come.
+  29.47  La disuelve, igual que tú disuelves una cucharada en un vaso.
+  34.13  Se mete por una grieta, la grieta se vuelve pozo, y el pozo se vuelve pasillo.
+  39.99  En unas pocas horas de lluvia, el desierto hace el trabajo que lleva años esperando.
+SCENE 06 (length 53.1s)
+  0.40  Durante los últimos años, espeleólogos franceses, estadounidenses y sobre todo italianos entraron en esos pasillos con linternas.
+  9.18  Encontraron más de cincuenta cuevas.
+  12.27  Algunas pasan de dos kilómetros de largo.
+  15.53  Muchas empiezan igual: un agujero en el suelo, una caída vertical, y luego un túnel que serpentea cuesta abajo hasta que vuelve a salir la luz.
+  24.73  La más grande se llama Chulacao, y está a unos cuatro kilómetros del pueblo.
+  30.18  Por dentro parece un cañón.
+  32.62  Las paredes suben hasta veinte metros, y en algún punto hay veinticinco de lado a lado.
+  38.38  Cabría un edificio de seis pisos.
+  41.58  Y las cuevas son jóvenes.
+  44.14  Se abrieron en los últimos seis mil años.
+  47.46  Cuando empezó a escribirse la historia humana, muchas todavía no estaban.
+SCENE 07 (length 52.8s)
+  0.40  Del techo cuelgan estalactitas, pero no son de piedra caliza.
+  5.08  Son de sal.
+  6.91  Los investigadores recogieron muestras y contaron dieciséis minerales distintos.
+  12.33  Uno es la atacamita, verde, que lleva el nombre de este desierto.
+  17.37  Otro sonaba a error: la antarcticita.
+  20.74  Le pusieron así porque se conoció en la Antártida, en otro de los lugares más secos del mundo.
+  26.67  Y en una de las muestras apareció algo que nadie supo nombrar, un cloruro de calcio y estroncio que no estaba descrito.
+  34.30  Afuera también hay algo que crece.
+  37.12  Son torres de yeso, de hasta diez metros, alineadas como postes.
+  42.51  El agua sube despacio por las fracturas, se evapora, y deja un poco más de cristal.
+  48.66  Muy probablemente, siguen creciendo.
+SCENE 08 (chapter card: DÍA DE EXPEDICIÓN III) (length 47.5s)
+  0.40  El tercer día es para los que vinieron a buscar otro planeta.
+  4.48  El suelo de esta cordillera tiene tanta sal y tan poca agua que los científicos lo usan para pensar en Marte.
+  11.15  En este mismo valle se probó un prototipo de vehículo marciano.
+  15.48  Y por el desierto de Atacama anduvo también Zoë, un robot solar de doscientos veinte kilos, con un taladro en la espalda.
+  23.32  Buscaba vida debajo de la superficie.
+  26.48  Tenía sentido.
+  28.50  En dos mil tres, otro equipo contó que había repetido en Atacama las pruebas que las sondas Viking hicieron en Marte.
+  35.73  En la zona de Yungay, el resultado fue inquietante: la prueba no encontró señales de vida.
+  42.12  En la Tierra.
+  43.85  Con científicos parados encima.
+SCENE 09 (length 51.4s)
+  0.40  Y sin embargo, alguien vive aquí.
+  3.44  No en la superficie.
+  5.64  Arriba, la radiación solar está entre las más altas del mundo, y quema cualquier cosa tan pequeña.
+  12.31  Viven dentro.
+  14.08  Son bacterias que se instalan a unos pocos milímetros de profundidad, en el interior de la propia sal.
+  20.61  La sal es un poco transparente.
+  23.40  Deja pasar algo de luz, y frena buena parte de lo que mata.
+  27.88  Y el agua?
+  29.50  La toman de la que quedó encerrada entre los cristales.
+  33.41  Es una casa con ventana, techo y despensa, del grosor de una moneda.
+  38.62  Por eso Marte vuelve a la conversación.
+  41.61  Allá también hay depósitos de sal.
+  44.49  Si algo quedó vivo, quizá habría que buscarlo así: no encima, sino adentro.
+SCENE 10 (length 46.6s)
+  0.40  Antes de los turistas y de los robots, hubo otros que bajaron a este valle a trabajar.
+  6.03  En la primera mitad del siglo veinte, la sal se sacaba a mano.
+  10.66  Los arqueólogos han contado diecisiete minas en la cordillera, aunque en realidad eran canteras: un corte en la ladera, herramientas y espalda.
+  19.77  Imagina esa jornada.
+  22.27  El suelo blanco devuelve la luz hacia la cara.
+  25.63  La sal entra en cada herida.
+  28.32  Y de noche, el frío.
+  30.86  El valle fue declarado santuario de la naturaleza en mil novecientos ochenta y dos.
+  36.39  Hoy es parte de una reserva, y se entra por senderos marcados.
+  41.24  La sal que queda aquí ya no se vende.
+  44.19  Se mira.
+SCENE 11 (chapter card: DÍA DE EXPEDICIÓN IV) (length 48.8s)
+  0.40  El último día, antes de volver al valle, vale la pena subir a Quitor.
+  5.75  Es una fortaleza del siglo doce, levantada por los atacameños en la misma cordillera de la Sal.
+  12.25  Tiene unas ciento sesenta construcciones de piedra, trepadas a un cerro sobre el río.
+  17.92  Mucho de lo que se sabe de aquella gente se reunió gracias a un cura belga, Gustavo Le Paige.
+  24.01  Llegó como párroco, se puso a excavar, y en mil novecientos cincuenta y siete abrió el museo del pueblo.
+  31.11  Su historia tiene otra cara.
+  33.71  Un sociólogo chileno sostiene que recompensaba a niños atacameños para que le trajeran momias, contra el respeto que su pueblo tenía por los muertos.
+  42.77  Este desierto lo conserva casi todo.
+  45.92  También lo incómodo.
+SCENE 12 (length 49.6s)
+  0.40  Desde Quitor se ve otra vez el Licancabur.
+  3.91  En kunza, la lengua de los atacameños, el nombre quiere decir la montaña del pueblo.
+  9.86  Casi seis mil metros.
+  12.24  En los años ochenta del siglo diecinueve, un pastor llamado Severo Titichoca contó que arriba había señales de los antiguos.
+  20.04  Tenía razón.
+  21.99  En la cumbre había muros de piedra, estatuillas y un montón de leña.
+  26.84  Alguien había subido todo eso a pie, siglos antes, para hablar con la montaña.
+  32.66  Y en el cráter hay un lago.
+  35.04  Las noches pueden llegar a treinta grados bajo cero, y aun así hay vida en el agua.
+  40.69  Es la misma lección de las cuevas, pero en las alturas.
+  44.86  Aquí, lo que parece vacío casi nunca lo está.
+SCENE 13 (length 52.3s)
+  0.40  Volvemos al valle con los demás, a la hora de la puesta de sol.
+  4.88  Las crestas pasan del rojo al violeta, y después se apagan.
+  9.32  Ahora ya sabes qué estás mirando.
+  12.23  El fondo de una cuenca puesto de pie, con quince kilómetros de túneles debajo, y bacterias durmiendo en las paredes.
+  19.80  Queda un último dato.
+  22.12  En las superficies planas, la lluvia se lleva en promedio casi cinco milímetros de esta sal cada año.
+  28.84  Parece poco.
+  30.69  En la vida de una persona, es más de un palmo.
+  34.40  La Luna de verdad conserva las huellas durante millones de años.
+  38.97  Esta no.
+  40.60  Esta se disuelve, despacio, cada vez que el cielo se acuerda de ella.
+  45.92  Así que mírala bien.
+  48.14  Nadie volverá a ver exactamente la misma.
