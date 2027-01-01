@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:05:28.881Z",
+ "updated": "2027-01-01T07:05:49.030Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4237,8 +4237,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "done",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4249,13 +4249,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2026-12-31T20:19:14.492Z",
-   "stage": "factcheck",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "voice",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
-   "title": null,
-   "updated": "2026-12-31T20:19:14.492Z",
+   "title": "Why US Healthcare Costs $16,667 a Person",
+   "updated": "2027-01-01T07:05:40.703Z",
    "preview": null,
    "final": null
   },
