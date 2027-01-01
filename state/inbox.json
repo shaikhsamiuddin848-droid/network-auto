@@ -1710,5 +1710,15 @@
   "url": "",
   "at": "2027-01-01T09:12:19.368Z",
   "from": "network-hq"
+ },
+ {
+  "id": "58f5a387-c9be-41c6-96ea-32f107bbc0a4",
+  "type": "approve",
+  "slug": "crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T09:22:49.892Z",
+  "from": "network-hq"
  }
 ]
