@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:30:49.575Z",
+ "updated": "2027-01-01T10:30:56.285Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3749,19 +3749,19 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
+    "approve_draft": "done",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T09:52:10.519Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2027-01-01T10:05:17.112Z",
+   "stage": "delivery",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
-   "updated": "2027-01-01T09:52:10.519Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-northwest-angle-a-map-mistake-that-stuck/draft-preview.mp4",
+   "updated": "2027-01-01T10:05:17.120Z",
+   "preview": null,
    "final": null
   },
   {
