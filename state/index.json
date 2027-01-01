@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:35:09.103Z",
+ "updated": "2027-01-01T20:39:34.565Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4296,7 +4296,7 @@
    "slug": "planeta-extrano--valle-de-la-luna-atacama",
    "channel": "planeta-extrano",
    "topic": "Valle de la Luna, Atacama",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-31",
    "youtube": null,
    "uploadedAt": null,
@@ -4310,20 +4310,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2027-01-01T20:12:51.972Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Valle de la Luna: lo que se esconde bajo la sal",
-   "updated": "2027-01-01T20:12:51.972Z",
+   "updated": "2027-01-01T20:38:57.029Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--valle-de-la-luna-atacama/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--valle-de-la-luna-atacama/planeta-extrano--valle-de-la-luna-atacama.mp4"
   },
   {
    "slug": "final-sale--blockbuster-s-last-store",
@@ -4487,7 +4487,7 @@
    "error": null,
    "title": "Why Namibia Has a Long Arm Across Africa",
    "updated": "2027-01-01T19:58:51.124Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-caprivi-strip-namibia-s-long-arm/draft-preview.mp4",
    "final": null
   },
   {
@@ -4586,7 +4586,7 @@
    "error": null,
    "title": "RadioShack Sold the Phones That Killed It",
    "updated": "2027-01-01T20:26:00.191Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--radioshack-the-shop-for-parts-nobody-else-had/draft-preview.mp4",
    "final": null
   }
  ]

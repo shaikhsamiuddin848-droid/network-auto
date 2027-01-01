@@ -101,28 +101,47 @@
    "seconds": 2620
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T20:12:51.972Z"
+   "at": "2027-01-01T20:23:04.309Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T19:05:50.255Z"
+   "at": "2027-01-01T20:38:37.894Z",
+   "started": "2027-01-01T20:23:04.336Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/53194850731"
+   },
+   "seconds": 932
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T19:05:50.256Z"
+   "at": "2027-01-01T20:38:37.893Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/planeta-extrano--valle-de-la-luna-atacama.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T19:05:50.258Z"
+   "at": "2027-01-01T20:38:57.029Z",
+   "started": "2027-01-01T20:38:37.894Z",
+   "result": {
+    "descriptionChars": 2152,
+    "chapters": 5,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 18
   }
  },
  "log": [
@@ -170,7 +189,17 @@
    "at": "2027-01-01T12:29:41.544Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 138 shots · 10.6 min · real 57% · AI 14% · graphics 8% · stock 21% · 25 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2027-01-01T20:23:04.309Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T20:38:37.893Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T20:12:51.972Z"
+ "updated": "2027-01-01T20:38:57.029Z"
 }
