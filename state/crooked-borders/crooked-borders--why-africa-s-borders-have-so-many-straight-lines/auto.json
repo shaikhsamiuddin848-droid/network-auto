@@ -87,16 +87,25 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T11:01:46.533Z"
+   "at": "2027-01-01T12:11:54.588Z",
+   "started": "2027-01-01T11:26:35.720Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--why-africa-s-borders-have-so-many-straight-lines/draft-preview.mp4",
+    "realPct": 88,
+    "aiPct": 2,
+    "warnings": 25,
+    "summary": "113 shots · 9.5 min · real 88% · AI 2% · graphics 3% · stock 7% · 11 video clips · 12 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 2717
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
    "request": null,
-   "at": "2027-01-01T11:01:46.541Z"
+   "at": "2027-01-01T12:11:54.590Z"
   },
   "delivery": {
    "status": "todo",
@@ -189,5 +198,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 111 shots · 9.5 min · real 71% · AI 5% · graphics 4% · stock 20% · 24 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T11:01:46.659Z"
+ "updated": "2027-01-01T12:11:54.590Z"
 }
