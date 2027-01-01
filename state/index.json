@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:04:11.391Z",
+ "updated": "2027-01-01T14:05:05.528Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4502,7 +4502,7 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
+    "approve_script": "done",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4513,13 +4513,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T14:04:08.861Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "voice",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
-   "title": "Why Did Housing Become So Unaffordable?",
-   "updated": "2027-01-01T14:04:08.861Z",
+   "title": "Why a Normal House Now Costs Five Years of Pay",
+   "updated": "2027-01-01T14:04:56.077Z",
    "preview": null,
    "final": null
   },
