@@ -1,26 +1,44 @@
 [
  {
   "id": "S1",
-  "kind": "wikipedia",
-  "lang": "en",
-  "title": "Revenue theory of cost",
-  "url": "https://en.wikipedia.org/wiki/Revenue_theory_of_cost",
-  "file": "wiki-en-1.txt"
+  "kind": "web",
+  "title": "Trends in College Pricing 2026: Highlights, College Board",
+  "url": "https://research.collegeboard.org/trends/college-pricing/highlights",
+  "file": "web-7.md"
  },
  {
   "id": "S2",
-  "kind": "wikipedia",
-  "lang": "en",
-  "title": "Ronald G. Ehrenberg",
-  "url": "https://en.wikipedia.org/wiki/Ronald_G._Ehrenberg",
-  "file": "wiki-en-2.txt"
+  "kind": "web",
+  "title": "Average Cost of College by Year, Education Data Initiative, 2026",
+  "url": "https://educationdata.org/average-cost-of-college-by-year",
+  "file": "web-8.md"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Sonia Hirt",
-  "url": "https://en.wikipedia.org/wiki/Sonia_Hirt",
-  "file": "wiki-en-3.txt"
+  "title": "College tuition in the United States, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/College_tuition_in_the_United_States",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "title": "Baumol effect, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Baumol_effect",
+  "file": "wiki-en-5.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "wikipedia",
+  "title": "Revenue theory of cost, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Revenue_theory_of_cost",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S6",
+  "kind": "wikipedia",
+  "title": "Student loans in the United States, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Student_loans_in_the_United_States",
+  "file": "wiki-en-6.txt"
  }
 ]
