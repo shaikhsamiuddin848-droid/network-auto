@@ -82,10 +82,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T15:01:16.182Z",
+   "at": "2027-01-01T15:34:40.155Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-textbooks-cost-so-much/draft-preview.mp4",
+    "realPct": 64,
+    "aiPct": 13,
+    "warnings": 35,
+    "summary": "134 shots · 9.4 min · real 64% · AI 13% · graphics 19% · stock 4% · 4 video clips · 9 mood shots (real ≥ 10% required)"
+   },
+   "seconds": 2001
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2027-01-01T15:34:40.156Z"
   },
   "delivery": {
    "status": "todo"
@@ -139,5 +151,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 129 shots · 9.4 min · real 44% · AI 22% · graphics 28% · stock 6% · 7 video clips (real ≥ 10% required)"
   }
  ],
- "updated": "2027-01-01T14:24:39.584Z"
+ "updated": "2027-01-01T15:34:40.156Z"
 }
