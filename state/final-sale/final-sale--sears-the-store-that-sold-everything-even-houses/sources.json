@@ -2,29 +2,51 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "title": "Sears, Wikipedia",
+  "lang": "en",
+  "title": "Sears",
   "url": "https://en.wikipedia.org/wiki/Sears",
-  "file": "web-90.txt"
+  "file": "wiki-en-1.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "Sears Modern Homes, Wikipedia",
+  "title": "Sears Modern Homes",
   "url": "https://en.wikipedia.org/wiki/Sears_Modern_Homes",
-  "file": "web-91.txt"
+  "file": "more-37.txt"
  },
  {
   "id": "S3",
-  "kind": "wikipedia",
-  "title": "Richard Warren Sears, Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Richard_Warren_Sears",
-  "file": "web-92.txt"
+  "kind": "web",
+  "title": "archive.org/details/SearsRoebuckandCoHonorbiltmodernhomes0001",
+  "url": "https://archive.org/details/SearsRoebuckandCoHonorbiltmodernhomes0001",
+  "file": "more-50.md"
  },
  {
   "id": "S4",
-  "kind": "wikipedia",
-  "title": "Julius Rosenwald, Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Julius_Rosenwald",
-  "file": "web-93.txt"
+  "kind": "web",
+  "title": "archive.org/details/SearsRoebuckCoTheBookofModernHomes19400001",
+  "url": "https://archive.org/details/SearsRoebuckCoTheBookofModernHomes19400001",
+  "file": "more-51.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "archive.org/details/ModernHomesSearsRoebuckCo",
+  "url": "https://archive.org/details/ModernHomesSearsRoebuckCo",
+  "file": "more-52.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "archive.org/details/SearsRoebuckandCoHonorbiltmodernhomes0001/page/n91/mode/1up",
+  "url": "https://archive.org/details/SearsRoebuckandCoHonorbiltmodernhomes0001/page/n91/mode/1up",
+  "file": "more-53.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "sears-homes.com/2013/04/did-sears-roebuck-sell-homes-in-canada.html",
+  "url": "http://www.sears-homes.com/2013/04/did-sears-roebuck-sell-homes-in-canada.html",
+  "file": "more-54.md"
  }
 ]
