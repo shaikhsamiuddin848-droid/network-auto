@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:53:09.683Z",
+ "updated": "2027-01-01T20:59:09.759Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4540,20 +4540,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "done",
-    "approve_draft": "waiting",
+    "draft": "todo",
+    "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T18:11:53.403Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": "2027-01-01T20:45:36.347Z",
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "The Average Rent Is $1,545. Here's Who Gets It.",
-   "updated": "2027-01-01T18:11:53.403Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-rent-keeps-rising/draft-preview.mp4",
+   "updated": "2027-01-01T20:45:36.353Z",
+   "preview": null,
    "final": null
   },
   {
