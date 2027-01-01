@@ -1,61 +1,58 @@
 [
  {
   "id": "S1",
-  "kind": "wikipedia",
-  "lang": "en",
-  "title": "Renting",
-  "url": "https://en.wikipedia.org/wiki/Renting",
-  "file": "wiki-en-1.txt"
+  "kind": "web",
+  "title": "Owners Keep Just 11 Cents of Every Rent Dollar in 2025, CRE Daily, 2026 (National Apartment Association data)",
+  "url": "https://www.credaily.com/briefs/naa-owners-keep-just-11-cents-of-every-rent-dollar-in-2025/",
+  "file": "web-20.md"
  },
  {
   "id": "S2",
-  "kind": "wikipedia",
-  "lang": "en",
-  "title": "The Dark Knight",
-  "url": "https://en.wikipedia.org/wiki/The_Dark_Knight",
-  "file": "wiki-en-2.txt"
+  "kind": "web",
+  "title": "Where Does a Dollar of Rent Go?, National Apartment Association",
+  "url": "https://naahq.org/news/where-does-dollar-rent-go",
+  "file": "web-21.md"
  },
  {
   "id": "S3",
-  "kind": "wikipedia",
-  "lang": "en",
-  "title": "Rent control in the United States",
-  "url": "https://en.wikipedia.org/wiki/Rent_control_in_the_United_States",
-  "file": "wiki-en-3.txt"
+  "kind": "web",
+  "title": "U.S. home prices have far outpaced paychecks, NPR, 2024 (Harvard Joint Center for Housing Studies)",
+  "url": "https://www.npr.org/2024/06/20/nx-s1-5005972/home-prices-wages-paychecks-rent-housing-harvard-report",
+  "file": "web-30.md"
  },
  {
   "id": "S4",
   "kind": "web",
-  "title": "Why buy it when you can rent it?",
-  "url": "https://www.theguardian.com/money/2004/jun/27/property.renting",
-  "file": "web-4.md"
+  "title": "New limits for a rent algorithm that prosecutors say let landlords drive up prices, NPR, 2025",
+  "url": "https://www.npr.org/2025/11/25/g-s1-99331/realpage-rent-algorithm-limits-settlement",
+  "file": "web-22.md"
  },
  {
   "id": "S5",
-  "kind": "web",
-  "title": "If you want it, rent it ... from a 'must have' handbag to an Aston Martin",
-  "url": "https://www.theguardian.com/money/2009/jan/04/renting-luxury-goods",
-  "file": "web-5.md"
+  "kind": "wikipedia",
+  "title": "Rent control in the United States, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rent_control_in_the_United_States",
+  "file": "wiki-en-3.txt"
  },
  {
   "id": "S6",
   "kind": "web",
-  "title": "BBC NEWS | Business | Is renting the new buying?",
-  "url": "https://news.bbc.co.uk/2/hi/business/8019993.stm",
-  "file": "web-6.md"
+  "title": "Multifamily Completions Climb Near a 40-Year High, NAHB, 2025",
+  "url": "https://www.nahb.org/blog/2025/07/multifamily-units-38-year-high",
+  "file": "web-27.md"
  },
  {
   "id": "S7",
   "kind": "web",
-  "title": "AB 1164   Assembly Bill - CHAPTERED",
-  "url": "http://www.leginfo.ca.gov/pub/95-96/bill/asm/ab_1151-1200/ab_1164_bill_950804_chaptered.html",
-  "file": "web-7.md"
+  "title": "Austin rents have fallen for nearly two years, Texas Tribune, 2025",
+  "url": "https://www.yahoo.com/news/austin-rents-fallen-nearly-two-110000847.html",
+  "file": "web-29.md"
  },
  {
   "id": "S8",
   "kind": "web",
-  "title": "SOV STATE BALLOT MEASURES",
-  "url": "https://elections.cdn.sos.ca.gov/sov/2018-general/sov/92-ballot-measures.pdf",
-  "file": "web-8.md"
+  "title": "The hottest trend in U.S. cities? Changing zoning rules to allow more housing, NPR, 2024",
+  "url": "https://www.npr.org/2024/02/17/1229867031/housing-shortage-zoning-reformcit-ies",
+  "file": "web-28.md"
  }
 ]
