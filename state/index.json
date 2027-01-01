@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:40:07.246Z",
+ "updated": "2027-01-01T14:40:17.592Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3860,7 +3860,7 @@
    "error": null,
    "title": "Roraima: seis días en la isla del cielo",
    "updated": "2027-01-01T14:18:11.503Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--roraima-the-island-in-the-sky/draft-preview.mp4",
    "final": null
   },
   {
@@ -4480,13 +4480,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T14:18:34.392Z",
+   "since": "2027-01-01T14:40:07.214Z",
    "stage": "plan",
    "stageStatus": "waiting",
    "who": "claude",
    "error": null,
    "title": "Why Namibia Has a Long Arm Across Africa",
-   "updated": "2027-01-01T14:18:34.392Z",
+   "updated": "2027-01-01T14:40:07.214Z",
    "preview": null,
    "final": null
   },
