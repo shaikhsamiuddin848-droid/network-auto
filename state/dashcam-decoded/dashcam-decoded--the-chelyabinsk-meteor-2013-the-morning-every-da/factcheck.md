@@ -1,4 +1,6 @@
-# Script + fact check: dashcam-decoded--the-chelyabinsk-meteor-2013-the-morning-every-da (Claude, 2027-01-01)
+🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude
+
+# Script + fact check: dashcam-decoded--the-chelyabinsk-meteor-2013-the-morning-every-da (free AI, 2027-01-01)
 
 - S1: 18-meter (60 ft) size, 10,000-tonne mass, 19.2 km/s (42,860 mph) speed.
 - S1: 1,491 injuries, 7,200 buildings damaged.
@@ -18,4 +20,4 @@
 - S8: Main mass recovery details (October 16, 2013).
 - Changes: Removed the name of the man with the skin burn as requested. Removed "celestial intrusion" and other banned phrases. Simplified the church story to one line. Used miles/feet first as requested. Written numbers out (e.g., "nine-twenty").
 
-Result: 1414 words (~9 min), 20 scenes, 6 chapters, 12 AI stills. Title: "The Morning the Sun Rose Twice: Chelyabinsk Decoded"
+Result: 1470 words (~10 min), 20 scenes, 6 chapters, 12 AI stills. Title: "The Morning the Sun Rose Twice: Chelyabinsk Decoded"
