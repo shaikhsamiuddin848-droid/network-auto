@@ -1873,5 +1873,15 @@
   "url": "",
   "at": "2027-01-01T19:13:08.986Z",
   "from": "network-hq"
+ },
+ {
+  "id": "130542f1-b5b6-4fc6-8b3b-4ca0aa8a7292",
+  "type": "approve",
+  "slug": "planeta-extrano--valle-de-la-luna-atacama",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T20:21:39.992Z",
+  "from": "network-hq"
  }
 ]
