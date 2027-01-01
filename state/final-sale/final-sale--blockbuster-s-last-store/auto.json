@@ -24,11 +24,17 @@
    "seconds": 0
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-31T21:41:59.024Z"
+   "status": "done",
+   "at": "2027-01-01T06:58:42.339Z",
+   "error": null,
+   "request": null,
+   "note": "written from the sources"
   },
   "approve_script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "note": "read and approved",
+   "at": "2027-01-01T06:58:42.342Z"
   },
   "voice": {
    "status": "todo"
@@ -58,6 +64,17 @@
    "status": "todo"
   }
  },
- "log": [],
- "updated": "2026-12-31T21:41:59.024Z"
+ "log": [
+  {
+   "at": "2027-01-01T06:58:42.339Z",
+   "stage": "factcheck",
+   "note": "written from the sources"
+  },
+  {
+   "at": "2027-01-01T06:58:42.342Z",
+   "stage": "approve_script",
+   "note": "read and approved"
+  }
+ ],
+ "updated": "2027-01-01T06:58:42.342Z"
 }

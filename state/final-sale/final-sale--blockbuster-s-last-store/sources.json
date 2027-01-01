@@ -2,59 +2,56 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Last Blockbuster",
+  "title": "Last Blockbuster, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Last_Blockbuster",
   "file": "wiki-en-1.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Blockbuster (retailer)",
+  "title": "Blockbuster (retailer), Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Blockbuster_(retailer)",
   "file": "wiki-en-2.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "The Last Blockbuster",
+  "title": "The Last Blockbuster (documentary), Wikipedia",
   "url": "https://en.wikipedia.org/wiki/The_Last_Blockbuster",
   "file": "wiki-en-3.txt"
  },
  {
   "id": "S4",
   "kind": "web",
-  "title": "Experience: I manage the last Blockbuster in the world",
+  "title": "Experience: I manage the last Blockbuster in the world, The Guardian, 2019",
   "url": "https://www.theguardian.com/lifeandstyle/2019/may/17/i-manager-the-last-blockbuster-store-in-the-world",
   "file": "web-4.md"
  },
  {
   "id": "S5",
   "kind": "web",
-  "title": "This Blockbuster in Oregon is now the last one in the world",
+  "title": "This Blockbuster in Oregon is now the last one in the world, TODAY, 2019",
   "url": "https://www.today.com/news/blockbuster-bend-oregon-now-last-one-world-t149962",
   "file": "web-5.md"
  },
  {
   "id": "S6",
   "kind": "web",
-  "title": "World's last Blockbuster transforms into '90s-themed Airbnb",
+  "title": "World's last Blockbuster transforms into '90s-themed Airbnb, NBC News, 2020",
   "url": "https://www.nbcnews.com/news/us-news/world-s-last-blockbuster-transforms-90s-themed-airbnb-n1236476",
   "file": "web-6.md"
  },
  {
   "id": "S7",
   "kind": "web",
-  "title": "The Last Blockbuster Video Is Getting Its Own Craft Beer",
+  "title": "The Last Blockbuster Video Is Getting Its Own Craft Beer, Thrillist, 2018",
   "url": "https://www.thrillist.com/drink/nation/last-blockbuster-releases-craft-beer-10-barrel",
   "file": "web-7.md"
  },
  {
   "id": "S8",
   "kind": "web",
-  "title": "Our Story",
+  "title": "Our Story, Blockbuster Bend",
   "url": "https://bendblockbuster.com/about/",
   "file": "web-8.md"
  }

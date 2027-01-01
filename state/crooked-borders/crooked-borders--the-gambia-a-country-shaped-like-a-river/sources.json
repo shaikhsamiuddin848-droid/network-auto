@@ -12,14 +12,14 @@
   "kind": "wikipedia",
   "title": "Geography of the Gambia",
   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Gambia",
-  "file": "more-30.txt"
+  "file": "more-94.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
   "title": "Gambia River",
   "url": "https://en.wikipedia.org/wiki/Gambia_River",
-  "file": "more-31.txt"
+  "file": "more-95.txt"
  },
  {
   "id": "S4",
@@ -27,5 +27,19 @@
   "title": "Gambia",
   "url": "https://catalog.archives.gov/id/10035707",
   "file": "web-5.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "cia.gov/the-world-factbook/countries/gambia-the/#geography",
+  "url": "https://www.cia.gov/the-world-factbook/countries/gambia-the/#geography",
+  "file": "more-112.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "cia.gov/the-world-factbook/countries/gambia-the/",
+  "url": "https://www.cia.gov/the-world-factbook/countries/gambia-the/",
+  "file": "more-117.md"
  }
 ]
