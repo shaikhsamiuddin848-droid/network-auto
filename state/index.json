@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:45:32.202Z",
+ "updated": "2027-01-01T20:51:25.090Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4428,7 +4428,7 @@
    "slug": "price-explained--why-textbooks-cost-so-much",
    "channel": "price-explained",
    "topic": "Why textbooks cost so much",
-   "status": "active",
+   "status": "done",
    "added": "2027-01-01",
    "youtube": null,
    "uploadedAt": null,
@@ -4442,20 +4442,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2027-01-01T20:27:43.796Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Why One College Textbook Can Cost $400",
-   "updated": "2027-01-01T20:27:43.796Z",
+   "updated": "2027-01-01T20:50:47.659Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-textbooks-cost-so-much/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-textbooks-cost-so-much/price-explained--why-textbooks-cost-so-much.mp4"
   },
   {
    "slug": "crooked-borders--the-caprivi-strip-namibia-s-long-arm",
@@ -4487,7 +4487,7 @@
    "error": null,
    "title": "Why Namibia Has a Long Arm Across Africa",
    "updated": "2027-01-01T19:58:51.124Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-caprivi-strip-namibia-s-long-arm/draft-preview.mp4",
    "final": null
   },
   {
@@ -4520,7 +4520,7 @@
    "error": null,
    "title": "Why a Normal House Now Costs Five Years of Pay",
    "updated": "2027-01-01T20:35:13.525Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-housing-is-unaffordable/draft-preview.mp4",
    "final": null
   },
   {
@@ -4586,7 +4586,7 @@
    "error": null,
    "title": "RadioShack Sold the Phones That Killed It",
    "updated": "2027-01-01T20:26:00.191Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--radioshack-the-shop-for-parts-nobody-else-had/draft-preview.mp4",
    "final": null
   }
  ]

@@ -101,28 +101,47 @@
    "seconds": 1704
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T20:27:43.796Z"
+   "at": "2027-01-01T20:40:21.218Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T19:48:36.915Z"
+   "at": "2027-01-01T20:50:37.011Z",
+   "started": "2027-01-01T20:40:21.247Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/53196801179"
+   },
+   "seconds": 614
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T19:48:36.917Z"
+   "at": "2027-01-01T20:50:37.010Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/price-explained--why-textbooks-cost-so-much.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T19:48:36.918Z"
+   "at": "2027-01-01T20:50:47.659Z",
+   "started": "2027-01-01T20:50:37.011Z",
+   "result": {
+    "descriptionChars": 2405,
+    "chapters": 7,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 9
   }
  },
  "log": [
@@ -165,7 +184,17 @@
    "at": "2027-01-01T14:24:39.584Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 129 shots · 9.4 min · real 44% · AI 22% · graphics 28% · stock 6% · 7 video clips (real ≥ 10% required)"
+  },
+  {
+   "at": "2027-01-01T20:40:21.218Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T20:50:37.010Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T20:27:43.796Z"
+ "updated": "2027-01-01T20:50:47.659Z"
 }

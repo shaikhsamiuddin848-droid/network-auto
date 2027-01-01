@@ -1120,9 +1120,10 @@
    "slug": "price-explained--why-textbooks-cost-so-much",
    "channel": "price-explained",
    "topic": "Why textbooks cost so much",
-   "status": "active",
+   "status": "done",
    "added": "2027-01-01",
-   "started": "2027-01-01T12:25:41.369Z"
+   "started": "2027-01-01T12:25:41.369Z",
+   "doneAt": "2027-01-01"
   },
   {
    "slug": "crooked-borders--the-caprivi-strip-namibia-s-long-arm",
