@@ -101,28 +101,47 @@
    "seconds": 1605
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T21:26:37.021Z"
+   "at": "2027-01-01T21:38:01.067Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T20:45:36.350Z"
+   "at": "2027-01-01T21:46:56.606Z",
+   "started": "2027-01-01T21:38:01.103Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/53203654354"
+   },
+   "seconds": 534
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T20:45:36.351Z"
+   "at": "2027-01-01T21:46:56.606Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/price-explained--why-rent-keeps-rising.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T20:45:36.353Z"
+   "at": "2027-01-01T21:47:01.822Z",
+   "started": "2027-01-01T21:46:56.607Z",
+   "result": {
+    "descriptionChars": 2518,
+    "chapters": 9,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 4
   }
  },
  "log": [
@@ -165,7 +184,17 @@
    "at": "2027-01-01T17:32:47.575Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 117 shots · 7.9 min · real 46% · AI 23% · graphics 22% · stock 9% · 11 video clips (real ≥ 10% required)"
+  },
+  {
+   "at": "2027-01-01T21:38:01.067Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T21:46:56.606Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T21:26:37.021Z"
+ "updated": "2027-01-01T21:47:01.822Z"
 }

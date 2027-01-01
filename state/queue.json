@@ -1147,9 +1147,10 @@
    "slug": "price-explained--why-rent-keeps-rising",
    "channel": "price-explained",
    "topic": "Why rent keeps rising",
-   "status": "active",
+   "status": "done",
    "added": "2027-01-01",
-   "started": "2027-01-01T13:45:41.585Z"
+   "started": "2027-01-01T13:45:41.585Z",
+   "doneAt": "2027-01-01"
   },
   {
    "slug": "final-sale--radioshack-the-shop-for-parts-nobody-else-had",
