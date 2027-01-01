@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:28:22.640Z",
+ "updated": "2027-01-01T11:28:39.890Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4190,7 +4190,7 @@
    "error": null,
    "title": "Sears Sold Houses by Mail. Now Only 5 Stores Are Left",
    "updated": "2027-01-01T11:28:21.290Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--sears-the-store-that-sold-everything-even-houses/draft-preview.mp4",
    "final": null
   },
   {
@@ -4208,21 +4208,21 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
-    "plan": "todo",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T11:08:52.744Z",
-   "stage": "renders",
-   "stageStatus": "failed",
-   "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "since": "2027-01-01T11:18:32.192Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
    "title": "Wae Rebo: Kenapa Rumahnya Harus Selalu Tujuh?",
-   "updated": "2027-01-01T11:08:52.744Z",
+   "updated": "2027-01-01T11:18:32.192Z",
    "preview": null,
    "final": null
   },
@@ -4403,7 +4403,7 @@
     "research": "done",
     "script": "done",
     "factcheck": "done",
-    "approve_script": "waiting",
+    "approve_script": "done",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4414,13 +4414,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T11:26:12.935Z",
-   "stage": "approve_script",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "voice",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
-   "title": "The Morning the Sun Rose Twice: Chelyabinsk Decoded",
-   "updated": "2027-01-01T11:26:12.935Z",
+   "title": "Why the Chelyabinsk Meteor Hurt 1,491 People",
+   "updated": "2027-01-01T11:28:26.820Z",
    "preview": null,
    "final": null
   }

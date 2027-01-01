@@ -1,31 +1,33 @@
 {
- "title": "The Morning the Sun Rose Twice: Chelyabinsk Decoded",
- "hook": "On a freezing February morning in 2013, a second sun ignited over Russia, caught by thousands of dashboard cameras. This is the second-by-second breakdown of the largest space object to hit Earth in over a century.",
+ "title": "Why the Chelyabinsk Meteor Hurt 1,491 People",
+ "hook": "A flash brighter than the sun, then more than two minutes of quiet. Almost everyone hurt in Chelyabinsk was hurt after the meteor was gone. Here is that morning, second by second, and how ordinary car cameras helped trace the rock back into space.",
  "tags": [
-  "Chelyabinsk meteor",
-  "dashcam footage",
-  "meteor air burst",
-  "space rock",
+  "chelyabinsk meteor",
+  "chelyabinsk 2013",
+  "russian meteor",
+  "dashcam meteor",
+  "meteor explosion",
   "asteroid impact",
-  "Russia 2013",
+  "air burst",
+  "shock wave",
+  "lake chebarkul",
+  "chelyabinsk meteorite",
   "planetary defense",
-  "shockwave",
-  "Lake Chebarkul",
-  "science documentary",
-  "Dashcam Decoded"
+  "asteroid warning",
+  "dashcam decoded"
  ],
  "titleIdeas": [
-  "The Meteor No One Saw Coming",
-  "Chelyabinsk 2013: 1,500 Injuries from Space",
-  "Why Every Russian Dashcam Looked Up"
+  "Chelyabinsk 2013: First the Flash, Then the Blast",
+  "The Meteor That Dashcams Helped to Trace",
+  "Sixteen Seconds Over Chelyabinsk"
  ],
  "sources": [
-  "Chelyabinsk meteor — Wikipedia, 2024: https://en.wikipedia.org/wiki/Chelyabinsk_meteor",
-  "Chelyabinsk meteorite — Wikipedia, 2024: https://en.wikipedia.org/wiki/Chelyabinsk_meteorite",
-  "Spectacular Videos of Meteor Over Siberia — The New York Times, 2013: https://archive.nytimes.com/thelede.blogs.nytimes.com/2013/02/15/video-captures-flaming-object-believed-to-be-meteorite/",
-  "Trajectory and Orbit of the Chelyabinsk Superbolide — IAU Central Bureau for Astronomical Telegrams, 2013: https://www.cbat.eps.harvard.edu/iau/cbet/003400/CBET003423.txt",
-  "Russian asteroid strike — European Space Agency, 2013: https://www.esa.int/articles/about-us/directorates/operations/russian-asteroid-strike",
-  "Satellite Views of Meteor Vapor Trail Over Russia — CIMSS Satellite Blog, 2013: https://cimss.ssec.wisc.edu/satellite-blog/archives/12356",
-  "Recovery and Laboratory Preparation of the Main Mass — Lunar and Planetary Science Conference, 2014: https://www.hou.usra.edu/meetings/lpsc2014/pdf/2227.pdf"
+  "Chelyabinsk meteor, Wikipedia: https://en.wikipedia.org/wiki/Chelyabinsk_meteor",
+  "Chelyabinsk meteorite, Wikipedia: https://en.wikipedia.org/wiki/Chelyabinsk_meteorite",
+  "Spectacular Videos of Meteor Over Siberia, The New York Times: http://thelede.blogs.nytimes.com/2013/02/15/video-captures-flaming-object-believed-to-be-meteorite/",
+  "Trajectory and Orbit of the Chelyabinsk Superbolide, IAU Electronic Telegram 3423: http://www.cbat.eps.harvard.edu/iau/cbet/003400/CBET003423.txt",
+  "Russian asteroid strike, European Space Agency: http://www.esa.int/Our_Activities/Operations/Russian_asteroid_strike",
+  "Satellite Views of Meteor Vapor Trail Over Russia, CIMSS: http://cimss.ssec.wisc.edu/goes/blog/archives/12356",
+  "Recovery of the Main Mass of the Chelyabinsk Meteorite, LPSC 2014: http://www.hou.usra.edu/meetings/lpsc2014/pdf/2227.pdf"
  ]
 }

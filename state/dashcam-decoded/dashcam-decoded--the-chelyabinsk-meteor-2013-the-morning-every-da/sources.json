@@ -2,59 +2,49 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Chelyabinsk meteor",
+  "title": "Chelyabinsk meteor, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Chelyabinsk_meteor",
   "file": "wiki-en-1.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Chelyabinsk meteorite",
+  "title": "Chelyabinsk meteorite, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Chelyabinsk_meteorite",
   "file": "wiki-en-2.txt"
  },
  {
   "id": "S3",
-  "kind": "wikipedia",
-  "lang": "en",
-  "title": "Chelyabinsk",
-  "url": "https://en.wikipedia.org/wiki/Chelyabinsk",
-  "file": "wiki-en-3.txt"
- },
- {
-  "id": "S4",
   "kind": "web",
-  "title": "Spectacular Videos of Meteor Over Siberia",
+  "title": "Spectacular Videos of Meteor Over Siberia, The New York Times",
   "url": "http://thelede.blogs.nytimes.com/2013/02/15/video-captures-flaming-object-believed-to-be-meteorite/",
   "file": "web-4.md"
  },
  {
-  "id": "S5",
+  "id": "S4",
   "kind": "web",
-  "title": "URL Source: http://www.cbat.eps.harvard.edu/iau/cbet/003400/CBET003423.txt",
+  "title": "Trajectory and Orbit of the Chelyabinsk Superbolide, IAU Electronic Telegram 3423",
   "url": "http://www.cbat.eps.harvard.edu/iau/cbet/003400/CBET003423.txt",
   "file": "web-5.md"
  },
  {
-  "id": "S6",
+  "id": "S5",
   "kind": "web",
-  "title": "Russian asteroid strike",
+  "title": "Russian asteroid strike, European Space Agency",
   "url": "http://www.esa.int/Our_Activities/Operations/Russian_asteroid_strike",
   "file": "web-6.md"
  },
  {
-  "id": "S7",
+  "id": "S6",
   "kind": "web",
-  "title": "Satellite Views of Meteor Vapor Trail Over Russia",
+  "title": "Satellite Views of Meteor Vapor Trail Over Russia, CIMSS",
   "url": "http://cimss.ssec.wisc.edu/goes/blog/archives/12356",
   "file": "web-7.md"
  },
  {
-  "id": "S8",
+  "id": "S7",
   "kind": "web",
-  "title": "2227.PDF",
+  "title": "Recovery of the Main Mass of the Chelyabinsk Meteorite, LPSC 2014",
   "url": "http://www.hou.usra.edu/meetings/lpsc2014/pdf/2227.pdf",
   "file": "web-8.md"
  }

@@ -1,138 +1,116 @@
 # dashcam-decoded--the-chelyabinsk-meteor-2013-the-morning-every-da
 
-Channel: Dashcam Decoded (dashcam-decoded) · engine E1 Doc-VO · 9–11 min (1242–1683 words) · English
+Channel: Dashcam Decoded (dashcam-decoded) · engine E1 Doc-VO · 9–11 min · English
 Rules: channels/dashcam-decoded/rules.md
-Title: The Morning the Sun Rose Twice: Chelyabinsk Decoded
-Alt titles: "The Meteor No One Saw Coming" · "Chelyabinsk 2013: 1,500 Injuries from Space" · "Why Every Russian Dashcam Looked Up"
-Format: written + checked by a free AI (not Claude) from the raw sources (Network Auto), see factcheck.md
+Title: Why the Chelyabinsk Meteor Hurt 1,491 People
+Alt titles: "Chelyabinsk 2013: First the Flash, Then the Blast" · "The Meteor That Dashcams Helped to Trace" · "Sixteen Seconds Over Chelyabinsk"
+Format: written + fact-checked by Claude from the raw sources (Network Auto), see factcheck.md
 
-## Scene 1: The Double Sunrise
-**VISUAL:** real: Chelyabinsk city skyline winter · dashcam mounted on windshield · meteor trail in blue sky | AI: double-sunrise
+## Scene 1: The wrong moment to look
+**VISUAL:** real: Chelyabinsk meteor trace · Chelyabinsk meteor · Chelyabinsk street winter | AI: window-light
 
-**VO:** On February 15, 2013, the sun rose twice over Chelyabinsk. A cold dawn was followed seconds later by a second sun, casting shadows so sharp they looked drawn with a ruler. This light, briefly brighter than the actual sun, turned the morning into a blinding, silent noon. It was a sixty-foot asteroid, weighing ten thousand tons, screaming through the atmosphere without warning. How did a rock the size of a house sneak past every telescope, and why was the evidence found on car dashboards?
+**VO:** It's a Friday morning in February, twenty thirteen. In the Russian city of Chelyabinsk, people are driving to work in the cold. Then the whole sky turns white. For a moment there's a light up there that is brighter than the sun. And then it's gone. Nobody is hurt by falling rock. There's no sound. So people do what you would probably do. They walk over to the window to see what it was. More than two minutes later, the windows come in. One thousand, four hundred and ninety-one people will go looking for a doctor. Not one of them was hit by the meteor. So what did hit them? And why did nobody on Earth see it coming?
 
-## Scene 2: The Dashcam Capital
-**VISUAL:** real: Russian traffic jam winter · Russian police officer 2010s · dashcam retail box | AI: 
+## Scene 2: The cameras that were already running
+**VISUAL:** real: dashboard camera car windshield · Chelyabinsk traffic · Chelyabinsk city view | AI: windshield-dawn
 
-**VO:** Russian drivers kept cameras on their dashboards to stay safe. Roads were dangerous, and police or other drivers often caused trouble. If you got into a crash, you needed video proof to win in court. So, thousands of cars were rolling, recording everything. That morning, they weren't looking for space rocks. But when that massive stone hit the sky, those cameras were in the perfect spot. They caught the whole thing, turning a simple trick for self-defense into a giant, accidental science project.
+**VO:** We can answer that almost second by second, and the reason is stuck to the windshield. Dashboard cameras were already popular in Russia. So that morning, ordinary cars were filming the road, and the sky above it. Within fifteen hours, the clips had been watched millions of times. Then scientists noticed something useful. Many of those cameras had recorded the same object, at the same moment, from a different street. Put them together, and you can work out where it was. So let's start the clock.
 
-## Scene 3: An Ordinary Morning
-**VISUAL:** real: Miass River Chelyabinsk winter · people walking in snow Russia · sun low on horizon | AI: hidden-asteroid
+# FRAME I: SECOND ZERO
 
-**VO:** But even with cameras rolling everywhere, the rock didn't just appear out of nowhere. It had been playing a dangerous game of hide-and-seek. Because it approached from the direction of the sun, the morning light acted like a blinding curtain. This glare effectively masked the object, rendering it completely invisible to every telescope on the ground. Astronomers had no chance to spot it coming. It was a perfect, natural disguise that kept the world unaware until the very last second. It was a silent, cosmic ambush.
+## Scene 3: Fifty-seven miles up
+**VISUAL:** real: Chelyabinsk meteor Meteosat · asteroid Itokawa · Earth atmosphere limb from space | AI: rock-above-earth
 
-# FRAME I: THE ENTRY
+**VO:** Nine twenty in the morning, and about twenty-one seconds. The sun came up only minutes ago. A team in the Czech Republic took seven of those casual videos and measured them. In their reconstruction, the track begins fifty-seven miles above the ground. Here's what is making it. A piece of an asteroid, about sixty feet across, so roughly as tall as a six-story building. It weighs around ten thousand tons. And it's moving at close to twelve miles every second. It isn't dropping straight down, either. It's coming in at a low angle, less than twenty degrees, sliding in sideways. Remember that angle. It's going to matter more than anything else this morning.
 
-## Scene 4: FRAME I: THE ENTRY
-**VISUAL:** real: Meteor vapor trail wide shot · map of Chelyabinsk Oblast · meteor streak sky | AI: meteor-entry
+# FRAME II: SECOND NINE
 
-**VO:** High above the ground, the rock slammed into the atmosphere and ignited, instantly turning into a massive fireball. It left a thick, white trail of smoke stretching across the sky for over a hundred miles. What began as a tiny, glowing dot quickly transformed into a brilliant streak. The light was so intense that people could see it from sixty miles away, casting a bright glare across the landscape.
+## Scene 4: The rock starts to fail
+**VISUAL:** real: Chelyabinsk meteor trail · meteor fireball · bolide | AI: air-compression
 
-## Scene 5: The Physics of Fire
-**VISUAL:** real: Diagram of Earth's atmosphere layers · asteroid angle illustration · speedometer graphic | AI: friction-cushion
+**VO:** Nine seconds later it's twenty-five miles up, and there's a small flare. It's the first sign of trouble. At this speed, air can't get out of the way. It piles up in front of the rock and pushes back. And this rock is already damaged. Later, when people studied pieces of it, they found dark veins running through the stone, scars of an old collision out in space, where the rock had partly melted. It had been broken before. The Czech team called it relatively fragile. And the air is getting thicker with every mile.
 
-**VO:** As it pushed deeper, the rock hit the air at a shallow angle, which made it break apart under the pressure. Think of it like skipping a stone across a pond, but instead of water, it was hitting the atmosphere. The air acted like a thick, invisible cushion, pushing back so hard that the rock began to crumble. It was forced to slow down, losing pieces of itself as it tore through the sky. This incredible resistance was the beginning of the end for the asteroid.
+# FRAME III: SECOND ELEVEN
 
-# FRAME II: PEAK BRIGHTNESS
+## Scene 5: Brighter than the sun
+**VISUAL:** real: Chelyabinsk meteor flash · Chelyabinsk meteor smoke trail · Meteosat Chelyabinsk | AI: snow-shadows
 
-## Scene 6: FRAME II: PEAK BRIGHTNESS
-**VISUAL:** real: Chelyabinsk meteor flash whiteout · long shadows on snow · Meteosat-9 satellite image | AI: blinding-flash
+**VO:** Just past eleven seconds, it gives up. Somewhere around eighteen miles high, the rock bursts. This is the flash. Later studies put the energy of the whole thing at four to five hundred kilotons of TNT. That's about thirty times the bomb dropped on Hiroshima. The number isn't exact, and the scientists say so: it could be off by a factor of two. But the light was real enough. You could see it sixty miles away. Some people said they felt heat on their faces. Twenty reported burns like a sunburn, in February, possibly made worse by light bouncing off the snow. More than a hundred and eighty had pain in their eyes.
 
-**VO:** The air pressure finally crushed the stone, causing it to burst. The rock exploded with a light brighter than the sun, turning the morning into a flash of white. It was so powerful that it washed out every camera lens nearby. On the ground, people felt a sudden, searing wave of heat as the object’s massive speed instantly turned into energy. It was like standing too close to a furnace, a silent, terrifying release of power that scorched the sky.
+# FRAME IV: SECOND SIXTEEN
 
-## Scene 7: The Cost of Looking
-**VISUAL:** real: Person covering eyes · medical retinal scan · skin with UV burn | AI: 
+## Scene 6: It is already over
+**VISUAL:** real: Chelyabinsk meteor trace double · Chelyabinsk vapor trail · FY-2D satellite meteor | AI: twin-trail-empty-sky
 
-**VO:** That blinding flash wasn't just heat; it was a massive pulse of ultraviolet radiation. Because the ground was covered in winter snow, it acted like a giant mirror. It reflected that intense glow upward, hitting anyone who looked at the sky. Many people felt their eyes burning instantly. Others ended up with painful skin burns, just like a severe sunburn. Most had no idea they were being injured, completely distracted by the silent, terrifying brilliance that filled the morning.
+**VO:** There are a few more flares as the big pieces break. Then, at a little over sixteen seconds, the track ends. That's the whole meteor. You could have missed it while looking for your keys. What's left is a trail of dust, and it's strange: it splits into two lines, side by side. One explanation is that the hot air in the middle rose so fast that it pulled cooler air in behind it, like a mushroom cloud lying on its side. A Japanese weather satellite could still see part of that trail nine hours later. So the light is gone, and the sky is pretty. And this is when people make a mistake.
 
-# FRAME III: THE AIR BURST
+# FRAME V: THE QUIET
 
-## Scene 8: FRAME III: THE AIR BURST
-**VISUAL:** real: Meteor smoke trail splitting · mushroom cloud diagram · Chelyabinsk sky smoke | AI: air-burst-split
+## Scene 7: Two minutes and twenty-three seconds
+**VISUAL:** real: Chelyabinsk apartment buildings · window frost winter apartment · Chelyabinsk winter | AI: curtain-and-glass, phone-on-sill
 
-**VO:** The falling rock finally yielded to the crushing atmosphere, shattering in a sudden breakup. Captured on video, the trail diverged into two distinct streams as air surged into the center, forming a shifting, three-dimensional mushroom cloud. Prior to this split, the elongated path glowed with radiant heat, signaling the moment of peak material loss. An hour after the disintegration, the city atmosphere carried a distinct scent of gunpowder and sulfur, a sharp, burning odor that persisted throughout the remainder of the day.
+**VO:** Light gets to you right away. Sound doesn't. It's slow, and this sound had a long way to come. Think of counting the seconds between lightning and thunder. Here, you could have counted for more than two minutes. The blast wave is thought to have reached the Chelyabinsk area somewhere between two minutes twenty-three and two minutes fifty-seven after the explosion. That's long enough to put your coat on. Long enough to call somebody over and say, come and look at this. One blogger in the city told reporters they saw a big burst of light, and then went outside to see what it was. All that time, a wall of pressure was coming down towards them, and there was nothing to see.
 
-## Scene 9: The Deadly Silence
-**VISUAL:** real: Broken window glass · people looking out window · car alarm lights flashing | AI: the-wait
+# FRAME VI: THE BLAST
 
-**VO:** Following the flash, a deceptive silence descended. Because light travels instantly while sound moves at about seven hundred and sixty miles per hour, nearly three minutes of quiet passed. Unaware of the danger, many rushed to their windows to observe the sky, while drivers exited their vehicles to look upward. They had no way of knowing that a massive, invisible wall of compressed air was currently rushing toward them at the speed of sound.
+## Scene 8: Glass
+**VISUAL:** real: Chelyabinsk meteor broken windows · Chelyabinsk meteor damage · Traktor Ice Arena Chelyabinsk | AI: glass-on-snow
 
-# FRAME IV: THE SHOCKWAVE
+**VO:** Then it arrives. Windows burst inwards all over the city. Car alarms go off. So many people try to call home that the phone network can't cope. At a zinc factory, about six and a half thousand square feet of roof comes down. This is where the injuries happen. It's mostly cuts, from window glass. A hundred and twelve were taken into hospital. And here's the part that still seems hard to believe. No deaths were reported. Not one, under an explosion measured in hundreds of kilotons.
 
-## Scene 10: FRAME IV: THE SHOCKWAVE
-**VISUAL:** real: Shattered glass on office floor · damaged building exterior · seismograph reading 4.2 | AI: glass-implosion
+## Scene 9: The teacher who didn't look
+**VISUAL:** real: Chelyabinsk school · empty school classroom desks · Soviet school building | AI: desks-in-light
 
-**VO:** A wall of air rushed toward the city, smashing windows and setting off alarms. The impact was so violent that glass turned into dangerous, flying shards. As people panicked and reached for their phones to call for help, the networks were instantly overwhelmed and crashed. The quiet morning had vanished, replaced by a chaotic disaster zone filled with the constant sound of sirens and breaking glass.
+**VO:** In one classroom, somebody did the opposite of everyone else. Yulia Karbysheva was teaching fourth grade. When the flash came, she had no idea what it was. But she decided to be careful. She told the children to get away from the windows and under their desks. There were forty-four of them. She stayed on her feet. When the blast hit, the glass cut her badly, in the arm and in the thigh. Not one of the children was cut. She didn't know it was a meteor. She just didn't trust a light that bright.
 
-## Scene 11: A City in Ruins
-**VISUAL:** real: Chelyabinsk Zinc Plant collapsed roof · damaged school interior · Traktor Ice Arena damage | AI: 
+# FRAME VII: THE COLD
 
-**VO:** Thousands of structures across multiple cities suffered destruction. A local zinc facility lost a massive portion of its roofing from the pressure. Educational institutions sustained extensive damage as hundreds of buildings lost their glass. This triggered an urgent threat since freezing outdoor conditions endangered the municipal heating infrastructure. Locals hastily patched openings using plastic and plywood to block the freezing winter air.
+## Scene 10: Seven thousand buildings
+**VISUAL:** real: Chelyabinsk heating plant · Chelyabinsk residential district winter · Chelyabinsk aerial view | AI: plastic-window
 
-## Scene 12: The Hero of Classroom Four
-**VISUAL:** real: Yulia Karbysheva portrait · hospital ward Russia 2013 · children in classroom | AI: 
+**VO:** Now there's a second emergency, and it's a quiet one. It's five degrees Fahrenheit outside, minus fifteen Celsius, and around a hundred thousand homeowners have been affected. Chelyabinsk heats its homes with hot water, piped across the city. If those pipes freeze, it's not a broken window anymore. It's a city with no heating in the middle of winter. The governor said keeping the pipes safe came first. People covered the holes with whatever they had. By early March the count had reached more than seven thousand, two hundred buildings, most of them apartment blocks. All but about one and a half percent had already been repaired.
 
-**VO:** Inside a local school, a teacher became a hero. When the blinding flash lit up the sky, she did not know what was happening. Still, she acted quickly to protect her class. She ordered them to duck under their desks, away from the glass, before the windows blew in. She stayed upright to make sure they were safe. While the glass shattered and cut her, her quick thinking saved every child from harm. Her fast reaction turned a potential tragedy into a miracle.
+# FRAME VIII: THE HOLE
 
-# FRAME V: THE IMPACT
+## Scene 11: Something hit the lake
+**VISUAL:** real: Lake Chebarkul meteorite hole · Lake Chebarkul · Chelyabinsk meteorite fragment | AI: ice-hole
 
-## Scene 13: FRAME V: THE IMPACT
-**VISUAL:** real: Lake Chebarkul frozen · hole in ice Lake Chebarkul · divers at frozen lake | AI: ice-impact
+**VO:** But where did the rock go? About forty-five miles west of the city there's a frozen lake, Chebarkul. That same day, somebody found a hole in the ice, twenty feet wide. Scientists picked up fifty-three little samples around it, all of them smaller than half an inch. They were meteorite. Nine months later, a video came out from a security camera by the lake. It had filmed the impact. It's said to be the first time anyone ever recorded a meteorite hitting the ground. By comparing the shadow of the fireball with the splash of ice, scientists worked out the speed: about five hundred miles an hour.
 
-**VO:** After the chaos in the city, one large piece of the rock continued its journey. It slammed into a frozen lake, punching a hole through the thick ice. The heavy stone did not explode when it hit. Instead, it sank straight through the water, settling deep into the soft mud at the bottom. It lay there quietly, hidden from sight, waiting for the world to realize what had landed in the dark.
+## Scene 12: The rock that broke the scales
+**VISUAL:** real: Chelyabinsk meteorite museum · Chelyabinsk meteorite main mass · Chelyabinsk State Museum of Local Lore | AI: lake-mud
 
-## Scene 14: The Smell of Space
-**VISUAL:** real: Small meteorite fragment in snow · person holding small black rock · magnifying glass over stone | AI: 
+**VO:** Getting it out took more than a month. The lake is about thirty-six feet deep there, and under the water is another thirty feet or more of soft mud. Teams searched with sonar and pumped the mud away. In the middle of October, up it came. They put it on a scale, and the scale broke. So did the rock, into three. You'll see different weights for it. Some reports say six hundred and fifty-four kilos. The scientists who prepared it wrote about five hundred and forty. That's close to twelve hundred pounds. Either way, it's a tiny part of what came in. It's in the Chelyabinsk museum now, under glass.
 
-**VO:** While that giant stone sank into the mud, smaller pieces rained down across the countryside. Locals and kids spotted them by looking for tiny holes punched into the snowdrifts. These little rocks became instant treasures. A wild market popped up overnight, with people rushing to buy and sell the space debris. It was a strange, sudden gold rush for bits of a rock that had traveled across the solar system.
+# FRAME IX: REWIND
 
-# FRAME VI: THE RECOVERY
+## Scene 13: Driving the meteor backwards
+**VISUAL:** real: Chelyabinsk meteor orbit · asteroid belt diagram · Chelyabinsk Revolution Square | AI: lamp-post-shadow
 
-## Scene 15: FRAME VI: THE RECOVERY
-**VISUAL:** real: Raising meteorite from lake · scale breaking under rock · Chelyabinsk State Museum meteorite | AI: raising-the-stone
+**VO:** Now back to those cars, because this is where the cameras really earn their place. A dashcam doesn't know where it's pointing. So researchers found the places where videos had been filmed, and lined the pictures up with the stars seen from the same spots at night. In some clips they used the shadows: you can watch them swing round as the light goes over. With that, they could run the path backwards, out of the sky, past the Earth, and around the sun. It leads to the asteroid belt, between Mars and Jupiter. A camera meant for arguments about parking had helped to find out where a piece of space came from.
 
-**VO:** While those small fragments were being collected, the main treasure still lay hidden in the lake bed. Divers spent weeks pumping away thick, silty mud to reach it. They finally hauled the massive stone to the surface in October 2013. Once ashore, the rock proved so heavy that it broke the scales used to weigh it, splitting into three pieces. Today, that giant chunk sits under a glass dome in the local museum for all to see.
+# FRAME X: THE BLIND SPOT
 
-## Scene 16: The World Listens
-**VISUAL:** real: Infrasound wave diagram · CTBTO monitoring station · globe with sound wave rings | AI: 
+## Scene 14: Why nobody saw it
+**VISUAL:** real: asteroid 2012 DA14 Duende · ATLAS telescope Hawaii · NEOWISE spacecraft | AI: sun-glare-rock
 
-**VO:** Beyond the museum display, the explosion itself left a much wider mark. The blast was so powerful that it created sound waves too low for human ears to hear. These waves traveled through the atmosphere, circling the entire planet multiple times. Specialized sensors designed to detect secret nuclear tests picked up this global ringing. It was the loudest signal of its kind ever recorded by that system.
+**VO:** So why was there no warning? Astronomers were watching an asteroid that very day. A bigger one was due to pass safely, about seventeen thousand miles away, and everyone knew about it. This one came about sixteen hours earlier, on a completely different path. The two had nothing to do with each other. The one that hit came from almost the same direction as the sun, and telescopes can't look there. It was also small, by asteroid standards, and nobody had tried to list every rock that size. The European Space Agency said there was no way to predict it with what they had.
 
-## Scene 17: The Blind Spot
-**VISUAL:** real: Sun glare from car interior · asteroid near sun diagram · NEOWISE satellite | AI: solar-blind-spot
+## Scene 15: The angle, and the next one
+**VISUAL:** real: Tunguska event trees · CTBTO infrasound station Antarctica · asteroid radar observatory | AI: shallow-path
 
-**VO:** Even though our sensors can hear a blast from halfway around the world, our eyes are focused on the wrong targets. We built our monitoring network to hunt for giant, planet-killing asteroids. This means we ignore the smaller rocks that can still wreck a city. These stones are dark and hard to spot, so they slip past us unnoticed. We are essentially watching for mountains while ignoring the stones that can still break our windows and hurt us.
+**VO:** And it could have been worse. That low angle meant it broke up high, and the air soaked up most of the energy. Even so, sensors built to catch nuclear tests heard it as far away as Antarctica, and the waves went around the world more than once. Something this size is thought to arrive about once every sixty years. Today there are telescopes that might give a day's notice of a rock like this. But only if it isn't coming from the direction of the sun. This one did. So if it came back on the same path, we could still miss it.
 
-## Scene 18: A Cosmic Coincidence
-**VISUAL:** real: Asteroid 2012 DA14 Duende · orbit diagram Earth · ATLAS telescope | AI: 
+## Scene 16: The last frame
+**VISUAL:** real: Chelyabinsk meteor trace · Chelyabinsk panorama · Chelyabinsk sunrise | AI: quiet-window-end
 
-**VO:** That surprise blast served as a necessary wake-up call. It proved that we were blind to the smaller threats. We realized we could no longer focus only on the giants. Now, we are finally looking much harder for those smaller rocks. We have started scanning the sky more carefully, determined to spot any hidden danger long before it reaches our home.
-
-## Scene 19: What Changed?
-**VISUAL:** real: Planetary defense meeting · asteroid impact simulation · UN Office for Outer Space Affairs logo | AI: 
-
-**VO:** Such events reshape our view of the sky, showing that a modest asteroid can devastate an urban area and injure countless people. We learned the shockwave, not the fireball, does the most harm, and that staying clear of glass would have cut injuries dramatically. Today, NASA conducts annual asteroid impact simulation testing to better prepare for future threats when an early warning arrives.
-
-## Scene 20: A Quiet Reminder
-**VISUAL:** real: Night sky stars · Chelyabinsk city lights · small meteorite fragment | AI: quiet-reminder
-
-**VO:** The thousands of dashcam videos from that morning remain a digital archive, reminding us we live on a roofless planet drifting through a debris‑filled solar system. Their key lesson is simple: if a flash outshines the sun, stay low and wait for the sound, not the window.
+**VO:** What those cameras left us is a very simple lesson, and it fits in two minutes. The light can't warn you about the glass. But it does give you time. So if the sky ever goes brighter than the sun, and then everything is quiet, don't go to the window. That's not the end of it. That's the gap.
 
 ## Sources
-- Chelyabinsk meteor — Wikipedia, 2024: https://en.wikipedia.org/wiki/Chelyabinsk_meteor
-- Chelyabinsk meteorite — Wikipedia, 2024: https://en.wikipedia.org/wiki/Chelyabinsk_meteorite
-- Spectacular Videos of Meteor Over Siberia — The New York Times, 2013: https://archive.nytimes.com/thelede.blogs.nytimes.com/2013/02/15/video-captures-flaming-object-believed-to-be-meteorite/
-- Trajectory and Orbit of the Chelyabinsk Superbolide — IAU Central Bureau for Astronomical Telegrams, 2013: https://www.cbat.eps.harvard.edu/iau/cbet/003400/CBET003423.txt
-- Russian asteroid strike — European Space Agency, 2013: https://www.esa.int/articles/about-us/directorates/operations/russian-asteroid-strike
-- Satellite Views of Meteor Vapor Trail Over Russia — CIMSS Satellite Blog, 2013: https://cimss.ssec.wisc.edu/satellite-blog/archives/12356
-- Recovery and Laboratory Preparation of the Main Mass — Lunar and Planetary Science Conference, 2014: https://www.hou.usra.edu/meetings/lpsc2014/pdf/2227.pdf
-
-## Research files
-- S1 Chelyabinsk meteor: https://en.wikipedia.org/wiki/Chelyabinsk_meteor
-- S2 Chelyabinsk meteorite: https://en.wikipedia.org/wiki/Chelyabinsk_meteorite
-- S3 Chelyabinsk: https://en.wikipedia.org/wiki/Chelyabinsk
-- S4 Spectacular Videos of Meteor Over Siberia: http://thelede.blogs.nytimes.com/2013/02/15/video-captures-flaming-object-believed-to-be-meteorite/
-- S5 URL Source: http://www.cbat.eps.harvard.edu/iau/cbet/003400/CBET003423.txt: http://www.cbat.eps.harvard.edu/iau/cbet/003400/CBET003423.txt
-- S6 Russian asteroid strike: http://www.esa.int/Our_Activities/Operations/Russian_asteroid_strike
-- S7 Satellite Views of Meteor Vapor Trail Over Russia: http://cimss.ssec.wisc.edu/goes/blog/archives/12356
-- S8 2227.PDF: http://www.hou.usra.edu/meetings/lpsc2014/pdf/2227.pdf
+- Chelyabinsk meteor, Wikipedia: https://en.wikipedia.org/wiki/Chelyabinsk_meteor
+- Chelyabinsk meteorite, Wikipedia: https://en.wikipedia.org/wiki/Chelyabinsk_meteorite
+- Spectacular Videos of Meteor Over Siberia, The New York Times: http://thelede.blogs.nytimes.com/2013/02/15/video-captures-flaming-object-believed-to-be-meteorite/
+- Trajectory and Orbit of the Chelyabinsk Superbolide, IAU Electronic Telegram 3423: http://www.cbat.eps.harvard.edu/iau/cbet/003400/CBET003423.txt
+- Russian asteroid strike, European Space Agency: http://www.esa.int/Our_Activities/Operations/Russian_asteroid_strike
+- Satellite Views of Meteor Vapor Trail Over Russia, CIMSS: http://cimss.ssec.wisc.edu/goes/blog/archives/12356
+- Recovery of the Main Mass of the Chelyabinsk Meteorite, LPSC 2014: http://www.hou.usra.edu/meetings/lpsc2014/pdf/2227.pdf
