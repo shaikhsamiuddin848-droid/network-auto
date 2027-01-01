@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:14:56.954Z",
+ "updated": "2027-01-01T16:15:16.834Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4538,7 +4538,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "running",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4546,13 +4546,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T15:28:36.024Z",
+   "since": "2027-01-01T16:14:54.374Z",
    "stage": "renders",
-   "stageStatus": "running",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "The Average Rent Is $1,545. Here's Who Gets It.",
-   "updated": "2027-01-01T15:28:36.024Z",
+   "updated": "2027-01-01T16:14:54.374Z",
    "preview": null,
    "final": null
   },
