@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:55:31.958Z",
+ "updated": "2027-01-01T15:57:33.043Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4197,7 +4197,7 @@
    "slug": "bumi-aneh--wae-rebo",
    "channel": "bumi-aneh",
    "topic": "Wae Rebo",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-31",
    "youtube": null,
    "uploadedAt": null,
@@ -4211,20 +4211,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2027-01-01T15:40:43.736Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Wae Rebo: Kenapa Rumahnya Harus Selalu Tujuh?",
-   "updated": "2027-01-01T15:40:43.736Z",
+   "updated": "2027-01-01T15:57:00.671Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--wae-rebo/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--wae-rebo/bumi-aneh--wae-rebo.mp4"
   },
   {
    "slug": "price-explained--why-us-healthcare-is-so-expensive",

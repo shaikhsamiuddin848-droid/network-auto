@@ -1054,9 +1054,10 @@
    "slug": "bumi-aneh--wae-rebo",
    "channel": "bumi-aneh",
    "topic": "Wae Rebo",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-31",
-   "started": "2026-12-31T19:05:41.540Z"
+   "started": "2026-12-31T19:05:41.540Z",
+   "doneAt": "2027-01-01"
   },
   {
    "slug": "price-explained--why-us-healthcare-is-so-expensive",

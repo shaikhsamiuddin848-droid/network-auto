@@ -102,28 +102,47 @@
    "seconds": 2164
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T15:40:43.736Z"
+   "at": "2027-01-01T15:44:54.602Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T14:39:45.058Z"
+   "at": "2027-01-01T15:56:49.549Z",
+   "started": "2027-01-01T15:44:54.631Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/53160826652"
+   },
+   "seconds": 714
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T14:39:45.059Z"
+   "at": "2027-01-01T15:56:49.549Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/bumi-aneh--wae-rebo.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T14:39:45.060Z"
+   "at": "2027-01-01T15:57:00.671Z",
+   "started": "2027-01-01T15:56:49.550Z",
+   "result": {
+    "descriptionChars": 1741,
+    "chapters": 11,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 10
   }
  },
  "log": [
@@ -216,7 +235,17 @@
    "at": "2027-01-01T11:44:26.595Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 93 shots · 10.1 min · real 48% · AI 16% · graphics 8% · stock 28% · 22 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2027-01-01T15:44:54.602Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T15:56:49.549Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T15:40:43.736Z"
+ "updated": "2027-01-01T15:57:00.671Z"
 }
