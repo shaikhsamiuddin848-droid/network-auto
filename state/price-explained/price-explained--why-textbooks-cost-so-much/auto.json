@@ -25,7 +25,7 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T12:33:11.005Z",
+   "at": "2027-01-01T19:48:36.902Z",
    "error": null,
    "request": null,
    "note": "written from the sources"
@@ -34,36 +34,39 @@
    "status": "done",
    "error": null,
    "note": "read and approved",
-   "at": "2027-01-01T12:33:11.010Z"
+   "at": "2027-01-01T19:48:36.905Z",
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T12:38:20.065Z",
-   "at": "2027-01-01T12:40:15.316Z",
+   "at": "2027-01-01T19:48:36.906Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 9.4
    },
-   "seconds": 115
+   "seconds": 115,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T12:41:20.746Z",
-   "at": "2027-01-01T13:07:38.806Z",
+   "at": "2027-01-01T19:48:36.908Z",
    "result": {
     "photos": 140,
     "searched": 43
    },
-   "seconds": 1577
+   "seconds": 1577,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T13:08:16.618Z",
-   "at": "2027-01-01T13:12:38.279Z",
+   "at": "2027-01-01T19:48:36.909Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 31,
@@ -72,41 +75,45 @@
     "skipped": null,
     "clips": 8
    },
-   "seconds": 262
+   "seconds": 262,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-01T14:24:39.584Z",
+   "at": "2027-01-01T19:48:36.911Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 129 shots · 9.4 min · real 44% · AI 22% · graphics 28% · stock 6% · 7 video clips (real ≥ 10% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2027-01-01T15:01:16.182Z",
-   "at": "2027-01-01T15:34:40.155Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-textbooks-cost-so-much/draft-preview.mp4",
-    "realPct": 64,
-    "aiPct": 13,
-    "warnings": 35,
-    "summary": "134 shots · 9.4 min · real 64% · AI 13% · graphics 19% · stock 4% · 4 video clips · 9 mood shots (real ≥ 10% required)"
-   },
-   "seconds": 2001
+   "request": null,
+   "at": "2027-01-01T19:48:36.912Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2027-01-01T15:34:40.156Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T19:48:36.914Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T19:48:36.915Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T19:48:36.917Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T19:48:36.918Z"
   }
  },
  "log": [
@@ -151,5 +158,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 129 shots · 9.4 min · real 44% · AI 22% · graphics 28% · stock 6% · 7 video clips (real ≥ 10% required)"
   }
  ],
- "updated": "2027-01-01T15:34:40.156Z"
+ "updated": "2027-01-01T19:48:36.918Z"
 }
