@@ -86,16 +86,25 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T21:38:22.499Z"
+   "at": "2027-01-01T22:25:26.959Z",
+   "started": "2027-01-01T21:48:24.867Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--radioshack-the-shop-for-parts-nobody-else-had/draft-preview.mp4",
+    "realPct": 58,
+    "aiPct": 27,
+    "warnings": 24,
+    "summary": "120 shots · 9.7 min · real 58% · AI 27% · graphics 14% · stock 1% · 3 video clips · 9 mood shots (real ≥ 10% required)"
+   },
+   "seconds": 2220
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
    "request": null,
-   "at": "2027-01-01T21:38:22.501Z"
+   "at": "2027-01-01T22:25:26.960Z"
   },
   "delivery": {
    "status": "todo",
@@ -158,5 +167,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 114 shots · 9.7 min · real 53% · AI 22% · graphics 19% · stock 6% · 7 video clips (real ≥ 10% required)"
   }
  ],
- "updated": "2027-01-01T21:38:22.505Z"
+ "updated": "2027-01-01T22:25:26.960Z"
 }
