@@ -1036,9 +1036,10 @@
    "slug": "crooked-borders--why-africa-s-borders-have-so-many-straight-lines",
    "channel": "crooked-borders",
    "topic": "Why Africa's borders have so many straight lines",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-31",
-   "started": "2026-12-31T17:05:41.617Z"
+   "started": "2026-12-31T17:05:41.617Z",
+   "doneAt": "2027-01-01"
   },
   {
    "slug": "final-sale--sears-the-store-that-sold-everything-even-houses",
