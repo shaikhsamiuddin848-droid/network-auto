@@ -26,45 +26,48 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T14:04:56.070Z",
+   "at": "2027-01-01T20:35:13.508Z",
    "request": null,
    "note": "written from the sources",
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2027-01-01T14:04:56.076Z",
+   "at": "2027-01-01T20:35:13.511Z",
    "error": null,
-   "note": "read and approved"
+   "note": "read and approved",
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T14:08:15.117Z",
-   "at": "2027-01-01T14:09:43.661Z",
+   "at": "2027-01-01T20:35:13.513Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 8.6
    },
-   "seconds": 89
+   "seconds": 89,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T14:10:47.689Z",
-   "at": "2027-01-01T14:30:12.540Z",
+   "at": "2027-01-01T20:35:13.514Z",
    "result": {
     "photos": 140,
     "searched": 45
    },
-   "seconds": 1163
+   "seconds": 1163,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T14:40:46.358Z",
-   "at": "2027-01-01T15:42:53.732Z",
+   "at": "2027-01-01T20:35:13.515Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 27,
@@ -73,41 +76,45 @@
     "skipped": null,
     "clips": 8
    },
-   "seconds": 3727
+   "seconds": 3727,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-01T15:59:33.983Z",
+   "at": "2027-01-01T20:35:13.517Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 121 shots · 8.6 min · real 44% · AI 21% · graphics 31% · stock 4% · 5 video clips (real ≥ 10% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2027-01-01T16:17:02.610Z",
-   "at": "2027-01-01T16:52:23.767Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-housing-is-unaffordable/draft-preview.mp4",
-    "realPct": 57,
-    "aiPct": 18,
-    "warnings": 40,
-    "summary": "122 shots · 8.6 min · real 57% · AI 18% · graphics 21% · stock 4% · 4 video clips · 12 mood shots (real ≥ 10% required)"
-   },
-   "seconds": 2120
+   "request": null,
+   "at": "2027-01-01T20:35:13.519Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2027-01-01T16:52:23.768Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T20:35:13.520Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T20:35:13.522Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T20:35:13.523Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T20:35:13.525Z"
   }
  },
  "log": [
@@ -187,5 +194,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 121 shots · 8.6 min · real 44% · AI 21% · graphics 31% · stock 4% · 5 video clips (real ≥ 10% required)"
   }
  ],
- "updated": "2027-01-01T16:52:23.768Z"
+ "updated": "2027-01-01T20:35:13.525Z"
 }
