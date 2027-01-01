@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:06:18.848Z",
+ "updated": "2027-01-01T07:06:45.791Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4239,7 +4239,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "todo",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4249,13 +4249,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
+   "since": "2027-01-01T07:06:40.064Z",
    "stage": "voice",
-   "stageStatus": "todo",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "Why US Healthcare Costs $16,667 a Person",
-   "updated": "2027-01-01T07:05:40.703Z",
+   "updated": "2027-01-01T07:06:40.064Z",
    "preview": null,
    "final": null
   },
