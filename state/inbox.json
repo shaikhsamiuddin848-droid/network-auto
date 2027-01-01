@@ -1893,5 +1893,15 @@
   "url": "",
   "at": "2027-01-01T20:38:26.366Z",
   "from": "network-hq"
+ },
+ {
+  "id": "4aa24557-7d02-4070-b10c-ce82e7d5727c",
+  "type": "approve",
+  "slug": "crooked-borders--the-caprivi-strip-namibia-s-long-arm",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T21:01:22.730Z",
+  "from": "network-hq"
  }
 ]
