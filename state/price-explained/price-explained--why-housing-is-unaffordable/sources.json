@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Housing crisis in the United States",
+  "url": "https://en.wikipedia.org/wiki/Housing_crisis_in_the_United_States",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Housing crisis",
+  "url": "https://en.wikipedia.org/wiki/Housing_crisis",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Housing in the United Kingdom",
+  "url": "https://en.wikipedia.org/wiki/Housing_in_the_United_Kingdom",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "HUD Archives: Glossary of Terms to Affordable Housing",
+  "url": "https://archives.hud.gov/local/nv/goodstories/2006-04-06glos.cfm",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Assessing the Severity of Rent Burden on Low-Income Families",
+  "url": "https://www.federalreserve.gov/econres/notes/feds-notes/assessing-the-severity-of-rent-burden-on-low-income-families-20171222.html",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "GAO-20-427, RENTAL HOUSING: As More Households Rent, the Poorest Face Affordability and Housing Quality Challenges",
+  "url": "https://www.gao.gov/assets/gao-20-427.pdf",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Characteristics of New Housing",
+  "url": "https://www.census.gov/construction/chars/index.html",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "PSH-Paper-June-2023-Final.pdf",
+  "url": "https://ternercenter.berkeley.edu/wp-content/uploads/2023/06/PSH-Paper-June-2023-Final.pdf",
+  "file": "web-8.md"
+ }
+]

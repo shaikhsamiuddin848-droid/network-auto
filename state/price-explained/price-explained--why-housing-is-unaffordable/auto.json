@@ -1,0 +1,63 @@
+{
+ "slug": "price-explained--why-housing-is-unaffordable",
+ "channel": "price-explained",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T13:36:20.024Z",
+   "at": "2027-01-01T13:36:53.631Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 32
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T13:36:53.632Z",
+   "at": "2027-01-01T13:36:55.365Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-01T13:36:55.485Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-01T13:36:55.485Z"
+}
