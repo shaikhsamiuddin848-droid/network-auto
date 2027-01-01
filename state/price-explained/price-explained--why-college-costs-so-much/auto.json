@@ -103,28 +103,47 @@
    "seconds": 1569
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T13:08:10.431Z"
+   "at": "2027-01-01T13:11:42.465Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T12:27:21.705Z"
+   "at": "2027-01-01T13:19:55.160Z",
+   "started": "2027-01-01T13:11:42.519Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/53143337924"
+   },
+   "seconds": 491
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T12:27:21.706Z"
+   "at": "2027-01-01T13:19:55.160Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/price-explained--why-college-costs-so-much.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T12:27:21.708Z"
+   "at": "2027-01-01T13:20:07.366Z",
+   "started": "2027-01-01T13:19:55.161Z",
+   "result": {
+    "descriptionChars": 1917,
+    "chapters": 8,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 11
   }
  },
  "log": [
@@ -242,7 +261,17 @@
    "at": "2027-01-01T10:28:07.751Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 103 shots · 7.6 min · real 43% · AI 33% · graphics 21% · stock 3% · 5 video clips (real ≥ 10% required)"
+  },
+  {
+   "at": "2027-01-01T13:11:42.465Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T13:19:55.160Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T13:08:10.431Z"
+ "updated": "2027-01-01T13:20:07.366Z"
 }

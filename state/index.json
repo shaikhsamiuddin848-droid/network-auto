@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:19:07.972Z",
+ "updated": "2027-01-01T13:20:55.595Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4362,7 +4362,7 @@
    "slug": "price-explained--why-college-costs-so-much",
    "channel": "price-explained",
    "topic": "Why college costs so much",
-   "status": "active",
+   "status": "done",
    "added": "2027-01-01",
    "youtube": null,
    "uploadedAt": null,
@@ -4376,20 +4376,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2027-01-01T13:08:10.431Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Why a Year of College Costs $46,350",
-   "updated": "2027-01-01T13:08:10.431Z",
+   "updated": "2027-01-01T13:20:07.366Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-college-costs-so-much/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-college-costs-so-much/price-explained--why-college-costs-so-much.mp4"
   },
   {
    "slug": "dashcam-decoded--the-chelyabinsk-meteor-2013-the-morning-every-da",
