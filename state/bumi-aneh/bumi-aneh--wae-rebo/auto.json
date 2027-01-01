@@ -26,45 +26,48 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T08:11:15.187Z",
+   "at": "2027-01-01T14:39:45.042Z",
    "request": null,
    "note": "written from the sources",
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2027-01-01T08:11:15.194Z",
+   "at": "2027-01-01T14:39:45.046Z",
    "error": null,
-   "note": "read and approved"
+   "note": "read and approved",
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T09:33:14.259Z",
-   "at": "2027-01-01T09:46:18.877Z",
+   "at": "2027-01-01T14:39:45.048Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 10.1
    },
-   "seconds": 785
+   "seconds": 785,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T09:47:22.737Z",
-   "at": "2027-01-01T10:13:46.765Z",
+   "at": "2027-01-01T14:39:45.050Z",
    "result": {
     "photos": 140,
     "searched": 38
    },
-   "seconds": 1583
+   "seconds": 1583,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T11:18:17.848Z",
-   "at": "2027-01-01T11:18:32.190Z",
+   "at": "2027-01-01T14:39:45.051Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 12,
@@ -73,41 +76,45 @@
     "skipped": null,
     "clips": 0
    },
-   "seconds": 14
+   "seconds": 14,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-01T11:44:26.595Z",
+   "at": "2027-01-01T14:39:45.053Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 93 shots · 10.1 min · real 48% · AI 16% · graphics 8% · stock 28% · 22 video clips (real ≥ 33% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2027-01-01T12:12:05.988Z",
-   "at": "2027-01-01T12:44:03.743Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--wae-rebo/draft-preview.mp4",
-    "realPct": 66,
-    "aiPct": 16,
-    "warnings": 10,
-    "summary": "93 shots · 10.1 min · real 66% · AI 16% · graphics 8% · stock 10% · 9 video clips · 11 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 1917
+   "request": null,
+   "at": "2027-01-01T14:39:45.054Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2027-01-01T12:44:03.744Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T14:39:45.056Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T14:39:45.058Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T14:39:45.059Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T14:39:45.060Z"
   }
  },
  "log": [
@@ -202,5 +209,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 93 shots · 10.1 min · real 48% · AI 16% · graphics 8% · stock 28% · 22 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T12:44:03.744Z"
+ "updated": "2027-01-01T14:39:45.060Z"
 }
