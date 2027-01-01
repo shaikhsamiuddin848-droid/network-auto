@@ -1853,5 +1853,15 @@
   "url": "",
   "at": "2027-01-01T15:44:07.129Z",
   "from": "network-hq"
+ },
+ {
+  "id": "19c85757-9d40-4569-bb64-86bf05f5265c",
+  "type": "approve",
+  "slug": "crooked-borders--the-gambia-a-country-shaped-like-a-river",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T16:19:43.561Z",
+  "from": "network-hq"
  }
 ]
