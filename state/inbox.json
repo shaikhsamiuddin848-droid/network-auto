@@ -1626,5 +1626,14 @@
   "url": "",
   "at": "2026-12-31T23:50:41.315Z",
   "from": "network-hq"
+ },
+ {
+  "id": "e4912a18-c9f7-4ceb-894d-8458d8415f83",
+  "type": "start",
+  "slug": "price-explained--why-college-costs-so-much",
+  "channel": "price-explained",
+  "topic": "Why college costs so much",
+  "at": "2027-01-01T01:25:42.054Z",
+  "from": "network-hq"
  }
 ]
