@@ -25,7 +25,7 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T20:26:00.176Z",
+   "at": "2027-01-01T21:38:22.489Z",
    "error": null,
    "request": null,
    "note": "written from the sources"
@@ -34,14 +34,14 @@
    "status": "done",
    "error": null,
    "note": "read and approved",
-   "at": "2027-01-01T20:26:00.179Z",
+   "at": "2027-01-01T21:38:22.491Z",
    "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T14:23:12.805Z",
-   "at": "2027-01-01T20:26:00.180Z",
+   "at": "2027-01-01T21:38:22.493Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
@@ -54,7 +54,7 @@
    "status": "done",
    "error": null,
    "started": "2027-01-01T14:40:43.209Z",
-   "at": "2027-01-01T20:26:00.181Z",
+   "at": "2027-01-01T21:38:22.494Z",
    "result": {
     "photos": 140,
     "searched": 41
@@ -66,7 +66,7 @@
    "status": "done",
    "error": null,
    "started": "2027-01-01T15:18:56.510Z",
-   "at": "2027-01-01T20:26:00.183Z",
+   "at": "2027-01-01T21:38:22.496Z",
    "note": "run on the PC (no Kaggle login in the cloud)",
    "result": {
     "ai": 26,
@@ -80,49 +80,40 @@
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-01T20:26:00.184Z",
+   "at": "2027-01-01T21:38:22.498Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 114 shots · 9.7 min · real 53% · AI 22% · graphics 19% · stock 6% · 7 video clips (real ≥ 10% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "request": null,
-   "at": "2027-01-01T21:03:15.877Z",
-   "started": "2027-01-01T20:35:40.065Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--radioshack-the-shop-for-parts-nobody-else-had/draft-preview.mp4",
-    "realPct": 58,
-    "aiPct": 27,
-    "warnings": 24,
-    "summary": "120 shots · 9.7 min · real 58% · AI 27% · graphics 14% · stock 1% · 3 video clips · 9 mood shots (real ≥ 10% required)"
-   },
-   "seconds": 1654
+   "at": "2027-01-01T21:38:22.499Z"
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "todo",
    "error": null,
    "request": null,
-   "at": "2027-01-01T21:03:15.878Z"
+   "at": "2027-01-01T21:38:22.501Z"
   },
   "delivery": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2027-01-01T20:26:00.189Z"
+   "at": "2027-01-01T21:38:22.503Z"
   },
   "mix": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2027-01-01T20:26:00.190Z"
+   "at": "2027-01-01T21:38:22.504Z"
   },
   "finish": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2027-01-01T20:26:00.191Z"
+   "at": "2027-01-01T21:38:22.505Z"
   }
  },
  "log": [
@@ -167,5 +158,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 114 shots · 9.7 min · real 53% · AI 22% · graphics 19% · stock 6% · 7 video clips (real ≥ 10% required)"
   }
  ],
- "updated": "2027-01-01T21:03:15.878Z"
+ "updated": "2027-01-01T21:38:22.505Z"
 }
