@@ -57,34 +57,29 @@ Format: rewritten by Claude from the saved sources, see factcheck.md
 
 **VO:** All this time, two governments had been discussing a place where other people already lived and traveled. The Ojibwe knew these waters long before any treaty in Paris. The French came in seventeen thirty-two, and built a small fort on an island nearby. Settlers arrived much later, and many of them gave up. In nineteen forty-five, the United States gave most of the land back to the Red Lake Band of Ojibwe. According to its chairman, that was because homesteaders had not wanted it. Today, about seventy percent of the Angle is held in trust for Red Lake. Hardly anyone lives on that part. Band members have come in season, to hunt and to pick berries. So when you hear about the Americans stuck in Canada, remember that. Most of this famous piece of Minnesota is Ojibwe land.
 
-## Scene 10: The people who stayed
-**VISUAL:** real: Angle Inlet post office · Northwest Angle resort · Fort Saint Charles Minnesota | AI: log-cabin-kerosene-lamp
-
-**VO:** Some settlers did stay. Drought and hard times had pushed many of them out of the states nearby. They cut timber, lived off the land, and ran small resorts. What they needed, they built. A church. A school. A log post office about ten feet square. We thought we were awful poor, the postmaster once told a radio reporter, which everybody was up here. For decades there was no year-round road. In summer you came by boat, from the town of Warroad. The road was finished in the nineteen seventies. Telephones reached the mainland part in the nineties. Before that, people talked over marine radio, and everybody knew that everybody else might be listening. At night, at somebody's house, there were dances, and whoever had an instrument played. They were poor, the postmaster said, but he did not think it hurt anybody.
-
-## Scene 11: A border with nobody there
+## Scene 10: A border with nobody there
 **VISUAL:** real: Warroad Sprague border crossing · Manitoba gravel road forest · Northwest Angle customs | AI: lonely-shed-video-screen
 
 **VO:** So how do you cross into the Angle? You leave Minnesota at Warroad and show your passport to a Canadian officer. You drive north through Manitoba, and the pavement turns to gravel. Then, somewhere in the trees, you pass back into the United States, and nobody is there. No gate. No guard. You keep going until you reach a small shed at a crossroads, called Jim's Corner. Inside is a screen. You call an officer far away, hold up your passport, and explain yourself. One visitor did all this while fighting off a swarm of giant flies. When the officer is satisfied, you get a number. Keep it. If you forget to report, the fine for entering has been as high as five thousand dollars. And when you leave, you stop at the same corner, and call Canada.
 
 # THE FIGHT
 
-## Scene 12: The Walleye War
+## Scene 11: The Walleye War
 **VISUAL:** real: walleye fish · Lake of the Woods fishing · ice fishing Lake of the Woods | AI: walleye-on-dock
 
 **VO:** Life here runs on one fish, the walleye. People come from all over to catch it, and the small resorts live on them. But most of the good water is Canadian. In the nineteen nineties, Ontario made a rule. If you were a visitor sleeping at a Canadian resort, you could keep your fish. If you were sleeping at an American one, you had to throw them back. On that side of the lake, it was conservation. On this side, it was ruin. One resort owner ran a restaurant called Grumpy's. If those two situations are equal and fair, he told a reporter, my name's Grumpy. Nobody in Washington seemed to be listening. So the people of the Angle looked for something that would make them listen. And they found it. They said they wanted to leave the United States, and join Canada.
 
-## Scene 13: The town that threatened to leave
+## Scene 12: The town that threatened to leave
 **VISUAL:** real: United States Capitol 1998 · Collin Peterson · Red Lake Minnesota
 
 **VO:** It was mostly a stunt, and it worked better than anyone expected. Television crews turned up. In nineteen ninety-eight, their congressman, Collin Peterson, brought a proposal to Congress that would let the Angle vote on leaving. But he had forgotten to ask somebody. The Red Lake Band heard about it like everyone else. We were the primary stakeholders of the area, said their chairman, Bobby Whitefeather, and we were not considered. The people with the most land had not even been told. In the end, nobody left. Minnesota threatened to charge Canada's national railway for crossing the state. Canada dropped the fishing rule. The two sides agreed on limits, and the Walleye War was over. For the first time in about two hundred years, the mistake had been useful. It was so strange that people could not ignore it.
 
-## Scene 14: When the road closed
+## Scene 13: When the road closed
 **VISUAL:** real: ice road Lake of the Woods · ice road truck frozen lake · Lake of the Woods winter | AI: ice-road-across-lake
 
 **VO:** Then, in twenty twenty, the pandemic closed the border. Think about what that meant here. The only road to the Angle goes through Canada. Suddenly, Americans could not drive to a part of America. The resorts lost their guests. So the locals did what they had always done, and built what they needed. In January of twenty twenty-one, they opened a road across the frozen lake. It ran for twenty-two miles, thirty-five kilometers, over nothing but ice, and it never left the United States. Drivers paid a toll to use it. The next winter they did it again, and made it even longer. It lasted until the ice went soft. And in spring and late fall, when the lake is neither water nor road, there is only one way to reach the Angle without leaving the country. You have to fly.
 
-## Scene 15: The mistake that people live in
+## Scene 14: The mistake that people live in
 **VISUAL:** real: Lake of the Woods sunset · one-room schoolhouse Minnesota · Angle Inlet lake | AI: dock-at-last-light
 
 **VO:** The Angle still has a one-room school, the last public one in Minnesota. The youngest children learn there, all ages together. When they are old enough, they get on the bus. Nobody planned any of this. A mapmaker guessed at the shape of a lake. Some men in Paris believed him. An astronomer followed the rules, and found a pond. And each time someone offered to put it right, the answer was no. By now, it is hard to call it a mistake at all. It is where the bus starts.
