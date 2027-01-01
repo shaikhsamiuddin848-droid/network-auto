@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Textbook",
+  "url": "https://en.wikipedia.org/wiki/Textbook",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Higher education financing issues in the United States",
+  "url": "https://en.wikipedia.org/wiki/Higher_education_financing_issues_in_the_United_States",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Lexical approach",
+  "url": "https://en.wikipedia.org/wiki/Lexical_approach",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "AB 2261 Assembly Bill\t- INTRODUCED",
+  "url": "http://www.leginfo.ca.gov/pub/07-08/bill/asm/ab_2251-2300/ab_2261_bill_20080221_introduced.html",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Public Act No. 06-103 for Substitute House Bill No. 5527",
+  "url": "https://www.cga.ct.gov/2006/ACT/PA/2006PA-00103-R00HB-05527-PA.htm",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "The NCES Fast Facts Tool provides quick answers to many education questions (National Center for Education Statistics)",
+  "url": "https://nces.ed.gov/fastfacts/display.asp?id=76",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "What’s the True Cost of Attendance? Know Before You Go",
+  "url": "https://bigfuture.collegeboard.org/pay-for-college/college-costs/quick-guide-college-costs",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "With Gorgeous Dorms But Little Cash, Colleges Must Adapt",
+  "url": "https://www.npr.org/2013/05/08/181580716/with-gorgeous-dorms-but-little-cash-colleges-must-adapt",
+  "file": "web-8.md"
+ }
+]

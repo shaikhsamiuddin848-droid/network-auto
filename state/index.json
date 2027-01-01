@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:26:42.649Z",
+ "updated": "2027-01-01T12:28:17.223Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4421,6 +4421,39 @@
    "error": null,
    "title": "Why the Chelyabinsk Meteor Hurt 1,491 People",
    "updated": "2027-01-01T12:24:13.083Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "price-explained--why-textbooks-cost-so-much",
+   "channel": "price-explained",
+   "topic": "Why textbooks cost so much",
+   "status": "active",
+   "added": "2027-01-01",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2027-01-01T12:28:11.988Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2027-01-01T12:28:11.988Z",
    "preview": null,
    "final": null
   }

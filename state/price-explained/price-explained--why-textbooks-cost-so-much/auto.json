@@ -1,0 +1,63 @@
+{
+ "slug": "price-explained--why-textbooks-cost-so-much",
+ "channel": "price-explained",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T12:26:23.721Z",
+   "at": "2027-01-01T12:28:10.879Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 106
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T12:28:10.880Z",
+   "at": "2027-01-01T12:28:11.987Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-01T12:28:11.988Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-01T12:28:11.988Z"
+}
