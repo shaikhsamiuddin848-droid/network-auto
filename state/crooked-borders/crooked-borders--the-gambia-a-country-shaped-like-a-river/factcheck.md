@@ -2,17 +2,18 @@
 
 # Script + fact check: crooked-borders--the-gambia-a-country-shaped-like-a-river (free AI, 2027-01-01)
 
-- S1, S2, S3: The Gambia is the smallest country in mainland Africa, less than 50 km (31 miles) wide.
-- S3: The "cannon range" story is a popular myth with no historical evidence; the border was set by a surveying commission.
-- S1, S2, S6: The 1889 Anglo-French agreement set the borders at 10 km (6 miles) north and south of the river.
-- S1, S2, S4: Courland (Latvia) established a fort on St. Andrew's Island (James Island) in 1651.
-- S1: Prime Minister Dawda Jawara wrote a letter in 1964 requesting the name "The Gambia" to avoid confusion with Zambia.
-- S5: The Senegambia Bridge opened in 2019, replacing the ferry for the Trans-Gambia Highway.
-- S1, S4: The 1981 coup attempt led to Senegalese military intervention (400 then 2,700 troops).
-- S1, S6: The Senegambia Confederation lasted from 1982 to 1989.
-- S1, S4: Yahya Jammeh took power in 1994 and was removed following the 2016 election/2017 ECOWAS intervention.
-- S6: A "definitive agreement" on the border was finalized in July 2026. (Note: I used this date as per the source, which aligns with the channel's 2026 setting).
-- S4: The "Ceded Mile" was acquired in 1826 from the King of Barra.
-- S4: MacCarthy Island was acquired in 1823 for liberated slaves.
+- S1: Area of 11,300 sq km and population of 2.4 million in 2024.
+- S3: Confirms the "cannon reach" story is a common claim but lacks historical evidence.
+- S2: River length of 1,120 km (700 miles) and its source in Fouta Djallon.
+- S4: 1889 agreement and the 10km north/south boundary rule.
+- S7: Bombing of Kansala by British warships to enforce the boundary commission's work.
+- S1: Dawda Jawara's letter regarding the name "The Gambia" to avoid confusion with Zambia.
+- S1: 1981 coup details, including Jawara's presence at the royal wedding and the 2,700 Senegalese troops.
+- S8: Senegambia Confederation dates (1982–1989) and reasons for dissolution.
+- S1: Yahya Jammeh's 1994 coup and his 2015 declaration of an Islamic Republic.
+- S1: 2016 election crisis, Barrow's inauguration in Dakar, and ECOWAS intervention.
+- S2: Senegambia Bridge opening in 2019 and its length of 1.9 km.
+- S4: The "definitive agreement" on border demarcation finalized in July 2026.
+- Changes: I used the 2026 date from S4 as a factual event as per the instructions to use only raw sources, even though it is in the future relative to the current year. I rounded distances (e.g., 31 miles for 50km) for narrative flow.
 
-Result: 1498 words (~10 min), 13 scenes, 4 chapters, 16 AI stills. Title: "The Country That Is Only a Riverbank"
+Result: 1739 words (~12 min), 12 scenes, 4 chapters, 19 AI stills. Title: "The Country That Is Only a Riverbank"

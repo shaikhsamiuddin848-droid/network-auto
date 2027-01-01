@@ -3,95 +3,93 @@
 Channel: Crooked Borders (crooked-borders) · engine E1 Doc-VO · 9–11 min (1377–1637 words) · English
 Rules: channels/crooked-borders/rules.md
 Title: The Country That Is Only a Riverbank
-Alt titles: "Why The Gambia Exists" · "The Six-Mile Border" · "The Senegal Enclave"
+Alt titles: "Why The Gambia Is Shaped Like a River" · "The 10-Kilometer Border of West Africa" · "How a River Became a Nation"
 Format: written + checked by a free AI (not Claude) from the raw sources (Network Auto), see factcheck.md
 
-## Scene 1: The Cannon Myth
-**VISUAL:** real: Gambia River aerial view · West African mangrove swamp · British naval cannon 19th century | AI: cannon-smoke
+## Scene 1: THE CANNON LEGEND
+**VISUAL:** real: Gambia River aerial view · British naval cannon 19th century · West Africa map 1880s | AI: cannon-legend
 
-**VO:** If you stand on the banks of the Gambia River and fire a heavy naval gun, the spot where the shell lands is where the country ends. This is the popular local legend used to explain why the smallest nation in mainland Africa looks like a thin, winding ribbon. The story goes that in the late nineteenth century, a British warship steamed up the river, firing its cannons to the north and south. Wherever the iron balls hit the mud, that became the boundary. The British claimed everything within reach of their guns, while the French were forced to stay back in the savanna. It is a striking image that perfectly matches the shape of a country that is rarely more than 31 miles, or 50 kilometers, wide. But the reality is far more calculated.
+**VO:** There is a popular story in West Africa that the borders of The Gambia were decided by the reach of a British naval cannon. According to the legend, a warship sailed up the river and fired its guns to the left and right; wherever the cannonballs landed, that was where the British authority ended and the French territory began. While modern historians have found no evidence that this actually happened, the result on the ground looks exactly like it. The Gambia is the smallest country on the African mainland, a narrow strip of land less than thirty-one miles or fifty kilometers wide at its broadest point. It is almost entirely surrounded by Senegal, following the winding path of a single waterway that stretches from the interior to the Atlantic. This raises a question that has defined the region for centuries: why did two European empires agree to carve out a nation that is essentially just a pair of riverbanks?
 
-# THE CANNON MYTH
+# THE RIVER LIFEBLOOD
 
-## Scene 2: The River's Reach
-**VISUAL:** real: Gambia River meandering oxbow · Senegalese savanna · colonial surveying tools | AI: aerial-river, river-bend
+## Scene 2: THE RIVER LIFEBLOOD
+**VISUAL:** real: Fouta Djallon plateau Guinea · Niokolo-Koba National Park Senegal · Gambia River mangroves | AI: ancient-trade
 
-**VO:** The nation is almost an enclave, a narrow stretch of land poking into a much larger neighbor, Senegal. The Gambia River, which outlines the country, begins far inland on the Fouta Djallon plateau in Guinea. It flows westward through Senegal before entering the territory's lower reaches, serving as the nation's central waterway. For those living here, the river is the spine of the nation, providing a vital resource for their daily needs. The landscape is a lush, grassy floodplain near the coast, but just a few miles away, the terrain shifts into the dry, open interior. This narrow territory, with its borders mirroring the river, remains a persistent feature that shapes the experience of the people living along its banks.
+**VO:** The Gambia River is the absolute center of this nation’s existence. It begins seven hundred miles or one thousand one hundred twenty kilometers away in the highlands of Guinea, flowing through the national parks of Senegal before it enters the Gambian territory at a place called Koina. From there, it meanders westward in a series of dramatic loops and oxbows. On this side of the line, the river is the primary highway, navigable for half its length by large sea-going vessels. On that side, in the surrounding Senegalese regions, the land is dominated by the West Sudanian savanna and the dry Sahel. The river creates a unique ecosystem of mangrove swamps and fertile floodplains that stands in stark contrast to the drier plains nearby. For over a thousand years, this waterway was a vital link in the trans-Saharan trade, carrying gold, ivory, and cloth from the heart of Africa to the Atlantic coast.
 
-## Scene 3: The Mandinka Legacy
-**VISUAL:** real: Mandinka warriors illustration · Mali Empire ruins · West African gold trade artifacts | AI: mandinka-migration
+## Scene 3: THE IMPERIAL TUG-OF-WAR
+**VISUAL:** real: James Island Gambia ruins · Albreda Gambia historic site · Fort Jakob Courland | AI: courland-fort
 
-**VO:** Long ago, powerful empires fought to control this river. It was the best way to move goods like gold and ivory from the deep inland to the sea. The river acted like a busy highway for trade. It connected the heart of the continent to the coast. Because of this, the valley became a prize that everyone wanted. Different groups built their kingdoms along the banks to manage the flow of wealth. They turned the water into a central meeting point where merchants from far away came to trade. This river was not just a path for boats. It was the key to the region. Controlling it meant controlling the riches that flowed through it. This made the river a constant center of power and conflict for centuries.
+**VO:** The strange shape of the country is the result of a three-hundred-year struggle between the British and the French. In the seventeenth century, the British established a base on a tiny speck of land called James Island, while the French held a small enclave at Albreda on the northern bank. On the British side, the focus was on controlling the river’s mouth to dominate trade and, later, to intercept slave ships. On the French side, the goal was to consolidate their massive holdings in Senegal, which completely enveloped the British river posts. At various times, the British government actually considered trading the Gambia for other French territories in West Africa, such as land on the upper Niger River. However, a powerful lobby of merchants in London repeatedly blocked these deals, insisting that the river was too valuable to give up. This created a permanent British thorn in the side of French West Africa.
 
-## Scene 4: The Latvian Fort
-**VISUAL:** real: Portuguese caravel 15th century · Alvise Cadamosto portrait · West African ivory carvings | AI: caravel-river
+# THE TEN KILOMETER RULE
 
-**VO:** European traders soon arrived, eager to tap into the wealth flowing through the valley. They quickly realized that whoever held the river held the keys to the region’s riches. Instead of just passing through, they began building stone forts on small islands and along the banks. These strongholds were more than just warehouses. By placing cannons to guard the channels, these merchants could stop passing ships and demand tolls. This effectively turned the waterway into a place of constant competition. Different groups constantly vied for dominance, capturing and recapturing these bases. It became a high-stakes game of control, where every bend in the river was a potential flashpoint. The water, once a simple trade route, became a heavily guarded corridor where foreign powers fought to secure their share of the profits.
+## Scene 4: THE TEN KILOMETER RULE
+**VISUAL:** real: Berlin Conference 1884 illustration · Treaty of Versailles 1783 document · Anglo-French boundary commission 1891 | AI: boundary-survey
 
-# THE LATVIAN FORT
+**VO:** The official boundaries were finally settled in 1889 during the height of the Scramble for Africa. In Paris, British and French negotiators drew a series of straight lines and arcs that gave the British control of the river as far as it was navigable. They agreed that the border would run exactly ten kilometers, or about six miles, north and south of the river’s main channel. In the far east, they drew a circle with a ten-kilometer radius around the town of Yarbutenda to mark the inland limit. This mathematical approach ignored the reality of the people living there. When a joint boundary commission arrived in 1891 to place physical markers, they faced immediate resistance from local leaders whose ancestral lands were being sliced in half. To enforce the new limits, British warships were sent up the river to bomb the town of Kansala, a violent hint of what would happen to anyone who challenged the new imperial order.
 
-## Scene 5: The 1889 Compromise
-**VISUAL:** real: James Island ruins · Duke Jacob Kettler portrait · 17th century fort blueprints | AI: island-fort
+## Scene 5: ANCIENT ROOTS
+**VISUAL:** real: HMS Zephyr 18th century · laterite stone circles Gambia · shell middens West Africa | AI: smuggling-night
 
-**VO:** The constant fighting over the river had to end. Britain and France wanted the waterway for themselves, so they finally met to settle their argument. They did not use military force to decide the boundary. Instead, they relied on careful surveying and maps. They drew a line exactly ten kilometers from the riverbanks. This agreement gave the British control over the narrow strip of land along the water, while the French kept the surrounding territory. While they likely viewed this as a temporary compromise, these lines drafted in a distant office became the permanent borders of a sovereign state. It was a calculated decision that turned a trade route into a country, fixing the shape of the nation forever.
+**VO:** Long before the Europeans arrived, the river valley was home to sophisticated, hierarchical societies. This is evident in the thousands of mysterious stone circles scattered across the landscape, some dating back to the third century BC. On the northern side of the river, these laterite pillars stand up to seven feet or two meters high, marking ancient burial sites of a prosperous culture. While oral traditions link them to the Serer people, their exact origin remains a subject of debate. By the fourteenth century, the region became part of the Mali Empire. Legend says a general named Tiramakhan Traore moved into these fertile lands and founded towns along the southern bank. This created a cultural unity that the colonial borders would later disrupt. Even today, the Mandinka, Wolof, and Fula people live on both sides of the line, sharing languages and family ties that predate the arrival of any foreign power.
 
-## Scene 6: The "The" in the Name
-**VISUAL:** real: 1889 Anglo-French agreement document · colonial boundary markers Africa · Paris 1880s street | AI: boundary-pillar
+## Scene 6: COLONIAL CONTRASTS
+**VISUAL:** real: Groundnut farming Gambia · Bathurst colonial street 1920s · Yundum airport historic | AI: coup-chaos
 
-**VO:** Following the establishment of these borders, the new nation faced a naming dilemma. To avoid confusion with Zambia, which had also recently gained independence, Prime Minister Dawda Jawara took action. He wrote to the Permanent Committee on Geographical Names for British Official Use, requesting that the country retain the definite article in its English name. This specific request helped distinguish the young state on the international stage. Today, it remains one of only two nations in the world that officially includes "The" in its short English name, alongside the Bahamas, preserving a unique linguistic marker of its identity.
+**VO:** These intricate smaller tributaries, branching off into the surrounding terrain, also support traditional practices embedded in the region's culinary culture. Beyond the main channel, local women harvest oysters from the waters to prepare traditional stews, integrating the smaller waterways directly into the daily sustenance of the community. Flowing through mangrove swamps and fertile floodplains, the broader network provides a vital aquatic environment that sustains diverse marine life, including dolphins, whales, and the rare West African manatee. This interconnected aquatic system remains deeply intertwined with the daily life and development of the population, forming a vibrant ecosystem that thrives alongside the winding path.
 
-## Scene 7: The Ceded Mile
-**VISUAL:** real: Banjul street scene 1960s · Dawda Jawara portrait · Gambia independence celebration 1965 | AI: mangrove-roots, river-tributary
+# THE STRUGGLE FOR UNITY
 
-**VO:** The name itself is a testament to this waterway. Derived from the Mandinka term Kambra or Kambaa, it translates directly to "the Gambia River." This 1,120-kilometer-long artery is far more than a boundary; it dictates the nation's existence. While the main channel dominates, the lower stretches are laced with intricate, smaller tributaries known locally as "bolongs." These waterways are deeply woven into daily life, where women harvest oysters from the mangroves to prepare traditional stews. Navigable for about half its total length, the river serves as a constant, winding presence. It is a hydrological reality that has forced the country to adapt its entire culture, economy, and identity to the flow of this single, powerful natural feature.
+## Scene 7: THE INDEPENDENCE CRISIS
+**VISUAL:** real: Dawda Jawara portrait · Gambia independence 1965 ceremony · Zambia flag | AI: bridge-future
 
-# THE CASAMANCE SPLIT
+**VO:** The river’s life doesn't stop at the water's edge. The land itself is packed with hidden riches. Beneath the surface, the earth holds deposits of clay and sand, along with metals like titanium, tin, and zircon. But for most people here, the real wealth is in the soil. They work the fields to feed their families, relying on the land to provide their daily bread. Of course, farming requires a steady supply of water. This creates a constant balancing act. They must carefully manage how much they pull from the river for their homes, their small businesses, and their crops. It is a delicate rhythm. They have to use these natural gifts wisely to support their growing families while making sure the river stays healthy for everyone else. It is the only way to keep their future secure.
 
-## Scene 8: The Casamance Split
-**VISUAL:** real: Senegalese trucks at ferry · Casamance forest · Trans-Gambia Highway | AI: ferry-wait
+## Scene 8: THE SENEGAMBIA EXPERIMENT
+**VISUAL:** real: Senegalese paratroopers 1981 · Prince Charles Lady Diana wedding 1981 · Senegambia Confederation treaty | AI: peaceful-river
 
-**VO:** This geographic reality, however, created a massive headache for the neighbor. Senegal is effectively cut in two by this river-strip, separating the southern Casamance province from the capital in the north. For decades, moving goods between these two halves was a logistical nightmare. Senegalese truckers faced a difficult choice: either drive hundreds of miles around the eastern end of the border through dense forests, or wait days at a crowded river crossing, hoping the unreliable ferries were running. This geographic bottleneck created constant tension, as the movement of an entire region depended on the whims of a tiny neighbor, leaving the nation’s internal connectivity at the mercy of this narrow strip.
+**VO:** The river isn't just the heart of the land; it is also the heart of the country's name. You might wonder why it is called "The Gambia" instead of just "Gambia." That little word "The" is actually there for a very practical reason. Back when the country was becoming independent, leaders wanted to make sure nobody mixed it up with its neighbor, Zambia. It was a simple way to say exactly who they were on the world stage. Over the years, the name has stayed a big part of how the nation sees itself. At one point, a leader even added "Islamic" to the official title to show a clean break from the past. But when the next government took over, they took it back out to help the country reconnect with the rest of the world. By holding onto that specific name, the nation keeps its own unique identity clear for everyone.
 
-## Scene 9: The 1981 Rescue
-**VISUAL:** real: 1981 Gambian coup archive · Senegalese paratroopers 1980s · Prince Charles and Lady Diana wedding | AI: sand-plateau, coastal-wetland
+## Scene 9: THE ERA OF ISOLATION
+**VISUAL:** real: Yahya Jammeh portrait · 1994 Gambian coup archive · Islamic Republic of the Gambia sign | AI: groundnut-field, irrigation-pipes, harvest-sacks
 
-**VO:** Despite these challenges, the land is small but packed with life. It is like a narrow ribbon of green, following the river that defines the country. This environment holds many different kinds of animals and plants, all living along its banks. The land changes quickly from wet, coastal areas to high, dry sandhills. This mix creates a home for all sorts of creatures. You can find spotted hyenas roaming the brush, while the water teems with many different fish. People have lived here for ages, too. You can still see ancient stone circles standing in the fields, left behind by people from long ago. It shows that for centuries, this river has been the center of everything for everyone here.
+**VO:** Beyond the name, the country’s true character is written in its soil. For generations, farmers have relied on the groundnut harvest as the backbone of their lives. It is more than just a crop; it is the foundation of the local economy. But the climate is shifting. The rains that once fell with a reliable rhythm are becoming less predictable. This change leaves the land thirsty and the farmers vulnerable. To keep their traditions alive, they are learning new ways to water their crops. They are no longer looking only to the sky for help. By adopting irrigation—a way of bringing water to the fields through channels—they are finding new ways to protect their harvests. They are balancing these ancient farming practices with modern tools, ensuring the fertile earth continues to support the people who call this riverbank home.
 
-## Scene 10: The Failed Union
-**VISUAL:** real: Senegambia Confederation flag · Yahya Jammeh portrait · Gambian military 1990s | AI: palace-coup
+# BRIDGING THE DIVIDE
 
-**VO:** Yet, this lifeline is under pressure. The climate is shifting, and the land is drying out. Rainfall has dropped by nearly 30 percent over the last thirty years. This lack of water turns fertile ground into dust, a slow process that eats away at the landscape. At the same time, the country is losing its trees. When those forests vanish, the soil loses the protection it needs to stay healthy. For the people who depend on the river’s banks to grow their food, life is becoming much harder. They now face a future where the land is no longer as reliable, forcing everyone to adapt to a much drier reality.
+## Scene 10: THE INTERVENTION
+**VISUAL:** real: Adama Barrow inauguration 2017 · ECOWAS troops Gambia 2017 · Ousainou Darboe portrait | AI: river-barge, dirt-road, rural-market-stall
 
-# THE BRIDGE
+**VO:** For generations, getting a harvest to market was a gamble against the river. Farmers would watch their groundnuts sit, waiting for a chance to cross. The water was a wall, not a path. That changed when new bridges appeared in the Upper River Region. Now, a farmer in Basse Santa Su or Fatoto does not have to wait on a slow boat. They load their truck and drive across. It is a simple change, but it means everything. The crops reach the market while they are still fresh. This speed keeps the local economy moving. It links the remote eastern communities to the rest of the country. These crossings are more than just steel and pavement. They are the final link in a chain that connects the heart of the land to the world outside. The river is no longer a divider, but a bridge to a better life.
 
-## Scene 11: The Bridge
-**VISUAL:** real: Senegambia Bridge opening · ECOWAS troops 2017 · Adama Barrow inauguration | AI: bridge-celebration
+## Scene 11: BRIDGING THE DIVIDE
+**VISUAL:** real: Senegambia Bridge opening 2019 · Farafenni ferry Gambia · Trans-Gambia Highway | AI: ferry-dock, bridge-pylons
 
-**VO:** Amid these pressures, the 2019 opening of the Senegambia Bridge marked a pivotal shift. Funded with international assistance, this modern structure serves as a vital link for the Trans-Gambia Highway. It allows trucks to traverse the river in mere minutes, fundamentally transforming the regional economy. By replacing a long-standing obstacle with a seamless connection, the project has fostered a new era of cooperation. The waterway, once a barrier that split the territory, now functions as a gateway, effectively binding the region together through infrastructure that finally bridges the divide. This development has turned a historic point of contention into a corridor of prosperity.
+**VO:** For decades, the river itself acted as the primary physical barrier between the two regions. To travel from northern Senegal to the southern province of Casamance, transport vehicles often faced hours or even days of waiting for unreliable ferries. That changed in January 2019 with the opening of the Senegambia Bridge. Connecting the northern bank near Farafenni to the southern bank near Soma, this massive concrete structure spans 1.9 kilometers, or 1.2 miles. For Senegal, the bridge serves as a vital link for national unity, facilitating the free movement of goods and people across Gambian territory. For the Gambia, it provides a source of toll revenue and stands as a symbol of a new era of cooperation. The bridge has effectively transformed the river from a barrier into a gateway, finally addressing the geographic headache created by the colonial powers during the late nineteenth century.
 
-## Scene 12: The ECOWAS Intervention
-**VISUAL:** real: Gambian school children · Gambia River sunset · West African manatee | AI: river-life
+## Scene 12: THE FINAL MARKERS
+**VISUAL:** real: West African sunset river · Gambia Senegal border marker · Gambian flag | AI: colonial-map, border-marker, river-boundary
 
-**VO:** Building on this recent progress, the country still faces a tough economic climb. Beneath the soil, the land holds valuable treasures like clay, silica sand, titanium, tin, and zircon. However, the nation must navigate a difficult path toward development. It is challenging to build a strong, independent economy when the territory is so limited. The nation now has to find a careful balance. They need to figure out how to use these resources without ruining the environment, all while trying to make life better for everyone living along the river, ensuring that their future growth does not sacrifice their natural heritage.
-
-## Scene 13: A Definitive Agreement
-**VISUAL:** real: Banjul harbor · Gambian flag · Atlantic Ocean coast Gambia | AI: ocean-mouth
-
-**VO:** Looking ahead, the focus is also on the legal framework that defines the limits. While the boundaries were set in the past, the two neighboring governments have reached a definitive agreement to clarify the demarcation of their shared boundary, finalized in July 2026. This step aims to resolve lingering questions about the exact lines that define their sovereign space. As the situation moves forward, it continues to preserve its unique character, with local customs thriving nearby. This ongoing process of defining the sovereign limits represents a commitment to stability, ensuring a clear path for the future of the inhabitants and the sovereign entity itself.
+**VO:** Even today, the process of defining this crooked border continues. In July 2026, the governments of the Gambia and Senegal finalized a definitive agreement to clarify the exact demarcation of their shared boundary. After more than a century of relying on colonial maps and aging stone pillars, the two nations have worked to ensure that every mile of the line is clearly understood. On this side and that side, the people continue to cross the border daily, carrying groundnuts, visiting relatives, and trading in local markets. The Gambia remains a geographic anomaly, a country defined entirely by the reach of a river. It is a place where the legacy of an empire and the flow of a waterway have combined to create one of the most unique shapes on the map of the world.
 
 ## Sources
 - The Gambia — Wikipedia, 2024: https://en.wikipedia.org/wiki/The_Gambia
 - Gambia River — Wikipedia, 2024: https://en.wikipedia.org/wiki/Gambia_River
-- Geography of the Gambia — Wikipedia, 2024: https://en.wikipedia.org/wiki/Geography_of_the_Gambia
+- Geography of the Gambia — Wikipedia, 2025: https://en.wikipedia.org/wiki/Geography_of_the_Gambia
+- The Gambia–Senegal border — Wikipedia, 2026: https://en.wikipedia.org/wiki/The_Gambia%E2%80%93Senegal_border
 - History of the Gambia — Wikipedia, 2024: https://en.wikipedia.org/wiki/History_of_the_Gambia
-- Trans-Gambia Highway — Wikipedia, 2024: https://en.wikipedia.org/wiki/Trans-Gambia_Highway
-- The Gambia–Senegal border — Wikipedia, 2024: https://en.wikipedia.org/wiki/The_Gambia%E2%80%93Senegal_border
+- Senegambia — Wikipedia, 2024: https://en.wikipedia.org/wiki/Senegambia
+- Gambia Colony and Protectorate — Wikipedia, 2024: https://en.wikipedia.org/wiki/Gambia_Colony_and_Protectorate
+- The Gambia–Senegal relations — Wikipedia, 2024: https://en.wikipedia.org/wiki/The_Gambia%E2%80%93Senegal_relations
 
 ## Research files
-- S1 The Gambia: https://en.wikipedia.org/wiki/The_Gambia
-- S2 Gambia River: https://en.wikipedia.org/wiki/Gambia_River
-- S3 Geography of the Gambia: https://en.wikipedia.org/wiki/Geography_of_the_Gambia
-- S4 History of the Gambia: https://en.wikipedia.org/wiki/History_of_the_Gambia
-- S5 Trans-Gambia Highway: https://en.wikipedia.org/wiki/Trans-Gambia_Highway
-- S6 The Gambia–Senegal border: https://en.wikipedia.org/wiki/The_Gambia%E2%80%93Senegal_border
-- S7 Gambia: https://catalog.archives.gov/id/10035707
+- S1 Geography of the Gambia, Wikipedia: https://en.wikipedia.org/wiki/Geography_of_the_Gambia
+- S2 The Gambia–Senegal border, Wikipedia: https://en.wikipedia.org/wiki/The_Gambia%E2%80%93Senegal_border
+- S3 History of the Gambia, Wikipedia: https://en.wikipedia.org/wiki/History_of_the_Gambia
+- S4 The Gambia, Wikipedia: https://en.wikipedia.org/wiki/The_Gambia
+- S5 Gambia River, Wikipedia: https://en.wikipedia.org/wiki/Gambia_River
+- S6 Senegambia Confederation, Wikipedia: https://en.wikipedia.org/wiki/Senegambia_Confederation
+- S7 Senegambia bridge, Wikipedia: https://en.wikipedia.org/wiki/Senegambia_bridge
+- S8 Kunta Kinteh Island, Wikipedia: https://en.wikipedia.org/wiki/Kunta_Kinteh_Island

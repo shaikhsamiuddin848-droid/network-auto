@@ -2,65 +2,57 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "The Gambia",
-  "url": "https://en.wikipedia.org/wiki/The_Gambia",
-  "file": "wiki-en-1.txt"
+  "title": "Geography of the Gambia, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Geography_of_the_Gambia",
+  "file": "web-94.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "Gambia River",
-  "url": "https://en.wikipedia.org/wiki/Gambia_River",
-  "file": "more-118.txt"
+  "title": "The Gambia–Senegal border, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/The_Gambia%E2%80%93Senegal_border",
+  "file": "web-95.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "title": "Geography of the Gambia",
-  "url": "https://en.wikipedia.org/wiki/Geography_of_the_Gambia",
-  "file": "more-119.txt"
+  "title": "History of the Gambia, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/History_of_the_Gambia",
+  "file": "web-96.txt"
  },
  {
   "id": "S4",
   "kind": "wikipedia",
-  "title": "The Gambia–Senegal border",
-  "url": "https://en.wikipedia.org/wiki/The_Gambia%E2%80%93Senegal_border",
-  "file": "more-130.txt"
+  "title": "The Gambia, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/The_Gambia",
+  "file": "web-97.txt"
  },
  {
   "id": "S5",
   "kind": "wikipedia",
-  "title": "History of the Gambia",
-  "url": "https://en.wikipedia.org/wiki/History_of_the_Gambia",
-  "file": "more-136.txt"
+  "title": "Gambia River, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gambia_River",
+  "file": "web-98.txt"
  },
  {
   "id": "S6",
   "kind": "wikipedia",
-  "title": "Senegambia",
-  "url": "https://en.wikipedia.org/wiki/Senegambia",
-  "file": "more-137.txt"
+  "title": "Senegambia Confederation, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Senegambia_Confederation",
+  "file": "web-90.txt"
  },
  {
   "id": "S7",
   "kind": "wikipedia",
-  "title": "Gambia Colony and Protectorate",
-  "url": "https://en.wikipedia.org/wiki/Gambia_Colony_and_Protectorate",
-  "file": "more-138.txt"
+  "title": "Senegambia bridge, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Senegambia_bridge",
+  "file": "web-91.txt"
  },
  {
   "id": "S8",
   "kind": "wikipedia",
-  "title": "The Gambia–Senegal relations",
-  "url": "https://en.wikipedia.org/wiki/The_Gambia%E2%80%93Senegal_relations",
-  "file": "more-145.txt"
- },
- {
-  "id": "S9",
-  "kind": "web",
-  "title": "cia.gov/the-world-factbook/countries/gambia-the/#geography",
-  "url": "https://www.cia.gov/the-world-factbook/countries/gambia-the/#geography",
-  "file": "more-150.md"
+  "title": "Kunta Kinteh Island, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kunta_Kinteh_Island",
+  "file": "web-92.txt"
  }
 ]
