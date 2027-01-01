@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:58:42.516Z",
+ "updated": "2027-01-01T20:13:18.150Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4309,20 +4309,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T19:05:50.251Z",
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2027-01-01T20:12:51.972Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Valle de la Luna: lo que se esconde bajo la sal",
-   "updated": "2027-01-01T19:05:50.258Z",
-   "preview": null,
+   "updated": "2027-01-01T20:12:51.972Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--valle-de-la-luna-atacama/draft-preview.mp4",
    "final": null
   },
   {
@@ -4454,7 +4454,7 @@
    "error": null,
    "title": "Why One College Textbook Can Cost $400",
    "updated": "2027-01-01T19:48:36.918Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-textbooks-cost-so-much/draft-preview.mp4",
    "final": null
   },
   {

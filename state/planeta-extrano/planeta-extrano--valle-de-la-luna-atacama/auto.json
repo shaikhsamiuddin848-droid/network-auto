@@ -86,16 +86,25 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T19:05:50.251Z"
+   "at": "2027-01-01T20:12:51.969Z",
+   "started": "2027-01-01T19:29:10.028Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--valle-de-la-luna-atacama/draft-preview.mp4",
+    "realPct": 75,
+    "aiPct": 15,
+    "warnings": 23,
+    "summary": "139 shots · 10.6 min · real 75% · AI 15% · graphics 6% · stock 4% · 6 video clips · 10 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 2620
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
    "request": null,
-   "at": "2027-01-01T19:05:50.253Z"
+   "at": "2027-01-01T20:12:51.972Z"
   },
   "delivery": {
    "status": "todo",
@@ -163,5 +172,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 138 shots · 10.6 min · real 57% · AI 14% · graphics 8% · stock 21% · 25 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T19:05:50.258Z"
+ "updated": "2027-01-01T20:12:51.972Z"
 }
