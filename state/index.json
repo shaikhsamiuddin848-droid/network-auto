@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:24:28.637Z",
+ "updated": "2027-01-01T07:26:17.889Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4339,8 +4339,8 @@
     "factcheck": "done",
     "approve_script": "done",
     "voice": "done",
-    "photos": "todo",
-    "renders": "todo",
+    "photos": "done",
+    "renders": "failed",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4348,13 +4348,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "photos",
-   "stageStatus": "todo",
+   "since": "2027-01-01T07:26:08.225Z",
+   "stage": "renders",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
    "title": "How 9,094 Blockbusters Became One",
-   "updated": "2027-01-01T07:05:52.344Z",
+   "updated": "2027-01-01T07:26:08.225Z",
    "preview": null,
    "final": null
   },
