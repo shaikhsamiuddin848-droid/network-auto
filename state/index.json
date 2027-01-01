@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:41:49.497Z",
+ "updated": "2027-01-01T12:42:35.715Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4190,7 +4190,7 @@
    "error": null,
    "title": "Sears Sold Houses by Mail. Now Only 5 Stores Are Left",
    "updated": "2027-01-01T12:14:35.752Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--sears-the-store-that-sold-everything-even-houses/draft-preview.mp4",
    "final": null
   },
   {
@@ -4388,7 +4388,7 @@
    "error": null,
    "title": "Why a Year of College Costs $46,350",
    "updated": "2027-01-01T12:27:21.708Z",
-   "preview": null,
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-college-costs-so-much/draft-preview.mp4",
    "final": null
   },
   {
@@ -4480,13 +4480,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T12:41:42.727Z",
+   "since": "2027-01-01T12:42:30.335Z",
    "stage": "approve_script",
    "stageStatus": "waiting",
    "who": "user",
    "error": null,
    "title": "The Caprivi Strip: Namibia's 280-Mile Dead End",
-   "updated": "2027-01-01T12:41:42.727Z",
+   "updated": "2027-01-01T12:42:30.335Z",
    "preview": null,
    "final": null
   }
