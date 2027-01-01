@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:29:17.119Z",
+ "updated": "2027-01-01T05:34:36.096Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4098,10 +4098,10 @@
    "slug": "planeta-extrano--angel-falls",
    "channel": "planeta-extrano",
    "topic": "Angel Falls",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-30",
-   "youtube": null,
-   "uploadedAt": null,
+   "youtube": "https://youtu.be/G2HHJkqEOVE",
+   "uploadedAt": "2027-01-01",
    "stages": {
     "research": "done",
     "script": "done",

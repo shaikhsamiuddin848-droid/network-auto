@@ -1014,10 +1014,12 @@
    "slug": "planeta-extrano--angel-falls",
    "channel": "planeta-extrano",
    "topic": "Angel Falls",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-30",
    "started": "2026-12-30T22:45:43.888Z",
-   "doneAt": "2026-12-31"
+   "doneAt": "2026-12-31",
+   "uploadedAt": "2027-01-01",
+   "youtube": "https://youtu.be/G2HHJkqEOVE"
   },
   {
    "slug": "crooked-borders--why-africa-s-borders-have-so-many-straight-lines",
