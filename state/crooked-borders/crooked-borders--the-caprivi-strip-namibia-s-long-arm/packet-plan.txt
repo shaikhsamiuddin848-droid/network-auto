@@ -1,5 +1,5 @@
 You are the picture editor for the faceless YouTube channel CROOKED BORDERS (English, engine E1 Doc-VO). Video: "Why Namibia Has a Long Arm Across Africa".
-I am attaching 8 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+I am attaching 0 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
 FORMAT "BOTH SIDES": this side vs that side: what each country says or does on its side of the line (the map is only shown, never mention a map or a line being drawn)
 SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): card (THE LINE), dateline (DRAWN IN), versus (THIS SIDE / THAT SIDE).
 
@@ -7,6 +7,7 @@ YOUR JOB: choose the picture for every sentence and return the edit plan.
 Rules:
 - At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
 - A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
 - Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
 - Extras on a picture (all TRUE, from the script; text in English):
   "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
@@ -180,6 +181,39 @@ a09 | AI STILL | empty-town-road-dawn | an empty sandy main street of a small Af
 a10 | AI STILL | grass-island-two-channels | a low flat green grass island in a calm river with a channel on each side, seen from the air, realistic documentary phot | scene 10
 a11 | AI STILL | elephants-cross-road | a family of elephants crossing an empty tar road through green bush, seen from behind, realistic documentary photograph, | scene 11
 a12 | AI STILL | bridge-and-river-dusk | a long curved bridge over a wide river at dusk, a few headlights on it, realistic documentary photograph, natural light, | scene 12
+v02 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Person walking on a snowy pier Video | A person walks along a snow-covered wooden pier beside a winter river. snow, winter, nature, river, wharf, dock, girl, w | scene 1
+v01 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Antique map of Africa Video | Antique map of Africa in warm sepia light, showing part of the South Atlantic. africa, map, continent, earth, globe, car | scene 3
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Taipei night traffic and city lights Video | Night traffic light trails wind through Taipei's illuminated skyline. Taipei, Taiwan, city, night, traffic, highway, lig | scene 2
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Forest stream and cascade video | A clear forest stream flows over rocks through a lush green ravine. river, stream, waterfall, trees, forest, mountain, l | scene 4
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Powerful Niagara Falls Video | Powerful water surges over Niagara Falls, creating a dense mist. Niagara Falls, waterfall, river, water, mist, cascade,  | scene 5
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Digging into a grassy lawn Video | Close-up of a shoe pressing a shovel into a grassy lawn. shovel, spade, digging, soil, grass, lawn, shoe, foot, gardenin | scene 7
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Blooming lotus flowers beside rustic huts Video | Pink lotus flowers bloom in a pond beside rustic wooden huts. lotus, lotus flower, pond, aquatic plant, pink, bloom, lea | scene 8
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunlit interior of an abandoned building Video | Sunlight streams through the windows of an abandoned building overgrown with vegetation. ruins, house, burnt, building,  | scene 1
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial video of a boat on a tropical river | Aerial view of a boat crossing a tropical river surrounded by lush green wetlands. river, wetland, swamp, forest, rainfo | scene 10
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Misty mountain conifer forest Video | A misty forest on mountain slopes, wrapped in drifting clouds. forest, mist, fog, trees, clouds, nature, wilderness, ser | scene 2
+v11 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Container Port at Sunset Video | Container port with a cargo ship and cranes at sunset. crane, container, port, ship, transport, cargo, freight, boat, wo | scene 4
+v12 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial view of a quartzite pinnacle Video | An aerial descent reveals a towering quartzite pinnacle above a lush forest in South Africa. gorge, quartzite, aerial, d | scene 5
+v14 | VIDEO CLIP 9s, STOCK | VIDEO CLIP: Woman studying by a window Video | A woman sits by a bright window, reading and writing in a notebook at home. girl, writing, student, female, book, school | scene 8
+v13 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Cruise ship in Hong Kong Harbor Video | Aerial footage of a cruise ship sailing through Hong Kong Harbor. cruise ship, harbor, aerial view, ocean, ship, water,  | scene 7
+v15 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Pink ink blooming in water Video | Pink ink blooms in water in slow motion against a clean white background. pink, ink, paint, water, splash, drop, colors, | scene 9
+v16 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: River canyon in Serbia aerial video | Aerial view of a river winding through a canyon in Serbia. river, canyon, gorge, mountain, cliff, limestone, reservoir,  | scene 1
+v17 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunset over the Namibian landscape Video | Sunset over a dry Namibian plain and rugged mountain range. desert, sunset, landscape, Africa, sand, nature, arid, dunes | scene 2
+v19 | VIDEO CLIP 7s, STOCK | VIDEO CLIP: Opening an old leather book Video | Hands open an old leather book on a wooden table in warm light. book, paper, old, pages, antique, vintage, wood, retro,  | scene 5
+v18 | VIDEO CLIP 6.97s, STOCK | VIDEO CLIP: Aerial view of a rocky coastal headland Video | Aerial footage of a rocky headland with columnar formations above turquoise sea. cliff, precipice, sea, coastal, nature, | scene 3
+v22 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Winding mountain road in Vietnam Video | Aerial view of a winding mountain road through the forested landscape of Hà Giang, Vietnam. dirt road, mountain path, st | scene 8
+v20 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Hand placing pencil on paper Video | A hand places a pencil on blank paper in a close-up shot. pencil, hand, writing, paper, creativity, office, education, n | scene 6
+v23 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Gentoo penguin on a snowy Antarctic coast Video | A gentoo penguin stands on a snowy Antarctic coast with glaciers and mountains in the background. penguin, nature, anima | scene 10
+v21 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Locked wooden door in a stone wall Video | Camera moves toward a locked wooden door set in a stone castle wall. wooden door, padlock, lock, stone wall, stone archw | scene 7
+v24 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Log by the riverbank Video | A log rests by a grassy riverbank as gentle ripples move across the water. river bank, water, county, log, river, ripple | scene 1
+v25 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Frog on a lily pad video | A frog rests on a lily pad in a sunlit pond. frog, swamp, green, water, wet, eyes, lily, pond, wildlife, nature, animal, | scene 2
+v28 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Military vehicle drives past a burning wreck Video | Military vehicle drives through an autumn forest past a burning wreck and thick smoke. military, vehicle, autumn, smoke, | scene 7
+v27 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Insect swarm in backlight beside a conifer branch video | A swarm of tiny insects flies in backlight beside the silhouette of a conifer branch. mosquito, swarm, insect, flying-in | scene 6
+v26 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Tailor measuring fabric for custom clothing Video | Tailor and customer measure fabric for custom clothing in a small workshop. tailor, customer, measuring-tape, fabric-mea | scene 3
+v30 | VIDEO CLIP 6s, STOCK | VIDEO CLIP: Empty restaurant dining area Video | Empty restaurant dining area with orange booths and tables. restaurant, cafeteria, diner, food court, fast food, interio | scene 9
+v31 | VIDEO CLIP 9.97s, STOCK | VIDEO CLIP: Person walking through woodland video | A person walks along a gravel path through a woodland setting. walking, sneakers, shoes, path, outdoors, lifestyle, jean | scene 1
+v29 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Overgrown entrance to an abandoned bunker Video | Overgrown entrance to an abandoned military bunker surrounded by greenery. bunker, entrance, door, concrete, abandoned,  | scene 8
+v32 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aged historical map close-up Video | Close-up pan across an aged sepia map with handwritten markings and geographic lines. antique-map, old-map, cartography, | scene 2
+v33 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial video of Namibia's sand dunes | Aerial view of a person walking across the sand dunes of Namibia's desert. namibia, nature, africa, drone, desert, sand, | scene 1
 
 ========== NARRATION (start time in seconds | sentence) ==========
 SCENE 01 (length 43.6s)
