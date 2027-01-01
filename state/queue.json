@@ -975,10 +975,12 @@
    "slug": "bumi-aneh--derawan-islands",
    "channel": "bumi-aneh",
    "topic": "Derawan islands",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-30",
    "started": "2026-12-30T14:10:44.488Z",
-   "doneAt": "2026-12-31"
+   "doneAt": "2026-12-31",
+   "uploadedAt": "2027-01-01",
+   "youtube": "https://youtu.be/LPpdpZUl7vw"
   },
   {
    "slug": "bumi-aneh--tana-toraja-s-cliff-graves",

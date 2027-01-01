@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:33:57.522Z",
+ "updated": "2027-01-01T08:34:05.286Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3933,10 +3933,10 @@
    "slug": "bumi-aneh--derawan-islands",
    "channel": "bumi-aneh",
    "topic": "Derawan islands",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-30",
-   "youtube": null,
-   "uploadedAt": null,
+   "youtube": "https://youtu.be/LPpdpZUl7vw",
+   "uploadedAt": "2027-01-01",
    "stages": {
     "research": "done",
     "script": "done",
