@@ -17,18 +17,23 @@
    "status": "done",
    "error": null,
    "started": "2027-01-01T06:46:12.499Z",
-   "at": "2027-01-01T06:46:13.655Z",
+   "at": "2027-01-01T10:22:46.228Z",
    "result": {
     "byClaude": true
    },
-   "seconds": 0
+   "seconds": 0,
+   "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2027-01-01T06:46:13.655Z"
+   "status": "done",
+   "at": "2027-01-01T10:23:00.545Z",
+   "request": null,
+   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1479 words · ⚠ 3 unconfirmed points, see the fact check",
+   "error": null
   },
   "approve_script": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2027-01-01T10:23:00.547Z"
   },
   "voice": {
    "status": "todo"
@@ -58,6 +63,62 @@
    "status": "todo"
   }
  },
- "log": [],
- "updated": "2027-01-01T06:46:13.655Z"
+ "log": [
+  {
+   "at": "2027-01-01T10:15:25.645Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2027-01-01T10:15:25.649Z",
+   "stage": "factcheck",
+   "note": "Claude: 1463 words, 20 scenes"
+  },
+  {
+   "at": "2027-01-01T10:17:21.822Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2027-01-01T10:17:21.825Z",
+   "stage": "factcheck",
+   "note": "Claude: 1474 words, 20 scenes"
+  },
+  {
+   "at": "2027-01-01T10:19:47.955Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2027-01-01T10:19:47.956Z",
+   "stage": "factcheck",
+   "note": "Claude: 1478 words, 20 scenes"
+  },
+  {
+   "at": "2027-01-01T10:21:29.031Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2027-01-01T10:21:29.033Z",
+   "stage": "factcheck",
+   "note": "Claude: 1480 words, 20 scenes"
+  },
+  {
+   "at": "2027-01-01T10:22:46.228Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2027-01-01T10:22:46.230Z",
+   "stage": "factcheck",
+   "note": "Claude: 1479 words, 20 scenes"
+  },
+  {
+   "at": "2027-01-01T10:23:00.545Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1479 words · ⚠ 3 unconfirmed points, see the fact check"
+  }
+ ],
+ "updated": "2027-01-01T10:23:00.547Z"
 }
