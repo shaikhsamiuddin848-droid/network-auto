@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:47:20.417Z",
+ "updated": "2027-01-01T13:56:48.233Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4309,20 +4309,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2027-01-01T13:56:20.152Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Valle de la Luna: lo que se esconde bajo la sal",
-   "updated": "2027-01-01T12:29:41.544Z",
-   "preview": null,
+   "updated": "2027-01-01T13:56:20.152Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--valle-de-la-luna-atacama/draft-preview.mp4",
    "final": null
   },
   {
