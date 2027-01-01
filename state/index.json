@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:41:26.489Z",
+ "updated": "2027-01-01T12:41:49.497Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4468,8 +4468,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4480,13 +4480,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T12:40:37.485Z",
-   "stage": "factcheck",
+   "since": "2027-01-01T12:41:42.727Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
    "title": "The Caprivi Strip: Namibia's 280-Mile Dead End",
-   "updated": "2027-01-01T12:40:37.487Z",
+   "updated": "2027-01-01T12:41:42.727Z",
    "preview": null,
    "final": null
   }

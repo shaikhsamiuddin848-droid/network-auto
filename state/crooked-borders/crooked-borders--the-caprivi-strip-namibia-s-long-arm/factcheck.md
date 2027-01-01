@@ -1,4 +1,6 @@
-# Script + fact check: crooked-borders--the-caprivi-strip-namibia-s-long-arm (Claude, 2027-01-01)
+🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude
+
+# Script + fact check: crooked-borders--the-caprivi-strip-namibia-s-long-arm (free AI, 2027-01-01)
 
 - S1: Quadripoint distance 150m (490ft) from Zimbabwe; Botswana-Zambia border 150m.
 - S1: Caprivi Strip length is approx 450km (280-300 miles).
@@ -17,4 +19,4 @@
 - I changed "map" references to "on this side" or "the region" to follow channel rules.
 - I used "Zambezi Region" and "Caprivi Strip" interchangeably as per the sources' historical context.
 
-Result: 1489 words (~10 min), 10 scenes, 4 chapters, 9 AI stills. Title: "The Caprivi Strip: Namibia's 280-Mile Dead End"
+Result: 1481 words (~10 min), 10 scenes, 4 chapters, 9 AI stills. Title: "The Caprivi Strip: Namibia's 280-Mile Dead End"

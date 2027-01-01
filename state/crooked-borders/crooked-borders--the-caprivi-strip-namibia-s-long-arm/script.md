@@ -4,12 +4,12 @@ Channel: Crooked Borders (crooked-borders) · engine E1 Doc-VO · 9–11 min (13
 Rules: channels/crooked-borders/rules.md
 Title: The Caprivi Strip: Namibia's 280-Mile Dead End
 Alt titles: "Why Namibia Has a 300-Mile Arm" · "The German Mistake That Created a Border" · "The Secret History of the Caprivi Strip"
-Format: written + fact-checked by Claude from the raw sources (Network Auto), see factcheck.md
+Format: written + checked by a free AI (not Claude) from the raw sources (Network Auto), see factcheck.md
 
 ## Scene 1: THE NEAR QUADRIPOINT
 **VISUAL:** real: Kazungula Bridge aerial · Zambezi River Botswana Zambia border · Kazungula ferry old | AI: quadripoint-river
 
-**VO:** At the eastern tip of a narrow finger of land in Southern Africa, four countries almost touch at a single point in the middle of a river. Botswana and Zambia share a tiny border here that is only about four hundred and ninety feet, or one hundred and fifty meters, long. It is so short that it is entirely occupied by a single bridge. On one side of this crossing, Namibia sits just a stone’s throw away, while on the other, Zimbabwe is equally close. This creates a tantalizing geographical puzzle: a place that looks like a four-way intersection but technically is not. This strange corridor is the Caprivi Strip, a protrusion that stretches nearly three hundred miles from the main body of Namibia. It is a lush, wet arm extending from a country that is otherwise mostly desert. Why does this long, thin territory exist, and why did a European empire trade a tropical island just to get a piece of it?
+**VO:** At the eastern tip of a narrow finger of land in Southern Africa, four countries nearly meet at a single point in the middle of a river. Botswana and Zambia share a border here that is only about four hundred and ninety feet, or one hundred and fifty meters, long. This short stretch of boundary intersects a bridge at the Kazungula crossing, though the Kazungula Ferry also operates across this same space. On one side of this crossing, Namibia sits just a stone’s throw away, while on the other, Zimbabwe is equally close. This creates a tantalizing geographical puzzle: a place that looks like a four-way intersection but technically is not. This strange corridor is the Caprivi Strip, a lush, wet arm extending from a country that is otherwise mostly desert. Why does this long, thin territory exist, and why did a European empire trade a tropical island just to get a piece of it?
 
 # LINE I: THE WATERWAY GAMBLE
 
