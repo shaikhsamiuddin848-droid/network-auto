@@ -160,9 +160,11 @@ export function buildScenes(slug, only = []) {
     }
     if (n === "01" && beats.at(-1).s !== "g:title") { // a plan with its own title page already shows the title
       const L = shots[shots.length - 1], tt = edit.title || splitTitle(pub.title || slug);
+      // the last shot is a graphic: let it be read first, then cover it, so the title never lies over its text
+      const gfx = /^g:/.test(beats.at(-1).s), late = gfx ? Math.max(0.3, plan[n].sceneSeconds - beats.at(-1).t - 2.8) : 0.3;
       L.items = L.items.filter((it) => !/NW\.(card|num|meter|counter|stamp)\(|linear-gradient\((90|270)deg/.test(it.js));
-      L.items.push({ js: q(`<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:${hexA(ink, .55)}"></div>`), x: 0, y: 0, w: 1920, at: 0.3, anim: "fade", dur: 1.0, z: 39 });
-      L.items.push(I(`NW.title(${q(esc(tt.l1))},${q(esc(tt.l2 || ""))})`, 0, 400, 1920, 0.5, "fade", { dur: 1.2, z: 40 }));
+      L.items.push({ js: q(`<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:${hexA(ink, gfx ? .95 : .55)}"></div>`), x: 0, y: 0, w: 1920, at: late, anim: "fade", dur: gfx ? 0.5 : 1.0, z: 39 });
+      L.items.push(I(`NW.title(${q(esc(tt.l1))},${q(esc(tt.l2 || ""))})`, 0, 400, 1920, late + 0.2, "fade", { dur: gfx ? 0.6 : 1.2, z: 40 }));
     }
     if (n === last && !beats.some((b) => b.s === "g:end")) stats.warn.push(`${n}: no g:end card at the end`);
     if (!cine) shots.forEach((s, k) => { if (k % 3 === 1 && s.tr === "cut") s.tr = "fade"; });
