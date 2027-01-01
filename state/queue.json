@@ -1084,9 +1084,10 @@
    "slug": "final-sale--blockbuster-s-last-store",
    "channel": "final-sale",
    "topic": "Blockbuster's last store",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-31",
-   "started": "2026-12-31T21:40:41.650Z"
+   "started": "2026-12-31T21:40:41.650Z",
+   "doneAt": "2027-01-01"
   },
   {
    "slug": "price-explained--why-college-costs-so-much",

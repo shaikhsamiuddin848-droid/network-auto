@@ -98,22 +98,40 @@
    "at": "2027-01-01T10:48:19.248Z"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T10:48:19.251Z"
+   "at": "2027-01-01T11:11:13.838Z",
+   "started": "2027-01-01T11:02:12.555Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/53129292601"
+   },
+   "seconds": 540
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T10:48:19.255Z"
+   "at": "2027-01-01T11:11:13.837Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/final-sale--blockbuster-s-last-store.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T10:48:19.258Z"
+   "at": "2027-01-01T11:11:25.764Z",
+   "started": "2027-01-01T11:11:13.838Z",
+   "result": {
+    "descriptionChars": 2164,
+    "chapters": 6,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 11
   }
  },
  "log": [
@@ -156,7 +174,12 @@
    "at": "2027-01-01T08:08:44.105Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 97 shots · 9.8 min · real 33% · AI 39% · graphics 18% · stock 10% · 8 video clips (real ≥ 10% required)"
+  },
+  {
+   "at": "2027-01-01T11:11:13.837Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T10:48:19.258Z"
+ "updated": "2027-01-01T11:11:25.764Z"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:09:05.147Z",
+ "updated": "2027-01-01T11:12:04.192Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4329,7 +4329,7 @@
    "slug": "final-sale--blockbuster-s-last-store",
    "channel": "final-sale",
    "topic": "Blockbuster's last store",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-31",
    "youtube": null,
    "uploadedAt": null,
@@ -4344,19 +4344,19 @@
     "plan": "done",
     "draft": "done",
     "approve_draft": "done",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2027-01-01T10:48:19.251Z",
-   "stage": "delivery",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "How 9,094 Blockbusters Became One",
-   "updated": "2027-01-01T10:48:19.258Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--blockbuster-s-last-store/draft-preview.mp4",
-   "final": null
+   "updated": "2027-01-01T11:11:25.764Z",
+   "preview": null,
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--blockbuster-s-last-store/final-sale--blockbuster-s-last-store.mp4"
   },
   {
    "slug": "price-explained--why-college-costs-so-much",
