@@ -87,16 +87,25 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T15:17:25.633Z"
+   "at": "2027-01-01T16:16:30.190Z",
+   "started": "2027-01-01T15:40:35.074Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-gambia-a-country-shaped-like-a-river/draft-preview.mp4",
+    "realPct": 80,
+    "aiPct": 10,
+    "warnings": 45,
+    "summary": "133 shots · 8.7 min · real 80% · AI 10% · graphics 10% · 10 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 2154
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
    "request": null,
-   "at": "2027-01-01T15:17:25.634Z"
+   "at": "2027-01-01T16:16:30.191Z"
   },
   "delivery": {
    "status": "todo",
@@ -284,5 +293,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 133 shots · 8.7 min · real 63% · AI 11% · graphics 9% · stock 17% · 28 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T15:17:25.639Z"
+ "updated": "2027-01-01T16:16:30.191Z"
 }
