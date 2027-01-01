@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:29:15.898Z",
+ "updated": "2027-01-01T15:30:08.994Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4190,7 +4190,7 @@
    "error": null,
    "title": "Sears Sold Houses by Mail. Now Only 5 Stores Are Left",
    "updated": "2027-01-01T15:04:04.049Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--sears-the-store-that-sold-everything-even-houses/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -4223,7 +4223,7 @@
    "error": null,
    "title": "Wae Rebo: Kenapa Rumahnya Harus Selalu Tujuh?",
    "updated": "2027-01-01T14:39:45.060Z",
-   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--wae-rebo/draft-preview.mp4",
+   "preview": null,
    "final": null
   },
   {
@@ -4473,20 +4473,20 @@
     "voice": "done",
     "photos": "done",
     "renders": "done",
-    "plan": "waiting",
+    "plan": "done",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T14:40:07.214Z",
-   "stage": "plan",
-   "stageStatus": "waiting",
-   "who": "claude",
+   "since": null,
+   "stage": "draft",
+   "stageStatus": "todo",
+   "who": "auto",
    "error": null,
    "title": "Why Namibia Has a Long Arm Across Africa",
-   "updated": "2027-01-01T14:40:07.214Z",
+   "updated": "2027-01-01T15:03:11.099Z",
    "preview": null,
    "final": null
   },
@@ -4538,7 +4538,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4546,13 +4546,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T15:24:17.894Z",
+   "since": "2027-01-01T15:28:36.024Z",
    "stage": "renders",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "error": null,
    "title": "The Average Rent Is $1,545. Here's Who Gets It.",
-   "updated": "2027-01-01T15:24:17.894Z",
+   "updated": "2027-01-01T15:28:36.024Z",
    "preview": null,
    "final": null
   },
@@ -4571,7 +4571,7 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
+    "renders": "running",
     "plan": "todo",
     "draft": "todo",
     "approve_draft": "todo",
@@ -4579,13 +4579,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T15:17:53.729Z",
+   "since": "2027-01-01T15:18:56.513Z",
    "stage": "renders",
-   "stageStatus": "failed",
+   "stageStatus": "running",
    "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "error": null,
    "title": "RadioShack Sold the Phones That Killed It",
-   "updated": "2027-01-01T15:17:53.729Z",
+   "updated": "2027-01-01T15:18:56.513Z",
    "preview": null,
    "final": null
   }
