@@ -1,0 +1,331 @@
+You are the picture editor for the faceless YouTube channel CROOKED BORDERS (English, engine E1 Doc-VO). Video: "Why Africa's Borders Are So Straight".
+I am attaching 8 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+FORMAT "BOTH SIDES": this side vs that side: what each country says or does on its side of the line (the map is only shown, never mention a map or a line being drawn)
+SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in English): card (THE LINE), dateline (DRAWN IN), versus (THIS SIDE / THAT SIDE).
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 33% of the running time must be REAL material (cNNN and vNN that are not STOCK). Never show a real photo of a DIFFERENT place/object while the narration names this one; mark wrong, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds; every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; reuse a picture at most 3 times.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open (its last shot carries the title card).
+- Extras on a picture (all TRUE, from the script; text in English):
+  "note": "SHORT CAPTION" · "num": {"big": "248", "unit": "PEOPLE ON BOARD", "note": "…", "to": 248} (4–8 per video) · "card": {"head": "LABEL", "name": "…", "rows": [["DATE","…"],["PLACE","…"]]}
+  "meter": {"label": "…", "value": 0.0-1.0, "text": "72%", "kind": "bar|dial|vertical", "danger": true|false} · "counter": {"label": "…", "value": "35,000 FT"} · "stamp": "TEXT" or {"text": "…", "color": "acc|acc2"} · "scan": "LABEL" · "pos": "50% 20%"
+- Full-screen graphics (use the ones that carry the format): g:num, g:dateline, g:timeline, g:quote, g:bars, g:versus, g:checklist, g:ladder, g:meter, g:counter, g:title, g:end
+  g:num {"num": {...}} · g:dateline {"date": {"label","pos":0-1,"left","right","title"}} · g:timeline {"timeline": [["1977","…"]], "hi": 0} · g:quote {"quote": {"text","by"}}
+  g:bars {"bars": {"title","items": [["label", number, "shown text"]], "line": {"at": number, "label"}, "hi": 0}} · g:versus {"versus": {"l": {"title","text"}, "r": {"title","text"}}}
+  g:checklist {"checklist": {"title","items": [["text","ok|no|wait"]]}} · g:ladder {"ladder": {"items": [["1","text"]], "hi": 0}} · g:meter {"meter": {...}} · g:counter {"counter": {"label","value","note"}} · g:title {"title": {"l1","l2"}} · g:end (last shot)
+- music: 3–6 sections [track, first scene] from: scpx5xouterthoughts, granddarkwaltztrioallegro, mandeville, crusade.
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "tag": "small tag (optional)", "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words in English that do NOT repeat the title, one big focal subject, no real faces made by AI.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{ "kinds": { "c001": "real", "c002": "junk" },
+  "scenes": { "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "…" } ] },
+  "music": [["track", "01"]],
+  "thumbs": [ { "img": "a03", "l1": "…", "hl": "…", "side": "left" } ] }
+```
+"kinds": "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Libya 4985 Tadrart Acacus Luca Galuzzi 2007.jpg | Leaving traces on soft sand dunes in Tadrart Acacus a desert area in western Libya, part of the Sahara. | 2007-04-07 | scene 1
+c002 | real | Pez ángel de barra amarilla (Pomacanthus maculosus), parque nacional Ras Muhamma | Yellowbar angelfish (Pomacanthus maculosus), Ras Muhammad National Park, Red Sea, Egypt. This marine angelfish is distri | 2022-03-26 | scene 6
+c003 | real | 020 African blue flycatcher at Kibale forest National Park Photo by Giles Lauren | African blue flycatcher (Elminia longicauda) at Kibale forest National Park, Uganda. | 2022-12-14 | scene -
+c004 | real | Africa and Europe from a Million Miles Away.png | July 29, 2015 Africa and Europe from a Million Miles Away http://www.nasa.gov/image-feature/africa-and-europe-from-a-mil | 2015-07-29 | scene -
+c005 | real | African bush elephants (Loxodonta africana) female with six-week-old baby.jpg | African bush elephants (Loxodonta africana) female with six-week-old baby, Matetsi Safari Area, Zimbabwe | 2018-03-14 | scene -
+c006 | real | Hamerkop eating fish, South Africa - 2023-1.jpg | Hamerkop (Scopus umbretta) eating fish in South Africa. | Taken on 2 | scene -
+c007 | real | Southern warthog (Phacochoerus africanus sundevallii) male.jpg | Warthog (Phacochoerus africanus) male, Tswalu Kalahari Reserve, South Africa | 2014-11-03 | scene -
+c008 | real | African Cape Daisy (Osteospermum barberiae).jpg | White Cape Daisy (Osteospermum barberiae) flower in Galway's Land National Park, Nuwara Eliya, Sri Lanka. It is about 9  | Taken on 2 | scene -
+c009 | real | African Grey Parrot, peeking out from under its wing - edit.jpg | A preening Congo African Grey Parrot (Psittacus erithacus erithacus) peeks out from under its wing. Photo taken at Auckl | 2010-11-14 | scene -
+c010 | real | Warthogs (Phacochoerus africanus) young males eyeballing.jpg | Warthogs (Phacochoerus africanus) males, Tswalu Kalahari Reserve, South Africa | 2014-11-03 | scene -
+c011 | real | Gabal-el-Uweinat S2A 432 crop 10 (32933650980).jpg | Gabal-el-Uweinat_S2A_432_crop_10 | 2017-03-08 | scene 1
+c012 | real | Irrigation in the Heart of the Sahara (2237 - 31oct99 30m geo).tiff | Although it is now the largest desert on Earth, during the last ice age the Sahara was a savannah with a climate similar | Taken on 3 | scene 1
+c013 | real | Cartoon depicting Leopold 2 and other emperial powers at Berlin conference 1884. | Cartoon depicting Belgian King Leopold II in the middle, German Emperor William I on the right, and a crowned bear (repr | 1884 | scene 2
+c014 | real | Berlin, Oberbaumbrücke -- 2011 -- 2282.jpg | This is a picture of the Berliner Kulturdenkmal (cultural monument) with the ID | Taken on 1 | scene 3
+c015 | real | F. Müllhaupt's Militarische & Verkehrs-Karte der Deutsch-Französischen Grenze... | Map military and commercial Franco-German border and the neighboring states of Belgium, Holland and Switzerland | 2012-06-26 | scene 3
+c016 | real | Great Sand Sea - Siwa (38105).jpg | This work was uploaded within an activity of Egypt Wikimedians User Group. Feel free to drop your question on the worksh | 13 Decembe | scene 5
+c017 | real | Siwa Oasis.jpg | Map showing Siwa Oasis, Egypt | 2010-07-28 | scene 6
+c018 | real | ISS014-E-5079 - View of Libya.jpg | View of Libya taken during ISS Expedition 14. | 2006-10-03 | scene 6
+c019 | real | Sahara Desert in Libya (MODIS 2021-08-16).jpg | Two of Libya’s stunning orange-tinted sand seas were captured by the Moderate Resolution Imaging Spectroradiometer (MODI | Taken on 1 | scene 7
+c020 | real | AFR V2 D046 The Kufra oasis.jpg | The Kufra oasis | 1891-06-12 | scene 7
+c021 | real | 50 Bordj Badji Mokhtar Map 2026.png | Map of the Wilaya of Bordj Badji Mokhtar (2026) | 2026-05-16 | scene 8
+c022 | real | Tanezrouft-Desert Mali(1990).jpg | Near the Tanezrouft road, Mali, 1990. | 1990-01-22 | scene 8
+c023 | real | Tuareg Nomads Leading A Camel In The Sahara Desert (44470928920).jpg | Tuareg Nomads Leading A Camel In The Sahara Desert Thank you in advance to add my photos to your favourites. You can see | 2008-08-16 | scene 8
+c024 | real | Senegambia Bridge Peak Northward View.jpg | A view to the north from the peak of the newly-completed Senegambia Bridge. | Taken on 2 | scene 9
+c025 | real | 20150811 Sonnenaufgang am Sambesi (Caprivi Strip, Namibia).jpg | Sonnenaufgang am Sambesi (Caprivi Strip, Namibia) | 2015-08-11 | scene 10
+c026 | real | Cataratas Victoria, Zambia-Zimbabue, 2018-07-27, DD 16-20 PAN.jpg | Aerial panoramic view of the Victoria Falls of the Zambezi River, border between Zambia and Zimbabwe. The Victoria Falls | 2018-07-27 | scene 10
+c027 | real | Airport Katima Mulilo.jpg | Airport Katima Mulilo | 2018-07-22 | scene 10
+c028 | real | Malachite kingfisher (Corythornis cristatus cristatus) Namibia.jpg | Malachite kingfisher (Corythornis cristatus cristatus), Okavango River, Namibia | 2018-03-10 | scene 10
+c029 | real | Oxfam East Africa - A mass grave for children in Dadaab.jpg | Children have walked for weeks across the desert to get to Dadaab, and many perish on the way. Others have died shortly  | 2011-07-25 | scene -
+c030 | real | African striped skinks (Trachylepis striata) Malolotja.jpg | African striped skinks (Trachylepis striata), Malolotja Nature Reserve, Eswatini | 2024-05-03 | scene -
+c031 | real | 079 Herd of African bush elephants drinking in Etosha National Park Photo by Gil | Herd of African bush elephants drinking in Etosha National Park, Namibia | 2025-07-30 | scene -
+c032 | real | Village Elder - Bani - Sahel Region - Burkina Faso.jpg | Village Elder - Bani - Sahel Region - Burkina Faso | 2010-07-20 | scene 11
+c033 | real | OUAHIGOUYA la belle.jpg | I love Ouahigouya se trouve en face de la tombe de Naaba Kango, à Ouahigouya | 2026-08-28 | scene 11
+c034 | real | International Court of Justice HQ 2006.jpg | The Peace Palace in The Hague, Netherlands, which is the seat of the International Court of Justice. | 28 March 2 | scene 11
+c035 | real | Cairo March 1965 02.jpg | Cairo March 1965 | 1965-03-05 | scene 12
+c036 | real | A border market.jpg | This is an image of "African people at work" from | 2014-07-11 | scene 13
+c037 | real | Ladybrand Maseru Bridge border crossing seen from the west.jpg | Maseru Bridge border crossing seen from the west, Mantsopa Local Municipality, Free State, South Africa | 4 April 20 | scene 13
+c038 | real | Night sky in the Sahara - Morocco.jpg | Night sky in the Sahara - Morocco | Taken on 1 | scene 14
+c039 | real | Elefantes africanos de sabana (Loxodonta africana), Elephant Sands, Botsuana, 20 | African bush elephants (Loxodonta africana), Elephant Sands, Botswana. | 2018-07-29 | scene -
+c040 | real | 101 African bush elephant face close-up in Etosha National Park Photo by Giles L | African bush elephant face close-up in Etosha National Park, Namibia. The African bush elephant face is covered with cra | 2025-07-31 | scene -
+c041 | real | 104 Juvenile South African ostrich in the Kalahari Desert of Namibia Photo by Gi | Immature South African ostrich in the Kalahari Desert of Namibia | 2025-07-22 | scene -
+c042 | real | Rhinoceros in South Africa adjusted.jpg | A photo taken of Rhinoceros eating in a national park in South Africa. | 2005-06 | scene -
+c043 | real | Gabal-el-Uweinat S2A 1282 crop 10 (33275485486).jpg | Gabal-el-Uweinat_S2A_1282_crop_10 | 2017-03-08 | scene 1
+c044 | real | Sand dunes, Libyan Desert, Dakhla Oasis, Egypt.jpg | During sunset in the desert shadows from sand dunes can get several km long, while shadows from people can get hundreds  | 2007-05-13 | scene 1
+c045 | real | Irrigation in the Heart of the Sahara (2237 - 23dec01 30m geo).tiff | Although it is now the largest desert on Earth, during the last ice age the Sahara was a savannah with a climate similar | Taken on 2 | scene 1
+c046 | real | Voss Strasse and Wilhelmstrasse.JPG | This is the former site of the Reich Chancellery (Reichskanzlei); today, it is the corner of Wilhelmstraße and Voßstraße | 30 May 200 | scene 2
+c047 | real | Berlin, Botanischer Garten -- 2013 -- 4697.jpg | This is a picture of the Berliner Kulturdenkmal (cultural monument) with the ID | Taken on 2 | scene 3
+c048 | real | Stanley Founding of Congo Free State 95 The Banks of the Upper Congo.jpg | Steamship and the banks of the Upper Congo River. Pictures excerpted from HM Stanley's book "The Congo and the founding  | 1885 | scene 3
+c049 | real | Old Fort of Zanzibar ,stone town.jpg | It was built by Omani Arabs after expelling the Portuguese in 1699. It was used as a garrison and prison in the 19th cen | 2021-03-13 | scene 4
+c050 | real | Sahara 1411-0767.jpg | Aerial image of circular irrigated green fields in desert sand, Sahara desert, Algeria | 2014-11-13 | scene 5
+c051 | real | Great Sand Sea - Siwa (46719).jpg | This work was uploaded within an activity of Egypt Wikimedians User Group. Feel free to drop your question on the worksh | 13 Decembe | scene 5
+c052 | real | Mosque in Siwa Oasis (2007).jpg | Mosque near the famous Temple of Amun at Siwa Oasis in Egypt. It was visited by Alexander the Great himself in 331 BC af | 2007-05-05 | scene 6
+c053 | real | ISS014-E-12916 - View of Libya.jpg | View of Libya taken during ISS Expedition 14. | 2007-01-23 | scene 6
+c054 | real | Jacob Philipp Hackert Coast of Egypt.jpg | Картина Якоба Филиппа Хаккерта «Отряд русских кораблей у берегов Египта в поисках турецкого флота» из серии полотен, нап | between 17 | scene 6
+c055 | real | S66-38418 Eastern Algeria and Libya, Africa, on the Earth.jpg | Gemini 9 photograph of Algeria and Libya on the Earth. The view is along the southeastern end of the Tassili-n-Ajjer in  | 1966-06-06 | scene 7
+c056 | real | AFR V2 D049 Kufra oasis.jpg | Kufra oasis | 1891-06-12 | scene 7
+c057 | real | Africa Mt Uwaynat-20080330.jpg | Satellitenfoto vom Berg Uwainat | 2008-03-30 | scene 7
+c058 | real | Sgt. Samuel Smith, African American soldier in Union uniform with wife and two d | Photograph showing soldier in uniform, wife in dress and hat, and two daughters wearing matching coats and hats. In May  | between 18 | scene -
+c059 | real | African hawk-eagle (Aquila spilogaster).jpg | African hawk-eagle (Aquila spilogaster), Damaraland, Namibia | 2018-03-04 | scene -
+c060 | real | African Collared Dove, Bordj Badji Mokhtar, Algeria 1.jpg | African Collared Dove Streptopelia roseogrisea, Bordj Badji Mokhtar, Algeria. | 2022-10-14 | scene 8
+c061 | real | River Gambia.jpg | River Gambia | 2012-10-25 | scene 9
+c062 | real | ISS006-E-6248 - View of The Gambia.jpg | View of The Gambia taken during ISS Expedition 6. | 2002-12-08 | scene 9
+c063 | real | Senegambia Bridge Peak Southward View.jpg | A view to the south from the peak of the newly-completed Senegambia Bridge. | Taken on 2 | scene 9
+c064 | real | Cataratas Victoria, Zambia-Zimbabue, 2018-07-27, DD 04.jpg | Aerial view of the Victoria Falls of the Zambezi River, border between Zambia (left side) and Zimbabwe (right side). The | 2018-07-27 | scene 10
+c065 | real | The Okavango Delta is formed by the Okavango River flowing in from Angola (iss07 | iss073e0604445 (Aug. 30, 2025) ― The Okavango Delta, in part located in the Moremi Game Reserve of Botswana, is formed b | Taken on 3 | scene 10
+c066 | real | Scene with Women at Village Well - Dori - Sahel Region - Burkina Faso.jpg | Scene with Women at Village Well - Dori - Sahel Region - Burkina Faso | 2010-07-19 | scene 11
+c067 | real | Formation Wikipédia à Ouahigouya 09.jpg | Formation sur wikipedia du 19 au 20 Juillet au centre d'accès au numérique Colonel Pierre OUEDRAOGO à Ouahigouya | 2025-07-20 | scene 11
+c068 | real | Cairo March 1965 01.jpg | Cairo March 1965 | 1965-03-05 | scene 12
+c069 | real | Sunset in the desert1.jpg | Sunset at the big desert - Sudan boarders with Libya. | 2024-01-07 | scene 14
+c070 | real | Sahara Night Sky (229876491).jpeg | 500px provided description: Sahara Night Sky [#night ,#stars ,#desert ,#sahara ,#morocco ,#dune ,#astro ,#nightscape ,#n | before 28  | scene 14
+c071 | real | 021 African savanna hare in the Serengeti National Park Photo by Giles Laurent.j | African savanna hare in Serengeti National Park, Tanzania | 2020-07-09 | scene -
+c072 | real | African bush elephant (Loxodonta africana) drinking Kruger.jpg | African bush elephant (Loxodonta africana), Kruger National Park, South Africa | 2024-04-24 | scene -
+c073 | real | 071 African blue flycatcher at Kibale forest National Park Photo by Giles Lauren | African blue flycatcher (Elminia longicauda) at Kibale forest National Park, Uganda. | 2022-12-14 | scene -
+c074 | real | 035 African wattled lapwing incubating eggs in the Serengeti National Park Photo | African wattled lapwing incubating eggs in the Serengeti National Park | 2024-07-10 | scene -
+c075 | real | African Leopard Near Okevi Waterhole Etosha Namibia.jpg | African Leopard (Panthera pardus pardus) awaking from a nap near the near Okevi waterhole in Etosha National Park (Namib | 28 July 20 | scene -
+c076 | real | Image of an African Songye Power Figure in the collection of the Indianapolis Mu | 3/4 View of African Songye Power figure in the collection of the Indianapolis Museum of Art. Accession number 1989.1196. | 2010-10-21 | scene -
+c077 | real | Gabal-el-Uweinat S2A 12118 crop 10 (32933538880).jpg | Gabal-el-Uweinat_S2A_12118_crop_10 | 2017-03-08 | scene 1
+c078 | real | Western Desert, Sahara Desert, Libyan Desert, Egypt.jpg | Rocky desert landscape on Egypt-Libya border. Sand plains, dunes, ridges, and some depressions (basins) typify the regio | 2007-05-06 | scene 1
+c079 | real | Africa after the Berlin Conference.jpg | A political map of Africa showing the agreed borders and colonial claims after the Berlin Conference of 1885. Colour-cod | 1885 | scene 2
+c080 | real | Columbus-Grossglobus für den Reichsaussenminister v Ribbentrop. Great Columbus G | Globe produced for Foreign Minister of Nazi Germany Ribbentrop by architect Paul Ludwig Troost (1878–1934) in Munich ca. | ca. 1935 ( | scene 2
+c081 | real | Berlin, Botanischer Garten -- 2013 -- 4692.jpg | This is a picture of the Berliner Kulturdenkmal (cultural monument) with the ID | Taken on 2 | scene 3
+c082 | real | African helmeted turtle (Pelomedusa subrufa).jpg | African helmeted turtle (Pelomedusa subrufa), Phinda Private Game Reserve, South Africa | 2014-10-26 | scene -
+c083 | real | 178 Male African bush elephant in Etosha National Park Photo by Giles Laurent.jp | Male African bush elephant in Etosha National Park, Namibia | 2025-07-29 | scene -
+c084 | real | Tunesien-Sahara-02.jpg | Landwirtschaft in der tunesischen Sahara, Luftbild 2002 | 2002 | scene 5
+c085 | real | Great Sand Sea - Siwa (83315).jpg | This work was uploaded within an activity of Egypt Wikimedians User Group. Feel free to drop your question on the worksh | 13 Decembe | scene 5
+c086 | real | ISS016-E-10060 - View of Libya.jpg | View of Libya taken during ISS Expedition 16. | 2007-11-08 | scene 6
+c087 | real | Egypt's North Coast Sunset.jpg | Sunset on the beach in North Coast of Egypt | 2024-09-04 | scene 6
+c088 | real | Human Fingerprints on an Ancient Landscape (153611 - libya plateau oli2 20241117 | Today’s story is the answer to the November 2024 puzzler. Towering over the desert in southwestern Libya, the Messak Set | Taken on 1 | scene 7
+c089 | real | Bordj-Mokhtar (1990).jpg | Bordj-Mokhtar, Algeria, 1990 | 1990-01-30 | scene 8
+c090 | real | ISS006-E-6249 - View of The Gambia.jpg | View of The Gambia taken during ISS Expedition 6. | 2002-12-08 | scene 9
+c091 | real | SenegambiaBridge NorthApproach 23January2019.jpg | Depicts the newly-opened Senegambia Bridge, facing towards the north. The town of Soma is to the south and Farafenni to  | Taken on 2 | scene 9
+c092 | real | Zambezi Flood Plain, Namibia (EO-1).jpg | This highly detailed true-colour image shows the stark eastern edge of the Zambezi floodplain. To the left of the edge,  | 2010-05-08 | scene 10
+c093 | real | Victoria Falls - VicFalls3453.jpg | Aerial view of Victoria Falls on the Zambezi River, with a rainbow forming over the gorge. | before 20  | scene 10
+c094 | real | Katima Mulilo Bridge.jpg | Katima Mulilo Bridge | 2009-12-10 | scene 10
+c095 | real | Okavango River, Namibia.jpg | Okavango River | Taken on 2 | scene 10
+c096 | real | Formation Wikipédia à Ouahigouya 07.jpg | Formation sur wikipedia du 19 au 20 Juillet au centre d'accès au numérique Colonel Pierre OUEDRAOGO à Ouahigouya | 2025-07-20 | scene 11
+c097 | real | Den Haag - Vredespaleis - International Court of Justice - Front Gate.jpg | Den Haag - Vredespaleis / International Court of Justice - Front Gate | 2008-08-15 | scene 11
+c098 | real | Cairo March 1965 07.jpg | Cairo March 1965 | 1965-03-05 | scene 12
+c099 | real | Ethiopia, the Ogaden Region. LOC 91682434.jpg | "504025 7-80." Relief shown by shading. Ancillary maps: Ethnic groups -- Vegetation. Available also through the Library  | 1980 | scene 12
+c100 | real | Sunset in the desert7.jpg | Sunset at the big desert - Sudan boarders with Libya. | 2024-01-07 | scene 14
+c101 | real | Night Skies at Little Sahara (49991333898).jpg | Quiet. Serene. Calm. Beautiful. Photo by Bob Wick. | Taken on 2 | scene 14
+c102 | real | African Red-Eyed Bulbul 2019-07-25.jpg | African red-eyed bulbul (pycnonotus nigricans) at the Okaukuejo waterhole in Etosha Namibia | 2019-07-25 | scene -
+c103 | real | Africa Map in Ottoman Turkish.jpg | Map of Africa in Ottoman Turkish. | 19th centu | scene -
+c104 | real | 023 African wolf in the Serengeti National Park Photo by Giles Laurent.jpg | African wolf in Serengeti National Park, Tanzania | Taken on 9 | scene -
+c105 | real | 179 Male African bush elephants drinking in Etosha National Park Photo by Giles  | Male African bush elephants drinking in Etosha National Park, Namibia | 2025-07-29 | scene -
+c106 | real | South African giraffe (Giraffa camelopardalis giraffa) head with oxpecker Kruger | South African giraffe (Giraffa camelopardalis giraffa) with Red-billed oxpecker (Buphagus erythrorynchus), Kruger Nation | 2024-04-25 | scene -
+c107 | real | African Spur Thigh Tortoise.JPG | African Spur Thigh Tortoise (Geochelone sulcata) is a species of tortoise which inhabits the southern edge of the Sahara | 2009-04-21 | scene -
+c108 | real | ISS-53 Jabal Arkanu, Uweinat and Kissu - Libya, Egypt and Sudan.jpg | (l-r) Jabal Arkanu, Gabal El Uweinat and Jebel Kissu, the tri-border area of Libya, Egypt and Sudan | Taken on 2 | scene 1
+c109 | real | Sand dune in the desert, Sahara Desert, Egypt.jpg | Dakhla Oasis, Egypt. Libyan Desert forms the northern and eastern part of the Sahara Desert, the world's largest hot des | 2007-05-13 | scene 1
+c110 | real | Dust storm in the Sahara (MODIS 2015-03-22).jpg | The Sahara Desert earns its nickname, the "Great Desert". It is the world�s largest hot desert, covering approximately 1 | Taken on 1 | scene 1
+c111 | real | Africa Map pre-Berlin Conference.jpg | African Map before the 1884 Berlin Conference to divide Africa, University of Florida Map and Imagery Library - Africa | 1865 | scene 2
+c112 | real | African Grey Hornbill (Lophoceros nasutus epirhinus) female.jpg | African Grey Hornbill (Tockus nasutus epirhinus) female, Etosha National Park, Namibia | 2018-03-08 | scene -
+c113 | real | Columbus-Grossglobus für den Reichsaussenminister v Ribbentrop. Great Columbus G | Globe produced for Foreign Minister of Nazi Germany Ribbentrop by architect Paul Ludwig Troost (1878–1934) in Munich ca. | ca. 1935 ( | scene 2
+c114 | real | Berlin, Flughafen Tempelhof, Smart EQ Forfour -- 2019 -- 4342.jpg | This is a picture of the Berliner Kulturdenkmal (cultural monument) with the ID | Taken on 2 | scene 3
+c115 | real | Berlin 1867.jpg | Situations-Plan von der Haupt- und Residenz-Stadt Berlin und Umgegend | 1867 | scene 3
+c116 | real | Golden law 1888 Brazilian senate.png | The Brazilian Senate passing the bill that abolished slavery in the country, 1888. A crowd is gathered in the up floor a | 1888 | scene 4
+c117 | real | Algerian desert 1.jpg | desert 2 | 2019-05-06 | scene 5
+c118 | real | Great Sand Sea - Siwa (37952).jpg | This work was uploaded within an activity of Egypt Wikimedians User Group. Feel free to drop your question on the worksh | 13 Decembe | scene 5
+c119 | real | ISS014-E-12904 - View of Libya.jpg | View of Libya taken during ISS Expedition 14. | 2007-01-23 | scene 6
+c120 | real | Peces mariposa del mar Rojo (Chaetodon semilarvatus), Temple, Sharm el-Sheij, Eg | 15 cm (5.9 in) long bluecheek butterflyfishes (Chaetodon semilarvatus), Temple, Sharm el-Sheikh, Red Sea, Egypt. This sp | 2022-03-26 | scene 6
+c121 | real | The Tibesti Mountains (NESDIS 2013-01-13).png | Just south of the Libyan border in Chad, there is a visible scar in the sands of the Sahara Desert. The Tibesti Mountain | 13 January | scene 7
+c122 | real | AST-16-1244 - Apollo Soyuz Test Project - NARA - 16630674.jpg | Scope and content: This photo was used in Figure 2 of Volcanic Landforms and Astroblemes by R. S. Dietz and J. F. McHone | between 15 | scene 7
+c123 | real | ADRAR SAHARA.JPG | كثبان رملية على الطريق الوطني الرابط بين ولاية ادرار و بشار | 2014-11-19 | scene 8
+c124 | real | Sunrise at the Gambia River in Banjul, the Gambia - 2010.jpg | Sunrise breaking over the River Gambia, Banjul, The Gambia | Taken on 2 | scene 9
+c125 | real | ISS006-E-6245 - View of The Gambia.jpg | View of The Gambia taken during ISS Expedition 6. | 2002-12-08 | scene 9
+c126 | real | SenegambiaBridge HeavyVehicleFerry 23January2019.jpg | The vehicle ferry that will eventually be replaced by the Senegambia Bridge. It remains open through July 2019 to heavy  | Taken on 2 | scene 9
+c127 | real | Niagara Falls Konica Minolta Tower.jpg |  | scene 10
+c128 | real | Katima Mulilo Airport (2018).jpg | Katima Mulilo Airport (2018) | 2018-07-24 | scene 10
+c129 | real | Sunset over Okavango River, Namibia.jpg | Sunset over Okavango River | Taken on 2 | scene 10
+c130 | real | Une vue de Ouahigouya.jpg | Ville de Ouahigouya | 2026-03-17 | scene 11
+c131 | real | Den Haag - Vredespaleis - International Court of Justice - Front Gate II.jpg | Den Haag - Vredespaleis / International Court of Justice - Front Gate | 2008-08-15 | scene 11
+c132 | real | Cairo March 1965 04.jpg | Cairo March 1965 | 1965-03-05 | scene 12
+c133 | real | Sunset in the desert8.jpg | Sunset at the big desert - Sudan boarders with Libya. | 2024-01-07 | scene 14
+c134 | real | Flightless Dung Beetle Circellium Bachuss, Addo Elephant National Park, South Af | The Flightless Dung Beetle (Circellium Bachuss) at Addo Elephant National Park, South Africa | 2011-04-23 | scene -
+c135 | real | Western Desert, Sahara Desert, Egypt.jpg | Rocky desert landscape near Egypt-Libya border. Sand plains, dunes, ridges, and some depressions (basins) typify the reg | 2007-05-06 | scene 1
+c136 | real | Dust storms across the western Sahara (MODIS 2015-02-23).jpg | The Sahara Desert is an arid, broad expanse featuring primarily sand and barren, hard, rocky plateaus. It stretches over | Taken on 1 | scene 1
+c137 | real | Kongokonferenz.jpg | Drawing of the participants in the Berlin conference in 1884. | 1884 | scene 2
+c138 | real | Columbus-Grossglobus für den Reichsaussenminister v Ribbentrop. Great Columbus G | Globe produced for Foreign Minister of Nazi Germany Ribbentrop by architect Paul Ludwig Troost (1878–1934) in Munich ca. | ca. 1935 ( | scene 2
+c139 | real | Berlin, Brandenburger Tor -- 2013 -- 4589.jpg | This is a picture of the Berliner Kulturdenkmal (cultural monument) with the ID | Taken on 2 | scene 3
+c140 | real | Berlin Kurfuerstenbruecke 1900 new.jpg | DescriptionBerlin Kurfuerstenbruecke 1900 new.jpg Kurfürstenbrücke um 1883; Ausschnitt eines BBA-Bildes |Date:March 2009 | 2009-03-19 | scene 3
+v01 | VIDEO CLIP 10s, real | VIDEO CLIP: Google Timelapse- Gabal El Uweinat, Libya Sudan Egpyt.webm | Timelapse is a global, zoomable video that lets you see how the Earth has changed over the past 32 years. Explore the wo | scene 1
+v02 | VIDEO CLIP 7.77s, real | VIDEO CLIP: Video - Above Victoria Falls.webm | Flight over Victoria Falls National Park. | scene 10
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Medieval stone alley in Bergamo Video | Camera moves up a narrow cobblestone alley between stone buildings in historic Bergamo, Italy. medieval, alley, cobblest | scene 4
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Burning frankincense and rising smoke Video | Frankincense smolders in a ceramic burner as fragrant smoke rises. incense, frankincense, ethiopia, addis ababa, africa | scene 12
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Desert dunes Video | A tranquil view of sweeping sand dunes across a vast desert landscape. dunes, desert, Gobi, Sahara, travel, adventure, A | scene 5
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial video of coastal Monrovia | Aerial drone view of Monrovia, Liberia, along the Atlantic coast. Monrovia, Liberia, Africa, West Africa, coast, coastal | scene 13
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Lawyer advising client on legal documents Video | Lawyer advises a client over legal documents in an office with a gavel and scales. attorney, lawyer, law, court, justice | scene 11
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunset over the Namibian landscape Video | Sunset over a dry Namibian plain and rugged mountain range. desert, sunset, landscape, Africa, sand, nature, arid, dunes | scene 14
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Camels walking across desert dunes Video | A camel caravan walks across a sunlit desert dune beneath a clear blue sky. camel, desert, dromedary, animals, caravan,  | scene 8
+a01 | AI STILL | single-marker-sahara | A single weathered stone cairn on an endless flat sand plain in the eastern Sahara, long evening shadow, photorealistic, | scene 1
+a02 | AI STILL | long-table-papers | A long polished table covered with papers, inkwells and empty chairs in a 19th century European hall, grey winter light, | scene 3
+a03 | AI STILL | sextant-on-desk | An old brass sextant and a closed notebook on a wooden desk beside a window, warm light, close view, photorealistic, no  | scene 5
+a04 | AI STILL | desert-right-angle | Two faint vehicle tracks meeting at a right angle on an empty gravel desert plain seen from high above, photorealistic,  | scene 7
+a05 | AI STILL | path-between-two-villages | A narrow footpath crossing dry savanna between two small distant villages, early morning, no people, photorealistic, no  | scene 13
+a06 | AI STILL | corner-at-dusk | An empty sand plain at dusk with one low pile of stones in the foreground, deep blue sky, photorealistic, no faces, no t | scene 14
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 42.6s)
+  0.40  Start at a mountain called Uweinat, deep in the eastern Sahara.
+  4.52  Three countries meet here: Egypt, Libya and Sudan.
+  8.74  Now walk south, with Libya on your right hand and Sudan on your left.
+  13.46  For two hundred and twenty-three kilometers the border doesn't bend once.
+  18.05  Then, in the middle of nowhere, it turns a corner.
+  21.51  A clean, square corner.
+  23.72  It runs west for a hundred and five kilometers, turns again, and goes on south.
+  29.05  There's no river at that corner.
+  31.34  No mountain, no wall, no town.
+  34.29  So what is it turning for?
+  36.43  Nobody standing there could tell you.
+  38.83  The answer is in an office, in Europe.
+SCENE 02 (length 35.8s)
+  0.40  You may have heard the short version.
+  2.78  In the winter of 1884, diplomats from Europe, the Ottoman Empire and the United States sat down in Berlin, at the invitation of Otto von Bismarck.
+  12.77  On the wall hung a picture of Africa five meters tall, with a lot of white in it.
+  17.92  They stayed more than three months.
+  20.14  And by the time they went home, the story goes, they had sliced up a continent with a ruler.
+  26.17  It's a strong story.
+  27.99  Part of it is true.
+  29.60  But if you look for that square corner in the papers they signed in Berlin, you won't find it.
+SCENE 03 (chapter card: WHAT BERLIN REALLY DID) (length 42.3s)
+  0.40  What Berlin really produced was a rulebook.
+  3.30  If you wanted a piece of the African coast, you had to tell the others, and you had to actually be there: a flag, agreements with local leaders, some kind of police.
+  13.76  Inland, the rules were vague, and that left the powers to bargain over nearly every claim.
+  19.39  A study published in 2024 went back and checked.
+  23.31  The only borders set at the conference itself were around the Congo, and even those were changed later.
+  29.41  Most of Africa's borders weren't final until more than twenty years afterwards.
+  34.54  So the real work happened in the years that followed, two governments at a time, in dozens of smaller rooms.
+SCENE 04 (length 39.6s)
+  0.40  There's one thing the famous story gets completely right.
+  3.82  No African ruler was at the table.
+  6.58  The Sultan of Zanzibar, Barghash bin Said, asked to send someone.
+  11.47  He was turned down.
+  13.13  People in Africa knew what was going on, too.
+  16.31  In 1885 a newspaper in Lagos, the Lagos Observer, called it a "robbery on so large a scale". Remember that, because it matters for the rest.
+  26.77  When two sides of a border are agreed by people who live on neither side, they have to use something they both can see from far away.
+  34.47  And what can you see from far away, in a place you've never been?
+SCENE 05 (chapter card: SOMETHING BOTH SIDES COULD SEE) (length 37.4s)
+  0.40  A river, if you're lucky.
+  2.57  A range of hills.
+  4.39  But in the Sahara, in the 1900s, nobody in Paris or London could say for certain where the next well was, let alone whose it was.
+  13.53  There was one thing that existed everywhere, even on blank paper: latitude and longitude.
+  19.84  You don't need to go there.
+  21.61  You don't need to ask anyone.
+  23.71  You write down a number, the other side nods, and the argument is over.
+  28.57  A straight border usually isn't a sign that somebody knew the place well.
+  32.97  It's what you get when nobody at the table knew it at all.
+SCENE 06 (length 45.1s)
+  0.40  Go back to Uweinat and look north instead, along the border between Egypt and Libya.
+  6.04  Down here in the empty part, it simply follows the twenty-fifth meridian.
+  10.74  But get near the Mediterranean, where people live, and it starts to wobble.
+  15.49  There are villages there, and wells, and an oasis called Jaghbub that both sides wanted.
+  21.30  Britain and Italy had secretly agreed in 1915 that it would go to the Italian side.
+  27.07  Egypt refused to accept that.
+  29.37  It took a treaty in December 1925 to settle it, and Jaghbub ended up in Libya.
+  35.58  So you can almost read this border like a pulse.
+  38.81  Where it wobbles, somebody cared.
+  41.14  Where it's straight, nobody in the room did.
+SCENE 07 (length 42.7s)
+  0.40  And the corner?
+  1.74  In 1925, Britain and Italy agreed on a border for the far side of Sudan.
+  7.42  It ran west, along the twenty-second parallel.
+  11.01  That left a big block of desert, known as the Sarra Triangle, hanging off the corner of Sudan.
+  17.32  Nine years later, in July 1934, Britain handed that block to Italy.
+  22.89  The border was moved to new numbers: down one meridian, across one parallel, down another.
+  29.23  That's your square turn.
+  31.01  It isn't marking anything in the desert.
+  33.78  It's the outline of a piece that was given away.
+  36.93  The people who crossed that desert with their animals were not part of the conversation.
+SCENE 08 (chapter card: NOT ALWAYS RIVALS) (length 40.7s)
+  0.40  Here's a stranger one.
+  2.19  Between Algeria and Mali, the border runs straight for around seven hundred and fifty kilometers.
+  8.29  You'd think two empires must have fought over it.
+  11.38  But in 1905, both sides were French.
+  14.89  One French commander had pushed south from Algeria.
+  18.20  Another had come up from the Niger River.
+  20.96  In June, the two of them agreed where one man's job stopped and the other's began.
+  26.32  That's all it was: an office boundary, inside one empire.
+  30.78  Then, in the 1960s, Mali and Algeria became independent.
+  35.74  And the edge of a commander's district became the edge of a nation.
+SCENE 09 (chapter card: THE SHAPES THAT MAKE NO SENSE) (length 43.7s)
+  0.40  Not every odd shape is straight.
+  2.76  The Gambia is a river with a country wrapped around it.
+  6.20  Britain had the river.
+  7.93  France had everything around it.
+  10.22  In August 1889 they signed a deal, and for much of the way the border just copies the river's bends, about ten kilometers from the water on each side.
+  19.85  So if you live in southern Senegal and your family's in the north, there's another country lying across the road.
+  26.49  In the 1980s the two nations even tried being joined together.
+  30.98  It lasted seven years.
+  33.13  And in July 2026, a hundred and thirty-seven years after that first deal, they announced a final agreement on exactly where the border goes.
+SCENE 10 (length 40.2s)
+  0.40  Then there's the long finger on the corner of Namibia.
+  3.68  In 1890 Germany wanted a way from its colony in the southwest to the Zambezi River, and from there by boat to the Indian Ocean.
+  11.63  Britain said fine, as part of a bigger trade, and handed over a strip of land as narrow as thirty-two kilometers in places.
+  19.84  There was one problem with the boat plan.
+  22.45  About sixty-five kilometers downstream are the Victoria Falls.
+  26.98  The river couldn't be used.
+  29.04  The British side may well have known.
+  31.54  Germany later thought about swapping the strip for something better, and never managed it.
+  36.79  Namibia still has it today.
+SCENE 11 (chapter card: WHEN IT CAME TO A WAR) (length 41.4s)
+  0.40  It's easy to smile at these shapes.
+  2.96  But people have died over them.
+  5.25  In the dry north of Burkina Faso there's a strip of grazing land about a hundred and sixty kilometers long.
+  11.85  France had run both sides of it, and never said clearly where one colony ended.
+  17.11  On Christmas Day 1985, Malian tanks crossed into it.
+  22.14  Burkina Faso had sent officials to count the villagers, and Mali took that as a claim.
+  27.92  It was over in five days.
+  30.19  By some counts, around a hundred and forty people were dead.
+  34.17  A year later the World Court divided the strip between them.
+  37.94  Both sides said they could live with that.
+SCENE 12 (chapter card: WHY THEY KEPT THEM) (length 44.9s)
+  0.40  So here's the question.
+  2.23  When these countries became independent, why didn't they just throw the old borders out?
+  7.47  Some wanted to.
+  9.04  Somalis had ended up in several countries, and in early 1964 Somalia and Ethiopia went to war across their border.
+  17.49  That summer, African leaders met in Cairo.
+  20.81  Most of them looked at that war, and then at the communities divided by their own borders, and saw where it could lead.
+  28.04  They agreed to respect the borders they'd been left with.
+  31.43  Somalia said no.
+  33.28  But most leaders, as one historian puts it, were afraid of opening Pandora's box.
+  39.20  They hadn't chosen these borders.
+  41.55  They chose not to fight over them.
+SCENE 13 (length 42.3s)
+  0.40  Was that wise?
+  2.02  People still disagree.
+  3.94  By one estimate, the new borders cut through about one in ten of Africa's ethnic groups, and studies have found those groups were more likely to suffer civil war and poverty later.
+  14.80  Some historians in Africa trace today's conflicts straight back to that time.
+  19.74  Others point out that since independence there have been many wars inside African countries, and surprisingly few between them.
+  27.53  And on the ground, a lot of people quietly did what they'd always done.
+  32.04  They crossed.
+  33.49  To the market, to a well, to a cousin's wedding.
+  36.77  For them, the border was something that happened to other people, on paper.
+SCENE 14 (length 29.9s)
+  0.40  Which brings us back to that empty corner in the Sahara.
+  3.94  Libya on two sides of you, Sudan on the other.
+  7.37  The sand on one side is the same as the sand on the other, and the wind goes over both.
+  12.96  Nothing here ever needed a right angle.
+  15.57  A straight border looks like order.
+  17.96  What it really shows is how little the people who agreed it knew, and how little they thought they needed to ask.
+  24.33  And the ones who did live there have been walking around the corner ever since.
