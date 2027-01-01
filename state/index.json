@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:15:17.136Z",
+ "updated": "2027-01-01T21:17:08.759Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4507,19 +4507,19 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T20:35:13.519Z",
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2027-01-01T21:16:40.184Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Why a Normal House Now Costs Five Years of Pay",
-   "updated": "2027-01-01T20:35:13.525Z",
+   "updated": "2027-01-01T21:16:40.184Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-housing-is-unaffordable/draft-preview.mp4",
    "final": null
   },

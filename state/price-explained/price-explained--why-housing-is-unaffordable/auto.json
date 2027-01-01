@@ -87,16 +87,25 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T20:35:13.519Z"
+   "at": "2027-01-01T21:16:40.183Z",
+   "started": "2027-01-01T20:46:27.562Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-housing-is-unaffordable/draft-preview.mp4",
+    "realPct": 40,
+    "aiPct": 33,
+    "warnings": 40,
+    "summary": "123 shots · 8.6 min · real 40% · AI 33% · graphics 20% · stock 7% · 7 video clips · 12 mood shots (real ≥ 10% required)"
+   },
+   "seconds": 1811
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
    "request": null,
-   "at": "2027-01-01T20:35:13.520Z"
+   "at": "2027-01-01T21:16:40.184Z"
   },
   "delivery": {
    "status": "todo",
@@ -194,5 +203,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 121 shots · 8.6 min · real 44% · AI 21% · graphics 31% · stock 4% · 5 video clips (real ≥ 10% required)"
   }
  ],
- "updated": "2027-01-01T20:35:13.525Z"
+ "updated": "2027-01-01T21:16:40.184Z"
 }
