@@ -1749,5 +1749,15 @@
   "url": "https://youtu.be/NvCnsdxtc5g",
   "at": "2027-01-01T11:18:10.730Z",
   "from": "network-hq"
+ },
+ {
+  "id": "ba7e8cfa-9965-44a6-83f0-938e58d2e93c",
+  "type": "approve",
+  "slug": "crooked-borders--why-africa-s-borders-have-so-many-straight-lines",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T12:13:48.935Z",
+  "from": "network-hq"
  }
 ]
