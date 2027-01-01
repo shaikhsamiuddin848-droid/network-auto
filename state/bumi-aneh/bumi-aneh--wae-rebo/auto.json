@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T12:12:05.988Z",
+   "at": "2027-01-01T12:44:03.743Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-bumi-aneh--wae-rebo/draft-preview.mp4",
+    "realPct": 66,
+    "aiPct": 16,
+    "warnings": 10,
+    "summary": "93 shots · 10.1 min · real 66% · AI 16% · graphics 8% · stock 10% · 9 video clips · 11 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 1917
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2027-01-01T12:44:03.744Z"
   },
   "delivery": {
    "status": "todo"
@@ -190,5 +202,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 93 shots · 10.1 min · real 48% · AI 16% · graphics 8% · stock 28% · 22 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T11:44:26.595Z"
+ "updated": "2027-01-01T12:44:03.744Z"
 }
