@@ -87,14 +87,24 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 103 shots · 7.6 min · real 43% · AI 33% · graphics 21% · stock 3% · 5 video clips (real ≥ 10% required)"
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
    "note": "script made longer",
-   "at": "2027-01-01T09:34:44.569Z"
+   "at": "2027-01-01T11:13:21.645Z",
+   "started": "2027-01-01T10:42:54.166Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-college-costs-so-much/draft-preview.mp4",
+    "realPct": 52,
+    "aiPct": 28,
+    "warnings": 24,
+    "summary": "105 shots · 7.6 min · real 52% · AI 28% · graphics 18% · stock 2% · 3 video clips · 10 mood shots (real ≥ 10% required)"
+   },
+   "seconds": 1826
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2027-01-01T11:13:21.646Z"
   },
   "delivery": {
    "status": "todo"
@@ -223,5 +233,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 103 shots · 7.6 min · real 43% · AI 33% · graphics 21% · stock 3% · 5 video clips (real ≥ 10% required)"
   }
  ],
- "updated": "2027-01-01T10:28:07.751Z"
+ "updated": "2027-01-01T11:13:21.646Z"
 }
