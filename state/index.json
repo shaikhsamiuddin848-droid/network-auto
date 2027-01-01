@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:24:41.010Z",
+ "updated": "2027-01-01T15:26:13.521Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3847,19 +3847,19 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-01T14:18:11.492Z",
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2027-01-01T15:25:40.921Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Roraima: seis días en la isla del cielo",
-   "updated": "2027-01-01T14:18:11.503Z",
+   "updated": "2027-01-01T15:25:40.921Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--roraima-the-island-in-the-sky/draft-preview.mp4",
    "final": null
   },
