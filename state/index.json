@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:37:00.584Z",
+ "updated": "2027-01-01T13:37:20.057Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4230,7 +4230,7 @@
    "slug": "price-explained--why-us-healthcare-is-so-expensive",
    "channel": "price-explained",
    "topic": "Why US healthcare is so expensive",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-31",
    "youtube": null,
    "uploadedAt": null,
@@ -4244,20 +4244,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2027-01-01T13:17:52.453Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Why US Healthcare Costs $16,667 a Person",
-   "updated": "2027-01-01T13:17:52.453Z",
+   "updated": "2027-01-01T13:36:52.226Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-us-healthcare-is-so-expensive/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-us-healthcare-is-so-expensive/price-explained--why-us-healthcare-is-so-expensive.mp4"
   },
   {
    "slug": "crooked-borders--the-gambia-a-country-shaped-like-a-river",

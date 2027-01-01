@@ -103,28 +103,47 @@
    "seconds": 1368
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T13:17:52.453Z"
+   "at": "2027-01-01T13:27:49.539Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T12:44:48.660Z"
+   "at": "2027-01-01T13:36:38.116Z",
+   "started": "2027-01-01T13:27:49.584Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/53145184534"
+   },
+   "seconds": 527
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T12:44:48.662Z"
+   "at": "2027-01-01T13:36:38.115Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/price-explained--why-us-healthcare-is-so-expensive.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T12:44:48.663Z"
+   "at": "2027-01-01T13:36:52.226Z",
+   "started": "2027-01-01T13:36:38.117Z",
+   "result": {
+    "descriptionChars": 2518,
+    "chapters": 9,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 13
   }
  },
  "log": [
@@ -322,7 +341,17 @@
    "at": "2027-01-01T11:30:02.154Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 136 shots · 9.3 min · real 33% · AI 35% · graphics 27% · stock 5% · 6 video clips (real ≥ 10% required)"
+  },
+  {
+   "at": "2027-01-01T13:27:49.539Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T13:36:38.115Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T13:17:52.453Z"
+ "updated": "2027-01-01T13:36:52.226Z"
 }
