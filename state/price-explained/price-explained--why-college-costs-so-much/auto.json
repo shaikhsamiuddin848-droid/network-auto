@@ -25,7 +25,7 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T09:34:44.559Z",
+   "at": "2027-01-01T12:27:21.690Z",
    "error": null,
    "request": null,
    "note": "longer script, written from the sources"
@@ -34,14 +34,14 @@
    "status": "done",
    "error": null,
    "note": "longer script, written from the sources",
-   "at": "2027-01-01T09:34:44.561Z",
+   "at": "2027-01-01T12:27:21.693Z",
    "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T09:53:24.587Z",
-   "at": "2027-01-01T09:53:26.838Z",
+   "at": "2027-01-01T12:27:21.695Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
@@ -54,7 +54,7 @@
    "status": "done",
    "error": null,
    "started": "2027-01-01T10:05:02.812Z",
-   "at": "2027-01-01T10:10:15.652Z",
+   "at": "2027-01-01T12:27:21.696Z",
    "result": {
     "photos": 140,
     "searched": 36
@@ -67,7 +67,7 @@
    "status": "done",
    "error": null,
    "started": "2027-01-01T10:10:15.652Z",
-   "at": "2027-01-01T10:10:27.325Z",
+   "at": "2027-01-01T12:27:21.698Z",
    "note": "script made longer",
    "result": {
     "ai": 35,
@@ -81,39 +81,41 @@
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-01T10:28:07.751Z",
+   "at": "2027-01-01T12:27:21.700Z",
    "error": null,
    "request": null,
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 103 shots · 7.6 min · real 43% · AI 33% · graphics 21% · stock 3% · 5 video clips (real ≥ 10% required)"
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "request": null,
    "note": "script made longer",
-   "at": "2027-01-01T11:13:21.645Z",
-   "started": "2027-01-01T10:42:54.166Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-price-explained--why-college-costs-so-much/draft-preview.mp4",
-    "realPct": 52,
-    "aiPct": 28,
-    "warnings": 24,
-    "summary": "105 shots · 7.6 min · real 52% · AI 28% · graphics 18% · stock 2% · 3 video clips · 10 mood shots (real ≥ 10% required)"
-   },
-   "seconds": 1826
+   "at": "2027-01-01T12:27:21.701Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2027-01-01T11:13:21.646Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T12:27:21.703Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T12:27:21.705Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T12:27:21.706Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T12:27:21.708Z"
   }
  },
  "log": [
@@ -233,5 +235,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 103 shots · 7.6 min · real 43% · AI 33% · graphics 21% · stock 3% · 5 video clips (real ≥ 10% required)"
   }
  ],
- "updated": "2027-01-01T11:13:21.646Z"
+ "updated": "2027-01-01T12:27:21.708Z"
 }
