@@ -923,9 +923,10 @@
    "slug": "crooked-borders--the-northwest-angle-a-map-mistake-that-stuck",
    "channel": "crooked-borders",
    "topic": "The Northwest Angle: a map mistake that stuck",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-29",
-   "started": "2026-12-29T23:00:45.157Z"
+   "started": "2026-12-29T23:00:45.157Z",
+   "doneAt": "2027-01-01"
   },
   {
    "slug": "bumi-aneh--pink-beach-komodo",

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:42:14.462Z",
+ "updated": "2027-01-01T10:45:09.578Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3735,7 +3735,7 @@
    "slug": "crooked-borders--the-northwest-angle-a-map-mistake-that-stuck",
    "channel": "crooked-borders",
    "topic": "The Northwest Angle: a map mistake that stuck",
-   "status": "active",
+   "status": "done",
    "added": "2026-12-29",
    "youtube": null,
    "uploadedAt": null,
@@ -3750,19 +3750,19 @@
     "plan": "done",
     "draft": "done",
     "approve_draft": "done",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2027-01-01T10:05:17.112Z",
-   "stage": "delivery",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "The Piece of Minnesota Stuck Inside Canada",
-   "updated": "2027-01-01T10:05:17.120Z",
+   "updated": "2027-01-01T10:44:21.323Z",
    "preview": null,
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-crooked-borders--the-northwest-angle-a-map-mistake-that-stuck/crooked-borders--the-northwest-angle-a-map-mistake-that-stuck.mp4"
   },
   {
    "slug": "bumi-aneh--pink-beach-komodo",

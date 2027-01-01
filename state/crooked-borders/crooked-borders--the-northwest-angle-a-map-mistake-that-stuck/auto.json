@@ -99,22 +99,40 @@
    "at": "2027-01-01T10:05:17.109Z"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T10:05:17.112Z"
+   "at": "2027-01-01T10:44:05.228Z",
+   "started": "2027-01-01T10:31:59.194Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/53126193545"
+   },
+   "seconds": 725
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T10:05:17.116Z"
+   "at": "2027-01-01T10:44:05.228Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/crooked-borders--the-northwest-angle-a-map-mistake-that-stuck.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T10:05:17.120Z"
+   "at": "2027-01-01T10:44:21.323Z",
+   "started": "2027-01-01T10:44:05.228Z",
+   "result": {
+    "descriptionChars": 1887,
+    "chapters": 5,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 15
   }
  },
  "log": [
@@ -212,7 +230,12 @@
    "at": "2026-12-31T14:08:58.133Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 186 shots · 12.8 min · real 79% · AI 0% · graphics 7% · stock 14% · 33 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2027-01-01T10:44:05.228Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T10:05:17.120Z"
+ "updated": "2027-01-01T10:44:21.323Z"
 }
