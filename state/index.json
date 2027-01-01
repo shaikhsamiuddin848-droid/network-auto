@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:04:49.826Z",
+ "updated": "2027-01-01T07:05:28.881Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4140,7 +4140,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "todo",
+    "voice": "failed",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4150,13 +4150,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
+   "since": "2027-01-01T07:05:24.151Z",
    "stage": "voice",
-   "stageStatus": "todo",
+   "stageStatus": "failed",
    "who": "auto",
-   "error": null,
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
    "title": "Why Africa's Borders Are So Straight",
-   "updated": "2027-01-01T07:03:41.497Z",
+   "updated": "2027-01-01T07:05:24.151Z",
    "preview": null,
    "final": null
   },
