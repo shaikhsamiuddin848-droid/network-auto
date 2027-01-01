@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:06:03.787Z",
+ "updated": "2027-01-01T14:07:53.393Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4553,6 +4553,39 @@
    "error": null,
    "title": null,
    "updated": "2027-01-01T13:47:15.245Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "final-sale--radioshack-the-shop-for-parts-nobody-else-had",
+   "channel": "final-sale",
+   "topic": "RadioShack: the shop for parts nobody else had",
+   "status": "active",
+   "added": "2027-01-01",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2027-01-01T14:07:47.802Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2027-01-01T14:07:47.802Z",
    "preview": null,
    "final": null
   }

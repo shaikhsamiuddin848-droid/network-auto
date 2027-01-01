@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "RadioShack",
+  "url": "https://en.wikipedia.org/wiki/RadioShack",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Radio shack",
+  "url": "https://en.wikipedia.org/wiki/Radio_shack",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Lidl–Trek (men's team)",
+  "url": "https://en.wikipedia.org/wiki/Lidl%E2%80%93Trek_(men%27s_team)",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "A History of Misses for RadioShack",
+  "url": "https://dealbook.nytimes.com/2014/09/16/for-radioshack-a-history-of-misses/",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "RadioShack Bankruptcy Filing Could Be Near",
+  "url": "https://dealbook.nytimes.com/2014/09/11/radioshack-says-it-may-have-to-file-for-bankruptcy/",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "RSH_20141101_Q3",
+  "url": "https://www.sec.gov/Archives/edgar/data/96289/000009628914000045/c289-20141101x10q.htm",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Ham Radio For Dummies | dummies",
+  "url": "https://www.dummies.com/book/technology/digital-audio-radio/ham-radio/ham-radio-for-dummies-281733/",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "RadioShack® Official Website | Shop Now | Powering Technology",
+  "url": "https://www.radioshack.com/about-radioshack",
+  "file": "web-8.md"
+ }
+]

@@ -1,0 +1,63 @@
+{
+ "slug": "final-sale--radioshack-the-shop-for-parts-nobody-else-had",
+ "channel": "final-sale",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T14:06:16.567Z",
+   "at": "2027-01-01T14:07:46.588Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 88
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T14:07:46.588Z",
+   "at": "2027-01-01T14:07:47.801Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-01T14:07:47.802Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-01T14:07:47.802Z"
+}

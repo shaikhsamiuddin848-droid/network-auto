@@ -1143,6 +1143,14 @@
    "status": "active",
    "added": "2027-01-01",
    "started": "2027-01-01T13:45:41.585Z"
+  },
+  {
+   "slug": "final-sale--radioshack-the-shop-for-parts-nobody-else-had",
+   "channel": "final-sale",
+   "topic": "RadioShack: the shop for parts nobody else had",
+   "status": "active",
+   "added": "2027-01-01",
+   "started": "2027-01-01T14:05:41.631Z"
   }
  ]
 }
