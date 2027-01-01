@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Kmart",
+  "url": "https://en.wikipedia.org/wiki/Kmart",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Transformco",
+  "url": "https://en.wikipedia.org/wiki/Transformco",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Lake Street (Minneapolis)",
+  "url": "https://en.wikipedia.org/wiki/Lake_Street_(Minneapolis)",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "URL Source: https://www.sec.gov/Archives/edgar/data/56824/0000950124-97-002230.txt",
+  "url": "https://www.sec.gov/Archives/edgar/data/56824/0000950124-97-002230.txt",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Sears to Sell Card Portfolio To Citigroup For $3 Billion",
+  "url": "https://www.nytimes.com/2003/07/16/business/sears-to-sell-card-portfolio-to-citigroup-for-3-billion.html",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Shop: Appliances, Tools, Clothing, Mattresses & More",
+  "url": "http://www.searshardwarestores.com/store-list",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Sears reportedly preparing for bankruptcy filing as soon as this week",
+  "url": "https://www.cnbc.com/2018/10/10/sears-reportedly-preparing-for-bankruptcy-filing-as-soon-as-this-week.html",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Biden-Harris Administration Announces $99.4 Million in Funding for Six Projects in Minnesota to Modernize Transportation and Make it More Af",
+  "url": "https://www.transportation.gov/sites/dot.gov/files/2022-08/RAISE-Minnesota-2022.pdf",
+  "file": "web-8.md"
+ }
+]
