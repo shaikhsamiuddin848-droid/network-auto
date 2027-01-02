@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:21:56.347Z",
+ "updated": "2027-01-02T11:30:12.660Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4897,8 +4897,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4909,13 +4909,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-02T04:07:21.201Z",
-   "stage": "factcheck",
+   "since": "2027-01-02T11:30:05.073Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2027-01-02T04:07:21.201Z",
+   "title": "Danau Toba: Monster Purba di Bawah Sumatra",
+   "updated": "2027-01-02T11:30:05.073Z",
    "preview": null,
    "final": null
   },
