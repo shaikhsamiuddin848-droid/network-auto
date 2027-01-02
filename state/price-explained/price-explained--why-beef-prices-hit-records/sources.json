@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Economic impact of the Iran war (2026–present)",
+  "url": "https://en.wikipedia.org/wiki/Economic_impact_of_the_Iran_war_(2026%E2%80%93present)",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Beef FloMix",
+  "url": "https://en.wikipedia.org/wiki/Beef_FloMix",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Drake–Kendrick Lamar feud",
+  "url": "https://en.wikipedia.org/wiki/Drake%E2%80%93Kendrick_Lamar_feud",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Iran war poses new risk to US economic resilience",
+  "url": "https://www.reuters.com/world/middle-east/iran-conflict-poses-new-risk-us-economic-resilience-2026-03-02",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Middle East crisis pushes up oil prices – and could drive inflation rises too",
+  "url": "https://www.theguardian.com/business/2026/mar/02/middle-east-crisis-oil-prices-inflation-us-iran-interest-rates-growth",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Oil Prices Surge After Iran Attack",
+  "url": "https://www.nytimes.com/2026/03/01/business/energy-environment/iran-war-oil-prices.html",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Bloodbath at PSX as region reels from fallout of war",
+  "url": "https://www.dawn.com/news/1977694",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "How War in the Persian Gulf Could Spill Into the U.S. Economy",
+  "url": "https://www.nytimes.com/2026/03/05/business/economy/iran-oil-economy-consumers.html",
+  "file": "web-8.md"
+ }
+]

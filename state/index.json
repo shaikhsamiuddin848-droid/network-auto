@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:07:28.704Z",
+ "updated": "2027-01-02T04:33:22.284Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4916,6 +4916,39 @@
    "error": null,
    "title": null,
    "updated": "2027-01-02T04:07:21.201Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "price-explained--why-beef-prices-hit-records",
+   "channel": "price-explained",
+   "topic": "Why beef prices hit records",
+   "status": "active",
+   "added": "2027-01-02",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2027-01-02T04:33:16.901Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2027-01-02T04:33:16.901Z",
    "preview": null,
    "final": null
   }

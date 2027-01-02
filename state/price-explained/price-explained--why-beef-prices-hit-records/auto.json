@@ -1,0 +1,63 @@
+{
+ "slug": "price-explained--why-beef-prices-hit-records",
+ "channel": "price-explained",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T04:31:18.380Z",
+   "at": "2027-01-02T04:33:15.893Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 116
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T04:33:15.893Z",
+   "at": "2027-01-02T04:33:16.899Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-02T04:33:16.901Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-02T04:33:16.901Z"
+}
