@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:17:35.803Z",
+ "updated": "2027-01-02T17:49:02.696Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4626,7 +4626,7 @@
    "slug": "final-sale--woolworth-s-how-the-five-and-dime-died",
    "channel": "final-sale",
    "topic": "Woolworth's: how the five-and-dime died",
-   "status": "active",
+   "status": "done",
    "added": "2027-01-02",
    "youtube": null,
    "uploadedAt": null,
@@ -4640,20 +4640,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2027-01-02T14:28:37.114Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Woolworth's: How the Five-and-Dime Died",
-   "updated": "2027-01-02T14:28:37.114Z",
+   "updated": "2027-01-02T17:48:19.286Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--woolworth-s-how-the-five-and-dime-died/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--woolworth-s-how-the-five-and-dime-died/final-sale--woolworth-s-how-the-five-and-dime-died.mp4"
   },
   {
    "slug": "planeta-extrano--el-tatio-geysers",

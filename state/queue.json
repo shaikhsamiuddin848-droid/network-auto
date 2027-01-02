@@ -1184,9 +1184,10 @@
    "slug": "final-sale--woolworth-s-how-the-five-and-dime-died",
    "channel": "final-sale",
    "topic": "Woolworth's: how the five-and-dime died",
-   "status": "active",
+   "status": "done",
    "added": "2027-01-02",
-   "started": "2027-01-02T02:10:41.427Z"
+   "started": "2027-01-02T02:10:41.427Z",
+   "doneAt": "2027-01-02"
   },
   {
    "slug": "planeta-extrano--el-tatio-geysers",

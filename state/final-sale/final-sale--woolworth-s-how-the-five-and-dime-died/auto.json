@@ -97,17 +97,42 @@
    "seconds": 1895
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2027-01-02T14:28:37.114Z"
+   "status": "done",
+   "at": "2027-01-02T17:36:24.936Z",
+   "note": "approved online: automatic approval",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T17:36:24.964Z",
+   "at": "2027-01-02T17:48:15.109Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/53333163615"
+   },
+   "seconds": 709
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/final-sale--woolworth-s-how-the-five-and-dime-died.mp4"
+   },
+   "at": "2027-01-02T17:48:15.104Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T17:48:15.109Z",
+   "at": "2027-01-02T17:48:19.286Z",
+   "result": {
+    "descriptionChars": 2364,
+    "chapters": 7,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 3
   }
  },
  "log": [
@@ -190,7 +215,17 @@
    "at": "2027-01-02T13:44:39.451Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 133 shots · 10.6 min · real 61% · AI 33% · graphics 3% · stock 3% · 5 video clips (real ≥ 10% required)"
+  },
+  {
+   "at": "2027-01-02T17:36:24.936Z",
+   "stage": "approve_draft",
+   "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2027-01-02T17:48:15.104Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-02T14:28:37.114Z"
+ "updated": "2027-01-02T17:48:19.286Z"
 }
