@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:20:21.700Z",
+ "updated": "2027-01-02T12:46:21.702Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4666,8 +4666,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "rejected",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4678,13 +4678,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-02T08:27:29.036Z",
-   "stage": "factcheck",
+   "since": "2027-01-02T12:46:14.747Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": "El campo de géiseres más alto del mundo",
-   "updated": "2027-01-02T08:27:29.036Z",
+   "title": "El Tatio: el campo de géiseres más alto del mundo",
+   "updated": "2027-01-02T12:46:14.747Z",
    "preview": null,
    "final": null
   },

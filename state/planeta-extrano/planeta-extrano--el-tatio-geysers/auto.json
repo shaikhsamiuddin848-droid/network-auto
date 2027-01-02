@@ -17,7 +17,7 @@
    "status": "done",
    "error": null,
    "started": "2027-01-02T02:22:16.797Z",
-   "at": "2027-01-02T06:29:51.997Z",
+   "at": "2027-01-02T12:46:10.802Z",
    "result": {
     "byClaude": true
    },
@@ -25,15 +25,15 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2027-01-02T08:27:29.036Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1396 words",
-   "request": "Reescribir antes de la voz: suena a enciclopedia. 1) Abrir en frio con el momento mas fuerte: 2009, el pozo que lanzo una columna de vapor durante 27 dias (solo lo que digan las fuentes), y dejar la pregunta abierta. 2) Contarlo como una expedicion: el viajero sube de noche desde San Pedro de Atacama, llega antes del alba, camina entre los geiseres; cada capitulo responde una pregunta y abre la siguiente. 3) Frases cortas y habladas, espanol latino neutro; quitar 'fascinante', 'irrepetible', 'impresionante', 'extraordinaria resiliencia'. 4) Revisar en las fuentes: si es el campo mas alto del planeta o uno de los mas altos, la temperatura de ebullicion, y las ranas 'adaptadas exclusivamente'. 5) Cifras en km y metros, cada una en las fuentes. Unas 1400 palabras, menos de 12 minutos.",
+   "status": "done",
+   "at": "2027-01-02T12:46:14.746Z",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1322 words",
+   "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "rejected",
-   "at": "2027-01-02T08:27:29.006Z",
+   "status": "waiting",
+   "at": "2027-01-02T12:46:14.747Z",
    "note": "Reescribir antes de la voz: suena a enciclopedia. 1) Abrir en frio con el momento mas fuerte: 2009, el pozo que lanzo una columna de vapor durante 27 dias (solo lo que digan las fuentes), y dejar la pregunta abierta. 2) Contarlo como una expedicion: el viajero sube de noche desde San Pedro de Atacama, llega antes del alba, camina entre los geiseres; cada capitulo responde una pregunta y abre la siguiente. 3) Frases cortas y habladas, espanol latino neutro; quitar 'fascinante', 'irrepetible', 'impresionante', 'extraordinaria resiliencia'. 4) Revisar en las fuentes: si es el campo mas alto del planeta o uno de los mas altos, la temperatura de ebullicion, y las ranas 'adaptadas exclusivamente'. 5) Cifras en km y metros, cada una en las fuentes. Unas 1400 palabras, menos de 12 minutos."
   },
   "voice": {
@@ -94,7 +94,42 @@
    "at": "2027-01-02T08:27:29.006Z",
    "stage": "approve_script",
    "note": "Reescribir antes de la voz: suena a enciclopedia. 1) Abrir en frio con el momento mas fuerte: 2009, el pozo que lanzo una columna de vapor durante 27 dias (solo lo que digan las fuentes), y dejar la pregunta abierta. 2) Contarlo como una expedicion: el viajero sube de noche desde San Pedro de Atacama, llega antes del alba, camina entre los geiseres; cada capitulo responde una pregunta y abre la siguiente. 3) Frases cortas y habladas, espanol latino neutro; quitar 'fascinante', 'irrepetible', 'impresionante', 'extraordinaria resiliencia'. 4) Revisar en las fuentes: si es el campo mas alto del planeta o uno de los mas altos, la temperatura de ebullicion, y las ranas 'adaptadas exclusivamente'. 5) Cifras en km y metros, cada una en las fuentes. Unas 1400 palabras, menos de 12 minutos."
+  },
+  {
+   "at": "2027-01-02T12:30:11.189Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2027-01-02T12:30:11.191Z",
+   "stage": "factcheck",
+   "note": "Claude: 1345 words, 10 scenes"
+  },
+  {
+   "at": "2027-01-02T12:30:51.005Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2027-01-02T12:30:51.006Z",
+   "stage": "factcheck",
+   "note": "Claude: 1358 words, 10 scenes"
+  },
+  {
+   "at": "2027-01-02T12:46:10.802Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2027-01-02T12:46:10.804Z",
+   "stage": "factcheck",
+   "note": "Claude: 1322 words, 10 scenes"
+  },
+  {
+   "at": "2027-01-02T12:46:14.746Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1322 words"
   }
  ],
- "updated": "2027-01-02T08:27:29.036Z"
+ "updated": "2027-01-02T12:46:14.747Z"
 }
