@@ -25,37 +25,51 @@
  },
  {
   "id": "S4",
-  "kind": "web",
-  "title": "The Vatican Bank is rocked by scandal again",
-  "url": "https://www.bbc.com/news/business-23289297",
-  "file": "web-4.md"
+  "kind": "wikipedia",
+  "title": "Lateran Treaty",
+  "url": "https://en.wikipedia.org/wiki/Lateran_Treaty",
+  "file": "more-29.txt"
  },
  {
   "id": "S5",
-  "kind": "web",
-  "title": "BBC NEWS | World | Europe",
-  "url": "https://news.bbc.co.uk/1/hi/world/europe/2639777.stm",
-  "file": "web-5.md"
+  "kind": "wikipedia",
+  "title": "Roman question",
+  "url": "https://en.wikipedia.org/wiki/Roman_question",
+  "file": "more-30.txt"
  },
  {
   "id": "S6",
-  "kind": "web",
-  "title": "Vatican country profile",
-  "url": "https://www.bbc.co.uk/news/world-europe-17994868",
-  "file": "web-6.md"
+  "kind": "wikipedia",
+  "title": "Law of Guarantees",
+  "url": "https://en.wikipedia.org/wiki/Law_of_Guarantees",
+  "file": "more-31.txt"
  },
  {
   "id": "S7",
-  "kind": "web",
-  "title": "Vatican sends holy rouleur Down Under on world road cycling mission",
-  "url": "https://www.theguardian.com/sport/blog/2022/sep/24/vatican-sends-holy-rouleur-to-wollongong-on-world-road-cycling-mission",
-  "file": "web-7.md"
+  "kind": "wikipedia",
+  "title": "Pope Pius XI",
+  "url": "https://en.wikipedia.org/wiki/Pope_Pius_XI",
+  "file": "more-32.txt"
  },
  {
   "id": "S8",
-  "kind": "web",
-  "title": "Beware the pernicious Catholicism that is presently abroad in the land",
-  "url": "http://www.theguardian.com/commentisfree/2018/oct/21/beware-pernicious-catholicism-presently-stalking-the-land",
-  "file": "web-8.md"
+  "kind": "wikipedia",
+  "title": "Papal States",
+  "url": "https://en.wikipedia.org/wiki/Papal_States",
+  "file": "more-33.txt"
+ },
+ {
+  "id": "S9",
+  "kind": "wikipedia",
+  "title": "Prisoner in the Vatican",
+  "url": "https://en.wikipedia.org/wiki/Prisoner_in_the_Vatican",
+  "file": "more-38.txt"
+ },
+ {
+  "id": "S10",
+  "kind": "wikipedia",
+  "title": "Vatican lira",
+  "url": "https://en.wikipedia.org/wiki/Vatican_lira",
+  "file": "more-41.txt"
  }
 ]

@@ -217,7 +217,17 @@ Bajau Kotabaru Kalsel
 https://www.pressreader.com/indonesia/kompas/20170530/282437054075921
 http://www.nature.com/ejhg/journal/vaop/ncurrent/full/ejhg201788a.html?WT.feed_name=subjects_population-genetics
 
-### SOURCE S3: Sama–Bajaw languages
+### SOURCE S3: Bungin Island
+https://en.wikipedia.org/wiki/Bungin_Island
+
+Bungin Island
+https://en.wikipedia.org/wiki/Bungin_Island
+
+Bungin Island (Indonesian: Pulau Bungin) is located in Alas District, Sumbawa Regency, West Nusa Tenggara in Indonesia. The island is situated within Bali Sea, 70 kilometers west of the center of Sumbawa Besar district. The island is administratively one of the villages in the district. The island is mostly inhabited by the Bajo people from South Sulawesi, who arrived here more than 200 years ago. During that time they built up with material from the seabed what had been a sandy shoal of an estimated 400 square metres (4,300 sq ft) into an area of around 8.5 hectares (21 acres) where about 3,400 people live, making Pulau Bungin among the densest-populated islands in the world) in pile dwellings shored up with harvested coral stone. Goats are kept on land, and fish are harvested from the surrounding waters with harpoon guns. The island is connected by a causeway to the mainland of the regency. The island is .
+
+
+
+### SOURCE S4: Sama–Bajaw languages
 https://en.wikipedia.org/wiki/Sama%E2%80%93Bajaw_languages
 
 Sama–Bajaw languages
@@ -507,16 +517,19 @@ Central Sinama and Southern Sinama are two of six languages used in the 2012 Fil
 Sinama is featured on the 1991 edition of the Philippine one thousand peso bill.  Langgal is written under a picture of a Sama place of worship.  Langgal is the Sinama for that place of worship.
 
 
-
-### SOURCE S4: Bungin Island
-https://en.wikipedia.org/wiki/Bungin_Island
-
-Bungin Island
-https://en.wikipedia.org/wiki/Bungin_Island
-
-Bungin Island (Indonesian: Pulau Bungin) is located in Alas District, Sumbawa Regency, West Nusa Tenggara in Indonesia. The island is situated within Bali Sea, 70 kilometers west of the center of Sumbawa Besar district. The island is administratively one of the villages in the district. The island is mostly inhabited by the Bajo people from South Sulawesi, who arrived here more than 200 years ago. During that time they built up with material from the seabed what had been a sandy shoal of an estimated 400 square metres (4,300 sq ft) into an area of around 8.5 hectares (21 acres) where about 3,400 people live, making Pulau Bungin among the densest-populated islands in the world) in pile dwellings shored up with harvested coral stone. Goats are kept on land, and fish are harvested from the surrounding waters with harpoon guns. The island is connected by a causeway to the mainland of the regency. The island is .
+== References ==
 
 
+== Bibliography ==
+Blench, Roger. 2016. The linguistic background to SE Asian sea nomadism. In Sea nomads of SE Asia past and present. Bérénice Bellina, Roger M. Blench & Jean-Christophe Galipaud eds. Singapore: NUS Press.
+Pallesen, A. Kemp. 1985. Culture contact and language convergence. Philippine journal of linguistics: special monograph issue, 24. Manila: Linguistic Society of the Philippines.
+Mead, David; Lee, Myung-young (2007), Mapping Indonesian Bajau Communities in Sulawesi, SIL Electronic Survey Reports 2007-019, SIL International
+Miller, Mark Turner (2007). A Grammar of West Coast Bajau (Ph.D. thesis). University of Texas at Arlington. hdl:10106/577.
+Pallesen, A. Kemp. 1985. Culture contact and language convergence. Philippine journal of linguistics: special monograph issue, 24. Manila: Linguistic Society of the Philippines.
+Youngman, Scott (2005), Summary of Bajau Lexicostatistics Project (through October 1989), SIL International (word lists of 16 Indonesian Bajau varieties spoken in Sulawesi)
+
+
+== Further reading ==
 
 ### SOURCE S5: The last of the sea nomads
 https://www.theguardian.com/environment/2010/sep/18/last-sea-nomads
@@ -554,876 +567,130 @@ Traditional Bajau cosmology – a combination of animism and Islam – reveals a
 See more of James Morgan's photographs of the Bajau at [jamesmorganphotography.co.uk](http://www.jamesmorganphotography.co.uk/)
 
 
-### SOURCE S6: A Grammar Of West Coast Bajau
-https://hdl.handle.net/10106%2F577
+### SOURCE S6: amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/
+http://amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/
 
-A Grammar Of West Coast Bajau
-https://hdl.handle.net/10106%2F577
+amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/
+http://amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/
 
-Title: A Grammar Of West Coast Bajau
+Title: Bajau Laut of Semporna: Peaceful Nomads or Fish Bombers?
 
-URL Source: https://hdl.handle.net/10106/577
+URL Source: http://amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/
 
-Final URL: https://mavmatrix.uta.edu/linguistics_tesol_dissertations/4/
-
-Markdown Content:
-*   [**Mark Turner Miller**](https://mavmatrix.uta.edu/do/search/?q=author%3A%22Mark%20Turner%20Miller%22&start=0&context=36022406)
-
-## Graduation Semester and Year
-
-2007
-
-## Language
-
-English
-
-## Document Type
-
-Dissertation
-
-## Degree Name
-
-Doctor of Philosophy in Linguistics
-
-## Department
-
-Linguistics
-
-## First Advisor
-
-Paul Kroeger
-
-## Abstract
-
-This dissertation is a description of the grammar of West Coast (WC) Bajau, a western Austronesian language spoken in Sabah, Malaysia by some 60,000 people. Drawing extensively from elicited data as well as a corpus of compiled texts, I describe the language at its various levels: phonology, morphology, phrase structure, clause structure, clause-combining operations, and discourse. In its verbal morphology, WC Bajau shows a (marked) actor-orientation vs. (unmarked) undergoer orientation with both transitive and intransitive verb roots. I show evidence for a verb phrase in WC Bajau, in one (and possibly two) voices. Investigation of the pragmatic structure of the clause shows that WC Bajau has both a topic and a focal position preverbally. Though primarily descriptive in nature, the grammar devotes some space to theoretical issues concerned with the voice system, which has long been the subject of debate among linguists and typologists studying western Austronesian languages. I argue on primarily syntactic grounds that WC Bajau shows little evidence for an ergative-antipassive voice system, as has been proposed for a number of other Sama-Bajaw languages. Instead, WC Bajau patterns as a symmetrical voice language with two transitive voices, as well as a 'true passive' voice. In this and other respects, WC Bajau resembles Malay/ Indonesian and Balinese ('Indonesian-type' languages) as opposed to the indigenous languages of Sabah and some Sama-Bajaw languages, which show greater resemblance to the 'Philippine-type' languages.
-
-## Disciplines
-
-Linguistics | Social and Behavioral Sciences
-
-## Recommended Citation
-
-Miller, Mark Turner, "A Grammar Of West Coast Bajau" (2007). _Linguistics & TESOL Dissertations - Archive_. 4.   
- https://mavmatrix.uta.edu/linguistics_tesol_dissertations/4
-
-235 DOWNLOADS
-
-Since June 20, 2024
-
-COinS
-
-
-### SOURCE S7: Mapping Indonesian Bajau communities in Sulawesi
-https://www.sil.org/resources/publications/entry/9005
-
-Mapping Indonesian Bajau communities in Sulawesi
-https://www.sil.org/resources/publications/entry/9005
-
-Title: Mapping Indonesian Bajau communities in Sulawesi
-
-URL Source: https://www.sil.org/resources/publications/entry/9005
+Final URL: https://amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/
 
 Markdown Content:
-[Skip to main content](https://www.sil.org/resources/publications/entry/9005#main-content)
+[Amana'](https://amana.dk/ "Amana'")
 
-[![Image 1: Home](https://www.sil.org/sites/default/files/sil_logo_combo_newbranding.png)](https://www.sil.org/resources/publications "Home")Toggle navigation
+ Empowering the Outcasts 
 
-Search
+*   [About](https://amana.dk/sample-page/)
+*   [Projects](https://amana.dk/projects/)
+*   [Photo](https://amana.dk/photo/)
+*   [Native People](https://amana.dk/native-people/)
+*   [Sea Nomads](https://amana.dk/sea-nomads/)
+*   [Integration](https://amana.dk/integration/)
+*   [Partners](https://amana.dk/partners/)
 
-*   [](https://global.sil.org/)
-*   [Home](https://www.sil.org/resources/publications)
-*   [SIL.org](https://www.sil.org/)
-*   [Shopping cart](https://www.sil.org/cart/my)
-*   [Sign In](https://www.sil.org/user/login)
+[Skip to content](https://amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/#content "Skip to content")
 
-*   [About](https://www.sil.org/resources/publications/about)
-    *   [Our Authors](https://www.sil.org/resources/publications/about/authors)
-    *   [What's Pressing Newsletter](https://www.sil.org/resources/publications/about/newsletter)
-    *   [Contact Us](https://www.sil.org/resources/publications/about/contact)
+*   [About](https://amana.dk/sample-page/)
+*   [Sea Nomads](https://amana.dk/sea-nomads/)
+*   [Projects](https://amana.dk/projects/)
 
-*   [Books](https://www.sil.org/resources/publications/books)
-    *   
-        *   **[By Series](https://www.sil.org/resources/publications/books/series)**
+*   ### Search
 
-* * *
+Sök efter:  
+*   ### Archive
 
-        *   [Exegetical Summary Series](https://www.sil.org/resources/publications/ess)
-        *   [Publications in Ethnography](https://www.sil.org/resources/publications/pubethno)
-        *   [Publications in Language Use and Education](https://www.sil.org/resources/publications/lue)
-        *   [Publications in Linguistics](https://www.sil.org/resources/publications/publing)
-        *   [Publications in Scripture Engagement](https://www.sil.org/resources/publications/engagement)
-        *   [Publications in Sociolinguistics](https://www.sil.org/resources/publications/sociolinguistics)
-        *   [Publications in Translation and Textlinguistics](https://www.sil.org/resources/publications/translation)
-        *   [Semantic and Structural Analysis Series](https://www.sil.org/resources/publications/ssas)
+    *   [mars 2013](https://amana.dk/2013/03/ "mars 2013")
+    *   [februari 2013](https://amana.dk/2013/02/ "februari 2013")
+    *   [december 2012](https://amana.dk/2012/12/ "december 2012")
+    *   [november 2012](https://amana.dk/2012/11/ "november 2012")
+    *   [oktober 2012](https://amana.dk/2012/10/ "oktober 2012")
+    *   [september 2012](https://amana.dk/2012/09/ "september 2012")
+    *   [januari 2012](https://amana.dk/2012/01/ "januari 2012")
 
-        *   **[By Topic](https://www.sil.org/resources/publications/books/topics)**
+*   ### Latest Posts
 
-* * *
+    *   [124](https://amana.dk/2013/03/11/124/ "124")
+    *   [Bajau Kids Swim with the Turtles](https://amana.dk/2013/02/01/bajau-kids-swim-with-the-turtles/ "Bajau Kids Swim with the Turtles")
+    *   [Bajau Laut of Semporna: Peaceful Nomads or Fish Bombers?](https://amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/ "Bajau Laut of Semporna: Peaceful Nomads or Fish Bombers?")
+    *   [Estino Taniyu – a famous Sama Dilaut Swimmer](https://amana.dk/2012/11/20/estino-taniyu-a-famous-sama-dilaut-swimmer/ "Estino Taniyu – a famous Sama Dilaut Swimmer")
+    *   [Amana’ travels to Southeast Asia](https://amana.dk/2012/10/30/amana-travels-to-southeast-asia/ "Amana’ travels to Southeast Asia")
 
-        *   [Ethnologue®](https://www.sil.org/resources/publications/ethnologue)
-        *   [Textbooks](https://www.sil.org/resources/publications/textbooks)
+*   ### Diving Bajau Laut Child
 
-        *   **[ePubs](https://www.sil.org/resources/publications)**
+![Image 1: Diving Bajau Laut Child](http://theaquaticape.files.wordpress.com/2012/01/pc170381.jpg?w=550) 
 
-* * *
+[← Estino Taniyu – a famous Sama Dilaut Swimmer](https://amana.dk/2012/11/20/estino-taniyu-a-famous-sama-dilaut-swimmer/)
 
-        *   [ePubs](https://www.sil.org/resources/publications/epubs)
+[Bajau Kids Swim with the Turtles →](https://amana.dk/2013/02/01/bajau-kids-swim-with-the-turtles/)
 
-        *   **[Book Sales](https://www.sil.org/resources/publications/book-sales)**
+# Bajau Laut of Semporna: Peaceful Nomads or Fish Bombers?
 
-* * *
+Posted on[2012/12/04](https://amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/ "6:46 f m")by[Abrahamsson](https://amana.dk/author/charkovsky/ "View all posts by Abrahamsson")
 
-        *   [Book Sales](https://www.sil.org/resources/publications/book-sales)
+[](https://amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/)[](https://amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/)[](https://amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/)[](https://amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/)
 
-*   [Digital Resources](https://www.sil.org/resources/publications/digital-resources)
-    *   
-        *   **[Read Online](https://www.sil.org/resources/publications/digital-resources/online)**
+For more than one month, Erik Abrahamsson from Amana’, has been living with Bajau Laut (Sama Dilaut) in Semporna, Sabah. ”I have visited remote islands, been diving, attained a wedding and continued to learn the basics of Sinama”, says Erik.
 
-* * *
+**Hundreds of sea nomads**
 
-        *   [e-Books](https://www.sil.org/resources/publications/ebooks)
-        *   [Electronic Book Reviews](https://www.sil.org/resources/publications/ebr)
-        *   [Electronic Working Papers](https://www.sil.org/resources/publications/ewp)
-        *   [Forum for Language Fieldwork](https://www.sil.org/resources/publications/forum)
-        *   [Journal of Language Survey Reports (formerly Electronic Survey Reports)](https://www.sil.org/resources/publications/jlsr)
-        *   [Journal of Translation](https://www.sil.org/resources/publications/jot)
-        *   [Language & Culture Documentation and Description](https://www.sil.org/resources/publications/lcdd)
-        *   [Notes on Literacy](https://www.sil.org/resources/publications/noteslit)
+In Semporna hundreds of house boats have their moorage, either close to one of the many islands in the region or simply in Semporna town close to the Sama Dilaut communities Kampong Halo and Bangau Bangau. They make their living entirely from the sea: they are net fishing, hook-fishing, spear gun fishing and dive for sea cucumber and pearls. During low tide they also go along the shallow corals and collect sea shells.  
+![Image 2: Bajau Laut Fisherman, Semporna](http://theaquaticape.files.wordpress.com/2012/11/img_9847.jpg?w=150&h=112)
 
-        *   **[Software](https://www.sil.org/resources/publications/software)**
+It is fascinating to see the water adaptation of the Sama – an adaptation that starts in early age. A child learns to swim when it is 2-3 years old, it learns how to paddle a boat at five and dive at the age of six.
 
-* * *
+**Dynamite Fishing**
 
-        *   [LinguaLinks Library](https://www.sil.org/resources/publications/lingualinks)
-        *   [Translator's Workplace](https://www.sil.org/resources/publications/tw)
+Unfortunately, some of the Sama Dilaut fishermen are also involved in dynamite fishing and compressor diving. Fish bombing is, of course, devastating for the marine life as it completely destroys the corals. But as one fisherman told me: “when I go hook fishing I must wait a long time for a catch, but if I throw a bomb I will get plenty of fish in seconds!” Of course, bomb fishing is highly illegal and leads to imprison and big fines. I met one pregnant woman with small children whose husband and oldest son had been caught bombing fish, which left the family without livelihood.
 
-*   [Customer Service](https://www.sil.org/resources/publications/customer-service)
-    *   [Ordering Information](https://www.sil.org/resources/publications/customer-service/ordering)
-    *   [Rights and Permissions](https://www.sil.org/resources/publications/customer-service/rights)
-    *   [Exam Copy](https://www.sil.org/resources/publications/customer-service/exam)
-    *   [Review Copy](https://www.sil.org/resources/publications/customer-service/review)
-    *   [FAQs](https://www.sil.org/resources/publications/customer-service/faq)
-    *   [Contact Us](https://www.sil.org/resources/publications/about/contact)
+It is important to note, however, that it is unusual that boat living Sama make a living from dynamite fishing. It is much more common among more settled, house-dwelling Sama Dilaut fishermen.
 
-*   [Authors](https://www.sil.org/resources/publications/authors)
-    *   [Submission Guidelines](https://www.sil.org/resources/publications/authors/submission-guidelines)
-    *   [The Publishing Process](https://www.sil.org/resources/publications/authors/publishing-process)
-    *   [Intellectual Property Requirements](https://www.sil.org/resources/publications/authors/intellectual-property)
-    *   [Documents](https://www.sil.org/resources/publications/authors/documents)
+**Refugees from Philippines**
 
-*   [Glossaries](https://www.sil.org/resources/publications/glossaries)
-    *   [French/English Glossary of Linguistic Terms](https://feglossary.sil.org/)
-    *   [Glossary of Linguistic Terms](https://glossary.sil.org/)
+Nearly all Sama Dilaut in Sabah are refugees from the Philippines. Many of them lack Identity cards and passports. A majority doesn’t even have a birth certificate. Without ID you have no right to get medical support (it costs 50 RM, approximately 17 USD without ID for a medical checkup and only 1 RM if you are a Malaysian citizen) and schooling. However, many Sama Dilaut have a “lepa passport” (a houseboat passport) authorized by the local government which gives them right to stay in the waters of Sabah.
 
-# [SIL Global Publishing Services](https://www.sil.org/resources/publications)
+Probably, the reason behind Sama Dilaut’s partly devastating fishing methods is linked to the fact that they are not recognized as legal – as a matter of fact many Sama Dilaut do never set their foot on land because of fear of deportation. Hence, if you are living there illegally and don’t get any support from local authorities, you might be tempted to get involved in devastating fishing practices.
 
-## Mapping Indonesian Bajau communities in Sulawesi
+**Ethnic discrimination**
 
-[](https://www.sil.org/resources/publications/entry/9005)
+When I talk to the Sama Dilaut they all tell me one thing – they are afraid of the Tausug people of the Sulu – which have ruled the area for centuries. Today many Tausug are armed and some of them have been in part of the creation of the Abu Sayyaf guerilla. For decades they have been fighting against the Philippine government in order to establish a free Muslim state in southern Philippines. Recently, a peace agreement were settled which has calmed the overall situation, but single Sama individuals are still under huge threat (see:Philippines peace deal is far from a done deal for more information). Their catch and their machines are taken under night. Young women are forced to marry which make them escape in the middle of the night. Bombs have been thrown into their houseboats.
 
-Series:
+![Image 3: Bajau Laut Children, Pulu Gaya, Semporna](http://theaquaticape.files.wordpress.com/2012/11/img_9507.jpg?w=150&h=112)
 
-[Journal of Language Survey Reports](https://www.sil.org/series/journal-language-survey-reports)
+In Philippines, the police don’t do much to ease the situation for Sama Dilaut.In Malaysia, however, the police and military are very active, and thousands of tourists are arriving every year, which make the situation calm.
 
-Relation Text:
+In the beginning of December, Erik will return to the Sama Dilaut community in Matina Aplaya, Davao. Here we are going to complete the terms of collaboration between Amana’ and The Badjao Community Association.
 
-SIL Electronic Survey Reports 2007-019
+[](https://amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/)[](https://amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/)[](https://amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/)[](https://amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/)
 
-Files:
+ This entry was posted in [Uncategorized](https://amana.dk/category/uncategorized/ "Se alla inlägg i Uncategorized"). Bookmark the [permalink](https://amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/ "Permalink to Bajau Laut of Semporna: Peaceful Nomads or Fish Bombers?"). 
 
-![Image 2: PDF icon](https://www.sil.org/modules/file/icons/application-pdf.png)[silesr2007_019.pdf](https://www.sil.org/system/files/reapdata/10/52/42/105242464250033088354959890885560054945/silesr2007_019.pdf "silesr2007_019.pdf")
+[← Estino Taniyu – a famous Sama Dilaut Swimmer](https://amana.dk/2012/11/20/estino-taniyu-a-famous-sama-dilaut-swimmer/)
 
-Statement of Responsibility:
+[Bajau Kids Swim with the Turtles →](https://amana.dk/2013/02/01/bajau-kids-swim-with-the-turtles/)
 
-Mead, David and Myung-Young Lee; Chris Neveux, cartographer
+### Kommentera [Avbryt svar](https://amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/#respond)
 
-Authors:
+E-postadressen publiceras inte. Obligatoriska fält är märkta *
 
-[Lee, Myung-Young](https://www.sil.org/contributor/lee-myung-young-0)
+Namn *
 
-[Mead, David](https://www.sil.org/contributor/mead-david)
+E-post *
 
-Illustrators:
+Webbplats
 
-[Neveux, Chris](https://www.sil.org/contributor/neveux-chris)
+Kommentar
 
-Issue Date:
+Följande HTML-taggar och attribut är tillåtna: `<a href="" title=""> <abbr title=""> <acronym title=""> <b> <blockquote cite=""> <cite> <code> <del datetime=""> <em> <i> <q cite=""> <strike> <strong>`
 
-2007
+- [x] Notify me of follow-up comments by email.
 
-Abstract:
+- [x] Notify me of new posts by email.
 
-The heart of this paper is a set of six maps, which together present a picture of the location of Indonesian Bajau communities throughout Sulawesi—the first truly new update since the language map of Adriani and Kruyt (1914). Instead of the roughly dozen locations which these authors presented, we can say that at present the Bajau live in more than one hundred fifty locations across Sulawesi. In order to develop this picture, we gleaned information from a number of other sources, most of which treated the Bajau only tangentially.
+Powered by WordPress and Sliding Door theme.
 
-Extent:
+[](https://amana.dk/2012/12/04/bajau-laut-of-semporna-peaceful-nomads-or-fish-bombers/)[](javascript:;)[](javascript:;)
 
-45 pages
-
-Subject:
-
-Survey Report
-
-Language Surveys
-
-Country:
-
-Indonesia
-
-Field:
-
-[Language Assessment](https://www.sil.org/domain/language-assessment)
-
-[Sociolinguistics](https://www.sil.org/domain/sociolinguistics)
-
-Subject Languages:
-
-[Indonesian Bajau \[bdl\]](https://www.sil.org/language/bdl)
-
-Content Language:
-
-[English \[eng\]](https://www.sil.org/language/eng)
-
-Nature of Work:
-
-[Text](https://www.sil.org/nature-work/text)
-
-Domain SubType:
-
-[survey report](https://www.sil.org/domainsubtype/survey-report)
-
-## About
-
-*   [Our Authors](https://www.sil.org/resources/publications/about/authors)
-*   [What's Pressing Newsletter](https://www.sil.org/resources/publications/about/newsletter)
-*   [Contact Us](https://www.sil.org/resources/publications/about/contact)
-
-## Glossaries
-
-*   [French/English Glossary of Linguistic Terms](https://feglossary.sil.org/)
-*   [Glossary of Linguistic Terms](https://glossary.sil.org/)
-
-## Books - By Series
-
-*   [Exegetical Summary Series](https://www.sil.org/resources/publications/ess)
-*   [Publications in Ethnography](https://www.sil.org/resources/publications/pubethno)
-*   [Publications in Language Use and Education](https://www.sil.org/resources/publications/lue)
-*   [Publications in Linguistics](https://www.sil.org/resources/publications/publing)
-*   [Publications in Scripture Engagement](https://www.sil.org/resources/publications/engagement)
-*   [Publications in Sociolinguistics](https://www.sil.org/resources/publications/sociolinguistics)
-*   [Publications in Translation and Textlinguistics](https://www.sil.org/resources/publications/translation)
-*   [Semantic and Structural Analysis Series](https://www.sil.org/resources/publications/ssas)
-
-## Books - By Topic
-
-*   [Ethnologue®](https://www.sil.org/resources/publications/ethnologue)
-*   [Textbooks](https://www.sil.org/resources/publications/textbooks)
-
-## Books - ePubs
-
-*   [ePubs](https://www.sil.org/resources/publications/epubs)
-
-## Read Online
-
-*   [e-Books](https://www.sil.org/resources/publications/ebooks)
-*   [Electronic Book Reviews](https://www.sil.org/resources/publications/ebr)
-*   [Electronic Working Papers](https://www.sil.org/resources/publications/ewp)
-*   [Forum for Language Fieldwork](https://www.sil.org/resources/publications/forum)
-*   [Journal of Language Survey Reports (formerly Electronic Survey Reports)](https://www.sil.org/resources/publications/jlsr)
-*   [Journal of Translation](https://www.sil.org/resources/publications/jot)
-*   [Language & Culture Documentation and Description](https://www.sil.org/resources/publications/lcdd)
-*   [Notes on Literacy](https://www.sil.org/resources/publications/noteslit)
-
-## Software
-
-*   [LinguaLinks Library](https://www.sil.org/resources/publications/lingualinks)
-*   [Translator's Workplace](https://www.sil.org/resources/publications/tw)
-
-## Customer Service
-
-*   [Ordering Information](https://www.sil.org/resources/publications/customer-service/ordering)
-*   [Rights and Permissions](https://www.sil.org/resources/publications/customer-service/rights)
-*   [Exam Copy](https://www.sil.org/resources/publications/customer-service/exam)
-*   [Review Copy](https://www.sil.org/resources/publications/customer-service/review)
-*   [FAQs](https://www.sil.org/resources/publications/customer-service/faq)
-*   [Contact Us](https://www.sil.org/resources/publications/about/contact)
-
-## Authors
-
-*   [Submission Guidelines](https://www.sil.org/resources/publications/authors/submission-guidelines)
-*   [The Publishing Process](https://www.sil.org/resources/publications/authors/publishing-process)
-*   [Intellectual Property Requirements](https://www.sil.org/resources/publications/authors/intellectual-property)
-*   [Documents](https://www.sil.org/resources/publications/authors/documents)
-
-Copyright © 2025[SIL Global](https://www.sil.org/)
-
-*   [Terms of Use | Privacy Policy | External Links Disclaimer](https://www.sil.org/terms-use "Terms of Use   |   Privacy Policy   |   External Links Disclaimer")
-
-
-### SOURCE S8: Summary of Bajau lexicostatistics project (through October 1989)
-https://www.sil.org/resources/publications/entry/9175
-
-Summary of Bajau lexicostatistics project (through October 1989)
-https://www.sil.org/resources/publications/entry/9175
-
-Title: Summary of Bajau lexicostatistics project (through October 1989)
-
-URL Source: https://www.sil.org/resources/publications/entry/9175
-
-Markdown Content:
-[Skip to main content](https://www.sil.org/resources/publications/entry/9175#main-content)
-
-[![Image 1: Home](https://www.sil.org/sites/default/files/sil_logo_combo_newbranding.png)](https://www.sil.org/resources/publications "Home")Toggle navigation
-
-Search
-
-*   [](https://global.sil.org/)
-*   [Home](https://www.sil.org/resources/publications)
-*   [SIL.org](https://www.sil.org/)
-*   [Shopping cart](https://www.sil.org/cart/my)
-*   [Sign In](https://www.sil.org/user/login)
-
-*   [About](https://www.sil.org/resources/publications/about)
-    *   [Our Authors](https://www.sil.org/resources/publications/about/authors)
-    *   [What's Pressing Newsletter](https://www.sil.org/resources/publications/about/newsletter)
-    *   [Contact Us](https://www.sil.org/resources/publications/about/contact)
-
-*   [Books](https://www.sil.org/resources/publications/books)
-    *   
-        *   **[By Series](https://www.sil.org/resources/publications/books/series)**
-
-* * *
-
-        *   [Exegetical Summary Series](https://www.sil.org/resources/publications/ess)
-        *   [Publications in Ethnography](https://www.sil.org/resources/publications/pubethno)
-        *   [Publications in Language Use and Education](https://www.sil.org/resources/publications/lue)
-        *   [Publications in Linguistics](https://www.sil.org/resources/publications/publing)
-        *   [Publications in Scripture Engagement](https://www.sil.org/resources/publications/engagement)
-        *   [Publications in Sociolinguistics](https://www.sil.org/resources/publications/sociolinguistics)
-        *   [Publications in Translation and Textlinguistics](https://www.sil.org/resources/publications/translation)
-        *   [Semantic and Structural Analysis Series](https://www.sil.org/resources/publications/ssas)
-
-        *   **[By Topic](https://www.sil.org/resources/publications/books/topics)**
-
-* * *
-
-        *   [Ethnologue®](https://www.sil.org/resources/publications/ethnologue)
-        *   [Textbooks](https://www.sil.org/resources/publications/textbooks)
-
-        *   **[ePubs](https://www.sil.org/resources/publications)**
-
-* * *
-
-        *   [ePubs](https://www.sil.org/resources/publications/epubs)
-
-        *   **[Book Sales](https://www.sil.org/resources/publications/book-sales)**
-
-* * *
-
-        *   [Book Sales](https://www.sil.org/resources/publications/book-sales)
-
-*   [Digital Resources](https://www.sil.org/resources/publications/digital-resources)
-    *   
-        *   **[Read Online](https://www.sil.org/resources/publications/digital-resources/online)**
-
-* * *
-
-        *   [e-Books](https://www.sil.org/resources/publications/ebooks)
-        *   [Electronic Book Reviews](https://www.sil.org/resources/publications/ebr)
-        *   [Electronic Working Papers](https://www.sil.org/resources/publications/ewp)
-        *   [Forum for Language Fieldwork](https://www.sil.org/resources/publications/forum)
-        *   [Journal of Language Survey Reports (formerly Electronic Survey Reports)](https://www.sil.org/resources/publications/jlsr)
-        *   [Journal of Translation](https://www.sil.org/resources/publications/jot)
-        *   [Language & Culture Documentation and Description](https://www.sil.org/resources/publications/lcdd)
-        *   [Notes on Literacy](https://www.sil.org/resources/publications/noteslit)
-
-        *   **[Software](https://www.sil.org/resources/publications/software)**
-
-* * *
-
-        *   [LinguaLinks Library](https://www.sil.org/resources/publications/lingualinks)
-        *   [Translator's Workplace](https://www.sil.org/resources/publications/tw)
-
-*   [Customer Service](https://www.sil.org/resources/publications/customer-service)
-    *   [Ordering Information](https://www.sil.org/resources/publications/customer-service/ordering)
-    *   [Rights and Permissions](https://www.sil.org/resources/publications/customer-service/rights)
-    *   [Exam Copy](https://www.sil.org/resources/publications/customer-service/exam)
-    *   [Review Copy](https://www.sil.org/resources/publications/customer-service/review)
-    *   [FAQs](https://www.sil.org/resources/publications/customer-service/faq)
-    *   [Contact Us](https://www.sil.org/resources/publications/about/contact)
-
-*   [Authors](https://www.sil.org/resources/publications/authors)
-    *   [Submission Guidelines](https://www.sil.org/resources/publications/authors/submission-guidelines)
-    *   [The Publishing Process](https://www.sil.org/resources/publications/authors/publishing-process)
-    *   [Intellectual Property Requirements](https://www.sil.org/resources/publications/authors/intellectual-property)
-    *   [Documents](https://www.sil.org/resources/publications/authors/documents)
-
-*   [Glossaries](https://www.sil.org/resources/publications/glossaries)
-    *   [French/English Glossary of Linguistic Terms](https://feglossary.sil.org/)
-    *   [Glossary of Linguistic Terms](https://glossary.sil.org/)
-
-# [SIL Global Publishing Services](https://www.sil.org/resources/publications)
-
-## Summary of Bajau lexicostatistics project (through October 1989)
-
-[](https://www.sil.org/resources/publications/entry/9175)
-
-Series:
-
-[Journal of Language Survey Reports](https://www.sil.org/series/journal-language-survey-reports)
-
-Relation Text:
-
-SIL Electronic Survey Reports 2005-003
-
-Files:
-
-![Image 2: PDF icon](https://www.sil.org/modules/file/icons/application-pdf.png)[silesr2005_003.pdf](https://www.sil.org/system/files/reapdata/36/75/90/36759019689181198112133554524187357188/silesr2005_003.pdf "silesr2005_003.pdf")
-
-Statement of Responsibility:
-
-Youngman, Scott
-
-Authors:
-
-[Youngman, Scott](https://www.sil.org/contributor/youngman-scott)
-
-Issue Date:
-
-2005
-
-Abstract:
-
-This paper is an interim report, presenting the results of a lexicostatistical comparison of Indonesian Bajau wordlists from sixteen locations across the island of Sulawesi, Indonesia. The wordlists themselves are included as an appendix.
-
-Extent:
-
-104 pages
-
-Subject:
-
-Survey Report
-
-Wordlist
-
-Wordlists
-
-Lexical Analysis
-
-Country:
-
-Indonesia
-
-Field:
-
-[Language Assessment](https://www.sil.org/domain/language-assessment)
-
-[Sociolinguistics](https://www.sil.org/domain/sociolinguistics)
-
-Subject Languages:
-
-[Indonesian Bajau \[bdl\]](https://www.sil.org/language/bdl)
-
-Content Language:
-
-[English \[eng\]](https://www.sil.org/language/eng)
-
-Nature of Work:
-
-[Text](https://www.sil.org/nature-work/text)
-
-Domain SubType:
-
-[survey report](https://www.sil.org/domainsubtype/survey-report)
-
-[wordlist](https://www.sil.org/domainsubtype/wordlist)
-
-## About
-
-*   [Our Authors](https://www.sil.org/resources/publications/about/authors)
-*   [What's Pressing Newsletter](https://www.sil.org/resources/publications/about/newsletter)
-*   [Contact Us](https://www.sil.org/resources/publications/about/contact)
-
-## Glossaries
-
-*   [French/English Glossary of Linguistic Terms](https://feglossary.sil.org/)
-*   [Glossary of Linguistic Terms](https://glossary.sil.org/)
-
-## Books - By Series
-
-*   [Exegetical Summary Series](https://www.sil.org/resources/publications/ess)
-*   [Publications in Ethnography](https://www.sil.org/resources/publications/pubethno)
-*   [Publications in Language Use and Education](https://www.sil.org/resources/publications/lue)
-*   [Publications in Linguistics](https://www.sil.org/resources/publications/publing)
-*   [Publications in Scripture Engagement](https://www.sil.org/resources/publications/engagement)
-*   [Publications in Sociolinguistics](https://www.sil.org/resources/publications/sociolinguistics)
-*   [Publications in Translation and Textlinguistics](https://www.sil.org/resources/publications/translation)
-*   [Semantic and Structural Analysis Series](https://www.sil.org/resources/publications/ssas)
-
-## Books - By Topic
-
-*   [Ethnologue®](https://www.sil.org/resources/publications/ethnologue)
-*   [Textbooks](https://www.sil.org/resources/publications/textbooks)
-
-## Books - ePubs
-
-*   [ePubs](https://www.sil.org/resources/publications/epubs)
-
-## Read Online
-
-*   [e-Books](https://www.sil.org/resources/publications/ebooks)
-*   [Electronic Book Reviews](https://www.sil.org/resources/publications/ebr)
-*   [Electronic Working Papers](https://www.sil.org/resources/publications/ewp)
-*   [Forum for Language Fieldwork](https://www.sil.org/resources/publications/forum)
-*   [Journal of Language Survey Reports (formerly Electronic Survey Reports)](https://www.sil.org/resources/publications/jlsr)
-*   [Journal of Translation](https://www.sil.org/resources/publications/jot)
-*   [Language & Culture Documentation and Description](https://www.sil.org/resources/publications/lcdd)
-*   [Notes on Literacy](https://www.sil.org/resources/publications/noteslit)
-
-## Software
-
-*   [LinguaLinks Library](https://www.sil.org/resources/publications/lingualinks)
-*   [Translator's Workplace](https://www.sil.org/resources/publications/tw)
-
-## Customer Service
-
-*   [Ordering Information](https://www.sil.org/resources/publications/customer-service/ordering)
-*   [Rights and Permissions](https://www.sil.org/resources/publications/customer-service/rights)
-*   [Exam Copy](https://www.sil.org/resources/publications/customer-service/exam)
-*   [Review Copy](https://www.sil.org/resources/publications/customer-service/review)
-*   [FAQs](https://www.sil.org/resources/publications/customer-service/faq)
-*   [Contact Us](https://www.sil.org/resources/publications/about/contact)
-
-## Authors
-
-*   [Submission Guidelines](https://www.sil.org/resources/publications/authors/submission-guidelines)
-*   [The Publishing Process](https://www.sil.org/resources/publications/authors/publishing-process)
-*   [Intellectual Property Requirements](https://www.sil.org/resources/publications/authors/intellectual-property)
-*   [Documents](https://www.sil.org/resources/publications/authors/documents)
-
-Copyright © 2025[SIL Global](https://www.sil.org/)
-
-*   [Terms of Use | Privacy Policy | External Links Disclaimer](https://www.sil.org/terms-use "Terms of Use   |   Privacy Policy   |   External Links Disclaimer")
-
-
-### SOURCE S9: Glottolog 5.4 - Sama-Bajaw
-https://glottolog.org/resource/languoid/id/sama1302
-
-Glottolog 5.4 - Sama-Bajaw
-https://glottolog.org/resource/languoid/id/sama1302
-
-Title: Glottolog 5.4 - Sama-Bajaw
-
-URL Source: https://glottolog.org/resource/languoid/id/sama1302
-
-Markdown Content:
- Glottolog
-Languages
-Families
-Language Search
-References
-Reference Search
-GlottoScope
-About
- 
-Family: Sama-Bajaw   
-Classification
-open Sama-Bajaw expand all collapse all
-▼
-Austronesian (1280)
-►
-Atayalic (2)
-►
-Bunun
-►
-East Formosan (6)
-▼
-Malayo-Polynesian (1259)
-►
-Aru (14)
-►
-Ati
-►
-Bali-Sasak-Sumbawa (3)
-►
-Banda (Indonesia)
-▼
-Basap-Greater Barito (37)
-►
-Basap
-▼
-Greater Barito linkage (36)
-►
-Barito-Mahakam (2)
-Dusun Deyah
-►
-Dusun Malang
-►
-North East Greater Barito (2)
-►
-North West Greater Barito (3)
-▼
-Sama-Bajaw (9)
-Inabaknon
-►
-Sulu-Borneo (7)
-Yakan
-►
-South West Greater Barito (2)
-►
-Southeast Barito (16)
-►
-Batanic (3)
-►
-Bilic (5)
-►
-Bima-Lembata (43)
-►
-Celebic (60)
-►
-Central Luzon (10)
-►
-Central Timor (4)
-►
-Chamorro
-►
-Eastern Malayo-Polynesian (565)
-►
-Greater Central Philippine (96)
-►
-Greater South Sulawesi (34)
-►
-Javanesic (6)
-►
-Lampungic (3)
-►
-Land Dayak (13)
-►
-Maduresic (2)
-►
-Malayo-Chamic (71)
-►
-Moken-Moklen (2)
-►
-North Borneo Malayo-Polynesian (91)
-►
-North Mangyan (3)
-►
-Northern Luzon (51)
-►
-Nunusaku (36)
-Palauan
-►
-Rejang
-►
-Sangiric-Minahasan (10)
-►
-Seram-Tanimbar-Bomberai (19)
-►
-Sumatran (14)
-►
-Sundanese
-►
-Timor-Babar (51)
-►
-Tolitoli (2)
-►
-West Central Maluku (5)
-►
-Northwest Formosan (3)
-Paiwan
-►
-Puyuma
-►
-Rukai
-►
-Tsouic (3)
-►
-Western Plains Austronesian (3)
-Comments on subclassification
-
-Pallesen, A. Kemp 1985
-
-Glottocode:  sama1302
-+
-−
- Leaflet | © OpenStreetMap contributors
-show big map
-References ⇫
-Showing 1 to 100 of 112 entries
-← Previous
-1
-2
-Next →
-BibTeX
-Details	Name	Title	Any field	ca	Year	Pages	Doctype	ca	Provider	da
-							
---any--
-unknown
-bibliographical
-ethnographic
-overview
-dialectology
-socling
-minimal
-comparative
-wordlist
-new_testament
-text
-phonology
-specific_feature
-dictionary
-grammar_sketch
-grammar
-		
---any--
-anla
-asjp2010
-bahasa
-benjamins
-bibliolux
-bowern
-cldf
-degruyter
-eballiso2009
-elpub
-evobib
-fabreall2009ann
-gilbertese
-gj
-glossa
-goba
-guldemann
-haspelmath
-hedvig-tirailleur
-hh
-iso6393
-jocp
-langsci
-lapolla-tibeto-burman
-ldh
-lewinmanx
-ludger-paschen-germanic
-marctang
-mpieva
-ofdn
-otomanguean
-ozbib
-phoible
-sala
-schikowski_chintang
-seifart
-sil16
-silpng
-sn
-stampe
-weball
-zorcpapers
-zurich
-	
-citation	François-Robert Zacot 2022	Kamus Dasar Bahasa Bajo-Bahasa Indonesia			2022		dictionary		hh	
-citation	Youngman, Scott 2005	Summary of Bajau lexicostatistics project (through October 1989)			2005	104			sil16	
-citation	Walton, Charles 1978	Sama Pangutaran [language text]			1978	16	text		sil16	
-citation	Walton, Charles 1986	Sama verbal semantics: Classification, derivation and inflection			1986	151	grammar_sketch		cldf, hh, sil16	
-citation	Walton, Charles 1983	Sama verbal semantics: classification, derivation and inflection			1983	155	grammar_sketch		cldf, hh, mpieva, sil16	
-citation	Walton, Charles 1979	Pangutaran (Sama) phonology			1979	29	phonology		hh, sil16	
-citation	Walton, Charles 1997	The uses of pseudo-cleft sentences in Sama narrative discourse			1997	20	grammar_sketch		sil16	
-citation	Walton, Janice R. and Walton, Charles 1992	English-Pangutaran Sama dictionary			1992	187	dictionary		cldf, hh, sil16	
-citation	F. H. van Verschuer 1883	De Badjo's			1883	7	ethnographic		hh	
-citation	Jilis A. J. Verheijen 1986	The Sama/Bajau Language in the Lesser Sunda Islands			1986	239	text, dictionary, grammar_sketch		cldf, hh, langsci, mpieva, phoible	
-citation	Trick, Douglas 2008	Ergative control of syntactic processes in Southern Sinama			2008	18			sil16	
-citation	Trick, Douglas 2006	Ergative control of syntactic processes in Sama Southern			2006				sil16	
-citation	Sather, C. 1997	The Bajau Laut: Adaptation, History, and Fate in a Maritime Fishing Society of South-eastern Sabah			1997		ethnographic		cldf	
-citation	Clifford Sather 1975	The Bajau Laut: Adaptation, history, and fate in a maritime fishing society of southeastern Sabah			1975	720	ethnographic		hh	
-citation	Sather, Clifford A. 1965	Bajau numbers and adjectives of quantity			1965	4	minimal		cldf, hh	
-citation	Sather, C. 1993	Bajau Laut			1993	6	ethnographic		cldf	
-citation	Clifford Sather 1978	The Bajau Laut			1978	21	ethnographic		hh	
-citation	Clifford Sather 1977	Bajau Laut			1977	20	ethnographic		hh	
-citation	Sather, Clifford 1975	Bajau Laut			1975	12	ethnographic		cldf	
-citation	Sather, Clifford A. 1968	Some notes concerning Bajau Laut phonology and grammar			1968	20	grammar_sketch		cldf, hh	
-citation	Owen Rutter 1929	The Pagans of North Borneo			1929	288	ethnographic, overview, wordlist		cldf, hh	
-citation	Riedel, J. G. F. 1868	Bijdrage tot de kennis der talen en dialekten, voorkomende op de eilanden Luzon of Lesoeng, Panai of Ilong-Ilong, Balangingi, Solog, Sangi, alsmede of Noord- en Midden- Celebes			1868	44	overview, minimal		hh	
-citation	Reid, Lawrence Andrew 1971	Philippine minor languages: word lists and phonologies			1971	251	overview, comparative, wordlist		cldf, hh, langsci, mpieva	
-citation	ISO 639-3 Registration Authority 2009	Change Request Number 2009-051: adopted update [sse] (2010-01-18)			2009		overview		iso6393	
-citation	Pallesen, A. Kemp 1978	Central Sinama [language text]			1978	15	text		sil16	
-citation	Pallesen, A. Kemp 1972	Reciprocity in Samal marriage			1972	20	ethnographic		sil16	
-citation	Pallesen, A. Kemp 1985	Culture contact and language convergence			1985	377	overview, comparative, wordlist		cldf, hh, mpieva	
-citation	Pallesen, A. Kemp 1977	Culture contact and language convergence			1977	503			sil16	
-citation	Omar, Asmah Haji 1983	The malay peoples of Malaysia and their languages			1983	701	overview, comparative, grammar_sketch		cldf, hh	
-citation	Chadra Nuraini 2010	Lexicon and word formation in Indonesian Bajo			2010	23	wordlist		hh	
-citation	Nuraini-Grangé, Chandra 2008	Langue et production de récits d'une communauté Bajo des îles Kangean (Indonésie)			2008	796	text, grammar_sketch		hh, mpieva	
-citation	Nimmo, H.A. 1990	Religious Beliefs of the Tawi-Tawi Bajau			1990	25	ethnographic		cldf	
-citation	Nimmo, H. A. 1965	Social Organization of the Tawi-Tawi Badjaw			1965	19	ethnographic		cldf	
-citation	Nimmo, H. Arlo 1972	The sea people of Sulu			1972	104	ethnographic		cldf, hh	
-citation	Nimmo, H. A. 1968	Reflections on Bajau History			1968	28	ethnographic		cldf	
-citation	Nimmo, H. A. 1964	Nomads of the Sulu Sea			1964		ethnographic		cldf	
-citation	Nimmo, H. Arlo 2001	Magosaha: An Ethnography of the Tawi-Tawi Sama Dilaut			2001	271	ethnographic		cldf, hh	
-citation	Nimmo, Harry 1969	The structure of Bajau society			1969	236	ethnographic		hh	
-citation	Nimmo, H. A. 1969	The Structure of Badjau Society			1969		ethnographic		cldf	
-citation	Nimmo, H. A. 1970	Badjau Sex and Reproduction			1970	12	ethnographic		cldf	
-citation	Mirafuentes, Editha M. 1991	Comparative analysis of verb morphology of Central Sinama and Bajau Darat for purposes of computer assisted dialect adaptation program			1991		comparative, specific_feature		hh	
-citation	Miller, Mark T. 2006	Learn to speak West Coast Bajau			2006	141	grammar_sketch		hh	
-citation	Miller, Mark T. 2004	Kamus been gambar = Kamus bergambar = Picture dictionary			2004		dictionary		sil16	
-citation	Miller, Mark T. 2007	A Grammar of West Coast Bajau			2007	497	grammar		asjp2010, cldf, hh, langsci, mpieva, phoible, sil16	
-citation	Miller, Mark T. 2006	Learn to speak West Coast Bajau (Kota Belud dialect): a series of twenty-five language learning lessons			2006				sil16	
-citation	Meijer, Adolf Bernhard 1873	Ein Beitrag zu der Kenntniss der Sprachen auf Mindanao, Solog und Sian, der Papuas der Astrolabe-Bay auf Neu-Guinea, der Negritos der Philippinen, und einige Bemerkungen über Herrn Riedel's Uebersetzungen ins Tagalische und Visayasche			1873	30	overview, wordlist		hh	
-citation	na 2002	Some aspects of ‘focus’ in Sama Bangingi			2002				cldf	
-citation	na 2002	The position of Chamorro and Palauan in the Austronesian family tree: evidence from verb morphosyntax			2002		specific_feature		cldf	
-citation	na 1995	Comparative Austronesian Dictionary			1995		dictionary		asjp2010	
-citation	Neveux, Chris and Lee, Myung-young and Mead, David 2007	Mapping Indonesian Bajau communities in Sulawesi			2007	45	overview		hh, sil16	
-citation	Jeremiah Joy James 2017	Central Sinama Voice: A Symmetrical Analysis			2017	133	specific_feature		hh	
-citation	Lydia James 2018	Participant Reference in Central Sinama: A Combined Methodology			2018	86	specific_feature, grammar_sketch		hh	
-citation	A. Kemp Pallesen and Anne Carol Pallesen and Lydia James and Jeremiah J. James 2024	Central Sinama-English Dictionary			2024	827	dictionary, grammar_sketch		hh	
-citation	Jacobson, Marc 1999	Inabaknon-English dictionary			1999		dictionary		cldf	
-citation	Jacobson, Marc R. and Jacobson, Suzanne M. 1980	Sama Abaknon phonology			1980	13	phonology		hh, sil16	
-citation	Jacobson, Suzanne M. and Jacobson, Marc R. 1980	Sama Abaknon Phrase Book			1980	356	grammar_sketch		hh	
-citation	Hooker, Betty 1975	Some Nominal Phrases in Yakan			1975	12			cldf, mpieva, sil16	
-citation	Gault, JoAnn Marie 1999	An ergative description of Sama Bangingi'			1999	102	grammar_sketch		cldf, hh, mpieva, sil16	
-citation	Gault, J. A. 1979	Phonemics and Morphophonemics of Sama Balangingi			1979				cldf	
-citation	Gault, JoAnn Marie 1979	Phonemics and morphophonemics of Sama Baangingi			1979	20	phonology		hh, sil16	
-citation	Gault, Jo Ann 1986	Focal content in Sama Bangingi narrative discourse			1986	21	specific_feature		hh, mpieva, sil16	
-citation	Gault, JoAnn Marie 2003	Pronouns in Sama Bangingi' hortatory discourse			2003	24	grammar_sketch		cldf, sil16	
-citation	Drake, Kristi 2001	A Brief Look at Sinama Verbs and Clause Structures			2001	17	grammar_sketch		hh, mpieva, sil16	
-citation	Donohue, Mark 1996	Bajau: a symmetrical Austronesian language			1996	12			cldf, langsci	
-citation	Diment, Eunice 1995	Bāngingi Sama: introduction and wordlist			1995	6	wordlist		hh, sil16	
-citation	Eunice Diment and Gault, JoAnn Marie 1980	Manga Bissara: Sama Bangingì Filipino English			1980	120	dictionary		hh	
-citation	Hapip, Abdul Djebar and Darmansyah, {} and Noor, Basran 1979	Bahasa Bajau			1979	113	grammar_sketch		bahasa, hh	
-citation	Cribb, R. 2000	Historical atlas of Indonesia			2000		ethnographic		cldf	
-citation	Collins, Millard A. and Collins, Virginia R. 2001	Mapun-English dictionary			2001	691	dictionary		hh, mpieva	
-citation	Collins, Virginia and Collins, Millard 1990	Funeral rites and beliefs of the Jama Mapun			1990	8			sil16	
-citation	Collins, Millard A. and Collins, Virginia R. and Hashim, Sulfilix A. 2001	Mapun-English dictionary			2001	691	dictionary		cldf, sil16	
-citation	Eric S. Casiño 1976	The Jama Mapun of Cagayan de Sulu: a Samalan group of northwestern Sulu			1976	24	ethnographic		hh	
-citation	Calculator, Daft Logic Distance 2014	http://www.daftlogic.com/projects-google-maps-distance-calculator.htm.			2014		ethnographic		cldf	
-citation	Blevins, J. 2008	Some Comparative Notes on Proto-Oceanic *Mana: Inside and Outside the Austronesian Family			2008	22	ethnographic		cldf	
-citation	Blakely, John 2001	Functions of demonstratives in Sama Bangingi' expository discourse			2001	22	specific_feature		cldf, hh, mpieva, sil16	
-citation	Bellwood, P. 1995	Austronesian Prehistory in Southeast Asia: Homeland, Expansion and Transformation			1995	2	ethnographic		cldf	
-citation	Behrens, Dietlinde 2007	Yakan texts			2007	246			mpieva	
-citation	Behrens, Dietlinde 1975	Yakan phonemics and morphophonemics			1975	16			mpieva, sil16	
-citation	Behrens, Dietlinde 2002	Yakan-English dictionary			2002	618	dictionary		cldf, hh, mpieva, sil16	
-citation	Behrens, Dietlinde 2001	Dictionary: Yakan - English: student edition; Diksiyonari: Yakan - Inglis: para si istudiyante			2001	507	dictionary		sil16	
-citation	Behrens, Dietlinde 1977	Coconut cultivation among the Yakan			1977	10	ethnographic		sil16	
-citation	Hooker, Betty and Behrens, Dietlinde 1978	Yakan [language texts]			1978	9			sil16	
-citation	Hooker, Betty and Behrens, Dietlinde and Hartung, Patricia M. nd	Papers in Philippine Linguistics							mpieva	
-citation	Hale, Austin and Behrens, Dietlinde 1986	Demonstratives and the plot in Yakan			1986	106	specific_feature		hh, mpieva, sil16	
-citation	Brainard, Sherri and Behrens, Dietlinde 2002	A grammar of Yakan			2002	234	grammar		cldf, hh, mpieva, sil16	
-citation	F. E. Bartter 1921	Samal-English Vocabulary			1921	83	dictionary		hh	
-citation	Banker, Elizabeth 1984	The west coast Bajau language			1984	12	overview, comparative		hh, sil16	
-citation	Véronique Arnaud and Campagnolo, Henri 1998	Lexique Thématique Plurilingue de Trente-Six Langues et Dialectes d'Asie du Sud-Est Insulaire			1998	1078	overview, wordlist		hh	
-citation	Stokhof, W. A. L. and Alma E. Almanar 1985	Holle lists: vocabularies in languages of Indonesia Vol.7/4: South-East Sulawesi and neighbouring islands, West and North-East Sulawesi			1985	229	overview, wordlist		hh	
-citation	Allison, E. Joseph 1979	The phonology of Sibutu Sama: a language of the southern Philippines			1979	42	phonology		hh, sil16	
-citation	Allison, Karen J. 1984	A view from the islands: The Samal of Tawi-tawi			1984	60	ethnographic		hh, sil16	
-citation	Allison, E. Joseph 1977	Discourse analysis of a southern Samal text: Abunawas and the beautiful widow			1977	27	grammar_sketch		sil16	
-citation	Akamine, Jun 2005	Sama (Bajau)			2005	20	grammar_sketch		cldf, hh	
-citation	Akamine, Jun 1996	A grammatical analysis of Manuk Mangkaw Sinama			1996	277	grammar		hh	
-citation	Akamine, Jun 2003	A Basic Grammar of Southern Sinama			2003	151	grammar		cldf, hh, mpieva	
-citation	na 2012	Tawi Tawi			2012		ethnographic		cldf	
-citation	na nd								sil16	
-citation	na 1966	Pasal kitam mbal tinandog			1966	26			sil16	
-citation	na 1969	Panganaran magbassa			1969	80			sil16	
-citation	na 1965	Ondèondè bangbang			1965	25			sil16	
-Showing 1 to 100 of 112 entries
-← Previous
-1
-2
-Next →
-
-Glottolog 5.4 edit
