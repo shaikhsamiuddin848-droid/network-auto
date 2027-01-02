@@ -2127,5 +2127,15 @@
   "url": "",
   "at": "2027-01-02T12:55:41.563Z",
   "from": "network-hq"
+ },
+ {
+  "id": "110640c4-a46f-4968-a9a0-1a0aff765d67",
+  "type": "approve",
+  "slug": "final-sale--woolworth-s-how-the-five-and-dime-died",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2027-01-02T17:35:41.564Z",
+  "from": "network-hq"
  }
 ]
