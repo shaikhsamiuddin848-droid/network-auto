@@ -13,7 +13,7 @@
 //      g:counter {counter:{label,value,note}} · g:title {title:{l1,l2}} · g:end
 //   extras on a picture: note · num {big,unit,note,to} · card {head,name,rows:[[k,v]]} · meter {label,value,text,kind} · counter {label,value}
 //      stamp "TEXT" or {text,color} · scan "LABEL" · pos "50% 20%"
-import { readFileSync, writeFileSync, mkdirSync, existsSync, copyFileSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync, copyFileSync, readdirSync, rmSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import path from "node:path";
 import { ROOT, dirOf, readJson, chOf, spec, LANGS } from "./lib.mjs";
@@ -213,6 +213,7 @@ ${shots.map(shotJs).join(",\n")}
 </html>
 `;
   const lines = [];
+  if (keys.length && !only.length) for (const f of readdirSync(out)) if (/^scene-\d\d\.html$/.test(f) && !keys.includes(f.slice(6, 8))) rmSync(path.join(out, f)); // scenes no longer in the plan: else they are rendered after the ending
   for (const n of keys) {
     const b = build(n);
     lines.push(`${n}: ${b.shots.length} shots / ${b.total}s (avg ${(b.total / b.shots.length).toFixed(1)}s)`);
