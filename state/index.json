@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:56:57.676Z",
+ "updated": "2027-01-02T13:00:02.650Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4668,7 +4668,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4678,13 +4678,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-02T12:56:51.930Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "El Tatio: el campo de géiseres más alto del mundo",
-   "updated": "2027-01-02T12:56:51.930Z",
+   "updated": "2027-01-02T12:59:37.772Z",
    "preview": null,
    "final": null
   },
@@ -4843,13 +4843,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-02T03:32:22.572Z",
+   "since": "2027-01-02T12:52:15.478Z",
    "stage": "factcheck",
    "stageStatus": "waiting",
    "who": "claude",
    "error": null,
-   "title": null,
-   "updated": "2027-01-02T03:32:22.572Z",
+   "title": "Las cuevas de mármol del lago General Carrera",
+   "updated": "2027-01-02T12:52:15.479Z",
    "preview": null,
    "final": null
   },
