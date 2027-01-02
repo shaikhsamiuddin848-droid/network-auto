@@ -25,15 +25,16 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "done",
-   "at": "2027-01-02T06:29:53.775Z",
+   "status": "waiting",
+   "at": "2027-01-02T08:27:29.036Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1396 words",
-   "request": null,
+   "request": "Reescribir antes de la voz: suena a enciclopedia. 1) Abrir en frio con el momento mas fuerte: 2009, el pozo que lanzo una columna de vapor durante 27 dias (solo lo que digan las fuentes), y dejar la pregunta abierta. 2) Contarlo como una expedicion: el viajero sube de noche desde San Pedro de Atacama, llega antes del alba, camina entre los geiseres; cada capitulo responde una pregunta y abre la siguiente. 3) Frases cortas y habladas, espanol latino neutro; quitar 'fascinante', 'irrepetible', 'impresionante', 'extraordinaria resiliencia'. 4) Revisar en las fuentes: si es el campo mas alto del planeta o uno de los mas altos, la temperatura de ebullicion, y las ranas 'adaptadas exclusivamente'. 5) Cifras en km y metros, cada una en las fuentes. Unas 1400 palabras, menos de 12 minutos.",
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2027-01-02T06:30:41.903Z"
+   "status": "rejected",
+   "at": "2027-01-02T08:27:29.006Z",
+   "note": "Reescribir antes de la voz: suena a enciclopedia. 1) Abrir en frio con el momento mas fuerte: 2009, el pozo que lanzo una columna de vapor durante 27 dias (solo lo que digan las fuentes), y dejar la pregunta abierta. 2) Contarlo como una expedicion: el viajero sube de noche desde San Pedro de Atacama, llega antes del alba, camina entre los geiseres; cada capitulo responde una pregunta y abre la siguiente. 3) Frases cortas y habladas, espanol latino neutro; quitar 'fascinante', 'irrepetible', 'impresionante', 'extraordinaria resiliencia'. 4) Revisar en las fuentes: si es el campo mas alto del planeta o uno de los mas altos, la temperatura de ebullicion, y las ranas 'adaptadas exclusivamente'. 5) Cifras en km y metros, cada una en las fuentes. Unas 1400 palabras, menos de 12 minutos."
   },
   "voice": {
    "status": "todo"
@@ -88,7 +89,12 @@
    "at": "2027-01-02T06:29:53.775Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1396 words"
+  },
+  {
+   "at": "2027-01-02T08:27:29.006Z",
+   "stage": "approve_script",
+   "note": "Reescribir antes de la voz: suena a enciclopedia. 1) Abrir en frio con el momento mas fuerte: 2009, el pozo que lanzo una columna de vapor durante 27 dias (solo lo que digan las fuentes), y dejar la pregunta abierta. 2) Contarlo como una expedicion: el viajero sube de noche desde San Pedro de Atacama, llega antes del alba, camina entre los geiseres; cada capitulo responde una pregunta y abre la siguiente. 3) Frases cortas y habladas, espanol latino neutro; quitar 'fascinante', 'irrepetible', 'impresionante', 'extraordinaria resiliencia'. 4) Revisar en las fuentes: si es el campo mas alto del planeta o uno de los mas altos, la temperatura de ebullicion, y las ranas 'adaptadas exclusivamente'. 5) Cifras en km y metros, cada una en las fuentes. Unas 1400 palabras, menos de 12 minutos."
   }
  ],
- "updated": "2027-01-02T06:30:41.903Z"
+ "updated": "2027-01-02T08:27:29.036Z"
 }
