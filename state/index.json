@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:56:38.006Z",
+ "updated": "2027-01-02T15:16:57.022Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4798,8 +4798,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4810,13 +4810,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-02T03:21:43.790Z",
-   "stage": "factcheck",
+   "since": "2027-01-02T15:16:48.155Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2027-01-02T03:21:43.790Z",
+   "title": "Why Borders Bookstores Handed Over Its Website",
+   "updated": "2027-01-02T15:16:48.155Z",
    "preview": null,
    "final": null
   },
