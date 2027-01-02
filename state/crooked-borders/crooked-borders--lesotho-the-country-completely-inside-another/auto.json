@@ -1,0 +1,63 @@
+{
+ "slug": "crooked-borders--lesotho-the-country-completely-inside-another",
+ "channel": "crooked-borders",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T02:31:13.731Z",
+   "at": "2027-01-02T02:33:37.562Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 142
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T02:33:37.563Z",
+   "at": "2027-01-02T02:33:38.758Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-02T02:33:38.759Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-02T02:33:38.759Z"
+}

@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Lesotho",
+  "url": "https://en.wikipedia.org/wiki/Lesotho",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Lesotho national football team",
+  "url": "https://en.wikipedia.org/wiki/Lesotho_national_football_team",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Flag of Lesotho",
+  "url": "https://en.wikipedia.org/wiki/Flag_of_Lesotho",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Key Development Forecasts for Lesotho",
+  "url": "http://www.ifs.du.edu/ifs/frm_CountryProfile.aspx?Country=LS",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "An Ecoregion-Based Approach to Protecting Half the Terrestrial Realm",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5451287",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Sexual violence in Lesotho - PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17209284",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Cabinet - Government of Lesotho",
+  "url": "https://www.gov.ls/cabinet/",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Inside FIFA",
+  "url": "https://www.fifa.com/about-fifa/associations/LES",
+  "file": "web-8.md"
+ }
+]
