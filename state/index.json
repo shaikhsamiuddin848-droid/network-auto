@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:27:51.122Z",
+ "updated": "2027-01-02T10:04:29.051Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4230,10 +4230,10 @@
    "slug": "price-explained--why-us-healthcare-is-so-expensive",
    "channel": "price-explained",
    "topic": "Why US healthcare is so expensive",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-31",
-   "youtube": null,
-   "uploadedAt": null,
+   "youtube": "https://youtu.be/9LnLmRinwkw",
+   "uploadedAt": "2027-01-02",
    "stages": {
     "research": "done",
     "script": "done",

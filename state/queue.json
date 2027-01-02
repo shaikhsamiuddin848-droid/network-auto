@@ -1071,10 +1071,12 @@
    "slug": "price-explained--why-us-healthcare-is-so-expensive",
    "channel": "price-explained",
    "topic": "Why US healthcare is so expensive",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-31",
    "started": "2026-12-31T20:15:41.990Z",
-   "doneAt": "2027-01-01"
+   "doneAt": "2027-01-01",
+   "uploadedAt": "2027-01-02",
+   "youtube": "https://youtu.be/9LnLmRinwkw"
   },
   {
    "slug": "crooked-borders--the-gambia-a-country-shaped-like-a-river",
