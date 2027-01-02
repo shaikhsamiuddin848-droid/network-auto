@@ -97,17 +97,42 @@
    "seconds": 2106
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2027-01-02T14:56:13.318Z"
+   "status": "done",
+   "at": "2027-01-02T18:12:04.669Z",
+   "note": "approved online: automatic approval",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T18:12:04.697Z",
+   "at": "2027-01-02T18:27:07.829Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/network-auto/actions/runs/53337589487"
+   },
+   "seconds": 902
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/<channel>/planeta-extrano--el-tatio-geysers.mp4"
+   },
+   "at": "2027-01-02T18:27:07.829Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T18:27:07.829Z",
+   "at": "2027-01-02T18:27:28.602Z",
+   "result": {
+    "descriptionChars": 2545,
+    "chapters": 4,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 20
   }
  },
  "log": [
@@ -215,7 +240,17 @@
    "at": "2027-01-02T13:56:48.890Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 80 shots · 9.0 min · real 69% · AI 6% · graphics 4% · stock 21% · 16 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2027-01-02T18:12:04.669Z",
+   "stage": "approve_draft",
+   "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2027-01-02T18:27:07.829Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-02T14:56:13.318Z"
+ "updated": "2027-01-02T18:27:28.602Z"
 }
