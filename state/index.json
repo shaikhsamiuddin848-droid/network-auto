@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:32:28.467Z",
+ "updated": "2027-01-02T03:42:24.357Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4850,6 +4850,39 @@
    "error": null,
    "title": null,
    "updated": "2027-01-02T03:32:22.572Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "crooked-borders--vatican-city-how-the-smallest-state-was-drawn",
+   "channel": "crooked-borders",
+   "topic": "Vatican City: how the smallest state was drawn",
+   "status": "active",
+   "added": "2027-01-02",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2027-01-02T03:42:18.193Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2027-01-02T03:42:18.193Z",
    "preview": null,
    "final": null
   }

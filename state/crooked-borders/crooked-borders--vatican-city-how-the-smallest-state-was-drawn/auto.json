@@ -1,0 +1,63 @@
+{
+ "slug": "crooked-borders--vatican-city-how-the-smallest-state-was-drawn",
+ "channel": "crooked-borders",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T03:41:13.901Z",
+   "at": "2027-01-02T03:42:16.219Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 61
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T03:42:16.220Z",
+   "at": "2027-01-02T03:42:18.193Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-02T03:42:18.193Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-02T03:42:18.193Z"
+}

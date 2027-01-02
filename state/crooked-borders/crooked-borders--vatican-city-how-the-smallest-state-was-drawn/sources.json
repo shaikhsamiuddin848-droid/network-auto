@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Vatican City",
+  "url": "https://en.wikipedia.org/wiki/Vatican_City",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Flag of Vatican City",
+  "url": "https://en.wikipedia.org/wiki/Flag_of_Vatican_City",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Holy See",
+  "url": "https://en.wikipedia.org/wiki/Holy_See",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "The Vatican Bank is rocked by scandal again",
+  "url": "https://www.bbc.com/news/business-23289297",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "BBC NEWS | World | Europe",
+  "url": "https://news.bbc.co.uk/1/hi/world/europe/2639777.stm",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Vatican country profile",
+  "url": "https://www.bbc.co.uk/news/world-europe-17994868",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Vatican sends holy rouleur Down Under on world road cycling mission",
+  "url": "https://www.theguardian.com/sport/blog/2022/sep/24/vatican-sends-holy-rouleur-to-wollongong-on-world-road-cycling-mission",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Beware the pernicious Catholicism that is presently abroad in the land",
+  "url": "http://www.theguardian.com/commentisfree/2018/oct/21/beware-pernicious-catholicism-presently-stalking-the-land",
+  "file": "web-8.md"
+ }
+]
