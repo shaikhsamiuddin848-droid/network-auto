@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:02:26.463Z",
+ "updated": "2027-01-02T13:07:29.454Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4637,21 +4637,21 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
-    "plan": "todo",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-02T12:48:46.141Z",
-   "stage": "renders",
-   "stageStatus": "failed",
-   "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "since": "2027-01-02T12:56:16.576Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
    "title": "Woolworth's: How the Five-and-Dime Died",
-   "updated": "2027-01-02T12:48:46.141Z",
+   "updated": "2027-01-02T12:56:16.576Z",
    "preview": null,
    "final": null
   },
