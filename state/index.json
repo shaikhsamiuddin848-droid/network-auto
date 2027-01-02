@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:06:48.373Z",
+ "updated": "2027-01-02T00:30:12.399Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4593,7 +4593,7 @@
    "slug": "final-sale--kmart-and-the-end-of-the-blue-light",
    "channel": "final-sale",
    "topic": "Kmart and the end of the blue light",
-   "status": "active",
+   "status": "done",
    "added": "2027-01-01",
    "youtube": null,
    "uploadedAt": null,
@@ -4607,20 +4607,20 @@
     "renders": "done",
     "plan": "done",
     "draft": "done",
-    "approve_draft": "waiting",
-    "delivery": "todo",
-    "mix": "todo",
-    "finish": "todo"
+    "approve_draft": "done",
+    "delivery": "done",
+    "mix": "done",
+    "finish": "done"
    },
-   "since": "2027-01-02T00:06:32.167Z",
-   "stage": "approve_draft",
-   "stageStatus": "waiting",
-   "who": "user",
+   "since": null,
+   "stage": "done",
+   "stageStatus": "done",
+   "who": null,
    "error": null,
    "title": "Kmart Had 2,486 Stores. Now It Has Three.",
-   "updated": "2027-01-02T00:06:32.167Z",
+   "updated": "2027-01-02T00:29:24.414Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--kmart-and-the-end-of-the-blue-light/draft-preview.mp4",
-   "final": null
+   "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--kmart-and-the-end-of-the-blue-light/final-sale--kmart-and-the-end-of-the-blue-light.mp4"
   }
  ]
 }

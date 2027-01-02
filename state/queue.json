@@ -1165,9 +1165,10 @@
    "slug": "final-sale--kmart-and-the-end-of-the-blue-light",
    "channel": "final-sale",
    "topic": "Kmart and the end of the blue light",
-   "status": "active",
+   "status": "done",
    "added": "2027-01-01",
-   "started": "2027-01-01T21:38:39.545Z"
+   "started": "2027-01-01T21:38:39.545Z",
+   "doneAt": "2027-01-02"
   }
  ]
 }
