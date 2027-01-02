@@ -108,7 +108,7 @@
    "error": null,
    "request": null,
    "note": "approved online",
-   "at": "2027-01-01T19:13:51.379Z"
+   "at": "2027-01-02T08:03:45.670Z"
   },
   "delivery": {
    "status": "done",
@@ -322,7 +322,12 @@
    "at": "2027-01-01T19:25:17.035Z",
    "stage": "mix",
    "note": "mixed in the cloud (-14 LUFS, no watermark)"
+  },
+  {
+   "at": "2027-01-02T08:03:45.670Z",
+   "stage": "approve_draft",
+   "note": "approved online"
   }
  ],
- "updated": "2027-01-01T19:25:32.851Z"
+ "updated": "2027-01-02T08:03:45.670Z"
 }

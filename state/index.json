@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:30:44.817Z",
+ "updated": "2027-01-02T08:04:16.623Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4164,10 +4164,10 @@
    "slug": "final-sale--sears-the-store-that-sold-everything-even-houses",
    "channel": "final-sale",
    "topic": "Sears: the store that sold everything, even houses",
-   "status": "active",
+   "status": "uploaded",
    "added": "2026-12-31",
-   "youtube": null,
-   "uploadedAt": null,
+   "youtube": "https://youtu.be/OqIDk4a6i30",
+   "uploadedAt": "2027-01-02",
    "stages": {
     "research": "done",
     "script": "done",
@@ -4189,7 +4189,7 @@
    "who": null,
    "error": null,
    "title": "Sears Sold Houses by Mail. Now Only 5 Stores Are Left",
-   "updated": "2027-01-01T19:25:32.851Z",
+   "updated": "2027-01-02T08:03:45.670Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--sears-the-store-that-sold-everything-even-houses/draft-preview.mp4",
    "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--sears-the-store-that-sold-everything-even-houses/final-sale--sears-the-store-that-sold-everything-even-houses.mp4"
   },

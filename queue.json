@@ -1052,9 +1052,11 @@
    "slug": "final-sale--sears-the-store-that-sold-everything-even-houses",
    "channel": "final-sale",
    "topic": "Sears: the store that sold everything, even houses",
-   "status": "active",
+   "status": "uploaded",
    "added": "2026-12-31",
-   "started": "2026-12-31T17:32:54.400Z"
+   "started": "2026-12-31T17:32:54.400Z",
+   "uploadedAt": "2027-01-02",
+   "youtube": "https://youtu.be/OqIDk4a6i30"
   },
   {
    "slug": "bumi-aneh--wae-rebo",
