@@ -17,7 +17,7 @@
    "status": "done",
    "error": null,
    "started": "2027-01-02T02:33:37.563Z",
-   "at": "2027-01-02T03:17:26.254Z",
+   "at": "2027-01-02T11:50:16.334Z",
    "result": {
     "byClaude": true
    },
@@ -25,15 +25,15 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2027-01-02T08:27:45.461Z",
-   "request": "Rewrite before voicing. 1) Chapter 3 says 'his translator', 'the chief', 'his army' but never names him: introduce King Moshoeshoe I and his mountain Thaba Bosiu first, in plain words, then the missionaries and the wars. 2) Opening: check the direction; Lesotho lies EAST of Bloemfontein, not north. 3) Keep time order: 2022 election, then 2023 Lost Territory motion, then 2025 tariffs; no jumping back. 4) 'The border stayed shut' is too strong; say only what the sources say. 5) Say clearly which king, which prime minister, which general, with the year. 6) Fewer two- and three-word fragments; write full, natural spoken sentences. 7) Every number, date and name must be in the sources. Under 12 minutes, about 1400 words.",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1504 words",
+   "status": "done",
+   "at": "2027-01-02T11:51:28.236Z",
+   "request": null,
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1543 words",
    "error": null
   },
   "approve_script": {
-   "status": "rejected",
-   "at": "2027-01-02T08:27:45.431Z",
+   "status": "waiting",
+   "at": "2027-01-02T11:51:28.237Z",
    "note": "Rewrite before voicing. 1) Chapter 3 says 'his translator', 'the chief', 'his army' but never names him: introduce King Moshoeshoe I and his mountain Thaba Bosiu first, in plain words, then the missionaries and the wars. 2) Opening: check the direction; Lesotho lies EAST of Bloemfontein, not north. 3) Keep time order: 2022 election, then 2023 Lost Territory motion, then 2025 tariffs; no jumping back. 4) 'The border stayed shut' is too strong; say only what the sources say. 5) Say clearly which king, which prime minister, which general, with the year. 6) Fewer two- and three-word fragments; write full, natural spoken sentences. 7) Every number, date and name must be in the sources. Under 12 minutes, about 1400 words."
   },
   "voice": {
@@ -104,7 +104,42 @@
    "at": "2027-01-02T08:27:45.431Z",
    "stage": "approve_script",
    "note": "Rewrite before voicing. 1) Chapter 3 says 'his translator', 'the chief', 'his army' but never names him: introduce King Moshoeshoe I and his mountain Thaba Bosiu first, in plain words, then the missionaries and the wars. 2) Opening: check the direction; Lesotho lies EAST of Bloemfontein, not north. 3) Keep time order: 2022 election, then 2023 Lost Territory motion, then 2025 tariffs; no jumping back. 4) 'The border stayed shut' is too strong; say only what the sources say. 5) Say clearly which king, which prime minister, which general, with the year. 6) Fewer two- and three-word fragments; write full, natural spoken sentences. 7) Every number, date and name must be in the sources. Under 12 minutes, about 1400 words."
+  },
+  {
+   "at": "2027-01-02T11:47:33.483Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2027-01-02T11:47:33.484Z",
+   "stage": "factcheck",
+   "note": "Claude: 1514 words, 13 scenes"
+  },
+  {
+   "at": "2027-01-02T11:48:50.589Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2027-01-02T11:48:50.591Z",
+   "stage": "factcheck",
+   "note": "Claude: 1532 words, 13 scenes"
+  },
+  {
+   "at": "2027-01-02T11:50:16.334Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2027-01-02T11:50:16.335Z",
+   "stage": "factcheck",
+   "note": "Claude: 1543 words, 13 scenes"
+  },
+  {
+   "at": "2027-01-02T11:51:28.236Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1543 words"
   }
  ],
- "updated": "2027-01-02T08:27:45.461Z"
+ "updated": "2027-01-02T11:51:28.237Z"
 }

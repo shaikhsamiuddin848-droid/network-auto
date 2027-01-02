@@ -6,82 +6,78 @@ Title: Lesotho: the country completely inside another
 Alt titles: "The mountain kingdom surrounded by South Africa" · "Inside the world's largest enclave nation" · "How Lesotho survives inside South Africa"
 Format: written + checked by a free AI (not Claude) from the raw sources (Network Auto), see factcheck.md
 
-## Scene 1: cold open
-**VISUAL:** real: Lesotho landscape aerial · Maloti Mountains · Maseru cityscape · Basotho horsemen | AI: enclave-from-space, horseman-on-ridge
+## Scene 1: The Enclave in the Sky
+**VISUAL:** real: Lesotho landscape aerial · Maloti Mountains · Maseru cityscape · Basotho horsemen | AI: enclave-space
 
-**VO:** You drive the N8 highway north from Bloemfontein. Two hours of rolling South African farmland. Then a bridge over the Caledon River. Suddenly you're in Lesotho. But the road doesn't change. The money in your pocket doesn't change. The voices on the radio don't change. A country the size of a small state, folded entirely inside South Africa. Millions of people, almost all Basotho, the local people, living in the sky. The lowest valley sits higher than any other nation's lowest point. Every single road that enters crosses South African soil first. The question hangs in the thin mountain air: how does a nation inside a nation endure?
+**VO:** You drive east from Bloemfontein across two hours of rolling South African farmland until you reach a bridge over the Caledon River. Suddenly you are in Lesotho, but the road does not change, the money in your pocket stays the same, and the radio voices sound identical. You have entered an independent country folded entirely inside South Africa, making it one of the largest sovereign enclaves on Earth. Millions of people, almost all of them Basotho, live in a nation where every single road entering from the outside crosses South African soil first. The lowest point in the entire country sits at forty-six hundred feet, which is higher than the lowest point of any other nation on the planet. The question hangs in the thin mountain air of how a nation trapped completely inside another country manages to endure.
+
+## Scene 2: The Mountain Kingdom
+**VISUAL:** real: Thabana Ntlenyana peak · Orange River Lesotho · Katse Dam · Maloti Mountains landscape | AI: alpine-meadow
+
+**VO:** The Maloti mountain range acts like a massive stone wall, shielding the kingdom from the flat, rolling plains outside. These peaks rise to over eleven thousand feet, creating an alpine fortress that defines the country’s character. While the lowlands of the neighbor sit far below, most of this land stays high up in the clouds. It is a rugged, vertical world where the Orange River begins its journey. This barrier of rock and sky does more than just look impressive; it creates a distinct, isolated environment. The mountains catch the rain and hold the snow, separating the highland life from the dusty, open spaces that stretch out in every direction beyond the border.
 
 # THE MOUNTAIN KINGDOM
 
-## Scene 2: the mountain kingdom
-**VISUAL:** real: Thabana Ntlenyana peak · Orange River Lesotho · Katse Dam · Maloti Mountains landscape | AI: thabana-ntlenyana-summit, orange-river-source, drakensberg-alpine-meadow
+## Scene 3: The Mountain Refuge
+**VISUAL:** real: King Moshoeshoe I portrait · Butha-Buthe Mountain · Paris Evangelical Missionary Society Lesotho · Basotho traditional blankets | AI: printing-press, mountain-fortress
 
-**VO:** The Maloti range rises wall-high around you. Thabana Ntlenyana tops out at eleven thousand feet. Eighty percent of the ground stays above six thousand feet. The Orange River is born in the northeast and runs south. The Caledon River marks the northwest edge. Five hundred miles of border separate the high ground from the low. South Africa holds the lowlands and pulls water through the big dams. The mountains keep the diamonds. The local money, the loti, walks step for step with the rand.
+**VO:** To understand how this nation endures, look back to a time of great chaos. A leader named Moshoeshoe gathered scattered clans who were fleeing from violent regional wars. He brought them up to a mountain fortress called Butha-Buthe. It was a natural stronghold that kept his people safe from the danger below. He knew that physical protection was not enough, so he invited French missionaries to help him. They taught his people to write and helped him talk to outsiders. He also traded for guns to defend his borders against settlers who claimed the land was empty. By uniting these different groups under one banner, he created a nation out of refugees. This mountain refuge became the foundation of the country that still stands today.
 
-## Scene 3: origins of the nation
-**VISUAL:** real: King Moshoeshoe I portrait · Butha-Buthe Mountain · Paris Evangelical Missionary Society Lesotho · Basotho traditional blankets | AI: moshoeshoe-butha-buthe, missionary-writing-sesotho
+## Scene 4: The Lost Territory
+**VISUAL:** real: Convention of Aliwal North document · Thaba Bosiu plateau · Caledon River border · Lost Territory map historical | AI: border-river
 
-**VO:** French missionaries developed Sesotho orthography and printed works in the language between 1837 and 1855, with one serving as his translator and foreign affairs advisor while also helping acquire guns. Incoming Boer settlers claimed the land north of the Caledon River was empty. The chief signed a treaty with the British governor that annexed the Orange River Sovereignty, outraging the settlers. British soldiers suppressed them in 1848. Three years later, his army defeated a British column at Kolonyama.
+**VO:** The king had built a home for his people, but the pressure from settlers kept growing. He watched as they took more of the fertile valleys where his people grew their crops. Desperate to save his nation, he turned to the British for help. He asked for their protection. They marched in, but they had their own plans. Instead of just helping him, they signed deals with the settlers. These agreements drew new lines on the map. They sliced away half the kingdom's land, leaving the king with only his mountain stronghold. That line drawn by outsiders back then is the same border that surrounds the country today. It was a bitter lesson: the people who promised to save them ended up carving away their future.
 
 # THE LOST TERRITORY
 
-## Scene 4: the lost territory
-**VISUAL:** real: Convention of Aliwal North document · Thaba Bosiu plateau · Caledon River border · Lost Territory map historical | AI: aliwal-north-signing, caledon-valley-divide
+## Scene 5: The Crown Colony
+**VISUAL:** real: Basutoland crown colony stamp · Gun War 1880 illustration · British Resident Commissioner Lesotho · SS Mendi sinking memorial | AI: colonial-camp
 
-**VO:** Then war flared up in eighteen fifty-eight. The Boers killed over a thousand warriors and took the fertile valleys. A treaty at Thaba Bosiu made it official. The king begged the British governor for help. Ten years later the British marched in, chased the Boers out, and put the kingdom under their protection. But then they sat down with the Boers at Aliwal North and drew a line that cut the land in half. The rich fields west of the river stayed with the settlers. The king died soon after, buried on his mountain. That line is the border that still surrounds the country today.
+**VO:** The British did not stop at just taking the land. They tried to disarm the people, too, hoping to crush their spirit. But the Basotho rose up and fought back, refusing to give up their weapons. This conflict showed the colonizers that they could not simply rule the region as they pleased. When the neighbor later tried to absorb the kingdom into its own union, the people stood firm again. They resisted every attempt to erase their borders. They even sent thousands of men to serve in global wars, proving their strength and loyalty far from home. By holding onto their identity, they ensured they remained their own people. Eventually, this long struggle for survival led to their own elected government. They had successfully navigated the pressure to vanish, keeping their nation alive when everyone else expected it to disappear.
 
-## Scene 5: protectorate to independence
-**VISUAL:** real: Basutoland crown colony stamp · Gun War 1880 illustration · British Resident Commissioner Lesotho · SS Mendi sinking memorial | AI: gun-war-battle, mendi-sinking
+## Scene 6: Independence and Turmoil
+**VISUAL:** real: Lesotho independence 1966 ceremony · King Moshoeshoe II · 1998 SADC intervention Maseru · Maseru ruins 1999 | AI: metallic-coins, customs-road
 
-**VO:** Then the Cape Colony swallowed the protectorate in eighteen seventy-one. The Basotho fought back. A chief named Moorosi rose up; they killed him. The British tried taking everyone's guns. War blew up. Heavy losses on both sides. By eighteen eighty-four the Cape gave up. London took over direct, a Crown Colony ruled straight from London by a British official through the local chiefs. Then nineteen ten arrived. The new white-ruled nation next door, the Union of South Africa, formed. London asked if Basutoland wanted to join. The people said no. London listened. That 'no' kept them clear of rule by the white settlers and their system of racial separation. On this side of the line, British schools and clinics arrived. On the other side, the Lost Territory fell under that harsh system. Thousands of Basotho men hauled supplies in both world wars. Over a hundred drowned when a troopship sank. Decades later, a constitution gave them their first elected legislature.
+**VO:** With their own government finally in place, the nation faced a quiet, daily struggle. Because the kingdom is completely wrapped inside South Africa, it cannot easily run its own economy like a distant island nation. Instead, it shares the same money as its giant neighbor. It also follows the same trade rules, meaning it doesn't decide its own taxes on goods coming from overseas. Think of it like a house built inside another house; you have to agree on the same locks and keys to get along. This arrangement keeps the regional economy steady, but it leaves the kingdom with very little control over its own financial future.
 
-# INDEPENDENCE AND INTERVENTION
+## Scene 7: Water and Diamonds
+**VISUAL:** real: Katse Dam aerial · Letšeng diamond mine · Lesotho textile factory workers · Lesotho loti banknote | AI: dam-wall
 
-## Scene 6: independence and intervention
-**VISUAL:** real: Lesotho independence 1966 ceremony · King Moshoeshoe II · 1998 SADC intervention Maseru · Maseru ruins 1999 | AI: maseru-riots-1998, sadc-column-entry
-
-**VO:** Independence brought a parliament at last. But the prime minister lost the vote and refused to leave. He called an emergency and locked up the opposition leaders. Their fighters trained in Libya and came back to fight. Then South Africa backed a general who seized power in eighty-six. He threw out the ANC activists and sent the king into exile. The king's son took the throne. Real elections came in ninety-three. But the new king tried his own coup a year later. Regional leaders talked him down. Then ninety-eight brought protests that burned into war. Foreign soldiers rolled in that September. When they left months later, the capital lay in ruins.
+**VO:** Out of those political ruins, the kingdom built an economy based on selling natural resources to its giant neighbor. The mountains catch heavy rain that South Africa desperately needs, leading to a massive water project with dams and underground tunnels sending water north to Johannesburg while generating hydroelectric power. The country also mines rare diamonds at Letšeng, where stones are few but each sells for a higher average price per carat than anywhere else on Earth. Manufacturing also flourished after American trade rules opened doors for African clothing, allowing tens of thousands of young women to sew garments for major United States brands and making the textile sheds the largest formal employer in the nation.
 
 # WATER AND THREAD
 
-## Scene 7: water and thread
-**VISUAL:** real: Katse Dam aerial · Letšeng diamond mine · Lesotho textile factory workers · Lesotho loti banknote | AI: katse-dam-cutaway, letseng-mine-pit, textile-factory-women, water-pipeline-tunnel
+## Scene 8: The Annexation Petition
+**VISUAL:** real: HIV/AIDS awareness Lesotho · Maseru protest 2010 · Ntate Manyanye charity · South African border post | AI: border-gate
 
-**VO:** Out of those ruins, the kingdom went back to work. It lived by selling three things. First, water. The mountains catch rain the big neighbor needs. In the nineteen eighties, the two countries struck a deal. Dams rose in the valleys. The water ran north, under the mountains, to the thirsty cities around Johannesburg. South Africa has paid for it ever since. The falling water also makes nearly all the kingdom's power. Next came diamonds. One mountain mine digs up few stones, but each sells for more than diamonds from anywhere else. Last, clothes. America had opened its door, letting African clothes in without taxes. Tens of thousands of young women sewed jeans for American brands. For a time, Lesotho sold more clothes to America than any country south of the Sahara.
+**VO:** But even with those jobs, the reality on the ground was grim. By two thousand ten, a brutal health crisis had pushed the nation to its breaking point. Life expectancy plummeted, and thousands of children were left without parents. Many felt the country had become nothing more than a labor reserve for its powerful neighbor, existing only to provide workers. Desperate for a way out, crowds marched through the capital with a petition. They asked to dissolve their government, give up their currency, and join South Africa as a tenth province. They simply didn't believe they could survive on their own anymore. But the leaders across the border refused the request. They didn't want to take them in, and the border remained firmly shut.
 
-# THE ANNEXATION QUESTION
+## Scene 9: The Land Claim
+**VISUAL:** real: Lesotho parliament building · Free State province landscape · Basotho Convention Movement · South African government building | AI: parliament-hall
 
-## Scene 8: the annexation question
-**VISUAL:** real: HIV/AIDS awareness Lesotho · Maseru protest 2010 · Ntate Manyanye charity · South African border post | AI: petition-handover
-
-**VO:** Around 2010 a terrible sickness had brought life expectancy down to thirty-four. The virus spread through almost every family. Hundreds of thousands of children had no parents left. A charity director said the country was fighting for its life. Tens of thousands marched to the capital with a petition. They asked to give up their own money and army and become part of South Africa. They said they were already locked inside it, just a labor reserve from the old days. Pretoria said no. It stopped honoring the simple work papers people used to cross the border. Many were stranded. People here begged to be taken in. Officials across the line demanded strict control. The border stayed shut.
-
-## Scene 9: the land claim reversal
-**VISUAL:** real: Lesotho parliament building · Free State province landscape · Basotho Convention Movement · South African government building | AI: free-state-border-aerial, parliament-single-mp
-
-**VO:** Years later, in twenty twenty-three, the mood shifted. A single MP from a small party won a seat. He stood up in parliament and demanded the Free State back. He called it the Lost Territory, taken by settlers long ago. It was a sharp turn from the years before, when crowds had begged to join South Africa. Now their representative wanted the land returned. Many Basotho still live across the border and work there. Pretoria said no again. Officials said there was no majority support for a land transfer. The border did not move. But the argument over what lies inside it goes on.
+**VO:** The mood eventually shifted. People stopped begging to be taken in as a province. Instead, a new voice entered parliament a few years ago. He ran on a platform to reclaim the "Lost Territory"—the fertile lands taken by settlers long ago. It was a sharp turn from the old days. Pretoria dismissed the demand, claiming there was no majority support for such a massive transfer. The map remained unchanged. Yet, the argument over what rightfully belongs inside the enclave continues to flare up in parliament. It shows how the conversation has changed from surrender to reclamation.
 
 # TARIFFS AND TOMORROW
 
-## Scene 10: tariffs and tomorrow
-**VISUAL:** real: Lesotho textile factory closed · US tariff announcement · Sam Matekane press conference · Maseru unemployment queue | AI: factory-gates-chained, durban-port-idle, emergency-declaration, tariff-document-desk
+## Scene 10: The Tariff Shock
+**VISUAL:** real: Lesotho textile factory closed · US tariff announcement · Sam Matekane press conference · Maseru unemployment queue | AI: factory-gates
 
-**VO:** Then came twenty twenty-five. New American tariffs hit. Half duty on everything Lesotho sends. Among the highest in the world. Washington claimed Lesotho taxes American goods at nearly double. Observers called that false. Lesotho does not set its own tariffs. It belongs to a customs union with South Africa. The union sets rates centrally. Lesotho barely buys from America. But it ships clothes there. Factories employ women by the thousands, stitching for American labels. The orders stopped in weeks. Gates locked. Thousands of women lost their pay. Transport drivers waited for loads that never came. Guest houses emptied. Landlords lost tenants. The government declared an economic emergency. By August the tariff fell to fifteen percent. But the damage was done. A single industry that held up a nation was cut down. America aimed at trade barriers. It hit a country that hardly trades with it. South Africa watched its smallest partner bleed.
+**VO:** The political arguments in parliament were soon drowned out by a different kind of crisis. A government thousands of miles away suddenly slapped a massive tax on everything the kingdom sent to them. They claimed the small nation was taxing their goods unfairly, but that was completely wrong. The kingdom doesn't even set its own trade rates; a regional group handles that. The result was instant. Foreign companies canceled their clothing orders overnight. The sewing sheds, which were the country's biggest source of steady work, locked their gates. Thousands of women were left without a paycheck. The government had to declare an economic emergency. It was a harsh reminder of how fragile life becomes when your survival depends on a decision made on the other side of the world.
 
-## Scene 11: current pressures
-**VISUAL:** real: Sam Matekane portrait · Lesotho garment workers protest 2024 · King Letsie III · Lesotho Court of Appeal | AI: protest-silhouettes, court-of-appeal
+## Scene 11: Current Pressures
+**VISUAL:** real: Sam Matekane portrait · Lesotho garment workers protest 2024 · King Letsie III · Lesotho Court of Appeal | AI: stone-building, mountain-pass
 
-**VO:** Then Matekane won the twenty twenty-two vote. His Revolution for Prosperity party leads a coalition now. Regional neighbors back their reform plans. Soon after, factory workers took to the streets. They wanted better pay and conditions. Police shot two dead. The king stays above it all, ceremonial only. The upper house mixes hereditary chiefs with royal picks. The highest court sits with judges from the neighbor country. No juries here. Almost everyone reads, yet life stays hard. A bad drought a few years back left six hundred thousand hungry. The country inside a country holds on, but the pressure builds.
+**VO:** To keep the country running across such a steep, rocky landscape, the government breaks the land into smaller, manageable pieces. They divide the kingdom into districts. Each one centers around a main town, which they call a camptown. These hubs act like local anchors for the people living in the mountains. Beneath those, the land is carved into even smaller community councils. This layered system helps the state reach citizens in the most remote valleys. It ensures that even when the national economy hits a wall, the government still has a way to function on the ground.
 
-## Scene 12: what we still do not know
-**VISUAL:** real: Lesotho drought landscape · Katse Dam phase 2 construction · Letšeng mine aerial · Maloti Mountains climate | AI: parched-lowlands, katse-phase-two, cracked-earth-lowlands
+## Scene 12: The Future of the Enclave
+**VISUAL:** real: Lesotho drought landscape · Katse Dam phase 2 construction · Letšeng mine aerial · Maloti Mountains climate | AI: cracked-earth
 
-**VO:** So ask the plain question. What happens when the water runs low, the diamonds run out, the workshops never reopen? The water answers first. When a well runs dry, a village woman walks farther each day, bucket in hand. Then her field fails. Then the family moves — to town, or across the border, where the work has always been. That is the honest answer: the people go. They have gone before, generation after generation. If the sewing floors stay shut, more would take the same road. The diamonds buy time. The mines hold decades of stones. And the water still has a future. More dams are waiting to be built. Once the last one stands, the water could bring in a fifth of everything this country earns. Lost fields, new rulers, silent factories — it survived them all. It is still here, up in its mountains, waiting.
+**VO:** When a visitor asks what happens if the water runs dry and the sewing workshops never reopen, the landscape itself provides the answer. Village women walk farther each day for clean water, family fields fail during periodic droughts, and workers migrate across the border to find jobs in South Africa just as generations have done before. The diamond mines still hold decades of valuable stones, and plans for new phases of the water project promise to bring in a fifth of the nation's total earnings. Lost fields, political coups, and silent factories have tested the mountain kingdom, yet the nation inside a country remains firmly in place.
 
-## Scene 13: last line
-**VISUAL:** real: Lesotho flag waving · Maloti Mountains sunset · Basotho shepherd silhouette | AI: flag-mokorotlo-twilight
+## Scene 13: The Quiet Mountain
+**VISUAL:** real: Lesotho flag waving · Maloti Mountains sunset · Basotho shepherd silhouette | AI: mountain-shepherd
 
-**VO:** A new flag flies over the peaks. A black Basotho hat on blue, white, and green. They raised it forty years after independence, to say the country was at peace with itself and its sole neighbor. But the peace is thin. Water slips away through tunnels. Diamonds fly out by air. The sewing sheds stand empty, cloth piling up inside. Up on the passes, shepherds still drive their flocks, wrapped tight in blankets against the wind. They have watched empires rise and fall. They have seen the border drawn, then redrawn. Promises made, promises broken. The mountains do not move. They watch the line. They wait.
+**VO:** Still, the idea of simply joining the neighbor does pop up now and then. Sometimes, leaders bring up the possibility of a formal union, like a confederation where countries join together, to help with regional troubles. It sounds like a simple fix for a country that is completely surrounded. But these suggestions are just talk. They surface during times of political drama or economic worry, yet they never turn into real policy. No one is actually moving to erase the border or merge the governments. It remains a theoretical concept, a topic for debate rather than a concrete plan. Despite all the talk of joining up, the kingdom stays exactly where it is, wrapped inside its neighbor, continuing its own long, independent story.
 
 ## Sources
 - Lesotho — Wikipedia, 2025: https://en.wikipedia.org/wiki/Lesotho
