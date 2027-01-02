@@ -1,0 +1,63 @@
+{
+ "slug": "bumi-aneh--lake-toba-the-supervolcano-lake",
+ "channel": "bumi-aneh",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T04:06:12.123Z",
+   "at": "2027-01-02T04:07:19.930Z",
+   "result": {
+    "sources": 9,
+    "facts": false
+   },
+   "seconds": 66
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T04:07:19.930Z",
+   "at": "2027-01-02T04:07:21.201Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-02T04:07:21.201Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-02T04:07:21.201Z"
+}

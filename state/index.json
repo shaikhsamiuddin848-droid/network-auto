@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:04:27.712Z",
+ "updated": "2027-01-02T04:07:28.704Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4883,6 +4883,39 @@
    "error": null,
    "title": null,
    "updated": "2027-01-02T03:42:18.193Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "bumi-aneh--lake-toba-the-supervolcano-lake",
+   "channel": "bumi-aneh",
+   "topic": "Lake Toba: the supervolcano lake",
+   "status": "active",
+   "added": "2027-01-02",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2027-01-02T04:07:21.201Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2027-01-02T04:07:21.201Z",
    "preview": null,
    "final": null
   }
