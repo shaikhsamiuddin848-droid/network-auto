@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Woolworth",
+  "url": "https://en.wikipedia.org/wiki/Woolworth",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Woolworths (Australia)",
+  "url": "https://en.wikipedia.org/wiki/Woolworths_(Australia)",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Woolworths (United Kingdom)",
+  "url": "https://en.wikipedia.org/wiki/Woolworths_(United_Kingdom)",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "JERSEYANA; Woolworth in New Jersey: A Love-Hate Relationship",
+  "url": "https://www.nytimes.com/1999/12/05/nyregion/jerseyana-woolworth-in-new-jersey-a-love-hate-relationship.html?pagewanted=all&src=pm",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Chain by Chain, Woolworth Reinvents Itself",
+  "url": "https://www.nytimes.com/1992/12/13/business/chain-by-chain-woolworth-reinvents-itself.html",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Woolworths: the rise and fall of the department store empire",
+  "url": "https://www.theguardian.com/business/2008/nov/19/woolworths-retail-department-stores",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Robert L. Jennings, Executive, 64",
+  "url": "https://www.nytimes.com/1993/04/18/obituaries/robert-l-jennings-executive-64.html",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "COMPANY NEWS; WOOLWORTH PLANS TO CHANGE ITS NAME TO VENATOR GROUP",
+  "url": "https://www.nytimes.com/1998/04/03/business/company-news-woolworth-plans-to-change-its-name-to-venator-group.html",
+  "file": "web-8.md"
+ }
+]

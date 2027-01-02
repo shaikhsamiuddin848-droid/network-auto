@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:30:12.399Z",
+ "updated": "2027-01-02T02:12:18.993Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4621,6 +4621,39 @@
    "updated": "2027-01-02T00:29:24.414Z",
    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--kmart-and-the-end-of-the-blue-light/draft-preview.mp4",
    "final": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--kmart-and-the-end-of-the-blue-light/final-sale--kmart-and-the-end-of-the-blue-light.mp4"
+  },
+  {
+   "slug": "final-sale--woolworth-s-how-the-five-and-dime-died",
+   "channel": "final-sale",
+   "topic": "Woolworth's: how the five-and-dime died",
+   "status": "active",
+   "added": "2027-01-02",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2027-01-02T02:12:12.969Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2027-01-02T02:12:12.969Z",
+   "preview": null,
+   "final": null
   }
  ]
 }
