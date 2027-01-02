@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:29:35.781Z",
+ "updated": "2027-01-02T03:32:28.467Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4817,6 +4817,39 @@
    "error": null,
    "title": null,
    "updated": "2027-01-02T03:21:43.790Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "planeta-extrano--the-marble-caves-of-general-carrera-lake",
+   "channel": "planeta-extrano",
+   "topic": "The Marble Caves of General Carrera Lake",
+   "status": "active",
+   "added": "2027-01-02",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2027-01-02T03:32:22.572Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2027-01-02T03:32:22.572Z",
    "preview": null,
    "final": null
   }

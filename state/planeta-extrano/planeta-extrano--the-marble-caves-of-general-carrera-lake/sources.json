@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "General Carrera Lake",
+  "url": "https://en.wikipedia.org/wiki/General_Carrera_Lake",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "es",
+  "title": "Lago Buenos Aires/General Carrera",
+  "url": "https://es.wikipedia.org/wiki/Lago_Buenos_Aires/General_Carrera",
+  "file": "wiki-es-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "List of enclaves and exclaves",
+  "url": "https://en.wikipedia.org/wiki/List_of_enclaves_and_exclaves",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "List of oldest continuously inhabited cities",
+  "url": "https://en.wikipedia.org/wiki/List_of_oldest_continuously_inhabited_cities",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "The Marble Caves (Cavernas de Mármol) | Wondermondo",
+  "url": "http://www.wondermondo.com/Countries/SA/Chile/Aisen/CapillaDelMarmol.htm",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Una “fiebre del oro” junto al mayor lago de la Patagonia",
+  "url": "https://elpais.com/elpais/2019/03/25/planeta_futuro/1553527543_953319.html",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "GeoHack - General Carrera Lake",
+  "url": "https://geohack.toolforge.org/geohack.php?pagename=General_Carrera_Lake&params=46_26_15_S_71_42_54_W_type:waterbody_region:CL",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Campamento Minero Puerto Cristal",
+  "url": "https://www.monumentos.gob.cl/monumentos/monumentos-historicos/campamento-minero-puerto-cristal",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Delta size variability at Lake General Carrera, Patagonia",
+  "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-71062022000200147",
+  "file": "web-9.md"
+ }
+]
