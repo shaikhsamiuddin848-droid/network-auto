@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:21:50.515Z",
+ "updated": "2027-01-02T03:29:35.781Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -3801,10 +3801,10 @@
    "slug": "crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim",
    "channel": "crooked-borders",
    "topic": "Bir Tawil: the land two countries refuse to claim",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-30",
-   "youtube": null,
-   "uploadedAt": null,
+   "youtube": "https://youtu.be/nu-Y1kcVRAQ",
+   "uploadedAt": "2027-01-02",
    "stages": {
     "research": "done",
     "script": "done",

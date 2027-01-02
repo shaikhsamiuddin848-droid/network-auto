@@ -941,10 +941,12 @@
    "slug": "crooked-borders--bir-tawil-the-land-two-countries-refuse-to-claim",
    "channel": "crooked-borders",
    "topic": "Bir Tawil: the land two countries refuse to claim",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-30",
    "started": "2026-12-30T01:10:44.016Z",
-   "doneAt": "2027-01-01"
+   "doneAt": "2027-01-01",
+   "uploadedAt": "2027-01-02",
+   "youtube": "https://youtu.be/nu-Y1kcVRAQ"
   },
   {
    "slug": "planeta-extrano--roraima-the-island-in-the-sky",
