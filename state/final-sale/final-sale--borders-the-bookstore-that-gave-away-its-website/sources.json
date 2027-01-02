@@ -1,0 +1,61 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Borders (retailer)",
+  "url": "https://en.wikipedia.org/wiki/Borders_(retailer)",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Border",
+  "url": "https://en.wikipedia.org/wiki/Border",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Scottish Borders",
+  "url": "https://en.wikipedia.org/wiki/Scottish_Borders",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Borders shares dive on cashflow concerns",
+  "url": "https://www.bbc.co.uk/news/business-12097769",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "By the Book",
+  "url": "http://www.northwestern.edu/magazine/northwestern/winter2001/features/bythebook/index.htm",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Borders poised for bankruptcy in US",
+  "url": "https://www.theguardian.com/business/2011/feb/13/borders-bankruptcy-on-cards-in-us",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Borders Picks Najafi Companies as Lead Bidder",
+  "url": "https://archive.nytimes.com/dealbook.nytimes.com/2011/06/30/borders-picks-najafi-companies-as-lead-bidder/",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Borders Faces Liquidation After Takeover Bid's Rejection",
+  "url": "https://archive.nytimes.com/dealbook.nytimes.com/2011/07/13/borders-faces-liquidation-after-takeover-bids-rejectionthe-borders-group-was-dealt-a-potentially-lethal-blow-on-wednesday-when-a-committee-of-its-unsecured-creditors-rejected-a-proposed-takeover-by/?ref=business",
+  "file": "web-8.md"
+ }
+]

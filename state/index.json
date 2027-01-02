@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:18:12.326Z",
+ "updated": "2027-01-02T03:21:50.515Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4784,6 +4784,39 @@
    "error": null,
    "title": null,
    "updated": "2027-01-02T02:54:24.029Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "final-sale--borders-the-bookstore-that-gave-away-its-website",
+   "channel": "final-sale",
+   "topic": "Borders: the bookstore that gave away its website",
+   "status": "active",
+   "added": "2027-01-02",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2027-01-02T03:21:43.790Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2027-01-02T03:21:43.790Z",
    "preview": null,
    "final": null
   }
