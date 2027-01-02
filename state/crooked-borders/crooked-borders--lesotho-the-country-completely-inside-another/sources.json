@@ -11,51 +11,58 @@
   "id": "S2",
   "kind": "wikipedia",
   "lang": "en",
-  "title": "Lesotho national football team",
-  "url": "https://en.wikipedia.org/wiki/Lesotho_national_football_team",
-  "file": "wiki-en-2.txt"
- },
- {
-  "id": "S3",
-  "kind": "wikipedia",
-  "lang": "en",
   "title": "Flag of Lesotho",
   "url": "https://en.wikipedia.org/wiki/Flag_of_Lesotho",
   "file": "wiki-en-3.txt"
  },
  {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Geography of Lesotho",
+  "url": "https://en.wikipedia.org/wiki/Geography_of_Lesotho",
+  "file": "more-9.txt"
+ },
+ {
   "id": "S4",
-  "kind": "web",
-  "title": "Key Development Forecasts for Lesotho",
-  "url": "http://www.ifs.du.edu/ifs/frm_CountryProfile.aspx?Country=LS",
-  "file": "web-4.md"
+  "kind": "wikipedia",
+  "title": "Lesotho–South Africa relations",
+  "url": "https://en.wikipedia.org/wiki/Lesotho%E2%80%93South_Africa_relations",
+  "file": "more-11.txt"
  },
  {
   "id": "S5",
-  "kind": "web",
-  "title": "An Ecoregion-Based Approach to Protecting Half the Terrestrial Realm",
-  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5451287",
-  "file": "web-5.md"
+  "kind": "wikipedia",
+  "title": "History of Lesotho",
+  "url": "https://en.wikipedia.org/wiki/History_of_Lesotho",
+  "file": "more-12.txt"
  },
  {
   "id": "S6",
-  "kind": "web",
-  "title": "Sexual violence in Lesotho - PubMed",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/17209284",
-  "file": "web-6.md"
+  "kind": "wikipedia",
+  "title": "Economy of Lesotho",
+  "url": "https://en.wikipedia.org/wiki/Economy_of_Lesotho",
+  "file": "more-13.txt"
  },
  {
   "id": "S7",
-  "kind": "web",
-  "title": "Cabinet - Government of Lesotho",
-  "url": "https://www.gov.ls/cabinet/",
-  "file": "web-7.md"
+  "kind": "wikipedia",
+  "title": "List of enclaves and exclaves",
+  "url": "https://en.wikipedia.org/wiki/List_of_enclaves_and_exclaves",
+  "file": "more-16.txt"
  },
  {
   "id": "S8",
   "kind": "web",
-  "title": "Inside FIFA",
-  "url": "https://www.fifa.com/about-fifa/associations/LES",
-  "file": "web-8.md"
+  "title": "theguardian.com/world/2010/jun/06/lesotho-independence-south-africa",
+  "url": "https://www.theguardian.com/world/2010/jun/06/lesotho-independence-south-africa",
+  "file": "more-28.md"
+ },
+ {
+  "id": "S9",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Enclave and exclave",
+  "url": "https://en.wikipedia.org/wiki/Enclave_and_exclave",
+  "file": "answer-9.txt"
  }
 ]

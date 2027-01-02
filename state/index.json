@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:54:30.050Z",
+ "updated": "2027-01-02T03:17:36.710Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4699,8 +4699,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4711,13 +4711,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-02T02:33:38.759Z",
-   "stage": "factcheck",
+   "since": "2027-01-02T03:17:28.661Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2027-01-02T02:33:38.759Z",
+   "title": "Lesotho: the country completely inside another",
+   "updated": "2027-01-02T03:17:28.661Z",
    "preview": null,
    "final": null
   },

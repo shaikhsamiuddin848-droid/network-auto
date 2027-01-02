@@ -17,18 +17,23 @@
    "status": "done",
    "error": null,
    "started": "2027-01-02T02:33:37.563Z",
-   "at": "2027-01-02T02:33:38.758Z",
+   "at": "2027-01-02T03:17:26.254Z",
    "result": {
     "byClaude": true
    },
-   "seconds": 0
+   "seconds": 0,
+   "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2027-01-02T02:33:38.759Z"
+   "status": "done",
+   "at": "2027-01-02T03:17:28.659Z",
+   "request": null,
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1504 words",
+   "error": null
   },
   "approve_script": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2027-01-02T03:17:28.661Z"
   },
   "voice": {
    "status": "todo"
@@ -58,6 +63,42 @@
    "status": "todo"
   }
  },
- "log": [],
- "updated": "2027-01-02T02:33:38.759Z"
+ "log": [
+  {
+   "at": "2027-01-02T02:51:19.489Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2027-01-02T02:51:19.491Z",
+   "stage": "factcheck",
+   "note": "Claude: 1539 words, 13 scenes"
+  },
+  {
+   "at": "2027-01-02T03:13:12.866Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2027-01-02T03:13:12.867Z",
+   "stage": "factcheck",
+   "note": "Claude: 1524 words, 13 scenes"
+  },
+  {
+   "at": "2027-01-02T03:17:26.254Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2027-01-02T03:17:26.256Z",
+   "stage": "factcheck",
+   "note": "Claude: 1504 words, 13 scenes"
+  },
+  {
+   "at": "2027-01-02T03:17:28.659Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1504 words"
+  }
+ ],
+ "updated": "2027-01-02T03:17:28.661Z"
 }
