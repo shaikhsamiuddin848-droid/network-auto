@@ -86,16 +86,25 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T23:22:21.287Z"
+   "at": "2027-01-02T00:06:32.165Z",
+   "started": "2027-01-01T23:33:17.967Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--kmart-and-the-end-of-the-blue-light/draft-preview.mp4",
+    "realPct": 64,
+    "aiPct": 25,
+    "warnings": 37,
+    "summary": "135 shots · 10.3 min · real 64% · AI 25% · graphics 10% · stock 1% · 2 video clips · 14 mood shots (real ≥ 10% required)"
+   },
+   "seconds": 1993
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
    "request": null,
-   "at": "2027-01-01T23:22:21.288Z"
+   "at": "2027-01-02T00:06:32.167Z"
   },
   "delivery": {
    "status": "todo",
@@ -158,5 +167,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 133 shots · 10.3 min · real 62% · AI 20% · graphics 12% · stock 6% · 5 video clips (real ≥ 10% required)"
   }
  ],
- "updated": "2027-01-01T23:22:21.293Z"
+ "updated": "2027-01-02T00:06:32.167Z"
 }
