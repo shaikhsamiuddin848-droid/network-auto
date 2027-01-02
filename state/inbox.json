@@ -1997,5 +1997,14 @@
   "topic": "Why eggs got so expensive",
   "at": "2027-01-02T02:50:41.421Z",
   "from": "network-hq"
+ },
+ {
+  "id": "c05e28c0-3a43-48fc-b455-d696383f25ad",
+  "type": "start",
+  "slug": "final-sale--borders-the-bookstore-that-gave-away-its-website",
+  "channel": "final-sale",
+  "topic": "Borders: the bookstore that gave away its website",
+  "at": "2027-01-02T03:20:41.535Z",
+  "from": "network-hq"
  }
 ]
