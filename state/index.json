@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:16:18.023Z",
+ "updated": "2027-01-02T12:20:21.700Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4635,7 +4635,7 @@
     "script": "done",
     "factcheck": "done",
     "approve_script": "done",
-    "voice": "failed",
+    "voice": "done",
     "photos": "todo",
     "renders": "todo",
     "plan": "todo",
@@ -4645,13 +4645,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-02T12:16:13.464Z",
-   "stage": "voice",
-   "stageStatus": "failed",
+   "since": null,
+   "stage": "photos",
+   "stageStatus": "todo",
    "who": "auto",
-   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "error": null,
    "title": "Woolworth's: How the Five-and-Dime Died",
-   "updated": "2027-01-02T12:16:13.464Z",
+   "updated": "2027-01-02T12:19:53.694Z",
    "preview": null,
    "final": null
   },
