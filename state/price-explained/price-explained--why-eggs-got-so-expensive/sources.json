@@ -2,25 +2,36 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Layla and Other Assorted Love Songs",
-  "url": "https://en.wikipedia.org/wiki/Layla_and_Other_Assorted_Love_Songs",
-  "file": "wiki-en-1.txt"
+  "title": "Avian influenza",
+  "url": "https://en.wikipedia.org/wiki/Avian_influenza",
+  "file": "more-6.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Avengers: Doomsday",
-  "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-  "file": "wiki-en-2.txt"
+  "title": "2022–2023 global food crises",
+  "url": "https://en.wikipedia.org/wiki/2022%E2%80%932023_global_food_crises",
+  "file": "more-18.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Frasier",
-  "url": "https://en.wikipedia.org/wiki/Frasier",
-  "file": "wiki-en-3.txt"
+  "title": "2020–2026 H5N1 outbreak",
+  "url": "https://en.wikipedia.org/wiki/2020%E2%80%932026_H5N1_outbreak",
+  "file": "more-20.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "gov.uk/government/collections/avian-influenza-guidance-data-and-analysis",
+  "url": "https://www.gov.uk/government/collections/avian-influenza-guidance-data-and-analysis",
+  "file": "more-25.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "usda.gov/about-usda/news/press-releases/2025/03/20/usda-update-progress-five-pronged-strategy-combat-avian-flu-and-lower",
+  "url": "https://www.usda.gov/about-usda/news/press-releases/2025/03/20/usda-update-progress-five-pronged-strategy-combat-avian-flu-and-lower-egg-prices",
+  "file": "more-26.md"
  }
 ]
