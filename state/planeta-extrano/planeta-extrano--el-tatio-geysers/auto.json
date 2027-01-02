@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T14:21:06.201Z",
+   "at": "2027-01-02T14:56:13.317Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-planeta-extrano--el-tatio-geysers/draft-preview.mp4",
+    "realPct": 80,
+    "aiPct": 5,
+    "warnings": 8,
+    "summary": "81 shots · 9.0 min · real 80% · AI 5% · graphics 2% · stock 13% · 11 video clips · 8 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 2106
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2027-01-02T14:56:13.318Z"
   },
   "delivery": {
    "status": "todo"
@@ -205,5 +217,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 80 shots · 9.0 min · real 69% · AI 6% · graphics 4% · stock 21% · 16 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-02T13:56:48.890Z"
+ "updated": "2027-01-02T14:56:13.318Z"
 }
