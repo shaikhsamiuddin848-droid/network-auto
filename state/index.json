@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:00:02.650Z",
+ "updated": "2027-01-02T13:01:40.680Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4831,8 +4831,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4843,13 +4843,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-02T12:52:15.478Z",
-   "stage": "factcheck",
+   "since": "2027-01-02T13:01:33.312Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
    "title": "Las cuevas de mármol del lago General Carrera",
-   "updated": "2027-01-02T12:52:15.479Z",
+   "updated": "2027-01-02T13:01:33.312Z",
    "preview": null,
    "final": null
   },
