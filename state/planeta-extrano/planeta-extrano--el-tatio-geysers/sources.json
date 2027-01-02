@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "El Tatio",
+  "url": "https://en.wikipedia.org/wiki/El_Tatio",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "es",
+  "title": "El Tatio",
+  "url": "https://es.wikipedia.org/wiki/El_Tatio",
+  "file": "wiki-es-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Geyser",
+  "url": "https://en.wikipedia.org/wiki/Geyser",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Atacama Desert",
+  "url": "https://en.wikipedia.org/wiki/Atacama_Desert",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Silica deposits on Mars with features resembling hot spring biosignatures at El Tatio in Chile",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5473637",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Formation and Preservation of Microbial Palisade Fabric in Silica Deposits from El Tatio, Chile",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7133459",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Morphogenesis of digitate structures in hot spring silica sinters of the El Tatio geothermal field, Chile",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9292339",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Geyser eruption intervals and interactions: Examples from El Tatio, Atacama, Chile",
+  "url": "https://www.osti.gov/biblio/1480695",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Global gene expression analysis provides insight into local adaptation to geothermal streams in tadpoles of the Andean toad Rhinella spinulo",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5434060",
+  "file": "web-9.md"
+ }
+]

@@ -1,0 +1,63 @@
+{
+ "slug": "planeta-extrano--el-tatio-geysers",
+ "channel": "planeta-extrano",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T02:21:26.396Z",
+   "at": "2027-01-02T02:22:16.797Z",
+   "result": {
+    "sources": 9,
+    "facts": false
+   },
+   "seconds": 49
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T02:22:16.797Z",
+   "at": "2027-01-02T02:22:17.882Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-02T02:22:17.883Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-02T02:22:17.883Z"
+}

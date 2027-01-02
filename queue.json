@@ -1177,6 +1177,14 @@
    "status": "active",
    "added": "2027-01-02",
    "started": "2027-01-02T02:10:41.427Z"
+  },
+  {
+   "slug": "planeta-extrano--el-tatio-geysers",
+   "channel": "planeta-extrano",
+   "topic": "El Tatio geysers",
+   "status": "active",
+   "added": "2027-01-02",
+   "started": "2027-01-02T02:20:41.708Z"
   }
  ]
 }

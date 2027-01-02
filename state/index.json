@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:12:18.993Z",
+ "updated": "2027-01-02T02:22:24.712Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4652,6 +4652,39 @@
    "error": null,
    "title": null,
    "updated": "2027-01-02T02:12:12.969Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "planeta-extrano--el-tatio-geysers",
+   "channel": "planeta-extrano",
+   "topic": "El Tatio geysers",
+   "status": "active",
+   "added": "2027-01-02",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2027-01-02T02:22:17.883Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2027-01-02T02:22:17.883Z",
    "preview": null,
    "final": null
   }
