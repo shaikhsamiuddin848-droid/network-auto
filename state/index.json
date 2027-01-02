@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:20:10.489Z",
+ "updated": "2027-01-02T14:28:52.898Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4639,20 +4639,20 @@
     "photos": "done",
     "renders": "done",
     "plan": "done",
-    "draft": "todo",
-    "approve_draft": "todo",
+    "draft": "done",
+    "approve_draft": "waiting",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": null,
-   "stage": "draft",
-   "stageStatus": "todo",
-   "who": "auto",
+   "since": "2027-01-02T14:28:37.114Z",
+   "stage": "approve_draft",
+   "stageStatus": "waiting",
+   "who": "user",
    "error": null,
    "title": "Woolworth's: How the Five-and-Dime Died",
-   "updated": "2027-01-02T13:44:39.451Z",
-   "preview": null,
+   "updated": "2027-01-02T14:28:37.114Z",
+   "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--woolworth-s-how-the-five-and-dime-died/draft-preview.mp4",
    "final": null
   },
   {

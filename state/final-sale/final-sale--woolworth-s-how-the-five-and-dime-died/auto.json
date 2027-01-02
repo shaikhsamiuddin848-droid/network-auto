@@ -83,10 +83,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T13:57:00.604Z",
+   "at": "2027-01-02T14:28:37.110Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/network-auto/releases/download/na-final-sale--woolworth-s-how-the-five-and-dime-died/draft-preview.mp4",
+    "realPct": 64,
+    "aiPct": 31,
+    "warnings": 48,
+    "summary": "135 shots · 10.6 min · real 64% · AI 31% · graphics 4% · stock 1% · 1 video clips · 10 mood shots (real ≥ 10% required)"
+   },
+   "seconds": 1895
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2027-01-02T14:28:37.114Z"
   },
   "delivery": {
    "status": "todo"
@@ -180,5 +192,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 133 shots · 10.6 min · real 61% · AI 33% · graphics 3% · stock 3% · 5 video clips (real ≥ 10% required)"
   }
  ],
- "updated": "2027-01-02T13:44:39.451Z"
+ "updated": "2027-01-02T14:28:37.114Z"
 }
