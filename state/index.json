@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:44:13.362Z",
+ "updated": "2027-01-02T02:54:30.050Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4751,6 +4751,39 @@
    "error": null,
    "title": null,
    "updated": "2027-01-02T02:44:06.365Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "price-explained--why-eggs-got-so-expensive",
+   "channel": "price-explained",
+   "topic": "Why eggs got so expensive",
+   "status": "active",
+   "added": "2027-01-02",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2027-01-02T02:54:24.029Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2027-01-02T02:54:24.029Z",
    "preview": null,
    "final": null
   }

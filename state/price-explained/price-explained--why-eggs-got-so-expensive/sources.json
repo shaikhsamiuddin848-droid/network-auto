@@ -1,0 +1,26 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Layla and Other Assorted Love Songs",
+  "url": "https://en.wikipedia.org/wiki/Layla_and_Other_Assorted_Love_Songs",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Avengers: Doomsday",
+  "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+  "file": "wiki-en-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Frasier",
+  "url": "https://en.wikipedia.org/wiki/Frasier",
+  "file": "wiki-en-3.txt"
+ }
+]

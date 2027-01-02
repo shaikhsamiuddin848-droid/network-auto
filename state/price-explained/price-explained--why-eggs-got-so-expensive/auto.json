@@ -1,0 +1,63 @@
+{
+ "slug": "price-explained--why-eggs-got-so-expensive",
+ "channel": "price-explained",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T02:51:14.698Z",
+   "at": "2027-01-02T02:54:22.825Z",
+   "result": {
+    "sources": 3,
+    "facts": false
+   },
+   "seconds": 187
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T02:54:22.826Z",
+   "at": "2027-01-02T02:54:24.028Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-02T02:54:24.029Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-02T02:54:24.029Z"
+}
