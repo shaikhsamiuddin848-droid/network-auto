@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:33:43.806Z",
+ "updated": "2027-01-02T02:35:22.074Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4633,8 +4633,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4645,13 +4645,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-02T02:12:12.969Z",
-   "stage": "factcheck",
+   "since": "2027-01-02T02:35:15.216Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2027-01-02T02:12:12.969Z",
+   "title": "Woolworth's: How the Five-and-Dime Died",
+   "updated": "2027-01-02T02:35:15.216Z",
    "preview": null,
    "final": null
   },
