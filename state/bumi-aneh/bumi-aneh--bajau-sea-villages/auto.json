@@ -1,0 +1,63 @@
+{
+ "slug": "bumi-aneh--bajau-sea-villages",
+ "channel": "bumi-aneh",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T02:41:12.247Z",
+   "at": "2027-01-02T02:44:05.311Z",
+   "result": {
+    "sources": 9,
+    "facts": false
+   },
+   "seconds": 171
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T02:44:05.312Z",
+   "at": "2027-01-02T02:44:06.364Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-02T02:44:06.365Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-02T02:44:06.365Z"
+}

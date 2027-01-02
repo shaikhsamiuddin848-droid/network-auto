@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:36:37.408Z",
+ "updated": "2027-01-02T02:44:13.362Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4718,6 +4718,39 @@
    "error": null,
    "title": null,
    "updated": "2027-01-02T02:33:38.759Z",
+   "preview": null,
+   "final": null
+  },
+  {
+   "slug": "bumi-aneh--bajau-sea-villages",
+   "channel": "bumi-aneh",
+   "topic": "Bajau sea villages",
+   "status": "active",
+   "added": "2027-01-02",
+   "youtube": null,
+   "uploadedAt": null,
+   "stages": {
+    "research": "done",
+    "script": "done",
+    "factcheck": "waiting",
+    "approve_script": "todo",
+    "voice": "todo",
+    "photos": "todo",
+    "renders": "todo",
+    "plan": "todo",
+    "draft": "todo",
+    "approve_draft": "todo",
+    "delivery": "todo",
+    "mix": "todo",
+    "finish": "todo"
+   },
+   "since": "2027-01-02T02:44:06.365Z",
+   "stage": "factcheck",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
+   "title": null,
+   "updated": "2027-01-02T02:44:06.365Z",
    "preview": null,
    "final": null
   }

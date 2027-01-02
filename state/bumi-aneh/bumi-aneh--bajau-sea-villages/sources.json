@@ -1,0 +1,69 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Sama-Bajau",
+  "url": "https://en.wikipedia.org/wiki/Sama-Bajau",
+  "file": "wiki-en-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "lang": "id",
+  "title": "Suku Bajau",
+  "url": "https://id.wikipedia.org/wiki/Suku_Bajau",
+  "file": "wiki-id-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Sama–Bajaw languages",
+  "url": "https://en.wikipedia.org/wiki/Sama%E2%80%93Bajaw_languages",
+  "file": "wiki-en-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Bungin Island",
+  "url": "https://en.wikipedia.org/wiki/Bungin_Island",
+  "file": "wiki-en-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "The last of the sea nomads",
+  "url": "https://www.theguardian.com/environment/2010/sep/18/last-sea-nomads",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "A Grammar Of West Coast Bajau",
+  "url": "https://hdl.handle.net/10106%2F577",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Mapping Indonesian Bajau communities in Sulawesi",
+  "url": "https://www.sil.org/resources/publications/entry/9005",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Summary of Bajau lexicostatistics project (through October 1989)",
+  "url": "https://www.sil.org/resources/publications/entry/9175",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Glottolog 5.4 - Sama-Bajaw",
+  "url": "https://glottolog.org/resource/languoid/id/sama1302",
+  "file": "web-9.md"
+ }
+]
