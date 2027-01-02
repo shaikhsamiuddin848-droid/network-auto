@@ -18,58 +18,64 @@
  {
   "id": "S3",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Holy See",
-  "url": "https://en.wikipedia.org/wiki/Holy_See",
-  "file": "wiki-en-3.txt"
+  "title": "Lateran Treaty",
+  "url": "https://en.wikipedia.org/wiki/Lateran_Treaty",
+  "file": "more-50.txt"
  },
  {
   "id": "S4",
   "kind": "wikipedia",
-  "title": "Lateran Treaty",
-  "url": "https://en.wikipedia.org/wiki/Lateran_Treaty",
-  "file": "more-29.txt"
+  "title": "Roman question",
+  "url": "https://en.wikipedia.org/wiki/Roman_question",
+  "file": "more-51.txt"
  },
  {
   "id": "S5",
   "kind": "wikipedia",
-  "title": "Roman question",
-  "url": "https://en.wikipedia.org/wiki/Roman_question",
-  "file": "more-30.txt"
+  "title": "Pope Pius XI",
+  "url": "https://en.wikipedia.org/wiki/Pope_Pius_XI",
+  "file": "more-52.txt"
  },
  {
   "id": "S6",
   "kind": "wikipedia",
-  "title": "Law of Guarantees",
-  "url": "https://en.wikipedia.org/wiki/Law_of_Guarantees",
-  "file": "more-31.txt"
+  "title": "Prisoner in the Vatican",
+  "url": "https://en.wikipedia.org/wiki/Prisoner_in_the_Vatican",
+  "file": "more-61.txt"
  },
  {
   "id": "S7",
   "kind": "wikipedia",
-  "title": "Pope Pius XI",
-  "url": "https://en.wikipedia.org/wiki/Pope_Pius_XI",
-  "file": "more-32.txt"
+  "title": "Italy-Vatican City border",
+  "url": "https://en.wikipedia.org/wiki/Italy-Vatican_City_border",
+  "file": "more-62.txt"
  },
  {
   "id": "S8",
   "kind": "wikipedia",
-  "title": "Papal States",
-  "url": "https://en.wikipedia.org/wiki/Papal_States",
-  "file": "more-33.txt"
+  "title": "Capture of Rome",
+  "url": "https://en.wikipedia.org/wiki/Capture_of_Rome",
+  "file": "more-64.txt"
  },
  {
   "id": "S9",
-  "kind": "wikipedia",
-  "title": "Prisoner in the Vatican",
-  "url": "https://en.wikipedia.org/wiki/Prisoner_in_the_Vatican",
-  "file": "more-38.txt"
+  "kind": "web",
+  "title": "Vatican City: How the World's Smallest State Came to Be",
+  "url": "https://www.tatlerasia.com/lifestyle/travel/vatican-city-world-smallest-state",
+  "file": "more-68.md"
  },
  {
   "id": "S10",
-  "kind": "wikipedia",
-  "title": "Vatican lira",
-  "url": "https://en.wikipedia.org/wiki/Vatican_lira",
-  "file": "more-41.txt"
+  "kind": "web",
+  "title": "Vatican City through time",
+  "url": "https://www.vaticanstate.va/en/state-and-government/history.html",
+  "file": "more-69.md"
+ },
+ {
+  "id": "S11",
+  "kind": "web",
+  "title": "Negotiation - Lateran Treaty | The Treaty Archive",
+  "url": "https://thetreatyarchive.com/treaty/lateran-treaty/chapter/2",
+  "file": "more-70.md"
  }
 ]

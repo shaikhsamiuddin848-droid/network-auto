@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:52:17.287Z",
+ "updated": "2027-01-02T12:06:41.011Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4864,8 +4864,8 @@
    "stages": {
     "research": "done",
     "script": "done",
-    "factcheck": "waiting",
-    "approve_script": "todo",
+    "factcheck": "done",
+    "approve_script": "waiting",
     "voice": "todo",
     "photos": "todo",
     "renders": "todo",
@@ -4876,13 +4876,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-02T03:42:18.193Z",
-   "stage": "factcheck",
+   "since": "2027-01-02T12:06:32.017Z",
+   "stage": "approve_script",
    "stageStatus": "waiting",
-   "who": "claude",
+   "who": "user",
    "error": null,
-   "title": null,
-   "updated": "2027-01-02T03:42:18.193Z",
+   "title": "How the World's Smallest Country Was Drawn",
+   "updated": "2027-01-02T12:06:32.017Z",
    "preview": null,
    "final": null
   },
