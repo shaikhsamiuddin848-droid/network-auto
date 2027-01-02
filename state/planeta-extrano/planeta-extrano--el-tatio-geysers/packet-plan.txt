@@ -1,5 +1,5 @@
 You are the picture editor for the faceless YouTube channel PLANETA EXTRAÑO (Spanish, engine E1 Doc-VO). Video: "El Tatio: el campo de géiseres más alto del mundo".
-I am attaching 8 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
+I am attaching 10 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos, aNN = our AI stills, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time.
 FORMAT "EXPEDITION": GPS title cards; route line; 'expedition day' chapters
 SIGNATURE GRAPHICS of this channel (use each at least 3 times, labels in Spanish): card (COORDENADAS), dateline (RUTA).
 
@@ -188,6 +188,31 @@ a07 | AI STILL | extremophile-microbes | microscopic view of green and orange fi
 a08 | AI STILL | mars-rover-comparison | robotic rover arm examining nodular silica outcrops in red Martian landscape resembling Atacama, cinematic concept art,  | scene 8
 a09 | AI STILL | geothermal-tadpoles | clear thermal stream with small tadpoles swimming near green microbial mats among volcanic rocks, close up, photorealist | scene 9
 a10 | AI STILL | steam-column-accident | powerful white blowout plume escaping from an industrial drilling site in a remote mountain valley, dramatic lighting, p | scene 10
+v11 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Water lilies floating on a pond Video | White water lilies and green pads float on a tranquil pond. pond, water lily, lily pad, aquatic plant, flower, bloom, fr | scene 7
+v12 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Family prepares traditional bannock dough Video | A multigenerational family prepares bannock dough together in a bright home kitchen. baking, family, bannock, kitchen, c | scene 2
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Icelandic volcano eruption Video | Aerial view of glowing lava and smoke rising from an erupting Icelandic crater. volcano, crater, spatter cone, volcanic  | scene 1
+v13 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Geothermal sulfur fumarole Video | A yellow sulfur fumarole bubbles and releases steam in a geothermal area. volcano, sulfur, fumarole, geothermal, hot-spr | scene 3
+v14 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Colorful spring tulips Video | Colorful tulips bloom in a spring flowerbed beside a garden path. tulip, flower, flowerbed, spring, garden, bloom, bloss | scene 4
+v15 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Winding River in a Greek Canyon Video | Aerial view of a winding river in a canyon near Kremasta Lake, Greece. aerial view, drone, canyon, reservoir, low water, | scene 6
+v16 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Microscope research in a laboratory Video | A researcher uses a microscope and works at a computer in the laboratory. microscope, laboratory, research, science, sci | scene 8
+v17 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Flamingos in a tropical pond Video | Flamingos wade in a pond surrounded by lush tropical greenery. flamingo, bird, wildlife, wading, wetland, pond, water, t | scene 9
+v18 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Seaside street drummers and dancers Video | Street drummers and dancers perform along a seaside promenade at sunset. percussion, steel drum, drummer, music, dance,  | scene 10
+v21 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Glass electric kettle boiling water Video | A glass electric kettle heats water to a rolling boil in a minimalist studio. electric kettle, glass, water, boiling, bu | scene 3
+v20 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Stone house and scooter on a sunny street Video | A scooter passes a sunlit stone house on a quiet street. house, stone, street, motorbike, architectural, old, person, tr | scene 2
+v19 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial view of the Uyuni salt flat Video | Aerial view of the cracked Salar de Uyuni salt flat in Bolivia beneath a blue sky. salt flat, salt, Salar de Uyuni, Boli | scene 1
+v23 | VIDEO CLIP 9.2s, STOCK | VIDEO CLIP: Geothermal mud volcanoes Video | Geothermal mud volcanoes bubble and ooze across the cracked landscape near California’s Salton Sea. mud volcano, Salton  | scene 5
+v22 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Bolivia salt lagoon aerial Video | Aerial view of a bright salt lagoon and rugged shore on Bolivia’s Salar de Uyuni. Salar de Uyuni, Bolivia, salt flat, sa | scene 4
+v24 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial waterfall in tropical forest Video | Aerial view of a powerful waterfall plunging into a rocky pool in lush tropical forest. waterfall, water, river, nature, | scene 6
+v25 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Toad on the ground Video | A small toad sits on the ground in close-up against a softly blurred green background. toad, amphibian, wildlife, animal | scene 7
+v27 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial video of Iceland’s volcanic highlands | Aerial view of Iceland’s green volcanic highlands beneath a cloudy sky. geology, nature, landscape, canyon, cliff, volca | scene 2
+v26 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Hand threshing rice in a field Video | Farmers thresh rice by hand in a rural field after the harvest. men, farmers, agriculture, field, harvest, rice, asia, w | scene 8
+v28 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Geyser eruption in a geothermal landscape Video | A powerful geyser erupts, sending hot water and steam high into the air as visitors watch. geyser, eruption, hot spring, | scene 3
+v29 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Partly frozen mountain waterfall Video | Water flows over a partly frozen waterfall surrounded by snow and dark mountain rocks. waterfall, ice, water, melting, c | scene 4
+v30 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Rippling pool water Video | Turquoise pool water ripples gently in front of blurred tropical greenery. water, ripple, pool, flow, stream, surface, b | scene 5
+v31 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunlit forest stream video | Sunlight filters through trees over a misty flowing forest stream. forest, nature, moss, trees, woods, path, landscape,  | scene 6
+v32 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Winding mountain road aerial view Video | Aerial view of a winding mountain road crossing green slopes and a deep valley. mountain, road, landscape, nature, aeria | scene 1
+v33 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snowy Himalayan Icefall Video | Snow-covered Himalayan mountains and frozen waterfalls beneath a clear blue sky. mountain, Himalayas, snow, cliff, lands | scene 2
+v34 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial video of Gunnuhver hot spring | Aerial view of steaming Gunnuhver hot spring in Iceland. iceland, geyser, hot spring, steam, tourism, red landscape, geo | scene 3
 
 ========== NARRATION (start time in seconds | sentence) ==========
 SCENE 01 (length 60.4s)
