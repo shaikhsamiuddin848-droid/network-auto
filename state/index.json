@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:33:22.284Z",
+ "updated": "2027-01-02T05:44:41.645Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4065,10 +4065,10 @@
    "slug": "bumi-aneh--baduy-the-village-without-technology",
    "channel": "bumi-aneh",
    "topic": "Baduy: the village without technology",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-30",
-   "youtube": null,
-   "uploadedAt": null,
+   "youtube": "https://youtu.be/GMpCZC_dAV0",
+   "uploadedAt": "2027-01-02",
    "stages": {
     "research": "done",
     "script": "done",

@@ -1021,10 +1021,12 @@
    "slug": "bumi-aneh--baduy-the-village-without-technology",
    "channel": "bumi-aneh",
    "topic": "Baduy: the village without technology",
-   "status": "done",
+   "status": "uploaded",
    "added": "2026-12-30",
    "started": "2026-12-30T22:35:44.161Z",
-   "doneAt": "2026-12-31"
+   "doneAt": "2026-12-31",
+   "uploadedAt": "2027-01-02",
+   "youtube": "https://youtu.be/GMpCZC_dAV0"
   },
   {
    "slug": "planeta-extrano--angel-falls",
