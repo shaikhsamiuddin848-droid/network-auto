@@ -2137,5 +2137,15 @@
   "url": "",
   "at": "2027-01-02T17:35:41.564Z",
   "from": "network-hq"
+ },
+ {
+  "id": "ff5f32e4-f453-47d1-a3aa-7b72421baab4",
+  "type": "approve",
+  "slug": "planeta-extrano--el-tatio-geysers",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2027-01-02T18:10:41.665Z",
+  "from": "network-hq"
  }
 ]
