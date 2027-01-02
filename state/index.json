@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:22:04.862Z",
+ "updated": "2027-01-02T13:40:06.734Z",
  "repo": "shaikhsamiuddin848-droid/network-auto",
  "videos": [
   {
@@ -4670,21 +4670,21 @@
     "approve_script": "done",
     "voice": "done",
     "photos": "done",
-    "renders": "failed",
-    "plan": "todo",
+    "renders": "done",
+    "plan": "waiting",
     "draft": "todo",
     "approve_draft": "todo",
     "delivery": "todo",
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-02T13:21:40.664Z",
-   "stage": "renders",
-   "stageStatus": "failed",
-   "who": "auto",
-   "error": "KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills",
+   "since": "2027-01-02T13:28:23.667Z",
+   "stage": "plan",
+   "stageStatus": "waiting",
+   "who": "claude",
+   "error": null,
    "title": "El Tatio: el campo de géiseres más alto del mundo",
-   "updated": "2027-01-02T13:21:40.664Z",
+   "updated": "2027-01-02T13:28:23.667Z",
    "preview": null,
    "final": null
   },
@@ -4942,13 +4942,13 @@
     "mix": "todo",
     "finish": "todo"
    },
-   "since": "2027-01-02T04:33:16.901Z",
+   "since": "2027-01-02T13:18:12.356Z",
    "stage": "factcheck",
    "stageStatus": "waiting",
    "who": "claude",
    "error": null,
-   "title": null,
-   "updated": "2027-01-02T04:33:16.901Z",
+   "title": "Why Beef Prices Hit Records",
+   "updated": "2027-01-02T13:18:12.357Z",
    "preview": null,
    "final": null
   }
